@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/rainshed/Lean4QIntegrability
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `bff81c2814a7b76a9f54dc90cf523cf6cddc84a5`
-- **Formal Proof Files:** `620` (out of `2,184` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3aa73c277c6190aead6a522ea90ce18531039938`
+- **Formal Proof Files:** `620` (out of `2,186` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rainshed__Lean4QIntegrability.jsonl.gz` (8.5 KB)
-- **Upstream Git Size:** `7.19 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T07:14:58Z`
+- **Upstream Git Size:** `6.88 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T16:20:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -52,21 +52,21 @@ python3 scripts/gigalean.py fetch rainshed/Lean4QIntegrability --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Lean4QIntegrability/Results/Relations/RegularTwoParameterRMatrixImpliesParametrizedReshetikhinCondition/Algebra.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/bff81c2814a7b76a9f54dc90cf523cf6cddc84a5/Lean4QIntegrability/Results/Relations/RegularTwoParameterRMatrixImpliesParametrizedReshetikhinCondition/Algebra.lean)
-- `algebra`: [`Lean4QIntegrability/Results/SpinHalfNearestNeighbor/LocalConservedQuantityHierarchy/XXZAxialField/EndpointPolynomial.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/bff81c2814a7b76a9f54dc90cf523cf6cddc84a5/Lean4QIntegrability/Results/SpinHalfNearestNeighbor/LocalConservedQuantityHierarchy/XXZAxialField/EndpointPolynomial.lean)
-- `algebra`: [`Lean4QIntegrability/Results/SpinHalfNearestNeighbor/LocalConservedQuantityHierarchy/XXZAxialField/TransferPolynomial.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/bff81c2814a7b76a9f54dc90cf523cf6cddc84a5/Lean4QIntegrability/Results/SpinHalfNearestNeighbor/LocalConservedQuantityHierarchy/XXZAxialField/TransferPolynomial.lean)
-- `analysis`: [`Lean4QIntegrability/Results/SpinHalfNearestNeighbor/LocalConservedQuantityHierarchy/XYZZeroField/SpectralCurve.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/bff81c2814a7b76a9f54dc90cf523cf6cddc84a5/Lean4QIntegrability/Results/SpinHalfNearestNeighbor/LocalConservedQuantityHierarchy/XYZZeroField/SpectralCurve.lean)
-- `analysis`: [`Lean4QIntegrability/Results/SpinOneNearestNeighbor/ParametrizedReshetikhinCondition/RankOneSpectral.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/bff81c2814a7b76a9f54dc90cf523cf6cddc84a5/Lean4QIntegrability/Results/SpinOneNearestNeighbor/ParametrizedReshetikhinCondition/RankOneSpectral.lean)
-- `combinatorics`: [`Lean4QIntegrability/Core/Lattice/Chain.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/bff81c2814a7b76a9f54dc90cf523cf6cddc84a5/Lean4QIntegrability/Core/Lattice/Chain.lean)
-- `combinatorics`: [`Lean4QIntegrability/Core/Lattice/Family.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/bff81c2814a7b76a9f54dc90cf523cf6cddc84a5/Lean4QIntegrability/Core/Lattice/Family.lean)
-- `combinatorics`: [`Lean4QIntegrability/Core/Lattice/Locality.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/bff81c2814a7b76a9f54dc90cf523cf6cddc84a5/Lean4QIntegrability/Core/Lattice/Locality.lean)
-- `computer-science-verification`: [`Lean4QIntegrability/Core/Blockade/Compression.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/bff81c2814a7b76a9f54dc90cf523cf6cddc84a5/Lean4QIntegrability/Core/Blockade/Compression.lean)
-- `computer-science-verification`: [`Lean4QIntegrability/Core/Physical/Compression.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/bff81c2814a7b76a9f54dc90cf523cf6cddc84a5/Lean4QIntegrability/Core/Physical/Compression.lean)
-- `formalized-papers-general`: [`Lean4QIntegrability.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/bff81c2814a7b76a9f54dc90cf523cf6cddc84a5/Lean4QIntegrability.lean)
-- `formalized-papers-general`: [`Lean4QIntegrability/Core/Blockade/Basic.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/bff81c2814a7b76a9f54dc90cf523cf6cddc84a5/Lean4QIntegrability/Core/Blockade/Basic.lean)
-- `formalized-papers-general`: [`Lean4QIntegrability/Core/Blockade/Flip.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/bff81c2814a7b76a9f54dc90cf523cf6cddc84a5/Lean4QIntegrability/Core/Blockade/Flip.lean)
-- `geometry-topology`: [`Lean4QIntegrability/Results/SpinHalfNearestNeighbor/RegularTwoParameterRMatrix/Braid.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/bff81c2814a7b76a9f54dc90cf523cf6cddc84a5/Lean4QIntegrability/Results/SpinHalfNearestNeighbor/RegularTwoParameterRMatrix/Braid.lean)
-- `linear-representation`: [`Lean4QIntegrability/Core/Spin/Basic.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/bff81c2814a7b76a9f54dc90cf523cf6cddc84a5/Lean4QIntegrability/Core/Spin/Basic.lean)
-- `linear-representation`: [`Lean4QIntegrability/Models/SpinHalfNearestNeighbor/Basic.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/bff81c2814a7b76a9f54dc90cf523cf6cddc84a5/Lean4QIntegrability/Models/SpinHalfNearestNeighbor/Basic.lean)
-- `linear-representation`: [`Lean4QIntegrability/Models/SpinHalfNearestNeighbor/Conditions.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/bff81c2814a7b76a9f54dc90cf523cf6cddc84a5/Lean4QIntegrability/Models/SpinHalfNearestNeighbor/Conditions.lean)
-- `number-theory`: [`tasks/lean_review/targets/spin_half/spin_one_nearest_neighbor/conditions/quadraticIsing.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/bff81c2814a7b76a9f54dc90cf523cf6cddc84a5/tasks/lean_review/targets/spin_half/spin_one_nearest_neighbor/conditions/quadraticIsing.lean)
+- `algebra`: [`Lean4QIntegrability/Results/Relations/RegularTwoParameterRMatrixImpliesParametrizedReshetikhinCondition/Algebra.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/3aa73c277c6190aead6a522ea90ce18531039938/Lean4QIntegrability/Results/Relations/RegularTwoParameterRMatrixImpliesParametrizedReshetikhinCondition/Algebra.lean)
+- `algebra`: [`Lean4QIntegrability/Results/SpinHalfNearestNeighbor/LocalConservedQuantityHierarchy/XXZAxialField/EndpointPolynomial.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/3aa73c277c6190aead6a522ea90ce18531039938/Lean4QIntegrability/Results/SpinHalfNearestNeighbor/LocalConservedQuantityHierarchy/XXZAxialField/EndpointPolynomial.lean)
+- `algebra`: [`Lean4QIntegrability/Results/SpinHalfNearestNeighbor/LocalConservedQuantityHierarchy/XXZAxialField/TransferPolynomial.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/3aa73c277c6190aead6a522ea90ce18531039938/Lean4QIntegrability/Results/SpinHalfNearestNeighbor/LocalConservedQuantityHierarchy/XXZAxialField/TransferPolynomial.lean)
+- `analysis`: [`Lean4QIntegrability/Results/SpinHalfNearestNeighbor/LocalConservedQuantityHierarchy/XYZZeroField/SpectralCurve.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/3aa73c277c6190aead6a522ea90ce18531039938/Lean4QIntegrability/Results/SpinHalfNearestNeighbor/LocalConservedQuantityHierarchy/XYZZeroField/SpectralCurve.lean)
+- `analysis`: [`Lean4QIntegrability/Results/SpinOneNearestNeighbor/ParametrizedReshetikhinCondition/RankOneSpectral.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/3aa73c277c6190aead6a522ea90ce18531039938/Lean4QIntegrability/Results/SpinOneNearestNeighbor/ParametrizedReshetikhinCondition/RankOneSpectral.lean)
+- `combinatorics`: [`Lean4QIntegrability/Core/Lattice/Chain.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/3aa73c277c6190aead6a522ea90ce18531039938/Lean4QIntegrability/Core/Lattice/Chain.lean)
+- `combinatorics`: [`Lean4QIntegrability/Core/Lattice/Family.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/3aa73c277c6190aead6a522ea90ce18531039938/Lean4QIntegrability/Core/Lattice/Family.lean)
+- `combinatorics`: [`Lean4QIntegrability/Core/Lattice/Locality.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/3aa73c277c6190aead6a522ea90ce18531039938/Lean4QIntegrability/Core/Lattice/Locality.lean)
+- `computer-science-verification`: [`Lean4QIntegrability/Core/Blockade/Compression.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/3aa73c277c6190aead6a522ea90ce18531039938/Lean4QIntegrability/Core/Blockade/Compression.lean)
+- `computer-science-verification`: [`Lean4QIntegrability/Core/Physical/Compression.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/3aa73c277c6190aead6a522ea90ce18531039938/Lean4QIntegrability/Core/Physical/Compression.lean)
+- `formalized-papers-general`: [`Lean4QIntegrability.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/3aa73c277c6190aead6a522ea90ce18531039938/Lean4QIntegrability.lean)
+- `formalized-papers-general`: [`Lean4QIntegrability/Core/Blockade/Basic.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/3aa73c277c6190aead6a522ea90ce18531039938/Lean4QIntegrability/Core/Blockade/Basic.lean)
+- `formalized-papers-general`: [`Lean4QIntegrability/Core/Blockade/Flip.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/3aa73c277c6190aead6a522ea90ce18531039938/Lean4QIntegrability/Core/Blockade/Flip.lean)
+- `geometry-topology`: [`Lean4QIntegrability/Results/SpinHalfNearestNeighbor/RegularTwoParameterRMatrix/Braid.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/3aa73c277c6190aead6a522ea90ce18531039938/Lean4QIntegrability/Results/SpinHalfNearestNeighbor/RegularTwoParameterRMatrix/Braid.lean)
+- `linear-representation`: [`Lean4QIntegrability/Core/Spin/Basic.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/3aa73c277c6190aead6a522ea90ce18531039938/Lean4QIntegrability/Core/Spin/Basic.lean)
+- `linear-representation`: [`Lean4QIntegrability/Models/SpinHalfNearestNeighbor/Basic.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/3aa73c277c6190aead6a522ea90ce18531039938/Lean4QIntegrability/Models/SpinHalfNearestNeighbor/Basic.lean)
+- `linear-representation`: [`Lean4QIntegrability/Models/SpinHalfNearestNeighbor/Conditions.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/3aa73c277c6190aead6a522ea90ce18531039938/Lean4QIntegrability/Models/SpinHalfNearestNeighbor/Conditions.lean)
+- `number-theory`: [`tasks/lean_review/targets/spin_half/spin_one_nearest_neighbor/conditions/quadraticIsing.lean`](https://github.com/rainshed/Lean4QIntegrability/blob/3aa73c277c6190aead6a522ea90ce18531039938/tasks/lean_review/targets/spin_half/spin_one_nearest_neighbor/conditions/quadraticIsing.lean)

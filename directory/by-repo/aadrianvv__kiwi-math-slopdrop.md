@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bb866afeefe7afbbde7af0769469b76014a8c250`
 - **Formal Proof Files:** `14,897` (out of `23,150` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aadrianvv__kiwi-math-slopdrop.jsonl.gz` (169.2 KB)
-- **Upstream Git Size:** `171.15 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T12:16:41Z`
+- **Upstream Git Size:** `184.18 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:40:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

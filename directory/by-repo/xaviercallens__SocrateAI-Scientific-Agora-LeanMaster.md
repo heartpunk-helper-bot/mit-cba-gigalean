@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `eac87be044cc905d57f92bbd69d6751fa465728c`
-- **Formal Proof Files:** `910` (out of `2,648` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `24048ded1aee5fe5820c919dd20522d16a9bd8d9`
+- **Formal Proof Files:** `912` (out of `2,650` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xaviercallens__SocrateAI-Scientific-Agora-LeanMaster.jsonl.gz` (12.3 KB)
-- **Upstream Git Size:** `103.49 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-27T10:45:34Z`
+- **Upstream Git Size:** `103.52 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-27T18:11:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch xaviercallens/SocrateAI-Scientific-Agora-LeanM
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 499 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 501 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 241 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 40 |
 | [`analysis`](../by-domain/analysis.md) | 32 |
@@ -45,7 +45,7 @@ python3 scripts/gigalean.py fetch xaviercallens/SocrateAI-Scientific-Agora-LeanM
 | `optimization-numerical` | `StringTheoryFormalization` | 26 |
 | `analysis` | `contrib` | 25 |
 | `optimization-numerical` | `DualScaleDyons` | 22 |
-| `optimization-numerical` | `DualScaleStream2` | 19 |
+| `optimization-numerical` | `DualScaleStream2` | 21 |
 | `optimization-numerical` | `StringTheoryFoundation` | 13 |
 | `theoretical-physics-quantum-gravity` | `DualScaleCosmology` | 11 |
 | `optimization-numerical` | `Root` | 11 |
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch xaviercallens/SocrateAI-Scientific-Agora-LeanM
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`DoubleFieldTheory.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/eac87be044cc905d57f92bbd69d6751fa465728c/DoubleFieldTheory.lean)
-- `algebra`: [`DoubleFieldTheory/CourantAlgebroid.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/eac87be044cc905d57f92bbd69d6751fa465728c/DoubleFieldTheory/CourantAlgebroid.lean)
-- `algebra`: [`DoubleFieldTheory/GeneralizedGeometry.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/eac87be044cc905d57f92bbd69d6751fa465728c/DoubleFieldTheory/GeneralizedGeometry.lean)
-- `algebraic-geometry`: [`DualScaleValidation/UseCase1_ModuliStabilization.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/eac87be044cc905d57f92bbd69d6751fa465728c/DualScaleValidation/UseCase1_ModuliStabilization.lean)
-- `algebraic-geometry`: [`StringTheoryFormalization/Frontier/ModuliGeodesics.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/eac87be044cc905d57f92bbd69d6751fa465728c/StringTheoryFormalization/Frontier/ModuliGeodesics.lean)
-- `analysis`: [`DualScaleDyons/TwinedHilbert.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/eac87be044cc905d57f92bbd69d6751fa465728c/DualScaleDyons/TwinedHilbert.lean)
-- `analysis`: [`Lean5Corpus/Problems/Problem1_NavierStokesHelicity.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/eac87be044cc905d57f92bbd69d6751fa465728c/Lean5Corpus/Problems/Problem1_NavierStokesHelicity.lean)
-- `analysis`: [`StringTheoryFormalization/NSMath/FourierMultipliers.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/eac87be044cc905d57f92bbd69d6751fa465728c/StringTheoryFormalization/NSMath/FourierMultipliers.lean)
-- `combinatorics`: [`DualScaleStream2/Flux/FluxLattice.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/eac87be044cc905d57f92bbd69d6751fa465728c/DualScaleStream2/Flux/FluxLattice.lean)
-- `combinatorics`: [`DualScaleStream2/Lattice/Basic.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/eac87be044cc905d57f92bbd69d6751fa465728c/DualScaleStream2/Lattice/Basic.lean)
-- `combinatorics`: [`DualScaleStream2/Lattice/E8.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/eac87be044cc905d57f92bbd69d6751fa465728c/DualScaleStream2/Lattice/E8.lean)
-- `computer-science-verification`: [`contrib/openai_math_corollaries/verification/openai_math/hypotheses/night_2026-10-07/D1/controls/Brenier.layout.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/eac87be044cc905d57f92bbd69d6751fa465728c/contrib/openai_math_corollaries/verification/openai_math/hypotheses/night_2026-10-07/D1/controls/Brenier.layout.lean)
-- `computer-science-verification`: [`contrib/openai_math_corollaries/verification/openai_math/hypotheses/night_2026-10-07/D1/controls/DefocusingNLS.layout.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/eac87be044cc905d57f92bbd69d6751fa465728c/contrib/openai_math_corollaries/verification/openai_math/hypotheses/night_2026-10-07/D1/controls/DefocusingNLS.layout.lean)
-- `computer-science-verification`: [`contrib/openai_math_corollaries/verification/openai_math/hypotheses/night_2026-10-07/D1/controls/ElementaryPositivity.layout.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/eac87be044cc905d57f92bbd69d6751fa465728c/contrib/openai_math_corollaries/verification/openai_math/hypotheses/night_2026-10-07/D1/controls/ElementaryPositivity.layout.lean)
-- `formalized-papers-general`: [`examples/consumer_demo/Demo.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/eac87be044cc905d57f92bbd69d6751fa465728c/examples/consumer_demo/Demo.lean)
-- `formalized-papers-general`: [`examples/consumer_demo/lakefile.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/eac87be044cc905d57f92bbd69d6751fa465728c/examples/consumer_demo/lakefile.lean)
-- `geometry-topology`: [`DoubleFieldTheory/ActionCurvature.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/eac87be044cc905d57f92bbd69d6751fa465728c/DoubleFieldTheory/ActionCurvature.lean)
-- `geometry-topology`: [`DoubleFieldTheory/OddMetricInvariance.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/eac87be044cc905d57f92bbd69d6751fa465728c/DoubleFieldTheory/OddMetricInvariance.lean)
+- `algebra`: [`DoubleFieldTheory.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/24048ded1aee5fe5820c919dd20522d16a9bd8d9/DoubleFieldTheory.lean)
+- `algebra`: [`DoubleFieldTheory/CourantAlgebroid.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/24048ded1aee5fe5820c919dd20522d16a9bd8d9/DoubleFieldTheory/CourantAlgebroid.lean)
+- `algebra`: [`DoubleFieldTheory/GeneralizedGeometry.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/24048ded1aee5fe5820c919dd20522d16a9bd8d9/DoubleFieldTheory/GeneralizedGeometry.lean)
+- `algebraic-geometry`: [`DualScaleValidation/UseCase1_ModuliStabilization.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/24048ded1aee5fe5820c919dd20522d16a9bd8d9/DualScaleValidation/UseCase1_ModuliStabilization.lean)
+- `algebraic-geometry`: [`StringTheoryFormalization/Frontier/ModuliGeodesics.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/24048ded1aee5fe5820c919dd20522d16a9bd8d9/StringTheoryFormalization/Frontier/ModuliGeodesics.lean)
+- `analysis`: [`DualScaleDyons/TwinedHilbert.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/24048ded1aee5fe5820c919dd20522d16a9bd8d9/DualScaleDyons/TwinedHilbert.lean)
+- `analysis`: [`Lean5Corpus/Problems/Problem1_NavierStokesHelicity.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/24048ded1aee5fe5820c919dd20522d16a9bd8d9/Lean5Corpus/Problems/Problem1_NavierStokesHelicity.lean)
+- `analysis`: [`StringTheoryFormalization/NSMath/FourierMultipliers.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/24048ded1aee5fe5820c919dd20522d16a9bd8d9/StringTheoryFormalization/NSMath/FourierMultipliers.lean)
+- `combinatorics`: [`DualScaleStream2/Flux/FluxLattice.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/24048ded1aee5fe5820c919dd20522d16a9bd8d9/DualScaleStream2/Flux/FluxLattice.lean)
+- `combinatorics`: [`DualScaleStream2/Lattice/Basic.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/24048ded1aee5fe5820c919dd20522d16a9bd8d9/DualScaleStream2/Lattice/Basic.lean)
+- `combinatorics`: [`DualScaleStream2/Lattice/E8.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/24048ded1aee5fe5820c919dd20522d16a9bd8d9/DualScaleStream2/Lattice/E8.lean)
+- `computer-science-verification`: [`contrib/openai_math_corollaries/verification/openai_math/hypotheses/night_2026-10-07/D1/controls/Brenier.layout.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/24048ded1aee5fe5820c919dd20522d16a9bd8d9/contrib/openai_math_corollaries/verification/openai_math/hypotheses/night_2026-10-07/D1/controls/Brenier.layout.lean)
+- `computer-science-verification`: [`contrib/openai_math_corollaries/verification/openai_math/hypotheses/night_2026-10-07/D1/controls/DefocusingNLS.layout.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/24048ded1aee5fe5820c919dd20522d16a9bd8d9/contrib/openai_math_corollaries/verification/openai_math/hypotheses/night_2026-10-07/D1/controls/DefocusingNLS.layout.lean)
+- `computer-science-verification`: [`contrib/openai_math_corollaries/verification/openai_math/hypotheses/night_2026-10-07/D1/controls/ElementaryPositivity.layout.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/24048ded1aee5fe5820c919dd20522d16a9bd8d9/contrib/openai_math_corollaries/verification/openai_math/hypotheses/night_2026-10-07/D1/controls/ElementaryPositivity.layout.lean)
+- `formalized-papers-general`: [`examples/consumer_demo/Demo.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/24048ded1aee5fe5820c919dd20522d16a9bd8d9/examples/consumer_demo/Demo.lean)
+- `formalized-papers-general`: [`examples/consumer_demo/lakefile.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/24048ded1aee5fe5820c919dd20522d16a9bd8d9/examples/consumer_demo/lakefile.lean)
+- `geometry-topology`: [`DoubleFieldTheory/ActionCurvature.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/24048ded1aee5fe5820c919dd20522d16a9bd8d9/DoubleFieldTheory/ActionCurvature.lean)
+- `geometry-topology`: [`DoubleFieldTheory/OddMetricInvariance.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-LeanMaster/blob/24048ded1aee5fe5820c919dd20522d16a9bd8d9/DoubleFieldTheory/OddMetricInvariance.lean)

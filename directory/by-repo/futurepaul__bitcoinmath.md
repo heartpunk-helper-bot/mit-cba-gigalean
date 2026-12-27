@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/futurepaul/bitcoinmath
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `39e29133b96559184e936ed2810e3c1eb1fcba62`
-- **Formal Proof Files:** `3,010` (out of `5,428` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `31e257fb13ac18c83c1a01e503fd7437168ab4af`
+- **Formal Proof Files:** `3,010` (out of `5,429` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/futurepaul__bitcoinmath.jsonl.gz` (36.3 KB)
 - **Upstream Git Size:** `117.55 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T22:16:50Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:58:40Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -62,21 +62,21 @@ python3 scripts/gigalean.py fetch futurepaul/bitcoinmath --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`b2-4n-floor-full/Audit.lean`](https://github.com/futurepaul/bitcoinmath/blob/39e29133b96559184e936ed2810e3c1eb1fcba62/b2-4n-floor-full/Audit.lean)
-- `algebra`: [`b2-4n-floor-full/Challenge.lean`](https://github.com/futurepaul/bitcoinmath/blob/39e29133b96559184e936ed2810e3c1eb1fcba62/b2-4n-floor-full/Challenge.lean)
-- `algebra`: [`b2-4n-floor-full/ChallengeModel.lean`](https://github.com/futurepaul/bitcoinmath/blob/39e29133b96559184e936ed2810e3c1eb1fcba62/b2-4n-floor-full/ChallengeModel.lean)
-- `algebraic-geometry`: [`rhofloor/RhoFloor/Frontier/Track48VarietyMM.lean`](https://github.com/futurepaul/bitcoinmath/blob/39e29133b96559184e936ed2810e3c1eb1fcba62/rhofloor/RhoFloor/Frontier/Track48VarietyMM.lean)
-- `algebraic-geometry`: [`rhofloor/RhoFloor/Frontier/Track80Etale.lean`](https://github.com/futurepaul/bitcoinmath/blob/39e29133b96559184e936ed2810e3c1eb1fcba62/rhofloor/RhoFloor/Frontier/Track80Etale.lean)
-- `analysis`: [`packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Spectral/CubeGadget.lean`](https://github.com/futurepaul/bitcoinmath/blob/39e29133b96559184e936ed2810e3c1eb1fcba62/packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Spectral/CubeGadget.lean)
-- `analysis`: [`packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Spectral/Extra.lean`](https://github.com/futurepaul/bitcoinmath/blob/39e29133b96559184e936ed2810e3c1eb1fcba62/packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Spectral/Extra.lean)
-- `analysis`: [`packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Spectral/Packets.lean`](https://github.com/futurepaul/bitcoinmath/blob/39e29133b96559184e936ed2810e3c1eb1fcba62/packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Spectral/Packets.lean)
-- `combinatorics`: [`bitcoin-3338-pq-suite/RhoFloor/ZhandryCollisionAndLatticePQFloor.lean`](https://github.com/futurepaul/bitcoinmath/blob/39e29133b96559184e936ed2810e3c1eb1fcba62/bitcoin-3338-pq-suite/RhoFloor/ZhandryCollisionAndLatticePQFloor.lean)
-- `combinatorics`: [`packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Assembly/Matching.lean`](https://github.com/futurepaul/bitcoinmath/blob/39e29133b96559184e936ed2810e3c1eb1fcba62/packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Assembly/Matching.lean)
-- `combinatorics`: [`packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Coloring/Add.lean`](https://github.com/futurepaul/bitcoinmath/blob/39e29133b96559184e936ed2810e3c1eb1fcba62/packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Coloring/Add.lean)
-- `computer-science-verification`: [`gf2n-aes-gcm-mc/Audit.lean`](https://github.com/futurepaul/bitcoinmath/blob/39e29133b96559184e936ed2810e3c1eb1fcba62/gf2n-aes-gcm-mc/Audit.lean)
-- `computer-science-verification`: [`gf2n-aes-gcm-mc/Challenge.lean`](https://github.com/futurepaul/bitcoinmath/blob/39e29133b96559184e936ed2810e3c1eb1fcba62/gf2n-aes-gcm-mc/Challenge.lean)
-- `computer-science-verification`: [`gf2n-aes-gcm-mc/ChallengeModel.lean`](https://github.com/futurepaul/bitcoinmath/blob/39e29133b96559184e936ed2810e3c1eb1fcba62/gf2n-aes-gcm-mc/ChallengeModel.lean)
-- `geometry-topology`: [`b2-4n-floor-full/RhoFloor/Explicit4nAffineDisperserFloor.lean`](https://github.com/futurepaul/bitcoinmath/blob/39e29133b96559184e936ed2810e3c1eb1fcba62/b2-4n-floor-full/RhoFloor/Explicit4nAffineDisperserFloor.lean)
-- `geometry-topology`: [`packages/b2-superlinear-distinctness/OAI/LinearAlgebra/TensorSpectrum/Multiplicative/Compactness.lean`](https://github.com/futurepaul/bitcoinmath/blob/39e29133b96559184e936ed2810e3c1eb1fcba62/packages/b2-superlinear-distinctness/OAI/LinearAlgebra/TensorSpectrum/Multiplicative/Compactness.lean)
-- `geometry-topology`: [`packages/b2-superlinear-distinctness/OAI/LinearAlgebra/TensorSpectrum/Multiplicative/Projective.lean`](https://github.com/futurepaul/bitcoinmath/blob/39e29133b96559184e936ed2810e3c1eb1fcba62/packages/b2-superlinear-distinctness/OAI/LinearAlgebra/TensorSpectrum/Multiplicative/Projective.lean)
-- `hardware-circuits-zk`: [`packages/b2-4n-floor/B2FourNFloor/CircuitCore.lean`](https://github.com/futurepaul/bitcoinmath/blob/39e29133b96559184e936ed2810e3c1eb1fcba62/packages/b2-4n-floor/B2FourNFloor/CircuitCore.lean)
+- `algebra`: [`b2-4n-floor-full/Audit.lean`](https://github.com/futurepaul/bitcoinmath/blob/31e257fb13ac18c83c1a01e503fd7437168ab4af/b2-4n-floor-full/Audit.lean)
+- `algebra`: [`b2-4n-floor-full/Challenge.lean`](https://github.com/futurepaul/bitcoinmath/blob/31e257fb13ac18c83c1a01e503fd7437168ab4af/b2-4n-floor-full/Challenge.lean)
+- `algebra`: [`b2-4n-floor-full/ChallengeModel.lean`](https://github.com/futurepaul/bitcoinmath/blob/31e257fb13ac18c83c1a01e503fd7437168ab4af/b2-4n-floor-full/ChallengeModel.lean)
+- `algebraic-geometry`: [`rhofloor/RhoFloor/Frontier/Track48VarietyMM.lean`](https://github.com/futurepaul/bitcoinmath/blob/31e257fb13ac18c83c1a01e503fd7437168ab4af/rhofloor/RhoFloor/Frontier/Track48VarietyMM.lean)
+- `algebraic-geometry`: [`rhofloor/RhoFloor/Frontier/Track80Etale.lean`](https://github.com/futurepaul/bitcoinmath/blob/31e257fb13ac18c83c1a01e503fd7437168ab4af/rhofloor/RhoFloor/Frontier/Track80Etale.lean)
+- `analysis`: [`packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Spectral/CubeGadget.lean`](https://github.com/futurepaul/bitcoinmath/blob/31e257fb13ac18c83c1a01e503fd7437168ab4af/packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Spectral/CubeGadget.lean)
+- `analysis`: [`packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Spectral/Extra.lean`](https://github.com/futurepaul/bitcoinmath/blob/31e257fb13ac18c83c1a01e503fd7437168ab4af/packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Spectral/Extra.lean)
+- `analysis`: [`packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Spectral/Packets.lean`](https://github.com/futurepaul/bitcoinmath/blob/31e257fb13ac18c83c1a01e503fd7437168ab4af/packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Spectral/Packets.lean)
+- `combinatorics`: [`bitcoin-3338-pq-suite/RhoFloor/ZhandryCollisionAndLatticePQFloor.lean`](https://github.com/futurepaul/bitcoinmath/blob/31e257fb13ac18c83c1a01e503fd7437168ab4af/bitcoin-3338-pq-suite/RhoFloor/ZhandryCollisionAndLatticePQFloor.lean)
+- `combinatorics`: [`packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Assembly/Matching.lean`](https://github.com/futurepaul/bitcoinmath/blob/31e257fb13ac18c83c1a01e503fd7437168ab4af/packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Assembly/Matching.lean)
+- `combinatorics`: [`packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Coloring/Add.lean`](https://github.com/futurepaul/bitcoinmath/blob/31e257fb13ac18c83c1a01e503fd7437168ab4af/packages/b2-superlinear-distinctness/OAI/LinearAlgebra/MatrixExponent/Coloring/Add.lean)
+- `computer-science-verification`: [`gf2n-aes-gcm-mc/Audit.lean`](https://github.com/futurepaul/bitcoinmath/blob/31e257fb13ac18c83c1a01e503fd7437168ab4af/gf2n-aes-gcm-mc/Audit.lean)
+- `computer-science-verification`: [`gf2n-aes-gcm-mc/Challenge.lean`](https://github.com/futurepaul/bitcoinmath/blob/31e257fb13ac18c83c1a01e503fd7437168ab4af/gf2n-aes-gcm-mc/Challenge.lean)
+- `computer-science-verification`: [`gf2n-aes-gcm-mc/ChallengeModel.lean`](https://github.com/futurepaul/bitcoinmath/blob/31e257fb13ac18c83c1a01e503fd7437168ab4af/gf2n-aes-gcm-mc/ChallengeModel.lean)
+- `geometry-topology`: [`b2-4n-floor-full/RhoFloor/Explicit4nAffineDisperserFloor.lean`](https://github.com/futurepaul/bitcoinmath/blob/31e257fb13ac18c83c1a01e503fd7437168ab4af/b2-4n-floor-full/RhoFloor/Explicit4nAffineDisperserFloor.lean)
+- `geometry-topology`: [`packages/b2-superlinear-distinctness/OAI/LinearAlgebra/TensorSpectrum/Multiplicative/Compactness.lean`](https://github.com/futurepaul/bitcoinmath/blob/31e257fb13ac18c83c1a01e503fd7437168ab4af/packages/b2-superlinear-distinctness/OAI/LinearAlgebra/TensorSpectrum/Multiplicative/Compactness.lean)
+- `geometry-topology`: [`packages/b2-superlinear-distinctness/OAI/LinearAlgebra/TensorSpectrum/Multiplicative/Projective.lean`](https://github.com/futurepaul/bitcoinmath/blob/31e257fb13ac18c83c1a01e503fd7437168ab4af/packages/b2-superlinear-distinctness/OAI/LinearAlgebra/TensorSpectrum/Multiplicative/Projective.lean)
+- `hardware-circuits-zk`: [`packages/b2-4n-floor/B2FourNFloor/CircuitCore.lean`](https://github.com/futurepaul/bitcoinmath/blob/31e257fb13ac18c83c1a01e503fd7437168ab4af/packages/b2-4n-floor/B2FourNFloor/CircuitCore.lean)
