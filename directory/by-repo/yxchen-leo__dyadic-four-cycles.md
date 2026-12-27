@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c3d17f6331f6cdb739d5a4e9edf78639a9dbd44c`
 - **Formal Proof Files:** `157` (out of `210` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yxchen-leo__dyadic-four-cycles.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `1.54 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.54 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T23:12:20Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Four-cycle obstructions, edge widths and the size of local coefficients.
 

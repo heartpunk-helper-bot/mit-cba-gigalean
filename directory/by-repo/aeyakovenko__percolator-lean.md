@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/aeyakovenko/percolator-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `33b0ae57513e7e40f34c31416ffdb2c143384b45`
+- **Pinned Commit (`main`):** `26b0e06d26e6dd5a732229a7dab22d486603645c`
 - **Formal Proof Files:** `892` (out of `943` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aeyakovenko__percolator-lean.jsonl.gz` (8.6 KB)
-- **Upstream Git Size:** `52.18 MB` | **Stars:** `28` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T12:16:34Z`
+- **Upstream Git Size:** `52.21 MB` | **Stars:** `28` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T17:55:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -33,12 +33,12 @@ python3 scripts/gigalean.py fetch aeyakovenko/percolator-lean --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Percolator/GovernanceModule.lean`](https://github.com/aeyakovenko/percolator-lean/blob/33b0ae57513e7e40f34c31416ffdb2c143384b45/Percolator/GovernanceModule.lean)
-- `algebra`: [`Percolator/IncentivesModule.lean`](https://github.com/aeyakovenko/percolator-lean/blob/33b0ae57513e7e40f34c31416ffdb2c143384b45/Percolator/IncentivesModule.lean)
-- `algebra`: [`Percolator/InsuranceModule.lean`](https://github.com/aeyakovenko/percolator-lean/blob/33b0ae57513e7e40f34c31416ffdb2c143384b45/Percolator/InsuranceModule.lean)
-- `formalized-papers-general`: [`Percolator.lean`](https://github.com/aeyakovenko/percolator-lean/blob/33b0ae57513e7e40f34c31416ffdb2c143384b45/Percolator.lean)
-- `formalized-papers-general`: [`Percolator/Audit/ChecksInside.lean`](https://github.com/aeyakovenko/percolator-lean/blob/33b0ae57513e7e40f34c31416ffdb2c143384b45/Percolator/Audit/ChecksInside.lean)
-- `formalized-papers-general`: [`Percolator/Audit/Keepers.lean`](https://github.com/aeyakovenko/percolator-lean/blob/33b0ae57513e7e40f34c31416ffdb2c143384b45/Percolator/Audit/Keepers.lean)
-- `tensors-ml-gpu`: [`Percolator/Core/Proofs/KernelPut.lean`](https://github.com/aeyakovenko/percolator-lean/blob/33b0ae57513e7e40f34c31416ffdb2c143384b45/Percolator/Core/Proofs/KernelPut.lean)
-- `tensors-ml-gpu`: [`Percolator/Core/Proofs/KernelRead.lean`](https://github.com/aeyakovenko/percolator-lean/blob/33b0ae57513e7e40f34c31416ffdb2c143384b45/Percolator/Core/Proofs/KernelRead.lean)
-- `tensors-ml-gpu`: [`Percolator/Core/Proofs/KernelRecords.lean`](https://github.com/aeyakovenko/percolator-lean/blob/33b0ae57513e7e40f34c31416ffdb2c143384b45/Percolator/Core/Proofs/KernelRecords.lean)
+- `algebra`: [`Percolator/GovernanceModule.lean`](https://github.com/aeyakovenko/percolator-lean/blob/26b0e06d26e6dd5a732229a7dab22d486603645c/Percolator/GovernanceModule.lean)
+- `algebra`: [`Percolator/IncentivesModule.lean`](https://github.com/aeyakovenko/percolator-lean/blob/26b0e06d26e6dd5a732229a7dab22d486603645c/Percolator/IncentivesModule.lean)
+- `algebra`: [`Percolator/InsuranceModule.lean`](https://github.com/aeyakovenko/percolator-lean/blob/26b0e06d26e6dd5a732229a7dab22d486603645c/Percolator/InsuranceModule.lean)
+- `formalized-papers-general`: [`Percolator.lean`](https://github.com/aeyakovenko/percolator-lean/blob/26b0e06d26e6dd5a732229a7dab22d486603645c/Percolator.lean)
+- `formalized-papers-general`: [`Percolator/Audit/ChecksInside.lean`](https://github.com/aeyakovenko/percolator-lean/blob/26b0e06d26e6dd5a732229a7dab22d486603645c/Percolator/Audit/ChecksInside.lean)
+- `formalized-papers-general`: [`Percolator/Audit/Keepers.lean`](https://github.com/aeyakovenko/percolator-lean/blob/26b0e06d26e6dd5a732229a7dab22d486603645c/Percolator/Audit/Keepers.lean)
+- `tensors-ml-gpu`: [`Percolator/Core/Proofs/KernelPut.lean`](https://github.com/aeyakovenko/percolator-lean/blob/26b0e06d26e6dd5a732229a7dab22d486603645c/Percolator/Core/Proofs/KernelPut.lean)
+- `tensors-ml-gpu`: [`Percolator/Core/Proofs/KernelRead.lean`](https://github.com/aeyakovenko/percolator-lean/blob/26b0e06d26e6dd5a732229a7dab22d486603645c/Percolator/Core/Proofs/KernelRead.lean)
+- `tensors-ml-gpu`: [`Percolator/Core/Proofs/KernelRecords.lean`](https://github.com/aeyakovenko/percolator-lean/blob/26b0e06d26e6dd5a732229a7dab22d486603645c/Percolator/Core/Proofs/KernelRecords.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0e9431de23ba65028102552ed44c67ac06bf0908`
 - **Formal Proof Files:** `21` (out of `76` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yxchen-leo__planar-cosine-sums.jsonl.gz` (461 B)
-- **Upstream Git Size:** `846.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `846.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T19:33:56Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The optimal infimum of a planar cosine sum.
 

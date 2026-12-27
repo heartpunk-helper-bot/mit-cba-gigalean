@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_goldman-dense-orbit-character-varieties
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `157ab23000e695e75d9c069bbdb7f79206ee0cf3`
+- **Pinned Commit (`main`):** `5f4b2aa20f5ce5acd82e9461619666d5f648ef4b`
 - **Formal Proof Files:** `136` (out of `179` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_goldman-dense-orbit-character-varieties.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `1.50 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T12:10:49Z`
+- **Upstream Git Size:** `3.37 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T13:48:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Goldman's dense orbit problem for compact connected Lie groups.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch david44hello/paper_goldman-dense-orbit-charact
 
 ## Sample Module Links (Pinned SHA)
 
-- `linear-representation`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_goldman-dense-orbit-character-varieties/blob/157ab23000e695e75d9c069bbdb7f79206ee0cf3/comparator/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/GoldmanDenseOrbits.lean`](https://github.com/david44hello/paper_goldman-dense-orbit-character-varieties/blob/157ab23000e695e75d9c069bbdb7f79206ee0cf3/lean/GoldmanDenseOrbits.lean)
-- `tactics-meta-infrastructure`: [`lean/GoldmanDenseOrbits/Algebra/Blocks.lean`](https://github.com/david44hello/paper_goldman-dense-orbit-character-varieties/blob/157ab23000e695e75d9c069bbdb7f79206ee0cf3/lean/GoldmanDenseOrbits/Algebra/Blocks.lean)
-- `tactics-meta-infrastructure`: [`lean/GoldmanDenseOrbits/Algebra/Centre.lean`](https://github.com/david44hello/paper_goldman-dense-orbit-character-varieties/blob/157ab23000e695e75d9c069bbdb7f79206ee0cf3/lean/GoldmanDenseOrbits/Algebra/Centre.lean)
+- `linear-representation`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_goldman-dense-orbit-character-varieties/blob/5f4b2aa20f5ce5acd82e9461619666d5f648ef4b/comparator/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/GoldmanDenseOrbits.lean`](https://github.com/david44hello/paper_goldman-dense-orbit-character-varieties/blob/5f4b2aa20f5ce5acd82e9461619666d5f648ef4b/lean/GoldmanDenseOrbits.lean)
+- `tactics-meta-infrastructure`: [`lean/GoldmanDenseOrbits/Algebra/Blocks.lean`](https://github.com/david44hello/paper_goldman-dense-orbit-character-varieties/blob/5f4b2aa20f5ce5acd82e9461619666d5f648ef4b/lean/GoldmanDenseOrbits/Algebra/Blocks.lean)
+- `tactics-meta-infrastructure`: [`lean/GoldmanDenseOrbits/Algebra/Centre.lean`](https://github.com/david44hello/paper_goldman-dense-orbit-character-varieties/blob/5f4b2aa20f5ce5acd82e9461619666d5f648ef4b/lean/GoldmanDenseOrbits/Algebra/Centre.lean)

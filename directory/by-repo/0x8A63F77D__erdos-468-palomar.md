@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/0x8A63F77D/erdos-468-palomar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `85647057889e5688f0f5d59f6ad3e76b77b21e7e`
+- **Pinned Commit (`main`):** `a4e592afc98bcbc65b82d13ea871c59aab7ddb66`
 - **Formal Proof Files:** `7` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/0x8A63F77D__erdos-468-palomar.jsonl.gz` (281 B)
-- **Upstream Git Size:** `60.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T16:08:02Z`
+- **Upstream Git Size:** `65.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T13:46:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Unboundedly Many New Divisor Prefix Sums.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch 0x8A63F77D/erdos-468-palomar --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/0x8A63F77D/erdos-468-palomar/blob/85647057889e5688f0f5d59f6ad3e76b77b21e7e/Challenge.lean)
-- `combinatorics`: [`Conjectures/Erdos/P468/BadOne.lean`](https://github.com/0x8A63F77D/erdos-468-palomar/blob/85647057889e5688f0f5d59f6ad3e76b77b21e7e/Conjectures/Erdos/P468/BadOne.lean)
-- `combinatorics`: [`Conjectures/Erdos/P468/BadTwo.lean`](https://github.com/0x8A63F77D/erdos-468-palomar/blob/85647057889e5688f0f5d59f6ad3e76b77b21e7e/Conjectures/Erdos/P468/BadTwo.lean)
-- `number-theory`: [`Conjectures/Erdos/P468/SieveInput.lean`](https://github.com/0x8A63F77D/erdos-468-palomar/blob/85647057889e5688f0f5d59f6ad3e76b77b21e7e/Conjectures/Erdos/P468/SieveInput.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/0x8A63F77D/erdos-468-palomar/blob/a4e592afc98bcbc65b82d13ea871c59aab7ddb66/Challenge.lean)
+- `combinatorics`: [`Conjectures/Erdos/P468/BadOne.lean`](https://github.com/0x8A63F77D/erdos-468-palomar/blob/a4e592afc98bcbc65b82d13ea871c59aab7ddb66/Conjectures/Erdos/P468/BadOne.lean)
+- `combinatorics`: [`Conjectures/Erdos/P468/BadTwo.lean`](https://github.com/0x8A63F77D/erdos-468-palomar/blob/a4e592afc98bcbc65b82d13ea871c59aab7ddb66/Conjectures/Erdos/P468/BadTwo.lean)
+- `number-theory`: [`Conjectures/Erdos/P468/SieveInput.lean`](https://github.com/0x8A63F77D/erdos-468-palomar/blob/a4e592afc98bcbc65b82d13ea871c59aab7ddb66/Conjectures/Erdos/P468/SieveInput.lean)

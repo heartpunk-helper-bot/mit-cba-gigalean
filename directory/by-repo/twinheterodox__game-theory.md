@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `185` (out of `266` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/twinheterodox__game-theory.jsonl.gz` (2.0 KB)
 - **Upstream Git Size:** `1.18 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:01:37Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T15:55:36Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Bounds on Nash equilibria in five-player binary games.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3f804aec9905014e8d30b5e83d82cd30ee453274`
 - **Formal Proof Files:** `108` (out of `119` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/william-mmst__lean-math-certificates.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `2.19 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `2.21 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T11:54:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

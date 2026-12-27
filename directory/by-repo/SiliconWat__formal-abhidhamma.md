@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/SiliconWat/formal-abhidhamma
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `94e61304a77d5f94fa8e7024238ca9b60da68005`
-- **Formal Proof Files:** `88` (out of `1,155` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `43176243ec7683ac8b72cb67cd4ae0d428d3b244`
+- **Formal Proof Files:** `88` (out of `1,160` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SiliconWat__formal-abhidhamma.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `3.14 MB` | **Stars:** `6` | **License:** `CC0-1.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-23T01:48:19Z`
+- **Upstream Git Size:** `3.22 MB` | **Stars:** `6` | **License:** `CC0-1.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-27T13:20:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -41,10 +41,10 @@ python3 scripts/gigalean.py fetch SiliconWat/formal-abhidhamma --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`dhatukatha/Check.lean`](https://github.com/SiliconWat/formal-abhidhamma/blob/94e61304a77d5f94fa8e7024238ca9b60da68005/dhatukatha/Check.lean)
-- `formalized-papers-general`: [`dhatukatha/CheckHetuka.lean`](https://github.com/SiliconWat/formal-abhidhamma/blob/94e61304a77d5f94fa8e7024238ca9b60da68005/dhatukatha/CheckHetuka.lean)
-- `formalized-papers-general`: [`dhatukatha/CheckSampayoga.lean`](https://github.com/SiliconWat/formal-abhidhamma/blob/94e61304a77d5f94fa8e7024238ca9b60da68005/dhatukatha/CheckSampayoga.lean)
-- `linear-representation`: [`dhatukatha/SampayogaMatrix.lean`](https://github.com/SiliconWat/formal-abhidhamma/blob/94e61304a77d5f94fa8e7024238ca9b60da68005/dhatukatha/SampayogaMatrix.lean)
-- `tactics-meta-infrastructure`: [`control/Broken.lean`](https://github.com/SiliconWat/formal-abhidhamma/blob/94e61304a77d5f94fa8e7024238ca9b60da68005/control/Broken.lean)
-- `tactics-meta-infrastructure`: [`control/Cetasika.lean`](https://github.com/SiliconWat/formal-abhidhamma/blob/94e61304a77d5f94fa8e7024238ca9b60da68005/control/Cetasika.lean)
-- `tactics-meta-infrastructure`: [`control/Rules.lean`](https://github.com/SiliconWat/formal-abhidhamma/blob/94e61304a77d5f94fa8e7024238ca9b60da68005/control/Rules.lean)
+- `formalized-papers-general`: [`dhatukatha/Check.lean`](https://github.com/SiliconWat/formal-abhidhamma/blob/43176243ec7683ac8b72cb67cd4ae0d428d3b244/dhatukatha/Check.lean)
+- `formalized-papers-general`: [`dhatukatha/CheckHetuka.lean`](https://github.com/SiliconWat/formal-abhidhamma/blob/43176243ec7683ac8b72cb67cd4ae0d428d3b244/dhatukatha/CheckHetuka.lean)
+- `formalized-papers-general`: [`dhatukatha/CheckSampayoga.lean`](https://github.com/SiliconWat/formal-abhidhamma/blob/43176243ec7683ac8b72cb67cd4ae0d428d3b244/dhatukatha/CheckSampayoga.lean)
+- `linear-representation`: [`dhatukatha/SampayogaMatrix.lean`](https://github.com/SiliconWat/formal-abhidhamma/blob/43176243ec7683ac8b72cb67cd4ae0d428d3b244/dhatukatha/SampayogaMatrix.lean)
+- `tactics-meta-infrastructure`: [`control/Broken.lean`](https://github.com/SiliconWat/formal-abhidhamma/blob/43176243ec7683ac8b72cb67cd4ae0d428d3b244/control/Broken.lean)
+- `tactics-meta-infrastructure`: [`control/Cetasika.lean`](https://github.com/SiliconWat/formal-abhidhamma/blob/43176243ec7683ac8b72cb67cd4ae0d428d3b244/control/Cetasika.lean)
+- `tactics-meta-infrastructure`: [`control/Rules.lean`](https://github.com/SiliconWat/formal-abhidhamma/blob/43176243ec7683ac8b72cb67cd4ae0d428d3b244/control/Rules.lean)

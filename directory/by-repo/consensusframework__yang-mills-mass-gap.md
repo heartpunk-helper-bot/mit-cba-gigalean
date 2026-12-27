@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/consensusframework/yang-mills-mass-gap
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cd862831c98d5bbab8413d2bd6f0c389a2825700`
-- **Formal Proof Files:** `152` (out of `400` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `69fb63f05a60547b8db71d0526f479901472e826`
+- **Formal Proof Files:** `160` (out of `424` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/consensusframework__yang-mills-mass-gap.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `9.03 MB` | **Stars:** `34` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T10:28:48Z`
+- **Upstream Git Size:** `9.90 MB` | **Stars:** `34` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:49:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,15 +18,15 @@ python3 scripts/gigalean.py fetch consensusframework/yang-mills-mass-gap --dest 
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 152 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 160 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `theoretical-physics-quantum-gravity` | `Phase3` | 152 |
+| `theoretical-physics-quantum-gravity` | `Phase3` | 160 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`Phase3/LatticeGauge/ActivityDampedObservableGas.lean`](https://github.com/consensusframework/yang-mills-mass-gap/blob/cd862831c98d5bbab8413d2bd6f0c389a2825700/Phase3/LatticeGauge/ActivityDampedObservableGas.lean)
-- `theoretical-physics-quantum-gravity`: [`Phase3/LatticeGauge/ActivityDampingBudgets.lean`](https://github.com/consensusframework/yang-mills-mass-gap/blob/cd862831c98d5bbab8413d2bd6f0c389a2825700/Phase3/LatticeGauge/ActivityDampingBudgets.lean)
-- `theoretical-physics-quantum-gravity`: [`Phase3/LatticeGauge/ActivityDampingColumnBounds.lean`](https://github.com/consensusframework/yang-mills-mass-gap/blob/cd862831c98d5bbab8413d2bd6f0c389a2825700/Phase3/LatticeGauge/ActivityDampingColumnBounds.lean)
+- `theoretical-physics-quantum-gravity`: [`Phase3/LatticeGauge/ActivityDampedObservableGas.lean`](https://github.com/consensusframework/yang-mills-mass-gap/blob/69fb63f05a60547b8db71d0526f479901472e826/Phase3/LatticeGauge/ActivityDampedObservableGas.lean)
+- `theoretical-physics-quantum-gravity`: [`Phase3/LatticeGauge/ActivityDampingBudgets.lean`](https://github.com/consensusframework/yang-mills-mass-gap/blob/69fb63f05a60547b8db71d0526f479901472e826/Phase3/LatticeGauge/ActivityDampingBudgets.lean)
+- `theoretical-physics-quantum-gravity`: [`Phase3/LatticeGauge/ActivityDampingColumnBounds.lean`](https://github.com/consensusframework/yang-mills-mass-gap/blob/69fb63f05a60547b8db71d0526f479901472e826/Phase3/LatticeGauge/ActivityDampingColumnBounds.lean)

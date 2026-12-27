@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e284a296d4c1b9208c607b23230f72225061959b`
 - **Formal Proof Files:** `180` (out of `567` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Soubhik-10__lean-crypto.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `4.72 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T11:09:34Z`
+- **Upstream Git Size:** `4.96 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T14:57:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

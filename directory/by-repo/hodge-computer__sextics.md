@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b826328aace73d9c9ca07ad43daee56d9f6a9155`
 - **Formal Proof Files:** `729` (out of `1,611` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hodge-computer__sextics.jsonl.gz` (9.0 KB)
-- **Upstream Git Size:** `584.04 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T14:31:01Z`
+- **Upstream Git Size:** `584.83 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:08:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

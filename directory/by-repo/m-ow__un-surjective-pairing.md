@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/m-ow/un-surjective-pairing
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e7e4ad25cb7cd390ec2e500d0f214193f24240e9`
+- **Pinned Commit (`main`):** `83e5f3039768a13f1585e9da1a746017cad59c77`
 - **Formal Proof Files:** `47` (out of `55` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/m-ow__un-surjective-pairing.jsonl.gz` (806 B)
 - **Upstream Git Size:** `353.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T09:39:10Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T17:31:45Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Unique normal forms for the extensional lambda calculus with surjective pairing.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch m-ow/un-surjective-pairing --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`Challenge.lean`](https://github.com/m-ow/un-surjective-pairing/blob/e7e4ad25cb7cd390ec2e500d0f214193f24240e9/Challenge.lean)
-- `computer-science-verification`: [`SPEta/Abstract/ValleyLemma.lean`](https://github.com/m-ow/un-surjective-pairing/blob/e7e4ad25cb7cd390ec2e500d0f214193f24240e9/SPEta/Abstract/ValleyLemma.lean)
-- `computer-science-verification`: [`SPEta/Confluence/BigStep/Basic.lean`](https://github.com/m-ow/un-surjective-pairing/blob/e7e4ad25cb7cd390ec2e500d0f214193f24240e9/SPEta/Confluence/BigStep/Basic.lean)
+- `computer-science-verification`: [`Challenge.lean`](https://github.com/m-ow/un-surjective-pairing/blob/83e5f3039768a13f1585e9da1a746017cad59c77/Challenge.lean)
+- `computer-science-verification`: [`SPEta/Abstract/ValleyLemma.lean`](https://github.com/m-ow/un-surjective-pairing/blob/83e5f3039768a13f1585e9da1a746017cad59c77/SPEta/Abstract/ValleyLemma.lean)
+- `computer-science-verification`: [`SPEta/Confluence/BigStep/Basic.lean`](https://github.com/m-ow/un-surjective-pairing/blob/83e5f3039768a13f1585e9da1a746017cad59c77/SPEta/Confluence/BigStep/Basic.lean)

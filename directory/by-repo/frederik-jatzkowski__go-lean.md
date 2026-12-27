@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `444179bff6e300b5ff0e8667b0d597823255d369`
 - **Formal Proof Files:** `91` (out of `255` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/frederik-jatzkowski__go-lean.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `3.32 MB` | **Stars:** `9` | **License:** `MIT`
+- **Upstream Git Size:** `3.32 MB` | **Stars:** `8` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T20:28:08Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

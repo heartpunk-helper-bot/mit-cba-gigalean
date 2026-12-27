@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `78c41858df4f708475d4eeca7a0d8d61ecf94ac2`
 - **Formal Proof Files:** `42` (out of `102` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fortnow__AI-Papers.jsonl.gz` (676 B)
-- **Upstream Git Size:** `7.55 MB` | **Stars:** `10` | **License:** `Unknown`
+- **Upstream Git Size:** `7.55 MB` | **Stars:** `11` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T22:24:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

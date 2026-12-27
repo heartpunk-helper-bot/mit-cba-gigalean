@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/justrach/firelang
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `865bec4c2f63e7d230349d7510e23751b276b55c`
+- **Pinned Commit (`main`):** `22727c3dd50134655dec1628b52d12466f3d4ee4`
 - **Formal Proof Files:** `79` (out of `1,664` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/justrach__firelang.jsonl.gz` (976 B)
-- **Upstream Git Size:** `249.74 MB` | **Stars:** `120` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T11:30:00Z`
+- **Upstream Git Size:** `250.19 MB` | **Stars:** `120` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T13:48:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch justrach/firelang --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`proofs/ArmFuse.lean`](https://github.com/justrach/firelang/blob/865bec4c2f63e7d230349d7510e23751b276b55c/proofs/ArmFuse.lean)
-- `computer-science-verification`: [`proofs/ArmOrder.lean`](https://github.com/justrach/firelang/blob/865bec4c2f63e7d230349d7510e23751b276b55c/proofs/ArmOrder.lean)
-- `computer-science-verification`: [`proofs/ArmSlots.lean`](https://github.com/justrach/firelang/blob/865bec4c2f63e7d230349d7510e23751b276b55c/proofs/ArmSlots.lean)
-- `hardware-circuits-zk`: [`proofs/LiveLookup.lean`](https://github.com/justrach/firelang/blob/865bec4c2f63e7d230349d7510e23751b276b55c/proofs/LiveLookup.lean)
+- `computer-science-verification`: [`proofs/ArmFuse.lean`](https://github.com/justrach/firelang/blob/22727c3dd50134655dec1628b52d12466f3d4ee4/proofs/ArmFuse.lean)
+- `computer-science-verification`: [`proofs/ArmOrder.lean`](https://github.com/justrach/firelang/blob/22727c3dd50134655dec1628b52d12466f3d4ee4/proofs/ArmOrder.lean)
+- `computer-science-verification`: [`proofs/ArmSlots.lean`](https://github.com/justrach/firelang/blob/22727c3dd50134655dec1628b52d12466f3d4ee4/proofs/ArmSlots.lean)
+- `hardware-circuits-zk`: [`proofs/LiveLookup.lean`](https://github.com/justrach/firelang/blob/22727c3dd50134655dec1628b52d12466f3d4ee4/proofs/LiveLookup.lean)

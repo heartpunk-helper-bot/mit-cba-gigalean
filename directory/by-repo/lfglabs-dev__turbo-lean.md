@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lfglabs-dev/turbo-lean
 - **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `388d0abead9a5d3eeea3751969c3cc41569b639f`
-- **Formal Proof Files:** `55` (out of `305` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `0da48b3fd33267097353964675dd6484a9615b30`
+- **Formal Proof Files:** `55` (out of `307` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lfglabs-dev__turbo-lean.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `2.10 GB` | **Stars:** `82` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T12:01:16Z`
+- **Upstream Git Size:** `2.10 GB` | **Stars:** `81` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:00:19Z`
 - **Notes:** Content-addressed incremental verifier, parallel Lake build orchestrator, sandboxed PR gate, and Zygote MCP daemon for Lean 4.
 
 ## Agent Commands
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch lfglabs-dev/turbo-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`verification/con-leche-bridge/ConLecheBridge.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/388d0abead9a5d3eeea3751969c3cc41569b639f/verification/con-leche-bridge/ConLecheBridge.lean)
-- `computer-science-verification`: [`verification/con-leche-bridge/ConLecheBridge/ClosureExtension.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/388d0abead9a5d3eeea3751969c3cc41569b639f/verification/con-leche-bridge/ConLecheBridge/ClosureExtension.lean)
-- `computer-science-verification`: [`verification/con-leche-bridge/ConLecheBridge/Soundness.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/388d0abead9a5d3eeea3751969c3cc41569b639f/verification/con-leche-bridge/ConLecheBridge/Soundness.lean)
-- `tactics-meta-infrastructure`: [`crates/turbo-lean/src/poison_gate_plugin.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/388d0abead9a5d3eeea3751969c3cc41569b639f/crates/turbo-lean/src/poison_gate_plugin.lean)
-- `tactics-meta-infrastructure`: [`crates/turbo-lean/src/zygote_fork_posix.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/388d0abead9a5d3eeea3751969c3cc41569b639f/crates/turbo-lean/src/zygote_fork_posix.lean)
-- `tactics-meta-infrastructure`: [`crates/turbo-lean/tests/fixtures/batteries-18769424-Linter-Frontend.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/388d0abead9a5d3eeea3751969c3cc41569b639f/crates/turbo-lean/tests/fixtures/batteries-18769424-Linter-Frontend.lean)
+- `computer-science-verification`: [`verification/con-leche-bridge/ConLecheBridge.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/0da48b3fd33267097353964675dd6484a9615b30/verification/con-leche-bridge/ConLecheBridge.lean)
+- `computer-science-verification`: [`verification/con-leche-bridge/ConLecheBridge/ClosureExtension.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/0da48b3fd33267097353964675dd6484a9615b30/verification/con-leche-bridge/ConLecheBridge/ClosureExtension.lean)
+- `computer-science-verification`: [`verification/con-leche-bridge/ConLecheBridge/Soundness.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/0da48b3fd33267097353964675dd6484a9615b30/verification/con-leche-bridge/ConLecheBridge/Soundness.lean)
+- `tactics-meta-infrastructure`: [`crates/turbo-lean/src/poison_gate_plugin.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/0da48b3fd33267097353964675dd6484a9615b30/crates/turbo-lean/src/poison_gate_plugin.lean)
+- `tactics-meta-infrastructure`: [`crates/turbo-lean/src/zygote_fork_posix.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/0da48b3fd33267097353964675dd6484a9615b30/crates/turbo-lean/src/zygote_fork_posix.lean)
+- `tactics-meta-infrastructure`: [`crates/turbo-lean/tests/fixtures/batteries-18769424-Linter-Frontend.lean`](https://github.com/lfglabs-dev/turbo-lean/blob/0da48b3fd33267097353964675dd6484a9615b30/crates/turbo-lean/tests/fixtures/batteries-18769424-Linter-Frontend.lean)

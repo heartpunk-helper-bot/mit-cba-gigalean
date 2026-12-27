@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `76bc44711f7bdafa276d3ea3f1bd4acadd02dd5f`
 - **Formal Proof Files:** `26` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ysf__lean-proofs.jsonl.gz` (510 B)
-- **Upstream Git Size:** `1.21 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `1.31 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T12:14:21Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Complete Elementary Proof of Erdős Problem 697 (R. R. Hall 1992).
 

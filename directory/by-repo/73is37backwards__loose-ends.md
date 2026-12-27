@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5b03cb5498f7044258068c5160c41295735a2391`
 - **Formal Proof Files:** `1,446` (out of `2,454` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/73is37backwards__loose-ends.jsonl.gz` (17.6 KB)
-- **Upstream Git Size:** `29.91 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-26T19:56:34Z`
+- **Upstream Git Size:** `30.14 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T14:29:25Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Problem 5.1 of Chen and Chen: the recursive-line Zarankiewicz number at 14 by 4.
 
 ## Agent Commands

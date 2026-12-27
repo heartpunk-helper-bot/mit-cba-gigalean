@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `cfa890068b687441dd914c19ae1efab235557db4`
 - **Formal Proof Files:** `38` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yxchen-leo__smooth-renyi-grouping.jsonl.gz` (556 B)
-- **Upstream Git Size:** `527.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `527.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T17:44:16Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp constants for grouping smooth Rényi entropy.
 

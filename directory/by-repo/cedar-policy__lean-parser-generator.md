@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0befbc973b30ca518734a6a774365a9fde38ca59`
 - **Formal Proof Files:** `160` (out of `267` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cedar-policy__lean-parser-generator.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `4.72 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T21:43:50Z`
+- **Upstream Git Size:** `5.17 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T14:32:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

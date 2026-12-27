@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `eb32235f2c5a20902144b18bc46c94df85a2ec28`
 - **Formal Proof Files:** `129` (out of `194` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yxchen-leo__record-lattice-triangles.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `969.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `969.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T23:12:42Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Record indices for congruence classes of lattice triangles.
 

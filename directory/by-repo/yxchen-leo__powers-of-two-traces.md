@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `58a1ad467b77f9c0199fa3fb954e3c9d94f95416`
 - **Formal Proof Files:** `47` (out of `97` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yxchen-leo__powers-of-two-traces.jsonl.gz` (739 B)
-- **Upstream Git Size:** `638.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T23:11:46Z`
+- **Upstream Git Size:** `641.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T14:15:07Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Definable traces on powers of two and countable complex monoids.
 
 ## Agent Commands

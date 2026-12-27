@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fed80ee23d44562963c356486750fbfc039902fa`
 - **Formal Proof Files:** `46` (out of `90` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Appozai__Graph-Pebbling.jsonl.gz` (902 B)
-- **Upstream Git Size:** `3.06 MB` | **Stars:** `8` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `3.06 MB` | **Stars:** `9` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-17T23:36:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

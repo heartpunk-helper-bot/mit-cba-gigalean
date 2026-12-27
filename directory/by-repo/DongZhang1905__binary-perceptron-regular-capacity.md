@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fb2335f3f45053cb097f2af73894248391613ec7`
 - **Formal Proof Files:** `802` (out of `823` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DongZhang1905__binary-perceptron-regular-capacity.jsonl.gz` (9.3 KB)
-- **Upstream Git Size:** `5.30 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T12:02:22Z`
+- **Upstream Git Size:** `5.40 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T12:24:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
