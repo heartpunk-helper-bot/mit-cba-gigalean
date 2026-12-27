@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `87c9112ef6ba33a15b5495663e2badc27106d000`
 - **Formal Proof Files:** `75` (out of `174` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__illuminate.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `6.60 MB` | **Stars:** `17` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `6.60 MB` | **Stars:** `18` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-25T22:24:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

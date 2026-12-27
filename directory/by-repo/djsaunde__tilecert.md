@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6dfdb31d568b67de2cd09431b9422f47329ce31d`
 - **Formal Proof Files:** `76` (out of `163` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/djsaunde__tilecert.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `5.72 MB` | **Stars:** `9` | **License:** `MIT`
+- **Upstream Git Size:** `5.72 MB` | **Stars:** `10` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T21:54:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

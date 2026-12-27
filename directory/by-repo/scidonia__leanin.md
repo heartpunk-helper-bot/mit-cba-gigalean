@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8fd028ee28d00368e40c2fcfad1c31258f4ef099`
 - **Formal Proof Files:** `251` (out of `881` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/scidonia__leanin.jsonl.gz` (3.2 KB)
-- **Upstream Git Size:** `22.84 MB` | **Stars:** `42` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `22.84 MB` | **Stars:** `44` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T10:54:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

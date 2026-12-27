@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `3fc17577ee245cbbee41ad019f9d35472a0a4d1a`
 - **Formal Proof Files:** `146` (out of `179` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chrisflav__proetale.jsonl.gz` (2.4 KB)
-- **Upstream Git Size:** `15.43 MB` | **Stars:** `18` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-26T12:02:48Z`
+- **Upstream Git Size:** `15.44 MB` | **Stars:** `18` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-26T21:21:51Z`
 - **Notes:** Proétale cohomology formalization in Lean 4.
 
 ## Agent Commands

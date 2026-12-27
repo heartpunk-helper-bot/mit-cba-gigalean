@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b04208beae426c83e5cbe62df282a0b716814641`
 - **Formal Proof Files:** `39` (out of `164` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fraware__leanverifier.jsonl.gz` (877 B)
-- **Upstream Git Size:** `1.97 MB` | **Stars:** `88` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-11-18T09:47:23Z`
+- **Upstream Git Size:** `2.11 MB` | **Stars:** `88` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.1` | **Last Pushed:** `2026-12-27T12:09:42Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

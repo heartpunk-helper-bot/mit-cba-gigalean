@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `98c53accb47a505482a1781597ae14bf67e81cec`
 - **Formal Proof Files:** `587` (out of `647` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/spicylemonade__c-hd-proof.jsonl.gz` (5.5 KB)
-- **Upstream Git Size:** `1.98 MB` | **Stars:** `65` | **License:** `Unknown`
+- **Upstream Git Size:** `1.98 MB` | **Stars:** `66` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-09-21T06:31:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

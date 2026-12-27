@@ -1,12 +1,12 @@
 # dtq1997/regular-polygons-in-four
 
-- **Upstream URL:** https://github.com/dtq1997/regular-polygon-dissection
+- **Upstream URL:** https://github.com/dtq1997/polygon-dissection
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8920184d16c79b4816d7557ca1e4c044f283bc86`
-- **Formal Proof Files:** `108` (out of `196` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `cca097a75c1275f8a2d561c9a6cfe4070d8b05ca`
+- **Formal Proof Files:** `108` (out of `205` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dtq1997__regular-polygons-in-four.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `93.28 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-26T12:06:47Z`
+- **Upstream Git Size:** `94.24 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-26T18:30:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Dissection of Regular Polygons into Four Congruent Parts.
 
 ## Agent Commands
@@ -39,11 +39,11 @@ python3 scripts/gigalean.py fetch dtq1997/regular-polygons-in-four --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Pentagon/Algebra.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/8920184d16c79b4816d7557ca1e4c044f283bc86/Pentagon/Algebra.lean)
-- `combinatorics`: [`OddFour/Incidence.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/8920184d16c79b4816d7557ca1e4c044f283bc86/OddFour/Incidence.lean)
-- `combinatorics`: [`OddFour/Lattice.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/8920184d16c79b4816d7557ca1e4c044f283bc86/OddFour/Lattice.lean)
-- `combinatorics`: [`OddFour/Matching.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/8920184d16c79b4816d7557ca1e4c044f283bc86/OddFour/Matching.lean)
-- `formalized-papers-general`: [`OddFour.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/8920184d16c79b4816d7557ca1e4c044f283bc86/OddFour.lean)
-- `formalized-papers-general`: [`OddFour/Arc.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/8920184d16c79b4816d7557ca1e4c044f283bc86/OddFour/Arc.lean)
-- `formalized-papers-general`: [`OddFour/Balls.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/8920184d16c79b4816d7557ca1e4c044f283bc86/OddFour/Balls.lean)
-- `optimization-numerical`: [`OddFour/Polytope.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/8920184d16c79b4816d7557ca1e4c044f283bc86/OddFour/Polytope.lean)
+- `algebra`: [`Pentagon/Algebra.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/Pentagon/Algebra.lean)
+- `combinatorics`: [`OddFour/Incidence.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/OddFour/Incidence.lean)
+- `combinatorics`: [`OddFour/Lattice.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/OddFour/Lattice.lean)
+- `combinatorics`: [`OddFour/Matching.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/OddFour/Matching.lean)
+- `formalized-papers-general`: [`OddFour.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/OddFour.lean)
+- `formalized-papers-general`: [`OddFour/Arc.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/OddFour/Arc.lean)
+- `formalized-papers-general`: [`OddFour/Balls.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/OddFour/Balls.lean)
+- `optimization-numerical`: [`OddFour/Polytope.lean`](https://github.com/dtq1997/regular-polygons-in-four/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/OddFour/Polytope.lean)

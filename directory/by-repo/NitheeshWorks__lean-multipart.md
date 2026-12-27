@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5041f40c823db7f4a1ad4c18ab38fca18565f384`
 - **Formal Proof Files:** `56` (out of `83` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NitheeshWorks__lean-multipart.jsonl.gz` (872 B)
-- **Upstream Git Size:** `700.0 KB` | **Stars:** `0` | **License:** `MIT`
+- **Upstream Git Size:** `700.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-10-18T20:34:31Z`
 - **Notes:** Verified Lean 4 multipart HTTP parser (lean-fastapi stack; 56 .lean files).
 

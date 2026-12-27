@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `65735be085013a63f169c7f2d0708aabe291d41b`
 - **Formal Proof Files:** `41` (out of `62` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/safken-lab__optlean4.jsonl.gz` (923 B)
-- **Upstream Git Size:** `1.68 MB` | **Stars:** `13` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.68 MB` | **Stars:** `14` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-11-30T15:22:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

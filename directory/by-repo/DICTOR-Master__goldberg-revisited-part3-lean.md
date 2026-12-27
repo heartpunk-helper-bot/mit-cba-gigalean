@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a62d2642d47732e50188365825e7839966c834b3`
 - **Formal Proof Files:** `184` (out of `213` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DICTOR-Master__goldberg-revisited-part3-lean.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `822.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-23T09:04:32Z`
+- **Upstream Git Size:** `867.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-26T15:53:42Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Goldberg's space-filling heptahedra: every class of his 1978 table fills space, for all parameters in the stated ranges.
 
 ## Agent Commands

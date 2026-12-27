@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `01f2d80cc09f32d45c77aa231e1d3881c0b86202`
 - **Formal Proof Files:** `166` (out of `223` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JacobAsmuth__qed.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `8.44 MB` | **Stars:** `37` | **License:** `MIT`
+- **Upstream Git Size:** `8.44 MB` | **Stars:** `38` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T20:18:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

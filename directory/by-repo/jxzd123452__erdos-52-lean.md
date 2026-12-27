@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `67a22bf6cdb6f6bd178eb767e6d0948750d474d6`
 - **Formal Proof Files:** `617` (out of `633` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jxzd123452__erdos-52-lean.jsonl.gz` (7.7 KB)
-- **Upstream Git Size:** `2.20 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.20 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-14T22:47:33Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Erdős–Szemerédi sum–product bound for finite sets of integers.
 

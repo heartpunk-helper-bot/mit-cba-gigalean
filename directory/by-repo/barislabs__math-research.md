@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/barislabs/math-research
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a92ab57ae5aa66cd5746835c7c2ce69e50880b37`
-- **Formal Proof Files:** `106` (out of `155` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `060eba1448670b280946fec61150744292407772`
+- **Formal Proof Files:** `106` (out of `192` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/barislabs__math-research.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `838.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-22T14:54:47Z`
+- **Upstream Git Size:** `929.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-27T09:45:20Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (3 entries) — Repeated final digits of squares in nine exceptional bases.
 
 ## Agent Commands
@@ -35,13 +35,13 @@ python3 scripts/gigalean.py fetch barislabs/math-research --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Problem34/PatternGroup.lean`](https://github.com/barislabs/math-research/blob/a92ab57ae5aa66cd5746835c7c2ce69e50880b37/Problem34/PatternGroup.lean)
-- `formalized-papers-general`: [`Problem34/BalanceAlign.lean`](https://github.com/barislabs/math-research/blob/a92ab57ae5aa66cd5746835c7c2ce69e50880b37/Problem34/BalanceAlign.lean)
-- `formalized-papers-general`: [`Problem34/BalanceBlocks.lean`](https://github.com/barislabs/math-research/blob/a92ab57ae5aa66cd5746835c7c2ce69e50880b37/Problem34/BalanceBlocks.lean)
-- `formalized-papers-general`: [`Problem34/BalanceChoices.lean`](https://github.com/barislabs/math-research/blob/a92ab57ae5aa66cd5746835c7c2ce69e50880b37/Problem34/BalanceChoices.lean)
-- `information-game-theory`: [`Problem34/BinomialEntropy.lean`](https://github.com/barislabs/math-research/blob/a92ab57ae5aa66cd5746835c7c2ce69e50880b37/Problem34/BinomialEntropy.lean)
-- `information-game-theory`: [`Problem34/EntropyWitness.lean`](https://github.com/barislabs/math-research/blob/a92ab57ae5aa66cd5746835c7c2ce69e50880b37/Problem34/EntropyWitness.lean)
-- `information-game-theory`: [`Problem34/FiniteEntropy.lean`](https://github.com/barislabs/math-research/blob/a92ab57ae5aa66cd5746835c7c2ce69e50880b37/Problem34/FiniteEntropy.lean)
-- `number-theory`: [`Problem34/BalancePrimeInterval.lean`](https://github.com/barislabs/math-research/blob/a92ab57ae5aa66cd5746835c7c2ce69e50880b37/Problem34/BalancePrimeInterval.lean)
-- `number-theory`: [`Problem34/BlockPrimes.lean`](https://github.com/barislabs/math-research/blob/a92ab57ae5aa66cd5746835c7c2ce69e50880b37/Problem34/BlockPrimes.lean)
-- `number-theory`: [`Problem34/PrimeBlock.lean`](https://github.com/barislabs/math-research/blob/a92ab57ae5aa66cd5746835c7c2ce69e50880b37/Problem34/PrimeBlock.lean)
+- `algebra`: [`Problem34/PatternGroup.lean`](https://github.com/barislabs/math-research/blob/060eba1448670b280946fec61150744292407772/Problem34/PatternGroup.lean)
+- `formalized-papers-general`: [`Problem34/BalanceAlign.lean`](https://github.com/barislabs/math-research/blob/060eba1448670b280946fec61150744292407772/Problem34/BalanceAlign.lean)
+- `formalized-papers-general`: [`Problem34/BalanceBlocks.lean`](https://github.com/barislabs/math-research/blob/060eba1448670b280946fec61150744292407772/Problem34/BalanceBlocks.lean)
+- `formalized-papers-general`: [`Problem34/BalanceChoices.lean`](https://github.com/barislabs/math-research/blob/060eba1448670b280946fec61150744292407772/Problem34/BalanceChoices.lean)
+- `information-game-theory`: [`Problem34/BinomialEntropy.lean`](https://github.com/barislabs/math-research/blob/060eba1448670b280946fec61150744292407772/Problem34/BinomialEntropy.lean)
+- `information-game-theory`: [`Problem34/EntropyWitness.lean`](https://github.com/barislabs/math-research/blob/060eba1448670b280946fec61150744292407772/Problem34/EntropyWitness.lean)
+- `information-game-theory`: [`Problem34/FiniteEntropy.lean`](https://github.com/barislabs/math-research/blob/060eba1448670b280946fec61150744292407772/Problem34/FiniteEntropy.lean)
+- `number-theory`: [`Problem34/BalancePrimeInterval.lean`](https://github.com/barislabs/math-research/blob/060eba1448670b280946fec61150744292407772/Problem34/BalancePrimeInterval.lean)
+- `number-theory`: [`Problem34/BlockPrimes.lean`](https://github.com/barislabs/math-research/blob/060eba1448670b280946fec61150744292407772/Problem34/BlockPrimes.lean)
+- `number-theory`: [`Problem34/PrimeBlock.lean`](https://github.com/barislabs/math-research/blob/060eba1448670b280946fec61150744292407772/Problem34/PrimeBlock.lean)
