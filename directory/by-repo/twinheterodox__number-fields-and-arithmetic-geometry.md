@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a11580dd2edfa9ad2897c218f4b3df88fe756e24`
 - **Formal Proof Files:** `709` (out of `1,057` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/twinheterodox__number-fields-and-arithmetic-geometry.jsonl.gz` (8.3 KB)
-- **Upstream Git Size:** `17.89 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `17.89 MB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T04:59:54Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Algebraicity and denominators of mock modular coefficients.
 

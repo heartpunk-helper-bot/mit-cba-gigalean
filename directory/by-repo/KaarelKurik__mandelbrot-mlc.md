@@ -5,7 +5,7 @@
 - **Pinned Commit (`public`):** `1927e00ddc59c199d6968d699b3ab8f20c5e8296`
 - **Formal Proof Files:** `1,212` (out of `1,337` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/KaarelKurik__mandelbrot-mlc.jsonl.gz` (10.2 KB)
-- **Upstream Git Size:** `9.37 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `9.37 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T07:06:40Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Mandelbrot set is locally connected.
 

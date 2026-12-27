@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/strong-dirac
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `28bb0be908f3be98a86620fb62ebc7a159adfbbe`
-- **Formal Proof Files:** `10` (out of `32` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `2e569118c22730879ff5856c1d2de22ed4e30de7`
+- **Formal Proof Files:** `10` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__strong-dirac.jsonl.gz` (305 B)
-- **Upstream Git Size:** `389.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T12:20:05Z`
+- **Upstream Git Size:** `391.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T10:00:05Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Planar Point Sets with at Most floor(n/2) Lines Through Every Point for All n >= 8 and an Infinite Refutation of Grunbau.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/strong-dirac --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/mathdiscoveries/strong-dirac/blob/28bb0be908f3be98a86620fb62ebc7a159adfbbe/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/mathdiscoveries/strong-dirac/blob/28bb0be908f3be98a86620fb62ebc7a159adfbbe/Solution.lean)
-- `theoretical-physics-quantum-gravity`: [`StrongDirac.lean`](https://github.com/mathdiscoveries/strong-dirac/blob/28bb0be908f3be98a86620fb62ebc7a159adfbbe/StrongDirac.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/mathdiscoveries/strong-dirac/blob/2e569118c22730879ff5856c1d2de22ed4e30de7/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/mathdiscoveries/strong-dirac/blob/2e569118c22730879ff5856c1d2de22ed4e30de7/Solution.lean)
+- `theoretical-physics-quantum-gravity`: [`StrongDirac.lean`](https://github.com/mathdiscoveries/strong-dirac/blob/2e569118c22730879ff5856c1d2de22ed4e30de7/StrongDirac.lean)

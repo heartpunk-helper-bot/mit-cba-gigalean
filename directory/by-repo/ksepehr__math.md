@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4007e1399c376932ecd6fa29fb4db87932a71974`
 - **Formal Proof Files:** `2` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ksepehr__math.jsonl.gz` (187 B)
-- **Upstream Git Size:** `190.0 KB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T18:04:14Z`
+- **Upstream Git Size:** `1.29 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T01:04:27Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős 509 — covering polynomial lemniscates by disks with total radius at most two.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lowrank/min-width-relu-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8c7ea32998b27d787838f993f45803318241565f`
-- **Formal Proof Files:** `20` (out of `35` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/lowrank__min-width-relu-lean.jsonl.gz` (410 B)
-- **Upstream Git Size:** `152.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-23T20:41:25Z`
+- **Pinned Commit (`main`):** `6dea69d7781c764b46d6e274a158097b42cd3182`
+- **Formal Proof Files:** `36` (out of `53` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/lowrank__min-width-relu-lean.jsonl.gz` (606 B)
+- **Upstream Git Size:** `1.20 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T22:33:16Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Minimal width for uniform approximation by ReLU networks.
 
 ## Agent Commands
@@ -18,16 +18,16 @@ python3 scripts/gigalean.py fetch lowrank/min-width-relu-lean --dest .cache/chec
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 20 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 36 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `optimization-numerical` | `MinWidthReLU` | 17 |
+| `optimization-numerical` | `MinWidthReLU` | 33 |
 | `optimization-numerical` | `Root` | 3 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `optimization-numerical`: [`Challenge.lean`](https://github.com/lowrank/min-width-relu-lean/blob/8c7ea32998b27d787838f993f45803318241565f/Challenge.lean)
-- `optimization-numerical`: [`MinWidthReLU.lean`](https://github.com/lowrank/min-width-relu-lean/blob/8c7ea32998b27d787838f993f45803318241565f/MinWidthReLU.lean)
-- `optimization-numerical`: [`MinWidthReLU/BorsukUlam/Division.lean`](https://github.com/lowrank/min-width-relu-lean/blob/8c7ea32998b27d787838f993f45803318241565f/MinWidthReLU/BorsukUlam/Division.lean)
+- `optimization-numerical`: [`Challenge.lean`](https://github.com/lowrank/min-width-relu-lean/blob/6dea69d7781c764b46d6e274a158097b42cd3182/Challenge.lean)
+- `optimization-numerical`: [`MinWidthReLU.lean`](https://github.com/lowrank/min-width-relu-lean/blob/6dea69d7781c764b46d6e274a158097b42cd3182/MinWidthReLU.lean)
+- `optimization-numerical`: [`MinWidthReLU/BorsukUlam/Division.lean`](https://github.com/lowrank/min-width-relu-lean/blob/6dea69d7781c764b46d6e274a158097b42cd3182/MinWidthReLU/BorsukUlam/Division.lean)

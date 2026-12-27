@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/icekylinx/math-research
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8ea88dab30340a0d14d8aee0b000bd2f9d9e0880`
-- **Formal Proof Files:** `2,267` (out of `2,490` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `f3de41a8584476810d3d793b4c0b7d3dd926a788`
+- **Formal Proof Files:** `2,267` (out of `2,496` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/icekylinx__math-research.jsonl.gz` (22.4 KB)
-- **Upstream Git Size:** `43.88 MB` | **Stars:** `18` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T07:12:40Z`
+- **Upstream Git Size:** `45.29 MB` | **Stars:** `18` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T13:56:45Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch icekylinx/math-research --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/undirected-sssp/Audit.lean`](https://github.com/icekylinx/math-research/blob/8ea88dab30340a0d14d8aee0b000bd2f9d9e0880/lean/undirected-sssp/Audit.lean)
-- `tactics-meta-infrastructure`: [`lean/undirected-sssp/Check.lean`](https://github.com/icekylinx/math-research/blob/8ea88dab30340a0d14d8aee0b000bd2f9d9e0880/lean/undirected-sssp/Check.lean)
-- `tactics-meta-infrastructure`: [`lean/undirected-sssp/SSSP.lean`](https://github.com/icekylinx/math-research/blob/8ea88dab30340a0d14d8aee0b000bd2f9d9e0880/lean/undirected-sssp/SSSP.lean)
+- `tactics-meta-infrastructure`: [`lean/undirected-sssp/Audit.lean`](https://github.com/icekylinx/math-research/blob/f3de41a8584476810d3d793b4c0b7d3dd926a788/lean/undirected-sssp/Audit.lean)
+- `tactics-meta-infrastructure`: [`lean/undirected-sssp/Check.lean`](https://github.com/icekylinx/math-research/blob/f3de41a8584476810d3d793b4c0b7d3dd926a788/lean/undirected-sssp/Check.lean)
+- `tactics-meta-infrastructure`: [`lean/undirected-sssp/SSSP.lean`](https://github.com/icekylinx/math-research/blob/f3de41a8584476810d3d793b4c0b7d3dd926a788/lean/undirected-sssp/SSSP.lean)

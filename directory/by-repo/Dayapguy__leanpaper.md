@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `60a9614776c9f511a4e2cd9f1f0e54936ed671bd`
 - **Formal Proof Files:** `13` (out of `53` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Dayapguy__leanpaper.jsonl.gz` (323 B)
-- **Upstream Git Size:** `592.0 KB` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T00:45:08Z`
+- **Upstream Git Size:** `650.0 KB` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T03:03:49Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Machine Learning for Theorem Proving).
 
 ## Agent Commands

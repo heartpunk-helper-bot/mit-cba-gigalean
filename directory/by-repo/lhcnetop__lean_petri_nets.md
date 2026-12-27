@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `669bb4f32e98d8846dcc0c5da665215a85a87193`
 - **Formal Proof Files:** `11` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lhcnetop__lean_petri_nets.jsonl.gz` (295 B)
-- **Upstream Git Size:** `100.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-12-25T15:03:08Z`
+- **Upstream Git Size:** `102.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-12-26T19:59:16Z`
 - **Notes:** Auto-discovered via Lean Zulip (#CSLib).
 
 ## Agent Commands

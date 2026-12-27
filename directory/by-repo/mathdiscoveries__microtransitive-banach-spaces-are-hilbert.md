@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/microtransitive-banach-spaces-are-hilbert
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `00268a6c27724803c66441cff5986dd925976ae1`
+- **Pinned Commit (`main`):** `f363a9f6c0a1487bec3261e363a3e61ce9d43c17`
 - **Formal Proof Files:** `93` (out of `117` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__microtransitive-banach-spaces-are-hilbert.jsonl.gz` (1.5 KB)
 - **Upstream Git Size:** `2.04 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T09:12:43Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T09:55:40Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Microtransitive Banach spaces are Hilbert spaces.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/microtransitive-banach-spaces-
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`Challenge.lean`](https://github.com/mathdiscoveries/microtransitive-banach-spaces-are-hilbert/blob/00268a6c27724803c66441cff5986dd925976ae1/Challenge.lean)
-- `analysis`: [`MicrotransitiveBanachSpacesAreHilbert.lean`](https://github.com/mathdiscoveries/microtransitive-banach-spaces-are-hilbert/blob/00268a6c27724803c66441cff5986dd925976ae1/MicrotransitiveBanachSpacesAreHilbert.lean)
-- `analysis`: [`MicrotransitiveBanachSpacesAreHilbert/Basic.lean`](https://github.com/mathdiscoveries/microtransitive-banach-spaces-are-hilbert/blob/00268a6c27724803c66441cff5986dd925976ae1/MicrotransitiveBanachSpacesAreHilbert/Basic.lean)
+- `analysis`: [`Challenge.lean`](https://github.com/mathdiscoveries/microtransitive-banach-spaces-are-hilbert/blob/f363a9f6c0a1487bec3261e363a3e61ce9d43c17/Challenge.lean)
+- `analysis`: [`MicrotransitiveBanachSpacesAreHilbert.lean`](https://github.com/mathdiscoveries/microtransitive-banach-spaces-are-hilbert/blob/f363a9f6c0a1487bec3261e363a3e61ce9d43c17/MicrotransitiveBanachSpacesAreHilbert.lean)
+- `analysis`: [`MicrotransitiveBanachSpacesAreHilbert/Basic.lean`](https://github.com/mathdiscoveries/microtransitive-banach-spaces-are-hilbert/blob/f363a9f6c0a1487bec3261e363a3e61ce9d43c17/MicrotransitiveBanachSpacesAreHilbert/Basic.lean)

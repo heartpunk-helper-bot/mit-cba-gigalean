@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6b7f3dcc19a111cf772a630092c48567ac1b51d8`
 - **Formal Proof Files:** `51` (out of `83` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SproutSeeds__sunflower-lean.jsonl.gz` (768 B)
-- **Upstream Git Size:** `58.68 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-12-22T13:14:04Z`
+- **Upstream Git Size:** `58.83 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-12-27T03:21:52Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Finite and asymptotic bounds for families avoiding sunflowers.
 
 ## Agent Commands

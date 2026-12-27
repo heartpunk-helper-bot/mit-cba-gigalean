@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3448b8468b437e7774783ca6fc2bb8baf790287b`
 - **Formal Proof Files:** `8` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/abreheret__lzstring-lean.jsonl.gz` (252 B)
-- **Upstream Git Size:** `33.0 KB` | **Stars:** `0` | **License:** `Unknown`
+- **Upstream Git Size:** `33.0 KB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-10-22T14:05:15Z`
 - **Notes:** Verified Lean 4 port of lz-string compression (8 .lean files).
 

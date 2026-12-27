@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ysf/lean-proofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b4155f58ace98e41e29aabeb6b7e5512ac2e8a17`
+- **Pinned Commit (`main`):** `76bc44711f7bdafa276d3ea3f1bd4acadd02dd5f`
 - **Formal Proof Files:** `26` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ysf__lean-proofs.jsonl.gz` (510 B)
-- **Upstream Git Size:** `866.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T11:35:46Z`
+- **Upstream Git Size:** `1.21 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T12:14:21Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Complete Elementary Proof of Erdős Problem 697 (R. R. Hall 1992).
 
 ## Agent Commands
@@ -32,9 +32,9 @@ python3 scripts/gigalean.py fetch ysf/lean-proofs --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`LeanProofs/ErdosHanani.lean`](https://github.com/ysf/lean-proofs/blob/b4155f58ace98e41e29aabeb6b7e5512ac2e8a17/LeanProofs/ErdosHanani.lean)
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/ysf/lean-proofs/blob/b4155f58ace98e41e29aabeb6b7e5512ac2e8a17/Challenge.lean)
-- `formalized-papers-general`: [`LeanProofs.lean`](https://github.com/ysf/lean-proofs/blob/b4155f58ace98e41e29aabeb6b7e5512ac2e8a17/LeanProofs.lean)
-- `formalized-papers-general`: [`LeanProofs/Defs.lean`](https://github.com/ysf/lean-proofs/blob/b4155f58ace98e41e29aabeb6b7e5512ac2e8a17/LeanProofs/Defs.lean)
-- `number-theory`: [`LeanProofs/Erdos697/DirichletBound.lean`](https://github.com/ysf/lean-proofs/blob/b4155f58ace98e41e29aabeb6b7e5512ac2e8a17/LeanProofs/Erdos697/DirichletBound.lean)
-- `number-theory`: [`LeanProofs/Erdos697/EulerPrimeSum.lean`](https://github.com/ysf/lean-proofs/blob/b4155f58ace98e41e29aabeb6b7e5512ac2e8a17/LeanProofs/Erdos697/EulerPrimeSum.lean)
+- `combinatorics`: [`LeanProofs/ErdosHanani.lean`](https://github.com/ysf/lean-proofs/blob/76bc44711f7bdafa276d3ea3f1bd4acadd02dd5f/LeanProofs/ErdosHanani.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/ysf/lean-proofs/blob/76bc44711f7bdafa276d3ea3f1bd4acadd02dd5f/Challenge.lean)
+- `formalized-papers-general`: [`LeanProofs.lean`](https://github.com/ysf/lean-proofs/blob/76bc44711f7bdafa276d3ea3f1bd4acadd02dd5f/LeanProofs.lean)
+- `formalized-papers-general`: [`LeanProofs/Defs.lean`](https://github.com/ysf/lean-proofs/blob/76bc44711f7bdafa276d3ea3f1bd4acadd02dd5f/LeanProofs/Defs.lean)
+- `number-theory`: [`LeanProofs/Erdos697/DirichletBound.lean`](https://github.com/ysf/lean-proofs/blob/76bc44711f7bdafa276d3ea3f1bd4acadd02dd5f/LeanProofs/Erdos697/DirichletBound.lean)
+- `number-theory`: [`LeanProofs/Erdos697/EulerPrimeSum.lean`](https://github.com/ysf/lean-proofs/blob/76bc44711f7bdafa276d3ea3f1bd4acadd02dd5f/LeanProofs/Erdos697/EulerPrimeSum.lean)

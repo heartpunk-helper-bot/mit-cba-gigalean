@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_yau-nodal-conjecture-surfaces-boundary
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3c68f41125764bac2a5208e3c73771fb3f07ce8a`
-- **Formal Proof Files:** `150` (out of `189` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `11412db9149e88240b964226c06562d59dfd1b82`
+- **Formal Proof Files:** `150` (out of `194` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_yau-nodal-conjecture-surfaces-boundary.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `3.19 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T06:51:32Z`
+- **Upstream Git Size:** `3.30 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T03:18:00Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Yau's upper bound for the length of nodal sets on smooth surfaces with C^{1,1} boundary.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_yau-nodal-conjecture-surfac
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/OAI/Analysis/NodalLength/AffineError.lean`](https://github.com/david44hello/paper_yau-nodal-conjecture-surfaces-boundary/blob/3c68f41125764bac2a5208e3c73771fb3f07ce8a/lean/OAI/Analysis/NodalLength/AffineError.lean)
-- `tactics-meta-infrastructure`: [`lean/OAI/Analysis/NodalLength/Carleman.lean`](https://github.com/david44hello/paper_yau-nodal-conjecture-surfaces-boundary/blob/3c68f41125764bac2a5208e3c73771fb3f07ce8a/lean/OAI/Analysis/NodalLength/Carleman.lean)
-- `tactics-meta-infrastructure`: [`lean/OAI/Analysis/NodalLength/Cells.lean`](https://github.com/david44hello/paper_yau-nodal-conjecture-surfaces-boundary/blob/3c68f41125764bac2a5208e3c73771fb3f07ce8a/lean/OAI/Analysis/NodalLength/Cells.lean)
+- `tactics-meta-infrastructure`: [`lean/OAI/Analysis/NodalLength/AffineError.lean`](https://github.com/david44hello/paper_yau-nodal-conjecture-surfaces-boundary/blob/11412db9149e88240b964226c06562d59dfd1b82/lean/OAI/Analysis/NodalLength/AffineError.lean)
+- `tactics-meta-infrastructure`: [`lean/OAI/Analysis/NodalLength/Carleman.lean`](https://github.com/david44hello/paper_yau-nodal-conjecture-surfaces-boundary/blob/11412db9149e88240b964226c06562d59dfd1b82/lean/OAI/Analysis/NodalLength/Carleman.lean)
+- `tactics-meta-infrastructure`: [`lean/OAI/Analysis/NodalLength/Cells.lean`](https://github.com/david44hello/paper_yau-nodal-conjecture-surfaces-boundary/blob/11412db9149e88240b964226c06562d59dfd1b82/lean/OAI/Analysis/NodalLength/Cells.lean)

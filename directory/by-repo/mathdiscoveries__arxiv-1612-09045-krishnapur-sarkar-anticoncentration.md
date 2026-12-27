@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/arxiv-1612-09045-krishnapur-sarkar-anticoncentration
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `007598cd7cacaca25eb8d6b0a14fe47faab764a3`
+- **Pinned Commit (`main`):** `f5d73fd8a6221d342fdbf8b94bc159d1ed60ec20`
 - **Formal Proof Files:** `11` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-1612-09045-krishnapur-sarkar-anticoncentration.jsonl.gz` (352 B)
-- **Upstream Git Size:** `196.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T08:56:59Z`
+- **Upstream Git Size:** `202.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T17:26:49Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exact Moment Characterization for Relative Anti-Concentration and Obstruction to Krishnapur-Sarkar Conjecture (1).
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch mathdiscoveries/arxiv-1612-09045-krishnapur-sa
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`KrishnapurSarkarAnticoncentration/FourierBound.lean`](https://github.com/mathdiscoveries/arxiv-1612-09045-krishnapur-sarkar-anticoncentration/blob/007598cd7cacaca25eb8d6b0a14fe47faab764a3/KrishnapurSarkarAnticoncentration/FourierBound.lean)
-- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-1612-09045-krishnapur-sarkar-anticoncentration/blob/007598cd7cacaca25eb8d6b0a14fe47faab764a3/Challenge.lean)
-- `tensors-ml-gpu`: [`KrishnapurSarkarAnticoncentration.lean`](https://github.com/mathdiscoveries/arxiv-1612-09045-krishnapur-sarkar-anticoncentration/blob/007598cd7cacaca25eb8d6b0a14fe47faab764a3/KrishnapurSarkarAnticoncentration.lean)
-- `tensors-ml-gpu`: [`KrishnapurSarkarAnticoncentration/BasicBounds.lean`](https://github.com/mathdiscoveries/arxiv-1612-09045-krishnapur-sarkar-anticoncentration/blob/007598cd7cacaca25eb8d6b0a14fe47faab764a3/KrishnapurSarkarAnticoncentration/BasicBounds.lean)
+- `analysis`: [`KrishnapurSarkarAnticoncentration/FourierBound.lean`](https://github.com/mathdiscoveries/arxiv-1612-09045-krishnapur-sarkar-anticoncentration/blob/f5d73fd8a6221d342fdbf8b94bc159d1ed60ec20/KrishnapurSarkarAnticoncentration/FourierBound.lean)
+- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-1612-09045-krishnapur-sarkar-anticoncentration/blob/f5d73fd8a6221d342fdbf8b94bc159d1ed60ec20/Challenge.lean)
+- `tensors-ml-gpu`: [`KrishnapurSarkarAnticoncentration.lean`](https://github.com/mathdiscoveries/arxiv-1612-09045-krishnapur-sarkar-anticoncentration/blob/f5d73fd8a6221d342fdbf8b94bc159d1ed60ec20/KrishnapurSarkarAnticoncentration.lean)
+- `tensors-ml-gpu`: [`KrishnapurSarkarAnticoncentration/BasicBounds.lean`](https://github.com/mathdiscoveries/arxiv-1612-09045-krishnapur-sarkar-anticoncentration/blob/f5d73fd8a6221d342fdbf8b94bc159d1ed60ec20/KrishnapurSarkarAnticoncentration/BasicBounds.lean)

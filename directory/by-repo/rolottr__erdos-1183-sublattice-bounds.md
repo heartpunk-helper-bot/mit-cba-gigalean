@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/rolottr/erdos-1183-sublattice-bounds
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c4c8660e307d4d3daa5d0241494a41388e237435`
+- **Pinned Commit (`main`):** `a1c81ca81ad44fcfa26f567f0010a88f257502d1`
 - **Formal Proof Files:** `596` (out of `613` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rolottr__erdos-1183-sublattice-bounds.jsonl.gz` (3.9 KB)
 - **Upstream Git Size:** `1.50 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-26T00:16:21Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-26T19:37:42Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem #1183: union/intersection-closed families with prescribed member sizes — the complete maximal-antichain up.
 
 ## Agent Commands
@@ -31,7 +31,7 @@ python3 scripts/gigalean.py fetch rolottr/erdos-1183-sublattice-bounds --dest .c
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Erdos1183/Ramsey.lean`](https://github.com/rolottr/erdos-1183-sublattice-bounds/blob/c4c8660e307d4d3daa5d0241494a41388e237435/Erdos1183/Ramsey.lean)
-- `open-conjectures`: [`Challenge.lean`](https://github.com/rolottr/erdos-1183-sublattice-bounds/blob/c4c8660e307d4d3daa5d0241494a41388e237435/Challenge.lean)
-- `open-conjectures`: [`Erdos1183.lean`](https://github.com/rolottr/erdos-1183-sublattice-bounds/blob/c4c8660e307d4d3daa5d0241494a41388e237435/Erdos1183.lean)
-- `open-conjectures`: [`Erdos1183/Basic.lean`](https://github.com/rolottr/erdos-1183-sublattice-bounds/blob/c4c8660e307d4d3daa5d0241494a41388e237435/Erdos1183/Basic.lean)
+- `combinatorics`: [`Erdos1183/Ramsey.lean`](https://github.com/rolottr/erdos-1183-sublattice-bounds/blob/a1c81ca81ad44fcfa26f567f0010a88f257502d1/Erdos1183/Ramsey.lean)
+- `open-conjectures`: [`Challenge.lean`](https://github.com/rolottr/erdos-1183-sublattice-bounds/blob/a1c81ca81ad44fcfa26f567f0010a88f257502d1/Challenge.lean)
+- `open-conjectures`: [`Erdos1183.lean`](https://github.com/rolottr/erdos-1183-sublattice-bounds/blob/a1c81ca81ad44fcfa26f567f0010a88f257502d1/Erdos1183.lean)
+- `open-conjectures`: [`Erdos1183/Basic.lean`](https://github.com/rolottr/erdos-1183-sublattice-bounds/blob/a1c81ca81ad44fcfa26f567f0010a88f257502d1/Erdos1183/Basic.lean)

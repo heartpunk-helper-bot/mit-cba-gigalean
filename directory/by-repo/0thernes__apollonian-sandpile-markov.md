@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e578fa4cab6880f74d043baed840f40444e204e4`
 - **Formal Proof Files:** `13` (out of `116` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/0thernes__apollonian-sandpile-markov.jsonl.gz` (339 B)
-- **Upstream Git Size:** `3.45 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.46 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T11:51:53Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Thin Vieta Reflection Groups, Apollonian-Octahedral Obstructions, Lattice Sandpile Identities, and Markov-Hurwitz Spectr.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/matanpaul/lean-israel-law
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `25843c3ca7f96498ebd02a45c8c45ffe6a8c3687`
-- **Formal Proof Files:** `79` (out of `7,082` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `0923a2d33edd150c83a90ca6e26b02e464b22a6c`
+- **Formal Proof Files:** `79` (out of `7,084` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/matanpaul__lean-israel-law.jsonl.gz` (792 B)
-- **Upstream Git Size:** `98.24 MB` | **Stars:** `6` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-26T05:45:11Z`
+- **Upstream Git Size:** `66.42 MB` | **Stars:** `6` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-26T23:38:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,7 +32,7 @@ python3 scripts/gigalean.py fetch matanpaul/lean-israel-law --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`docs/data/CalculatorChecks.lean`](https://github.com/matanpaul/lean-israel-law/blob/25843c3ca7f96498ebd02a45c8c45ffe6a8c3687/docs/data/CalculatorChecks.lean)
-- `tensors-ml-gpu`: [`Gen/shard-01.lean`](https://github.com/matanpaul/lean-israel-law/blob/25843c3ca7f96498ebd02a45c8c45ffe6a8c3687/Gen/shard-01.lean)
-- `tensors-ml-gpu`: [`Gen/shard-02.lean`](https://github.com/matanpaul/lean-israel-law/blob/25843c3ca7f96498ebd02a45c8c45ffe6a8c3687/Gen/shard-02.lean)
-- `tensors-ml-gpu`: [`Gen/shard-03.lean`](https://github.com/matanpaul/lean-israel-law/blob/25843c3ca7f96498ebd02a45c8c45ffe6a8c3687/Gen/shard-03.lean)
+- `tactics-meta-infrastructure`: [`docs/data/CalculatorChecks.lean`](https://github.com/matanpaul/lean-israel-law/blob/0923a2d33edd150c83a90ca6e26b02e464b22a6c/docs/data/CalculatorChecks.lean)
+- `tensors-ml-gpu`: [`Gen/shard-01.lean`](https://github.com/matanpaul/lean-israel-law/blob/0923a2d33edd150c83a90ca6e26b02e464b22a6c/Gen/shard-01.lean)
+- `tensors-ml-gpu`: [`Gen/shard-02.lean`](https://github.com/matanpaul/lean-israel-law/blob/0923a2d33edd150c83a90ca6e26b02e464b22a6c/Gen/shard-02.lean)
+- `tensors-ml-gpu`: [`Gen/shard-03.lean`](https://github.com/matanpaul/lean-israel-law/blob/0923a2d33edd150c83a90ca6e26b02e464b22a6c/Gen/shard-03.lean)

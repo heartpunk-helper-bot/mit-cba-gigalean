@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/thoriqakbar0/hukum-id-lean
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0c26e0601189889c8214d7c52ae755205d2bf8c5`
+- **Pinned Commit (`main`):** `12346434c10e0fbb402853d35a78097af911d97c`
 - **Formal Proof Files:** `26` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/thoriqakbar0__hukum-id-lean.jsonl.gz` (466 B)
-- **Upstream Git Size:** `1.64 MB` | **Stars:** `11` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-12-19T08:02:51Z`
+- **Upstream Git Size:** `1.65 MB` | **Stars:** `11` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-12-27T08:44:12Z`
 - **Notes:** Versioned Indonesian statutory law and tax rules formalized in Lean 4.
 
 ## Agent Commands
@@ -30,6 +30,6 @@ python3 scripts/gigalean.py fetch thoriqakbar0/hukum-id-lean --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `law-policy-compliance`: [`HukumID.lean`](https://github.com/thoriqakbar0/hukum-id-lean/blob/0c26e0601189889c8214d7c52ae755205d2bf8c5/HukumID.lean)
-- `law-policy-compliance`: [`HukumID/Legislation/Hierarchy.lean`](https://github.com/thoriqakbar0/hukum-id-lean/blob/0c26e0601189889c8214d7c52ae755205d2bf8c5/HukumID/Legislation/Hierarchy.lean)
-- `law-policy-compliance`: [`HukumID/Legislation/ReferenceLint.lean`](https://github.com/thoriqakbar0/hukum-id-lean/blob/0c26e0601189889c8214d7c52ae755205d2bf8c5/HukumID/Legislation/ReferenceLint.lean)
+- `law-policy-compliance`: [`HukumID.lean`](https://github.com/thoriqakbar0/hukum-id-lean/blob/12346434c10e0fbb402853d35a78097af911d97c/HukumID.lean)
+- `law-policy-compliance`: [`HukumID/Legislation/Hierarchy.lean`](https://github.com/thoriqakbar0/hukum-id-lean/blob/12346434c10e0fbb402853d35a78097af911d97c/HukumID/Legislation/Hierarchy.lean)
+- `law-policy-compliance`: [`HukumID/Legislation/ReferenceLint.lean`](https://github.com/thoriqakbar0/hukum-id-lean/blob/12346434c10e0fbb402853d35a78097af911d97c/HukumID/Legislation/ReferenceLint.lean)

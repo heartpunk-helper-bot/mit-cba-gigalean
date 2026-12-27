@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9dc43d53bafc7ef64a4174b4816915a8a4024bd3`
 - **Formal Proof Files:** `256` (out of `265` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/qedia__quantum-formal-verification.jsonl.gz` (3.0 KB)
-- **Upstream Git Size:** `1021.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1021.0 KB` | **Stars:** `5` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `2026-12-03T15:43:12Z`
 - **Notes:** Quantum program verification in Lean 4: QHL+, quantum mathematics, and verified quantum protocols.
 

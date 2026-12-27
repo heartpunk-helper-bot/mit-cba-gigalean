@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e35dccd33f9af6a10cfd97e92619e9f70d3fc03e`
 - **Formal Proof Files:** `72` (out of `129` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pCwOrM__lean-tr-law.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `6.90 MB` | **Stars:** `11` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `6.90 MB` | **Stars:** `12` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.21.0` | **Last Pushed:** `2026-12-22T07:27:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

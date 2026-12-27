@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_free-fermion-entanglement-two-balls
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4968c089e652b91fa5c1b335d55f49b07a23bff1`
+- **Pinned Commit (`main`):** `babb4eb2d8ba3619c969133b345605a8b6edec70`
 - **Formal Proof Files:** `26` (out of `60` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_free-fermion-entanglement-two-balls.jsonl.gz` (578 B)
-- **Upstream Git Size:** `1.05 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T20:20:55Z`
+- **Upstream Git Size:** `1.06 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T01:14:32Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Universal Lower Bounds for Free-Fermion Entanglement and Fourier Concentration Operators on R^d and Z^d.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_free-fermion-entanglement-t
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/FreeFermionEntanglement.lean`](https://github.com/david44hello/paper_free-fermion-entanglement-two-balls/blob/4968c089e652b91fa5c1b335d55f49b07a23bff1/lean/FreeFermionEntanglement.lean)
-- `tactics-meta-infrastructure`: [`lean/FreeFermionEntanglement/Defs/Basic.lean`](https://github.com/david44hello/paper_free-fermion-entanglement-two-balls/blob/4968c089e652b91fa5c1b335d55f49b07a23bff1/lean/FreeFermionEntanglement/Defs/Basic.lean)
-- `tactics-meta-infrastructure`: [`lean/FreeFermionEntanglement/External/AmbientBasic.lean`](https://github.com/david44hello/paper_free-fermion-entanglement-two-balls/blob/4968c089e652b91fa5c1b335d55f49b07a23bff1/lean/FreeFermionEntanglement/External/AmbientBasic.lean)
+- `tactics-meta-infrastructure`: [`lean/FreeFermionEntanglement.lean`](https://github.com/david44hello/paper_free-fermion-entanglement-two-balls/blob/babb4eb2d8ba3619c969133b345605a8b6edec70/lean/FreeFermionEntanglement.lean)
+- `tactics-meta-infrastructure`: [`lean/FreeFermionEntanglement/Defs/Basic.lean`](https://github.com/david44hello/paper_free-fermion-entanglement-two-balls/blob/babb4eb2d8ba3619c969133b345605a8b6edec70/lean/FreeFermionEntanglement/Defs/Basic.lean)
+- `tactics-meta-infrastructure`: [`lean/FreeFermionEntanglement/External/AmbientBasic.lean`](https://github.com/david44hello/paper_free-fermion-entanglement-two-balls/blob/babb4eb2d8ba3619c969133b345605a8b6edec70/lean/FreeFermionEntanglement/External/AmbientBasic.lean)
