@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `37ec9b3136030ff5bb7da454a24e6a057d7d40b4`
 - **Formal Proof Files:** `36` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tsnl__glean.jsonl.gz` (595 B)
-- **Upstream Git Size:** `6.25 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T12:12:09Z`
+- **Upstream Git Size:** `6.54 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T16:57:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
