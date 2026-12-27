@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/competemath/tengoku
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0f45cd9345919f7c89eb6a30b39be891b9bfc7f2`
-- **Formal Proof Files:** `48,770` (out of `50,405` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `f4279dcb824c3ec16f9fb593fd25b69838fb2796`
+- **Formal Proof Files:** `48,770` (out of `50,408` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/competemath__tengoku__part01.jsonl.gz`, `index/repos/competemath__tengoku__part02.jsonl.gz` (698.0 KB)
-- **Upstream Git Size:** `956.06 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-26T12:13:25Z`
+- **Upstream Git Size:** `956.04 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-27T11:45:09Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -65,21 +65,21 @@ python3 scripts/gigalean.py fetch competemath/tengoku --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Tengoku/AbelFormalization/AbelFormalization/FiniteCommonDenominatorPolynomial.lean`](https://github.com/competemath/tengoku/blob/0f45cd9345919f7c89eb6a30b39be891b9bfc7f2/Tengoku/AbelFormalization/AbelFormalization/FiniteCommonDenominatorPolynomial.lean)
-- `algebra`: [`Tengoku/AbelFormalization/AbelFormalization/GroupLaurentRescaling.lean`](https://github.com/competemath/tengoku/blob/0f45cd9345919f7c89eb6a30b39be891b9bfc7f2/Tengoku/AbelFormalization/AbelFormalization/GroupLaurentRescaling.lean)
-- `algebra`: [`Tengoku/AbelFormalization/AbelFormalization/GroupLaurentWeightedIdeal.lean`](https://github.com/competemath/tengoku/blob/0f45cd9345919f7c89eb6a30b39be891b9bfc7f2/Tengoku/AbelFormalization/AbelFormalization/GroupLaurentWeightedIdeal.lean)
-- `algebraic-geometry`: [`Tengoku/AbelFormalization/AbelFormalization/NoetherianByPrincipalQuotients.lean`](https://github.com/competemath/tengoku/blob/0f45cd9345919f7c89eb6a30b39be891b9bfc7f2/Tengoku/AbelFormalization/AbelFormalization/NoetherianByPrincipalQuotients.lean)
-- `algebraic-geometry`: [`Tengoku/AclGeom/AclGeom/Correspondence/SchemeParameterAction.lean`](https://github.com/competemath/tengoku/blob/0f45cd9345919f7c89eb6a30b39be891b9bfc7f2/Tengoku/AclGeom/AclGeom/Correspondence/SchemeParameterAction.lean)
-- `algebraic-geometry`: [`Tengoku/Aintlib/ModularCurves/ForMathlib/SchemeModuleSheaf.lean`](https://github.com/competemath/tengoku/blob/0f45cd9345919f7c89eb6a30b39be891b9bfc7f2/Tengoku/Aintlib/ModularCurves/ForMathlib/SchemeModuleSheaf.lean)
-- `analysis`: [`Tengoku/AbelFormalization/AbelFormalization/AnalyticCircleParameter.lean`](https://github.com/competemath/tengoku/blob/0f45cd9345919f7c89eb6a30b39be891b9bfc7f2/Tengoku/AbelFormalization/AbelFormalization/AnalyticCircleParameter.lean)
-- `analysis`: [`Tengoku/AbelFormalization/AbelFormalization/AnalyticContourFamily.lean`](https://github.com/competemath/tengoku/blob/0f45cd9345919f7c89eb6a30b39be891b9bfc7f2/Tengoku/AbelFormalization/AbelFormalization/AnalyticContourFamily.lean)
-- `analysis`: [`Tengoku/AbelFormalization/AbelFormalization/AnalyticGerm.lean`](https://github.com/competemath/tengoku/blob/0f45cd9345919f7c89eb6a30b39be891b9bfc7f2/Tengoku/AbelFormalization/AbelFormalization/AnalyticGerm.lean)
-- `category-theory`: [`Tengoku/Azurite/Azurite/BasuPollackRoy/Chapter2/Section2_6/PuiseuxFunctor.lean`](https://github.com/competemath/tengoku/blob/0f45cd9345919f7c89eb6a30b39be891b9bfc7f2/Tengoku/Azurite/Azurite/BasuPollackRoy/Chapter2/Section2_6/PuiseuxFunctor.lean)
-- `category-theory`: [`Tengoku/Brauerinduction/BrauerInduction/Background/FDRep/AbelianGroup.lean`](https://github.com/competemath/tengoku/blob/0f45cd9345919f7c89eb6a30b39be891b9bfc7f2/Tengoku/Brauerinduction/BrauerInduction/Background/FDRep/AbelianGroup.lean)
-- `category-theory`: [`Tengoku/CharPNahodgeFormalization/LSZ/CoverFunctor.lean`](https://github.com/competemath/tengoku/blob/0f45cd9345919f7c89eb6a30b39be891b9bfc7f2/Tengoku/CharPNahodgeFormalization/LSZ/CoverFunctor.lean)
-- `combinatorics`: [`Tengoku/AbelFormalization/AbelFormalization/ExponentialGraphRegularLift.lean`](https://github.com/competemath/tengoku/blob/0f45cd9345919f7c89eb6a30b39be891b9bfc7f2/Tengoku/AbelFormalization/AbelFormalization/ExponentialGraphRegularLift.lean)
-- `combinatorics`: [`Tengoku/AbelFormalization/AbelFormalization/FiniteExplicitRegularZeroGraphLift.lean`](https://github.com/competemath/tengoku/blob/0f45cd9345919f7c89eb6a30b39be891b9bfc7f2/Tengoku/AbelFormalization/AbelFormalization/FiniteExplicitRegularZeroGraphLift.lean)
-- `combinatorics`: [`Tengoku/AbelFormalization/AbelFormalization/FiniteImplicitRegularZeroGraphLift.lean`](https://github.com/competemath/tengoku/blob/0f45cd9345919f7c89eb6a30b39be891b9bfc7f2/Tengoku/AbelFormalization/AbelFormalization/FiniteImplicitRegularZeroGraphLift.lean)
-- `computer-science-verification`: [`Tengoku/AdianRabin/GroupUndecidability/Host/Compression.lean`](https://github.com/competemath/tengoku/blob/0f45cd9345919f7c89eb6a30b39be891b9bfc7f2/Tengoku/AdianRabin/GroupUndecidability/Host/Compression.lean)
-- `computer-science-verification`: [`Tengoku/AdianRabin/GroupUndecidability/Host/CompressionInjective.lean`](https://github.com/competemath/tengoku/blob/0f45cd9345919f7c89eb6a30b39be891b9bfc7f2/Tengoku/AdianRabin/GroupUndecidability/Host/CompressionInjective.lean)
-- `computer-science-verification`: [`Tengoku/AdianRabin/GroupUndecidability/Machine/FixedTuringMachine.lean`](https://github.com/competemath/tengoku/blob/0f45cd9345919f7c89eb6a30b39be891b9bfc7f2/Tengoku/AdianRabin/GroupUndecidability/Machine/FixedTuringMachine.lean)
+- `algebra`: [`Tengoku/AbelFormalization/AbelFormalization/FiniteCommonDenominatorPolynomial.lean`](https://github.com/competemath/tengoku/blob/f4279dcb824c3ec16f9fb593fd25b69838fb2796/Tengoku/AbelFormalization/AbelFormalization/FiniteCommonDenominatorPolynomial.lean)
+- `algebra`: [`Tengoku/AbelFormalization/AbelFormalization/GroupLaurentRescaling.lean`](https://github.com/competemath/tengoku/blob/f4279dcb824c3ec16f9fb593fd25b69838fb2796/Tengoku/AbelFormalization/AbelFormalization/GroupLaurentRescaling.lean)
+- `algebra`: [`Tengoku/AbelFormalization/AbelFormalization/GroupLaurentWeightedIdeal.lean`](https://github.com/competemath/tengoku/blob/f4279dcb824c3ec16f9fb593fd25b69838fb2796/Tengoku/AbelFormalization/AbelFormalization/GroupLaurentWeightedIdeal.lean)
+- `algebraic-geometry`: [`Tengoku/AbelFormalization/AbelFormalization/NoetherianByPrincipalQuotients.lean`](https://github.com/competemath/tengoku/blob/f4279dcb824c3ec16f9fb593fd25b69838fb2796/Tengoku/AbelFormalization/AbelFormalization/NoetherianByPrincipalQuotients.lean)
+- `algebraic-geometry`: [`Tengoku/AclGeom/AclGeom/Correspondence/SchemeParameterAction.lean`](https://github.com/competemath/tengoku/blob/f4279dcb824c3ec16f9fb593fd25b69838fb2796/Tengoku/AclGeom/AclGeom/Correspondence/SchemeParameterAction.lean)
+- `algebraic-geometry`: [`Tengoku/Aintlib/ModularCurves/ForMathlib/SchemeModuleSheaf.lean`](https://github.com/competemath/tengoku/blob/f4279dcb824c3ec16f9fb593fd25b69838fb2796/Tengoku/Aintlib/ModularCurves/ForMathlib/SchemeModuleSheaf.lean)
+- `analysis`: [`Tengoku/AbelFormalization/AbelFormalization/AnalyticCircleParameter.lean`](https://github.com/competemath/tengoku/blob/f4279dcb824c3ec16f9fb593fd25b69838fb2796/Tengoku/AbelFormalization/AbelFormalization/AnalyticCircleParameter.lean)
+- `analysis`: [`Tengoku/AbelFormalization/AbelFormalization/AnalyticContourFamily.lean`](https://github.com/competemath/tengoku/blob/f4279dcb824c3ec16f9fb593fd25b69838fb2796/Tengoku/AbelFormalization/AbelFormalization/AnalyticContourFamily.lean)
+- `analysis`: [`Tengoku/AbelFormalization/AbelFormalization/AnalyticGerm.lean`](https://github.com/competemath/tengoku/blob/f4279dcb824c3ec16f9fb593fd25b69838fb2796/Tengoku/AbelFormalization/AbelFormalization/AnalyticGerm.lean)
+- `category-theory`: [`Tengoku/Azurite/Azurite/BasuPollackRoy/Chapter2/Section2_6/PuiseuxFunctor.lean`](https://github.com/competemath/tengoku/blob/f4279dcb824c3ec16f9fb593fd25b69838fb2796/Tengoku/Azurite/Azurite/BasuPollackRoy/Chapter2/Section2_6/PuiseuxFunctor.lean)
+- `category-theory`: [`Tengoku/Brauerinduction/BrauerInduction/Background/FDRep/AbelianGroup.lean`](https://github.com/competemath/tengoku/blob/f4279dcb824c3ec16f9fb593fd25b69838fb2796/Tengoku/Brauerinduction/BrauerInduction/Background/FDRep/AbelianGroup.lean)
+- `category-theory`: [`Tengoku/CharPNahodgeFormalization/LSZ/CoverFunctor.lean`](https://github.com/competemath/tengoku/blob/f4279dcb824c3ec16f9fb593fd25b69838fb2796/Tengoku/CharPNahodgeFormalization/LSZ/CoverFunctor.lean)
+- `combinatorics`: [`Tengoku/AbelFormalization/AbelFormalization/ExponentialGraphRegularLift.lean`](https://github.com/competemath/tengoku/blob/f4279dcb824c3ec16f9fb593fd25b69838fb2796/Tengoku/AbelFormalization/AbelFormalization/ExponentialGraphRegularLift.lean)
+- `combinatorics`: [`Tengoku/AbelFormalization/AbelFormalization/FiniteExplicitRegularZeroGraphLift.lean`](https://github.com/competemath/tengoku/blob/f4279dcb824c3ec16f9fb593fd25b69838fb2796/Tengoku/AbelFormalization/AbelFormalization/FiniteExplicitRegularZeroGraphLift.lean)
+- `combinatorics`: [`Tengoku/AbelFormalization/AbelFormalization/FiniteImplicitRegularZeroGraphLift.lean`](https://github.com/competemath/tengoku/blob/f4279dcb824c3ec16f9fb593fd25b69838fb2796/Tengoku/AbelFormalization/AbelFormalization/FiniteImplicitRegularZeroGraphLift.lean)
+- `computer-science-verification`: [`Tengoku/AdianRabin/GroupUndecidability/Host/Compression.lean`](https://github.com/competemath/tengoku/blob/f4279dcb824c3ec16f9fb593fd25b69838fb2796/Tengoku/AdianRabin/GroupUndecidability/Host/Compression.lean)
+- `computer-science-verification`: [`Tengoku/AdianRabin/GroupUndecidability/Host/CompressionInjective.lean`](https://github.com/competemath/tengoku/blob/f4279dcb824c3ec16f9fb593fd25b69838fb2796/Tengoku/AdianRabin/GroupUndecidability/Host/CompressionInjective.lean)
+- `computer-science-verification`: [`Tengoku/AdianRabin/GroupUndecidability/Machine/FixedTuringMachine.lean`](https://github.com/competemath/tengoku/blob/f4279dcb824c3ec16f9fb593fd25b69838fb2796/Tengoku/AdianRabin/GroupUndecidability/Machine/FixedTuringMachine.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mccorvie/arithmetic-deformations-masullo
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a0852ff6fbcc1fdabc900322c76afe42dd07e67e`
+- **Pinned Commit (`main`):** `6737fd83f13fb9d7744870e2a7730f425012b065`
 - **Formal Proof Files:** `5,964` (out of `6,013` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mccorvie__arithmetic-deformations-masullo.jsonl.gz` (64.7 KB)
-- **Upstream Git Size:** `35.46 MB` | **Stars:** `8` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-24T15:37:14Z`
+- **Upstream Git Size:** `35.47 MB` | **Stars:** `8` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-27T00:02:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch mccorvie/arithmetic-deformations-masullo --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Masullo/AppendixA/Globalisation/CosimplicialRings.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/a0852ff6fbcc1fdabc900322c76afe42dd07e67e/Masullo/AppendixA/Globalisation/CosimplicialRings.lean)
-- `algebra`: [`Masullo/AppendixA/Globalisation/CosimplicialRings_Imports.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/a0852ff6fbcc1fdabc900322c76afe42dd07e67e/Masullo/AppendixA/Globalisation/CosimplicialRings_Imports.lean)
-- `algebra`: [`Masullo/AppendixA/PresentationSites/PolynomialDiagonal.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/a0852ff6fbcc1fdabc900322c76afe42dd07e67e/Masullo/AppendixA/PresentationSites/PolynomialDiagonal.lean)
-- `algebraic-geometry`: [`Masullo/AppendixA/Connections/ToricCoordinateChange.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/a0852ff6fbcc1fdabc900322c76afe42dd07e67e/Masullo/AppendixA/Connections/ToricCoordinateChange.lean)
-- `algebraic-geometry`: [`Masullo/AppendixA/Connections/ToricCoordinateChange_Imports.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/a0852ff6fbcc1fdabc900322c76afe42dd07e67e/Masullo/AppendixA/Connections/ToricCoordinateChange_Imports.lean)
-- `algebraic-geometry`: [`Masullo/AppendixA/CoordinateChange/AugmentedEtalePresentationExact.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/a0852ff6fbcc1fdabc900322c76afe42dd07e67e/Masullo/AppendixA/CoordinateChange/AugmentedEtalePresentationExact.lean)
-- `analysis`: [`Masullo/PartI/Chapter2/Globalisation/EnvelopeCompletionsWaveExact.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/a0852ff6fbcc1fdabc900322c76afe42dd07e67e/Masullo/PartI/Chapter2/Globalisation/EnvelopeCompletionsWaveExact.lean)
-- `analysis`: [`Masullo/PartI/Chapter3/Absolute/ParameterChange/OrdersWaveExact.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/a0852ff6fbcc1fdabc900322c76afe42dd07e67e/Masullo/PartI/Chapter3/Absolute/ParameterChange/OrdersWaveExact.lean)
-- `analysis`: [`Masullo/PartI/Chapter3/FrameChange/Equivalence/TaylorCrystal/PairOperator.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/a0852ff6fbcc1fdabc900322c76afe42dd07e67e/Masullo/PartI/Chapter3/FrameChange/Equivalence/TaylorCrystal/PairOperator.lean)
-- `category-theory`: [`Masullo/AppendixA/CanonicalFunctor/ConstantPresentations.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/a0852ff6fbcc1fdabc900322c76afe42dd07e67e/Masullo/AppendixA/CanonicalFunctor/ConstantPresentations.lean)
-- `category-theory`: [`Masullo/AppendixA/CanonicalFunctor/ConstantPresentations_Imports.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/a0852ff6fbcc1fdabc900322c76afe42dd07e67e/Masullo/AppendixA/CanonicalFunctor/ConstantPresentations_Imports.lean)
-- `category-theory`: [`Masullo/AppendixA/CanonicalFunctor/ExternalProducts.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/a0852ff6fbcc1fdabc900322c76afe42dd07e67e/Masullo/AppendixA/CanonicalFunctor/ExternalProducts.lean)
-- `combinatorics`: [`Masullo/AppendixA/AffineDiagram/StringGraphs.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/a0852ff6fbcc1fdabc900322c76afe42dd07e67e/Masullo/AppendixA/AffineDiagram/StringGraphs.lean)
-- `combinatorics`: [`Masullo/AppendixA/AffineDiagram/StringGraphs_Imports.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/a0852ff6fbcc1fdabc900322c76afe42dd07e67e/Masullo/AppendixA/AffineDiagram/StringGraphs_Imports.lean)
-- `combinatorics`: [`Masullo/AppendixA/CanonicalFunctor/GraphOperations.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/a0852ff6fbcc1fdabc900322c76afe42dd07e67e/Masullo/AppendixA/CanonicalFunctor/GraphOperations.lean)
-- `computer-science-verification`: [`Masullo/AppendixB/FullLambdaSchemes.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/a0852ff6fbcc1fdabc900322c76afe42dd07e67e/Masullo/AppendixB/FullLambdaSchemes.lean)
-- `computer-science-verification`: [`Masullo/AppendixB/FullLambdaSchemes_Imports.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/a0852ff6fbcc1fdabc900322c76afe42dd07e67e/Masullo/AppendixB/FullLambdaSchemes_Imports.lean)
-- `geometry-topology`: [`Masullo/AppendixA/AffineDiagram/CoherentUnit.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/a0852ff6fbcc1fdabc900322c76afe42dd07e67e/Masullo/AppendixA/AffineDiagram/CoherentUnit.lean)
+- `algebra`: [`Masullo/AppendixA/Globalisation/CosimplicialRings.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/6737fd83f13fb9d7744870e2a7730f425012b065/Masullo/AppendixA/Globalisation/CosimplicialRings.lean)
+- `algebra`: [`Masullo/AppendixA/Globalisation/CosimplicialRings_Imports.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/6737fd83f13fb9d7744870e2a7730f425012b065/Masullo/AppendixA/Globalisation/CosimplicialRings_Imports.lean)
+- `algebra`: [`Masullo/AppendixA/PresentationSites/PolynomialDiagonal.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/6737fd83f13fb9d7744870e2a7730f425012b065/Masullo/AppendixA/PresentationSites/PolynomialDiagonal.lean)
+- `algebraic-geometry`: [`Masullo/AppendixA/Connections/ToricCoordinateChange.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/6737fd83f13fb9d7744870e2a7730f425012b065/Masullo/AppendixA/Connections/ToricCoordinateChange.lean)
+- `algebraic-geometry`: [`Masullo/AppendixA/Connections/ToricCoordinateChange_Imports.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/6737fd83f13fb9d7744870e2a7730f425012b065/Masullo/AppendixA/Connections/ToricCoordinateChange_Imports.lean)
+- `algebraic-geometry`: [`Masullo/AppendixA/CoordinateChange/AugmentedEtalePresentationExact.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/6737fd83f13fb9d7744870e2a7730f425012b065/Masullo/AppendixA/CoordinateChange/AugmentedEtalePresentationExact.lean)
+- `analysis`: [`Masullo/PartI/Chapter2/Globalisation/EnvelopeCompletionsWaveExact.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/6737fd83f13fb9d7744870e2a7730f425012b065/Masullo/PartI/Chapter2/Globalisation/EnvelopeCompletionsWaveExact.lean)
+- `analysis`: [`Masullo/PartI/Chapter3/Absolute/ParameterChange/OrdersWaveExact.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/6737fd83f13fb9d7744870e2a7730f425012b065/Masullo/PartI/Chapter3/Absolute/ParameterChange/OrdersWaveExact.lean)
+- `analysis`: [`Masullo/PartI/Chapter3/FrameChange/Equivalence/TaylorCrystal/PairOperator.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/6737fd83f13fb9d7744870e2a7730f425012b065/Masullo/PartI/Chapter3/FrameChange/Equivalence/TaylorCrystal/PairOperator.lean)
+- `category-theory`: [`Masullo/AppendixA/CanonicalFunctor/ConstantPresentations.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/6737fd83f13fb9d7744870e2a7730f425012b065/Masullo/AppendixA/CanonicalFunctor/ConstantPresentations.lean)
+- `category-theory`: [`Masullo/AppendixA/CanonicalFunctor/ConstantPresentations_Imports.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/6737fd83f13fb9d7744870e2a7730f425012b065/Masullo/AppendixA/CanonicalFunctor/ConstantPresentations_Imports.lean)
+- `category-theory`: [`Masullo/AppendixA/CanonicalFunctor/ExternalProducts.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/6737fd83f13fb9d7744870e2a7730f425012b065/Masullo/AppendixA/CanonicalFunctor/ExternalProducts.lean)
+- `combinatorics`: [`Masullo/AppendixA/AffineDiagram/StringGraphs.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/6737fd83f13fb9d7744870e2a7730f425012b065/Masullo/AppendixA/AffineDiagram/StringGraphs.lean)
+- `combinatorics`: [`Masullo/AppendixA/AffineDiagram/StringGraphs_Imports.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/6737fd83f13fb9d7744870e2a7730f425012b065/Masullo/AppendixA/AffineDiagram/StringGraphs_Imports.lean)
+- `combinatorics`: [`Masullo/AppendixA/CanonicalFunctor/GraphOperations.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/6737fd83f13fb9d7744870e2a7730f425012b065/Masullo/AppendixA/CanonicalFunctor/GraphOperations.lean)
+- `computer-science-verification`: [`Masullo/AppendixB/FullLambdaSchemes.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/6737fd83f13fb9d7744870e2a7730f425012b065/Masullo/AppendixB/FullLambdaSchemes.lean)
+- `computer-science-verification`: [`Masullo/AppendixB/FullLambdaSchemes_Imports.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/6737fd83f13fb9d7744870e2a7730f425012b065/Masullo/AppendixB/FullLambdaSchemes_Imports.lean)
+- `geometry-topology`: [`Masullo/AppendixA/AffineDiagram/CoherentUnit.lean`](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/6737fd83f13fb9d7744870e2a7730f425012b065/Masullo/AppendixA/AffineDiagram/CoherentUnit.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d7e0125892d7bbd013c86c9c5d6a04e39e0168a6`
 - **Formal Proof Files:** `2,542` (out of `2,555` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/amelieloher__hypoelliptic-aleksandrov.jsonl.gz` (29.9 KB)
-- **Upstream Git Size:** `4.43 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `4.43 MB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-10-09T07:23:00Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Kinetic Aleksandrov estimates.
 

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6,167` (out of `6,242` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/obinnaokechukwu__math-results.jsonl.gz` (86.9 KB)
 - **Upstream Git Size:** `11.05 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T04:11:07Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T00:19:38Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Independent blow-ups and the asymptotic spectrum of graphs.
 
 ## Agent Commands

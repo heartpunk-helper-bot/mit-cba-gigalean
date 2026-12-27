@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `85b63806bb4c38a7615f8bb7b33cc95835236d92`
 - **Formal Proof Files:** `15,491` (out of `19,251` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Mira-Cult__math.jsonl.gz` (137.9 KB)
-- **Upstream Git Size:** `98.56 MB` | **Stars:** `23` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T14:29:34Z`
+- **Upstream Git Size:** `110.83 MB` | **Stars:** `23` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T05:26:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
