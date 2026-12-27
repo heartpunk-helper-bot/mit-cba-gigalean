@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lucianjasperdomeisen/beat-lieb
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c8b19653296916cf5f0909c9fb13bb9654779d92`
+- **Pinned Commit (`main`):** `3a599484885ed19f1d0deaf6b699d2819aa7d35d`
 - **Formal Proof Files:** `259` (out of `357` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lucianjasperdomeisen__beat-lieb.jsonl.gz` (2.3 KB)
 - **Upstream Git Size:** `7.00 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T23:35:33Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T15:09:30Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A smaller constant in the Cwikel–Lieb–Rozenblum bound in three dimensions.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch lucianjasperdomeisen/beat-lieb --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`work/lean/Audit.lean`](https://github.com/lucianjasperdomeisen/beat-lieb/blob/c8b19653296916cf5f0909c9fb13bb9654779d92/work/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`work/lean/Audit2.lean`](https://github.com/lucianjasperdomeisen/beat-lieb/blob/c8b19653296916cf5f0909c9fb13bb9654779d92/work/lean/Audit2.lean)
-- `tactics-meta-infrastructure`: [`work/lean/Audit3.lean`](https://github.com/lucianjasperdomeisen/beat-lieb/blob/c8b19653296916cf5f0909c9fb13bb9654779d92/work/lean/Audit3.lean)
+- `tactics-meta-infrastructure`: [`work/lean/Audit.lean`](https://github.com/lucianjasperdomeisen/beat-lieb/blob/3a599484885ed19f1d0deaf6b699d2819aa7d35d/work/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`work/lean/Audit2.lean`](https://github.com/lucianjasperdomeisen/beat-lieb/blob/3a599484885ed19f1d0deaf6b699d2819aa7d35d/work/lean/Audit2.lean)
+- `tactics-meta-infrastructure`: [`work/lean/Audit3.lean`](https://github.com/lucianjasperdomeisen/beat-lieb/blob/3a599484885ed19f1d0deaf6b699d2819aa7d35d/work/lean/Audit3.lean)
