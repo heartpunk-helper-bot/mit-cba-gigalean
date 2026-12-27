@@ -2,19 +2,19 @@
 
 Open conjecture statements across Erdos problems, OEIS, and benchmark challenge suites.
 
-- **Total Formal Files:** `182,762`
+- **Total Formal Files:** `183,522`
 - **Contributing Repositories:** `271`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain open-conjectures`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 154,587 | 220,627 | `6c5fe9f9` |
-| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 11,771 | 18,757 | `e2c2a27c` |
-| [`brianrabern/bkdb`](../by-repo/brianrabern__bkdb.md) | 1,330 | 1,714 | `76e28962` |
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 155,324 | 223,130 | `c3afe27d` |
+| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 11,773 | 18,759 | `c0c0e534` |
+| [`brianrabern/bkdb`](../by-repo/brianrabern__bkdb.md) | 1,330 | 1,714 | `6e8400b8` |
 | [`Thormatt/generalized-fermat-twenty-one`](../by-repo/Thormatt__generalized-fermat-twenty-one.md) | 1,108 | 1,312 | `b3c495b8` |
-| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 1,099 | 2,841 | `43e3765f` |
-| [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 942 | 11,727 | `20b82997` |
+| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 1,106 | 2,848 | `46eee3e1` |
+| [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 952 | 11,740 | `68dc12ef` |
 | [`realyoumingliu/formal-conjectures`](../by-repo/realyoumingliu__formal-conjectures.md) | 803 | 2,371 | `fcc65ae9` |
 | [`Svyable/formal-conjectures`](../by-repo/Svyable__formal-conjectures.md) | 757 | 2,230 | `2e7c6cc0` |
 | [`frido22/formal-conjectures`](../by-repo/frido22__formal-conjectures.md) | 735 | 2,200 | `f606af16` |
@@ -25,46 +25,46 @@ Open conjecture statements across Erdos problems, OEIS, and benchmark challenge 
 | [`VictorLiwentao/fc-palomar-proofs`](../by-repo/VictorLiwentao__fc-palomar-proofs.md) | 345 | 550 | `abdf6f9f` |
 | [`RoaminS/oqp15-separability-spectrum-lean4`](../by-repo/RoaminS__oqp15-separability-spectrum-lean4.md) | 326 | 362 | `adb9eb35` |
 | [`Hertaspace/sic-povm-lean`](../by-repo/Hertaspace__sic-povm-lean.md) | 293 | 467 | `e7457135` |
-| [`EvanDashRust/Conjecture-Killers`](../by-repo/EvanDashRust__Conjecture-Killers.md) | 292 | 486 | `947e363c` |
+| [`EvanDashRust/Conjecture-Killers`](../by-repo/EvanDashRust__Conjecture-Killers.md) | 292 | 486 | `55ebb47e` |
 | [`ChironTheCentaur/rh-lab-rh-criteria`](../by-repo/ChironTheCentaur__rh-lab-rh-criteria.md) | 286 | 355 | `37fb82b9` |
 | [`MrMineev/erdos725`](../by-repo/MrMineev__erdos725.md) | 276 | 300 | `0f1d00c1` |
-| [`GurdjieffTrader/lean-aportes`](../by-repo/GurdjieffTrader__lean-aportes.md) | 269 | 347 | `c6ba7f43` |
+| [`GurdjieffTrader/lean-aportes`](../by-repo/GurdjieffTrader__lean-aportes.md) | 273 | 351 | `b4add301` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `proofs` | 61,227 |
-| `statements` | 54,834 |
-| `reductions` | 29,793 |
-| `receipts` | 11,748 |
+| `proofs` | 60,250 |
+| `statements` | 54,839 |
+| `reductions` | 31,375 |
+| `receipts` | 11,750 |
 | `FormalConjectures` | 2,130 |
 | `Proofs` | 1,210 |
 | `Root` | 945 |
-| `integrations` | 933 |
+| `integrations` | 943 |
 | `Zeta23` | 713 |
 | `Erdos1066` | 645 |
 | `Erdos1183` | 591 |
 | `ProofGen` | 590 |
-| `OEIS` | 418 |
+| `OEIS` | 420 |
 | `LeanClassics` | 417 |
 | `Erdos302` | 373 |
 | `FCPalomar` | 345 |
 | `OQP15` | 323 |
 | `arXiv:0805.3777` | 284 |
 | `SICLean` | 283 |
-| `LeanAportes` | 269 |
+| `LeanAportes` | 273 |
 
 ## Sample Indexed Modules
 
-- [`lefttosolve2/open-math-agents` `docs/oeis-v2/Models.lean`](https://github.com/lefttosolve2/open-math-agents/blob/6c5fe9f9496fd173cbfa293128f97908ff1a9867/docs/oeis-v2/Models.lean)
-- [`lefttosolve2/open-math-agents` `docs/oeis-v2/Stanley.lean`](https://github.com/lefttosolve2/open-math-agents/blob/6c5fe9f9496fd173cbfa293128f97908ff1a9867/docs/oeis-v2/Stanley.lean)
-- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A079156.lean`](https://github.com/lefttosolve2/open-math-agents/blob/6c5fe9f9496fd173cbfa293128f97908ff1a9867/docs/oeis-v2/preserved/A079156.lean)
-- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A101248.lean`](https://github.com/lefttosolve2/open-math-agents/blob/6c5fe9f9496fd173cbfa293128f97908ff1a9867/docs/oeis-v2/preserved/A101248.lean)
-- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A111338.lean`](https://github.com/lefttosolve2/open-math-agents/blob/6c5fe9f9496fd173cbfa293128f97908ff1a9867/docs/oeis-v2/preserved/A111338.lean)
-- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A143105.lean`](https://github.com/lefttosolve2/open-math-agents/blob/6c5fe9f9496fd173cbfa293128f97908ff1a9867/docs/oeis-v2/preserved/A143105.lean)
-- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A205494.lean`](https://github.com/lefttosolve2/open-math-agents/blob/6c5fe9f9496fd173cbfa293128f97908ff1a9867/docs/oeis-v2/preserved/A205494.lean)
-- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A276817.lean`](https://github.com/lefttosolve2/open-math-agents/blob/6c5fe9f9496fd173cbfa293128f97908ff1a9867/docs/oeis-v2/preserved/A276817.lean)
-- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A304321.lean`](https://github.com/lefttosolve2/open-math-agents/blob/6c5fe9f9496fd173cbfa293128f97908ff1a9867/docs/oeis-v2/preserved/A304321.lean)
-- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A316984.lean`](https://github.com/lefttosolve2/open-math-agents/blob/6c5fe9f9496fd173cbfa293128f97908ff1a9867/docs/oeis-v2/preserved/A316984.lean)
-- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A340706.lean`](https://github.com/lefttosolve2/open-math-agents/blob/6c5fe9f9496fd173cbfa293128f97908ff1a9867/docs/oeis-v2/preserved/A340706.lean)
-- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A347186.lean`](https://github.com/lefttosolve2/open-math-agents/blob/6c5fe9f9496fd173cbfa293128f97908ff1a9867/docs/oeis-v2/preserved/A347186.lean)
+- [`lefttosolve2/open-math-agents` `docs/oeis-v2/Models.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c3afe27d8aa7175c7898f7b31291f9fc0bd276b6/docs/oeis-v2/Models.lean)
+- [`lefttosolve2/open-math-agents` `docs/oeis-v2/Stanley.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c3afe27d8aa7175c7898f7b31291f9fc0bd276b6/docs/oeis-v2/Stanley.lean)
+- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A079156.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c3afe27d8aa7175c7898f7b31291f9fc0bd276b6/docs/oeis-v2/preserved/A079156.lean)
+- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A101248.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c3afe27d8aa7175c7898f7b31291f9fc0bd276b6/docs/oeis-v2/preserved/A101248.lean)
+- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A111338.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c3afe27d8aa7175c7898f7b31291f9fc0bd276b6/docs/oeis-v2/preserved/A111338.lean)
+- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A143105.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c3afe27d8aa7175c7898f7b31291f9fc0bd276b6/docs/oeis-v2/preserved/A143105.lean)
+- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A205494.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c3afe27d8aa7175c7898f7b31291f9fc0bd276b6/docs/oeis-v2/preserved/A205494.lean)
+- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A276817.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c3afe27d8aa7175c7898f7b31291f9fc0bd276b6/docs/oeis-v2/preserved/A276817.lean)
+- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A304321.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c3afe27d8aa7175c7898f7b31291f9fc0bd276b6/docs/oeis-v2/preserved/A304321.lean)
+- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A316984.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c3afe27d8aa7175c7898f7b31291f9fc0bd276b6/docs/oeis-v2/preserved/A316984.lean)
+- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A340706.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c3afe27d8aa7175c7898f7b31291f9fc0bd276b6/docs/oeis-v2/preserved/A340706.lean)
+- [`lefttosolve2/open-math-agents` `docs/oeis-v2/preserved/A347186.lean`](https://github.com/lefttosolve2/open-math-agents/blob/c3afe27d8aa7175c7898f7b31291f9fc0bd276b6/docs/oeis-v2/preserved/A347186.lean)

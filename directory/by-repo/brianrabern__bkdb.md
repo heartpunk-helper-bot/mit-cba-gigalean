@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/brianrabern/bkdb
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `76e28962fcc5a87b8bc3b52558d87952f8d6489c`
+- **Pinned Commit (`main`):** `6e8400b8cb6b281030da46b7794189fa06ed800a`
 - **Formal Proof Files:** `1,714` (out of `2,916` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/brianrabern__bkdb.jsonl.gz` (17.4 KB)
-- **Upstream Git Size:** `12.41 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T07:49:52Z`
+- **Upstream Git Size:** `12.49 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:57:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -49,21 +49,21 @@ python3 scripts/gigalean.py fetch brianrabern/bkdb --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proofs/bk9-core/Proof/GroupColour.lean`](https://github.com/brianrabern/bkdb/blob/76e28962fcc5a87b8bc3b52558d87952f8d6489c/proofs/bk9-core/Proof/GroupColour.lean)
-- `algebra`: [`proofs/bk9-core/Proof/LowGroups.lean`](https://github.com/brianrabern/bkdb/blob/76e28962fcc5a87b8bc3b52558d87952f8d6489c/proofs/bk9-core/Proof/LowGroups.lean)
-- `algebra`: [`proofs/bk9-core/Proof/NineGroups.lean`](https://github.com/brianrabern/bkdb/blob/76e28962fcc5a87b8bc3b52558d87952f8d6489c/proofs/bk9-core/Proof/NineGroups.lean)
-- `combinatorics`: [`proofs/bk9-core/Proof/BipartiteColour.lean`](https://github.com/brianrabern/bkdb/blob/76e28962fcc5a87b8bc3b52558d87952f8d6489c/proofs/bk9-core/Proof/BipartiteColour.lean)
-- `combinatorics`: [`proofs/bk9-core/Proof/CloneGraph.lean`](https://github.com/brianrabern/bkdb/blob/76e28962fcc5a87b8bc3b52558d87952f8d6489c/proofs/bk9-core/Proof/CloneGraph.lean)
-- `combinatorics`: [`proofs/bk9-core/Proof/FourthMatching.lean`](https://github.com/brianrabern/bkdb/blob/76e28962fcc5a87b8bc3b52558d87952f8d6489c/proofs/bk9-core/Proof/FourthMatching.lean)
-- `information-game-theory`: [`proofs/bk9-core/Proof/ArrowTriangle.lean`](https://github.com/brianrabern/bkdb/blob/76e28962fcc5a87b8bc3b52558d87952f8d6489c/proofs/bk9-core/Proof/ArrowTriangle.lean)
-- `information-game-theory`: [`proofs/bk9/Proof/ArrowTriangle.lean`](https://github.com/brianrabern/bkdb/blob/76e28962fcc5a87b8bc3b52558d87952f8d6489c/proofs/bk9/Proof/ArrowTriangle.lean)
-- `information-game-theory`: [`proofs/book/ShoreCapacity.lean`](https://github.com/brianrabern/bkdb/blob/76e28962fcc5a87b8bc3b52558d87952f8d6489c/proofs/book/ShoreCapacity.lean)
-- `linear-representation`: [`proofs/book/NineSpin.lean`](https://github.com/brianrabern/bkdb/blob/76e28962fcc5a87b8bc3b52558d87952f8d6489c/proofs/book/NineSpin.lean)
-- `measure-dynamics`: [`proofs/bk9/Proof/Branch/Flow.lean`](https://github.com/brianrabern/bkdb/blob/76e28962fcc5a87b8bc3b52558d87952f8d6489c/proofs/bk9/Proof/Branch/Flow.lean)
-- `measure-dynamics`: [`proofs/book/Flow.lean`](https://github.com/brianrabern/bkdb/blob/76e28962fcc5a87b8bc3b52558d87952f8d6489c/proofs/book/Flow.lean)
-- `number-theory`: [`proofs/bk9-core/Proof/DensityArithmetic.lean`](https://github.com/brianrabern/bkdb/blob/76e28962fcc5a87b8bc3b52558d87952f8d6489c/proofs/bk9-core/Proof/DensityArithmetic.lean)
-- `number-theory`: [`proofs/bk9-core/Proof/Partition/Activation.lean`](https://github.com/brianrabern/bkdb/blob/76e28962fcc5a87b8bc3b52558d87952f8d6489c/proofs/bk9-core/Proof/Partition/Activation.lean)
-- `number-theory`: [`proofs/bk9-core/Proof/Partition/ActualLabelTests.lean`](https://github.com/brianrabern/bkdb/blob/76e28962fcc5a87b8bc3b52558d87952f8d6489c/proofs/bk9-core/Proof/Partition/ActualLabelTests.lean)
-- `open-conjectures`: [`proofs/bk9-core/AllDegrees.lean`](https://github.com/brianrabern/bkdb/blob/76e28962fcc5a87b8bc3b52558d87952f8d6489c/proofs/bk9-core/AllDegrees.lean)
-- `open-conjectures`: [`proofs/bk9-core/Audit.lean`](https://github.com/brianrabern/bkdb/blob/76e28962fcc5a87b8bc3b52558d87952f8d6489c/proofs/bk9-core/Audit.lean)
-- `open-conjectures`: [`proofs/bk9-core/BorodinKostochka.lean`](https://github.com/brianrabern/bkdb/blob/76e28962fcc5a87b8bc3b52558d87952f8d6489c/proofs/bk9-core/BorodinKostochka.lean)
+- `algebra`: [`proofs/bk9-core/Proof/GroupColour.lean`](https://github.com/brianrabern/bkdb/blob/6e8400b8cb6b281030da46b7794189fa06ed800a/proofs/bk9-core/Proof/GroupColour.lean)
+- `algebra`: [`proofs/bk9-core/Proof/LowGroups.lean`](https://github.com/brianrabern/bkdb/blob/6e8400b8cb6b281030da46b7794189fa06ed800a/proofs/bk9-core/Proof/LowGroups.lean)
+- `algebra`: [`proofs/bk9-core/Proof/NineGroups.lean`](https://github.com/brianrabern/bkdb/blob/6e8400b8cb6b281030da46b7794189fa06ed800a/proofs/bk9-core/Proof/NineGroups.lean)
+- `combinatorics`: [`proofs/bk9-core/Proof/BipartiteColour.lean`](https://github.com/brianrabern/bkdb/blob/6e8400b8cb6b281030da46b7794189fa06ed800a/proofs/bk9-core/Proof/BipartiteColour.lean)
+- `combinatorics`: [`proofs/bk9-core/Proof/CloneGraph.lean`](https://github.com/brianrabern/bkdb/blob/6e8400b8cb6b281030da46b7794189fa06ed800a/proofs/bk9-core/Proof/CloneGraph.lean)
+- `combinatorics`: [`proofs/bk9-core/Proof/FourthMatching.lean`](https://github.com/brianrabern/bkdb/blob/6e8400b8cb6b281030da46b7794189fa06ed800a/proofs/bk9-core/Proof/FourthMatching.lean)
+- `information-game-theory`: [`proofs/bk9-core/Proof/ArrowTriangle.lean`](https://github.com/brianrabern/bkdb/blob/6e8400b8cb6b281030da46b7794189fa06ed800a/proofs/bk9-core/Proof/ArrowTriangle.lean)
+- `information-game-theory`: [`proofs/bk9/Proof/ArrowTriangle.lean`](https://github.com/brianrabern/bkdb/blob/6e8400b8cb6b281030da46b7794189fa06ed800a/proofs/bk9/Proof/ArrowTriangle.lean)
+- `information-game-theory`: [`proofs/book/ShoreCapacity.lean`](https://github.com/brianrabern/bkdb/blob/6e8400b8cb6b281030da46b7794189fa06ed800a/proofs/book/ShoreCapacity.lean)
+- `linear-representation`: [`proofs/book/NineSpin.lean`](https://github.com/brianrabern/bkdb/blob/6e8400b8cb6b281030da46b7794189fa06ed800a/proofs/book/NineSpin.lean)
+- `measure-dynamics`: [`proofs/bk9/Proof/Branch/Flow.lean`](https://github.com/brianrabern/bkdb/blob/6e8400b8cb6b281030da46b7794189fa06ed800a/proofs/bk9/Proof/Branch/Flow.lean)
+- `measure-dynamics`: [`proofs/book/Flow.lean`](https://github.com/brianrabern/bkdb/blob/6e8400b8cb6b281030da46b7794189fa06ed800a/proofs/book/Flow.lean)
+- `number-theory`: [`proofs/bk9-core/Proof/DensityArithmetic.lean`](https://github.com/brianrabern/bkdb/blob/6e8400b8cb6b281030da46b7794189fa06ed800a/proofs/bk9-core/Proof/DensityArithmetic.lean)
+- `number-theory`: [`proofs/bk9-core/Proof/Partition/Activation.lean`](https://github.com/brianrabern/bkdb/blob/6e8400b8cb6b281030da46b7794189fa06ed800a/proofs/bk9-core/Proof/Partition/Activation.lean)
+- `number-theory`: [`proofs/bk9-core/Proof/Partition/ActualLabelTests.lean`](https://github.com/brianrabern/bkdb/blob/6e8400b8cb6b281030da46b7794189fa06ed800a/proofs/bk9-core/Proof/Partition/ActualLabelTests.lean)
+- `open-conjectures`: [`proofs/bk9-core/AllDegrees.lean`](https://github.com/brianrabern/bkdb/blob/6e8400b8cb6b281030da46b7794189fa06ed800a/proofs/bk9-core/AllDegrees.lean)
+- `open-conjectures`: [`proofs/bk9-core/Audit.lean`](https://github.com/brianrabern/bkdb/blob/6e8400b8cb6b281030da46b7794189fa06ed800a/proofs/bk9-core/Audit.lean)
+- `open-conjectures`: [`proofs/bk9-core/BorodinKostochka.lean`](https://github.com/brianrabern/bkdb/blob/6e8400b8cb6b281030da46b7794189fa06ed800a/proofs/bk9-core/BorodinKostochka.lean)

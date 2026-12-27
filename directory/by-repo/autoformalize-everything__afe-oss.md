@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/autoformalize-everything/afe-oss
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `6993d4705fbfe2592888dd5fcdd96aecc46fe627`
-- **Formal Proof Files:** `1,388` (out of `4,699` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/autoformalize-everything__afe-oss.jsonl.gz` (15.0 KB)
-- **Upstream Git Size:** `10.03 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T12:15:59Z`
+- **Pinned Commit (`master`):** `8523e90c206b230a66afeffee89a4322c9fce65d`
+- **Formal Proof Files:** `1,450` (out of `4,761` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/autoformalize-everything__afe-oss.jsonl.gz` (15.6 KB)
+- **Upstream Git Size:** `10.11 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:42:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch autoformalize-everything/afe-oss --dest .cache
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,176 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,238 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 166 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 33 |
 | [`algebra`](../by-domain/algebra.md) | 7 |
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch autoformalize-everything/afe-oss --dest .cache
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `projects` | 1,176 |
+| `formalized-papers-general` | `projects` | 1,238 |
 | `tensors-ml-gpu` | `projects` | 166 |
 | `computer-science-verification` | `projects` | 33 |
 | `algebra` | `projects` | 7 |
@@ -39,21 +39,21 @@ python3 scripts/gigalean.py fetch autoformalize-everything/afe-oss --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`projects/bzip2/bridge/fn/BZ2_decompress/HeaderFields.lean`](https://github.com/autoformalize-everything/afe-oss/blob/6993d4705fbfe2592888dd5fcdd96aecc46fe627/projects/bzip2/bridge/fn/BZ2_decompress/HeaderFields.lean)
-- `algebra`: [`projects/bzip2/bridge/fn/sendMTFValues/ChooseGroup.lean`](https://github.com/autoformalize-everything/afe-oss/blob/6993d4705fbfe2592888dd5fcdd96aecc46fe627/projects/bzip2/bridge/fn/sendMTFValues/ChooseGroup.lean)
-- `algebra`: [`projects/bzip2/bridge/fn/unRLE_obuf_to_output_FAST/Fields.lean`](https://github.com/autoformalize-everything/afe-oss/blob/6993d4705fbfe2592888dd5fcdd96aecc46fe627/projects/bzip2/bridge/fn/unRLE_obuf_to_output_FAST/Fields.lean)
-- `computer-science-verification`: [`projects/bzip2/bridge/fn/BZ2_bzDecompress/CountParser.lean`](https://github.com/autoformalize-everything/afe-oss/blob/6993d4705fbfe2592888dd5fcdd96aecc46fe627/projects/bzip2/bridge/fn/BZ2_bzDecompress/CountParser.lean)
-- `computer-science-verification`: [`projects/bzip2/bridge/fn/BZ2_bzDecompress/PassParser.lean`](https://github.com/autoformalize-everything/afe-oss/blob/6993d4705fbfe2592888dd5fcdd96aecc46fe627/projects/bzip2/bridge/fn/BZ2_bzDecompress/PassParser.lean)
-- `computer-science-verification`: [`projects/bzip2/checks/proofs/huffman.lean`](https://github.com/autoformalize-everything/afe-oss/blob/6993d4705fbfe2592888dd5fcdd96aecc46fe627/projects/bzip2/checks/proofs/huffman.lean)
-- `formalized-papers-general`: [`projects/bzip2/amd64/Bzip2Amd64/Call.lean`](https://github.com/autoformalize-everything/afe-oss/blob/6993d4705fbfe2592888dd5fcdd96aecc46fe627/projects/bzip2/amd64/Bzip2Amd64/Call.lean)
-- `formalized-papers-general`: [`projects/bzip2/amd64/Bzip2Amd64/Execution.lean`](https://github.com/autoformalize-everything/afe-oss/blob/6993d4705fbfe2592888dd5fcdd96aecc46fe627/projects/bzip2/amd64/Bzip2Amd64/Execution.lean)
-- `formalized-papers-general`: [`projects/bzip2/amd64/Bzip2Amd64/Instructions.lean`](https://github.com/autoformalize-everything/afe-oss/blob/6993d4705fbfe2592888dd5fcdd96aecc46fe627/projects/bzip2/amd64/Bzip2Amd64/Instructions.lean)
-- `hardware-circuits-zk`: [`projects/bzip2/bridge/fn/BZ2_decompress/SymbolsLookup.lean`](https://github.com/autoformalize-everything/afe-oss/blob/6993d4705fbfe2592888dd5fcdd96aecc46fe627/projects/bzip2/bridge/fn/BZ2_decompress/SymbolsLookup.lean)
-- `number-theory`: [`projects/bzip2/proofs/Bzip2/Proofs/Compress/Fallback/Partition.lean`](https://github.com/autoformalize-everything/afe-oss/blob/6993d4705fbfe2592888dd5fcdd96aecc46fe627/projects/bzip2/proofs/Bzip2/Proofs/Compress/Fallback/Partition.lean)
-- `number-theory`: [`projects/bzip2/proofs/Bzip2/Proofs/Compress/MainSort/Partition.lean`](https://github.com/autoformalize-everything/afe-oss/blob/6993d4705fbfe2592888dd5fcdd96aecc46fe627/projects/bzip2/proofs/Bzip2/Proofs/Compress/MainSort/Partition.lean)
-- `probability-statistics`: [`projects/bzip2/prooflib/fn/unRLE_obuf_to_output_FAST/RandomMore.lean`](https://github.com/autoformalize-everything/afe-oss/blob/6993d4705fbfe2592888dd5fcdd96aecc46fe627/projects/bzip2/prooflib/fn/unRLE_obuf_to_output_FAST/RandomMore.lean)
-- `probability-statistics`: [`projects/bzip2/prooflib/fn/unRLE_obuf_to_output_FAST/RandomWalk.lean`](https://github.com/autoformalize-everything/afe-oss/blob/6993d4705fbfe2592888dd5fcdd96aecc46fe627/projects/bzip2/prooflib/fn/unRLE_obuf_to_output_FAST/RandomWalk.lean)
-- `probability-statistics`: [`projects/bzip2/prooflib/fn/unRLE_obuf_to_output_FAST/RandomWrite.lean`](https://github.com/autoformalize-everything/afe-oss/blob/6993d4705fbfe2592888dd5fcdd96aecc46fe627/projects/bzip2/prooflib/fn/unRLE_obuf_to_output_FAST/RandomWrite.lean)
-- `tensors-ml-gpu`: [`projects/bzip2/leanmlir/Bzip2LeanMLIR.lean`](https://github.com/autoformalize-everything/afe-oss/blob/6993d4705fbfe2592888dd5fcdd96aecc46fe627/projects/bzip2/leanmlir/Bzip2LeanMLIR.lean)
-- `tensors-ml-gpu`: [`projects/bzip2/leanmlir/Bzip2LeanMLIR/Bits.lean`](https://github.com/autoformalize-everything/afe-oss/blob/6993d4705fbfe2592888dd5fcdd96aecc46fe627/projects/bzip2/leanmlir/Bzip2LeanMLIR/Bits.lean)
-- `tensors-ml-gpu`: [`projects/bzip2/leanmlir/Bzip2LeanMLIR/CFG.lean`](https://github.com/autoformalize-everything/afe-oss/blob/6993d4705fbfe2592888dd5fcdd96aecc46fe627/projects/bzip2/leanmlir/Bzip2LeanMLIR/CFG.lean)
+- `algebra`: [`projects/bzip2/bridge/fn/BZ2_decompress/HeaderFields.lean`](https://github.com/autoformalize-everything/afe-oss/blob/8523e90c206b230a66afeffee89a4322c9fce65d/projects/bzip2/bridge/fn/BZ2_decompress/HeaderFields.lean)
+- `algebra`: [`projects/bzip2/bridge/fn/sendMTFValues/ChooseGroup.lean`](https://github.com/autoformalize-everything/afe-oss/blob/8523e90c206b230a66afeffee89a4322c9fce65d/projects/bzip2/bridge/fn/sendMTFValues/ChooseGroup.lean)
+- `algebra`: [`projects/bzip2/bridge/fn/unRLE_obuf_to_output_FAST/Fields.lean`](https://github.com/autoformalize-everything/afe-oss/blob/8523e90c206b230a66afeffee89a4322c9fce65d/projects/bzip2/bridge/fn/unRLE_obuf_to_output_FAST/Fields.lean)
+- `computer-science-verification`: [`projects/bzip2/bridge/fn/BZ2_bzDecompress/CountParser.lean`](https://github.com/autoformalize-everything/afe-oss/blob/8523e90c206b230a66afeffee89a4322c9fce65d/projects/bzip2/bridge/fn/BZ2_bzDecompress/CountParser.lean)
+- `computer-science-verification`: [`projects/bzip2/bridge/fn/BZ2_bzDecompress/PassParser.lean`](https://github.com/autoformalize-everything/afe-oss/blob/8523e90c206b230a66afeffee89a4322c9fce65d/projects/bzip2/bridge/fn/BZ2_bzDecompress/PassParser.lean)
+- `computer-science-verification`: [`projects/bzip2/checks/proofs/huffman.lean`](https://github.com/autoformalize-everything/afe-oss/blob/8523e90c206b230a66afeffee89a4322c9fce65d/projects/bzip2/checks/proofs/huffman.lean)
+- `formalized-papers-general`: [`projects/bzip2/amd64/Bzip2Amd64/Call.lean`](https://github.com/autoformalize-everything/afe-oss/blob/8523e90c206b230a66afeffee89a4322c9fce65d/projects/bzip2/amd64/Bzip2Amd64/Call.lean)
+- `formalized-papers-general`: [`projects/bzip2/amd64/Bzip2Amd64/Execution.lean`](https://github.com/autoformalize-everything/afe-oss/blob/8523e90c206b230a66afeffee89a4322c9fce65d/projects/bzip2/amd64/Bzip2Amd64/Execution.lean)
+- `formalized-papers-general`: [`projects/bzip2/amd64/Bzip2Amd64/Instructions.lean`](https://github.com/autoformalize-everything/afe-oss/blob/8523e90c206b230a66afeffee89a4322c9fce65d/projects/bzip2/amd64/Bzip2Amd64/Instructions.lean)
+- `hardware-circuits-zk`: [`projects/bzip2/bridge/fn/BZ2_decompress/SymbolsLookup.lean`](https://github.com/autoformalize-everything/afe-oss/blob/8523e90c206b230a66afeffee89a4322c9fce65d/projects/bzip2/bridge/fn/BZ2_decompress/SymbolsLookup.lean)
+- `number-theory`: [`projects/bzip2/proofs/Bzip2/Proofs/Compress/Fallback/Partition.lean`](https://github.com/autoformalize-everything/afe-oss/blob/8523e90c206b230a66afeffee89a4322c9fce65d/projects/bzip2/proofs/Bzip2/Proofs/Compress/Fallback/Partition.lean)
+- `number-theory`: [`projects/bzip2/proofs/Bzip2/Proofs/Compress/MainSort/Partition.lean`](https://github.com/autoformalize-everything/afe-oss/blob/8523e90c206b230a66afeffee89a4322c9fce65d/projects/bzip2/proofs/Bzip2/Proofs/Compress/MainSort/Partition.lean)
+- `probability-statistics`: [`projects/bzip2/prooflib/fn/unRLE_obuf_to_output_FAST/RandomMore.lean`](https://github.com/autoformalize-everything/afe-oss/blob/8523e90c206b230a66afeffee89a4322c9fce65d/projects/bzip2/prooflib/fn/unRLE_obuf_to_output_FAST/RandomMore.lean)
+- `probability-statistics`: [`projects/bzip2/prooflib/fn/unRLE_obuf_to_output_FAST/RandomWalk.lean`](https://github.com/autoformalize-everything/afe-oss/blob/8523e90c206b230a66afeffee89a4322c9fce65d/projects/bzip2/prooflib/fn/unRLE_obuf_to_output_FAST/RandomWalk.lean)
+- `probability-statistics`: [`projects/bzip2/prooflib/fn/unRLE_obuf_to_output_FAST/RandomWrite.lean`](https://github.com/autoformalize-everything/afe-oss/blob/8523e90c206b230a66afeffee89a4322c9fce65d/projects/bzip2/prooflib/fn/unRLE_obuf_to_output_FAST/RandomWrite.lean)
+- `tensors-ml-gpu`: [`projects/bzip2/leanmlir/Bzip2LeanMLIR.lean`](https://github.com/autoformalize-everything/afe-oss/blob/8523e90c206b230a66afeffee89a4322c9fce65d/projects/bzip2/leanmlir/Bzip2LeanMLIR.lean)
+- `tensors-ml-gpu`: [`projects/bzip2/leanmlir/Bzip2LeanMLIR/Bits.lean`](https://github.com/autoformalize-everything/afe-oss/blob/8523e90c206b230a66afeffee89a4322c9fce65d/projects/bzip2/leanmlir/Bzip2LeanMLIR/Bits.lean)
+- `tensors-ml-gpu`: [`projects/bzip2/leanmlir/Bzip2LeanMLIR/CFG.lean`](https://github.com/autoformalize-everything/afe-oss/blob/8523e90c206b230a66afeffee89a4322c9fce65d/projects/bzip2/leanmlir/Bzip2LeanMLIR/CFG.lean)

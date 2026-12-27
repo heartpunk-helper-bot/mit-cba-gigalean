@@ -2,8 +2,8 @@
 
 Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.
 
-- **Total Formal Files:** `43,663`
-- **Contributing Repositories:** `285`
+- **Total Formal Files:** `43,931`
+- **Contributing Repositories:** `294`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain quantum-computation-info`
 
 ## Contributing Repositories
@@ -20,10 +20,10 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | [`primaryhosting/brockian-mathematics`](../by-repo/primaryhosting__brockian-mathematics.md) | 815 | 43,150 | `fd774550` |
 | [`xishan2024/lean-formalizations-8`](../by-repo/xishan2024__lean-formalizations-8.md) | 792 | 885 | `727c2d69` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 650 | 93,940 | `0c663552` |
-| [`Layr-Labs/shor-ecdlp-lean`](../by-repo/Layr-Labs__shor-ecdlp-lean.md) | 601 | 653 | `18588bb2` |
+| [`Layr-Labs/shor-ecdlp-lean`](../by-repo/Layr-Labs__shor-ecdlp-lean.md) | 599 | 651 | `8d04e35f` |
 | [`DakeBU/QuantumComputinglib-QuantumComputingBench`](../by-repo/DakeBU__QuantumComputinglib-QuantumComputingBench.md) | 516 | 516 | `795b07ef` |
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 469 | 74,398 | `1bfed6b6` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 438 | 122,764 | `e022ef93` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 439 | 122,916 | `c24ab6fd` |
 | [`Timeroot/Lean-QuantumInfo`](../by-repo/Timeroot__Lean-QuantumInfo.md) | 410 | 410 | `94d3fdd8` |
 | [`tejasvi/surface-code-matching-threshold-theorem-1-1-lean`](../by-repo/tejasvi__surface-code-matching-threshold-theorem-1-1-lean.md) | 400 | 435 | `0013b580` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 378 | 348,276 | `a0acd89e` |
@@ -44,12 +44,12 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | `MIPRE` | 757 |
 | `Vienna35` | 655 |
 | `QEC` | 632 |
-| `ShorECDLP` | 598 |
+| `ShorECDLP` | 596 |
 | `Development` | 595 |
 | `formal` | 573 |
 | `Root` | 506 |
 | `CFSG` | 462 |
-| `LeanPool` | 442 |
+| `LeanPool` | 443 |
 | `QuantumLib` | 408 |
 | `Theory` | 355 |
 | `library` | 297 |

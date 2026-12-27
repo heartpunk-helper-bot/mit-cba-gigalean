@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `24976ca98e16b2130c8c7e595792d9fcb474be86`
 - **Formal Proof Files:** `332` (out of `626` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/timbrigham__ZeroParadox.jsonl.gz` (4.8 KB)
-- **Upstream Git Size:** `103.97 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T02:28:06Z`
+- **Upstream Git Size:** `93.58 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T16:04:04Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

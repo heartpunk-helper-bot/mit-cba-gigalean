@@ -2,24 +2,24 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `246,015`
-- **Contributing Repositories:** `1207`
+- **Total Formal Files:** `250,295`
+- **Contributing Repositories:** `1274`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 47,280 | 81,482 | `9e4c8d76` |
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 26,915 | 83,431 | `ff517bce` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 26,915 | 83,431 | `771a35a0` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 26,860 | 228,491 | `a41915e0` |
 | [`joangorting/lean-danish-law`](../by-repo/joangorting__lean-danish-law.md) | 16,479 | 16,611 | `da4d744d` |
-| [`kumori-ai/sparebrains`](../by-repo/kumori-ai__sparebrains.md) | 9,735 | 12,710 | `c0fde5d7` |
+| [`kumori-ai/sparebrains`](../by-repo/kumori-ai__sparebrains.md) | 9,735 | 12,710 | `3df64919` |
 | [`opencompl/lean-mlir`](../by-repo/opencompl__lean-mlir.md) | 9,446 | 9,449 | `b8c4a771` |
 | [`lexifina/lean-tax-models`](../by-repo/lexifina__lean-tax-models.md) | 6,370 | 6,515 | `4771f36b` |
 | [`TensorLean/TensorLean.proof`](../by-repo/TensorLean__TensorLean.proof.md) | 6,347 | 6,349 | `948dc9e9` |
 | [`kaminskypavel/lean-israeli-law`](../by-repo/kaminskypavel__lean-israeli-law.md) | 6,248 | 6,248 | `f2595bb0` |
 | [`qinz1yang/PaperLean`](../by-repo/qinz1yang__PaperLean.md) | 5,053 | 7,775 | `3caabda9` |
-| [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 3,750 | 3,802 | `a51e5e56` |
+| [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 3,760 | 3,812 | `49b9643b` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 3,745 | 93,940 | `0c663552` |
 | [`builtin-pb/Lachesis`](../by-repo/builtin-pb__Lachesis.md) | 3,351 | 3,614 | `4c6a6783` |
 | [`pmaronow/sk-mean-bias-palomar`](../by-repo/pmaronow__sk-mean-bias-palomar.md) | 3,263 | 4,634 | `7601a9d5` |
@@ -41,17 +41,17 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `CFSG` | 11,082 |
 | `verified` | 9,301 |
 | `SSA` | 9,253 |
-| `tests` | 6,568 |
+| `tests` | 6,575 |
 | `global` | 6,288 |
 | `Book` | 6,245 |
-| `formal` | 4,827 |
+| `formal` | 4,904 |
 | `Theorems` | 4,544 |
 | `Solutions` | 4,191 |
-| `TNLean` | 3,749 |
+| `TNLean` | 3,759 |
+| `proofs` | 3,559 |
 | `Lachesis` | 3,351 |
 | `Vendor` | 2,788 |
-| `vendor` | 2,739 |
-| `proofs` | 2,644 |
+| `vendor` | 2,741 |
 | `Theory` | 2,116 |
 
 ## Sample Indexed Modules

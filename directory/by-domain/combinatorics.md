@@ -2,15 +2,15 @@
 
 Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids.
 
-- **Total Formal Files:** `642,423`
-- **Contributing Repositories:** `2059`
+- **Total Formal Files:** `659,349`
+- **Contributing Repositories:** `2141`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain combinatorics`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 61,109 | 223,130 | `c3afe27d` |
 | [`epoch-research/LeanOpenProblems-results`](../by-repo/epoch-research__LeanOpenProblems-results.md) | 60,485 | 90,786 | `92d87bf2` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 59,667 | 220,627 | `6c5fe9f9` |
 | [`slitsey/catalan-irrationality-measure`](../by-repo/slitsey__catalan-irrationality-measure.md) | 30,781 | 32,178 | `9bd730ab` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 25,663 | 348,276 | `a0acd89e` |
 | [`plby/lean-proofs`](../by-repo/plby__lean-proofs.md) | 25,618 | 43,587 | `8822f7dd` |
@@ -22,8 +22,8 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 | [`methuku-git-hub/erdos-nesetril-lean-blocks-338-345`](../by-repo/methuku-git-hub__erdos-nesetril-lean-blocks-338-345.md) | 12,200 | 12,480 | `bd6ceecb` |
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 11,950 | 356,344 | `4934c65b` |
 | [`sxlxc/dch`](../by-repo/sxlxc__dch.md) | 11,756 | 12,202 | `5d763022` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 11,499 | 40,944 | `e5b84ca3` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 10,155 | 122,764 | `e022ef93` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 11,513 | 41,026 | `c506a702` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 10,157 | 122,916 | `c24ab6fd` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 9,984 | 175,187 | `7cbf7a0c` |
 | [`methuku-git-hub/erdos-nesetril-lean`](../by-repo/methuku-git-hub__erdos-nesetril-lean.md) | 9,951 | 9,958 | `9b8a972a` |
 | [`methuku-git-hub/erdos-nesetril-lean-blocks-346-350`](../by-repo/methuku-git-hub__erdos-nesetril-lean-blocks-346-350.md) | 9,844 | 10,095 | `10d89638` |
@@ -35,20 +35,20 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 |---|---:|
 | `EN` | 65,068 |
 | `runs` | 60,543 |
-| `proofs` | 36,495 |
-| `reductions` | 26,963 |
+| `proofs` | 37,882 |
+| `reductions` | 27,536 |
 | `latest` | 24,680 |
 | `Erdos64` | 20,099 |
 | `library` | 19,672 |
-| `archive` | 17,151 |
+| `archive` | 17,152 |
 | `openai-math` | 14,850 |
 | `Oberwolfach` | 13,426 |
-| `Combinatorics` | 12,732 |
+| `Combinatorics` | 12,955 |
 | `DCH` | 11,752 |
-| `LeanPool` | 10,859 |
+| `LeanPool` | 10,861 |
 | `_ports` | 10,713 |
-| `D5` | 9,775 |
-| `problems` | 9,111 |
+| `problems` | 9,793 |
+| `D5` | 9,785 |
 | `Development` | 7,889 |
 | `formal-papers` | 7,780 |
 | `preprints` | 7,623 |
@@ -56,15 +56,15 @@ Extremal, enumerative, additive combinatorics, graphs, hypergraphs, and matroids
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/AP/Three/Behrend.lean`](https://github.com/TauCetiProject/TauCeti/blob/0866f4ca4376c22740f60d03a65c2e3929b4d4f4/TauCeti/Combinatorics/Additive/AP/Three/Behrend.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/AP/Three/DensityIncrement.lean`](https://github.com/TauCetiProject/TauCeti/blob/0866f4ca4376c22740f60d03a65c2e3929b4d4f4/TauCeti/Combinatorics/Additive/AP/Three/DensityIncrement.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/AP/Three/Fourier.lean`](https://github.com/TauCetiProject/TauCeti/blob/0866f4ca4376c22740f60d03a65c2e3929b4d4f4/TauCeti/Combinatorics/Additive/AP/Three/Fourier.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/AP/Three/Meshulam.lean`](https://github.com/TauCetiProject/TauCeti/blob/0866f4ca4376c22740f60d03a65c2e3929b4d4f4/TauCeti/Combinatorics/Additive/AP/Three/Meshulam.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/AP/Three/PolynomialMethod.lean`](https://github.com/TauCetiProject/TauCeti/blob/0866f4ca4376c22740f60d03a65c2e3929b4d4f4/TauCeti/Combinatorics/Additive/AP/Three/PolynomialMethod.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/AvoidingSubset.lean`](https://github.com/TauCetiProject/TauCeti/blob/0866f4ca4376c22740f60d03a65c2e3929b4d4f4/TauCeti/Combinatorics/Additive/AvoidingSubset.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/Expansion.lean`](https://github.com/TauCetiProject/TauCeti/blob/0866f4ca4376c22740f60d03a65c2e3929b4d4f4/TauCeti/Combinatorics/Additive/Expansion.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/Fourier/Bogolyubov.lean`](https://github.com/TauCetiProject/TauCeti/blob/0866f4ca4376c22740f60d03a65c2e3929b4d4f4/TauCeti/Combinatorics/Additive/Fourier/Bogolyubov.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/Fourier/CharSum.lean`](https://github.com/TauCetiProject/TauCeti/blob/0866f4ca4376c22740f60d03a65c2e3929b4d4f4/TauCeti/Combinatorics/Additive/Fourier/CharSum.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/Fourier/Fiber.lean`](https://github.com/TauCetiProject/TauCeti/blob/0866f4ca4376c22740f60d03a65c2e3929b4d4f4/TauCeti/Combinatorics/Additive/Fourier/Fiber.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/FreeIntegers.lean`](https://github.com/TauCetiProject/TauCeti/blob/0866f4ca4376c22740f60d03a65c2e3929b4d4f4/TauCeti/Combinatorics/Additive/FreeIntegers.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/GeneralizedProgression.lean`](https://github.com/TauCetiProject/TauCeti/blob/0866f4ca4376c22740f60d03a65c2e3929b4d4f4/TauCeti/Combinatorics/Additive/GeneralizedProgression.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/AP/Three/Behrend.lean`](https://github.com/TauCetiProject/TauCeti/blob/47b8dff129a73cc13dc623c8148b27374112d02d/TauCeti/Combinatorics/Additive/AP/Three/Behrend.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/AP/Three/DensityIncrement.lean`](https://github.com/TauCetiProject/TauCeti/blob/47b8dff129a73cc13dc623c8148b27374112d02d/TauCeti/Combinatorics/Additive/AP/Three/DensityIncrement.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/AP/Three/Fourier.lean`](https://github.com/TauCetiProject/TauCeti/blob/47b8dff129a73cc13dc623c8148b27374112d02d/TauCeti/Combinatorics/Additive/AP/Three/Fourier.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/AP/Three/Meshulam.lean`](https://github.com/TauCetiProject/TauCeti/blob/47b8dff129a73cc13dc623c8148b27374112d02d/TauCeti/Combinatorics/Additive/AP/Three/Meshulam.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/AP/Three/PolynomialMethod.lean`](https://github.com/TauCetiProject/TauCeti/blob/47b8dff129a73cc13dc623c8148b27374112d02d/TauCeti/Combinatorics/Additive/AP/Three/PolynomialMethod.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/AvoidingSubset.lean`](https://github.com/TauCetiProject/TauCeti/blob/47b8dff129a73cc13dc623c8148b27374112d02d/TauCeti/Combinatorics/Additive/AvoidingSubset.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/Expansion.lean`](https://github.com/TauCetiProject/TauCeti/blob/47b8dff129a73cc13dc623c8148b27374112d02d/TauCeti/Combinatorics/Additive/Expansion.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/Fourier/Bogolyubov.lean`](https://github.com/TauCetiProject/TauCeti/blob/47b8dff129a73cc13dc623c8148b27374112d02d/TauCeti/Combinatorics/Additive/Fourier/Bogolyubov.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/Fourier/CharSum.lean`](https://github.com/TauCetiProject/TauCeti/blob/47b8dff129a73cc13dc623c8148b27374112d02d/TauCeti/Combinatorics/Additive/Fourier/CharSum.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/Fourier/Fiber.lean`](https://github.com/TauCetiProject/TauCeti/blob/47b8dff129a73cc13dc623c8148b27374112d02d/TauCeti/Combinatorics/Additive/Fourier/Fiber.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/FreeIntegers.lean`](https://github.com/TauCetiProject/TauCeti/blob/47b8dff129a73cc13dc623c8148b27374112d02d/TauCeti/Combinatorics/Additive/FreeIntegers.lean)
+- [`TauCetiProject/TauCeti` `TauCeti/Combinatorics/Additive/GeneralizedProgression.lean`](https://github.com/TauCetiProject/TauCeti/blob/47b8dff129a73cc13dc623c8148b27374112d02d/TauCeti/Combinatorics/Additive/GeneralizedProgression.lean)

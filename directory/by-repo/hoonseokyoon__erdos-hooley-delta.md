@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/hoonseokyoon/erdos-hooley-delta
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b31f93f83a7e957d95fa9079b76703c9d460f7a1`
+- **Pinned Commit (`main`):** `0a7c992d1ae09cbee35c13ee5bf2546fd47871e4`
 - **Formal Proof Files:** `952` (out of `963` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hoonseokyoon__erdos-hooley-delta.jsonl.gz` (8.7 KB)
 - **Upstream Git Size:** `1.57 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-26T06:04:29Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-27T17:43:59Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp orders of the Erdős–Hooley Δ-function and resolution of FGK Conjectures 1 and 2.
 
 ## Agent Commands
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch hoonseokyoon/erdos-hooley-delta --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Challenge.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/b31f93f83a7e957d95fa9079b76703c9d460f7a1/Challenge.lean)
-- `algebra`: [`Rigidity/AnnularGeometric.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/b31f93f83a7e957d95fa9079b76703c9d460f7a1/Rigidity/AnnularGeometric.lean)
-- `algebra`: [`Rigidity/AnnularNorm.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/b31f93f83a7e957d95fa9079b76703c9d460f7a1/Rigidity/AnnularNorm.lean)
-- `algebraic-geometry`: [`Rigidity/IntLiftDivisor.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/b31f93f83a7e957d95fa9079b76703c9d460f7a1/Rigidity/IntLiftDivisor.lean)
-- `algebraic-geometry`: [`Rigidity/LowerDivisor.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/b31f93f83a7e957d95fa9079b76703c9d460f7a1/Rigidity/LowerDivisor.lean)
-- `analysis`: [`Rigidity/SpectralAlternative.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/b31f93f83a7e957d95fa9079b76703c9d460f7a1/Rigidity/SpectralAlternative.lean)
-- `analysis`: [`Rigidity/SpectralCompute.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/b31f93f83a7e957d95fa9079b76703c9d460f7a1/Rigidity/SpectralCompute.lean)
-- `analysis`: [`Rigidity/SpectralCritical.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/b31f93f83a7e957d95fa9079b76703c9d460f7a1/Rigidity/SpectralCritical.lean)
-- `combinatorics`: [`Rigidity/LowerOrderPermutation.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/b31f93f83a7e957d95fa9079b76703c9d460f7a1/Rigidity/LowerOrderPermutation.lean)
-- `combinatorics`: [`Rigidity/LowerQuantLattice.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/b31f93f83a7e957d95fa9079b76703c9d460f7a1/Rigidity/LowerQuantLattice.lean)
-- `geometry-topology`: [`Rigidity/SharpAffine.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/b31f93f83a7e957d95fa9079b76703c9d460f7a1/Rigidity/SharpAffine.lean)
-- `information-game-theory`: [`Rigidity/Entropy.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/b31f93f83a7e957d95fa9079b76703c9d460f7a1/Rigidity/Entropy.lean)
-- `information-game-theory`: [`Rigidity/EntropyTopology.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/b31f93f83a7e957d95fa9079b76703c9d460f7a1/Rigidity/EntropyTopology.lean)
-- `information-game-theory`: [`Rigidity/GradeEntropy.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/b31f93f83a7e957d95fa9079b76703c9d460f7a1/Rigidity/GradeEntropy.lean)
-- `linear-representation`: [`Rigidity/CertMatrix.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/b31f93f83a7e957d95fa9079b76703c9d460f7a1/Rigidity/CertMatrix.lean)
-- `linear-representation`: [`Rigidity/CertMatrixRoot.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/b31f93f83a7e957d95fa9079b76703c9d460f7a1/Rigidity/CertMatrixRoot.lean)
-- `linear-representation`: [`Rigidity/FineMatrix.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/b31f93f83a7e957d95fa9079b76703c9d460f7a1/Rigidity/FineMatrix.lean)
-- `measure-dynamics`: [`Rigidity/SharpFlow.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/b31f93f83a7e957d95fa9079b76703c9d460f7a1/Rigidity/SharpFlow.lean)
+- `algebra`: [`Challenge.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/0a7c992d1ae09cbee35c13ee5bf2546fd47871e4/Challenge.lean)
+- `algebra`: [`Rigidity/AnnularGeometric.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/0a7c992d1ae09cbee35c13ee5bf2546fd47871e4/Rigidity/AnnularGeometric.lean)
+- `algebra`: [`Rigidity/AnnularNorm.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/0a7c992d1ae09cbee35c13ee5bf2546fd47871e4/Rigidity/AnnularNorm.lean)
+- `algebraic-geometry`: [`Rigidity/IntLiftDivisor.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/0a7c992d1ae09cbee35c13ee5bf2546fd47871e4/Rigidity/IntLiftDivisor.lean)
+- `algebraic-geometry`: [`Rigidity/LowerDivisor.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/0a7c992d1ae09cbee35c13ee5bf2546fd47871e4/Rigidity/LowerDivisor.lean)
+- `analysis`: [`Rigidity/SpectralAlternative.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/0a7c992d1ae09cbee35c13ee5bf2546fd47871e4/Rigidity/SpectralAlternative.lean)
+- `analysis`: [`Rigidity/SpectralCompute.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/0a7c992d1ae09cbee35c13ee5bf2546fd47871e4/Rigidity/SpectralCompute.lean)
+- `analysis`: [`Rigidity/SpectralCritical.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/0a7c992d1ae09cbee35c13ee5bf2546fd47871e4/Rigidity/SpectralCritical.lean)
+- `combinatorics`: [`Rigidity/LowerOrderPermutation.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/0a7c992d1ae09cbee35c13ee5bf2546fd47871e4/Rigidity/LowerOrderPermutation.lean)
+- `combinatorics`: [`Rigidity/LowerQuantLattice.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/0a7c992d1ae09cbee35c13ee5bf2546fd47871e4/Rigidity/LowerQuantLattice.lean)
+- `geometry-topology`: [`Rigidity/SharpAffine.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/0a7c992d1ae09cbee35c13ee5bf2546fd47871e4/Rigidity/SharpAffine.lean)
+- `information-game-theory`: [`Rigidity/Entropy.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/0a7c992d1ae09cbee35c13ee5bf2546fd47871e4/Rigidity/Entropy.lean)
+- `information-game-theory`: [`Rigidity/EntropyTopology.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/0a7c992d1ae09cbee35c13ee5bf2546fd47871e4/Rigidity/EntropyTopology.lean)
+- `information-game-theory`: [`Rigidity/GradeEntropy.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/0a7c992d1ae09cbee35c13ee5bf2546fd47871e4/Rigidity/GradeEntropy.lean)
+- `linear-representation`: [`Rigidity/CertMatrix.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/0a7c992d1ae09cbee35c13ee5bf2546fd47871e4/Rigidity/CertMatrix.lean)
+- `linear-representation`: [`Rigidity/CertMatrixRoot.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/0a7c992d1ae09cbee35c13ee5bf2546fd47871e4/Rigidity/CertMatrixRoot.lean)
+- `linear-representation`: [`Rigidity/FineMatrix.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/0a7c992d1ae09cbee35c13ee5bf2546fd47871e4/Rigidity/FineMatrix.lean)
+- `measure-dynamics`: [`Rigidity/SharpFlow.lean`](https://github.com/hoonseokyoon/erdos-hooley-delta/blob/0a7c992d1ae09cbee35c13ee5bf2546fd47871e4/Rigidity/SharpFlow.lean)

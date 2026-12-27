@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/QuAIR/Lean-QIT
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `33e5c5b787646805108ef2fffdb4d411f4c4a056`
+- **Pinned Commit (`main`):** `a69557f2e9773ce9a5d061212670928350b05799`
 - **Formal Proof Files:** `515` (out of `526` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/QuAIR__Lean-QIT.jsonl.gz` (6.9 KB)
-- **Upstream Git Size:** `25.32 MB` | **Stars:** `25` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-27T12:15:50Z`
+- **Upstream Git Size:** `27.42 MB` | **Stars:** `25` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-27T16:09:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch QuAIR/Lean-QIT --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`QIT/Information/Renyi/ConditionalSandwichedRenyiClassicalConditioning/BlockAlgebra.lean`](https://github.com/QuAIR/Lean-QIT/blob/33e5c5b787646805108ef2fffdb4d411f4c4a056/QIT/Information/Renyi/ConditionalSandwichedRenyiClassicalConditioning/BlockAlgebra.lean)
-- `analysis`: [`QIT/Asymptotic.lean`](https://github.com/QuAIR/Lean-QIT/blob/33e5c5b787646805108ef2fffdb4d411f4c4a056/QIT/Asymptotic.lean)
-- `analysis`: [`QIT/Asymptotic/AEP.lean`](https://github.com/QuAIR/Lean-QIT/blob/33e5c5b787646805108ef2fffdb4d411f4c4a056/QIT/Asymptotic/AEP.lean)
-- `analysis`: [`QIT/Asymptotic/ClassicalTypicality.lean`](https://github.com/QuAIR/Lean-QIT/blob/33e5c5b787646805108ef2fffdb4d411f4c4a056/QIT/Asymptotic/ClassicalTypicality.lean)
-- `combinatorics`: [`QIT/Protocols/ReverseShannon/Simulation/PermutationBlocks.lean`](https://github.com/QuAIR/Lean-QIT/blob/33e5c5b787646805108ef2fffdb4d411f4c4a056/QIT/Protocols/ReverseShannon/Simulation/PermutationBlocks.lean)
-- `combinatorics`: [`QIT/Protocols/ReverseShannon/Simulation/PermutationControl.lean`](https://github.com/QuAIR/Lean-QIT/blob/33e5c5b787646805108ef2fffdb4d411f4c4a056/QIT/Protocols/ReverseShannon/Simulation/PermutationControl.lean)
-- `combinatorics`: [`QIT/Protocols/ReverseShannon/Simulation/PermutationLift.lean`](https://github.com/QuAIR/Lean-QIT/blob/33e5c5b787646805108ef2fffdb4d411f4c4a056/QIT/Protocols/ReverseShannon/Simulation/PermutationLift.lean)
-- `computer-science-verification`: [`QIT/Coding/EntanglementAssisted/Asymptotic/ProtocolLifting.lean`](https://github.com/QuAIR/Lean-QIT/blob/33e5c5b787646805108ef2fffdb4d411f4c4a056/QIT/Coding/EntanglementAssisted/Asymptotic/ProtocolLifting.lean)
-- `computer-science-verification`: [`QIT/HigherOrder/Comb/Compression.lean`](https://github.com/QuAIR/Lean-QIT/blob/33e5c5b787646805108ef2fffdb4d411f4c4a056/QIT/HigherOrder/Comb/Compression.lean)
-- `computer-science-verification`: [`QIT/Protocols/ReverseShannon/Simulation/SimulationProtocol.lean`](https://github.com/QuAIR/Lean-QIT/blob/33e5c5b787646805108ef2fffdb4d411f4c4a056/QIT/Protocols/ReverseShannon/Simulation/SimulationProtocol.lean)
-- `formalized-papers-general`: [`QIT.lean`](https://github.com/QuAIR/Lean-QIT/blob/33e5c5b787646805108ef2fffdb4d411f4c4a056/QIT.lean)
-- `formalized-papers-general`: [`QIT/Channels.lean`](https://github.com/QuAIR/Lean-QIT/blob/33e5c5b787646805108ef2fffdb4d411f4c4a056/QIT/Channels.lean)
-- `formalized-papers-general`: [`QIT/Channels/CoIsometry.lean`](https://github.com/QuAIR/Lean-QIT/blob/33e5c5b787646805108ef2fffdb4d411f4c4a056/QIT/Channels/CoIsometry.lean)
-- `geometry-topology`: [`QIT/Measurements/Projective.lean`](https://github.com/QuAIR/Lean-QIT/blob/33e5c5b787646805108ef2fffdb4d411f4c4a056/QIT/Measurements/Projective.lean)
-- `geometry-topology`: [`QIT/Nonlocality/ProjectiveRealization.lean`](https://github.com/QuAIR/Lean-QIT/blob/33e5c5b787646805108ef2fffdb4d411f4c4a056/QIT/Nonlocality/ProjectiveRealization.lean)
-- `geometry-topology`: [`QIT/Protocols/StateSplitting/ProjectiveDecode.lean`](https://github.com/QuAIR/Lean-QIT/blob/33e5c5b787646805108ef2fffdb4d411f4c4a056/QIT/Protocols/StateSplitting/ProjectiveDecode.lean)
-- `hardware-circuits-zk`: [`QIT/Channels/Superchannel/Circuit.lean`](https://github.com/QuAIR/Lean-QIT/blob/33e5c5b787646805108ef2fffdb4d411f4c4a056/QIT/Channels/Superchannel/Circuit.lean)
-- `hardware-circuits-zk`: [`QIT/HigherOrder/Superchannel/MemoryCircuit.lean`](https://github.com/QuAIR/Lean-QIT/blob/33e5c5b787646805108ef2fffdb4d411f4c4a056/QIT/HigherOrder/Superchannel/MemoryCircuit.lean)
+- `algebra`: [`QIT/Information/Renyi/ConditionalSandwichedRenyiClassicalConditioning/BlockAlgebra.lean`](https://github.com/QuAIR/Lean-QIT/blob/a69557f2e9773ce9a5d061212670928350b05799/QIT/Information/Renyi/ConditionalSandwichedRenyiClassicalConditioning/BlockAlgebra.lean)
+- `analysis`: [`QIT/Asymptotic.lean`](https://github.com/QuAIR/Lean-QIT/blob/a69557f2e9773ce9a5d061212670928350b05799/QIT/Asymptotic.lean)
+- `analysis`: [`QIT/Asymptotic/AEP.lean`](https://github.com/QuAIR/Lean-QIT/blob/a69557f2e9773ce9a5d061212670928350b05799/QIT/Asymptotic/AEP.lean)
+- `analysis`: [`QIT/Asymptotic/ClassicalTypicality.lean`](https://github.com/QuAIR/Lean-QIT/blob/a69557f2e9773ce9a5d061212670928350b05799/QIT/Asymptotic/ClassicalTypicality.lean)
+- `combinatorics`: [`QIT/Protocols/ReverseShannon/Simulation/PermutationBlocks.lean`](https://github.com/QuAIR/Lean-QIT/blob/a69557f2e9773ce9a5d061212670928350b05799/QIT/Protocols/ReverseShannon/Simulation/PermutationBlocks.lean)
+- `combinatorics`: [`QIT/Protocols/ReverseShannon/Simulation/PermutationControl.lean`](https://github.com/QuAIR/Lean-QIT/blob/a69557f2e9773ce9a5d061212670928350b05799/QIT/Protocols/ReverseShannon/Simulation/PermutationControl.lean)
+- `combinatorics`: [`QIT/Protocols/ReverseShannon/Simulation/PermutationLift.lean`](https://github.com/QuAIR/Lean-QIT/blob/a69557f2e9773ce9a5d061212670928350b05799/QIT/Protocols/ReverseShannon/Simulation/PermutationLift.lean)
+- `computer-science-verification`: [`QIT/Coding/EntanglementAssisted/Asymptotic/ProtocolLifting.lean`](https://github.com/QuAIR/Lean-QIT/blob/a69557f2e9773ce9a5d061212670928350b05799/QIT/Coding/EntanglementAssisted/Asymptotic/ProtocolLifting.lean)
+- `computer-science-verification`: [`QIT/HigherOrder/Comb/Compression.lean`](https://github.com/QuAIR/Lean-QIT/blob/a69557f2e9773ce9a5d061212670928350b05799/QIT/HigherOrder/Comb/Compression.lean)
+- `computer-science-verification`: [`QIT/Protocols/ReverseShannon/Simulation/SimulationProtocol.lean`](https://github.com/QuAIR/Lean-QIT/blob/a69557f2e9773ce9a5d061212670928350b05799/QIT/Protocols/ReverseShannon/Simulation/SimulationProtocol.lean)
+- `formalized-papers-general`: [`QIT.lean`](https://github.com/QuAIR/Lean-QIT/blob/a69557f2e9773ce9a5d061212670928350b05799/QIT.lean)
+- `formalized-papers-general`: [`QIT/Channels.lean`](https://github.com/QuAIR/Lean-QIT/blob/a69557f2e9773ce9a5d061212670928350b05799/QIT/Channels.lean)
+- `formalized-papers-general`: [`QIT/Channels/CoIsometry.lean`](https://github.com/QuAIR/Lean-QIT/blob/a69557f2e9773ce9a5d061212670928350b05799/QIT/Channels/CoIsometry.lean)
+- `geometry-topology`: [`QIT/Measurements/Projective.lean`](https://github.com/QuAIR/Lean-QIT/blob/a69557f2e9773ce9a5d061212670928350b05799/QIT/Measurements/Projective.lean)
+- `geometry-topology`: [`QIT/Nonlocality/ProjectiveRealization.lean`](https://github.com/QuAIR/Lean-QIT/blob/a69557f2e9773ce9a5d061212670928350b05799/QIT/Nonlocality/ProjectiveRealization.lean)
+- `geometry-topology`: [`QIT/Protocols/StateSplitting/ProjectiveDecode.lean`](https://github.com/QuAIR/Lean-QIT/blob/a69557f2e9773ce9a5d061212670928350b05799/QIT/Protocols/StateSplitting/ProjectiveDecode.lean)
+- `hardware-circuits-zk`: [`QIT/Channels/Superchannel/Circuit.lean`](https://github.com/QuAIR/Lean-QIT/blob/a69557f2e9773ce9a5d061212670928350b05799/QIT/Channels/Superchannel/Circuit.lean)
+- `hardware-circuits-zk`: [`QIT/HigherOrder/Superchannel/MemoryCircuit.lean`](https://github.com/QuAIR/Lean-QIT/blob/a69557f2e9773ce9a5d061212670928350b05799/QIT/HigherOrder/Superchannel/MemoryCircuit.lean)
