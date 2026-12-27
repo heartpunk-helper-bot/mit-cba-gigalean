@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9234bb23be6214f3de8d437aaf93579053c988e9`
 - **Formal Proof Files:** `107` (out of `127` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LeanMachineLearning__LML.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `7.19 MB` | **Stars:** `56` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `7.48 MB` | **Stars:** `56` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-26T12:15:19Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

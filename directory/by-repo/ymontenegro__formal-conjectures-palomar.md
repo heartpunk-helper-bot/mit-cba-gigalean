@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ymontenegro/formal-conjectures-palomar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a212810cb77bf1f318834c642a364f569af80057`
-- **Formal Proof Files:** `181` (out of `298` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/ymontenegro__formal-conjectures-palomar.jsonl.gz` (2.6 KB)
-- **Upstream Git Size:** `545.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T10:09:49Z`
+- **Pinned Commit (`main`):** `b5c448a4b4e5a385cee5526d94e0a82e312140e9`
+- **Formal Proof Files:** `201` (out of `332` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/ymontenegro__formal-conjectures-palomar.jsonl.gz` (2.9 KB)
+- **Upstream Git Size:** `614.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T00:34:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (3 entries) — Induced non-separating paths in 3-connected graphs.
 
 ## Agent Commands
@@ -18,12 +18,12 @@ python3 scripts/gigalean.py fetch ymontenegro/formal-conjectures-palomar --dest 
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`open-conjectures`](../by-domain/open-conjectures.md) | 152 |
+| [`open-conjectures`](../by-domain/open-conjectures.md) | 159 |
 | [`number-theory`](../by-domain/number-theory.md) | 15 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 12 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 7 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 3 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 5 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 2 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 1 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1 |
 
 ## Top Subareas
@@ -32,6 +32,7 @@ python3 scripts/gigalean.py fetch ymontenegro/formal-conjectures-palomar --dest 
 | `open-conjectures` | `lovasz-path-removal-edge` | 47 |
 | `open-conjectures` | `conway-sloane-tetralattices` | 13 |
 | `open-conjectures` | `lovasz-path-removal-two` | 13 |
+| `optimization-numerical` | `nash-williams-strong-orientation` | 11 |
 | `open-conjectures` | `adam-conjecture` | 10 |
 | `open-conjectures` | `clouds-continuum` | 10 |
 | `open-conjectures` | `danielewski-surfaces` | 10 |
@@ -39,6 +40,7 @@ python3 scripts/gigalean.py fetch ymontenegro/formal-conjectures-palomar --dest 
 | `open-conjectures` | `mader-s-paths` | 9 |
 | `open-conjectures` | `peak-nesting-ulc` | 9 |
 | `hardware-circuits-zk` | `gallai-circuit-cover` | 7 |
+| `open-conjectures` | `lucchesi-younger-weighted` | 7 |
 | `open-conjectures` | `tutte-bicubic-counterexample` | 7 |
 | `open-conjectures` | `two-point-sets` | 7 |
 | `open-conjectures` | `two-tough-nonhamiltonian` | 7 |
@@ -47,24 +49,24 @@ python3 scripts/gigalean.py fetch ymontenegro/formal-conjectures-palomar --dest 
 | `open-conjectures` | `lovasz-path-removal` | 4 |
 | `combinatorics` | `adam-conjecture` | 1 |
 | `tensors-ml-gpu` | `danielewski-surfaces` | 1 |
-| `theoretical-physics-quantum-gravity` | `lovasz-path-removal-edge` | 1 |
-| `optimization-numerical` | `mader-s-paths` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`adam-conjecture/Adam/Graph.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/a212810cb77bf1f318834c642a364f569af80057/adam-conjecture/Adam/Graph.lean)
-- `combinatorics`: [`tutte-bicubic-counterexample/TutteBicubic/Graph.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/a212810cb77bf1f318834c642a364f569af80057/tutte-bicubic-counterexample/TutteBicubic/Graph.lean)
-- `combinatorics`: [`two-point-sets/TwoPointSets/Incidence.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/a212810cb77bf1f318834c642a364f569af80057/two-point-sets/TwoPointSets/Incidence.lean)
-- `hardware-circuits-zk`: [`gallai-circuit-cover/Challenge.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/a212810cb77bf1f318834c642a364f569af80057/gallai-circuit-cover/Challenge.lean)
-- `hardware-circuits-zk`: [`gallai-circuit-cover/GallaiCircuits/Decomposition.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/a212810cb77bf1f318834c642a364f569af80057/gallai-circuit-cover/GallaiCircuits/Decomposition.lean)
-- `hardware-circuits-zk`: [`gallai-circuit-cover/GallaiCircuits/Duality.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/a212810cb77bf1f318834c642a364f569af80057/gallai-circuit-cover/GallaiCircuits/Duality.lean)
-- `number-theory`: [`stiebitz-partition/Challenge.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/a212810cb77bf1f318834c642a364f569af80057/stiebitz-partition/Challenge.lean)
-- `number-theory`: [`stiebitz-partition/Solution.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/a212810cb77bf1f318834c642a364f569af80057/stiebitz-partition/Solution.lean)
-- `number-theory`: [`stiebitz-partition/StiebitzPartition/Basic.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/a212810cb77bf1f318834c642a364f569af80057/stiebitz-partition/StiebitzPartition/Basic.lean)
-- `open-conjectures`: [`adam-conjecture/Adam/Anchored.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/a212810cb77bf1f318834c642a364f569af80057/adam-conjecture/Adam/Anchored.lean)
-- `open-conjectures`: [`adam-conjecture/Adam/Basic.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/a212810cb77bf1f318834c642a364f569af80057/adam-conjecture/Adam/Basic.lean)
-- `open-conjectures`: [`adam-conjecture/Adam/Cancellation.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/a212810cb77bf1f318834c642a364f569af80057/adam-conjecture/Adam/Cancellation.lean)
-- `optimization-numerical`: [`mader-s-paths/Mader/Descent.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/a212810cb77bf1f318834c642a364f569af80057/mader-s-paths/Mader/Descent.lean)
-- `tensors-ml-gpu`: [`danielewski-surfaces/DanielewskiSurfaces/Kernel.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/a212810cb77bf1f318834c642a364f569af80057/danielewski-surfaces/DanielewskiSurfaces/Kernel.lean)
-- `theoretical-physics-quantum-gravity`: [`lovasz-path-removal-edge/MengerHamilton/Hamiltonian.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/a212810cb77bf1f318834c642a364f569af80057/lovasz-path-removal-edge/MengerHamilton/Hamiltonian.lean)
-- `theoretical-physics-quantum-gravity`: [`tutte-bicubic-counterexample/TutteBicubic/NonHamiltonian.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/a212810cb77bf1f318834c642a364f569af80057/tutte-bicubic-counterexample/TutteBicubic/NonHamiltonian.lean)
+- `combinatorics`: [`adam-conjecture/Adam/Graph.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/b5c448a4b4e5a385cee5526d94e0a82e312140e9/adam-conjecture/Adam/Graph.lean)
+- `combinatorics`: [`lucchesi-younger-weighted/LucchesiYounger/Coloring.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/b5c448a4b4e5a385cee5526d94e0a82e312140e9/lucchesi-younger-weighted/LucchesiYounger/Coloring.lean)
+- `combinatorics`: [`nash-williams-strong-orientation/NashWilliams/PairingGraph.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/b5c448a4b4e5a385cee5526d94e0a82e312140e9/nash-williams-strong-orientation/NashWilliams/PairingGraph.lean)
+- `hardware-circuits-zk`: [`gallai-circuit-cover/Challenge.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/b5c448a4b4e5a385cee5526d94e0a82e312140e9/gallai-circuit-cover/Challenge.lean)
+- `hardware-circuits-zk`: [`gallai-circuit-cover/GallaiCircuits/Decomposition.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/b5c448a4b4e5a385cee5526d94e0a82e312140e9/gallai-circuit-cover/GallaiCircuits/Decomposition.lean)
+- `hardware-circuits-zk`: [`gallai-circuit-cover/GallaiCircuits/Duality.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/b5c448a4b4e5a385cee5526d94e0a82e312140e9/gallai-circuit-cover/GallaiCircuits/Duality.lean)
+- `number-theory`: [`stiebitz-partition/Challenge.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/b5c448a4b4e5a385cee5526d94e0a82e312140e9/stiebitz-partition/Challenge.lean)
+- `number-theory`: [`stiebitz-partition/Solution.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/b5c448a4b4e5a385cee5526d94e0a82e312140e9/stiebitz-partition/Solution.lean)
+- `number-theory`: [`stiebitz-partition/StiebitzPartition/Basic.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/b5c448a4b4e5a385cee5526d94e0a82e312140e9/stiebitz-partition/StiebitzPartition/Basic.lean)
+- `open-conjectures`: [`adam-conjecture/Adam/Anchored.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/b5c448a4b4e5a385cee5526d94e0a82e312140e9/adam-conjecture/Adam/Anchored.lean)
+- `open-conjectures`: [`adam-conjecture/Adam/Basic.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/b5c448a4b4e5a385cee5526d94e0a82e312140e9/adam-conjecture/Adam/Basic.lean)
+- `open-conjectures`: [`adam-conjecture/Adam/Cancellation.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/b5c448a4b4e5a385cee5526d94e0a82e312140e9/adam-conjecture/Adam/Cancellation.lean)
+- `optimization-numerical`: [`mader-s-paths/Mader/Descent.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/b5c448a4b4e5a385cee5526d94e0a82e312140e9/mader-s-paths/Mader/Descent.lean)
+- `optimization-numerical`: [`nash-williams-strong-orientation/Challenge.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/b5c448a4b4e5a385cee5526d94e0a82e312140e9/nash-williams-strong-orientation/Challenge.lean)
+- `optimization-numerical`: [`nash-williams-strong-orientation/NashWilliams/Augmentation.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/b5c448a4b4e5a385cee5526d94e0a82e312140e9/nash-williams-strong-orientation/NashWilliams/Augmentation.lean)
+- `tensors-ml-gpu`: [`danielewski-surfaces/DanielewskiSurfaces/Kernel.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/b5c448a4b4e5a385cee5526d94e0a82e312140e9/danielewski-surfaces/DanielewskiSurfaces/Kernel.lean)
+- `theoretical-physics-quantum-gravity`: [`lovasz-path-removal-edge/MengerHamilton/Hamiltonian.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/b5c448a4b4e5a385cee5526d94e0a82e312140e9/lovasz-path-removal-edge/MengerHamilton/Hamiltonian.lean)
+- `theoretical-physics-quantum-gravity`: [`tutte-bicubic-counterexample/TutteBicubic/NonHamiltonian.lean`](https://github.com/ymontenegro/formal-conjectures-palomar/blob/b5c448a4b4e5a385cee5526d94e0a82e312140e9/tutte-bicubic-counterexample/TutteBicubic/NonHamiltonian.lean)

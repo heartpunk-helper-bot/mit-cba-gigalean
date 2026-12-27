@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3c8e279e8aac793a1e22a3a9ab3eeeed2de79837`
 - **Formal Proof Files:** `1,708` (out of `1,753` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/scottnarmstrong__AVAnomalousDiffusion.jsonl.gz` (20.4 KB)
-- **Upstream Git Size:** `4.53 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `11.29 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-26T11:41:47Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Anomalous diffusion by fractal homogenization.
 

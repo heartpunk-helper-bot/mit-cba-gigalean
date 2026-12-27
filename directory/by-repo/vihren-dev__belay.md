@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/vihren-dev/belay
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6c3ea72a76e5de70ea92879b7d1c6e428fddc342`
-- **Formal Proof Files:** `1,326` (out of `11,263` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/vihren-dev__belay.jsonl.gz` (16.5 KB)
-- **Upstream Git Size:** `66.03 MB` | **Stars:** `24` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-26T11:20:58Z`
+- **Pinned Commit (`main`):** `74e1d811c5a3809a100ca77959fe14ed2c58000e`
+- **Formal Proof Files:** `1,391` (out of `11,524` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/vihren-dev__belay.jsonl.gz` (17.2 KB)
+- **Upstream Git Size:** `67.74 MB` | **Stars:** `24` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T12:07:46Z`
 - **Notes:** Belay: Lean 4 formal verification of SQLite schema migrations (discovered via Lean Zulip).
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch vihren-dev/belay --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1,285 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1,350 |
 | [`algebra`](../by-domain/algebra.md) | 16 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 9 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 7 |
@@ -32,8 +32,8 @@ python3 scripts/gigalean.py fetch vihren-dev/belay --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `packages` | 639 |
-| `computer-science-verification` | `tests` | 602 |
+| `computer-science-verification` | `packages` | 697 |
+| `computer-science-verification` | `tests` | 609 |
 | `computer-science-verification` | `experiments` | 40 |
 | `algebra` | `tests` | 11 |
 | `formalized-papers-general` | `examples` | 9 |
@@ -54,21 +54,21 @@ python3 scripts/gigalean.py fetch vihren-dev/belay --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`experiments/proof-boundaries/ObservationAlgebra.lean`](https://github.com/vihren-dev/belay/blob/6c3ea72a76e5de70ea92879b7d1c6e428fddc342/experiments/proof-boundaries/ObservationAlgebra.lean)
-- `algebra`: [`packages/belay-sqlite-model/Belay/Sqlite/Model/Query/Steps/GroupCertaintyLaws.lean`](https://github.com/vihren-dev/belay/blob/6c3ea72a76e5de70ea92879b7d1c6e428fddc342/packages/belay-sqlite-model/Belay/Sqlite/Model/Query/Steps/GroupCertaintyLaws.lean)
-- `algebra`: [`packages/belay-sqlite-model/Belay/Sqlite/Model/Query/Steps/GroupCertificateLaws.lean`](https://github.com/vihren-dev/belay/blob/6c3ea72a76e5de70ea92879b7d1c6e428fddc342/packages/belay-sqlite-model/Belay/Sqlite/Model/Query/Steps/GroupCertificateLaws.lean)
-- `category-theory`: [`packages/belay/Belay/Sqlite/Claims/ViewMonad.lean`](https://github.com/vihren-dev/belay/blob/6c3ea72a76e5de70ea92879b7d1c6e428fddc342/packages/belay/Belay/Sqlite/Claims/ViewMonad.lean)
-- `category-theory`: [`packages/belay/Belay/Sqlite/Program/Monad.lean`](https://github.com/vihren-dev/belay/blob/6c3ea72a76e5de70ea92879b7d1c6e428fddc342/packages/belay/Belay/Sqlite/Program/Monad.lean)
-- `combinatorics`: [`packages/belay-sqlite-model/Belay/Sqlite/Model/Query/Calm/ReadinessPermutationLaws.lean`](https://github.com/vihren-dev/belay/blob/6c3ea72a76e5de70ea92879b7d1c6e428fddc342/packages/belay-sqlite-model/Belay/Sqlite/Model/Query/Calm/ReadinessPermutationLaws.lean)
-- `computer-science-verification`: [`BelayRoot.lean`](https://github.com/vihren-dev/belay/blob/6c3ea72a76e5de70ea92879b7d1c6e428fddc342/BelayRoot.lean)
-- `computer-science-verification`: [`experiments/adr36-review-pilots/p3_declaration_values.lean`](https://github.com/vihren-dev/belay/blob/6c3ea72a76e5de70ea92879b7d1c6e428fddc342/experiments/adr36-review-pilots/p3_declaration_values.lean)
-- `computer-science-verification`: [`experiments/adr36-review-pilots/probe-import-all/Q/Defs.lean`](https://github.com/vihren-dev/belay/blob/6c3ea72a76e5de70ea92879b7d1c6e428fddc342/experiments/adr36-review-pilots/probe-import-all/Q/Defs.lean)
-- `formalized-papers-general`: [`examples/table-rebuild/FixedSucceeds.lean`](https://github.com/vihren-dev/belay/blob/6c3ea72a76e5de70ea92879b7d1c6e428fddc342/examples/table-rebuild/FixedSucceeds.lean)
-- `formalized-papers-general`: [`examples/table-rebuild/Proof/RebuildCopyFacts.lean`](https://github.com/vihren-dev/belay/blob/6c3ea72a76e5de70ea92879b7d1c6e428fddc342/examples/table-rebuild/Proof/RebuildCopyFacts.lean)
-- `formalized-papers-general`: [`examples/table-rebuild/Proof/RebuildGuide.lean`](https://github.com/vihren-dev/belay/blob/6c3ea72a76e5de70ea92879b7d1c6e428fddc342/examples/table-rebuild/Proof/RebuildGuide.lean)
-- `hardware-circuits-zk`: [`packages/belay-sqlite-model/Belay/Sqlite/Model/Catalog/AddColumnLookupLaws.lean`](https://github.com/vihren-dev/belay/blob/6c3ea72a76e5de70ea92879b7d1c6e428fddc342/packages/belay-sqlite-model/Belay/Sqlite/Model/Catalog/AddColumnLookupLaws.lean)
-- `hardware-circuits-zk`: [`packages/belay-sqlite-model/Belay/Sqlite/Model/Catalog/CatalogLookupLaws.lean`](https://github.com/vihren-dev/belay/blob/6c3ea72a76e5de70ea92879b7d1c6e428fddc342/packages/belay-sqlite-model/Belay/Sqlite/Model/Catalog/CatalogLookupLaws.lean)
-- `hardware-circuits-zk`: [`packages/belay-sqlite-model/Belay/Sqlite/Model/Mutation/ForeignKeys/LookupLaws.lean`](https://github.com/vihren-dev/belay/blob/6c3ea72a76e5de70ea92879b7d1c6e428fddc342/packages/belay-sqlite-model/Belay/Sqlite/Model/Mutation/ForeignKeys/LookupLaws.lean)
-- `linear-representation`: [`packages/belay-sqlite-model/Belay/Sqlite/Model/Values/Json/Representation.lean`](https://github.com/vihren-dev/belay/blob/6c3ea72a76e5de70ea92879b7d1c6e428fddc342/packages/belay-sqlite-model/Belay/Sqlite/Model/Values/Json/Representation.lean)
-- `number-theory`: [`packages/belay-sqlite-model/Belay/Sqlite/Model/Query/Eval/GroupPartitionLaws.lean`](https://github.com/vihren-dev/belay/blob/6c3ea72a76e5de70ea92879b7d1c6e428fddc342/packages/belay-sqlite-model/Belay/Sqlite/Model/Query/Eval/GroupPartitionLaws.lean)
-- `number-theory`: [`packages/belay-sqlite-model/Belay/Sqlite/Model/Values/Scalar/Arithmetic.lean`](https://github.com/vihren-dev/belay/blob/6c3ea72a76e5de70ea92879b7d1c6e428fddc342/packages/belay-sqlite-model/Belay/Sqlite/Model/Values/Scalar/Arithmetic.lean)
+- `algebra`: [`experiments/proof-boundaries/ObservationAlgebra.lean`](https://github.com/vihren-dev/belay/blob/74e1d811c5a3809a100ca77959fe14ed2c58000e/experiments/proof-boundaries/ObservationAlgebra.lean)
+- `algebra`: [`packages/belay-sqlite-model/Belay/Sqlite/Model/Query/Steps/GroupCertaintyLaws.lean`](https://github.com/vihren-dev/belay/blob/74e1d811c5a3809a100ca77959fe14ed2c58000e/packages/belay-sqlite-model/Belay/Sqlite/Model/Query/Steps/GroupCertaintyLaws.lean)
+- `algebra`: [`packages/belay-sqlite-model/Belay/Sqlite/Model/Query/Steps/GroupCertificateLaws.lean`](https://github.com/vihren-dev/belay/blob/74e1d811c5a3809a100ca77959fe14ed2c58000e/packages/belay-sqlite-model/Belay/Sqlite/Model/Query/Steps/GroupCertificateLaws.lean)
+- `category-theory`: [`packages/belay/Belay/Sqlite/Claims/ViewMonad.lean`](https://github.com/vihren-dev/belay/blob/74e1d811c5a3809a100ca77959fe14ed2c58000e/packages/belay/Belay/Sqlite/Claims/ViewMonad.lean)
+- `category-theory`: [`packages/belay/Belay/Sqlite/Program/Monad.lean`](https://github.com/vihren-dev/belay/blob/74e1d811c5a3809a100ca77959fe14ed2c58000e/packages/belay/Belay/Sqlite/Program/Monad.lean)
+- `combinatorics`: [`packages/belay-sqlite-model/Belay/Sqlite/Model/Query/Calm/ReadinessPermutationLaws.lean`](https://github.com/vihren-dev/belay/blob/74e1d811c5a3809a100ca77959fe14ed2c58000e/packages/belay-sqlite-model/Belay/Sqlite/Model/Query/Calm/ReadinessPermutationLaws.lean)
+- `computer-science-verification`: [`BelayRoot.lean`](https://github.com/vihren-dev/belay/blob/74e1d811c5a3809a100ca77959fe14ed2c58000e/BelayRoot.lean)
+- `computer-science-verification`: [`experiments/adr36-review-pilots/p3_declaration_values.lean`](https://github.com/vihren-dev/belay/blob/74e1d811c5a3809a100ca77959fe14ed2c58000e/experiments/adr36-review-pilots/p3_declaration_values.lean)
+- `computer-science-verification`: [`experiments/adr36-review-pilots/probe-import-all/Q/Defs.lean`](https://github.com/vihren-dev/belay/blob/74e1d811c5a3809a100ca77959fe14ed2c58000e/experiments/adr36-review-pilots/probe-import-all/Q/Defs.lean)
+- `formalized-papers-general`: [`examples/table-rebuild/FixedSucceeds.lean`](https://github.com/vihren-dev/belay/blob/74e1d811c5a3809a100ca77959fe14ed2c58000e/examples/table-rebuild/FixedSucceeds.lean)
+- `formalized-papers-general`: [`examples/table-rebuild/Proof/RebuildCopyFacts.lean`](https://github.com/vihren-dev/belay/blob/74e1d811c5a3809a100ca77959fe14ed2c58000e/examples/table-rebuild/Proof/RebuildCopyFacts.lean)
+- `formalized-papers-general`: [`examples/table-rebuild/Proof/RebuildGuide.lean`](https://github.com/vihren-dev/belay/blob/74e1d811c5a3809a100ca77959fe14ed2c58000e/examples/table-rebuild/Proof/RebuildGuide.lean)
+- `hardware-circuits-zk`: [`packages/belay-sqlite-model/Belay/Sqlite/Model/Catalog/AddColumnLookupLaws.lean`](https://github.com/vihren-dev/belay/blob/74e1d811c5a3809a100ca77959fe14ed2c58000e/packages/belay-sqlite-model/Belay/Sqlite/Model/Catalog/AddColumnLookupLaws.lean)
+- `hardware-circuits-zk`: [`packages/belay-sqlite-model/Belay/Sqlite/Model/Catalog/CatalogLookupLaws.lean`](https://github.com/vihren-dev/belay/blob/74e1d811c5a3809a100ca77959fe14ed2c58000e/packages/belay-sqlite-model/Belay/Sqlite/Model/Catalog/CatalogLookupLaws.lean)
+- `hardware-circuits-zk`: [`packages/belay-sqlite-model/Belay/Sqlite/Model/Mutation/ForeignKeys/LookupLaws.lean`](https://github.com/vihren-dev/belay/blob/74e1d811c5a3809a100ca77959fe14ed2c58000e/packages/belay-sqlite-model/Belay/Sqlite/Model/Mutation/ForeignKeys/LookupLaws.lean)
+- `linear-representation`: [`packages/belay-sqlite-model/Belay/Sqlite/Model/Values/Json/Representation.lean`](https://github.com/vihren-dev/belay/blob/74e1d811c5a3809a100ca77959fe14ed2c58000e/packages/belay-sqlite-model/Belay/Sqlite/Model/Values/Json/Representation.lean)
+- `number-theory`: [`packages/belay-sqlite-model/Belay/Sqlite/Model/Query/Eval/GroupPartitionLaws.lean`](https://github.com/vihren-dev/belay/blob/74e1d811c5a3809a100ca77959fe14ed2c58000e/packages/belay-sqlite-model/Belay/Sqlite/Model/Query/Eval/GroupPartitionLaws.lean)
+- `number-theory`: [`packages/belay-sqlite-model/Belay/Sqlite/Model/Values/Scalar/Arithmetic.lean`](https://github.com/vihren-dev/belay/blob/74e1d811c5a3809a100ca77959fe14ed2c58000e/packages/belay-sqlite-model/Belay/Sqlite/Model/Values/Scalar/Arithmetic.lean)
