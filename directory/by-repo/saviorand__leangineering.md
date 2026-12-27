@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/saviorand/leangineering
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0513918c8d142c3c5f051f71de868e6bdf99cf9c`
-- **Formal Proof Files:** `9` (out of `72` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c8fafa01efd0dc2e3fa394c77f6885eb2938b1e5`
+- **Formal Proof Files:** `9` (out of `78` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/saviorand__leangineering.jsonl.gz` (252 B)
-- **Upstream Git Size:** `2.23 MB` | **Stars:** `5` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-22T12:02:34Z`
+- **Upstream Git Size:** `2.53 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-27T13:41:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch saviorand/leangineering --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`Leangineering.lean`](https://github.com/saviorand/leangineering/blob/0513918c8d142c3c5f051f71de868e6bdf99cf9c/Leangineering.lean)
-- `tactics-meta-infrastructure`: [`Leangineering/Awesome.lean`](https://github.com/saviorand/leangineering/blob/0513918c8d142c3c5f051f71de868e6bdf99cf9c/Leangineering/Awesome.lean)
-- `tactics-meta-infrastructure`: [`Leangineering/Blog.lean`](https://github.com/saviorand/leangineering/blob/0513918c8d142c3c5f051f71de868e6bdf99cf9c/Leangineering/Blog.lean)
+- `tactics-meta-infrastructure`: [`Leangineering.lean`](https://github.com/saviorand/leangineering/blob/c8fafa01efd0dc2e3fa394c77f6885eb2938b1e5/Leangineering.lean)
+- `tactics-meta-infrastructure`: [`Leangineering/Awesome.lean`](https://github.com/saviorand/leangineering/blob/c8fafa01efd0dc2e3fa394c77f6885eb2938b1e5/Leangineering/Awesome.lean)
+- `tactics-meta-infrastructure`: [`Leangineering/Blog.lean`](https://github.com/saviorand/leangineering/blob/c8fafa01efd0dc2e3fa394c77f6885eb2938b1e5/Leangineering/Blog.lean)

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MelQiao__lean-proofs.jsonl.gz` (228 B)
 - **Upstream Git Size:** `5.12 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T11:19:33Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T14:53:03Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A colouring ruling out W(3, 29) = 868.
 
 ## Agent Commands

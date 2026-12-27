@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f517e2f5f5d0e99635a8a1654becfa1e171565f6`
 - **Formal Proof Files:** `10` (out of `69` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pitmonticone__ItaLean2025.jsonl.gz` (309 B)
-- **Upstream Git Size:** `71.35 MB` | **Stars:** `25` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `71.35 MB` | **Stars:** `24` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `2026-07-27T14:56:11Z`
 - **Notes:** Repository hosting the resources for the conference "ItaLean 2025", held in Bologna, Italy, December 9–12, 2025.
 

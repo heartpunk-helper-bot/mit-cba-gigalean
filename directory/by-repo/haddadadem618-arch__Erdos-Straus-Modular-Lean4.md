@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e2c9904a66d94c74db0cc1c5c6fa5caa727874ef`
 - **Formal Proof Files:** `1` (out of `2` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/haddadadem618-arch__Erdos-Straus-Modular-Lean4.jsonl.gz` (155 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `12.0 KB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T12:11:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
