@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-27T04:10:47Z",
+  "checked_at_utc": "2026-12-27T12:35:33Z",
   "lookback_days": 14,
-  "candidate_count": 67,
+  "candidate_count": 55,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -29,17 +29,6 @@
       "head_sha": "319ecd5274241200b27bb5b143a59133fd670ea6"
     },
     {
-      "full_name": "formal-applied-math/mathfinlib",
-      "html_url": "https://github.com/formal-applied-math/mathfinlib",
-      "stars": 70,
-      "default_branch": "main",
-      "pushed_at": "2026-12-25T21:44:49Z",
-      "description": "The Lean Financial Mathematics Library",
-      "suggested_domain": "probability-statistics",
-      "discovery_source": "reservoir_index",
-      "head_sha": "7869eaa2e998bc63074a150738711b082c3b4645"
-    },
-    {
       "full_name": "agenticsnz/unsorry",
       "html_url": "https://github.com/agenticsnz/unsorry",
       "stars": 52,
@@ -50,11 +39,11 @@
       "discovery_source": "reservoir_index",
       "content_screen": {
         "full_name": "agenticsnz/unsorry",
-        "head_sha": "738069823aad5192e4155c6c69c7ba3a7133266c",
+        "head_sha": "b4bf159bf72ce97a7a63ef4d23e6d0321ad77e94",
         "status": "review_overlap",
         "default_branch": "main",
         "stars": 52,
-        "pushed_at": "2026-12-25T23:02:58Z",
+        "pushed_at": "2026-12-27T07:22:38Z",
         "formal_files": 11331,
         "distinct_files": 10550,
         "source_files": 10550,
@@ -62,7 +51,7 @@
         "reference_sha": "dd28768083f264b0ff5114ecdf420323be1bc14d",
         "estimated_jaccard": 0.96875
       },
-      "head_sha": "738069823aad5192e4155c6c69c7ba3a7133266c"
+      "head_sha": "b4bf159bf72ce97a7a63ef4d23e6d0321ad77e94"
     },
     {
       "full_name": "AxiomMath/PrimeGapsLib",
@@ -176,39 +165,6 @@
       "head_sha": "77f33c76d9acd8169c3033f65edb323342866af5"
     },
     {
-      "full_name": "Layr-Labs/shrincs.golf",
-      "html_url": "https://github.com/Layr-Labs/shrincs.golf",
-      "stars": 7,
-      "default_branch": "master",
-      "pushed_at": "2026-12-27T03:35:40Z",
-      "description": "Minimize signature bytes, breaking ties by total program bytes for a Lean-certified stateless post-quantum signature scheme designed for Bitcoin, subject to keygen/signing compression tail bounds and universal verification cycle and compression ceilings.",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "04aa2e356f2011a4f6d8ca23d96767088068eac8"
-    },
-    {
-      "full_name": "kencyke/quantum-system",
-      "html_url": "https://github.com/kencyke/quantum-system",
-      "stars": 5,
-      "default_branch": "main",
-      "pushed_at": "2026-12-22T12:08:33Z",
-      "description": "A Lean 4 formalization of quantum systems from an operator-algebraic perspective.",
-      "suggested_domain": "tactics-meta-infrastructure",
-      "discovery_source": "github_search",
-      "head_sha": "c6749ce81d7e92aa59e1bc1a9207b84827db7dd7"
-    },
-    {
-      "full_name": "emberian/dregg-winter-workshop",
-      "html_url": "https://github.com/emberian/dregg-winter-workshop",
-      "stars": 5,
-      "default_branch": "main",
-      "pushed_at": "2026-12-27T04:09:51Z",
-      "description": "Unified R&D workshop for post-quantum custody, zero-knowledge spines, and confidential inference",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "f8ff4cdfe135ba160642c2f1eabb1357eb1261a9"
-    },
-    {
       "full_name": "leaf-qlang/Alef",
       "html_url": "https://github.com/leaf-qlang/Alef",
       "stars": 3,
@@ -297,51 +253,15 @@
       "head_sha": "7015f22261a12118c0302a3e50b8ac0e80fb9ee7"
     },
     {
-      "full_name": "brandonrdug/holonics",
-      "html_url": "https://github.com/brandonrdug/holonics",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-27T03:39:22Z",
-      "description": "Holonics: a mathematical, physical and computational framework grounded in the reality of difference. Exact arithmetic in Rust and CUDA, formal mathematics in Lean 4, and the HNN, a learning machine built from rings and helical contacts. Research in progress, shared openly.",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "a1374e2a63ac7643caf87214128b557ec8b46460"
-    },
-    {
       "full_name": "SimonVitzethum/Gabbro",
       "html_url": "https://github.com/SimonVitzethum/Gabbro",
       "stars": 3,
       "default_branch": "master",
-      "pushed_at": "2026-12-27T03:39:46Z",
+      "pushed_at": "2026-12-27T11:27:21Z",
       "description": "Gabbro is a systems programming language designed so that the user proves only their own logic and named hardware assumptions. Memory safety, race freedom, contracts and time are meant to be carried by the language.",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
       "head_sha": "e92abbd770bd508c29f084f7e952df958e892f62"
-    },
-    {
-      "full_name": "MGYamada/Qleisli",
-      "html_url": "https://github.com/MGYamada/Qleisli",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-27T03:53:56Z",
-      "description": "Qleisli — A Language for Quantum Systems Programming",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "22dda6634f3c3d27e5b31db14696a89cd9320d3e"
-    },
-    {
-      "full_name": "rwst/AoP-lean",
-      "html_url": "https://github.com/rwst/AoP-lean",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-26T10:26:09Z",
-      "description": "Lean4 formalizations of documents of the Assumptions of Physics project",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Physlib",
-      "zulip_topic": "Gravitation Theories formalisation",
-      "zulip_mentions": 2,
-      "head_sha": "fb73e4c96087bd6298396e98f9e306906c494a6f"
     },
     {
       "full_name": "anotb/collatz-density-87",
@@ -485,17 +405,6 @@
       "head_sha": "2d00d8aa83821fcf94eec3d35f0a96bf6e33b595"
     },
     {
-      "full_name": "asterinas/vostd-machcsl",
-      "html_url": "https://github.com/asterinas/vostd-machcsl",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-26T15:49:10Z",
-      "description": "Hardware-level verification for Asterinas OSTD with concurrent separation logic",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "65abf942a09bfe44136f6986a880da72c85a5a07"
-    },
-    {
       "full_name": "DRAGGON-Lab/MicroSimulator",
       "html_url": "https://github.com/DRAGGON-Lab/MicroSimulator",
       "stars": 2,
@@ -518,26 +427,26 @@
       "head_sha": "cdf88ba14e6c45c5451900bf497a88feeb2f077e"
     },
     {
-      "full_name": "mischa-thisness/physproof-system",
-      "html_url": "https://github.com/mischa-thisness/physproof-system",
+      "full_name": "14c4/rattle-gpu",
+      "html_url": "https://github.com/14c4/rattle-gpu",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-27T03:54:30Z",
-      "description": "M-Gemini · Zero-Mathlib Lean 4 proofs about models of a RISC-V instruction set, a small operating system and a chip, plus bare-metal Rust and a SKY130 demo layout. The proofs cover models and exact machine code, not physical hardware.",
-      "suggested_domain": "hardware-circuits-zk",
+      "pushed_at": "2026-12-27T03:01:49Z",
+      "description": "",
+      "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "f737899c80d42ec3bb34a55c7d311b2d1e243507"
+      "head_sha": "963485704e0087ddb1d3c99ca18cd7293ff8f0c1"
     },
     {
-      "full_name": "LionSR/LGTLean",
-      "html_url": "https://github.com/LionSR/LGTLean",
+      "full_name": "asterinas/vostd-machcsl",
+      "html_url": "https://github.com/asterinas/vostd-machcsl",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-27T04:09:18Z",
-      "description": "Hamiltonian lattice gauge theory and gauge-invariant tensor-network states, formalized in Lean 4 on top of TNLean and QICLean.",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "pushed_at": "2026-12-27T09:56:30Z",
+      "description": "Hardware-level verification for Asterinas OSTD with concurrent separation logic",
+      "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
-      "head_sha": "3c0b2a7a82b2a19bd7f027baf256d227186f43f3"
+      "head_sha": "65abf942a09bfe44136f6986a880da72c85a5a07"
     },
     {
       "full_name": "RBarish-UTokyo/PlanarMaxFlow-WordRAM-Lean4",
@@ -688,31 +597,6 @@
         "estimated_jaccard": 0.984375
       },
       "head_sha": "a775a3b37b6696b9abe46bbef6ef651d32d345f8"
-    },
-    {
-      "full_name": "liyiliuxingyu/riemann-lean-archive",
-      "html_url": "https://github.com/liyiliuxingyu/riemann-lean-archive",
-      "default_branch": "main",
-      "stars": 1,
-      "pushed_at": "2026-12-12T04:02:50Z",
-      "description": "",
-      "suggested_domain": "number-theory",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "liyiliuxingyu/riemann-lean-archive",
-        "head_sha": "66aa9a74ea76a3d4a3e97cf89cdac6e22aab8d2c",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-12-12T04:02:50Z",
-        "formal_files": 176270,
-        "distinct_files": 176001,
-        "source_files": 175996,
-        "overlaps": "CocoSgt/riemann-hypothesis-lean",
-        "reference_sha": "7cbf7a0c32fca1badf05931879a37c3f8a2b03b4",
-        "estimated_jaccard": 1.0
-      },
-      "head_sha": "66aa9a74ea76a3d4a3e97cf89cdac6e22aab8d2c"
     },
     {
       "full_name": "znhjsnb/palomar-proofs-8",
@@ -1115,17 +999,6 @@
       "head_sha": "1d8dfeb93fc4b2135e1076cdbef748bf826623bb"
     },
     {
-      "full_name": "aaddbda/collatz-explicit-density-e146",
-      "html_url": "https://github.com/aaddbda/collatz-explicit-density-e146",
-      "default_branch": "main",
-      "stars": 1,
-      "pushed_at": "2026-12-23T12:09:50Z",
-      "description": "",
-      "suggested_domain": "number-theory",
-      "discovery_source": "active_lean",
-      "head_sha": "fd35b762d762f60ac52a19e86730502e4cdf000b"
-    },
-    {
       "full_name": "johnrudge/mass_moments",
       "html_url": "https://github.com/johnrudge/mass_moments",
       "default_branch": "main",
@@ -1201,46 +1074,29 @@
       "head_sha": "1706f9418a71f2ae0ec91c3a9c42cd7d6eb3d66f"
     },
     {
-      "full_name": "schlafly1/mathsearch",
-      "html_url": "https://github.com/schlafly1/mathsearch",
-      "stars": 0,
-      "default_branch": "master",
-      "pushed_at": "2026-12-12T07:23:39Z",
-      "description": "verdict: is this theorem proved in Lean? Searches PaperLib, Mathlib and formal-papers; reports PROVED / CONDITIONAL / FALSE / UNKNOWN with axiom checks",
-      "suggested_domain": "tactics-meta-infrastructure",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Machine Learning for Theorem Proving",
-      "zulip_topic": "tool for searching lean theorems",
-      "zulip_mentions": 1,
-      "head_sha": "436279cad03bbe999408beae88e777c136195779"
-    },
-    {
-      "full_name": "MichaelDevine/mathematics",
-      "html_url": "https://github.com/MichaelDevine/mathematics",
-      "stars": 0,
+      "full_name": "aaddbda/collatz-explicit-density-e146",
+      "html_url": "https://github.com/aaddbda/collatz-explicit-density-e146",
       "default_branch": "main",
-      "pushed_at": "2026-12-25T18:34:27Z",
-      "description": "Papers and formally verified proofs by Michael Devine, one directory per paper. Every push requires Michael Devine's explicit permission.",
-      "suggested_domain": "tactics-meta-infrastructure",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Machine Learning for Theorem Proving",
-      "zulip_topic": "Erdős–Gyárfás conjecture (Erdős problem #64)",
-      "zulip_mentions": 1,
-      "head_sha": "b239c400a5b0587b2a935d8c8d8b86235512c0ed"
-    },
-    {
-      "full_name": "physlib-community/physlib-website",
-      "html_url": "https://github.com/physlib-community/physlib-website",
-      "stars": 0,
-      "default_branch": "main",
-      "pushed_at": "2026-12-26T10:55:25Z",
-      "description": "A prototype of a new website for Physlib, the library of formalized physics in Lean 4",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Physlib",
-      "zulip_topic": "Trying to get money for Physlib",
-      "zulip_mentions": 1,
-      "head_sha": "f201c0605af80a114f48c608749aa443f228338f"
+      "stars": 1,
+      "pushed_at": "2026-12-27T10:55:02Z",
+      "description": "",
+      "suggested_domain": "number-theory",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "aaddbda/collatz-explicit-density-e146",
+        "head_sha": "cc4c08cf352415665141ad4763d84bc5c533d69e",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-27T10:55:02Z",
+        "formal_files": 1144,
+        "distinct_files": 1144,
+        "source_files": 1144,
+        "overlaps": "AxiomMath/CollatzPositiveDensity",
+        "reference_sha": "c2e1f71e5ac8f54292d633cda70d23853c4e2c42",
+        "estimated_jaccard": 0.875
+      },
+      "head_sha": "cc4c08cf352415665141ad4763d84bc5c533d69e"
     }
   ]
 }
