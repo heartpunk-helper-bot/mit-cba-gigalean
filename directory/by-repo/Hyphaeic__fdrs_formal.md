@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `82ee24fb713d4230848898f80cbea12507e0c528`
 - **Formal Proof Files:** `311` (out of `359` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Hyphaeic__fdrs_formal.jsonl.gz` (4.5 KB)
-- **Upstream Git Size:** `3.20 MB` | **Stars:** `9` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `3.20 MB` | **Stars:** `10` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-10-16T18:12:45Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

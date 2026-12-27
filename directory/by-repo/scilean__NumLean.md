@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/scilean/NumLean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f3df1c4cc52a011327a9e017d752f72506e3cef4`
-- **Formal Proof Files:** `1,332` (out of `1,474` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `fcf3993b6f6f1066098dc1a270f3def8cfbe1b6a`
+- **Formal Proof Files:** `1,333` (out of `1,475` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/scilean__NumLean.jsonl.gz` (14.4 KB)
-- **Upstream Git Size:** `19.74 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-26T05:27:12Z`
+- **Upstream Git Size:** `19.92 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-27T04:48:19Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Project announcements).
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch scilean/NumLean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 574 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 575 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 432 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 223 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 44 |
@@ -41,7 +41,7 @@ python3 scripts/gigalean.py fetch scilean/NumLean --dest .cache/checkouts
 | `tactics-meta-infrastructure` | `NumLean` | 39 |
 | `algebra` | `NumLean` | 31 |
 | `formalized-papers-general` | `Benchmarks` | 24 |
-| `tensors-ml-gpu` | `Benchmarks` | 23 |
+| `tensors-ml-gpu` | `Benchmarks` | 24 |
 | `analysis` | `NumLean` | 8 |
 | `hardware-circuits-zk` | `NumLean` | 6 |
 | `algebra` | `Tests` | 6 |
@@ -55,21 +55,21 @@ python3 scripts/gigalean.py fetch scilean/NumLean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Benchmarks/GroupStageBenchmark.lean`](https://github.com/scilean/NumLean/blob/f3df1c4cc52a011327a9e017d752f72506e3cef4/Benchmarks/GroupStageBenchmark.lean)
-- `algebra`: [`NumLean/Algebra.lean`](https://github.com/scilean/NumLean/blob/f3df1c4cc52a011327a9e017d752f72506e3cef4/NumLean/Algebra.lean)
-- `algebra`: [`NumLean/Algebra/Bridge/Algebra.lean`](https://github.com/scilean/NumLean/blob/f3df1c4cc52a011327a9e017d752f72506e3cef4/NumLean/Algebra/Bridge/Algebra.lean)
-- `analysis`: [`NumLean/Mathlib/Analysis/Backward.lean`](https://github.com/scilean/NumLean/blob/f3df1c4cc52a011327a9e017d752f72506e3cef4/NumLean/Mathlib/Analysis/Backward.lean)
-- `analysis`: [`NumLean/Mathlib/Analysis/Complex/ListSum.lean`](https://github.com/scilean/NumLean/blob/f3df1c4cc52a011327a9e017d752f72506e3cef4/NumLean/Mathlib/Analysis/Complex/ListSum.lean)
-- `analysis`: [`NumLean/Mathlib/Analysis/InnerProductSpace/ProdPi.lean`](https://github.com/scilean/NumLean/blob/f3df1c4cc52a011327a9e017d752f72506e3cef4/NumLean/Mathlib/Analysis/InnerProductSpace/ProdPi.lean)
-- `computer-science-verification`: [`Tests/IR/AxpyCompiler.lean`](https://github.com/scilean/NumLean/blob/f3df1c4cc52a011327a9e017d752f72506e3cef4/Tests/IR/AxpyCompiler.lean)
-- `computer-science-verification`: [`Tests/IR/ScalarCompareCompiler.lean`](https://github.com/scilean/NumLean/blob/f3df1c4cc52a011327a9e017d752f72506e3cef4/Tests/IR/ScalarCompareCompiler.lean)
-- `formalized-papers-general`: [`Benchmarks/AdaptiveFloatDetBenchmark.lean`](https://github.com/scilean/NumLean/blob/f3df1c4cc52a011327a9e017d752f72506e3cef4/Benchmarks/AdaptiveFloatDetBenchmark.lean)
-- `formalized-papers-general`: [`Benchmarks/Blas1FixedCostBenchmark.lean`](https://github.com/scilean/NumLean/blob/f3df1c4cc52a011327a9e017d752f72506e3cef4/Benchmarks/Blas1FixedCostBenchmark.lean)
-- `formalized-papers-general`: [`Benchmarks/BucketBenchmark.lean`](https://github.com/scilean/NumLean/blob/f3df1c4cc52a011327a9e017d752f72506e3cef4/Benchmarks/BucketBenchmark.lean)
-- `hardware-circuits-zk`: [`NumLean/Tensor/Internal/LookupMap/CompDispatch.lean`](https://github.com/scilean/NumLean/blob/f3df1c4cc52a011327a9e017d752f72506e3cef4/NumLean/Tensor/Internal/LookupMap/CompDispatch.lean)
-- `hardware-circuits-zk`: [`NumLean/Tensor/Internal/LookupMap/CompKernels.lean`](https://github.com/scilean/NumLean/blob/f3df1c4cc52a011327a9e017d752f72506e3cef4/NumLean/Tensor/Internal/LookupMap/CompKernels.lean)
-- `hardware-circuits-zk`: [`NumLean/Tensor/Internal/LookupMap/CompKernelsSpec.lean`](https://github.com/scilean/NumLean/blob/f3df1c4cc52a011327a9e017d752f72506e3cef4/NumLean/Tensor/Internal/LookupMap/CompKernelsSpec.lean)
-- `linear-representation`: [`Benchmarks/FloatArrayTensorBenchmark.lean`](https://github.com/scilean/NumLean/blob/f3df1c4cc52a011327a9e017d752f72506e3cef4/Benchmarks/FloatArrayTensorBenchmark.lean)
-- `linear-representation`: [`Benchmarks/SmallTensor/Common.lean`](https://github.com/scilean/NumLean/blob/f3df1c4cc52a011327a9e017d752f72506e3cef4/Benchmarks/SmallTensor/Common.lean)
-- `linear-representation`: [`Benchmarks/SmallTensor/P2P.lean`](https://github.com/scilean/NumLean/blob/f3df1c4cc52a011327a9e017d752f72506e3cef4/Benchmarks/SmallTensor/P2P.lean)
-- `logic-foundations`: [`NumLean/Mathlib/Logic/Function/HasUncurry.lean`](https://github.com/scilean/NumLean/blob/f3df1c4cc52a011327a9e017d752f72506e3cef4/NumLean/Mathlib/Logic/Function/HasUncurry.lean)
+- `algebra`: [`Benchmarks/GroupStageBenchmark.lean`](https://github.com/scilean/NumLean/blob/fcf3993b6f6f1066098dc1a270f3def8cfbe1b6a/Benchmarks/GroupStageBenchmark.lean)
+- `algebra`: [`NumLean/Algebra.lean`](https://github.com/scilean/NumLean/blob/fcf3993b6f6f1066098dc1a270f3def8cfbe1b6a/NumLean/Algebra.lean)
+- `algebra`: [`NumLean/Algebra/Bridge/Algebra.lean`](https://github.com/scilean/NumLean/blob/fcf3993b6f6f1066098dc1a270f3def8cfbe1b6a/NumLean/Algebra/Bridge/Algebra.lean)
+- `analysis`: [`NumLean/Mathlib/Analysis/Backward.lean`](https://github.com/scilean/NumLean/blob/fcf3993b6f6f1066098dc1a270f3def8cfbe1b6a/NumLean/Mathlib/Analysis/Backward.lean)
+- `analysis`: [`NumLean/Mathlib/Analysis/Complex/ListSum.lean`](https://github.com/scilean/NumLean/blob/fcf3993b6f6f1066098dc1a270f3def8cfbe1b6a/NumLean/Mathlib/Analysis/Complex/ListSum.lean)
+- `analysis`: [`NumLean/Mathlib/Analysis/InnerProductSpace/ProdPi.lean`](https://github.com/scilean/NumLean/blob/fcf3993b6f6f1066098dc1a270f3def8cfbe1b6a/NumLean/Mathlib/Analysis/InnerProductSpace/ProdPi.lean)
+- `computer-science-verification`: [`Tests/IR/AxpyCompiler.lean`](https://github.com/scilean/NumLean/blob/fcf3993b6f6f1066098dc1a270f3def8cfbe1b6a/Tests/IR/AxpyCompiler.lean)
+- `computer-science-verification`: [`Tests/IR/ScalarCompareCompiler.lean`](https://github.com/scilean/NumLean/blob/fcf3993b6f6f1066098dc1a270f3def8cfbe1b6a/Tests/IR/ScalarCompareCompiler.lean)
+- `formalized-papers-general`: [`Benchmarks/AdaptiveFloatDetBenchmark.lean`](https://github.com/scilean/NumLean/blob/fcf3993b6f6f1066098dc1a270f3def8cfbe1b6a/Benchmarks/AdaptiveFloatDetBenchmark.lean)
+- `formalized-papers-general`: [`Benchmarks/Blas1FixedCostBenchmark.lean`](https://github.com/scilean/NumLean/blob/fcf3993b6f6f1066098dc1a270f3def8cfbe1b6a/Benchmarks/Blas1FixedCostBenchmark.lean)
+- `formalized-papers-general`: [`Benchmarks/BucketBenchmark.lean`](https://github.com/scilean/NumLean/blob/fcf3993b6f6f1066098dc1a270f3def8cfbe1b6a/Benchmarks/BucketBenchmark.lean)
+- `hardware-circuits-zk`: [`NumLean/Tensor/Internal/LookupMap/CompDispatch.lean`](https://github.com/scilean/NumLean/blob/fcf3993b6f6f1066098dc1a270f3def8cfbe1b6a/NumLean/Tensor/Internal/LookupMap/CompDispatch.lean)
+- `hardware-circuits-zk`: [`NumLean/Tensor/Internal/LookupMap/CompKernels.lean`](https://github.com/scilean/NumLean/blob/fcf3993b6f6f1066098dc1a270f3def8cfbe1b6a/NumLean/Tensor/Internal/LookupMap/CompKernels.lean)
+- `hardware-circuits-zk`: [`NumLean/Tensor/Internal/LookupMap/CompKernelsSpec.lean`](https://github.com/scilean/NumLean/blob/fcf3993b6f6f1066098dc1a270f3def8cfbe1b6a/NumLean/Tensor/Internal/LookupMap/CompKernelsSpec.lean)
+- `linear-representation`: [`Benchmarks/FloatArrayTensorBenchmark.lean`](https://github.com/scilean/NumLean/blob/fcf3993b6f6f1066098dc1a270f3def8cfbe1b6a/Benchmarks/FloatArrayTensorBenchmark.lean)
+- `linear-representation`: [`Benchmarks/SmallTensor/Common.lean`](https://github.com/scilean/NumLean/blob/fcf3993b6f6f1066098dc1a270f3def8cfbe1b6a/Benchmarks/SmallTensor/Common.lean)
+- `linear-representation`: [`Benchmarks/SmallTensor/P2P.lean`](https://github.com/scilean/NumLean/blob/fcf3993b6f6f1066098dc1a270f3def8cfbe1b6a/Benchmarks/SmallTensor/P2P.lean)
+- `logic-foundations`: [`NumLean/Mathlib/Logic/Function/HasUncurry.lean`](https://github.com/scilean/NumLean/blob/fcf3993b6f6f1066098dc1a270f3def8cfbe1b6a/NumLean/Mathlib/Logic/Function/HasUncurry.lean)

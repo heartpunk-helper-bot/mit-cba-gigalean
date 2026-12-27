@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/roos-j/lean-spherical
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `5c51c8359ebe7aed7a7b34f3fd712ce035da7766`
+- **Pinned Commit (`master`):** `efde76651ccd9e469a88c24997b35ee6aabfffce`
 - **Formal Proof Files:** `187` (out of `233` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/roos-j__lean-spherical.jsonl.gz` (3.0 KB)
 - **Upstream Git Size:** `25.30 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-24T09:45:58Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-27T00:21:04Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Endpoint power weight inequalities for spherical maximal functions in Lean.
 
 ## Agent Commands
@@ -44,21 +44,21 @@ python3 scripts/gigalean.py fetch roos-j/lean-spherical --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LeanSpherical/Auto/Problems/P7_6_MetivierGroups.lean`](https://github.com/roos-j/lean-spherical/blob/5c51c8359ebe7aed7a7b34f3fd712ce035da7766/LeanSpherical/Auto/Problems/P7_6_MetivierGroups.lean)
-- `algebra`: [`LeanSpherical/Auto/Problems/P7_7_TwoStepGroups.lean`](https://github.com/roos-j/lean-spherical/blob/5c51c8359ebe7aed7a7b34f3fd712ce035da7766/LeanSpherical/Auto/Problems/P7_7_TwoStepGroups.lean)
-- `analysis`: [`LeanSpherical/Auto/HardyLittlewoodMaximal.lean`](https://github.com/roos-j/lean-spherical/blob/5c51c8359ebe7aed7a7b34f3fd712ce035da7766/LeanSpherical/Auto/HardyLittlewoodMaximal.lean)
-- `analysis`: [`LeanSpherical/Auto/HardyLittlewoodSobolev.lean`](https://github.com/roos-j/lean-spherical/blob/5c51c8359ebe7aed7a7b34f3fd712ce035da7766/LeanSpherical/Auto/HardyLittlewoodSobolev.lean)
-- `analysis`: [`LeanSpherical/Auto/HeisenbergCircular/MultilinearFourier.lean`](https://github.com/roos-j/lean-spherical/blob/5c51c8359ebe7aed7a7b34f3fd712ce035da7766/LeanSpherical/Auto/HeisenbergCircular/MultilinearFourier.lean)
-- `combinatorics`: [`LeanSpherical/Auto/HeisenbergCircular/CircleIncidence.lean`](https://github.com/roos-j/lean-spherical/blob/5c51c8359ebe7aed7a7b34f3fd712ce035da7766/LeanSpherical/Auto/HeisenbergCircular/CircleIncidence.lean)
-- `combinatorics`: [`LeanSpherical/Auto/HeisenbergCircular/MultilinearGraph.lean`](https://github.com/roos-j/lean-spherical/blob/5c51c8359ebe7aed7a7b34f3fd712ce035da7766/LeanSpherical/Auto/HeisenbergCircular/MultilinearGraph.lean)
-- `combinatorics`: [`LeanSpherical/Auto/Spherical/BRSRadial/PlanarDecomposition.lean`](https://github.com/roos-j/lean-spherical/blob/5c51c8359ebe7aed7a7b34f3fd712ce035da7766/LeanSpherical/Auto/Spherical/BRSRadial/PlanarDecomposition.lean)
-- `formalized-papers-general`: [`LeanSpherical.lean`](https://github.com/roos-j/lean-spherical/blob/5c51c8359ebe7aed7a7b34f3fd712ce035da7766/LeanSpherical.lean)
-- `formalized-papers-general`: [`LeanSpherical/Auto/CalderonVaillancourt.lean`](https://github.com/roos-j/lean-spherical/blob/5c51c8359ebe7aed7a7b34f3fd712ce035da7766/LeanSpherical/Auto/CalderonVaillancourt.lean)
-- `formalized-papers-general`: [`LeanSpherical/Auto/CalderonZygmund.lean`](https://github.com/roos-j/lean-spherical/blob/5c51c8359ebe7aed7a7b34f3fd712ce035da7766/LeanSpherical/Auto/CalderonZygmund.lean)
-- `linear-representation`: [`LeanSpherical/Auto/HeisenbergCircular/CircleChanges.lean`](https://github.com/roos-j/lean-spherical/blob/5c51c8359ebe7aed7a7b34f3fd712ce035da7766/LeanSpherical/Auto/HeisenbergCircular/CircleChanges.lean)
-- `linear-representation`: [`LeanSpherical/Auto/HeisenbergCircular/CircleIteration.lean`](https://github.com/roos-j/lean-spherical/blob/5c51c8359ebe7aed7a7b34f3fd712ce035da7766/LeanSpherical/Auto/HeisenbergCircular/CircleIteration.lean)
-- `linear-representation`: [`LeanSpherical/Auto/HeisenbergCircular/CircleLocalization.lean`](https://github.com/roos-j/lean-spherical/blob/5c51c8359ebe7aed7a7b34f3fd712ce035da7766/LeanSpherical/Auto/HeisenbergCircular/CircleLocalization.lean)
-- `measure-dynamics`: [`LeanSpherical/Auto/FractalDimensions.lean`](https://github.com/roos-j/lean-spherical/blob/5c51c8359ebe7aed7a7b34f3fd712ce035da7766/LeanSpherical/Auto/FractalDimensions.lean)
-- `measure-dynamics`: [`LeanSpherical/Auto/Problems/P8_1_FractalLocalSmoothing.lean`](https://github.com/roos-j/lean-spherical/blob/5c51c8359ebe7aed7a7b34f3fd712ce035da7766/LeanSpherical/Auto/Problems/P8_1_FractalLocalSmoothing.lean)
-- `measure-dynamics`: [`LeanSpherical/Auto/Spherical/BRRS/StrichartzFractal.lean`](https://github.com/roos-j/lean-spherical/blob/5c51c8359ebe7aed7a7b34f3fd712ce035da7766/LeanSpherical/Auto/Spherical/BRRS/StrichartzFractal.lean)
-- `number-theory`: [`LeanSpherical/Auto/Spherical/MSS/Kakeya/AngularShellPartition.lean`](https://github.com/roos-j/lean-spherical/blob/5c51c8359ebe7aed7a7b34f3fd712ce035da7766/LeanSpherical/Auto/Spherical/MSS/Kakeya/AngularShellPartition.lean)
+- `algebra`: [`LeanSpherical/Auto/Problems/P7_6_MetivierGroups.lean`](https://github.com/roos-j/lean-spherical/blob/efde76651ccd9e469a88c24997b35ee6aabfffce/LeanSpherical/Auto/Problems/P7_6_MetivierGroups.lean)
+- `algebra`: [`LeanSpherical/Auto/Problems/P7_7_TwoStepGroups.lean`](https://github.com/roos-j/lean-spherical/blob/efde76651ccd9e469a88c24997b35ee6aabfffce/LeanSpherical/Auto/Problems/P7_7_TwoStepGroups.lean)
+- `analysis`: [`LeanSpherical/Auto/HardyLittlewoodMaximal.lean`](https://github.com/roos-j/lean-spherical/blob/efde76651ccd9e469a88c24997b35ee6aabfffce/LeanSpherical/Auto/HardyLittlewoodMaximal.lean)
+- `analysis`: [`LeanSpherical/Auto/HardyLittlewoodSobolev.lean`](https://github.com/roos-j/lean-spherical/blob/efde76651ccd9e469a88c24997b35ee6aabfffce/LeanSpherical/Auto/HardyLittlewoodSobolev.lean)
+- `analysis`: [`LeanSpherical/Auto/HeisenbergCircular/MultilinearFourier.lean`](https://github.com/roos-j/lean-spherical/blob/efde76651ccd9e469a88c24997b35ee6aabfffce/LeanSpherical/Auto/HeisenbergCircular/MultilinearFourier.lean)
+- `combinatorics`: [`LeanSpherical/Auto/HeisenbergCircular/CircleIncidence.lean`](https://github.com/roos-j/lean-spherical/blob/efde76651ccd9e469a88c24997b35ee6aabfffce/LeanSpherical/Auto/HeisenbergCircular/CircleIncidence.lean)
+- `combinatorics`: [`LeanSpherical/Auto/HeisenbergCircular/MultilinearGraph.lean`](https://github.com/roos-j/lean-spherical/blob/efde76651ccd9e469a88c24997b35ee6aabfffce/LeanSpherical/Auto/HeisenbergCircular/MultilinearGraph.lean)
+- `combinatorics`: [`LeanSpherical/Auto/Spherical/BRSRadial/PlanarDecomposition.lean`](https://github.com/roos-j/lean-spherical/blob/efde76651ccd9e469a88c24997b35ee6aabfffce/LeanSpherical/Auto/Spherical/BRSRadial/PlanarDecomposition.lean)
+- `formalized-papers-general`: [`LeanSpherical.lean`](https://github.com/roos-j/lean-spherical/blob/efde76651ccd9e469a88c24997b35ee6aabfffce/LeanSpherical.lean)
+- `formalized-papers-general`: [`LeanSpherical/Auto/CalderonVaillancourt.lean`](https://github.com/roos-j/lean-spherical/blob/efde76651ccd9e469a88c24997b35ee6aabfffce/LeanSpherical/Auto/CalderonVaillancourt.lean)
+- `formalized-papers-general`: [`LeanSpherical/Auto/CalderonZygmund.lean`](https://github.com/roos-j/lean-spherical/blob/efde76651ccd9e469a88c24997b35ee6aabfffce/LeanSpherical/Auto/CalderonZygmund.lean)
+- `linear-representation`: [`LeanSpherical/Auto/HeisenbergCircular/CircleChanges.lean`](https://github.com/roos-j/lean-spherical/blob/efde76651ccd9e469a88c24997b35ee6aabfffce/LeanSpherical/Auto/HeisenbergCircular/CircleChanges.lean)
+- `linear-representation`: [`LeanSpherical/Auto/HeisenbergCircular/CircleIteration.lean`](https://github.com/roos-j/lean-spherical/blob/efde76651ccd9e469a88c24997b35ee6aabfffce/LeanSpherical/Auto/HeisenbergCircular/CircleIteration.lean)
+- `linear-representation`: [`LeanSpherical/Auto/HeisenbergCircular/CircleLocalization.lean`](https://github.com/roos-j/lean-spherical/blob/efde76651ccd9e469a88c24997b35ee6aabfffce/LeanSpherical/Auto/HeisenbergCircular/CircleLocalization.lean)
+- `measure-dynamics`: [`LeanSpherical/Auto/FractalDimensions.lean`](https://github.com/roos-j/lean-spherical/blob/efde76651ccd9e469a88c24997b35ee6aabfffce/LeanSpherical/Auto/FractalDimensions.lean)
+- `measure-dynamics`: [`LeanSpherical/Auto/Problems/P8_1_FractalLocalSmoothing.lean`](https://github.com/roos-j/lean-spherical/blob/efde76651ccd9e469a88c24997b35ee6aabfffce/LeanSpherical/Auto/Problems/P8_1_FractalLocalSmoothing.lean)
+- `measure-dynamics`: [`LeanSpherical/Auto/Spherical/BRRS/StrichartzFractal.lean`](https://github.com/roos-j/lean-spherical/blob/efde76651ccd9e469a88c24997b35ee6aabfffce/LeanSpherical/Auto/Spherical/BRRS/StrichartzFractal.lean)
+- `number-theory`: [`LeanSpherical/Auto/Spherical/MSS/Kakeya/AngularShellPartition.lean`](https://github.com/roos-j/lean-spherical/blob/efde76651ccd9e469a88c24997b35ee6aabfffce/LeanSpherical/Auto/Spherical/MSS/Kakeya/AngularShellPartition.lean)

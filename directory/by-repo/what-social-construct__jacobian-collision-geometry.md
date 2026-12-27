@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8ae3b3b806236086a647de4490b158485a0cf017`
 - **Formal Proof Files:** `345` (out of `384` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/what-social-construct__jacobian-collision-geometry.jsonl.gz` (4.7 KB)
-- **Upstream Git Size:** `12.65 MB` | **Stars:** `14` | **License:** `MIT`
+- **Upstream Git Size:** `12.65 MB` | **Stars:** `15` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-24T05:59:18Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Generic Degree Three in JC(3): Collision Geometry and Galois Group S3.
 

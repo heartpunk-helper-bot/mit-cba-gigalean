@@ -1,0 +1,67 @@
+# ai-personas/field-lean
+
+- **Upstream URL:** https://github.com/ai-personas/field-lean
+- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Pinned Commit (`main`):** `2aa8c939e23ddfd32acc4133d5889e5d0c38ffb0`
+- **Formal Proof Files:** `113` (out of `538` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/ai-personas__field-lean.jsonl.gz` (2.6 KB)
+- **Upstream Git Size:** `1.46 GB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-12-27T11:22:12Z`
+- **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
+
+## Agent Commands
+```bash
+python3 scripts/gigalean.py search "<query>" --repo ai-personas/field-lean
+python3 scripts/gigalean.py fetch ai-personas/field-lean --dest .cache/checkouts
+```
+
+## Auto-Classified Domains
+| Domain | Files |
+|---|---:|
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 40 |
+| [`algebra`](../by-domain/algebra.md) | 33 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 14 |
+| [`analysis`](../by-domain/analysis.md) | 8 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 8 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 3 |
+| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 2 |
+| [`number-theory`](../by-domain/number-theory.md) | 2 |
+| [`category-theory`](../by-domain/category-theory.md) | 1 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 1 |
+
+## Top Subareas
+| Domain | Subarea | Files |
+|---|---|---:|
+| `hardware-circuits-zk` | `FieldLean` | 40 |
+| `algebra` | `FieldLean` | 33 |
+| `theoretical-physics-quantum-gravity` | `FieldLean` | 14 |
+| `analysis` | `FieldLean` | 8 |
+| `geometry-topology` | `FieldLean` | 8 |
+| `tactics-meta-infrastructure` | `FieldLean` | 3 |
+| `algebraic-geometry` | `FieldLean` | 2 |
+| `number-theory` | `FieldLean` | 2 |
+| `category-theory` | `FieldLean` | 1 |
+| `computer-science-verification` | `FieldLean` | 1 |
+| `linear-representation` | `FieldLean` | 1 |
+
+## Sample Module Links (Pinned SHA)
+
+- `algebra`: [`FieldLean/Algebra/HochschildAndMultiSystem.lean`](https://github.com/ai-personas/field-lean/blob/2aa8c939e23ddfd32acc4133d5889e5d0c38ffb0/FieldLean/Algebra/HochschildAndMultiSystem.lean)
+- `algebra`: [`FieldLean/Algebra/MultivariatePolynomial.lean`](https://github.com/ai-personas/field-lean/blob/2aa8c939e23ddfd32acc4133d5889e5d0c38ffb0/FieldLean/Algebra/MultivariatePolynomial.lean)
+- `algebra`: [`FieldLean/Algebra/OrderedAndFiniteFields.lean`](https://github.com/ai-personas/field-lean/blob/2aa8c939e23ddfd32acc4133d5889e5d0c38ffb0/FieldLean/Algebra/OrderedAndFiniteFields.lean)
+- `algebraic-geometry`: [`FieldLean/Core/Functors/GrothendieckAndLocalization.lean`](https://github.com/ai-personas/field-lean/blob/2aa8c939e23ddfd32acc4133d5889e5d0c38ffb0/FieldLean/Core/Functors/GrothendieckAndLocalization.lean)
+- `algebraic-geometry`: [`FieldLean/WeilJets/SheafPinholePolarizationJet.lean`](https://github.com/ai-personas/field-lean/blob/2aa8c939e23ddfd32acc4133d5889e5d0c38ffb0/FieldLean/WeilJets/SheafPinholePolarizationJet.lean)
+- `analysis`: [`FieldLean/Analysis/CauchyReal.lean`](https://github.com/ai-personas/field-lean/blob/2aa8c939e23ddfd32acc4133d5889e5d0c38ffb0/FieldLean/Analysis/CauchyReal.lean)
+- `analysis`: [`FieldLean/Analysis/ExponentialHyperbolic.lean`](https://github.com/ai-personas/field-lean/blob/2aa8c939e23ddfd32acc4133d5889e5d0c38ffb0/FieldLean/Analysis/ExponentialHyperbolic.lean)
+- `analysis`: [`FieldLean/Analysis/NonlinearMnaOde.lean`](https://github.com/ai-personas/field-lean/blob/2aa8c939e23ddfd32acc4133d5889e5d0c38ffb0/FieldLean/Analysis/NonlinearMnaOde.lean)
+- `category-theory`: [`FieldLean/Core/Functors/CayleyDicksonAndJets.lean`](https://github.com/ai-personas/field-lean/blob/2aa8c939e23ddfd32acc4133d5889e5d0c38ffb0/FieldLean/Core/Functors/CayleyDicksonAndJets.lean)
+- `computer-science-verification`: [`FieldLean/Synthesis/ElectromechanicalDistributed.lean`](https://github.com/ai-personas/field-lean/blob/2aa8c939e23ddfd32acc4133d5889e5d0c38ffb0/FieldLean/Synthesis/ElectromechanicalDistributed.lean)
+- `geometry-topology`: [`FieldLean/Synthesis/BraidMobiusBoucherot.lean`](https://github.com/ai-personas/field-lean/blob/2aa8c939e23ddfd32acc4133d5889e5d0c38ffb0/FieldLean/Synthesis/BraidMobiusBoucherot.lean)
+- `geometry-topology`: [`FieldLean/Synthesis/MonoidalCoherenceCohomology.lean`](https://github.com/ai-personas/field-lean/blob/2aa8c939e23ddfd32acc4133d5889e5d0c38ffb0/FieldLean/Synthesis/MonoidalCoherenceCohomology.lean)
+- `geometry-topology`: [`FieldLean/Synthesis/SymplecticAnyonMagnetics.lean`](https://github.com/ai-personas/field-lean/blob/2aa8c939e23ddfd32acc4133d5889e5d0c38ffb0/FieldLean/Synthesis/SymplecticAnyonMagnetics.lean)
+- `hardware-circuits-zk`: [`FieldLean/Circuits/ChargeFluxBraidNetworks.lean`](https://github.com/ai-personas/field-lean/blob/2aa8c939e23ddfd32acc4133d5889e5d0c38ffb0/FieldLean/Circuits/ChargeFluxBraidNetworks.lean)
+- `hardware-circuits-zk`: [`FieldLean/Circuits/ChiralFluctuationAndParametric.lean`](https://github.com/ai-personas/field-lean/blob/2aa8c939e23ddfd32acc4133d5889e5d0c38ffb0/FieldLean/Circuits/ChiralFluctuationAndParametric.lean)
+- `hardware-circuits-zk`: [`FieldLean/Circuits/ElectrodynamicConservation.lean`](https://github.com/ai-personas/field-lean/blob/2aa8c939e23ddfd32acc4133d5889e5d0c38ffb0/FieldLean/Circuits/ElectrodynamicConservation.lean)
+- `linear-representation`: [`FieldLean/WeilJets/CliffordSshMosfetJet.lean`](https://github.com/ai-personas/field-lean/blob/2aa8c939e23ddfd32acc4133d5889e5d0c38ffb0/FieldLean/WeilJets/CliffordSshMosfetJet.lean)
+- `number-theory`: [`FieldLean/Core/Functors/TropicalAndPadic.lean`](https://github.com/ai-personas/field-lean/blob/2aa8c939e23ddfd32acc4133d5889e5d0c38ffb0/FieldLean/Core/Functors/TropicalAndPadic.lean)
