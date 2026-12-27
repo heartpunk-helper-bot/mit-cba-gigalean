@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/soramitsu/makoto
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `949704cf7659963437beb4e26722e03132687fd1e4445a1a39db5dde4ac04a51`
-- **Formal Proof Files:** `3,078` (out of `17,151` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/soramitsu__makoto.jsonl.gz` (28.0 KB)
-- **Upstream Git Size:** `221.48 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T12:17:07Z`
+- **Pinned Commit (`master`):** `51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82`
+- **Formal Proof Files:** `3,365` (out of `17,456` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/soramitsu__makoto.jsonl.gz` (30.2 KB)
+- **Upstream Git Size:** `230.34 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T15:50:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch soramitsu/makoto --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2,205 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2,492 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 845 |
 | [`algebra`](../by-domain/algebra.md) | 9 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 5 |
@@ -32,7 +32,7 @@ python3 scripts/gigalean.py fetch soramitsu/makoto --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `formal` | 2,205 |
+| `tactics-meta-infrastructure` | `formal` | 2,492 |
 | `formalized-papers-general` | `formal` | 797 |
 | `formalized-papers-general` | `crates` | 34 |
 | `formalized-papers-general` | `libraries` | 14 |
@@ -48,21 +48,21 @@ python3 scripts/gigalean.py fetch soramitsu/makoto --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/native/faults/FieldWindows.lean`](https://github.com/soramitsu/makoto/blob/949704cf7659963437beb4e26722e03132687fd1e4445a1a39db5dde4ac04a51/formal/native/faults/FieldWindows.lean)
-- `algebra`: [`formal/native/reconciliation/LifetimeField.lean`](https://github.com/soramitsu/makoto/blob/949704cf7659963437beb4e26722e03132687fd1e4445a1a39db5dde4ac04a51/formal/native/reconciliation/LifetimeField.lean)
-- `algebra`: [`formal/native/reconciliation/PushFields.lean`](https://github.com/soramitsu/makoto/blob/949704cf7659963437beb4e26722e03132687fd1e4445a1a39db5dde4ac04a51/formal/native/reconciliation/PushFields.lean)
-- `combinatorics`: [`formal/native/reconciliation/EffectGraph.lean`](https://github.com/soramitsu/makoto/blob/949704cf7659963437beb4e26722e03132687fd1e4445a1a39db5dde4ac04a51/formal/native/reconciliation/EffectGraph.lean)
-- `combinatorics`: [`formal/native/windows/DiagnosticGraph.lean`](https://github.com/soramitsu/makoto/blob/949704cf7659963437beb4e26722e03132687fd1e4445a1a39db5dde4ac04a51/formal/native/windows/DiagnosticGraph.lean)
-- `combinatorics`: [`formal/native/windows/PatchGraph.lean`](https://github.com/soramitsu/makoto/blob/949704cf7659963437beb4e26722e03132687fd1e4445a1a39db5dde4ac04a51/formal/native/windows/PatchGraph.lean)
-- `computer-science-verification`: [`formal/native/reconciliation/ArmSecurity.lean`](https://github.com/soramitsu/makoto/blob/949704cf7659963437beb4e26722e03132687fd1e4445a1a39db5dde4ac04a51/formal/native/reconciliation/ArmSecurity.lean)
-- `computer-science-verification`: [`formal/native/reconciliation/ArmSecurityEffects.lean`](https://github.com/soramitsu/makoto/blob/949704cf7659963437beb4e26722e03132687fd1e4445a1a39db5dde4ac04a51/formal/native/reconciliation/ArmSecurityEffects.lean)
-- `computer-science-verification`: [`formal/native/reconciliation/ArmSecurityFlow.lean`](https://github.com/soramitsu/makoto/blob/949704cf7659963437beb4e26722e03132687fd1e4445a1a39db5dde4ac04a51/formal/native/reconciliation/ArmSecurityFlow.lean)
-- `formalized-papers-general`: [`crates/makoto-core/src/equivalence/lean/Alignment.lean`](https://github.com/soramitsu/makoto/blob/949704cf7659963437beb4e26722e03132687fd1e4445a1a39db5dde4ac04a51/crates/makoto-core/src/equivalence/lean/Alignment.lean)
-- `formalized-papers-general`: [`crates/makoto-core/src/equivalence/lean/Semantics.lean`](https://github.com/soramitsu/makoto/blob/949704cf7659963437beb4e26722e03132687fd1e4445a1a39db5dde4ac04a51/crates/makoto-core/src/equivalence/lean/Semantics.lean)
-- `formalized-papers-general`: [`crates/ukehi/tests/golden/aggregates/Defs.lean`](https://github.com/soramitsu/makoto/blob/949704cf7659963437beb4e26722e03132687fd1e4445a1a39db5dde4ac04a51/crates/ukehi/tests/golden/aggregates/Defs.lean)
-- `hardware-circuits-zk`: [`formal/native/reconciliation/EffectLookup.lean`](https://github.com/soramitsu/makoto/blob/949704cf7659963437beb4e26722e03132687fd1e4445a1a39db5dde4ac04a51/formal/native/reconciliation/EffectLookup.lean)
-- `information-game-theory`: [`formal/native/reconciliation/CaptureCapacity.lean`](https://github.com/soramitsu/makoto/blob/949704cf7659963437beb4e26722e03132687fd1e4445a1a39db5dde4ac04a51/formal/native/reconciliation/CaptureCapacity.lean)
-- `logic-foundations`: [`formal/native/reconciliation/EffectLogic.lean`](https://github.com/soramitsu/makoto/blob/949704cf7659963437beb4e26722e03132687fd1e4445a1a39db5dde4ac04a51/formal/native/reconciliation/EffectLogic.lean)
-- `measure-dynamics`: [`formal/native/Flow.lean`](https://github.com/soramitsu/makoto/blob/949704cf7659963437beb4e26722e03132687fd1e4445a1a39db5dde4ac04a51/formal/native/Flow.lean)
-- `measure-dynamics`: [`formal/native/reconciliation/AddressFlow.lean`](https://github.com/soramitsu/makoto/blob/949704cf7659963437beb4e26722e03132687fd1e4445a1a39db5dde4ac04a51/formal/native/reconciliation/AddressFlow.lean)
-- `measure-dynamics`: [`formal/native/reconciliation/InnerFlow.lean`](https://github.com/soramitsu/makoto/blob/949704cf7659963437beb4e26722e03132687fd1e4445a1a39db5dde4ac04a51/formal/native/reconciliation/InnerFlow.lean)
+- `algebra`: [`formal/native/faults/FieldWindows.lean`](https://github.com/soramitsu/makoto/blob/51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82/formal/native/faults/FieldWindows.lean)
+- `algebra`: [`formal/native/reconciliation/LifetimeField.lean`](https://github.com/soramitsu/makoto/blob/51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82/formal/native/reconciliation/LifetimeField.lean)
+- `algebra`: [`formal/native/reconciliation/PushFields.lean`](https://github.com/soramitsu/makoto/blob/51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82/formal/native/reconciliation/PushFields.lean)
+- `combinatorics`: [`formal/native/reconciliation/EffectGraph.lean`](https://github.com/soramitsu/makoto/blob/51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82/formal/native/reconciliation/EffectGraph.lean)
+- `combinatorics`: [`formal/native/windows/DiagnosticGraph.lean`](https://github.com/soramitsu/makoto/blob/51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82/formal/native/windows/DiagnosticGraph.lean)
+- `combinatorics`: [`formal/native/windows/PatchGraph.lean`](https://github.com/soramitsu/makoto/blob/51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82/formal/native/windows/PatchGraph.lean)
+- `computer-science-verification`: [`formal/native/reconciliation/ArmSecurity.lean`](https://github.com/soramitsu/makoto/blob/51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82/formal/native/reconciliation/ArmSecurity.lean)
+- `computer-science-verification`: [`formal/native/reconciliation/ArmSecurityEffects.lean`](https://github.com/soramitsu/makoto/blob/51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82/formal/native/reconciliation/ArmSecurityEffects.lean)
+- `computer-science-verification`: [`formal/native/reconciliation/ArmSecurityFlow.lean`](https://github.com/soramitsu/makoto/blob/51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82/formal/native/reconciliation/ArmSecurityFlow.lean)
+- `formalized-papers-general`: [`crates/makoto-core/src/equivalence/lean/Alignment.lean`](https://github.com/soramitsu/makoto/blob/51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82/crates/makoto-core/src/equivalence/lean/Alignment.lean)
+- `formalized-papers-general`: [`crates/makoto-core/src/equivalence/lean/Semantics.lean`](https://github.com/soramitsu/makoto/blob/51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82/crates/makoto-core/src/equivalence/lean/Semantics.lean)
+- `formalized-papers-general`: [`crates/ukehi/tests/golden/aggregates/Defs.lean`](https://github.com/soramitsu/makoto/blob/51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82/crates/ukehi/tests/golden/aggregates/Defs.lean)
+- `hardware-circuits-zk`: [`formal/native/reconciliation/EffectLookup.lean`](https://github.com/soramitsu/makoto/blob/51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82/formal/native/reconciliation/EffectLookup.lean)
+- `information-game-theory`: [`formal/native/reconciliation/CaptureCapacity.lean`](https://github.com/soramitsu/makoto/blob/51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82/formal/native/reconciliation/CaptureCapacity.lean)
+- `logic-foundations`: [`formal/native/reconciliation/EffectLogic.lean`](https://github.com/soramitsu/makoto/blob/51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82/formal/native/reconciliation/EffectLogic.lean)
+- `measure-dynamics`: [`formal/native/Flow.lean`](https://github.com/soramitsu/makoto/blob/51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82/formal/native/Flow.lean)
+- `measure-dynamics`: [`formal/native/reconciliation/AddressFlow.lean`](https://github.com/soramitsu/makoto/blob/51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82/formal/native/reconciliation/AddressFlow.lean)
+- `measure-dynamics`: [`formal/native/reconciliation/InnerFlow.lean`](https://github.com/soramitsu/makoto/blob/51018fe494154984f71f413e6e9896a7ad7dc56593b58512d3b11e696bdc6d82/formal/native/reconciliation/InnerFlow.lean)

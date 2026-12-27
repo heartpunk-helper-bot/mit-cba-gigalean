@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/LFDT-Nightstream/Nightstream
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5586f969571eda3db11197615b1eb1b792de66a4e03adb03e5e6f29611d9fa53`
-- **Formal Proof Files:** `2,026` (out of `2,728` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `08a86722845424596e0d81dc31f2e00c6eeae4ecc9eafb33837311592c61830d`
+- **Formal Proof Files:** `2,026` (out of `2,731` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LFDT-Nightstream__Nightstream.jsonl.gz` (26.3 KB)
-- **Upstream Git Size:** `44.66 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T12:08:35Z`
+- **Upstream Git Size:** `45.05 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:56:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -48,21 +48,21 @@ python3 scripts/gigalean.py fetch LFDT-Nightstream/Nightstream --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/PGLToMathlib/Algebra/MvPolynomial/Grid.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/5586f969571eda3db11197615b1eb1b792de66a4e03adb03e5e6f29611d9fa53/formal/PGLToMathlib/Algebra/MvPolynomial/Grid.lean)
-- `algebra`: [`formal/PGLToMathlib/Algebra/MvPolynomial/SchwartzZippel.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/5586f969571eda3db11197615b1eb1b792de66a4e03adb03e5e6f29611d9fa53/formal/PGLToMathlib/Algebra/MvPolynomial/SchwartzZippel.lean)
-- `algebra`: [`formal/ProtogaLattice/Foundations/Field/Fq2/Basic.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/5586f969571eda3db11197615b1eb1b792de66a4e03adb03e5e6f29611d9fa53/formal/ProtogaLattice/Foundations/Field/Fq2/Basic.lean)
-- `combinatorics`: [`formal/ProtogaLattice.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/5586f969571eda3db11197615b1eb1b792de66a4e03adb03e5e6f29611d9fa53/formal/ProtogaLattice.lean)
-- `combinatorics`: [`formal/ProtogaLattice/Claims.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/5586f969571eda3db11197615b1eb1b792de66a4e03adb03e5e6f29611d9fa53/formal/ProtogaLattice/Claims.lean)
-- `combinatorics`: [`formal/ProtogaLattice/Claims/CCS.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/5586f969571eda3db11197615b1eb1b792de66a4e03adb03e5e6f29611d9fa53/formal/ProtogaLattice/Claims/CCS.lean)
-- `computer-science-verification`: [`formal/ProtogaLattice/Claims/Security/Open/Compiler.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/5586f969571eda3db11197615b1eb1b792de66a4e03adb03e5e6f29611d9fa53/formal/ProtogaLattice/Claims/Security/Open/Compiler.lean)
-- `computer-science-verification`: [`formal/ProtogaLattice/Foundations/Sumcheck/Protocol.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/5586f969571eda3db11197615b1eb1b792de66a4e03adb03e5e6f29611d9fa53/formal/ProtogaLattice/Foundations/Sumcheck/Protocol.lean)
-- `computer-science-verification`: [`formal/ProtogaLattice/Implementation/Machines/Security/StateHash/Machine.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/5586f969571eda3db11197615b1eb1b792de66a4e03adb03e5e6f29611d9fa53/formal/ProtogaLattice/Implementation/Machines/Security/StateHash/Machine.lean)
-- `formalized-papers-general`: [`formal/PGLToMathlib.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/5586f969571eda3db11197615b1eb1b792de66a4e03adb03e5e6f29611d9fa53/formal/PGLToMathlib.lean)
-- `formalized-papers-general`: [`formal/PieceCheck.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/5586f969571eda3db11197615b1eb1b792de66a4e03adb03e5e6f29611d9fa53/formal/PieceCheck.lean)
-- `formalized-papers-general`: [`formal/akita296/CreateExtraction.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/5586f969571eda3db11197615b1eb1b792de66a4e03adb03e5e6f29611d9fa53/formal/akita296/CreateExtraction.lean)
-- `hardware-circuits-zk`: [`formal/ProtogaLattice/Claims/History/CheckpointLookup.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/5586f969571eda3db11197615b1eb1b792de66a4e03adb03e5e6f29611d9fa53/formal/ProtogaLattice/Claims/History/CheckpointLookup.lean)
-- `hardware-circuits-zk`: [`formal/ProtogaLattice/Implementation/Circuits/Assembly/Assembly.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/5586f969571eda3db11197615b1eb1b792de66a4e03adb03e5e6f29611d9fa53/formal/ProtogaLattice/Implementation/Circuits/Assembly/Assembly.lean)
-- `hardware-circuits-zk`: [`formal/ProtogaLattice/Implementation/Circuits/Assembly/Block.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/5586f969571eda3db11197615b1eb1b792de66a4e03adb03e5e6f29611d9fa53/formal/ProtogaLattice/Implementation/Circuits/Assembly/Block.lean)
-- `linear-representation`: [`formal/akita296/Fresh24Tensor.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/5586f969571eda3db11197615b1eb1b792de66a4e03adb03e5e6f29611d9fa53/formal/akita296/Fresh24Tensor.lean)
-- `linear-representation`: [`formal/scripts/Create/AkitaMatrix.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/5586f969571eda3db11197615b1eb1b792de66a4e03adb03e5e6f29611d9fa53/formal/scripts/Create/AkitaMatrix.lean)
-- `number-theory`: [`formal/ProtogaLattice/Implementation/IVC/Scheme/Update/Fresh/DigitArithmetic.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/5586f969571eda3db11197615b1eb1b792de66a4e03adb03e5e6f29611d9fa53/formal/ProtogaLattice/Implementation/IVC/Scheme/Update/Fresh/DigitArithmetic.lean)
+- `algebra`: [`formal/PGLToMathlib/Algebra/MvPolynomial/Grid.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/08a86722845424596e0d81dc31f2e00c6eeae4ecc9eafb33837311592c61830d/formal/PGLToMathlib/Algebra/MvPolynomial/Grid.lean)
+- `algebra`: [`formal/PGLToMathlib/Algebra/MvPolynomial/SchwartzZippel.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/08a86722845424596e0d81dc31f2e00c6eeae4ecc9eafb33837311592c61830d/formal/PGLToMathlib/Algebra/MvPolynomial/SchwartzZippel.lean)
+- `algebra`: [`formal/ProtogaLattice/Foundations/Field/Fq2/Basic.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/08a86722845424596e0d81dc31f2e00c6eeae4ecc9eafb33837311592c61830d/formal/ProtogaLattice/Foundations/Field/Fq2/Basic.lean)
+- `combinatorics`: [`formal/ProtogaLattice.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/08a86722845424596e0d81dc31f2e00c6eeae4ecc9eafb33837311592c61830d/formal/ProtogaLattice.lean)
+- `combinatorics`: [`formal/ProtogaLattice/Claims.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/08a86722845424596e0d81dc31f2e00c6eeae4ecc9eafb33837311592c61830d/formal/ProtogaLattice/Claims.lean)
+- `combinatorics`: [`formal/ProtogaLattice/Claims/CCS.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/08a86722845424596e0d81dc31f2e00c6eeae4ecc9eafb33837311592c61830d/formal/ProtogaLattice/Claims/CCS.lean)
+- `computer-science-verification`: [`formal/ProtogaLattice/Claims/Security/Open/Compiler.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/08a86722845424596e0d81dc31f2e00c6eeae4ecc9eafb33837311592c61830d/formal/ProtogaLattice/Claims/Security/Open/Compiler.lean)
+- `computer-science-verification`: [`formal/ProtogaLattice/Foundations/Sumcheck/Protocol.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/08a86722845424596e0d81dc31f2e00c6eeae4ecc9eafb33837311592c61830d/formal/ProtogaLattice/Foundations/Sumcheck/Protocol.lean)
+- `computer-science-verification`: [`formal/ProtogaLattice/Implementation/Machines/Security/StateHash/Machine.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/08a86722845424596e0d81dc31f2e00c6eeae4ecc9eafb33837311592c61830d/formal/ProtogaLattice/Implementation/Machines/Security/StateHash/Machine.lean)
+- `formalized-papers-general`: [`formal/PGLToMathlib.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/08a86722845424596e0d81dc31f2e00c6eeae4ecc9eafb33837311592c61830d/formal/PGLToMathlib.lean)
+- `formalized-papers-general`: [`formal/PieceCheck.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/08a86722845424596e0d81dc31f2e00c6eeae4ecc9eafb33837311592c61830d/formal/PieceCheck.lean)
+- `formalized-papers-general`: [`formal/akita296/CreateExtraction.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/08a86722845424596e0d81dc31f2e00c6eeae4ecc9eafb33837311592c61830d/formal/akita296/CreateExtraction.lean)
+- `hardware-circuits-zk`: [`formal/ProtogaLattice/Claims/History/CheckpointLookup.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/08a86722845424596e0d81dc31f2e00c6eeae4ecc9eafb33837311592c61830d/formal/ProtogaLattice/Claims/History/CheckpointLookup.lean)
+- `hardware-circuits-zk`: [`formal/ProtogaLattice/Implementation/Circuits/Assembly/Assembly.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/08a86722845424596e0d81dc31f2e00c6eeae4ecc9eafb33837311592c61830d/formal/ProtogaLattice/Implementation/Circuits/Assembly/Assembly.lean)
+- `hardware-circuits-zk`: [`formal/ProtogaLattice/Implementation/Circuits/Assembly/Block.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/08a86722845424596e0d81dc31f2e00c6eeae4ecc9eafb33837311592c61830d/formal/ProtogaLattice/Implementation/Circuits/Assembly/Block.lean)
+- `linear-representation`: [`formal/akita296/Fresh24Tensor.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/08a86722845424596e0d81dc31f2e00c6eeae4ecc9eafb33837311592c61830d/formal/akita296/Fresh24Tensor.lean)
+- `linear-representation`: [`formal/scripts/Create/AkitaMatrix.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/08a86722845424596e0d81dc31f2e00c6eeae4ecc9eafb33837311592c61830d/formal/scripts/Create/AkitaMatrix.lean)
+- `number-theory`: [`formal/ProtogaLattice/Implementation/IVC/Scheme/Update/Fresh/DigitArithmetic.lean`](https://github.com/LFDT-Nightstream/Nightstream/blob/08a86722845424596e0d81dc31f2e00c6eeae4ecc9eafb33837311592c61830d/formal/ProtogaLattice/Implementation/IVC/Scheme/Update/Fresh/DigitArithmetic.lean)

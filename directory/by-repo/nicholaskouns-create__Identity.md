@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nicholaskouns-create/Identity
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5bbea711bae0930dc25eeab9aa31bf11c831eccc`
-- **Formal Proof Files:** `646` (out of `9,048` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3365c1ec651c23eb950797c7e2655d38f105f42c`
+- **Formal Proof Files:** `646` (out of `9,102` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nicholaskouns-create__Identity.jsonl.gz` (8.7 KB)
-- **Upstream Git Size:** `75.88 MB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T12:17:17Z`
+- **Upstream Git Size:** `76.67 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:04:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch nicholaskouns-create/Identity --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/e47/E47WeightAlgebra.lean`](https://github.com/nicholaskouns-create/Identity/blob/5bbea711bae0930dc25eeab9aa31bf11c831eccc/formal/e47/E47WeightAlgebra.lean)
-- `algebra`: [`formal/e47/ProjectorPolynomialLift.lean`](https://github.com/nicholaskouns-create/Identity/blob/5bbea711bae0930dc25eeab9aa31bf11c831eccc/formal/e47/ProjectorPolynomialLift.lean)
-- `algebra`: [`formal/e47/unified/ConcreteProjectorPolynomial.lean`](https://github.com/nicholaskouns-create/Identity/blob/5bbea711bae0930dc25eeab9aa31bf11c831eccc/formal/e47/unified/ConcreteProjectorPolynomial.lean)
-- `analysis`: [`formal/e47/E47Spectral.lean`](https://github.com/nicholaskouns-create/Identity/blob/5bbea711bae0930dc25eeab9aa31bf11c831eccc/formal/e47/E47Spectral.lean)
-- `analysis`: [`formal/e47/pending/E47OperatorBridge.lean`](https://github.com/nicholaskouns-create/Identity/blob/5bbea711bae0930dc25eeab9aa31bf11c831eccc/formal/e47/pending/E47OperatorBridge.lean)
-- `analysis`: [`formal/e47/unified/SpectralMask128.lean`](https://github.com/nicholaskouns-create/Identity/blob/5bbea711bae0930dc25eeab9aa31bf11c831eccc/formal/e47/unified/SpectralMask128.lean)
-- `combinatorics`: [`formal/upstream/mathlib4/Mathlib/LinearAlgebra/Dimension/ErdosKaplansky.lean`](https://github.com/nicholaskouns-create/Identity/blob/5bbea711bae0930dc25eeab9aa31bf11c831eccc/formal/upstream/mathlib4/Mathlib/LinearAlgebra/Dimension/ErdosKaplansky.lean)
-- `combinatorics`: [`formal/upstream/mathlib4/Mathlib/LinearAlgebra/Matrix/Circulant.lean`](https://github.com/nicholaskouns-create/Identity/blob/5bbea711bae0930dc25eeab9aa31bf11c831eccc/formal/upstream/mathlib4/Mathlib/LinearAlgebra/Matrix/Circulant.lean)
-- `combinatorics`: [`formal/upstream/mathlib4/Mathlib/LinearAlgebra/Matrix/Permutation.lean`](https://github.com/nicholaskouns-create/Identity/blob/5bbea711bae0930dc25eeab9aa31bf11c831eccc/formal/upstream/mathlib4/Mathlib/LinearAlgebra/Matrix/Permutation.lean)
-- `computer-science-verification`: [`formal/upstream/aesop/Aesop/Util/OrderedHashSet.lean`](https://github.com/nicholaskouns-create/Identity/blob/5bbea711bae0930dc25eeab9aa31bf11c831eccc/formal/upstream/aesop/Aesop/Util/OrderedHashSet.lean)
-- `computer-science-verification`: [`murmuration/graph/evolution/quantum-protocol/Protocol.lean`](https://github.com/nicholaskouns-create/Identity/blob/5bbea711bae0930dc25eeab9aa31bf11c831eccc/murmuration/graph/evolution/quantum-protocol/Protocol.lean)
-- `computer-science-verification`: [`site/murmuration/graph/evolution/quantum-protocol/Protocol.lean`](https://github.com/nicholaskouns-create/Identity/blob/5bbea711bae0930dc25eeab9aa31bf11c831eccc/site/murmuration/graph/evolution/quantum-protocol/Protocol.lean)
-- `geometry-topology`: [`formal/upstream/mathlib4/Mathlib/RepresentationTheory/Homological/ContCohomology/Basic.lean`](https://github.com/nicholaskouns-create/Identity/blob/5bbea711bae0930dc25eeab9aa31bf11c831eccc/formal/upstream/mathlib4/Mathlib/RepresentationTheory/Homological/ContCohomology/Basic.lean)
-- `geometry-topology`: [`formal/upstream/mathlib4/Mathlib/RepresentationTheory/Homological/ContCohomology/Functoriality.lean`](https://github.com/nicholaskouns-create/Identity/blob/5bbea711bae0930dc25eeab9aa31bf11c831eccc/formal/upstream/mathlib4/Mathlib/RepresentationTheory/Homological/ContCohomology/Functoriality.lean)
-- `geometry-topology`: [`formal/upstream/mathlib4/Mathlib/RepresentationTheory/Homological/ContCohomology/LowDegree.lean`](https://github.com/nicholaskouns-create/Identity/blob/5bbea711bae0930dc25eeab9aa31bf11c831eccc/formal/upstream/mathlib4/Mathlib/RepresentationTheory/Homological/ContCohomology/LowDegree.lean)
-- `information-game-theory`: [`proofs/kkp-entropy-audit/KKPEntropy.lean`](https://github.com/nicholaskouns-create/Identity/blob/5bbea711bae0930dc25eeab9aa31bf11c831eccc/proofs/kkp-entropy-audit/KKPEntropy.lean)
-- `linear-representation`: [`formal/e47/E47ConcreteMatrix.lean`](https://github.com/nicholaskouns-create/Identity/blob/5bbea711bae0930dc25eeab9aa31bf11c831eccc/formal/e47/E47ConcreteMatrix.lean)
-- `linear-representation`: [`formal/e47/E47LieClosure.lean`](https://github.com/nicholaskouns-create/Identity/blob/5bbea711bae0930dc25eeab9aa31bf11c831eccc/formal/e47/E47LieClosure.lean)
+- `algebra`: [`formal/e47/E47WeightAlgebra.lean`](https://github.com/nicholaskouns-create/Identity/blob/3365c1ec651c23eb950797c7e2655d38f105f42c/formal/e47/E47WeightAlgebra.lean)
+- `algebra`: [`formal/e47/ProjectorPolynomialLift.lean`](https://github.com/nicholaskouns-create/Identity/blob/3365c1ec651c23eb950797c7e2655d38f105f42c/formal/e47/ProjectorPolynomialLift.lean)
+- `algebra`: [`formal/e47/unified/ConcreteProjectorPolynomial.lean`](https://github.com/nicholaskouns-create/Identity/blob/3365c1ec651c23eb950797c7e2655d38f105f42c/formal/e47/unified/ConcreteProjectorPolynomial.lean)
+- `analysis`: [`formal/e47/E47Spectral.lean`](https://github.com/nicholaskouns-create/Identity/blob/3365c1ec651c23eb950797c7e2655d38f105f42c/formal/e47/E47Spectral.lean)
+- `analysis`: [`formal/e47/pending/E47OperatorBridge.lean`](https://github.com/nicholaskouns-create/Identity/blob/3365c1ec651c23eb950797c7e2655d38f105f42c/formal/e47/pending/E47OperatorBridge.lean)
+- `analysis`: [`formal/e47/unified/SpectralMask128.lean`](https://github.com/nicholaskouns-create/Identity/blob/3365c1ec651c23eb950797c7e2655d38f105f42c/formal/e47/unified/SpectralMask128.lean)
+- `combinatorics`: [`formal/upstream/mathlib4/Mathlib/LinearAlgebra/Dimension/ErdosKaplansky.lean`](https://github.com/nicholaskouns-create/Identity/blob/3365c1ec651c23eb950797c7e2655d38f105f42c/formal/upstream/mathlib4/Mathlib/LinearAlgebra/Dimension/ErdosKaplansky.lean)
+- `combinatorics`: [`formal/upstream/mathlib4/Mathlib/LinearAlgebra/Matrix/Circulant.lean`](https://github.com/nicholaskouns-create/Identity/blob/3365c1ec651c23eb950797c7e2655d38f105f42c/formal/upstream/mathlib4/Mathlib/LinearAlgebra/Matrix/Circulant.lean)
+- `combinatorics`: [`formal/upstream/mathlib4/Mathlib/LinearAlgebra/Matrix/Permutation.lean`](https://github.com/nicholaskouns-create/Identity/blob/3365c1ec651c23eb950797c7e2655d38f105f42c/formal/upstream/mathlib4/Mathlib/LinearAlgebra/Matrix/Permutation.lean)
+- `computer-science-verification`: [`formal/upstream/aesop/Aesop/Util/OrderedHashSet.lean`](https://github.com/nicholaskouns-create/Identity/blob/3365c1ec651c23eb950797c7e2655d38f105f42c/formal/upstream/aesop/Aesop/Util/OrderedHashSet.lean)
+- `computer-science-verification`: [`murmuration/graph/evolution/quantum-protocol/Protocol.lean`](https://github.com/nicholaskouns-create/Identity/blob/3365c1ec651c23eb950797c7e2655d38f105f42c/murmuration/graph/evolution/quantum-protocol/Protocol.lean)
+- `computer-science-verification`: [`site/murmuration/graph/evolution/quantum-protocol/Protocol.lean`](https://github.com/nicholaskouns-create/Identity/blob/3365c1ec651c23eb950797c7e2655d38f105f42c/site/murmuration/graph/evolution/quantum-protocol/Protocol.lean)
+- `geometry-topology`: [`formal/upstream/mathlib4/Mathlib/RepresentationTheory/Homological/ContCohomology/Basic.lean`](https://github.com/nicholaskouns-create/Identity/blob/3365c1ec651c23eb950797c7e2655d38f105f42c/formal/upstream/mathlib4/Mathlib/RepresentationTheory/Homological/ContCohomology/Basic.lean)
+- `geometry-topology`: [`formal/upstream/mathlib4/Mathlib/RepresentationTheory/Homological/ContCohomology/Functoriality.lean`](https://github.com/nicholaskouns-create/Identity/blob/3365c1ec651c23eb950797c7e2655d38f105f42c/formal/upstream/mathlib4/Mathlib/RepresentationTheory/Homological/ContCohomology/Functoriality.lean)
+- `geometry-topology`: [`formal/upstream/mathlib4/Mathlib/RepresentationTheory/Homological/ContCohomology/LowDegree.lean`](https://github.com/nicholaskouns-create/Identity/blob/3365c1ec651c23eb950797c7e2655d38f105f42c/formal/upstream/mathlib4/Mathlib/RepresentationTheory/Homological/ContCohomology/LowDegree.lean)
+- `information-game-theory`: [`proofs/kkp-entropy-audit/KKPEntropy.lean`](https://github.com/nicholaskouns-create/Identity/blob/3365c1ec651c23eb950797c7e2655d38f105f42c/proofs/kkp-entropy-audit/KKPEntropy.lean)
+- `linear-representation`: [`formal/e47/E47ConcreteMatrix.lean`](https://github.com/nicholaskouns-create/Identity/blob/3365c1ec651c23eb950797c7e2655d38f105f42c/formal/e47/E47ConcreteMatrix.lean)
+- `linear-representation`: [`formal/e47/E47LieClosure.lean`](https://github.com/nicholaskouns-create/Identity/blob/3365c1ec651c23eb950797c7e2655d38f105f42c/formal/e47/E47LieClosure.lean)

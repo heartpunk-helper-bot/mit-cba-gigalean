@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/FormalChem/chemlib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b692c1ae3a817f96f6887b23e80be03739ebcc4a`
-- **Formal Proof Files:** `488` (out of `578` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `7bf6c287fbfe9ef87839f99b2bacd54941943cee`
+- **Formal Proof Files:** `487` (out of `577` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FormalChem__chemlib.jsonl.gz` (8.0 KB)
-- **Upstream Git Size:** `18.42 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T06:12:18Z`
+- **Upstream Git Size:** `23.61 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T18:03:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch FormalChem/chemlib --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 390 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 389 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 23 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 19 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 14 |
@@ -39,7 +39,7 @@ python3 scripts/gigalean.py fetch FormalChem/chemlib --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `theoretical-physics-quantum-gravity` | `Chemlib` | 372 |
+| `theoretical-physics-quantum-gravity` | `Chemlib` | 371 |
 | `measure-dynamics` | `Chemlib` | 23 |
 | `tactics-meta-infrastructure` | `Chemlib` | 19 |
 | `theoretical-physics-quantum-gravity` | `ChemlibTest` | 14 |
@@ -62,21 +62,21 @@ python3 scripts/gigalean.py fetch FormalChem/chemlib --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Chemlib/Composition/StoichiometricMonoid.lean`](https://github.com/FormalChem/chemlib/blob/b692c1ae3a817f96f6887b23e80be03739ebcc4a/Chemlib/Composition/StoichiometricMonoid.lean)
-- `algebra`: [`Chemlib/ComputationalChemistry/CoupledClusterField.lean`](https://github.com/FormalChem/chemlib/blob/b692c1ae3a817f96f6887b23e80be03739ebcc4a/Chemlib/ComputationalChemistry/CoupledClusterField.lean)
-- `algebra`: [`Chemlib/Structure/PointGroupOperations.lean`](https://github.com/FormalChem/chemlib/blob/b692c1ae3a817f96f6887b23e80be03739ebcc4a/Chemlib/Structure/PointGroupOperations.lean)
-- `analysis`: [`Chemlib/AnalyticalChemistry/FourierTransformInstrumentation.lean`](https://github.com/FormalChem/chemlib/blob/b692c1ae3a817f96f6887b23e80be03739ebcc4a/Chemlib/AnalyticalChemistry/FourierTransformInstrumentation.lean)
-- `analysis`: [`Chemlib/ChemicalEngineering/HeatExchangerLMTD.lean`](https://github.com/FormalChem/chemlib/blob/b692c1ae3a817f96f6887b23e80be03739ebcc4a/Chemlib/ChemicalEngineering/HeatExchangerLMTD.lean)
-- `category-theory`: [`Chemlib/Composition/SymmetricMonoidalNetworks.lean`](https://github.com/FormalChem/chemlib/blob/b692c1ae3a817f96f6887b23e80be03739ebcc4a/Chemlib/Composition/SymmetricMonoidalNetworks.lean)
-- `category-theory`: [`Chemlib/Composition/SymmetricMonoidalNetworksCore.lean`](https://github.com/FormalChem/chemlib/blob/b692c1ae3a817f96f6887b23e80be03739ebcc4a/Chemlib/Composition/SymmetricMonoidalNetworksCore.lean)
-- `combinatorics`: [`Chemlib/Bridges/LatticeClosureIteration.lean`](https://github.com/FormalChem/chemlib/blob/b692c1ae3a817f96f6887b23e80be03739ebcc4a/Chemlib/Bridges/LatticeClosureIteration.lean)
-- `combinatorics`: [`Chemlib/Composition/SignalFlowGraphs.lean`](https://github.com/FormalChem/chemlib/blob/b692c1ae3a817f96f6887b23e80be03739ebcc4a/Chemlib/Composition/SignalFlowGraphs.lean)
-- `combinatorics`: [`Chemlib/Composition/SignalFlowGraphsCore.lean`](https://github.com/FormalChem/chemlib/blob/b692c1ae3a817f96f6887b23e80be03739ebcc4a/Chemlib/Composition/SignalFlowGraphsCore.lean)
-- `computer-science-verification`: [`Chemlib/Composition/PetriNet.lean`](https://github.com/FormalChem/chemlib/blob/b692c1ae3a817f96f6887b23e80be03739ebcc4a/Chemlib/Composition/PetriNet.lean)
-- `computer-science-verification`: [`Chemlib/Kinetics/PetriCRNComposition.lean`](https://github.com/FormalChem/chemlib/blob/b692c1ae3a817f96f6887b23e80be03739ebcc4a/Chemlib/Kinetics/PetriCRNComposition.lean)
-- `formalized-papers-general`: [`Examples/CanonicalEnsembleThermo.lean`](https://github.com/FormalChem/chemlib/blob/b692c1ae3a817f96f6887b23e80be03739ebcc4a/Examples/CanonicalEnsembleThermo.lean)
-- `formalized-papers-general`: [`Examples/CatalyticSelectivityWorkflow.lean`](https://github.com/FormalChem/chemlib/blob/b692c1ae3a817f96f6887b23e80be03739ebcc4a/Examples/CatalyticSelectivityWorkflow.lean)
-- `formalized-papers-general`: [`Examples/DimensionalConversion.lean`](https://github.com/FormalChem/chemlib/blob/b692c1ae3a817f96f6887b23e80be03739ebcc4a/Examples/DimensionalConversion.lean)
-- `geometry-topology`: [`Chemlib/Structure/ConfigurationManifold.lean`](https://github.com/FormalChem/chemlib/blob/b692c1ae3a817f96f6887b23e80be03739ebcc4a/Chemlib/Structure/ConfigurationManifold.lean)
-- `hardware-circuits-zk`: [`Chemlib/SpectroscopyAndPhotochemistry/StarkEffect.lean`](https://github.com/FormalChem/chemlib/blob/b692c1ae3a817f96f6887b23e80be03739ebcc4a/Chemlib/SpectroscopyAndPhotochemistry/StarkEffect.lean)
-- `information-game-theory`: [`Chemlib/ChemicalEngineering/EquilibriumConversion.lean`](https://github.com/FormalChem/chemlib/blob/b692c1ae3a817f96f6887b23e80be03739ebcc4a/Chemlib/ChemicalEngineering/EquilibriumConversion.lean)
+- `algebra`: [`Chemlib/Composition/StoichiometricMonoid.lean`](https://github.com/FormalChem/chemlib/blob/7bf6c287fbfe9ef87839f99b2bacd54941943cee/Chemlib/Composition/StoichiometricMonoid.lean)
+- `algebra`: [`Chemlib/ComputationalChemistry/CoupledClusterField.lean`](https://github.com/FormalChem/chemlib/blob/7bf6c287fbfe9ef87839f99b2bacd54941943cee/Chemlib/ComputationalChemistry/CoupledClusterField.lean)
+- `algebra`: [`Chemlib/Structure/PointGroupOperations.lean`](https://github.com/FormalChem/chemlib/blob/7bf6c287fbfe9ef87839f99b2bacd54941943cee/Chemlib/Structure/PointGroupOperations.lean)
+- `analysis`: [`Chemlib/AnalyticalChemistry/FourierTransformInstrumentation.lean`](https://github.com/FormalChem/chemlib/blob/7bf6c287fbfe9ef87839f99b2bacd54941943cee/Chemlib/AnalyticalChemistry/FourierTransformInstrumentation.lean)
+- `analysis`: [`Chemlib/ChemicalEngineering/HeatExchangerLMTD.lean`](https://github.com/FormalChem/chemlib/blob/7bf6c287fbfe9ef87839f99b2bacd54941943cee/Chemlib/ChemicalEngineering/HeatExchangerLMTD.lean)
+- `category-theory`: [`Chemlib/Composition/SymmetricMonoidalNetworks.lean`](https://github.com/FormalChem/chemlib/blob/7bf6c287fbfe9ef87839f99b2bacd54941943cee/Chemlib/Composition/SymmetricMonoidalNetworks.lean)
+- `category-theory`: [`Chemlib/Composition/SymmetricMonoidalNetworks/Basic.lean`](https://github.com/FormalChem/chemlib/blob/7bf6c287fbfe9ef87839f99b2bacd54941943cee/Chemlib/Composition/SymmetricMonoidalNetworks/Basic.lean)
+- `combinatorics`: [`Chemlib/Bridges/LatticeClosureIteration.lean`](https://github.com/FormalChem/chemlib/blob/7bf6c287fbfe9ef87839f99b2bacd54941943cee/Chemlib/Bridges/LatticeClosureIteration.lean)
+- `combinatorics`: [`Chemlib/Composition/SignalFlowGraphs.lean`](https://github.com/FormalChem/chemlib/blob/7bf6c287fbfe9ef87839f99b2bacd54941943cee/Chemlib/Composition/SignalFlowGraphs.lean)
+- `combinatorics`: [`Chemlib/Composition/SignalFlowGraphs/Basic.lean`](https://github.com/FormalChem/chemlib/blob/7bf6c287fbfe9ef87839f99b2bacd54941943cee/Chemlib/Composition/SignalFlowGraphs/Basic.lean)
+- `computer-science-verification`: [`Chemlib/Composition/PetriNet.lean`](https://github.com/FormalChem/chemlib/blob/7bf6c287fbfe9ef87839f99b2bacd54941943cee/Chemlib/Composition/PetriNet.lean)
+- `computer-science-verification`: [`Chemlib/Kinetics/PetriCRNComposition.lean`](https://github.com/FormalChem/chemlib/blob/7bf6c287fbfe9ef87839f99b2bacd54941943cee/Chemlib/Kinetics/PetriCRNComposition.lean)
+- `formalized-papers-general`: [`Examples/CanonicalEnsembleThermo.lean`](https://github.com/FormalChem/chemlib/blob/7bf6c287fbfe9ef87839f99b2bacd54941943cee/Examples/CanonicalEnsembleThermo.lean)
+- `formalized-papers-general`: [`Examples/CatalyticSelectivityWorkflow.lean`](https://github.com/FormalChem/chemlib/blob/7bf6c287fbfe9ef87839f99b2bacd54941943cee/Examples/CatalyticSelectivityWorkflow.lean)
+- `formalized-papers-general`: [`Examples/DimensionalConversion.lean`](https://github.com/FormalChem/chemlib/blob/7bf6c287fbfe9ef87839f99b2bacd54941943cee/Examples/DimensionalConversion.lean)
+- `geometry-topology`: [`Chemlib/Structure/ConfigurationManifold.lean`](https://github.com/FormalChem/chemlib/blob/7bf6c287fbfe9ef87839f99b2bacd54941943cee/Chemlib/Structure/ConfigurationManifold.lean)
+- `hardware-circuits-zk`: [`Chemlib/SpectroscopyAndPhotochemistry/StarkEffect.lean`](https://github.com/FormalChem/chemlib/blob/7bf6c287fbfe9ef87839f99b2bacd54941943cee/Chemlib/SpectroscopyAndPhotochemistry/StarkEffect.lean)
+- `information-game-theory`: [`Chemlib/ChemicalEngineering/EquilibriumConversion.lean`](https://github.com/FormalChem/chemlib/blob/7bf6c287fbfe9ef87839f99b2bacd54941943cee/Chemlib/ChemicalEngineering/EquilibriumConversion.lean)

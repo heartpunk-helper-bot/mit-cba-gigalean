@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/MGYamada/Qleisli
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0f83447697ce478c2aaa1e47a96a81265e3552ce`
-- **Formal Proof Files:** `1,332` (out of `24,180` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `452939e940a679651a813f2a347f18c6522553f1`
+- **Formal Proof Files:** `1,332` (out of `24,186` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MGYamada__Qleisli.jsonl.gz` (15.4 KB)
-- **Upstream Git Size:** `237.81 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T09:25:38Z`
+- **Upstream Git Size:** `238.08 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T14:41:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch MGYamada/Qleisli --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`research/rinf-scalar-proof/WireFieldRoundTrip.lean`](https://github.com/MGYamada/Qleisli/blob/0f83447697ce478c2aaa1e47a96a81265e3552ce/research/rinf-scalar-proof/WireFieldRoundTrip.lean)
-- `algebra`: [`research/rinf-scalar-proof/WireRowFields.lean`](https://github.com/MGYamada/Qleisli/blob/0f83447697ce478c2aaa1e47a96a81265e3552ce/research/rinf-scalar-proof/WireRowFields.lean)
-- `analysis`: [`experimental/qdts-qft/Fourier.lean`](https://github.com/MGYamada/Qleisli/blob/0f83447697ce478c2aaa1e47a96a81265e3552ce/experimental/qdts-qft/Fourier.lean)
-- `computer-science-verification`: [`lean-kernel/Protocol.lean`](https://github.com/MGYamada/Qleisli/blob/0f83447697ce478c2aaa1e47a96a81265e3552ce/lean-kernel/Protocol.lean)
-- `computer-science-verification`: [`lean-kernel/Protocol/BranchFunction.lean`](https://github.com/MGYamada/Qleisli/blob/0f83447697ce478c2aaa1e47a96a81265e3552ce/lean-kernel/Protocol/BranchFunction.lean)
-- `computer-science-verification`: [`lean-kernel/Protocol/Carrier.lean`](https://github.com/MGYamada/Qleisli/blob/0f83447697ce478c2aaa1e47a96a81265e3552ce/lean-kernel/Protocol/Carrier.lean)
-- `hardware-circuits-zk`: [`experimental/family-induction/SurfaceCircuit.lean`](https://github.com/MGYamada/Qleisli/blob/0f83447697ce478c2aaa1e47a96a81265e3552ce/experimental/family-induction/SurfaceCircuit.lean)
-- `hardware-circuits-zk`: [`experimental/qdts-qft/Circuit.lean`](https://github.com/MGYamada/Qleisli/blob/0f83447697ce478c2aaa1e47a96a81265e3552ce/experimental/qdts-qft/Circuit.lean)
-- `hardware-circuits-zk`: [`qptl/QPTL/OrderedCircuit.lean`](https://github.com/MGYamada/Qleisli/blob/0f83447697ce478c2aaa1e47a96a81265e3552ce/qptl/QPTL/OrderedCircuit.lean)
-- `information-game-theory`: [`tests/fixtures/qpe_capacity_v023/Profile.lean`](https://github.com/MGYamada/Qleisli/blob/0f83447697ce478c2aaa1e47a96a81265e3552ce/tests/fixtures/qpe_capacity_v023/Profile.lean)
-- `linear-representation`: [`qptl/QPTL/FiniteMatrix.lean`](https://github.com/MGYamada/Qleisli/blob/0f83447697ce478c2aaa1e47a96a81265e3552ce/qptl/QPTL/FiniteMatrix.lean)
-- `linear-representation`: [`research/rinf-scalar-proof/ExecutableRepresentation.lean`](https://github.com/MGYamada/Qleisli/blob/0f83447697ce478c2aaa1e47a96a81265e3552ce/research/rinf-scalar-proof/ExecutableRepresentation.lean)
-- `linear-representation`: [`tests/fixtures/rinf_scalar/FiniteSparseMatrixConformance.lean`](https://github.com/MGYamada/Qleisli/blob/0f83447697ce478c2aaa1e47a96a81265e3552ce/tests/fixtures/rinf_scalar/FiniteSparseMatrixConformance.lean)
-- `number-theory`: [`qptl/QPTL/DyadicCyclotomic.lean`](https://github.com/MGYamada/Qleisli/blob/0f83447697ce478c2aaa1e47a96a81265e3552ce/qptl/QPTL/DyadicCyclotomic.lean)
-- `number-theory`: [`research/rinf-scalar-proof/Arithmetic.lean`](https://github.com/MGYamada/Qleisli/blob/0f83447697ce478c2aaa1e47a96a81265e3552ce/research/rinf-scalar-proof/Arithmetic.lean)
-- `number-theory`: [`research/rinf-scalar-proof/LegacyArithmetic.lean`](https://github.com/MGYamada/Qleisli/blob/0f83447697ce478c2aaa1e47a96a81265e3552ce/research/rinf-scalar-proof/LegacyArithmetic.lean)
-- `optimization-numerical`: [`tests/fixtures/authoring_sessions/qft-phase-gradient-v031/attempt-06/Trace.lean`](https://github.com/MGYamada/Qleisli/blob/0f83447697ce478c2aaa1e47a96a81265e3552ce/tests/fixtures/authoring_sessions/qft-phase-gradient-v031/attempt-06/Trace.lean)
-- `quantum-computation-info`: [`experimental/shor/CheckExample.lean`](https://github.com/MGYamada/Qleisli/blob/0f83447697ce478c2aaa1e47a96a81265e3552ce/experimental/shor/CheckExample.lean)
+- `algebra`: [`research/rinf-scalar-proof/WireFieldRoundTrip.lean`](https://github.com/MGYamada/Qleisli/blob/452939e940a679651a813f2a347f18c6522553f1/research/rinf-scalar-proof/WireFieldRoundTrip.lean)
+- `algebra`: [`research/rinf-scalar-proof/WireRowFields.lean`](https://github.com/MGYamada/Qleisli/blob/452939e940a679651a813f2a347f18c6522553f1/research/rinf-scalar-proof/WireRowFields.lean)
+- `analysis`: [`experimental/qdts-qft/Fourier.lean`](https://github.com/MGYamada/Qleisli/blob/452939e940a679651a813f2a347f18c6522553f1/experimental/qdts-qft/Fourier.lean)
+- `computer-science-verification`: [`lean-kernel/Protocol.lean`](https://github.com/MGYamada/Qleisli/blob/452939e940a679651a813f2a347f18c6522553f1/lean-kernel/Protocol.lean)
+- `computer-science-verification`: [`lean-kernel/Protocol/BranchFunction.lean`](https://github.com/MGYamada/Qleisli/blob/452939e940a679651a813f2a347f18c6522553f1/lean-kernel/Protocol/BranchFunction.lean)
+- `computer-science-verification`: [`lean-kernel/Protocol/Carrier.lean`](https://github.com/MGYamada/Qleisli/blob/452939e940a679651a813f2a347f18c6522553f1/lean-kernel/Protocol/Carrier.lean)
+- `hardware-circuits-zk`: [`experimental/family-induction/SurfaceCircuit.lean`](https://github.com/MGYamada/Qleisli/blob/452939e940a679651a813f2a347f18c6522553f1/experimental/family-induction/SurfaceCircuit.lean)
+- `hardware-circuits-zk`: [`experimental/qdts-qft/Circuit.lean`](https://github.com/MGYamada/Qleisli/blob/452939e940a679651a813f2a347f18c6522553f1/experimental/qdts-qft/Circuit.lean)
+- `hardware-circuits-zk`: [`qptl/QPTL/OrderedCircuit.lean`](https://github.com/MGYamada/Qleisli/blob/452939e940a679651a813f2a347f18c6522553f1/qptl/QPTL/OrderedCircuit.lean)
+- `information-game-theory`: [`tests/fixtures/qpe_capacity_v023/Profile.lean`](https://github.com/MGYamada/Qleisli/blob/452939e940a679651a813f2a347f18c6522553f1/tests/fixtures/qpe_capacity_v023/Profile.lean)
+- `linear-representation`: [`qptl/QPTL/FiniteMatrix.lean`](https://github.com/MGYamada/Qleisli/blob/452939e940a679651a813f2a347f18c6522553f1/qptl/QPTL/FiniteMatrix.lean)
+- `linear-representation`: [`research/rinf-scalar-proof/ExecutableRepresentation.lean`](https://github.com/MGYamada/Qleisli/blob/452939e940a679651a813f2a347f18c6522553f1/research/rinf-scalar-proof/ExecutableRepresentation.lean)
+- `linear-representation`: [`tests/fixtures/rinf_scalar/FiniteSparseMatrixConformance.lean`](https://github.com/MGYamada/Qleisli/blob/452939e940a679651a813f2a347f18c6522553f1/tests/fixtures/rinf_scalar/FiniteSparseMatrixConformance.lean)
+- `number-theory`: [`qptl/QPTL/DyadicCyclotomic.lean`](https://github.com/MGYamada/Qleisli/blob/452939e940a679651a813f2a347f18c6522553f1/qptl/QPTL/DyadicCyclotomic.lean)
+- `number-theory`: [`research/rinf-scalar-proof/Arithmetic.lean`](https://github.com/MGYamada/Qleisli/blob/452939e940a679651a813f2a347f18c6522553f1/research/rinf-scalar-proof/Arithmetic.lean)
+- `number-theory`: [`research/rinf-scalar-proof/LegacyArithmetic.lean`](https://github.com/MGYamada/Qleisli/blob/452939e940a679651a813f2a347f18c6522553f1/research/rinf-scalar-proof/LegacyArithmetic.lean)
+- `optimization-numerical`: [`tests/fixtures/authoring_sessions/qft-phase-gradient-v031/attempt-06/Trace.lean`](https://github.com/MGYamada/Qleisli/blob/452939e940a679651a813f2a347f18c6522553f1/tests/fixtures/authoring_sessions/qft-phase-gradient-v031/attempt-06/Trace.lean)
+- `quantum-computation-info`: [`experimental/shor/CheckExample.lean`](https://github.com/MGYamada/Qleisli/blob/452939e940a679651a813f2a347f18c6522553f1/experimental/shor/CheckExample.lean)

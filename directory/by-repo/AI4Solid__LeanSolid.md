@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ba7563dd9fd48e7f9aa39b6d906f0c84bd5635bf`
 - **Formal Proof Files:** `709` (out of `815` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AI4Solid__LeanSolid.jsonl.gz` (8.8 KB)
-- **Upstream Git Size:** `6.72 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `7.75 MB` | **Stars:** `5` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T12:12:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
