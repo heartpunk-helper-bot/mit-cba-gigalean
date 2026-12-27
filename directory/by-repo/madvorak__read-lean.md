@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ad424b95eba1c815823f295df8eec963d4c57acb`
 - **Formal Proof Files:** `2` (out of `7` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/madvorak__read-lean.jsonl.gz` (161 B)
-- **Upstream Git Size:** `132.0 KB` | **Stars:** `28` | **License:** `Unlicense`
+- **Upstream Git Size:** `132.0 KB` | **Stars:** `29` | **License:** `Unlicense`
 - **Lean Toolchain:** `leanprover/lean4:v4.12.0-rc1` | **Last Pushed:** `2025-01-30T09:02:38Z`
 - **Notes:** How to read Lean
 
