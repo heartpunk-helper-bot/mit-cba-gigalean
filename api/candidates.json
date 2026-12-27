@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-27T12:35:33Z",
+  "checked_at_utc": "2026-12-27T18:34:21Z",
   "lookback_days": 14,
-  "candidate_count": 55,
+  "candidate_count": 57,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -29,6 +29,31 @@
       "head_sha": "319ecd5274241200b27bb5b143a59133fd670ea6"
     },
     {
+      "full_name": "Dicklesworthstone/franken_lean",
+      "html_url": "https://github.com/Dicklesworthstone/franken_lean",
+      "default_branch": "main",
+      "stars": 85,
+      "pushed_at": "2026-12-27T08:46:32Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "Dicklesworthstone/franken_lean",
+        "head_sha": "30008a56323ef7cd138ce4d291ec86d2920cfc46",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 85,
+        "pushed_at": "2026-12-27T08:46:32Z",
+        "formal_files": 7966,
+        "distinct_files": 7854,
+        "source_files": 352,
+        "overlaps": "qinz1yang/PaperLean",
+        "reference_sha": "3caabda9c243239e2ca9bf11e0e8e7df777da2f4",
+        "estimated_jaccard": 0.90625
+      },
+      "head_sha": "30008a56323ef7cd138ce4d291ec86d2920cfc46"
+    },
+    {
       "full_name": "agenticsnz/unsorry",
       "html_url": "https://github.com/agenticsnz/unsorry",
       "stars": 52,
@@ -39,11 +64,11 @@
       "discovery_source": "reservoir_index",
       "content_screen": {
         "full_name": "agenticsnz/unsorry",
-        "head_sha": "b4bf159bf72ce97a7a63ef4d23e6d0321ad77e94",
+        "head_sha": "27ed5e183e507d1a7502270927613a54c8a85b36",
         "status": "review_overlap",
         "default_branch": "main",
         "stars": 52,
-        "pushed_at": "2026-12-27T07:22:38Z",
+        "pushed_at": "2026-12-27T15:26:54Z",
         "formal_files": 11331,
         "distinct_files": 10550,
         "source_files": 10550,
@@ -51,7 +76,7 @@
         "reference_sha": "dd28768083f264b0ff5114ecdf420323be1bc14d",
         "estimated_jaccard": 0.96875
       },
-      "head_sha": "b4bf159bf72ce97a7a63ef4d23e6d0321ad77e94"
+      "head_sha": "27ed5e183e507d1a7502270927613a54c8a85b36"
     },
     {
       "full_name": "AxiomMath/PrimeGapsLib",
@@ -253,17 +278,6 @@
       "head_sha": "7015f22261a12118c0302a3e50b8ac0e80fb9ee7"
     },
     {
-      "full_name": "SimonVitzethum/Gabbro",
-      "html_url": "https://github.com/SimonVitzethum/Gabbro",
-      "stars": 3,
-      "default_branch": "master",
-      "pushed_at": "2026-12-27T11:27:21Z",
-      "description": "Gabbro is a systems programming language designed so that the user proves only their own logic and named hardware assumptions. Memory safety, race freedom, contracts and time are meant to be carried by the language.",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "e92abbd770bd508c29f084f7e952df958e892f62"
-    },
-    {
       "full_name": "anotb/collatz-density-87",
       "html_url": "https://github.com/anotb/collatz-density-87",
       "default_branch": "main",
@@ -336,17 +350,6 @@
       "head_sha": "4bed305bd6c6483ccb9302893305b21e50e759c0"
     },
     {
-      "full_name": "lilalittle/asymmetric-tensor",
-      "html_url": "https://github.com/lilalittle/asymmetric-tensor",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-17T23:21:53Z",
-      "description": "Lean 4 formalization of the asymmetric metric-tensor and the thermodynamic equation of state, by Binyamin Tsadik Bair-Mosheh",
-      "suggested_domain": "geometry-topology",
-      "discovery_source": "github_search",
-      "head_sha": "1e07bee2e765b237301ef8e69491dc4f3957f010"
-    },
-    {
       "full_name": "formalized-si/redstone-verify",
       "html_url": "https://github.com/formalized-si/redstone-verify",
       "stars": 2,
@@ -416,17 +419,6 @@
       "head_sha": "d441fa87765581640cd09e6244f493d31d8933a4"
     },
     {
-      "full_name": "taut-lang/kova",
-      "html_url": "https://github.com/taut-lang/kova",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-27T02:04:11Z",
-      "description": "A fast, modular, formally verified compiler backend & zero-cc/ld native linker targeting AArch64, x86_64, RISC-V, Xtensa, Wasm32 & GPU",
-      "suggested_domain": "computer-science-verification",
-      "discovery_source": "github_search",
-      "head_sha": "cdf88ba14e6c45c5451900bf497a88feeb2f077e"
-    },
-    {
       "full_name": "14c4/rattle-gpu",
       "html_url": "https://github.com/14c4/rattle-gpu",
       "stars": 2,
@@ -438,15 +430,62 @@
       "head_sha": "963485704e0087ddb1d3c99ca18cd7293ff8f0c1"
     },
     {
+      "full_name": "lilalittle/asymmetric-tensor",
+      "html_url": "https://github.com/lilalittle/asymmetric-tensor",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-27T15:17:15Z",
+      "description": "Lean 4 formalization of the asymmetric metric-tensor and the thermodynamic equation of state, by Binyamin Tsadik Bair-Mosheh",
+      "suggested_domain": "geometry-topology",
+      "discovery_source": "github_search",
+      "head_sha": "1e07bee2e765b237301ef8e69491dc4f3957f010"
+    },
+    {
       "full_name": "asterinas/vostd-machcsl",
       "html_url": "https://github.com/asterinas/vostd-machcsl",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-27T09:56:30Z",
+      "pushed_at": "2026-12-27T16:02:08Z",
       "description": "Hardware-level verification for Asterinas OSTD with concurrent separation logic",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
       "head_sha": "65abf942a09bfe44136f6986a880da72c85a5a07"
+    },
+    {
+      "full_name": "FilSid/LeanGeometry",
+      "html_url": "https://github.com/FilSid/LeanGeometry",
+      "default_branch": "main",
+      "stars": 2,
+      "pushed_at": "2026-12-27T17:16:23Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "FilSid/LeanGeometry",
+        "head_sha": "9e547bf38b6d9bc983cf9afde51b6927f2e76054",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 2,
+        "pushed_at": "2026-12-27T17:16:23Z",
+        "formal_files": 29388,
+        "distinct_files": 29388,
+        "source_files": 2188,
+        "overlaps": "qinz1yang/differential-geometry",
+        "reference_sha": "260d78bde1734eea2c25ed8b015c254d680f481f",
+        "estimated_jaccard": 0.890625
+      },
+      "head_sha": "9e547bf38b6d9bc983cf9afde51b6927f2e76054"
+    },
+    {
+      "full_name": "taut-lang/kova",
+      "html_url": "https://github.com/taut-lang/kova",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-27T17:57:14Z",
+      "description": "A fast, modular, formally verified compiler backend & zero-cc/ld native linker targeting AArch64, x86_64, RISC-V, Xtensa, Wasm32 & GPU",
+      "suggested_domain": "computer-science-verification",
+      "discovery_source": "github_search",
+      "head_sha": "cdf88ba14e6c45c5451900bf497a88feeb2f077e"
     },
     {
       "full_name": "RBarish-UTokyo/PlanarMaxFlow-WordRAM-Lean4",
@@ -1097,6 +1136,31 @@
         "estimated_jaccard": 0.875
       },
       "head_sha": "cc4c08cf352415665141ad4763d84bc5c533d69e"
+    },
+    {
+      "full_name": "mizar/lean-fmt",
+      "html_url": "https://github.com/mizar/lean-fmt",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": "2026-12-21T10:29:18Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "mizar/lean-fmt",
+        "head_sha": "8f37c1e4f9a808dd9d37e8d950bc6974aa3911f8",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": "2026-12-21T10:29:18Z",
+        "formal_files": 208,
+        "distinct_files": 208,
+        "source_files": 196,
+        "overlaps": "jcreinhold/lean-fmt",
+        "reference_sha": "aa3317a6ccbbf1a5ba45100b18f2e6e396fa0cf3",
+        "estimated_jaccard": 0.953125
+      },
+      "head_sha": "8f37c1e4f9a808dd9d37e8d950bc6974aa3911f8"
     }
   ]
 }
