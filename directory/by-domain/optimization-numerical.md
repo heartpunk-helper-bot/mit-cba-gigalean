@@ -2,15 +2,15 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `88,539`
-- **Contributing Repositories:** `1011`
+- **Total Formal Files:** `95,060`
+- **Contributing Repositories:** `1109`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 7,766 | 348,276 | `a0acd89e` |
-| [`humanfia/math`](../by-repo/humanfia__math.md) | 5,982 | 337,216 | `b0edcd2b` |
+| [`humanfia/math`](../by-repo/humanfia__math.md) | 5,983 | 337,495 | `f92e21f0` |
 | [`RBarish-UTokyo/Convex-Polyhedron-Edge-Unfolding-Complexity`](../by-repo/RBarish-UTokyo__Convex-Polyhedron-Edge-Unfolding-Complexity.md) | 3,920 | 4,113 | `24dfca43` |
 | [`k3nfalt/longtails`](../by-repo/k3nfalt__longtails.md) | 3,866 | 5,540 | `6dca8930` |
 | [`eunomia-bpf/bpf-benchmark`](../by-repo/eunomia-bpf__bpf-benchmark.md) | 3,695 | 4,160 | `ac59fa9a` |
@@ -21,14 +21,14 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 2,334 | 356,344 | `4934c65b` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 2,127 | 38,418 | `35194a3e` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,792 | 175,187 | `7cbf7a0c` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,732 | 122,140 | `089fac56` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,745 | 122,764 | `e022ef93` |
 | [`lean-dojo/FloatLib`](../by-repo/lean-dojo__FloatLib.md) | 1,732 | 2,380 | `fdbbf094` |
 | [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 1,668 | 6,456 | `390be4f5` |
-| [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 1,033 | 48,770 | `0f45cd93` |
-| [`mccorvie/arithmetic-deformations-masullo`](../by-repo/mccorvie__arithmetic-deformations-masullo.md) | 1,008 | 5,964 | `a0852ff6` |
+| [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 1,033 | 48,770 | `f4279dcb` |
+| [`mccorvie/arithmetic-deformations-masullo`](../by-repo/mccorvie__arithmetic-deformations-masullo.md) | 1,008 | 5,964 | `6737fd83` |
+| [`alpha-squared-labs/Lean-Dimension-Growth`](../by-repo/alpha-squared-labs__Lean-Dimension-Growth.md) | 936 | 30,964 | `6028a8af` |
 | [`artnoage/lean_for_optimal_transport`](../by-repo/artnoage__lean_for_optimal_transport.md) | 847 | 1,278 | `cb0ff45b` |
-| [`FractalDevTeam/Principia-Fractalis`](../by-repo/FractalDevTeam__Principia-Fractalis.md) | 781 | 11,206 | `816beab6` |
-| [`iroha1203/AlgebraicArchitectureTheoryV2`](../by-repo/iroha1203__AlgebraicArchitectureTheoryV2.md) | 741 | 13,927 | `9c6b0ae0` |
+| [`FractalDevTeam/Principia-Fractalis`](../by-repo/FractalDevTeam__Principia-Fractalis.md) | 781 | 11,205 | `ab6ca263` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -41,15 +41,15 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | `openai` | 2,656 |
 | `projects` | 2,246 |
 | `resolutionOfSingularities` | 2,128 |
-| `_ports` | 1,871 |
+| `_ports` | 1,872 |
 | `Desingularization` | 1,859 |
 | `Optimization` | 1,858 |
-| `openai-math` | 1,812 |
-| `LeanPool` | 1,732 |
+| `openai-math` | 1,821 |
+| `LeanPool` | 1,745 |
 | `Library` | 1,620 |
+| `NumericalAnalysis` | 1,540 |
 | `Development` | 1,536 |
 | `FloatLib` | 1,535 |
-| `NumericalAnalysis` | 1,516 |
 | `NLA` | 1,475 |
 | `ProofProject` | 1,161 |
 | `Tengoku` | 1,033 |

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/teorth/pfr
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `79bcbdfb44809fefe22a9f9487793d5e588838ba`
+- **Pinned Commit (`master`):** `12600ba4d89c1fc65f30deff61be2332c0d00f95`
 - **Formal Proof Files:** `74` (out of `125` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/teorth__pfr.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `5.65 MB` | **Stars:** `248` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-26T08:16:57Z`
+- **Upstream Git Size:** `5.65 MB` | **Stars:** `250` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-27T08:12:16Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -45,21 +45,21 @@ python3 scripts/gigalean.py fetch teorth/pfr --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`PFR/Mathlib/Algebra/BigOperators/Fin.lean`](https://github.com/teorth/pfr/blob/79bcbdfb44809fefe22a9f9487793d5e588838ba/PFR/Mathlib/Algebra/BigOperators/Fin.lean)
-- `algebra`: [`PFR/Mathlib/Algebra/Group/Action/Pointwise/Set/Basic.lean`](https://github.com/teorth/pfr/blob/79bcbdfb44809fefe22a9f9487793d5e588838ba/PFR/Mathlib/Algebra/Group/Action/Pointwise/Set/Basic.lean)
-- `algebra`: [`PFR/Mathlib/Order/Interval/Finset/Defs.lean`](https://github.com/teorth/pfr/blob/79bcbdfb44809fefe22a9f9487793d5e588838ba/PFR/Mathlib/Order/Interval/Finset/Defs.lean)
-- `analysis`: [`PFR/Mathlib/Analysis/SpecialFunctions/NegMulLog.lean`](https://github.com/teorth/pfr/blob/79bcbdfb44809fefe22a9f9487793d5e588838ba/PFR/Mathlib/Analysis/SpecialFunctions/NegMulLog.lean)
-- `geometry-topology`: [`PFR/ForMathlib/AffineSpaceDim.lean`](https://github.com/teorth/pfr/blob/79bcbdfb44809fefe22a9f9487793d5e588838ba/PFR/ForMathlib/AffineSpaceDim.lean)
-- `information-game-theory`: [`PFR.lean`](https://github.com/teorth/pfr/blob/79bcbdfb44809fefe22a9f9487793d5e588838ba/PFR.lean)
-- `information-game-theory`: [`PFR/ApproxHomPFR.lean`](https://github.com/teorth/pfr/blob/79bcbdfb44809fefe22a9f9487793d5e588838ba/PFR/ApproxHomPFR.lean)
-- `information-game-theory`: [`PFR/BoundingMutual.lean`](https://github.com/teorth/pfr/blob/79bcbdfb44809fefe22a9f9487793d5e588838ba/PFR/BoundingMutual.lean)
-- `linear-representation`: [`PFR/Mathlib/LinearAlgebra/Basis/VectorSpace.lean`](https://github.com/teorth/pfr/blob/79bcbdfb44809fefe22a9f9487793d5e588838ba/PFR/Mathlib/LinearAlgebra/Basis/VectorSpace.lean)
-- `linear-representation`: [`PFR/Mathlib/LinearAlgebra/Dimension/Finrank.lean`](https://github.com/teorth/pfr/blob/79bcbdfb44809fefe22a9f9487793d5e588838ba/PFR/Mathlib/LinearAlgebra/Dimension/Finrank.lean)
-- `linear-representation`: [`PFR/Mathlib/LinearAlgebra/Dimension/FreeAndStrongRankCondition.lean`](https://github.com/teorth/pfr/blob/79bcbdfb44809fefe22a9f9487793d5e588838ba/PFR/Mathlib/LinearAlgebra/Dimension/FreeAndStrongRankCondition.lean)
-- `measure-dynamics`: [`PFR/Mathlib/MeasureTheory/Constructions/Pi.lean`](https://github.com/teorth/pfr/blob/79bcbdfb44809fefe22a9f9487793d5e588838ba/PFR/Mathlib/MeasureTheory/Constructions/Pi.lean)
-- `measure-dynamics`: [`PFR/Mathlib/MeasureTheory/Group/Arithmetic.lean`](https://github.com/teorth/pfr/blob/79bcbdfb44809fefe22a9f9487793d5e588838ba/PFR/Mathlib/MeasureTheory/Group/Arithmetic.lean)
-- `measure-dynamics`: [`PFR/Mathlib/MeasureTheory/Integral/Lebesgue/Basic.lean`](https://github.com/teorth/pfr/blob/79bcbdfb44809fefe22a9f9487793d5e588838ba/PFR/Mathlib/MeasureTheory/Integral/Lebesgue/Basic.lean)
-- `probability-statistics`: [`PFR/ForMathlib/FiniteRange/ConditionalProbability.lean`](https://github.com/teorth/pfr/blob/79bcbdfb44809fefe22a9f9487793d5e588838ba/PFR/ForMathlib/FiniteRange/ConditionalProbability.lean)
-- `probability-statistics`: [`PFR/Mathlib/Probability/ConditionalProbability.lean`](https://github.com/teorth/pfr/blob/79bcbdfb44809fefe22a9f9487793d5e588838ba/PFR/Mathlib/Probability/ConditionalProbability.lean)
-- `probability-statistics`: [`PFR/Mathlib/Probability/IdentDistrib.lean`](https://github.com/teorth/pfr/blob/79bcbdfb44809fefe22a9f9487793d5e588838ba/PFR/Mathlib/Probability/IdentDistrib.lean)
-- `tactics-meta-infrastructure`: [`PFR/Mathlib/Data/Fin/Basic.lean`](https://github.com/teorth/pfr/blob/79bcbdfb44809fefe22a9f9487793d5e588838ba/PFR/Mathlib/Data/Fin/Basic.lean)
+- `algebra`: [`PFR/Mathlib/Algebra/BigOperators/Fin.lean`](https://github.com/teorth/pfr/blob/12600ba4d89c1fc65f30deff61be2332c0d00f95/PFR/Mathlib/Algebra/BigOperators/Fin.lean)
+- `algebra`: [`PFR/Mathlib/Algebra/Group/Action/Pointwise/Set/Basic.lean`](https://github.com/teorth/pfr/blob/12600ba4d89c1fc65f30deff61be2332c0d00f95/PFR/Mathlib/Algebra/Group/Action/Pointwise/Set/Basic.lean)
+- `algebra`: [`PFR/Mathlib/Order/Interval/Finset/Defs.lean`](https://github.com/teorth/pfr/blob/12600ba4d89c1fc65f30deff61be2332c0d00f95/PFR/Mathlib/Order/Interval/Finset/Defs.lean)
+- `analysis`: [`PFR/Mathlib/Analysis/SpecialFunctions/NegMulLog.lean`](https://github.com/teorth/pfr/blob/12600ba4d89c1fc65f30deff61be2332c0d00f95/PFR/Mathlib/Analysis/SpecialFunctions/NegMulLog.lean)
+- `geometry-topology`: [`PFR/ForMathlib/AffineSpaceDim.lean`](https://github.com/teorth/pfr/blob/12600ba4d89c1fc65f30deff61be2332c0d00f95/PFR/ForMathlib/AffineSpaceDim.lean)
+- `information-game-theory`: [`PFR.lean`](https://github.com/teorth/pfr/blob/12600ba4d89c1fc65f30deff61be2332c0d00f95/PFR.lean)
+- `information-game-theory`: [`PFR/ApproxHomPFR.lean`](https://github.com/teorth/pfr/blob/12600ba4d89c1fc65f30deff61be2332c0d00f95/PFR/ApproxHomPFR.lean)
+- `information-game-theory`: [`PFR/BoundingMutual.lean`](https://github.com/teorth/pfr/blob/12600ba4d89c1fc65f30deff61be2332c0d00f95/PFR/BoundingMutual.lean)
+- `linear-representation`: [`PFR/Mathlib/LinearAlgebra/Basis/VectorSpace.lean`](https://github.com/teorth/pfr/blob/12600ba4d89c1fc65f30deff61be2332c0d00f95/PFR/Mathlib/LinearAlgebra/Basis/VectorSpace.lean)
+- `linear-representation`: [`PFR/Mathlib/LinearAlgebra/Dimension/Finrank.lean`](https://github.com/teorth/pfr/blob/12600ba4d89c1fc65f30deff61be2332c0d00f95/PFR/Mathlib/LinearAlgebra/Dimension/Finrank.lean)
+- `linear-representation`: [`PFR/Mathlib/LinearAlgebra/Dimension/FreeAndStrongRankCondition.lean`](https://github.com/teorth/pfr/blob/12600ba4d89c1fc65f30deff61be2332c0d00f95/PFR/Mathlib/LinearAlgebra/Dimension/FreeAndStrongRankCondition.lean)
+- `measure-dynamics`: [`PFR/Mathlib/MeasureTheory/Constructions/Pi.lean`](https://github.com/teorth/pfr/blob/12600ba4d89c1fc65f30deff61be2332c0d00f95/PFR/Mathlib/MeasureTheory/Constructions/Pi.lean)
+- `measure-dynamics`: [`PFR/Mathlib/MeasureTheory/Group/Arithmetic.lean`](https://github.com/teorth/pfr/blob/12600ba4d89c1fc65f30deff61be2332c0d00f95/PFR/Mathlib/MeasureTheory/Group/Arithmetic.lean)
+- `measure-dynamics`: [`PFR/Mathlib/MeasureTheory/Integral/Lebesgue/Basic.lean`](https://github.com/teorth/pfr/blob/12600ba4d89c1fc65f30deff61be2332c0d00f95/PFR/Mathlib/MeasureTheory/Integral/Lebesgue/Basic.lean)
+- `probability-statistics`: [`PFR/ForMathlib/FiniteRange/ConditionalProbability.lean`](https://github.com/teorth/pfr/blob/12600ba4d89c1fc65f30deff61be2332c0d00f95/PFR/ForMathlib/FiniteRange/ConditionalProbability.lean)
+- `probability-statistics`: [`PFR/Mathlib/Probability/ConditionalProbability.lean`](https://github.com/teorth/pfr/blob/12600ba4d89c1fc65f30deff61be2332c0d00f95/PFR/Mathlib/Probability/ConditionalProbability.lean)
+- `probability-statistics`: [`PFR/Mathlib/Probability/IdentDistrib.lean`](https://github.com/teorth/pfr/blob/12600ba4d89c1fc65f30deff61be2332c0d00f95/PFR/Mathlib/Probability/IdentDistrib.lean)
+- `tactics-meta-infrastructure`: [`PFR/Mathlib/Data/Fin/Basic.lean`](https://github.com/teorth/pfr/blob/12600ba4d89c1fc65f30deff61be2332c0d00f95/PFR/Mathlib/Data/Fin/Basic.lean)

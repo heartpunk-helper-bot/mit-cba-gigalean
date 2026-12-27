@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2f95b5d2b171874fe9bf89cf9c003a7c09289fee`
 - **Formal Proof Files:** `161` (out of `184` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/stat-lib__statlib.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `747.0 KB` | **Stars:** `31` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-26T08:49:34Z`
+- **Upstream Git Size:** `749.0 KB` | **Stars:** `31` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-26T12:49:35Z`
 - **Notes:** LEAN library supporting statistics formalization
 
 ## Agent Commands

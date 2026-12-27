@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/iQua/days
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b75575743071ccb7b6bcfd65c96176c44ad46414`
+- **Pinned Commit (`main`):** `e3eedb722b222d190a14dd5fcda36d0d9f1b6d6c`
 - **Formal Proof Files:** `1,937` (out of `4,337` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/iQua__days.jsonl.gz` (18.2 KB)
-- **Upstream Git Size:** `37.18 MB` | **Stars:** `18` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T23:34:46Z`
+- **Upstream Git Size:** `38.08 MB` | **Stars:** `18` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T02:34:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -46,21 +46,21 @@ python3 scripts/gigalean.py fetch iQua/days --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proofs/Proof/Broadcast/Groups.lean`](https://github.com/iQua/days/blob/b75575743071ccb7b6bcfd65c96176c44ad46414/proofs/Proof/Broadcast/Groups.lean)
-- `algebra`: [`proofs/Proof/Collective/Groups.lean`](https://github.com/iQua/days/blob/b75575743071ccb7b6bcfd65c96176c44ad46414/proofs/Proof/Collective/Groups.lean)
-- `algebra`: [`proofs/Proof/Collective/Ring.lean`](https://github.com/iQua/days/blob/b75575743071ccb7b6bcfd65c96176c44ad46414/proofs/Proof/Collective/Ring.lean)
-- `combinatorics`: [`proofs/Proof/Broadcast/Permutation.lean`](https://github.com/iQua/days/blob/b75575743071ccb7b6bcfd65c96176c44ad46414/proofs/Proof/Broadcast/Permutation.lean)
-- `combinatorics`: [`proofs/Proof/Nvls/Permutation.lean`](https://github.com/iQua/days/blob/b75575743071ccb7b6bcfd65c96176c44ad46414/proofs/Proof/Nvls/Permutation.lean)
-- `computer-science-verification`: [`proofs/Proof/FatTree/Hash.lean`](https://github.com/iQua/days/blob/b75575743071ccb7b6bcfd65c96176c44ad46414/proofs/Proof/FatTree/Hash.lean)
-- `computer-science-verification`: [`proofs/Proof/Rail/Hash.lean`](https://github.com/iQua/days/blob/b75575743071ccb7b6bcfd65c96176c44ad46414/proofs/Proof/Rail/Hash.lean)
-- `computer-science-verification`: [`proofs/Proof/Spray/Hash.lean`](https://github.com/iQua/days/blob/b75575743071ccb7b6bcfd65c96176c44ad46414/proofs/Proof/Spray/Hash.lean)
-- `formalized-papers-general`: [`proofs/CheckBroadcast.lean`](https://github.com/iQua/days/blob/b75575743071ccb7b6bcfd65c96176c44ad46414/proofs/CheckBroadcast.lean)
-- `formalized-papers-general`: [`proofs/CheckCollective.lean`](https://github.com/iQua/days/blob/b75575743071ccb7b6bcfd65c96176c44ad46414/proofs/CheckCollective.lean)
-- `formalized-papers-general`: [`proofs/CheckControl.lean`](https://github.com/iQua/days/blob/b75575743071ccb7b6bcfd65c96176c44ad46414/proofs/CheckControl.lean)
-- `hardware-circuits-zk`: [`proofs/Proof/Wfq/Lookup.lean`](https://github.com/iQua/days/blob/b75575743071ccb7b6bcfd65c96176c44ad46414/proofs/Proof/Wfq/Lookup.lean)
-- `information-game-theory`: [`proofs/Proof/Credit/Capacity.lean`](https://github.com/iQua/days/blob/b75575743071ccb7b6bcfd65c96176c44ad46414/proofs/Proof/Credit/Capacity.lean)
-- `information-game-theory`: [`proofs/Proof/Dcqcn/Capacity.lean`](https://github.com/iQua/days/blob/b75575743071ccb7b6bcfd65c96176c44ad46414/proofs/Proof/Dcqcn/Capacity.lean)
-- `information-game-theory`: [`proofs/Proof/Dispatch/Channel.lean`](https://github.com/iQua/days/blob/b75575743071ccb7b6bcfd65c96176c44ad46414/proofs/Proof/Dispatch/Channel.lean)
-- `linear-representation`: [`proofs/Proof/Seeded/Matrix.lean`](https://github.com/iQua/days/blob/b75575743071ccb7b6bcfd65c96176c44ad46414/proofs/Proof/Seeded/Matrix.lean)
-- `measure-dynamics`: [`proofs/Proof/Collective/FlowSpec.lean`](https://github.com/iQua/days/blob/b75575743071ccb7b6bcfd65c96176c44ad46414/proofs/Proof/Collective/FlowSpec.lean)
-- `measure-dynamics`: [`proofs/Proof/Endpoints/FlowInput.lean`](https://github.com/iQua/days/blob/b75575743071ccb7b6bcfd65c96176c44ad46414/proofs/Proof/Endpoints/FlowInput.lean)
+- `algebra`: [`proofs/Proof/Broadcast/Groups.lean`](https://github.com/iQua/days/blob/e3eedb722b222d190a14dd5fcda36d0d9f1b6d6c/proofs/Proof/Broadcast/Groups.lean)
+- `algebra`: [`proofs/Proof/Collective/Groups.lean`](https://github.com/iQua/days/blob/e3eedb722b222d190a14dd5fcda36d0d9f1b6d6c/proofs/Proof/Collective/Groups.lean)
+- `algebra`: [`proofs/Proof/Collective/Ring.lean`](https://github.com/iQua/days/blob/e3eedb722b222d190a14dd5fcda36d0d9f1b6d6c/proofs/Proof/Collective/Ring.lean)
+- `combinatorics`: [`proofs/Proof/Broadcast/Permutation.lean`](https://github.com/iQua/days/blob/e3eedb722b222d190a14dd5fcda36d0d9f1b6d6c/proofs/Proof/Broadcast/Permutation.lean)
+- `combinatorics`: [`proofs/Proof/Nvls/Permutation.lean`](https://github.com/iQua/days/blob/e3eedb722b222d190a14dd5fcda36d0d9f1b6d6c/proofs/Proof/Nvls/Permutation.lean)
+- `computer-science-verification`: [`proofs/Proof/FatTree/Hash.lean`](https://github.com/iQua/days/blob/e3eedb722b222d190a14dd5fcda36d0d9f1b6d6c/proofs/Proof/FatTree/Hash.lean)
+- `computer-science-verification`: [`proofs/Proof/Rail/Hash.lean`](https://github.com/iQua/days/blob/e3eedb722b222d190a14dd5fcda36d0d9f1b6d6c/proofs/Proof/Rail/Hash.lean)
+- `computer-science-verification`: [`proofs/Proof/Spray/Hash.lean`](https://github.com/iQua/days/blob/e3eedb722b222d190a14dd5fcda36d0d9f1b6d6c/proofs/Proof/Spray/Hash.lean)
+- `formalized-papers-general`: [`proofs/CheckBroadcast.lean`](https://github.com/iQua/days/blob/e3eedb722b222d190a14dd5fcda36d0d9f1b6d6c/proofs/CheckBroadcast.lean)
+- `formalized-papers-general`: [`proofs/CheckCollective.lean`](https://github.com/iQua/days/blob/e3eedb722b222d190a14dd5fcda36d0d9f1b6d6c/proofs/CheckCollective.lean)
+- `formalized-papers-general`: [`proofs/CheckControl.lean`](https://github.com/iQua/days/blob/e3eedb722b222d190a14dd5fcda36d0d9f1b6d6c/proofs/CheckControl.lean)
+- `hardware-circuits-zk`: [`proofs/Proof/Wfq/Lookup.lean`](https://github.com/iQua/days/blob/e3eedb722b222d190a14dd5fcda36d0d9f1b6d6c/proofs/Proof/Wfq/Lookup.lean)
+- `information-game-theory`: [`proofs/Proof/Credit/Capacity.lean`](https://github.com/iQua/days/blob/e3eedb722b222d190a14dd5fcda36d0d9f1b6d6c/proofs/Proof/Credit/Capacity.lean)
+- `information-game-theory`: [`proofs/Proof/Dcqcn/Capacity.lean`](https://github.com/iQua/days/blob/e3eedb722b222d190a14dd5fcda36d0d9f1b6d6c/proofs/Proof/Dcqcn/Capacity.lean)
+- `information-game-theory`: [`proofs/Proof/Dispatch/Channel.lean`](https://github.com/iQua/days/blob/e3eedb722b222d190a14dd5fcda36d0d9f1b6d6c/proofs/Proof/Dispatch/Channel.lean)
+- `linear-representation`: [`proofs/Proof/Seeded/Matrix.lean`](https://github.com/iQua/days/blob/e3eedb722b222d190a14dd5fcda36d0d9f1b6d6c/proofs/Proof/Seeded/Matrix.lean)
+- `measure-dynamics`: [`proofs/Proof/Collective/FlowSpec.lean`](https://github.com/iQua/days/blob/e3eedb722b222d190a14dd5fcda36d0d9f1b6d6c/proofs/Proof/Collective/FlowSpec.lean)
+- `measure-dynamics`: [`proofs/Proof/Endpoints/FlowInput.lean`](https://github.com/iQua/days/blob/e3eedb722b222d190a14dd5fcda36d0d9f1b6d6c/proofs/Proof/Endpoints/FlowInput.lean)

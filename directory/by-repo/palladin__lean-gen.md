@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `482a9907df030a25c2436f2656a872a1a19dc1d0`
 - **Formal Proof Files:** `292` (out of `305` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/palladin__lean-gen.jsonl.gz` (3.4 KB)
-- **Upstream Git Size:** `33.92 MB` | **Stars:** `8` | **License:** `MIT`
+- **Upstream Git Size:** `33.92 MB` | **Stars:** `9` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-20T11:20:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

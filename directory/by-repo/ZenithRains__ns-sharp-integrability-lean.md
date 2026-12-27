@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0fbb9850da1a174baeec913636e27525d0765892`
 - **Formal Proof Files:** `867` (out of `889` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ZenithRains__ns-sharp-integrability-lean.jsonl.gz` (8.2 KB)
-- **Upstream Git Size:** `7.39 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T08:08:46Z`
+- **Upstream Git Size:** `8.39 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-26T16:08:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp Spatial Integrability for Navier-Stokes Nonuniqueness.
 
 ## Agent Commands

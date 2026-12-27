@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `31fad9371565f5e0a8117d620355da64e7b653c4`
 - **Formal Proof Files:** `761` (out of `8,486` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/teal-sea__zeta-lab.jsonl.gz` (9.1 KB)
-- **Upstream Git Size:** `159.37 MB` | **Stars:** `10` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-10T19:57:01Z`
+- **Upstream Git Size:** `159.38 MB` | **Stars:** `10` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T02:49:38Z`
 - **Notes:** Lean 4 verification of the Riemann hypothesis up to 10^8 (discovered via Lean Zulip).
 
 ## Agent Commands

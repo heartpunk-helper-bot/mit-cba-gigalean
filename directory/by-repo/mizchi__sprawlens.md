@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ff7489adf835379fed3fd4ed15cd374c6d407999`
 - **Formal Proof Files:** `237` (out of `901` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mizchi__sprawlens.jsonl.gz` (3.5 KB)
-- **Upstream Git Size:** `4.77 MB` | **Stars:** `35` | **License:** `MIT`
+- **Upstream Git Size:** `4.77 MB` | **Stars:** `36` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-01T19:24:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

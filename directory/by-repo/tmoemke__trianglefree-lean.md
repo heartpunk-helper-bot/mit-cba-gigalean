@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,362` (out of `1,399` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tmoemke__trianglefree-lean.jsonl.gz` (11.7 KB)
 - **Upstream Git Size:** `2.66 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-22T06:58:50Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-26T21:40:34Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Weighted triangle-free 2-matchings and 2-factors in Lean.
 
 ## Agent Commands

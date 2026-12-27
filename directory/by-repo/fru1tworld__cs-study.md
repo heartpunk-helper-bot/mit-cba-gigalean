@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c7936790eb0140cc7c2b458bc9fbd748ebf3271c`
 - **Formal Proof Files:** `139` (out of `1,063` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fru1tworld__cs-study.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `7.77 MB` | **Stars:** `440` | **License:** `Unknown`
+- **Upstream Git Size:** `7.77 MB` | **Stars:** `439` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T23:23:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
