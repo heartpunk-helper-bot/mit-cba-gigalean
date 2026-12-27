@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/pandaman64/lean-regex
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `94d147ce899f598322aa339d1bf4099487801901`
+- **Pinned Commit (`main`):** `7527bc804ca12c9d8ec466518ba76c7ab41afd36`
 - **Formal Proof Files:** `138` (out of `200` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pandaman64__lean-regex.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `2.36 MB` | **Stars:** `115` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T11:05:35Z`
+- **Upstream Git Size:** `2.38 MB` | **Stars:** `115` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T15:16:10Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -37,14 +37,14 @@ python3 scripts/gigalean.py fetch pandaman64/lean-regex --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`regex/Regex/Syntax/Parser.lean`](https://github.com/pandaman64/lean-regex/blob/94d147ce899f598322aa339d1bf4099487801901/regex/Regex/Syntax/Parser.lean)
-- `computer-science-verification`: [`regex/Regex/Syntax/Parser/Basic.lean`](https://github.com/pandaman64/lean-regex/blob/94d147ce899f598322aa339d1bf4099487801901/regex/Regex/Syntax/Parser/Basic.lean)
-- `computer-science-verification`: [`regex/Regex/Syntax/Parser/Combinators.lean`](https://github.com/pandaman64/lean-regex/blob/94d147ce899f598322aa339d1bf4099487801901/regex/Regex/Syntax/Parser/Combinators.lean)
-- `formalized-papers-general`: [`correctness/RegexCorrectness.lean`](https://github.com/pandaman64/lean-regex/blob/94d147ce899f598322aa339d1bf4099487801901/correctness/RegexCorrectness.lean)
-- `formalized-papers-general`: [`correctness/RegexCorrectness/Backtracker.lean`](https://github.com/pandaman64/lean-regex/blob/94d147ce899f598322aa339d1bf4099487801901/correctness/RegexCorrectness/Backtracker.lean)
-- `formalized-papers-general`: [`correctness/RegexCorrectness/Backtracker/Basic.lean`](https://github.com/pandaman64/lean-regex/blob/94d147ce899f598322aa339d1bf4099487801901/correctness/RegexCorrectness/Backtracker/Basic.lean)
-- `optimization-numerical`: [`correctness/RegexCorrectness/Regex/OptimizationInfo.lean`](https://github.com/pandaman64/lean-regex/blob/94d147ce899f598322aa339d1bf4099487801901/correctness/RegexCorrectness/Regex/OptimizationInfo.lean)
-- `optimization-numerical`: [`regex/Regex/Regex/OptimizationInfo.lean`](https://github.com/pandaman64/lean-regex/blob/94d147ce899f598322aa339d1bf4099487801901/regex/Regex/Regex/OptimizationInfo.lean)
-- `tactics-meta-infrastructure`: [`correctness/RegexCorrectness/Data/BVPos.lean`](https://github.com/pandaman64/lean-regex/blob/94d147ce899f598322aa339d1bf4099487801901/correctness/RegexCorrectness/Data/BVPos.lean)
-- `tactics-meta-infrastructure`: [`correctness/RegexCorrectness/Data/Expr/Optimization.lean`](https://github.com/pandaman64/lean-regex/blob/94d147ce899f598322aa339d1bf4099487801901/correctness/RegexCorrectness/Data/Expr/Optimization.lean)
-- `tactics-meta-infrastructure`: [`correctness/RegexCorrectness/Data/Expr/Semantics.lean`](https://github.com/pandaman64/lean-regex/blob/94d147ce899f598322aa339d1bf4099487801901/correctness/RegexCorrectness/Data/Expr/Semantics.lean)
+- `computer-science-verification`: [`regex/Regex/Syntax/Parser.lean`](https://github.com/pandaman64/lean-regex/blob/7527bc804ca12c9d8ec466518ba76c7ab41afd36/regex/Regex/Syntax/Parser.lean)
+- `computer-science-verification`: [`regex/Regex/Syntax/Parser/Basic.lean`](https://github.com/pandaman64/lean-regex/blob/7527bc804ca12c9d8ec466518ba76c7ab41afd36/regex/Regex/Syntax/Parser/Basic.lean)
+- `computer-science-verification`: [`regex/Regex/Syntax/Parser/Combinators.lean`](https://github.com/pandaman64/lean-regex/blob/7527bc804ca12c9d8ec466518ba76c7ab41afd36/regex/Regex/Syntax/Parser/Combinators.lean)
+- `formalized-papers-general`: [`correctness/RegexCorrectness.lean`](https://github.com/pandaman64/lean-regex/blob/7527bc804ca12c9d8ec466518ba76c7ab41afd36/correctness/RegexCorrectness.lean)
+- `formalized-papers-general`: [`correctness/RegexCorrectness/Backtracker.lean`](https://github.com/pandaman64/lean-regex/blob/7527bc804ca12c9d8ec466518ba76c7ab41afd36/correctness/RegexCorrectness/Backtracker.lean)
+- `formalized-papers-general`: [`correctness/RegexCorrectness/Backtracker/Basic.lean`](https://github.com/pandaman64/lean-regex/blob/7527bc804ca12c9d8ec466518ba76c7ab41afd36/correctness/RegexCorrectness/Backtracker/Basic.lean)
+- `optimization-numerical`: [`correctness/RegexCorrectness/Regex/OptimizationInfo.lean`](https://github.com/pandaman64/lean-regex/blob/7527bc804ca12c9d8ec466518ba76c7ab41afd36/correctness/RegexCorrectness/Regex/OptimizationInfo.lean)
+- `optimization-numerical`: [`regex/Regex/Regex/OptimizationInfo.lean`](https://github.com/pandaman64/lean-regex/blob/7527bc804ca12c9d8ec466518ba76c7ab41afd36/regex/Regex/Regex/OptimizationInfo.lean)
+- `tactics-meta-infrastructure`: [`correctness/RegexCorrectness/Data/BVPos.lean`](https://github.com/pandaman64/lean-regex/blob/7527bc804ca12c9d8ec466518ba76c7ab41afd36/correctness/RegexCorrectness/Data/BVPos.lean)
+- `tactics-meta-infrastructure`: [`correctness/RegexCorrectness/Data/Expr/Optimization.lean`](https://github.com/pandaman64/lean-regex/blob/7527bc804ca12c9d8ec466518ba76c7ab41afd36/correctness/RegexCorrectness/Data/Expr/Optimization.lean)
+- `tactics-meta-infrastructure`: [`correctness/RegexCorrectness/Data/Expr/Semantics.lean`](https://github.com/pandaman64/lean-regex/blob/7527bc804ca12c9d8ec466518ba76c7ab41afd36/correctness/RegexCorrectness/Data/Expr/Semantics.lean)

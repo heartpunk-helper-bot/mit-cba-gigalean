@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `bb1b1aeb8eca661cc01ae524b6001dc7f902e07d`
 - **Formal Proof Files:** `4,442` (out of `28,931` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Sager611__riemann.jsonl.gz` (45.8 KB)
-- **Upstream Git Size:** `318.05 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Upstream Git Size:** `318.27 MB` | **Stars:** `2` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-27T12:15:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

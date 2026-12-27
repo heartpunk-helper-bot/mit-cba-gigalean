@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `32051fcd1deedbbaf20f28d8270dd81efd167dd8`
 - **Formal Proof Files:** `378` (out of `815` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/catskillsresearch__MizarCCL.jsonl.gz` (3.0 KB)
-- **Upstream Git Size:** `16.24 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `22.86 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-27T12:14:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

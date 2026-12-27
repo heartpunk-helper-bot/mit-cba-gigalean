@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/theorem-press/imprimatur
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `066e44a24b8102a854d61efb5ad3e4b1c144f270`
-- **Formal Proof Files:** `214` (out of `646` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `e35573f16be97d40acc9a51ce8d871fa68011a1f`
+- **Formal Proof Files:** `214` (out of `647` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/theorem-press__imprimatur.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `18.19 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T12:10:25Z`
+- **Upstream Git Size:** `18.69 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T14:16:39Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -42,17 +42,17 @@ python3 scripts/gigalean.py fetch theorem-press/imprimatur --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`test/fixtures/ModuleSys/ModuleSys.lean`](https://github.com/theorem-press/imprimatur/blob/066e44a24b8102a854d61efb5ad3e4b1c144f270/test/fixtures/ModuleSys/ModuleSys.lean)
-- `algebra`: [`test/fixtures/ModuleSys/ModuleSys/Lib.lean`](https://github.com/theorem-press/imprimatur/blob/066e44a24b8102a854d61efb5ad3e4b1c144f270/test/fixtures/ModuleSys/ModuleSys/Lib.lean)
-- `algebra`: [`test/fixtures/ModuleSys/ModuleSys/Plain.lean`](https://github.com/theorem-press/imprimatur/blob/066e44a24b8102a854d61efb5ad3e4b1c144f270/test/fixtures/ModuleSys/ModuleSys/Plain.lean)
-- `category-theory`: [`test/fixtures/Categories/Categories.lean`](https://github.com/theorem-press/imprimatur/blob/066e44a24b8102a854d61efb5ad3e4b1c144f270/test/fixtures/Categories/Categories.lean)
-- `category-theory`: [`test/fixtures/Categories/Categories/Clash.lean`](https://github.com/theorem-press/imprimatur/blob/066e44a24b8102a854d61efb5ad3e4b1c144f270/test/fixtures/Categories/Categories/Clash.lean)
-- `category-theory`: [`test/fixtures/Categories/Categories/Dollar.lean`](https://github.com/theorem-press/imprimatur/blob/066e44a24b8102a854d61efb5ad3e4b1c144f270/test/fixtures/Categories/Categories/Dollar.lean)
-- `computer-science-verification`: [`bundle/ImprimaturBundle/Bundle.lean`](https://github.com/theorem-press/imprimatur/blob/066e44a24b8102a854d61efb5ad3e4b1c144f270/bundle/ImprimaturBundle/Bundle.lean)
-- `computer-science-verification`: [`bundle/ImprimaturBundle/Layout.lean`](https://github.com/theorem-press/imprimatur/blob/066e44a24b8102a854d61efb5ad3e4b1c144f270/bundle/ImprimaturBundle/Layout.lean)
-- `computer-science-verification`: [`bundle/ImprimaturBundle/ReadBack.lean`](https://github.com/theorem-press/imprimatur/blob/066e44a24b8102a854d61efb5ad3e4b1c144f270/bundle/ImprimaturBundle/ReadBack.lean)
-- `formalized-papers-general`: [`examples/external/host/Main.lean`](https://github.com/theorem-press/imprimatur/blob/066e44a24b8102a854d61efb5ad3e4b1c144f270/examples/external/host/Main.lean)
-- `formalized-papers-general`: [`examples/external/host/Shapes.lean`](https://github.com/theorem-press/imprimatur/blob/066e44a24b8102a854d61efb5ad3e4b1c144f270/examples/external/host/Shapes.lean)
-- `formalized-papers-general`: [`examples/external/host/Shapes/Rect.lean`](https://github.com/theorem-press/imprimatur/blob/066e44a24b8102a854d61efb5ad3e4b1c144f270/examples/external/host/Shapes/Rect.lean)
-- `tactics-meta-infrastructure`: [`test/fixtures/Basic/Basic.lean`](https://github.com/theorem-press/imprimatur/blob/066e44a24b8102a854d61efb5ad3e4b1c144f270/test/fixtures/Basic/Basic.lean)
-- `tactics-meta-infrastructure`: [`test/fixtures/Basic/Basic/Defs.lean`](https://github.com/theorem-press/imprimatur/blob/066e44a24b8102a854d61efb5ad3e4b1c144f270/test/fixtures/Basic/Basic/Defs.lean)
+- `algebra`: [`test/fixtures/ModuleSys/ModuleSys.lean`](https://github.com/theorem-press/imprimatur/blob/e35573f16be97d40acc9a51ce8d871fa68011a1f/test/fixtures/ModuleSys/ModuleSys.lean)
+- `algebra`: [`test/fixtures/ModuleSys/ModuleSys/Lib.lean`](https://github.com/theorem-press/imprimatur/blob/e35573f16be97d40acc9a51ce8d871fa68011a1f/test/fixtures/ModuleSys/ModuleSys/Lib.lean)
+- `algebra`: [`test/fixtures/ModuleSys/ModuleSys/Plain.lean`](https://github.com/theorem-press/imprimatur/blob/e35573f16be97d40acc9a51ce8d871fa68011a1f/test/fixtures/ModuleSys/ModuleSys/Plain.lean)
+- `category-theory`: [`test/fixtures/Categories/Categories.lean`](https://github.com/theorem-press/imprimatur/blob/e35573f16be97d40acc9a51ce8d871fa68011a1f/test/fixtures/Categories/Categories.lean)
+- `category-theory`: [`test/fixtures/Categories/Categories/Clash.lean`](https://github.com/theorem-press/imprimatur/blob/e35573f16be97d40acc9a51ce8d871fa68011a1f/test/fixtures/Categories/Categories/Clash.lean)
+- `category-theory`: [`test/fixtures/Categories/Categories/Dollar.lean`](https://github.com/theorem-press/imprimatur/blob/e35573f16be97d40acc9a51ce8d871fa68011a1f/test/fixtures/Categories/Categories/Dollar.lean)
+- `computer-science-verification`: [`bundle/ImprimaturBundle/Bundle.lean`](https://github.com/theorem-press/imprimatur/blob/e35573f16be97d40acc9a51ce8d871fa68011a1f/bundle/ImprimaturBundle/Bundle.lean)
+- `computer-science-verification`: [`bundle/ImprimaturBundle/Layout.lean`](https://github.com/theorem-press/imprimatur/blob/e35573f16be97d40acc9a51ce8d871fa68011a1f/bundle/ImprimaturBundle/Layout.lean)
+- `computer-science-verification`: [`bundle/ImprimaturBundle/ReadBack.lean`](https://github.com/theorem-press/imprimatur/blob/e35573f16be97d40acc9a51ce8d871fa68011a1f/bundle/ImprimaturBundle/ReadBack.lean)
+- `formalized-papers-general`: [`examples/external/host/Main.lean`](https://github.com/theorem-press/imprimatur/blob/e35573f16be97d40acc9a51ce8d871fa68011a1f/examples/external/host/Main.lean)
+- `formalized-papers-general`: [`examples/external/host/Shapes.lean`](https://github.com/theorem-press/imprimatur/blob/e35573f16be97d40acc9a51ce8d871fa68011a1f/examples/external/host/Shapes.lean)
+- `formalized-papers-general`: [`examples/external/host/Shapes/Rect.lean`](https://github.com/theorem-press/imprimatur/blob/e35573f16be97d40acc9a51ce8d871fa68011a1f/examples/external/host/Shapes/Rect.lean)
+- `tactics-meta-infrastructure`: [`test/fixtures/Basic/Basic.lean`](https://github.com/theorem-press/imprimatur/blob/e35573f16be97d40acc9a51ce8d871fa68011a1f/test/fixtures/Basic/Basic.lean)
+- `tactics-meta-infrastructure`: [`test/fixtures/Basic/Basic/Defs.lean`](https://github.com/theorem-press/imprimatur/blob/e35573f16be97d40acc9a51ce8d871fa68011a1f/test/fixtures/Basic/Basic/Defs.lean)

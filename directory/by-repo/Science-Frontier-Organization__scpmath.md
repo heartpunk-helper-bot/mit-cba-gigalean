@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2d9c7734fd902ecf46f002144845257a6756ef6f4eebc6deef8de860875355f8`
 - **Formal Proof Files:** `144` (out of `723` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Science-Frontier-Organization__scpmath.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `4.33 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `4.45 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T11:48:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

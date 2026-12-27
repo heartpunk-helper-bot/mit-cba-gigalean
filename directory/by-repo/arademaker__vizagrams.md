@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/arademaker/vizagrams
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `40be865b6e8c4c2744a0cb77f8e22eab68dad118`
-- **Formal Proof Files:** `119` (out of `332` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `de7889148851fd4e9acaf7ba9c2730e8c82d2f73`
+- **Formal Proof Files:** `119` (out of `334` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/arademaker__vizagrams.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `2.37 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-26T01:39:51Z`
+- **Upstream Git Size:** `2.43 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-27T17:19:22Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -45,14 +45,14 @@ python3 scripts/gigalean.py fetch arademaker/vizagrams --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Test/Validation/LinearAlgebra.lean`](https://github.com/arademaker/vizagrams/blob/40be865b6e8c4c2744a0cb77f8e22eab68dad118/Test/Validation/LinearAlgebra.lean)
-- `algebra`: [`Vizagrams/LinearAlgebra.lean`](https://github.com/arademaker/vizagrams/blob/40be865b6e8c4c2744a0cb77f8e22eab68dad118/Vizagrams/LinearAlgebra.lean)
-- `algebraic-geometry`: [`Vizagrams/ColorSchemes.lean`](https://github.com/arademaker/vizagrams/blob/40be865b6e8c4c2744a0cb77f8e22eab68dad118/Vizagrams/ColorSchemes.lean)
-- `category-theory`: [`Test/Validation/FreeMonad.lean`](https://github.com/arademaker/vizagrams/blob/40be865b6e8c4c2744a0cb77f8e22eab68dad118/Test/Validation/FreeMonad.lean)
-- `category-theory`: [`Vizagrams/FreeMonad.lean`](https://github.com/arademaker/vizagrams/blob/40be865b6e8c4c2744a0cb77f8e22eab68dad118/Vizagrams/FreeMonad.lean)
-- `combinatorics`: [`docs/Docs/Gallery/GraphVisualization.lean`](https://github.com/arademaker/vizagrams/blob/40be865b6e8c4c2744a0cb77f8e22eab68dad118/docs/Docs/Gallery/GraphVisualization.lean)
-- `formalized-papers-general`: [`DataTable.lean`](https://github.com/arademaker/vizagrams/blob/40be865b6e8c4c2744a0cb77f8e22eab68dad118/DataTable.lean)
-- `formalized-papers-general`: [`DataTable/Basic.lean`](https://github.com/arademaker/vizagrams/blob/40be865b6e8c4c2744a0cb77f8e22eab68dad118/DataTable/Basic.lean)
-- `formalized-papers-general`: [`DataTable/CSV.lean`](https://github.com/arademaker/vizagrams/blob/40be865b6e8c4c2744a0cb77f8e22eab68dad118/DataTable/CSV.lean)
-- `information-game-theory`: [`Test/Validation/Arrow.lean`](https://github.com/arademaker/vizagrams/blob/40be865b6e8c4c2744a0cb77f8e22eab68dad118/Test/Validation/Arrow.lean)
-- `information-game-theory`: [`Vizagrams/Marks/Arrow.lean`](https://github.com/arademaker/vizagrams/blob/40be865b6e8c4c2744a0cb77f8e22eab68dad118/Vizagrams/Marks/Arrow.lean)
+- `algebra`: [`Test/Validation/LinearAlgebra.lean`](https://github.com/arademaker/vizagrams/blob/de7889148851fd4e9acaf7ba9c2730e8c82d2f73/Test/Validation/LinearAlgebra.lean)
+- `algebra`: [`Vizagrams/LinearAlgebra.lean`](https://github.com/arademaker/vizagrams/blob/de7889148851fd4e9acaf7ba9c2730e8c82d2f73/Vizagrams/LinearAlgebra.lean)
+- `algebraic-geometry`: [`Vizagrams/ColorSchemes.lean`](https://github.com/arademaker/vizagrams/blob/de7889148851fd4e9acaf7ba9c2730e8c82d2f73/Vizagrams/ColorSchemes.lean)
+- `category-theory`: [`Test/Validation/FreeMonad.lean`](https://github.com/arademaker/vizagrams/blob/de7889148851fd4e9acaf7ba9c2730e8c82d2f73/Test/Validation/FreeMonad.lean)
+- `category-theory`: [`Vizagrams/FreeMonad.lean`](https://github.com/arademaker/vizagrams/blob/de7889148851fd4e9acaf7ba9c2730e8c82d2f73/Vizagrams/FreeMonad.lean)
+- `combinatorics`: [`docs/Docs/Gallery/GraphVisualization.lean`](https://github.com/arademaker/vizagrams/blob/de7889148851fd4e9acaf7ba9c2730e8c82d2f73/docs/Docs/Gallery/GraphVisualization.lean)
+- `formalized-papers-general`: [`DataTable.lean`](https://github.com/arademaker/vizagrams/blob/de7889148851fd4e9acaf7ba9c2730e8c82d2f73/DataTable.lean)
+- `formalized-papers-general`: [`DataTable/Basic.lean`](https://github.com/arademaker/vizagrams/blob/de7889148851fd4e9acaf7ba9c2730e8c82d2f73/DataTable/Basic.lean)
+- `formalized-papers-general`: [`DataTable/CSV.lean`](https://github.com/arademaker/vizagrams/blob/de7889148851fd4e9acaf7ba9c2730e8c82d2f73/DataTable/CSV.lean)
+- `information-game-theory`: [`Test/Validation/Arrow.lean`](https://github.com/arademaker/vizagrams/blob/de7889148851fd4e9acaf7ba9c2730e8c82d2f73/Test/Validation/Arrow.lean)
+- `information-game-theory`: [`Vizagrams/Marks/Arrow.lean`](https://github.com/arademaker/vizagrams/blob/de7889148851fd4e9acaf7ba9c2730e8c82d2f73/Vizagrams/Marks/Arrow.lean)

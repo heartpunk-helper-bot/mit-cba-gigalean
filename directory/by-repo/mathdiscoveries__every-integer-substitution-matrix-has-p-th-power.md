@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `bcc5c3086be1e3a73574bede5f35a2f94e197f2b`
+- **Pinned Commit (`main`):** `c033c0746623e9a011f3224a358192f1187370ae`
 - **Formal Proof Files:** `49` (out of `71` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__every-integer-substitution-matrix-has-p-th-power.jsonl.gz` (868 B)
-- **Upstream Git Size:** `251.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T16:50:31Z`
+- **Upstream Git Size:** `254.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T16:05:00Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Every integer substitution matrix has p-th power I modulo p up to size C(p,2)+2, and one size further iff p | a_2 a_p.
 
 ## Agent Commands
@@ -35,13 +35,13 @@ python3 scripts/gigalean.py fetch mathdiscoveries/every-integer-substitution-mat
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`EveryIntegerSubstitutionMatrixHasPThPower/StirlingBell.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/bcc5c3086be1e3a73574bede5f35a2f94e197f2b/EveryIntegerSubstitutionMatrixHasPThPower/StirlingBell.lean)
-- `combinatorics`: [`EveryIntegerSubstitutionMatrixHasPThPower/StirlingCutoff.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/bcc5c3086be1e3a73574bede5f35a2f94e197f2b/EveryIntegerSubstitutionMatrixHasPThPower/StirlingCutoff.lean)
-- `combinatorics`: [`EveryIntegerSubstitutionMatrixHasPThPower/StirlingLog.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/bcc5c3086be1e3a73574bede5f35a2f94e197f2b/EveryIntegerSubstitutionMatrixHasPThPower/StirlingLog.lean)
-- `linear-representation`: [`EveryIntegerSubstitutionMatrixHasPThPower.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/bcc5c3086be1e3a73574bede5f35a2f94e197f2b/EveryIntegerSubstitutionMatrixHasPThPower.lean)
-- `linear-representation`: [`EveryIntegerSubstitutionMatrixHasPThPower/Basic.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/bcc5c3086be1e3a73574bede5f35a2f94e197f2b/EveryIntegerSubstitutionMatrixHasPThPower/Basic.lean)
-- `linear-representation`: [`EveryIntegerSubstitutionMatrixHasPThPower/Bell.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/bcc5c3086be1e3a73574bede5f35a2f94e197f2b/EveryIntegerSubstitutionMatrixHasPThPower/Bell.lean)
-- `number-theory`: [`Challenge.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/bcc5c3086be1e3a73574bede5f35a2f94e197f2b/Challenge.lean)
-- `number-theory`: [`EveryIntegerSubstitutionMatrixHasPThPower/JuliaPadic.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/bcc5c3086be1e3a73574bede5f35a2f94e197f2b/EveryIntegerSubstitutionMatrixHasPThPower/JuliaPadic.lean)
-- `number-theory`: [`EveryIntegerSubstitutionMatrixHasPThPower/PrimeFive.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/bcc5c3086be1e3a73574bede5f35a2f94e197f2b/EveryIntegerSubstitutionMatrixHasPThPower/PrimeFive.lean)
-- `optimization-numerical`: [`EveryIntegerSubstitutionMatrixHasPThPower/JetInterpolation.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/bcc5c3086be1e3a73574bede5f35a2f94e197f2b/EveryIntegerSubstitutionMatrixHasPThPower/JetInterpolation.lean)
+- `combinatorics`: [`EveryIntegerSubstitutionMatrixHasPThPower/StirlingBell.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/c033c0746623e9a011f3224a358192f1187370ae/EveryIntegerSubstitutionMatrixHasPThPower/StirlingBell.lean)
+- `combinatorics`: [`EveryIntegerSubstitutionMatrixHasPThPower/StirlingCutoff.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/c033c0746623e9a011f3224a358192f1187370ae/EveryIntegerSubstitutionMatrixHasPThPower/StirlingCutoff.lean)
+- `combinatorics`: [`EveryIntegerSubstitutionMatrixHasPThPower/StirlingLog.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/c033c0746623e9a011f3224a358192f1187370ae/EveryIntegerSubstitutionMatrixHasPThPower/StirlingLog.lean)
+- `linear-representation`: [`EveryIntegerSubstitutionMatrixHasPThPower.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/c033c0746623e9a011f3224a358192f1187370ae/EveryIntegerSubstitutionMatrixHasPThPower.lean)
+- `linear-representation`: [`EveryIntegerSubstitutionMatrixHasPThPower/Basic.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/c033c0746623e9a011f3224a358192f1187370ae/EveryIntegerSubstitutionMatrixHasPThPower/Basic.lean)
+- `linear-representation`: [`EveryIntegerSubstitutionMatrixHasPThPower/Bell.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/c033c0746623e9a011f3224a358192f1187370ae/EveryIntegerSubstitutionMatrixHasPThPower/Bell.lean)
+- `number-theory`: [`Challenge.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/c033c0746623e9a011f3224a358192f1187370ae/Challenge.lean)
+- `number-theory`: [`EveryIntegerSubstitutionMatrixHasPThPower/JuliaPadic.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/c033c0746623e9a011f3224a358192f1187370ae/EveryIntegerSubstitutionMatrixHasPThPower/JuliaPadic.lean)
+- `number-theory`: [`EveryIntegerSubstitutionMatrixHasPThPower/PrimeFive.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/c033c0746623e9a011f3224a358192f1187370ae/EveryIntegerSubstitutionMatrixHasPThPower/PrimeFive.lean)
+- `optimization-numerical`: [`EveryIntegerSubstitutionMatrixHasPThPower/JetInterpolation.lean`](https://github.com/mathdiscoveries/every-integer-substitution-matrix-has-p-th-power/blob/c033c0746623e9a011f3224a358192f1187370ae/EveryIntegerSubstitutionMatrixHasPThPower/JetInterpolation.lean)

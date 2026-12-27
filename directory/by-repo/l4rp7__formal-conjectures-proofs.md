@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e0e0e029a23872a77773472bd1e2297975c14048`
 - **Formal Proof Files:** `70` (out of `394` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/l4rp7__formal-conjectures-proofs.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `16.92 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `16.95 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-27T11:39:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

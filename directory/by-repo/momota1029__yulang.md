@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/momota1029/yulang
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f0ba7e59f5036d26ca852d42d18b174cd551fd63`
-- **Formal Proof Files:** `3,320` (out of `15,823` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `33e35d02d33d688adcb546972b22857292ddcca9`
+- **Formal Proof Files:** `3,320` (out of `15,881` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/momota1029__yulang.jsonl.gz` (32.5 KB)
-- **Upstream Git Size:** `185.19 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T12:10:05Z`
+- **Upstream Git Size:** `187.43 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:41:08Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -38,16 +38,16 @@ python3 scripts/gigalean.py fetch momota1029/yulang --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`notes/design/supervisor-audit-2026-12-03-final-nfr/FieldMutations.lean`](https://github.com/momota1029/yulang/blob/f0ba7e59f5036d26ca852d42d18b174cd551fd63/notes/design/supervisor-audit-2026-12-03-final-nfr/FieldMutations.lean)
-- `algebra`: [`tools/census/DeclaredFields.lean`](https://github.com/momota1029/yulang/blob/f0ba7e59f5036d26ca852d42d18b174cd551fd63/tools/census/DeclaredFields.lean)
-- `algebra`: [`tools/census/FieldRows.lean`](https://github.com/momota1029/yulang/blob/f0ba7e59f5036d26ca852d42d18b174cd551fd63/tools/census/FieldRows.lean)
-- `analysis`: [`tools/census/OperatorChains.lean`](https://github.com/momota1029/yulang/blob/f0ba7e59f5036d26ca852d42d18b174cd551fd63/tools/census/OperatorChains.lean)
-- `computer-science-verification`: [`notes/verification/2026-11-15-cycle216-counted-audit.lean`](https://github.com/momota1029/yulang/blob/f0ba7e59f5036d26ca852d42d18b174cd551fd63/notes/verification/2026-11-15-cycle216-counted-audit.lean)
-- `computer-science-verification`: [`notes/verification/2026-12-16-proof-inventory/Imports.lean`](https://github.com/momota1029/yulang/blob/f0ba7e59f5036d26ca852d42d18b174cd551fd63/notes/verification/2026-12-16-proof-inventory/Imports.lean)
-- `computer-science-verification`: [`notes/verification/cycle174/completion/completion-types.lean`](https://github.com/momota1029/yulang/blob/f0ba7e59f5036d26ca852d42d18b174cd551fd63/notes/verification/cycle174/completion/completion-types.lean)
-- `formalized-papers-general`: [`notes/design/supervisor-audit-2026-12-03-final-nfr/ControlsAndPrincipal.lean`](https://github.com/momota1029/yulang/blob/f0ba7e59f5036d26ca852d42d18b174cd551fd63/notes/design/supervisor-audit-2026-12-03-final-nfr/ControlsAndPrincipal.lean)
-- `formalized-papers-general`: [`notes/design/supervisor-audit-2026-12-03-final-nfr/Dependencies.lean`](https://github.com/momota1029/yulang/blob/f0ba7e59f5036d26ca852d42d18b174cd551fd63/notes/design/supervisor-audit-2026-12-03-final-nfr/Dependencies.lean)
-- `formalized-papers-general`: [`notes/design/supervisor-audit-2026-12-03-final-nfr/FinalApplications.lean`](https://github.com/momota1029/yulang/blob/f0ba7e59f5036d26ca852d42d18b174cd551fd63/notes/design/supervisor-audit-2026-12-03-final-nfr/FinalApplications.lean)
-- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/momota1029/yulang/blob/f0ba7e59f5036d26ca852d42d18b174cd551fd63/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`lean/Fresh.lean`](https://github.com/momota1029/yulang/blob/f0ba7e59f5036d26ca852d42d18b174cd551fd63/lean/Fresh.lean)
-- `tactics-meta-infrastructure`: [`lean/Fresh/Associated.lean`](https://github.com/momota1029/yulang/blob/f0ba7e59f5036d26ca852d42d18b174cd551fd63/lean/Fresh/Associated.lean)
+- `algebra`: [`notes/design/supervisor-audit-2026-12-03-final-nfr/FieldMutations.lean`](https://github.com/momota1029/yulang/blob/33e35d02d33d688adcb546972b22857292ddcca9/notes/design/supervisor-audit-2026-12-03-final-nfr/FieldMutations.lean)
+- `algebra`: [`tools/census/DeclaredFields.lean`](https://github.com/momota1029/yulang/blob/33e35d02d33d688adcb546972b22857292ddcca9/tools/census/DeclaredFields.lean)
+- `algebra`: [`tools/census/FieldRows.lean`](https://github.com/momota1029/yulang/blob/33e35d02d33d688adcb546972b22857292ddcca9/tools/census/FieldRows.lean)
+- `analysis`: [`tools/census/OperatorChains.lean`](https://github.com/momota1029/yulang/blob/33e35d02d33d688adcb546972b22857292ddcca9/tools/census/OperatorChains.lean)
+- `computer-science-verification`: [`notes/verification/2026-11-15-cycle216-counted-audit.lean`](https://github.com/momota1029/yulang/blob/33e35d02d33d688adcb546972b22857292ddcca9/notes/verification/2026-11-15-cycle216-counted-audit.lean)
+- `computer-science-verification`: [`notes/verification/2026-12-16-proof-inventory/Imports.lean`](https://github.com/momota1029/yulang/blob/33e35d02d33d688adcb546972b22857292ddcca9/notes/verification/2026-12-16-proof-inventory/Imports.lean)
+- `computer-science-verification`: [`notes/verification/cycle174/completion/completion-types.lean`](https://github.com/momota1029/yulang/blob/33e35d02d33d688adcb546972b22857292ddcca9/notes/verification/cycle174/completion/completion-types.lean)
+- `formalized-papers-general`: [`notes/design/supervisor-audit-2026-12-03-final-nfr/ControlsAndPrincipal.lean`](https://github.com/momota1029/yulang/blob/33e35d02d33d688adcb546972b22857292ddcca9/notes/design/supervisor-audit-2026-12-03-final-nfr/ControlsAndPrincipal.lean)
+- `formalized-papers-general`: [`notes/design/supervisor-audit-2026-12-03-final-nfr/Dependencies.lean`](https://github.com/momota1029/yulang/blob/33e35d02d33d688adcb546972b22857292ddcca9/notes/design/supervisor-audit-2026-12-03-final-nfr/Dependencies.lean)
+- `formalized-papers-general`: [`notes/design/supervisor-audit-2026-12-03-final-nfr/FinalApplications.lean`](https://github.com/momota1029/yulang/blob/33e35d02d33d688adcb546972b22857292ddcca9/notes/design/supervisor-audit-2026-12-03-final-nfr/FinalApplications.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/momota1029/yulang/blob/33e35d02d33d688adcb546972b22857292ddcca9/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`lean/Fresh.lean`](https://github.com/momota1029/yulang/blob/33e35d02d33d688adcb546972b22857292ddcca9/lean/Fresh.lean)
+- `tactics-meta-infrastructure`: [`lean/Fresh/Associated.lean`](https://github.com/momota1029/yulang/blob/33e35d02d33d688adcb546972b22857292ddcca9/lean/Fresh/Associated.lean)

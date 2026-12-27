@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lambdamikel/alcircc5
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `90c5273c3a58ed9f0fd49e0cf2ef20eb1ce27c6c`
-- **Formal Proof Files:** `46` (out of `1,085` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `9dd0cf8be507fb0e7bdbe7b1c84aff748c716b47`
+- **Formal Proof Files:** `46` (out of `1,096` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lambdamikel__alcircc5.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `179.95 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T07:54:06Z`
+- **Upstream Git Size:** `174.44 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:13:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,13 +34,13 @@ python3 scripts/gigalean.py fetch lambdamikel/alcircc5 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`papers/cone_scheme_attack/forall_po_free_cone_scheme_certification_package/original_artifact/cone_scheme_attack/lean/POFreeLift.lean`](https://github.com/lambdamikel/alcircc5/blob/90c5273c3a58ed9f0fd49e0cf2ef20eb1ce27c6c/papers/cone_scheme_attack/forall_po_free_cone_scheme_certification_package/original_artifact/cone_scheme_attack/lean/POFreeLift.lean)
-- `algebraic-geometry`: [`papers/cone_scheme_attack/forall_po_free_cone_scheme_certification_package/original_artifact/cone_scheme_attack/lean/RCC5NormalForm.lean`](https://github.com/lambdamikel/alcircc5/blob/90c5273c3a58ed9f0fd49e0cf2ef20eb1ce27c6c/papers/cone_scheme_attack/forall_po_free_cone_scheme_certification_package/original_artifact/cone_scheme_attack/lean/RCC5NormalForm.lean)
-- `algebraic-geometry`: [`papers/cone_scheme_cold_review/POFreeLift.lean`](https://github.com/lambdamikel/alcircc5/blob/90c5273c3a58ed9f0fd49e0cf2ef20eb1ce27c6c/papers/cone_scheme_cold_review/POFreeLift.lean)
-- `combinatorics`: [`formal/PosetBridge.lean`](https://github.com/lambdamikel/alcircc5/blob/90c5273c3a58ed9f0fd49e0cf2ef20eb1ce27c6c/formal/PosetBridge.lean)
-- `logic-foundations`: [`formal/FiniteCertificates.lean`](https://github.com/lambdamikel/alcircc5/blob/90c5273c3a58ed9f0fd49e0cf2ef20eb1ce27c6c/formal/FiniteCertificates.lean)
-- `logic-foundations`: [`formal/ForcingReduction.lean`](https://github.com/lambdamikel/alcircc5/blob/90c5273c3a58ed9f0fd49e0cf2ef20eb1ce27c6c/formal/ForcingReduction.lean)
-- `logic-foundations`: [`formal/FragmentCheck.lean`](https://github.com/lambdamikel/alcircc5/blob/90c5273c3a58ed9f0fd49e0cf2ef20eb1ce27c6c/formal/FragmentCheck.lean)
-- `tactics-meta-infrastructure`: [`papers/cold_attack_cutleaf/lean/EXCERPTS.lean`](https://github.com/lambdamikel/alcircc5/blob/90c5273c3a58ed9f0fd49e0cf2ef20eb1ce27c6c/papers/cold_attack_cutleaf/lean/EXCERPTS.lean)
-- `tactics-meta-infrastructure`: [`papers/cold_review_mixed_quadrant/lean/POFreeLift.lean`](https://github.com/lambdamikel/alcircc5/blob/90c5273c3a58ed9f0fd49e0cf2ef20eb1ce27c6c/papers/cold_review_mixed_quadrant/lean/POFreeLift.lean)
-- `tactics-meta-infrastructure`: [`papers/cold_review_mixed_quadrant/lean/RCC5NormalForm.lean`](https://github.com/lambdamikel/alcircc5/blob/90c5273c3a58ed9f0fd49e0cf2ef20eb1ce27c6c/papers/cold_review_mixed_quadrant/lean/RCC5NormalForm.lean)
+- `algebraic-geometry`: [`papers/cone_scheme_attack/forall_po_free_cone_scheme_certification_package/original_artifact/cone_scheme_attack/lean/POFreeLift.lean`](https://github.com/lambdamikel/alcircc5/blob/9dd0cf8be507fb0e7bdbe7b1c84aff748c716b47/papers/cone_scheme_attack/forall_po_free_cone_scheme_certification_package/original_artifact/cone_scheme_attack/lean/POFreeLift.lean)
+- `algebraic-geometry`: [`papers/cone_scheme_attack/forall_po_free_cone_scheme_certification_package/original_artifact/cone_scheme_attack/lean/RCC5NormalForm.lean`](https://github.com/lambdamikel/alcircc5/blob/9dd0cf8be507fb0e7bdbe7b1c84aff748c716b47/papers/cone_scheme_attack/forall_po_free_cone_scheme_certification_package/original_artifact/cone_scheme_attack/lean/RCC5NormalForm.lean)
+- `algebraic-geometry`: [`papers/cone_scheme_cold_review/POFreeLift.lean`](https://github.com/lambdamikel/alcircc5/blob/9dd0cf8be507fb0e7bdbe7b1c84aff748c716b47/papers/cone_scheme_cold_review/POFreeLift.lean)
+- `combinatorics`: [`formal/PosetBridge.lean`](https://github.com/lambdamikel/alcircc5/blob/9dd0cf8be507fb0e7bdbe7b1c84aff748c716b47/formal/PosetBridge.lean)
+- `logic-foundations`: [`formal/FiniteCertificates.lean`](https://github.com/lambdamikel/alcircc5/blob/9dd0cf8be507fb0e7bdbe7b1c84aff748c716b47/formal/FiniteCertificates.lean)
+- `logic-foundations`: [`formal/ForcingReduction.lean`](https://github.com/lambdamikel/alcircc5/blob/9dd0cf8be507fb0e7bdbe7b1c84aff748c716b47/formal/ForcingReduction.lean)
+- `logic-foundations`: [`formal/FragmentCheck.lean`](https://github.com/lambdamikel/alcircc5/blob/9dd0cf8be507fb0e7bdbe7b1c84aff748c716b47/formal/FragmentCheck.lean)
+- `tactics-meta-infrastructure`: [`papers/cold_attack_cutleaf/lean/EXCERPTS.lean`](https://github.com/lambdamikel/alcircc5/blob/9dd0cf8be507fb0e7bdbe7b1c84aff748c716b47/papers/cold_attack_cutleaf/lean/EXCERPTS.lean)
+- `tactics-meta-infrastructure`: [`papers/cold_review_mixed_quadrant/lean/POFreeLift.lean`](https://github.com/lambdamikel/alcircc5/blob/9dd0cf8be507fb0e7bdbe7b1c84aff748c716b47/papers/cold_review_mixed_quadrant/lean/POFreeLift.lean)
+- `tactics-meta-infrastructure`: [`papers/cold_review_mixed_quadrant/lean/RCC5NormalForm.lean`](https://github.com/lambdamikel/alcircc5/blob/9dd0cf8be507fb0e7bdbe7b1c84aff748c716b47/papers/cold_review_mixed_quadrant/lean/RCC5NormalForm.lean)

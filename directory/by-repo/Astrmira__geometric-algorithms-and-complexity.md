@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Astrmira/geometric-algorithms-and-complexity
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2652dad464b6483223b39a9642621218526e737761a2c296598b64d643577726`
-- **Formal Proof Files:** `2,607` (out of `6,051` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `82b3306dcb4d64307b04c95854d425bc944303137e2280c111cbf341e227a605`
+- **Formal Proof Files:** `2,607` (out of `6,126` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Astrmira__geometric-algorithms-and-complexity.jsonl.gz` (27.6 KB)
-- **Upstream Git Size:** `99.18 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T12:14:34Z`
+- **Upstream Git Size:** `175.47 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:13:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -33,12 +33,12 @@ python3 scripts/gigalean.py fetch Astrmira/geometric-algorithms-and-complexity -
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`lean/analysis/EpsNetsAnalysis.lean`](https://github.com/Astrmira/geometric-algorithms-and-complexity/blob/2652dad464b6483223b39a9642621218526e737761a2c296598b64d643577726/lean/analysis/EpsNetsAnalysis.lean)
-- `analysis`: [`lean/analysis/EpsNetsAnalysis/AxisEllipsesGeneral.lean`](https://github.com/Astrmira/geometric-algorithms-and-complexity/blob/2652dad464b6483223b39a9642621218526e737761a2c296598b64d643577726/lean/analysis/EpsNetsAnalysis/AxisEllipsesGeneral.lean)
-- `analysis`: [`lean/analysis/EpsNetsAnalysis/AxisEllipsesGrailCert.lean`](https://github.com/Astrmira/geometric-algorithms-and-complexity/blob/2652dad464b6483223b39a9642621218526e737761a2c296598b64d643577726/lean/analysis/EpsNetsAnalysis/AxisEllipsesGrailCert.lean)
-- `formalized-papers-general`: [`paper/ellipse-nets/Checks.lean`](https://github.com/Astrmira/geometric-algorithms-and-complexity/blob/2652dad464b6483223b39a9642621218526e737761a2c296598b64d643577726/paper/ellipse-nets/Checks.lean)
-- `formalized-papers-general`: [`paper/geometric-transversals/checks/ProofRoutes.lean`](https://github.com/Astrmira/geometric-algorithms-and-complexity/blob/2652dad464b6483223b39a9642621218526e737761a2c296598b64d643577726/paper/geometric-transversals/checks/ProofRoutes.lean)
-- `formalized-papers-general`: [`paper/geometric-transversals/checks/ResearchChecks.lean`](https://github.com/Astrmira/geometric-algorithms-and-complexity/blob/2652dad464b6483223b39a9642621218526e737761a2c296598b64d643577726/paper/geometric-transversals/checks/ResearchChecks.lean)
-- `tactics-meta-infrastructure`: [`lean/EpsNets3D.lean`](https://github.com/Astrmira/geometric-algorithms-and-complexity/blob/2652dad464b6483223b39a9642621218526e737761a2c296598b64d643577726/lean/EpsNets3D.lean)
-- `tactics-meta-infrastructure`: [`lean/EpsNets3D/BallInventory.lean`](https://github.com/Astrmira/geometric-algorithms-and-complexity/blob/2652dad464b6483223b39a9642621218526e737761a2c296598b64d643577726/lean/EpsNets3D/BallInventory.lean)
-- `tactics-meta-infrastructure`: [`lean/EpsNets3D/CertData.lean`](https://github.com/Astrmira/geometric-algorithms-and-complexity/blob/2652dad464b6483223b39a9642621218526e737761a2c296598b64d643577726/lean/EpsNets3D/CertData.lean)
+- `analysis`: [`lean/analysis/EpsNetsAnalysis.lean`](https://github.com/Astrmira/geometric-algorithms-and-complexity/blob/82b3306dcb4d64307b04c95854d425bc944303137e2280c111cbf341e227a605/lean/analysis/EpsNetsAnalysis.lean)
+- `analysis`: [`lean/analysis/EpsNetsAnalysis/AxisEllipsesGeneral.lean`](https://github.com/Astrmira/geometric-algorithms-and-complexity/blob/82b3306dcb4d64307b04c95854d425bc944303137e2280c111cbf341e227a605/lean/analysis/EpsNetsAnalysis/AxisEllipsesGeneral.lean)
+- `analysis`: [`lean/analysis/EpsNetsAnalysis/AxisEllipsesGrailCert.lean`](https://github.com/Astrmira/geometric-algorithms-and-complexity/blob/82b3306dcb4d64307b04c95854d425bc944303137e2280c111cbf341e227a605/lean/analysis/EpsNetsAnalysis/AxisEllipsesGrailCert.lean)
+- `formalized-papers-general`: [`paper/ellipse-nets/Checks.lean`](https://github.com/Astrmira/geometric-algorithms-and-complexity/blob/82b3306dcb4d64307b04c95854d425bc944303137e2280c111cbf341e227a605/paper/ellipse-nets/Checks.lean)
+- `formalized-papers-general`: [`paper/geometric-transversals/checks/ProofRoutes.lean`](https://github.com/Astrmira/geometric-algorithms-and-complexity/blob/82b3306dcb4d64307b04c95854d425bc944303137e2280c111cbf341e227a605/paper/geometric-transversals/checks/ProofRoutes.lean)
+- `formalized-papers-general`: [`paper/geometric-transversals/checks/ResearchChecks.lean`](https://github.com/Astrmira/geometric-algorithms-and-complexity/blob/82b3306dcb4d64307b04c95854d425bc944303137e2280c111cbf341e227a605/paper/geometric-transversals/checks/ResearchChecks.lean)
+- `tactics-meta-infrastructure`: [`lean/EpsNets3D.lean`](https://github.com/Astrmira/geometric-algorithms-and-complexity/blob/82b3306dcb4d64307b04c95854d425bc944303137e2280c111cbf341e227a605/lean/EpsNets3D.lean)
+- `tactics-meta-infrastructure`: [`lean/EpsNets3D/BallInventory.lean`](https://github.com/Astrmira/geometric-algorithms-and-complexity/blob/82b3306dcb4d64307b04c95854d425bc944303137e2280c111cbf341e227a605/lean/EpsNets3D/BallInventory.lean)
+- `tactics-meta-infrastructure`: [`lean/EpsNets3D/CertData.lean`](https://github.com/Astrmira/geometric-algorithms-and-complexity/blob/82b3306dcb4d64307b04c95854d425bc944303137e2280c111cbf341e227a605/lean/EpsNets3D/CertData.lean)

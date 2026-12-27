@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Infinilux/xiaoti-kuangzuo
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1a42f9289336410fd3744304b9bf79c92bd54588`
-- **Formal Proof Files:** `765` (out of `1,283` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `93e1adacb3b5a94e89a59d1e0e3144b8ca9ef1cf`
+- **Formal Proof Files:** `765` (out of `1,386` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Infinilux__xiaoti-kuangzuo.jsonl.gz` (9.7 KB)
-- **Upstream Git Size:** `11.44 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T12:07:38Z`
+- **Upstream Git Size:** `14.96 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:14:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -36,15 +36,15 @@ python3 scripts/gigalean.py fetch Infinilux/xiaoti-kuangzuo --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`problems/karagila-yuan-critical-embeddings/lean-yesmetazfc/KY/EastonGroup.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/1a42f9289336410fd3744304b9bf79c92bd54588/problems/karagila-yuan-critical-embeddings/lean-yesmetazfc/KY/EastonGroup.lean)
-- `logic-foundations`: [`problems/goldberg-q5-1/source/Audit.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/1a42f9289336410fd3744304b9bf79c92bd54588/problems/goldberg-q5-1/source/Audit.lean)
-- `logic-foundations`: [`problems/goldberg-q5-1/source/AuditBerkeleyQuotient.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/1a42f9289336410fd3744304b9bf79c92bd54588/problems/goldberg-q5-1/source/AuditBerkeleyQuotient.lean)
-- `logic-foundations`: [`problems/goldberg-q5-1/source/AuditCommonTheta.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/1a42f9289336410fd3744304b9bf79c92bd54588/problems/goldberg-q5-1/source/AuditCommonTheta.lean)
-- `measure-dynamics`: [`problems/goldberg-q5-2/source/Goldberg/MahloNormalMeasure.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/1a42f9289336410fd3744304b9bf79c92bd54588/problems/goldberg-q5-2/source/Goldberg/MahloNormalMeasure.lean)
-- `measure-dynamics`: [`problems/goldberg-q5-2/source/Goldberg/Q52HighNormalMeasure.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/1a42f9289336410fd3744304b9bf79c92bd54588/problems/goldberg-q5-2/source/Goldberg/Q52HighNormalMeasure.lean)
-- `measure-dynamics`: [`problems/goldberg-q5-2/source/Goldberg/Q52MeasureExistence.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/1a42f9289336410fd3744304b9bf79c92bd54588/problems/goldberg-q5-2/source/Goldberg/Q52MeasureExistence.lean)
-- `number-theory`: [`problems/goldberg-q5-1/source/Goldberg/Partition.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/1a42f9289336410fd3744304b9bf79c92bd54588/problems/goldberg-q5-1/source/Goldberg/Partition.lean)
-- `number-theory`: [`problems/goldberg-q5-2/source/Goldberg/Partition.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/1a42f9289336410fd3744304b9bf79c92bd54588/problems/goldberg-q5-2/source/Goldberg/Partition.lean)
-- `tactics-meta-infrastructure`: [`adjacent-math/alternating-tverberg/lean/AlternationGeometry.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/1a42f9289336410fd3744304b9bf79c92bd54588/adjacent-math/alternating-tverberg/lean/AlternationGeometry.lean)
-- `tactics-meta-infrastructure`: [`adjacent-math/alternating-tverberg/lean/HeavyTailGrid.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/1a42f9289336410fd3744304b9bf79c92bd54588/adjacent-math/alternating-tverberg/lean/HeavyTailGrid.lean)
-- `tactics-meta-infrastructure`: [`adjacent-math/alternating-tverberg/lean/Tverberg32.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/1a42f9289336410fd3744304b9bf79c92bd54588/adjacent-math/alternating-tverberg/lean/Tverberg32.lean)
+- `algebra`: [`problems/karagila-yuan-critical-embeddings/lean-yesmetazfc/KY/EastonGroup.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/93e1adacb3b5a94e89a59d1e0e3144b8ca9ef1cf/problems/karagila-yuan-critical-embeddings/lean-yesmetazfc/KY/EastonGroup.lean)
+- `logic-foundations`: [`problems/goldberg-q5-1/source/Audit.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/93e1adacb3b5a94e89a59d1e0e3144b8ca9ef1cf/problems/goldberg-q5-1/source/Audit.lean)
+- `logic-foundations`: [`problems/goldberg-q5-1/source/AuditBerkeleyQuotient.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/93e1adacb3b5a94e89a59d1e0e3144b8ca9ef1cf/problems/goldberg-q5-1/source/AuditBerkeleyQuotient.lean)
+- `logic-foundations`: [`problems/goldberg-q5-1/source/AuditCommonTheta.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/93e1adacb3b5a94e89a59d1e0e3144b8ca9ef1cf/problems/goldberg-q5-1/source/AuditCommonTheta.lean)
+- `measure-dynamics`: [`problems/goldberg-q5-2/source/Goldberg/MahloNormalMeasure.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/93e1adacb3b5a94e89a59d1e0e3144b8ca9ef1cf/problems/goldberg-q5-2/source/Goldberg/MahloNormalMeasure.lean)
+- `measure-dynamics`: [`problems/goldberg-q5-2/source/Goldberg/Q52HighNormalMeasure.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/93e1adacb3b5a94e89a59d1e0e3144b8ca9ef1cf/problems/goldberg-q5-2/source/Goldberg/Q52HighNormalMeasure.lean)
+- `measure-dynamics`: [`problems/goldberg-q5-2/source/Goldberg/Q52MeasureExistence.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/93e1adacb3b5a94e89a59d1e0e3144b8ca9ef1cf/problems/goldberg-q5-2/source/Goldberg/Q52MeasureExistence.lean)
+- `number-theory`: [`problems/goldberg-q5-1/source/Goldberg/Partition.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/93e1adacb3b5a94e89a59d1e0e3144b8ca9ef1cf/problems/goldberg-q5-1/source/Goldberg/Partition.lean)
+- `number-theory`: [`problems/goldberg-q5-2/source/Goldberg/Partition.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/93e1adacb3b5a94e89a59d1e0e3144b8ca9ef1cf/problems/goldberg-q5-2/source/Goldberg/Partition.lean)
+- `tactics-meta-infrastructure`: [`adjacent-math/alternating-tverberg/lean/AlternationGeometry.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/93e1adacb3b5a94e89a59d1e0e3144b8ca9ef1cf/adjacent-math/alternating-tverberg/lean/AlternationGeometry.lean)
+- `tactics-meta-infrastructure`: [`adjacent-math/alternating-tverberg/lean/HeavyTailGrid.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/93e1adacb3b5a94e89a59d1e0e3144b8ca9ef1cf/adjacent-math/alternating-tverberg/lean/HeavyTailGrid.lean)
+- `tactics-meta-infrastructure`: [`adjacent-math/alternating-tverberg/lean/Tverberg32.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/93e1adacb3b5a94e89a59d1e0e3144b8ca9ef1cf/adjacent-math/alternating-tverberg/lean/Tverberg32.lean)

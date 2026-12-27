@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `78f8a72a9425c2c6b9a8e2363c9a6c071f4b3743`
 - **Formal Proof Files:** `303` (out of `332` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FormalizedFormalLogic__AlphaCentauri.jsonl.gz` (4.5 KB)
-- **Upstream Git Size:** `6.06 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `6.07 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-27T12:15:02Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

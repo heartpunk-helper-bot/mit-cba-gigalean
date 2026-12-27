@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/manman4/OEIS_04
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1813619b25c17bb82167a40c2d29490b1dd98741`
-- **Formal Proof Files:** `557` (out of `1,191` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `509aea1e406e6fed1ff595a0befad6fca3986d36`
+- **Formal Proof Files:** `557` (out of `1,192` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/manman4__OEIS_04.jsonl.gz` (5.9 KB)
-- **Upstream Git Size:** `6.12 MB` | **Stars:** `65` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T12:04:20Z`
+- **Upstream Git Size:** `6.18 MB` | **Stars:** `65` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T13:18:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -42,19 +42,19 @@ python3 scripts/gigalean.py fetch manman4/OEIS_04 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`401/401266/A401266Lean/A401266Lean/LetterGroups.lean`](https://github.com/manman4/OEIS_04/blob/1813619b25c17bb82167a40c2d29490b1dd98741/401/401266/A401266Lean/A401266Lean/LetterGroups.lean)
-- `algebra`: [`401/401266/A401266Lean/A401266Lean/TenGroups.lean`](https://github.com/manman4/OEIS_04/blob/1813619b25c17bb82167a40c2d29490b1dd98741/401/401266/A401266Lean/A401266Lean/TenGroups.lean)
-- `algebra`: [`401/401266/A401266Lean/A401266Lean/ThreeGroups.lean`](https://github.com/manman4/OEIS_04/blob/1813619b25c17bb82167a40c2d29490b1dd98741/401/401266/A401266Lean/A401266Lean/ThreeGroups.lean)
-- `combinatorics`: [`401/401266/A401266Lean/A401266Lean/EightMatching.lean`](https://github.com/manman4/OEIS_04/blob/1813619b25c17bb82167a40c2d29490b1dd98741/401/401266/A401266Lean/A401266Lean/EightMatching.lean)
-- `combinatorics`: [`401/401266/A401266Lean/A401266Lean/GraphBound.lean`](https://github.com/manman4/OEIS_04/blob/1813619b25c17bb82167a40c2d29490b1dd98741/401/401266/A401266Lean/A401266Lean/GraphBound.lean)
-- `combinatorics`: [`401/401266/A401266Lean/A401266Lean/GraphCut.lean`](https://github.com/manman4/OEIS_04/blob/1813619b25c17bb82167a40c2d29490b1dd98741/401/401266/A401266Lean/A401266Lean/GraphCut.lean)
-- `formalized-papers-general`: [`401/401266/A401266Lean/A401266Lean.lean`](https://github.com/manman4/OEIS_04/blob/1813619b25c17bb82167a40c2d29490b1dd98741/401/401266/A401266Lean/A401266Lean.lean)
-- `formalized-papers-general`: [`401/401266/A401266Lean/A401266Lean/AnchorTargets.lean`](https://github.com/manman4/OEIS_04/blob/1813619b25c17bb82167a40c2d29490b1dd98741/401/401266/A401266Lean/A401266Lean/AnchorTargets.lean)
-- `formalized-papers-general`: [`401/401266/A401266Lean/A401266Lean/AxiomAudit.lean`](https://github.com/manman4/OEIS_04/blob/1813619b25c17bb82167a40c2d29490b1dd98741/401/401266/A401266Lean/A401266Lean/AxiomAudit.lean)
-- `geometry-topology`: [`401/401266/A401266Lean/A401266Lean/Affine.lean`](https://github.com/manman4/OEIS_04/blob/1813619b25c17bb82167a40c2d29490b1dd98741/401/401266/A401266Lean/A401266Lean/Affine.lean)
-- `information-game-theory`: [`401/401266/A401266Lean/A401266Lean/OutsideCapacity.lean`](https://github.com/manman4/OEIS_04/blob/1813619b25c17bb82167a40c2d29490b1dd98741/401/401266/A401266Lean/A401266Lean/OutsideCapacity.lean)
-- `information-game-theory`: [`401/401266/A401266Lean/A401266Lean/SixCapacity.lean`](https://github.com/manman4/OEIS_04/blob/1813619b25c17bb82167a40c2d29490b1dd98741/401/401266/A401266Lean/A401266Lean/SixCapacity.lean)
-- `linear-representation`: [`403/403799/A403799Lean/A403799Lean/MatrixSeeds.lean`](https://github.com/manman4/OEIS_04/blob/1813619b25c17bb82167a40c2d29490b1dd98741/403/403799/A403799Lean/A403799Lean/MatrixSeeds.lean)
-- `number-theory`: [`401/401266/A401266Lean/A401266Lean/GraphArithmetic.lean`](https://github.com/manman4/OEIS_04/blob/1813619b25c17bb82167a40c2d29490b1dd98741/401/401266/A401266Lean/A401266Lean/GraphArithmetic.lean)
-- `number-theory`: [`401/401266/A401266Lean/A401266Lean/PairPartition.lean`](https://github.com/manman4/OEIS_04/blob/1813619b25c17bb82167a40c2d29490b1dd98741/401/401266/A401266Lean/A401266Lean/PairPartition.lean)
-- `number-theory`: [`401/401948/A401948Lean/A401948Lean/PartitionCount.lean`](https://github.com/manman4/OEIS_04/blob/1813619b25c17bb82167a40c2d29490b1dd98741/401/401948/A401948Lean/A401948Lean/PartitionCount.lean)
+- `algebra`: [`401/401266/A401266Lean/A401266Lean/LetterGroups.lean`](https://github.com/manman4/OEIS_04/blob/509aea1e406e6fed1ff595a0befad6fca3986d36/401/401266/A401266Lean/A401266Lean/LetterGroups.lean)
+- `algebra`: [`401/401266/A401266Lean/A401266Lean/TenGroups.lean`](https://github.com/manman4/OEIS_04/blob/509aea1e406e6fed1ff595a0befad6fca3986d36/401/401266/A401266Lean/A401266Lean/TenGroups.lean)
+- `algebra`: [`401/401266/A401266Lean/A401266Lean/ThreeGroups.lean`](https://github.com/manman4/OEIS_04/blob/509aea1e406e6fed1ff595a0befad6fca3986d36/401/401266/A401266Lean/A401266Lean/ThreeGroups.lean)
+- `combinatorics`: [`401/401266/A401266Lean/A401266Lean/EightMatching.lean`](https://github.com/manman4/OEIS_04/blob/509aea1e406e6fed1ff595a0befad6fca3986d36/401/401266/A401266Lean/A401266Lean/EightMatching.lean)
+- `combinatorics`: [`401/401266/A401266Lean/A401266Lean/GraphBound.lean`](https://github.com/manman4/OEIS_04/blob/509aea1e406e6fed1ff595a0befad6fca3986d36/401/401266/A401266Lean/A401266Lean/GraphBound.lean)
+- `combinatorics`: [`401/401266/A401266Lean/A401266Lean/GraphCut.lean`](https://github.com/manman4/OEIS_04/blob/509aea1e406e6fed1ff595a0befad6fca3986d36/401/401266/A401266Lean/A401266Lean/GraphCut.lean)
+- `formalized-papers-general`: [`401/401266/A401266Lean/A401266Lean.lean`](https://github.com/manman4/OEIS_04/blob/509aea1e406e6fed1ff595a0befad6fca3986d36/401/401266/A401266Lean/A401266Lean.lean)
+- `formalized-papers-general`: [`401/401266/A401266Lean/A401266Lean/AnchorTargets.lean`](https://github.com/manman4/OEIS_04/blob/509aea1e406e6fed1ff595a0befad6fca3986d36/401/401266/A401266Lean/A401266Lean/AnchorTargets.lean)
+- `formalized-papers-general`: [`401/401266/A401266Lean/A401266Lean/AxiomAudit.lean`](https://github.com/manman4/OEIS_04/blob/509aea1e406e6fed1ff595a0befad6fca3986d36/401/401266/A401266Lean/A401266Lean/AxiomAudit.lean)
+- `geometry-topology`: [`401/401266/A401266Lean/A401266Lean/Affine.lean`](https://github.com/manman4/OEIS_04/blob/509aea1e406e6fed1ff595a0befad6fca3986d36/401/401266/A401266Lean/A401266Lean/Affine.lean)
+- `information-game-theory`: [`401/401266/A401266Lean/A401266Lean/OutsideCapacity.lean`](https://github.com/manman4/OEIS_04/blob/509aea1e406e6fed1ff595a0befad6fca3986d36/401/401266/A401266Lean/A401266Lean/OutsideCapacity.lean)
+- `information-game-theory`: [`401/401266/A401266Lean/A401266Lean/SixCapacity.lean`](https://github.com/manman4/OEIS_04/blob/509aea1e406e6fed1ff595a0befad6fca3986d36/401/401266/A401266Lean/A401266Lean/SixCapacity.lean)
+- `linear-representation`: [`403/403799/A403799Lean/A403799Lean/MatrixSeeds.lean`](https://github.com/manman4/OEIS_04/blob/509aea1e406e6fed1ff595a0befad6fca3986d36/403/403799/A403799Lean/A403799Lean/MatrixSeeds.lean)
+- `number-theory`: [`401/401266/A401266Lean/A401266Lean/GraphArithmetic.lean`](https://github.com/manman4/OEIS_04/blob/509aea1e406e6fed1ff595a0befad6fca3986d36/401/401266/A401266Lean/A401266Lean/GraphArithmetic.lean)
+- `number-theory`: [`401/401266/A401266Lean/A401266Lean/PairPartition.lean`](https://github.com/manman4/OEIS_04/blob/509aea1e406e6fed1ff595a0befad6fca3986d36/401/401266/A401266Lean/A401266Lean/PairPartition.lean)
+- `number-theory`: [`401/401948/A401948Lean/A401948Lean/PartitionCount.lean`](https://github.com/manman4/OEIS_04/blob/509aea1e406e6fed1ff595a0befad6fca3986d36/401/401948/A401948Lean/A401948Lean/PartitionCount.lean)

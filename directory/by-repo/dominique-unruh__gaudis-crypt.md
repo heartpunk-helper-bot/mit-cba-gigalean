@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1dae98daf1d3f190ed884e1e24e2ab7fe350ca3f`
 - **Formal Proof Files:** `379` (out of `452` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dominique-unruh__gaudis-crypt.jsonl.gz` (4.3 KB)
-- **Upstream Git Size:** `17.85 MB` | **Stars:** `9` | **License:** `Unknown`
+- **Upstream Git Size:** `18.15 MB` | **Stars:** `9` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T12:05:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
