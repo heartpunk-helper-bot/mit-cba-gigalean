@@ -2,11 +2,11 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `88` | **Total Formal Files:** `482,498`
+- **Repositories:** `88` | **Total Formal Files:** `503,413`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
-| [`openai/math`](../by-repo/openai__math.md) | `lean4` | `curated` | 235,903 | `tactics-meta-infrastructure` | `25d68c071b` |
+| [`openai/math`](../by-repo/openai__math.md) | `lean4` | `curated` | 256,818 | `tactics-meta-infrastructure` | `0364b3e06d` |
 | [`google-deepmind/formal-papers-2026`](../by-repo/google-deepmind__formal-papers-2026.md) | `lean4` | `community` | 43,827 | `formalized-papers-general` | `f9d1bd914e` |
 | [`google-deepmind/formal-papers-2025`](../by-repo/google-deepmind__formal-papers-2025.md) | `lean4` | `community` | 37,007 | `formalized-papers-general` | `2b76adaaed` |
 | [`google-deepmind/formal-papers-2024`](../by-repo/google-deepmind__formal-papers-2024.md) | `lean4` | `community` | 35,133 | `formalized-papers-general` | `386f845dce` |
