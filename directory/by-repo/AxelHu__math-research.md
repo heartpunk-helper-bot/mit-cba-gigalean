@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/AxelHu/math-research
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `14281547a6eb7b18772fdc4e37c12f95899bd350`
-- **Formal Proof Files:** `11,100` (out of `12,247` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/AxelHu__math-research.jsonl.gz` (120.6 KB)
-- **Upstream Git Size:** `127.45 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T01:56:36Z`
+- **Pinned Commit (`main`):** `3e0adda42b29eb462597e99d01872a580d0e6dce`
+- **Formal Proof Files:** `11,592` (out of `12,790` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/AxelHu__math-research.jsonl.gz` (126.1 KB)
+- **Upstream Git Size:** `130.47 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-12-28T10:52:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,19 +18,19 @@ python3 scripts/gigalean.py fetch AxelHu/math-research --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 8,705 |
+| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 8,720 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 641 |
 | [`analysis`](../by-domain/analysis.md) | 631 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 209 |
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 184 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 173 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 592 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 185 |
+| [`number-theory`](../by-domain/number-theory.md) | 179 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 175 |
 | [`algebra`](../by-domain/algebra.md) | 146 |
-| [`number-theory`](../by-domain/number-theory.md) | 91 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 78 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 63 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 62 |
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 61 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 55 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 41 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 42 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 9 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 5 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 4 |
@@ -44,6 +44,7 @@ python3 scripts/gigalean.py fetch AxelHu/math-research --dest .cache/checkouts
 | `information-game-theory` | `formal` | 617 |
 | `analysis` | `formal` | 610 |
 | `algebraic-geometry` | `papers` | 395 |
+| `combinatorics` | `standalone` | 381 |
 | `combinatorics` | `formal` | 198 |
 | `probability-statistics` | `formal` | 182 |
 | `geometry-topology` | `formal` | 171 |
@@ -52,32 +53,31 @@ python3 scripts/gigalean.py fetch AxelHu/math-research --dest .cache/checkouts
 | `linear-representation` | `formal` | 75 |
 | `measure-dynamics` | `formal` | 62 |
 | `tensors-ml-gpu` | `formal` | 61 |
+| `number-theory` | `standalone` | 61 |
 | `optimization-numerical` | `formal` | 53 |
 | `theoretical-physics-quantum-gravity` | `formal` | 41 |
+| `number-theory` | `collections` | 27 |
 | `information-game-theory` | `papers` | 24 |
 | `analysis` | `papers` | 21 |
-| `algebraic-geometry` | `monographs` | 13 |
-| `algebraic-geometry` | `publications` | 12 |
-| `combinatorics` | `papers` | 11 |
-| `number-theory` | `papers` | 11 |
+| `algebraic-geometry` | `collections` | 15 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/BooleanLayers.lean`](https://github.com/AxelHu/math-research/blob/14281547a6eb7b18772fdc4e37c12f95899bd350/formal/BooleanLayers.lean)
-- `algebra`: [`formal/BooleanLayers/Candidates.lean`](https://github.com/AxelHu/math-research/blob/14281547a6eb7b18772fdc4e37c12f95899bd350/formal/BooleanLayers/Candidates.lean)
-- `algebra`: [`formal/BooleanLayers/Clip.lean`](https://github.com/AxelHu/math-research/blob/14281547a6eb7b18772fdc4e37c12f95899bd350/formal/BooleanLayers/Clip.lean)
-- `algebraic-geometry`: [`formal/AtomPerturbations.lean`](https://github.com/AxelHu/math-research/blob/14281547a6eb7b18772fdc4e37c12f95899bd350/formal/AtomPerturbations.lean)
-- `algebraic-geometry`: [`formal/AtomPerturbations/Boundary.lean`](https://github.com/AxelHu/math-research/blob/14281547a6eb7b18772fdc4e37c12f95899bd350/formal/AtomPerturbations/Boundary.lean)
-- `algebraic-geometry`: [`formal/AtomPerturbations/BoundaryTest.lean`](https://github.com/AxelHu/math-research/blob/14281547a6eb7b18772fdc4e37c12f95899bd350/formal/AtomPerturbations/BoundaryTest.lean)
-- `analysis`: [`formal/AnalyticOverlaps.lean`](https://github.com/AxelHu/math-research/blob/14281547a6eb7b18772fdc4e37c12f95899bd350/formal/AnalyticOverlaps.lean)
-- `analysis`: [`formal/AnalyticOverlaps/BinaryTest.lean`](https://github.com/AxelHu/math-research/blob/14281547a6eb7b18772fdc4e37c12f95899bd350/formal/AnalyticOverlaps/BinaryTest.lean)
-- `analysis`: [`formal/AnalyticOverlaps/FieldAdd.lean`](https://github.com/AxelHu/math-research/blob/14281547a6eb7b18772fdc4e37c12f95899bd350/formal/AnalyticOverlaps/FieldAdd.lean)
-- `combinatorics`: [`formal/BoundedIncidence.lean`](https://github.com/AxelHu/math-research/blob/14281547a6eb7b18772fdc4e37c12f95899bd350/formal/BoundedIncidence.lean)
-- `combinatorics`: [`formal/ChainOptima/Positive/Spanning.lean`](https://github.com/AxelHu/math-research/blob/14281547a6eb7b18772fdc4e37c12f95899bd350/formal/ChainOptima/Positive/Spanning.lean)
-- `combinatorics`: [`formal/ConditionalPowers/GraphUpper.lean`](https://github.com/AxelHu/math-research/blob/14281547a6eb7b18772fdc4e37c12f95899bd350/formal/ConditionalPowers/GraphUpper.lean)
-- `computer-science-verification`: [`formal/BinaryTransverse/Compression.lean`](https://github.com/AxelHu/math-research/blob/14281547a6eb7b18772fdc4e37c12f95899bd350/formal/BinaryTransverse/Compression.lean)
-- `computer-science-verification`: [`formal/CircleLists/Ordered/Compression.lean`](https://github.com/AxelHu/math-research/blob/14281547a6eb7b18772fdc4e37c12f95899bd350/formal/CircleLists/Ordered/Compression.lean)
-- `computer-science-verification`: [`formal/CutOverlaps/HistoryGateProtocol.lean`](https://github.com/AxelHu/math-research/blob/14281547a6eb7b18772fdc4e37c12f95899bd350/formal/CutOverlaps/HistoryGateProtocol.lean)
-- `formalized-papers-general`: [`papers/one-state-pair/examples/AuditExamples.lean`](https://github.com/AxelHu/math-research/blob/14281547a6eb7b18772fdc4e37c12f95899bd350/papers/one-state-pair/examples/AuditExamples.lean)
-- `formalized-papers-general`: [`papers/one-state-pair/examples/ClockExample.lean`](https://github.com/AxelHu/math-research/blob/14281547a6eb7b18772fdc4e37c12f95899bd350/papers/one-state-pair/examples/ClockExample.lean)
-- `formalized-papers-general`: [`papers/one-state-pair/examples/ClockSource.lean`](https://github.com/AxelHu/math-research/blob/14281547a6eb7b18772fdc4e37c12f95899bd350/papers/one-state-pair/examples/ClockSource.lean)
+- `algebra`: [`formal/BooleanLayers.lean`](https://github.com/AxelHu/math-research/blob/3e0adda42b29eb462597e99d01872a580d0e6dce/formal/BooleanLayers.lean)
+- `algebra`: [`formal/BooleanLayers/Candidates.lean`](https://github.com/AxelHu/math-research/blob/3e0adda42b29eb462597e99d01872a580d0e6dce/formal/BooleanLayers/Candidates.lean)
+- `algebra`: [`formal/BooleanLayers/Clip.lean`](https://github.com/AxelHu/math-research/blob/3e0adda42b29eb462597e99d01872a580d0e6dce/formal/BooleanLayers/Clip.lean)
+- `algebraic-geometry`: [`collections/multilinear-biases/proof/Balance.lean`](https://github.com/AxelHu/math-research/blob/3e0adda42b29eb462597e99d01872a580d0e6dce/collections/multilinear-biases/proof/Balance.lean)
+- `algebraic-geometry`: [`collections/multilinear-biases/proof/LawComparison.lean`](https://github.com/AxelHu/math-research/blob/3e0adda42b29eb462597e99d01872a580d0e6dce/collections/multilinear-biases/proof/LawComparison.lean)
+- `algebraic-geometry`: [`collections/multilinear-biases/proof/RepeatRigidity.lean`](https://github.com/AxelHu/math-research/blob/3e0adda42b29eb462597e99d01872a580d0e6dce/collections/multilinear-biases/proof/RepeatRigidity.lean)
+- `analysis`: [`formal/AnalyticOverlaps.lean`](https://github.com/AxelHu/math-research/blob/3e0adda42b29eb462597e99d01872a580d0e6dce/formal/AnalyticOverlaps.lean)
+- `analysis`: [`formal/AnalyticOverlaps/BinaryTest.lean`](https://github.com/AxelHu/math-research/blob/3e0adda42b29eb462597e99d01872a580d0e6dce/formal/AnalyticOverlaps/BinaryTest.lean)
+- `analysis`: [`formal/AnalyticOverlaps/FieldAdd.lean`](https://github.com/AxelHu/math-research/blob/3e0adda42b29eb462597e99d01872a580d0e6dce/formal/AnalyticOverlaps/FieldAdd.lean)
+- `combinatorics`: [`collections/tolerance-complexes/proof/GraphBound.lean`](https://github.com/AxelHu/math-research/blob/3e0adda42b29eb462597e99d01872a580d0e6dce/collections/tolerance-complexes/proof/GraphBound.lean)
+- `combinatorics`: [`collections/tolerance-complexes/proof/IncidenceBridge.lean`](https://github.com/AxelHu/math-research/blob/3e0adda42b29eb462597e99d01872a580d0e6dce/collections/tolerance-complexes/proof/IncidenceBridge.lean)
+- `combinatorics`: [`formal/BoundedIncidence.lean`](https://github.com/AxelHu/math-research/blob/3e0adda42b29eb462597e99d01872a580d0e6dce/formal/BoundedIncidence.lean)
+- `computer-science-verification`: [`formal/BinaryTransverse/Compression.lean`](https://github.com/AxelHu/math-research/blob/3e0adda42b29eb462597e99d01872a580d0e6dce/formal/BinaryTransverse/Compression.lean)
+- `computer-science-verification`: [`formal/CircleLists/Ordered/Compression.lean`](https://github.com/AxelHu/math-research/blob/3e0adda42b29eb462597e99d01872a580d0e6dce/formal/CircleLists/Ordered/Compression.lean)
+- `computer-science-verification`: [`formal/CutOverlaps/HistoryGateProtocol.lean`](https://github.com/AxelHu/math-research/blob/3e0adda42b29eb462597e99d01872a580d0e6dce/formal/CutOverlaps/HistoryGateProtocol.lean)
+- `formalized-papers-general`: [`papers/one-state-pair/examples/AuditExamples.lean`](https://github.com/AxelHu/math-research/blob/3e0adda42b29eb462597e99d01872a580d0e6dce/papers/one-state-pair/examples/AuditExamples.lean)
+- `formalized-papers-general`: [`papers/one-state-pair/examples/ClockExample.lean`](https://github.com/AxelHu/math-research/blob/3e0adda42b29eb462597e99d01872a580d0e6dce/papers/one-state-pair/examples/ClockExample.lean)
+- `formalized-papers-general`: [`papers/one-state-pair/examples/ClockSource.lean`](https://github.com/AxelHu/math-research/blob/3e0adda42b29eb462597e99d01872a580d0e6dce/papers/one-state-pair/examples/ClockSource.lean)

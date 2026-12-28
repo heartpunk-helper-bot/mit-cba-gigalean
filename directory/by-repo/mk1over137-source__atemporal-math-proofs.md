@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `39f79321fb60bd55c5a862b58a1a346ef1cda8bf`
 - **Formal Proof Files:** `1,342` (out of `1,422` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mk1over137-source__atemporal-math-proofs.jsonl.gz` (13.6 KB)
-- **Upstream Git Size:** `2.81 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T03:32:11Z`
+- **Upstream Git Size:** `13.40 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T11:43:15Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (3 entries) — A Lean proof of Yong Li’s Lieb–Oxford bound and a numerical refinement.
 
 ## Agent Commands

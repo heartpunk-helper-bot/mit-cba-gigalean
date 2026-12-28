@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Robertboy18/CertiLean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ce8b9dcdd8d95287170bbc5478918010c8941556`
+- **Pinned Commit (`main`):** `84339dd0dc27ee19cab31a259d0e3e92600aabf0`
 - **Formal Proof Files:** `4,256` (out of `4,416` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Robertboy18__CertiLean.jsonl.gz` (45.6 KB)
-- **Upstream Git Size:** `69.00 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-28T05:49:47Z`
+- **Upstream Git Size:** `78.07 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-28T07:18:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch Robertboy18/CertiLean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`CertiLean/Base/FieldInversions.lean`](https://github.com/Robertboy18/CertiLean/blob/ce8b9dcdd8d95287170bbc5478918010c8941556/CertiLean/Base/FieldInversions.lean)
-- `algebra`: [`CertiLean/Contract/Big/Fields.lean`](https://github.com/Robertboy18/CertiLean/blob/ce8b9dcdd8d95287170bbc5478918010c8941556/CertiLean/Contract/Big/Fields.lean)
-- `algebra`: [`CertiLean/Contract/Big/FieldsRun.lean`](https://github.com/Robertboy18/CertiLean/blob/ce8b9dcdd8d95287170bbc5478918010c8941556/CertiLean/Contract/Big/FieldsRun.lean)
-- `analysis`: [`CertiLean/Simulation/Concrete/Body/Covered/ResetHolderCheck.lean`](https://github.com/Robertboy18/CertiLean/blob/ce8b9dcdd8d95287170bbc5478918010c8941556/CertiLean/Simulation/Concrete/Body/Covered/ResetHolderCheck.lean)
-- `analysis`: [`CertiLean/Simulation/Concrete/Body/HolderReadsCheck.lean`](https://github.com/Robertboy18/CertiLean/blob/ce8b9dcdd8d95287170bbc5478918010c8941556/CertiLean/Simulation/Concrete/Body/HolderReadsCheck.lean)
-- `analysis`: [`CertiLean/Simulation/Concrete/Body/HolderScalarReadsCheck.lean`](https://github.com/Robertboy18/CertiLean/blob/ce8b9dcdd8d95287170bbc5478918010c8941556/CertiLean/Simulation/Concrete/Body/HolderScalarReadsCheck.lean)
-- `combinatorics`: [`tests/CertiLeanTest/Certify/CellGraph.lean`](https://github.com/Robertboy18/CertiLean/blob/ce8b9dcdd8d95287170bbc5478918010c8941556/tests/CertiLeanTest/Certify/CellGraph.lean)
-- `combinatorics`: [`tests/CertiLeanTest/Certify/OpaqueGraph.lean`](https://github.com/Robertboy18/CertiLean/blob/ce8b9dcdd8d95287170bbc5478918010c8941556/tests/CertiLeanTest/Certify/OpaqueGraph.lean)
-- `combinatorics`: [`tests/CertiLeanTest/Certify/PublicationGraph/ConvExt.lean`](https://github.com/Robertboy18/CertiLean/blob/ce8b9dcdd8d95287170bbc5478918010c8941556/tests/CertiLeanTest/Certify/PublicationGraph/ConvExt.lean)
-- `computer-science-verification`: [`CertiLean.lean`](https://github.com/Robertboy18/CertiLean/blob/ce8b9dcdd8d95287170bbc5478918010c8941556/CertiLean.lean)
-- `computer-science-verification`: [`CertiLean/Assumption.lean`](https://github.com/Robertboy18/CertiLean/blob/ce8b9dcdd8d95287170bbc5478918010c8941556/CertiLean/Assumption.lean)
-- `computer-science-verification`: [`CertiLean/Base/Attempt.lean`](https://github.com/Robertboy18/CertiLean/blob/ce8b9dcdd8d95287170bbc5478918010c8941556/CertiLean/Base/Attempt.lean)
-- `formalized-papers-general`: [`CertiLeanExamples/Examples/Cases.lean`](https://github.com/Robertboy18/CertiLean/blob/ce8b9dcdd8d95287170bbc5478918010c8941556/CertiLeanExamples/Examples/Cases.lean)
-- `formalized-papers-general`: [`CertiLeanExamples/Examples/IdentityFile.lean`](https://github.com/Robertboy18/CertiLean/blob/ce8b9dcdd8d95287170bbc5478918010c8941556/CertiLeanExamples/Examples/IdentityFile.lean)
-- `geometry-topology`: [`CertiLean/Simulation/Concrete/Body/MemberKnot.lean`](https://github.com/Robertboy18/CertiLean/blob/ce8b9dcdd8d95287170bbc5478918010c8941556/CertiLean/Simulation/Concrete/Body/MemberKnot.lean)
-- `geometry-topology`: [`CertiLean/Simulation/Concrete/Call/EntriesKnot.lean`](https://github.com/Robertboy18/CertiLean/blob/ce8b9dcdd8d95287170bbc5478918010c8941556/CertiLean/Simulation/Concrete/Call/EntriesKnot.lean)
-- `geometry-topology`: [`CertiLean/Simulation/Concrete/SelfTail/ModuleKnot.lean`](https://github.com/Robertboy18/CertiLean/blob/ce8b9dcdd8d95287170bbc5478918010c8941556/CertiLean/Simulation/Concrete/SelfTail/ModuleKnot.lean)
-- `hardware-circuits-zk`: [`CertiLean/EndToEnd/Closing/Route/CellLookup.lean`](https://github.com/Robertboy18/CertiLean/blob/ce8b9dcdd8d95287170bbc5478918010c8941556/CertiLean/EndToEnd/Closing/Route/CellLookup.lean)
+- `algebra`: [`CertiLean/Base/FieldInversions.lean`](https://github.com/Robertboy18/CertiLean/blob/84339dd0dc27ee19cab31a259d0e3e92600aabf0/CertiLean/Base/FieldInversions.lean)
+- `algebra`: [`CertiLean/Contract/Big/Fields.lean`](https://github.com/Robertboy18/CertiLean/blob/84339dd0dc27ee19cab31a259d0e3e92600aabf0/CertiLean/Contract/Big/Fields.lean)
+- `algebra`: [`CertiLean/Contract/Big/FieldsRun.lean`](https://github.com/Robertboy18/CertiLean/blob/84339dd0dc27ee19cab31a259d0e3e92600aabf0/CertiLean/Contract/Big/FieldsRun.lean)
+- `analysis`: [`CertiLean/Simulation/Concrete/Body/Covered/ResetHolderCheck.lean`](https://github.com/Robertboy18/CertiLean/blob/84339dd0dc27ee19cab31a259d0e3e92600aabf0/CertiLean/Simulation/Concrete/Body/Covered/ResetHolderCheck.lean)
+- `analysis`: [`CertiLean/Simulation/Concrete/Body/HolderReadsCheck.lean`](https://github.com/Robertboy18/CertiLean/blob/84339dd0dc27ee19cab31a259d0e3e92600aabf0/CertiLean/Simulation/Concrete/Body/HolderReadsCheck.lean)
+- `analysis`: [`CertiLean/Simulation/Concrete/Body/HolderScalarReadsCheck.lean`](https://github.com/Robertboy18/CertiLean/blob/84339dd0dc27ee19cab31a259d0e3e92600aabf0/CertiLean/Simulation/Concrete/Body/HolderScalarReadsCheck.lean)
+- `combinatorics`: [`tests/CertiLeanTest/Certify/CellGraph.lean`](https://github.com/Robertboy18/CertiLean/blob/84339dd0dc27ee19cab31a259d0e3e92600aabf0/tests/CertiLeanTest/Certify/CellGraph.lean)
+- `combinatorics`: [`tests/CertiLeanTest/Certify/OpaqueGraph.lean`](https://github.com/Robertboy18/CertiLean/blob/84339dd0dc27ee19cab31a259d0e3e92600aabf0/tests/CertiLeanTest/Certify/OpaqueGraph.lean)
+- `combinatorics`: [`tests/CertiLeanTest/Certify/PublicationGraph/ConvExt.lean`](https://github.com/Robertboy18/CertiLean/blob/84339dd0dc27ee19cab31a259d0e3e92600aabf0/tests/CertiLeanTest/Certify/PublicationGraph/ConvExt.lean)
+- `computer-science-verification`: [`CertiLean.lean`](https://github.com/Robertboy18/CertiLean/blob/84339dd0dc27ee19cab31a259d0e3e92600aabf0/CertiLean.lean)
+- `computer-science-verification`: [`CertiLean/Assumption.lean`](https://github.com/Robertboy18/CertiLean/blob/84339dd0dc27ee19cab31a259d0e3e92600aabf0/CertiLean/Assumption.lean)
+- `computer-science-verification`: [`CertiLean/Base/Attempt.lean`](https://github.com/Robertboy18/CertiLean/blob/84339dd0dc27ee19cab31a259d0e3e92600aabf0/CertiLean/Base/Attempt.lean)
+- `formalized-papers-general`: [`CertiLeanExamples/Examples/Cases.lean`](https://github.com/Robertboy18/CertiLean/blob/84339dd0dc27ee19cab31a259d0e3e92600aabf0/CertiLeanExamples/Examples/Cases.lean)
+- `formalized-papers-general`: [`CertiLeanExamples/Examples/IdentityFile.lean`](https://github.com/Robertboy18/CertiLean/blob/84339dd0dc27ee19cab31a259d0e3e92600aabf0/CertiLeanExamples/Examples/IdentityFile.lean)
+- `geometry-topology`: [`CertiLean/Simulation/Concrete/Body/MemberKnot.lean`](https://github.com/Robertboy18/CertiLean/blob/84339dd0dc27ee19cab31a259d0e3e92600aabf0/CertiLean/Simulation/Concrete/Body/MemberKnot.lean)
+- `geometry-topology`: [`CertiLean/Simulation/Concrete/Call/EntriesKnot.lean`](https://github.com/Robertboy18/CertiLean/blob/84339dd0dc27ee19cab31a259d0e3e92600aabf0/CertiLean/Simulation/Concrete/Call/EntriesKnot.lean)
+- `geometry-topology`: [`CertiLean/Simulation/Concrete/SelfTail/ModuleKnot.lean`](https://github.com/Robertboy18/CertiLean/blob/84339dd0dc27ee19cab31a259d0e3e92600aabf0/CertiLean/Simulation/Concrete/SelfTail/ModuleKnot.lean)
+- `hardware-circuits-zk`: [`CertiLean/EndToEnd/Closing/Route/CellLookup.lean`](https://github.com/Robertboy18/CertiLean/blob/84339dd0dc27ee19cab31a259d0e3e92600aabf0/CertiLean/EndToEnd/Closing/Route/CellLookup.lean)

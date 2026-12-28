@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/emberian/dwwn
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4350cc0a86a63a025e1ff1fd0806d5ba27513cbb`
-- **Formal Proof Files:** `1,093` (out of `1,232` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `4fe72d0627c65d6faab0016efc344665c8e0d8cd`
+- **Formal Proof Files:** `1,098` (out of `1,237` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/emberian__dwwn.jsonl.gz` (14.0 KB)
-- **Upstream Git Size:** `15.74 MB` | **Stars:** `1` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T06:24:35Z`
+- **Upstream Git Size:** `15.92 MB` | **Stars:** `1` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T10:29:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -20,7 +20,7 @@ python3 scripts/gigalean.py fetch emberian/dwwn --dest .cache/checkouts
 |---|---:|
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 720 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 102 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 84 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 89 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 58 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 52 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 40 |
@@ -42,7 +42,7 @@ python3 scripts/gigalean.py fetch emberian/dwwn --dest .cache/checkouts
 |---|---|---:|
 | `formalized-papers-general` | `Aurora` | 675 |
 | `hardware-circuits-zk` | `Aurora` | 101 |
-| `computer-science-verification` | `Aurora` | 84 |
+| `computer-science-verification` | `Aurora` | 89 |
 | `tactics-meta-infrastructure` | `Aurora` | 52 |
 | `tensors-ml-gpu` | `Aurora` | 39 |
 | `combinatorics` | `Aurora` | 39 |
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch emberian/dwwn --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Aurora/Core/ABTAndCAM/ReadFields.lean`](https://github.com/emberian/dwwn/blob/4350cc0a86a63a025e1ff1fd0806d5ba27513cbb/Aurora/Core/ABTAndCAM/ReadFields.lean)
-- `algebra`: [`Aurora/Core/ArenaDecoder/ExprFields.lean`](https://github.com/emberian/dwwn/blob/4350cc0a86a63a025e1ff1fd0806d5ba27513cbb/Aurora/Core/ArenaDecoder/ExprFields.lean)
-- `algebra`: [`Aurora/Core/ArenaDecoder/Fields.lean`](https://github.com/emberian/dwwn/blob/4350cc0a86a63a025e1ff1fd0806d5ba27513cbb/Aurora/Core/ArenaDecoder/Fields.lean)
-- `algebraic-geometry`: [`Aurora/OS/Blender/AsyncRattAndSupportSheaf.lean`](https://github.com/emberian/dwwn/blob/4350cc0a86a63a025e1ff1fd0806d5ba27513cbb/Aurora/OS/Blender/AsyncRattAndSupportSheaf.lean)
-- `analysis`: [`Aurora/Core/Polygraph/GuiraudHeat.lean`](https://github.com/emberian/dwwn/blob/4350cc0a86a63a025e1ff1fd0806d5ba27513cbb/Aurora/Core/Polygraph/GuiraudHeat.lean)
-- `combinatorics`: [`Aurora/Core/ArenaDecoder/Graph.lean`](https://github.com/emberian/dwwn/blob/4350cc0a86a63a025e1ff1fd0806d5ba27513cbb/Aurora/Core/ArenaDecoder/Graph.lean)
-- `combinatorics`: [`Aurora/Core/HypergraphStackEval.lean`](https://github.com/emberian/dwwn/blob/4350cc0a86a63a025e1ff1fd0806d5ba27513cbb/Aurora/Core/HypergraphStackEval.lean)
-- `combinatorics`: [`Aurora/Core/OpenHypergraph.lean`](https://github.com/emberian/dwwn/blob/4350cc0a86a63a025e1ff1fd0806d5ba27513cbb/Aurora/Core/OpenHypergraph.lean)
-- `computer-science-verification`: [`Aurora/Choreo/ProtocolAndRbrTree.lean`](https://github.com/emberian/dwwn/blob/4350cc0a86a63a025e1ff1fd0806d5ba27513cbb/Aurora/Choreo/ProtocolAndRbrTree.lean)
-- `computer-science-verification`: [`Aurora/Core/SpatialCompiler.lean`](https://github.com/emberian/dwwn/blob/4350cc0a86a63a025e1ff1fd0806d5ba27513cbb/Aurora/Core/SpatialCompiler.lean)
-- `computer-science-verification`: [`Aurora/Exec/CatgradOpticCompiler.lean`](https://github.com/emberian/dwwn/blob/4350cc0a86a63a025e1ff1fd0806d5ba27513cbb/Aurora/Exec/CatgradOpticCompiler.lean)
-- `formalized-papers-general`: [`Aul4.lean`](https://github.com/emberian/dwwn/blob/4350cc0a86a63a025e1ff1fd0806d5ba27513cbb/Aul4.lean)
-- `formalized-papers-general`: [`Aul4/Translation.lean`](https://github.com/emberian/dwwn/blob/4350cc0a86a63a025e1ff1fd0806d5ba27513cbb/Aul4/Translation.lean)
-- `formalized-papers-general`: [`Aul4/Translation/HoistedTlb.lean`](https://github.com/emberian/dwwn/blob/4350cc0a86a63a025e1ff1fd0806d5ba27513cbb/Aul4/Translation/HoistedTlb.lean)
-- `geometry-topology`: [`Aurora/Core/GuardedClock/Metric.lean`](https://github.com/emberian/dwwn/blob/4350cc0a86a63a025e1ff1fd0806d5ba27513cbb/Aurora/Core/GuardedClock/Metric.lean)
-- `hardware-circuits-zk`: [`Aurora/Core/JudgeSpec/Hardware.lean`](https://github.com/emberian/dwwn/blob/4350cc0a86a63a025e1ff1fd0806d5ba27513cbb/Aurora/Core/JudgeSpec/Hardware.lean)
-- `hardware-circuits-zk`: [`Aurora/Exec/CircuitAlphabet.lean`](https://github.com/emberian/dwwn/blob/4350cc0a86a63a025e1ff1fd0806d5ba27513cbb/Aurora/Exec/CircuitAlphabet.lean)
-- `hardware-circuits-zk`: [`Aurora/Exec/CircuitCodec.lean`](https://github.com/emberian/dwwn/blob/4350cc0a86a63a025e1ff1fd0806d5ba27513cbb/Aurora/Exec/CircuitCodec.lean)
+- `algebra`: [`Aurora/Core/ABTAndCAM/ReadFields.lean`](https://github.com/emberian/dwwn/blob/4fe72d0627c65d6faab0016efc344665c8e0d8cd/Aurora/Core/ABTAndCAM/ReadFields.lean)
+- `algebra`: [`Aurora/Core/ArenaDecoder/ExprFields.lean`](https://github.com/emberian/dwwn/blob/4fe72d0627c65d6faab0016efc344665c8e0d8cd/Aurora/Core/ArenaDecoder/ExprFields.lean)
+- `algebra`: [`Aurora/Core/ArenaDecoder/Fields.lean`](https://github.com/emberian/dwwn/blob/4fe72d0627c65d6faab0016efc344665c8e0d8cd/Aurora/Core/ArenaDecoder/Fields.lean)
+- `algebraic-geometry`: [`Aurora/OS/Blender/AsyncRattAndSupportSheaf.lean`](https://github.com/emberian/dwwn/blob/4fe72d0627c65d6faab0016efc344665c8e0d8cd/Aurora/OS/Blender/AsyncRattAndSupportSheaf.lean)
+- `analysis`: [`Aurora/Core/Polygraph/GuiraudHeat.lean`](https://github.com/emberian/dwwn/blob/4fe72d0627c65d6faab0016efc344665c8e0d8cd/Aurora/Core/Polygraph/GuiraudHeat.lean)
+- `combinatorics`: [`Aurora/Core/ArenaDecoder/Graph.lean`](https://github.com/emberian/dwwn/blob/4fe72d0627c65d6faab0016efc344665c8e0d8cd/Aurora/Core/ArenaDecoder/Graph.lean)
+- `combinatorics`: [`Aurora/Core/HypergraphStackEval.lean`](https://github.com/emberian/dwwn/blob/4fe72d0627c65d6faab0016efc344665c8e0d8cd/Aurora/Core/HypergraphStackEval.lean)
+- `combinatorics`: [`Aurora/Core/OpenHypergraph.lean`](https://github.com/emberian/dwwn/blob/4fe72d0627c65d6faab0016efc344665c8e0d8cd/Aurora/Core/OpenHypergraph.lean)
+- `computer-science-verification`: [`Aurora/Choreo/ProtocolAndRbrTree.lean`](https://github.com/emberian/dwwn/blob/4fe72d0627c65d6faab0016efc344665c8e0d8cd/Aurora/Choreo/ProtocolAndRbrTree.lean)
+- `computer-science-verification`: [`Aurora/Core/SpatialCompiler.lean`](https://github.com/emberian/dwwn/blob/4fe72d0627c65d6faab0016efc344665c8e0d8cd/Aurora/Core/SpatialCompiler.lean)
+- `computer-science-verification`: [`Aurora/Exec/CatgradOpticCompiler.lean`](https://github.com/emberian/dwwn/blob/4fe72d0627c65d6faab0016efc344665c8e0d8cd/Aurora/Exec/CatgradOpticCompiler.lean)
+- `formalized-papers-general`: [`Aul4.lean`](https://github.com/emberian/dwwn/blob/4fe72d0627c65d6faab0016efc344665c8e0d8cd/Aul4.lean)
+- `formalized-papers-general`: [`Aul4/Translation.lean`](https://github.com/emberian/dwwn/blob/4fe72d0627c65d6faab0016efc344665c8e0d8cd/Aul4/Translation.lean)
+- `formalized-papers-general`: [`Aul4/Translation/HoistedTlb.lean`](https://github.com/emberian/dwwn/blob/4fe72d0627c65d6faab0016efc344665c8e0d8cd/Aul4/Translation/HoistedTlb.lean)
+- `geometry-topology`: [`Aurora/Core/GuardedClock/Metric.lean`](https://github.com/emberian/dwwn/blob/4fe72d0627c65d6faab0016efc344665c8e0d8cd/Aurora/Core/GuardedClock/Metric.lean)
+- `hardware-circuits-zk`: [`Aurora/Core/JudgeSpec/Hardware.lean`](https://github.com/emberian/dwwn/blob/4fe72d0627c65d6faab0016efc344665c8e0d8cd/Aurora/Core/JudgeSpec/Hardware.lean)
+- `hardware-circuits-zk`: [`Aurora/Exec/CircuitAlphabet.lean`](https://github.com/emberian/dwwn/blob/4fe72d0627c65d6faab0016efc344665c8e0d8cd/Aurora/Exec/CircuitAlphabet.lean)
+- `hardware-circuits-zk`: [`Aurora/Exec/CircuitCodec.lean`](https://github.com/emberian/dwwn/blob/4fe72d0627c65d6faab0016efc344665c8e0d8cd/Aurora/Exec/CircuitCodec.lean)

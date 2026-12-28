@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lin522026298/three-commuting-matrices
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `64cb0a2237474d3384984da983d164b28da10a20`
+- **Pinned Commit (`main`):** `96aa36290b214e7c3c7014124cce740dc44e4cdd`
 - **Formal Proof Files:** `140` (out of `170` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lin522026298__three-commuting-matrices.jsonl.gz` (2.6 KB)
 - **Upstream Git Size:** `427.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-11-20T18:28:10Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-28T12:04:55Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Gerstenhaber dimension bound for three commuting matrices over arbitrary fields.
 
 ## Agent Commands
@@ -55,21 +55,21 @@ python3 scripts/gigalean.py fetch lin522026298/three-commuting-matrices --dest .
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`lakefile.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/64cb0a2237474d3384984da983d164b28da10a20/lakefile.lean)
-- `algebra`: [`src/ActorIndex.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/64cb0a2237474d3384984da983d164b28da10a20/src/ActorIndex.lean)
-- `algebra`: [`src/ActualBadTransfer.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/64cb0a2237474d3384984da983d164b28da10a20/src/ActualBadTransfer.lean)
-- `analysis`: [`src/Gerstenhaber/FourBlocks/MinimalSource/CyclicOperator.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/64cb0a2237474d3384984da983d164b28da10a20/src/Gerstenhaber/FourBlocks/MinimalSource/CyclicOperator.lean)
-- `analysis`: [`src/NilOperator.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/64cb0a2237474d3384984da983d164b28da10a20/src/NilOperator.lean)
-- `category-theory`: [`src/GKRationalAdjunction.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/64cb0a2237474d3384984da983d164b28da10a20/src/GKRationalAdjunction.lean)
-- `combinatorics`: [`src/GraphLifts.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/64cb0a2237474d3384984da983d164b28da10a20/src/GraphLifts.lean)
-- `combinatorics`: [`src/GraphToFamily.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/64cb0a2237474d3384984da983d164b28da10a20/src/GraphToFamily.lean)
-- `combinatorics`: [`src/OriginalGraph.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/64cb0a2237474d3384984da983d164b28da10a20/src/OriginalGraph.lean)
-- `computer-science-verification`: [`verification/StatementContract.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/64cb0a2237474d3384984da983d164b28da10a20/verification/StatementContract.lean)
-- `geometry-topology`: [`src/AffineNormalization.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/64cb0a2237474d3384984da983d164b28da10a20/src/AffineNormalization.lean)
-- `geometry-topology`: [`src/AffinePoleResidue.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/64cb0a2237474d3384984da983d164b28da10a20/src/AffinePoleResidue.lean)
-- `geometry-topology`: [`src/Gerstenhaber/DP2/LinearRow/ProjectiveSyzygy.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/64cb0a2237474d3384984da983d164b28da10a20/src/Gerstenhaber/DP2/LinearRow/ProjectiveSyzygy.lean)
-- `linear-representation`: [`src/CharZeroMatrices.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/64cb0a2237474d3384984da983d164b28da10a20/src/CharZeroMatrices.lean)
-- `linear-representation`: [`src/Gerstenhaber/CanonicalExtension/FrobeniusIsotropy.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/64cb0a2237474d3384984da983d164b28da10a20/src/Gerstenhaber/CanonicalExtension/FrobeniusIsotropy.lean)
-- `linear-representation`: [`src/Gerstenhaber/DP2/LinearRow/MonicFrobenius.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/64cb0a2237474d3384984da983d164b28da10a20/src/Gerstenhaber/DP2/LinearRow/MonicFrobenius.lean)
-- `number-theory`: [`src/PolePrime.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/64cb0a2237474d3384984da983d164b28da10a20/src/PolePrime.lean)
-- `tensors-ml-gpu`: [`src/Gerstenhaber/CanonicalExtension/KernelDuality.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/64cb0a2237474d3384984da983d164b28da10a20/src/Gerstenhaber/CanonicalExtension/KernelDuality.lean)
+- `algebra`: [`lakefile.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/96aa36290b214e7c3c7014124cce740dc44e4cdd/lakefile.lean)
+- `algebra`: [`src/ActorIndex.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/96aa36290b214e7c3c7014124cce740dc44e4cdd/src/ActorIndex.lean)
+- `algebra`: [`src/ActualBadTransfer.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/96aa36290b214e7c3c7014124cce740dc44e4cdd/src/ActualBadTransfer.lean)
+- `analysis`: [`src/Gerstenhaber/FourBlocks/MinimalSource/CyclicOperator.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/96aa36290b214e7c3c7014124cce740dc44e4cdd/src/Gerstenhaber/FourBlocks/MinimalSource/CyclicOperator.lean)
+- `analysis`: [`src/NilOperator.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/96aa36290b214e7c3c7014124cce740dc44e4cdd/src/NilOperator.lean)
+- `category-theory`: [`src/GKRationalAdjunction.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/96aa36290b214e7c3c7014124cce740dc44e4cdd/src/GKRationalAdjunction.lean)
+- `combinatorics`: [`src/GraphLifts.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/96aa36290b214e7c3c7014124cce740dc44e4cdd/src/GraphLifts.lean)
+- `combinatorics`: [`src/GraphToFamily.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/96aa36290b214e7c3c7014124cce740dc44e4cdd/src/GraphToFamily.lean)
+- `combinatorics`: [`src/OriginalGraph.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/96aa36290b214e7c3c7014124cce740dc44e4cdd/src/OriginalGraph.lean)
+- `computer-science-verification`: [`verification/StatementContract.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/96aa36290b214e7c3c7014124cce740dc44e4cdd/verification/StatementContract.lean)
+- `geometry-topology`: [`src/AffineNormalization.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/96aa36290b214e7c3c7014124cce740dc44e4cdd/src/AffineNormalization.lean)
+- `geometry-topology`: [`src/AffinePoleResidue.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/96aa36290b214e7c3c7014124cce740dc44e4cdd/src/AffinePoleResidue.lean)
+- `geometry-topology`: [`src/Gerstenhaber/DP2/LinearRow/ProjectiveSyzygy.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/96aa36290b214e7c3c7014124cce740dc44e4cdd/src/Gerstenhaber/DP2/LinearRow/ProjectiveSyzygy.lean)
+- `linear-representation`: [`src/CharZeroMatrices.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/96aa36290b214e7c3c7014124cce740dc44e4cdd/src/CharZeroMatrices.lean)
+- `linear-representation`: [`src/Gerstenhaber/CanonicalExtension/FrobeniusIsotropy.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/96aa36290b214e7c3c7014124cce740dc44e4cdd/src/Gerstenhaber/CanonicalExtension/FrobeniusIsotropy.lean)
+- `linear-representation`: [`src/Gerstenhaber/DP2/LinearRow/MonicFrobenius.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/96aa36290b214e7c3c7014124cce740dc44e4cdd/src/Gerstenhaber/DP2/LinearRow/MonicFrobenius.lean)
+- `number-theory`: [`src/PolePrime.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/96aa36290b214e7c3c7014124cce740dc44e4cdd/src/PolePrime.lean)
+- `tensors-ml-gpu`: [`src/Gerstenhaber/CanonicalExtension/KernelDuality.lean`](https://github.com/lin522026298/three-commuting-matrices/blob/96aa36290b214e7c3c7014124cce740dc44e4cdd/src/Gerstenhaber/CanonicalExtension/KernelDuality.lean)

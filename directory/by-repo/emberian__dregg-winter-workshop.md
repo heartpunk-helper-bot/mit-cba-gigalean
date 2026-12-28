@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/emberian/dregg-winter-workshop
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0dab52b49af27f3e6fd51d13232e1c7d57441f03`
-- **Formal Proof Files:** `5,635` (out of `14,213` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/emberian__dregg-winter-workshop.jsonl.gz` (59.4 KB)
-- **Upstream Git Size:** `432.36 MB` | **Stars:** `5` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:28:13Z`
+- **Pinned Commit (`main`):** `59cb89aa3455b38b9fa7722a4da062ccd21bb7dc`
+- **Formal Proof Files:** `5,764` (out of `14,563` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/emberian__dregg-winter-workshop.jsonl.gz` (60.7 KB)
+- **Upstream Git Size:** `436.54 MB` | **Stars:** `5` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:16:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch emberian/dregg-winter-workshop --dest .cache/c
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 5,332 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 5,461 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 242 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 30 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 15 |
@@ -31,9 +31,9 @@ python3 scripts/gigalean.py fetch emberian/dregg-winter-workshop --dest .cache/c
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `panzk` | 2,154 |
-| `tactics-meta-infrastructure` | `dsig-v2` | 1,256 |
-| `tactics-meta-infrastructure` | `solana-lift` | 865 |
+| `tactics-meta-infrastructure` | `panzk` | 2,265 |
+| `tactics-meta-infrastructure` | `dsig-v2` | 1,259 |
+| `tactics-meta-infrastructure` | `solana-lift` | 880 |
 | `tactics-meta-infrastructure` | `dreggference` | 730 |
 | `tactics-meta-infrastructure` | `hfhss` | 238 |
 | `theoretical-physics-quantum-gravity` | `docs` | 101 |
@@ -54,21 +54,21 @@ python3 scripts/gigalean.py fetch emberian/dregg-winter-workshop --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`docs/Coordination/DenominationsField.lean`](https://github.com/emberian/dregg-winter-workshop/blob/0dab52b49af27f3e6fd51d13232e1c7d57441f03/docs/Coordination/DenominationsField.lean)
-- `algebra`: [`dsig-v2/lean-proximity/DsigProximityBridge/Field.lean`](https://github.com/emberian/dregg-winter-workshop/blob/0dab52b49af27f3e6fd51d13232e1c7d57441f03/dsig-v2/lean-proximity/DsigProximityBridge/Field.lean)
-- `algebra`: [`dsig-v2/lean-real/DsigReal/Bls12381Group.lean`](https://github.com/emberian/dregg-winter-workshop/blob/0dab52b49af27f3e6fd51d13232e1c7d57441f03/dsig-v2/lean-real/DsigReal/Bls12381Group.lean)
-- `computer-science-verification`: [`consensus/compiler/Audit.lean`](https://github.com/emberian/dregg-winter-workshop/blob/0dab52b49af27f3e6fd51d13232e1c7d57441f03/consensus/compiler/Audit.lean)
-- `computer-science-verification`: [`consensus/compiler/Coordination.lean`](https://github.com/emberian/dregg-winter-workshop/blob/0dab52b49af27f3e6fd51d13232e1c7d57441f03/consensus/compiler/Coordination.lean)
-- `computer-science-verification`: [`consensus/compiler/Coverage.lean`](https://github.com/emberian/dregg-winter-workshop/blob/0dab52b49af27f3e6fd51d13232e1c7d57441f03/consensus/compiler/Coverage.lean)
-- `geometry-topology`: [`dsig-v2/lean-proximity/DsigProximity/AffineFamily.lean`](https://github.com/emberian/dregg-winter-workshop/blob/0dab52b49af27f3e6fd51d13232e1c7d57441f03/dsig-v2/lean-proximity/DsigProximity/AffineFamily.lean)
-- `geometry-topology`: [`dsig-v2/lean-proximity/DsigProximity/AffineFold.lean`](https://github.com/emberian/dregg-winter-workshop/blob/0dab52b49af27f3e6fd51d13232e1c7d57441f03/dsig-v2/lean-proximity/DsigProximity/AffineFold.lean)
-- `geometry-topology`: [`dsig-v2/lean-proximity/DsigProximity/AffineLine.lean`](https://github.com/emberian/dregg-winter-workshop/blob/0dab52b49af27f3e6fd51d13232e1c7d57441f03/dsig-v2/lean-proximity/DsigProximity/AffineLine.lean)
-- `hardware-circuits-zk`: [`docs/Coordination/Circuit.lean`](https://github.com/emberian/dregg-winter-workshop/blob/0dab52b49af27f3e6fd51d13232e1c7d57441f03/docs/Coordination/Circuit.lean)
-- `hardware-circuits-zk`: [`docs/papers/skew-mosaic-zkvm/ExtractTheorems.lean`](https://github.com/emberian/dregg-winter-workshop/blob/0dab52b49af27f3e6fd51d13232e1c7d57441f03/docs/papers/skew-mosaic-zkvm/ExtractTheorems.lean)
-- `hardware-circuits-zk`: [`docs/papers/skew-mosaic-zkvm/PaperBench.lean`](https://github.com/emberian/dregg-winter-workshop/blob/0dab52b49af27f3e6fd51d13232e1c7d57441f03/docs/papers/skew-mosaic-zkvm/PaperBench.lean)
-- `information-game-theory`: [`docs/papers/auction-locks/Example.lean`](https://github.com/emberian/dregg-winter-workshop/blob/0dab52b49af27f3e6fd51d13232e1c7d57441f03/docs/papers/auction-locks/Example.lean)
-- `information-game-theory`: [`dsig-v2/lean-real/DsigReal/ReedSolomon.lean`](https://github.com/emberian/dregg-winter-workshop/blob/0dab52b49af27f3e6fd51d13232e1c7d57441f03/dsig-v2/lean-real/DsigReal/ReedSolomon.lean)
-- `number-theory`: [`docs/notes/LeasePartition.lean`](https://github.com/emberian/dregg-winter-workshop/blob/0dab52b49af27f3e6fd51d13232e1c7d57441f03/docs/notes/LeasePartition.lean)
-- `optimization-numerical`: [`docs/Coordination/DenominationsMinimax.lean`](https://github.com/emberian/dregg-winter-workshop/blob/0dab52b49af27f3e6fd51d13232e1c7d57441f03/docs/Coordination/DenominationsMinimax.lean)
-- `optimization-numerical`: [`docs/Coordination/DenominationsMinimaxAudit.lean`](https://github.com/emberian/dregg-winter-workshop/blob/0dab52b49af27f3e6fd51d13232e1c7d57441f03/docs/Coordination/DenominationsMinimaxAudit.lean)
-- `tactics-meta-infrastructure`: [`aikwua/lean/Aikwua/AntiKleptoPq.lean`](https://github.com/emberian/dregg-winter-workshop/blob/0dab52b49af27f3e6fd51d13232e1c7d57441f03/aikwua/lean/Aikwua/AntiKleptoPq.lean)
+- `algebra`: [`docs/Coordination/DenominationsField.lean`](https://github.com/emberian/dregg-winter-workshop/blob/59cb89aa3455b38b9fa7722a4da062ccd21bb7dc/docs/Coordination/DenominationsField.lean)
+- `algebra`: [`dsig-v2/lean-proximity/DsigProximityBridge/Field.lean`](https://github.com/emberian/dregg-winter-workshop/blob/59cb89aa3455b38b9fa7722a4da062ccd21bb7dc/dsig-v2/lean-proximity/DsigProximityBridge/Field.lean)
+- `algebra`: [`dsig-v2/lean-real/DsigReal/Bls12381Group.lean`](https://github.com/emberian/dregg-winter-workshop/blob/59cb89aa3455b38b9fa7722a4da062ccd21bb7dc/dsig-v2/lean-real/DsigReal/Bls12381Group.lean)
+- `computer-science-verification`: [`consensus/compiler/Audit.lean`](https://github.com/emberian/dregg-winter-workshop/blob/59cb89aa3455b38b9fa7722a4da062ccd21bb7dc/consensus/compiler/Audit.lean)
+- `computer-science-verification`: [`consensus/compiler/Coordination.lean`](https://github.com/emberian/dregg-winter-workshop/blob/59cb89aa3455b38b9fa7722a4da062ccd21bb7dc/consensus/compiler/Coordination.lean)
+- `computer-science-verification`: [`consensus/compiler/Coverage.lean`](https://github.com/emberian/dregg-winter-workshop/blob/59cb89aa3455b38b9fa7722a4da062ccd21bb7dc/consensus/compiler/Coverage.lean)
+- `geometry-topology`: [`dsig-v2/lean-proximity/DsigProximity/AffineFamily.lean`](https://github.com/emberian/dregg-winter-workshop/blob/59cb89aa3455b38b9fa7722a4da062ccd21bb7dc/dsig-v2/lean-proximity/DsigProximity/AffineFamily.lean)
+- `geometry-topology`: [`dsig-v2/lean-proximity/DsigProximity/AffineFold.lean`](https://github.com/emberian/dregg-winter-workshop/blob/59cb89aa3455b38b9fa7722a4da062ccd21bb7dc/dsig-v2/lean-proximity/DsigProximity/AffineFold.lean)
+- `geometry-topology`: [`dsig-v2/lean-proximity/DsigProximity/AffineLine.lean`](https://github.com/emberian/dregg-winter-workshop/blob/59cb89aa3455b38b9fa7722a4da062ccd21bb7dc/dsig-v2/lean-proximity/DsigProximity/AffineLine.lean)
+- `hardware-circuits-zk`: [`docs/Coordination/Circuit.lean`](https://github.com/emberian/dregg-winter-workshop/blob/59cb89aa3455b38b9fa7722a4da062ccd21bb7dc/docs/Coordination/Circuit.lean)
+- `hardware-circuits-zk`: [`docs/papers/skew-mosaic-zkvm/ExtractTheorems.lean`](https://github.com/emberian/dregg-winter-workshop/blob/59cb89aa3455b38b9fa7722a4da062ccd21bb7dc/docs/papers/skew-mosaic-zkvm/ExtractTheorems.lean)
+- `hardware-circuits-zk`: [`docs/papers/skew-mosaic-zkvm/PaperBench.lean`](https://github.com/emberian/dregg-winter-workshop/blob/59cb89aa3455b38b9fa7722a4da062ccd21bb7dc/docs/papers/skew-mosaic-zkvm/PaperBench.lean)
+- `information-game-theory`: [`docs/papers/auction-locks/Example.lean`](https://github.com/emberian/dregg-winter-workshop/blob/59cb89aa3455b38b9fa7722a4da062ccd21bb7dc/docs/papers/auction-locks/Example.lean)
+- `information-game-theory`: [`dsig-v2/lean-real/DsigReal/ReedSolomon.lean`](https://github.com/emberian/dregg-winter-workshop/blob/59cb89aa3455b38b9fa7722a4da062ccd21bb7dc/dsig-v2/lean-real/DsigReal/ReedSolomon.lean)
+- `number-theory`: [`docs/notes/LeasePartition.lean`](https://github.com/emberian/dregg-winter-workshop/blob/59cb89aa3455b38b9fa7722a4da062ccd21bb7dc/docs/notes/LeasePartition.lean)
+- `optimization-numerical`: [`docs/Coordination/DenominationsMinimax.lean`](https://github.com/emberian/dregg-winter-workshop/blob/59cb89aa3455b38b9fa7722a4da062ccd21bb7dc/docs/Coordination/DenominationsMinimax.lean)
+- `optimization-numerical`: [`docs/Coordination/DenominationsMinimaxAudit.lean`](https://github.com/emberian/dregg-winter-workshop/blob/59cb89aa3455b38b9fa7722a4da062ccd21bb7dc/docs/Coordination/DenominationsMinimaxAudit.lean)
+- `tactics-meta-infrastructure`: [`aikwua/lean/Aikwua/AntiKleptoPq.lean`](https://github.com/emberian/dregg-winter-workshop/blob/59cb89aa3455b38b9fa7722a4da062ccd21bb7dc/aikwua/lean/Aikwua/AntiKleptoPq.lean)

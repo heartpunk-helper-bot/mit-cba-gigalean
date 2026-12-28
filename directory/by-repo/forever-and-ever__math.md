@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/forever-and-ever/math
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `449be1694b10138d8ef6e49caa4f3589d05d537f`
-- **Formal Proof Files:** `1,453` (out of `2,428` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/forever-and-ever__math.jsonl.gz` (14.8 KB)
-- **Upstream Git Size:** `61.34 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-28T06:00:19Z`
+- **Pinned Commit (`main`):** `55f5be1dfe5c2a7aa724e7af4d03a647a18e51b4`
+- **Formal Proof Files:** `1,464` (out of `2,465` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/forever-and-ever__math.jsonl.gz` (14.9 KB)
+- **Upstream Git Size:** `70.24 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-28T11:47:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch forever-and-ever/math --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`linear-representation`](../by-domain/linear-representation.md) | 807 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 818 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 414 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 112 |
 | [`number-theory`](../by-domain/number-theory.md) | 70 |
@@ -35,7 +35,7 @@ python3 scripts/gigalean.py fetch forever-and-ever/math --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `linear-representation` | `MatrixMortality` | 806 |
+| `linear-representation` | `MatrixMortality` | 817 |
 | `combinatorics` | `planar` | 407 |
 | `formalized-papers-general` | `Frankl` | 107 |
 | `number-theory` | `MatrixMortality` | 68 |
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch forever-and-ever/math --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`MatrixMortality/DivisorRatios.lean`](https://github.com/forever-and-ever/math/blob/449be1694b10138d8ef6e49caa4f3589d05d537f/MatrixMortality/DivisorRatios.lean)
-- `algebraic-geometry`: [`MatrixMortality/PrimitiveDivisor.lean`](https://github.com/forever-and-ever/math/blob/449be1694b10138d8ef6e49caa4f3589d05d537f/MatrixMortality/PrimitiveDivisor.lean)
-- `analysis`: [`MatrixMortality/MatrixSemigroup.lean`](https://github.com/forever-and-ever/math/blob/449be1694b10138d8ef6e49caa4f3589d05d537f/MatrixMortality/MatrixSemigroup.lean)
-- `combinatorics`: [`MatrixMortality/CubicContinuantTranslationLattice.lean`](https://github.com/forever-and-ever/math/blob/449be1694b10138d8ef6e49caa4f3589d05d537f/MatrixMortality/CubicContinuantTranslationLattice.lean)
-- `combinatorics`: [`MatrixMortality/ParabolicIncidence.lean`](https://github.com/forever-and-ever/math/blob/449be1694b10138d8ef6e49caa4f3589d05d537f/MatrixMortality/ParabolicIncidence.lean)
-- `combinatorics`: [`MatrixMortality/PlanarOrbit.lean`](https://github.com/forever-and-ever/math/blob/449be1694b10138d8ef6e49caa4f3589d05d537f/MatrixMortality/PlanarOrbit.lean)
-- `computer-science-verification`: [`MatrixMortality/Echo/Parser.lean`](https://github.com/forever-and-ever/math/blob/449be1694b10138d8ef6e49caa4f3589d05d537f/MatrixMortality/Echo/Parser.lean)
-- `computer-science-verification`: [`MatrixMortality/EdgeCompression.lean`](https://github.com/forever-and-ever/math/blob/449be1694b10138d8ef6e49caa4f3589d05d537f/MatrixMortality/EdgeCompression.lean)
-- `computer-science-verification`: [`MatrixMortality/EndpointPrefixCompiler.lean`](https://github.com/forever-and-ever/math/blob/449be1694b10138d8ef6e49caa4f3589d05d537f/MatrixMortality/EndpointPrefixCompiler.lean)
-- `formalized-papers-general`: [`AxiomAudit.lean`](https://github.com/forever-and-ever/math/blob/449be1694b10138d8ef6e49caa4f3589d05d537f/AxiomAudit.lean)
-- `formalized-papers-general`: [`Frankl.lean`](https://github.com/forever-and-ever/math/blob/449be1694b10138d8ef6e49caa4f3589d05d537f/Frankl.lean)
-- `formalized-papers-general`: [`Frankl/CanonicalObjective.lean`](https://github.com/forever-and-ever/math/blob/449be1694b10138d8ef6e49caa4f3589d05d537f/Frankl/CanonicalObjective.lean)
-- `geometry-topology`: [`MatrixMortality/AffineFork.lean`](https://github.com/forever-and-ever/math/blob/449be1694b10138d8ef6e49caa4f3589d05d537f/MatrixMortality/AffineFork.lean)
-- `geometry-topology`: [`MatrixMortality/AffineGroupOrbit.lean`](https://github.com/forever-and-ever/math/blob/449be1694b10138d8ef6e49caa4f3589d05d537f/MatrixMortality/AffineGroupOrbit.lean)
-- `geometry-topology`: [`MatrixMortality/AffineLadder.lean`](https://github.com/forever-and-ever/math/blob/449be1694b10138d8ef6e49caa4f3589d05d537f/MatrixMortality/AffineLadder.lean)
-- `hardware-circuits-zk`: [`MatrixMortality/ClockLatch.lean`](https://github.com/forever-and-ever/math/blob/449be1694b10138d8ef6e49caa4f3589d05d537f/MatrixMortality/ClockLatch.lean)
-- `hardware-circuits-zk`: [`MatrixMortality/DialLatch.lean`](https://github.com/forever-and-ever/math/blob/449be1694b10138d8ef6e49caa4f3589d05d537f/MatrixMortality/DialLatch.lean)
-- `hardware-circuits-zk`: [`planar/Planar/RelayCircuit.lean`](https://github.com/forever-and-ever/math/blob/449be1694b10138d8ef6e49caa4f3589d05d537f/planar/Planar/RelayCircuit.lean)
+- `algebraic-geometry`: [`MatrixMortality/DivisorRatios.lean`](https://github.com/forever-and-ever/math/blob/55f5be1dfe5c2a7aa724e7af4d03a647a18e51b4/MatrixMortality/DivisorRatios.lean)
+- `algebraic-geometry`: [`MatrixMortality/PrimitiveDivisor.lean`](https://github.com/forever-and-ever/math/blob/55f5be1dfe5c2a7aa724e7af4d03a647a18e51b4/MatrixMortality/PrimitiveDivisor.lean)
+- `analysis`: [`MatrixMortality/MatrixSemigroup.lean`](https://github.com/forever-and-ever/math/blob/55f5be1dfe5c2a7aa724e7af4d03a647a18e51b4/MatrixMortality/MatrixSemigroup.lean)
+- `combinatorics`: [`MatrixMortality/CubicContinuantTranslationLattice.lean`](https://github.com/forever-and-ever/math/blob/55f5be1dfe5c2a7aa724e7af4d03a647a18e51b4/MatrixMortality/CubicContinuantTranslationLattice.lean)
+- `combinatorics`: [`MatrixMortality/ParabolicIncidence.lean`](https://github.com/forever-and-ever/math/blob/55f5be1dfe5c2a7aa724e7af4d03a647a18e51b4/MatrixMortality/ParabolicIncidence.lean)
+- `combinatorics`: [`MatrixMortality/PlanarOrbit.lean`](https://github.com/forever-and-ever/math/blob/55f5be1dfe5c2a7aa724e7af4d03a647a18e51b4/MatrixMortality/PlanarOrbit.lean)
+- `computer-science-verification`: [`MatrixMortality/Echo/Parser.lean`](https://github.com/forever-and-ever/math/blob/55f5be1dfe5c2a7aa724e7af4d03a647a18e51b4/MatrixMortality/Echo/Parser.lean)
+- `computer-science-verification`: [`MatrixMortality/EdgeCompression.lean`](https://github.com/forever-and-ever/math/blob/55f5be1dfe5c2a7aa724e7af4d03a647a18e51b4/MatrixMortality/EdgeCompression.lean)
+- `computer-science-verification`: [`MatrixMortality/EndpointPrefixCompiler.lean`](https://github.com/forever-and-ever/math/blob/55f5be1dfe5c2a7aa724e7af4d03a647a18e51b4/MatrixMortality/EndpointPrefixCompiler.lean)
+- `formalized-papers-general`: [`AxiomAudit.lean`](https://github.com/forever-and-ever/math/blob/55f5be1dfe5c2a7aa724e7af4d03a647a18e51b4/AxiomAudit.lean)
+- `formalized-papers-general`: [`Frankl.lean`](https://github.com/forever-and-ever/math/blob/55f5be1dfe5c2a7aa724e7af4d03a647a18e51b4/Frankl.lean)
+- `formalized-papers-general`: [`Frankl/CanonicalObjective.lean`](https://github.com/forever-and-ever/math/blob/55f5be1dfe5c2a7aa724e7af4d03a647a18e51b4/Frankl/CanonicalObjective.lean)
+- `geometry-topology`: [`MatrixMortality/AffineFork.lean`](https://github.com/forever-and-ever/math/blob/55f5be1dfe5c2a7aa724e7af4d03a647a18e51b4/MatrixMortality/AffineFork.lean)
+- `geometry-topology`: [`MatrixMortality/AffineGroupOrbit.lean`](https://github.com/forever-and-ever/math/blob/55f5be1dfe5c2a7aa724e7af4d03a647a18e51b4/MatrixMortality/AffineGroupOrbit.lean)
+- `geometry-topology`: [`MatrixMortality/AffineLadder.lean`](https://github.com/forever-and-ever/math/blob/55f5be1dfe5c2a7aa724e7af4d03a647a18e51b4/MatrixMortality/AffineLadder.lean)
+- `hardware-circuits-zk`: [`MatrixMortality/ClockLatch.lean`](https://github.com/forever-and-ever/math/blob/55f5be1dfe5c2a7aa724e7af4d03a647a18e51b4/MatrixMortality/ClockLatch.lean)
+- `hardware-circuits-zk`: [`MatrixMortality/DialLatch.lean`](https://github.com/forever-and-ever/math/blob/55f5be1dfe5c2a7aa724e7af4d03a647a18e51b4/MatrixMortality/DialLatch.lean)
+- `hardware-circuits-zk`: [`planar/Planar/RelayCircuit.lean`](https://github.com/forever-and-ever/math/blob/55f5be1dfe5c2a7aa724e7af4d03a647a18e51b4/planar/Planar/RelayCircuit.lean)

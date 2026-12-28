@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,144` (out of `3,393` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DakeBU__Auto-Bandit-RL-Proof-In-Sleep.jsonl.gz` (15.4 KB)
 - **Upstream Git Size:** `355.72 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-27T14:19:03Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-28T12:01:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

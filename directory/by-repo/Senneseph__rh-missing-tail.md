@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Senneseph/rh-missing-tail
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `ddee5ae5036a3ffcf31150c8e97c0bce993712d9`
-- **Formal Proof Files:** `1,695` (out of `3,481` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `381da41ab244fe168847dc7c30ed263050f5c1ae`
+- **Formal Proof Files:** `1,696` (out of `3,485` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Senneseph__rh-missing-tail.jsonl.gz` (14.7 KB)
-- **Upstream Git Size:** `200.89 MB` | **Stars:** `3` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:21:43Z`
+- **Upstream Git Size:** `201.15 MB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T11:54:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch Senneseph/rh-missing-tail --dest .cache/checko
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`number-theory`](../by-domain/number-theory.md) | 847 |
+| [`number-theory`](../by-domain/number-theory.md) | 848 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 821 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 9 |
 | [`analysis`](../by-domain/analysis.md) | 7 |
@@ -32,7 +32,7 @@ python3 scripts/gigalean.py fetch Senneseph/rh-missing-tail --dest .cache/checko
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `number-theory` | `formal` | 847 |
+| `number-theory` | `formal` | 848 |
 | `formalized-papers-general` | `formal` | 698 |
 | `formalized-papers-general` | `tmp` | 118 |
 | `theoretical-physics-quantum-gravity` | `formal` | 9 |
@@ -49,21 +49,21 @@ python3 scripts/gigalean.py fetch Senneseph/rh-missing-tail --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/vendor/zeta23/Zeta23/FromPNTPlus/Mathlib/Algebra/Notation/Support.lean`](https://github.com/Senneseph/rh-missing-tail/blob/ddee5ae5036a3ffcf31150c8e97c0bce993712d9/formal/vendor/zeta23/Zeta23/FromPNTPlus/Mathlib/Algebra/Notation/Support.lean)
-- `algebra`: [`scripts/rh/validated/main_module_mechanisms.lean`](https://github.com/Senneseph/rh-missing-tail/blob/ddee5ae5036a3ffcf31150c8e97c0bce993712d9/scripts/rh/validated/main_module_mechanisms.lean)
-- `analysis`: [`formal/RhAttack/T4OffLP.lean`](https://github.com/Senneseph/rh-missing-tail/blob/ddee5ae5036a3ffcf31150c8e97c0bce993712d9/formal/RhAttack/T4OffLP.lean)
-- `analysis`: [`formal/vendor/zeta23/Zeta23/Analytic/RectangleLogDeriv.lean`](https://github.com/Senneseph/rh-missing-tail/blob/ddee5ae5036a3ffcf31150c8e97c0bce993712d9/formal/vendor/zeta23/Zeta23/Analytic/RectangleLogDeriv.lean)
-- `analysis`: [`formal/vendor/zeta23/Zeta23/FromPNTPlus/Fourier.lean`](https://github.com/Senneseph/rh-missing-tail/blob/ddee5ae5036a3ffcf31150c8e97c0bce993712d9/formal/vendor/zeta23/Zeta23/FromPNTPlus/Fourier.lean)
-- `combinatorics`: [`formal/RhAttack/Ap3GammaStirling.lean`](https://github.com/Senneseph/rh-missing-tail/blob/ddee5ae5036a3ffcf31150c8e97c0bce993712d9/formal/RhAttack/Ap3GammaStirling.lean)
-- `combinatorics`: [`formal/RhAttack/Ap3GammaStirlingVert.lean`](https://github.com/Senneseph/rh-missing-tail/blob/ddee5ae5036a3ffcf31150c8e97c0bce993712d9/formal/RhAttack/Ap3GammaStirlingVert.lean)
-- `combinatorics`: [`formal/vendor/zeta23/Zeta23/Analytic/Stirling.lean`](https://github.com/Senneseph/rh-missing-tail/blob/ddee5ae5036a3ffcf31150c8e97c0bce993712d9/formal/vendor/zeta23/Zeta23/Analytic/Stirling.lean)
-- `computer-science-verification`: [`formal/RhAttack/W2SAtZeros.lean`](https://github.com/Senneseph/rh-missing-tail/blob/ddee5ae5036a3ffcf31150c8e97c0bce993712d9/formal/RhAttack/W2SAtZeros.lean)
-- `formalized-papers-general`: [`formal/Main.lean`](https://github.com/Senneseph/rh-missing-tail/blob/ddee5ae5036a3ffcf31150c8e97c0bce993712d9/formal/Main.lean)
-- `formalized-papers-general`: [`formal/ProbeRW4.lean`](https://github.com/Senneseph/rh-missing-tail/blob/ddee5ae5036a3ffcf31150c8e97c0bce993712d9/formal/ProbeRW4.lean)
-- `formalized-papers-general`: [`formal/ProbeRW5.lean`](https://github.com/Senneseph/rh-missing-tail/blob/ddee5ae5036a3ffcf31150c8e97c0bce993712d9/formal/ProbeRW5.lean)
-- `linear-representation`: [`formal/vendor/zeta23/Zeta23/LinAlg/Weyl.lean`](https://github.com/Senneseph/rh-missing-tail/blob/ddee5ae5036a3ffcf31150c8e97c0bce993712d9/formal/vendor/zeta23/Zeta23/LinAlg/Weyl.lean)
-- `number-theory`: [`formal/RhAttack/Ap3ZetaBounds.lean`](https://github.com/Senneseph/rh-missing-tail/blob/ddee5ae5036a3ffcf31150c8e97c0bce993712d9/formal/RhAttack/Ap3ZetaBounds.lean)
-- `number-theory`: [`formal/RhAttack/Ap3ZetaConj.lean`](https://github.com/Senneseph/rh-missing-tail/blob/ddee5ae5036a3ffcf31150c8e97c0bce993712d9/formal/RhAttack/Ap3ZetaConj.lean)
-- `number-theory`: [`formal/RhAttack/OnlineZeta.lean`](https://github.com/Senneseph/rh-missing-tail/blob/ddee5ae5036a3ffcf31150c8e97c0bce993712d9/formal/RhAttack/OnlineZeta.lean)
-- `probability-statistics`: [`formal/vendor/zeta23/Zeta23/Poisson.lean`](https://github.com/Senneseph/rh-missing-tail/blob/ddee5ae5036a3ffcf31150c8e97c0bce993712d9/formal/vendor/zeta23/Zeta23/Poisson.lean)
-- `probability-statistics`: [`formal/vendor/zeta23/Zeta23/Poisson/PaperFT.lean`](https://github.com/Senneseph/rh-missing-tail/blob/ddee5ae5036a3ffcf31150c8e97c0bce993712d9/formal/vendor/zeta23/Zeta23/Poisson/PaperFT.lean)
+- `algebra`: [`formal/vendor/zeta23/Zeta23/FromPNTPlus/Mathlib/Algebra/Notation/Support.lean`](https://github.com/Senneseph/rh-missing-tail/blob/381da41ab244fe168847dc7c30ed263050f5c1ae/formal/vendor/zeta23/Zeta23/FromPNTPlus/Mathlib/Algebra/Notation/Support.lean)
+- `algebra`: [`scripts/rh/validated/main_module_mechanisms.lean`](https://github.com/Senneseph/rh-missing-tail/blob/381da41ab244fe168847dc7c30ed263050f5c1ae/scripts/rh/validated/main_module_mechanisms.lean)
+- `analysis`: [`formal/RhAttack/T4OffLP.lean`](https://github.com/Senneseph/rh-missing-tail/blob/381da41ab244fe168847dc7c30ed263050f5c1ae/formal/RhAttack/T4OffLP.lean)
+- `analysis`: [`formal/vendor/zeta23/Zeta23/Analytic/RectangleLogDeriv.lean`](https://github.com/Senneseph/rh-missing-tail/blob/381da41ab244fe168847dc7c30ed263050f5c1ae/formal/vendor/zeta23/Zeta23/Analytic/RectangleLogDeriv.lean)
+- `analysis`: [`formal/vendor/zeta23/Zeta23/FromPNTPlus/Fourier.lean`](https://github.com/Senneseph/rh-missing-tail/blob/381da41ab244fe168847dc7c30ed263050f5c1ae/formal/vendor/zeta23/Zeta23/FromPNTPlus/Fourier.lean)
+- `combinatorics`: [`formal/RhAttack/Ap3GammaStirling.lean`](https://github.com/Senneseph/rh-missing-tail/blob/381da41ab244fe168847dc7c30ed263050f5c1ae/formal/RhAttack/Ap3GammaStirling.lean)
+- `combinatorics`: [`formal/RhAttack/Ap3GammaStirlingVert.lean`](https://github.com/Senneseph/rh-missing-tail/blob/381da41ab244fe168847dc7c30ed263050f5c1ae/formal/RhAttack/Ap3GammaStirlingVert.lean)
+- `combinatorics`: [`formal/vendor/zeta23/Zeta23/Analytic/Stirling.lean`](https://github.com/Senneseph/rh-missing-tail/blob/381da41ab244fe168847dc7c30ed263050f5c1ae/formal/vendor/zeta23/Zeta23/Analytic/Stirling.lean)
+- `computer-science-verification`: [`formal/RhAttack/W2SAtZeros.lean`](https://github.com/Senneseph/rh-missing-tail/blob/381da41ab244fe168847dc7c30ed263050f5c1ae/formal/RhAttack/W2SAtZeros.lean)
+- `formalized-papers-general`: [`formal/Main.lean`](https://github.com/Senneseph/rh-missing-tail/blob/381da41ab244fe168847dc7c30ed263050f5c1ae/formal/Main.lean)
+- `formalized-papers-general`: [`formal/ProbeRW4.lean`](https://github.com/Senneseph/rh-missing-tail/blob/381da41ab244fe168847dc7c30ed263050f5c1ae/formal/ProbeRW4.lean)
+- `formalized-papers-general`: [`formal/ProbeRW5.lean`](https://github.com/Senneseph/rh-missing-tail/blob/381da41ab244fe168847dc7c30ed263050f5c1ae/formal/ProbeRW5.lean)
+- `linear-representation`: [`formal/vendor/zeta23/Zeta23/LinAlg/Weyl.lean`](https://github.com/Senneseph/rh-missing-tail/blob/381da41ab244fe168847dc7c30ed263050f5c1ae/formal/vendor/zeta23/Zeta23/LinAlg/Weyl.lean)
+- `number-theory`: [`formal/RhAttack/Ap3ZetaBounds.lean`](https://github.com/Senneseph/rh-missing-tail/blob/381da41ab244fe168847dc7c30ed263050f5c1ae/formal/RhAttack/Ap3ZetaBounds.lean)
+- `number-theory`: [`formal/RhAttack/Ap3ZetaConj.lean`](https://github.com/Senneseph/rh-missing-tail/blob/381da41ab244fe168847dc7c30ed263050f5c1ae/formal/RhAttack/Ap3ZetaConj.lean)
+- `number-theory`: [`formal/RhAttack/OnlineZeta.lean`](https://github.com/Senneseph/rh-missing-tail/blob/381da41ab244fe168847dc7c30ed263050f5c1ae/formal/RhAttack/OnlineZeta.lean)
+- `probability-statistics`: [`formal/vendor/zeta23/Zeta23/Poisson.lean`](https://github.com/Senneseph/rh-missing-tail/blob/381da41ab244fe168847dc7c30ed263050f5c1ae/formal/vendor/zeta23/Zeta23/Poisson.lean)
+- `probability-statistics`: [`formal/vendor/zeta23/Zeta23/Poisson/PaperFT.lean`](https://github.com/Senneseph/rh-missing-tail/blob/381da41ab244fe168847dc7c30ed263050f5c1ae/formal/vendor/zeta23/Zeta23/Poisson/PaperFT.lean)

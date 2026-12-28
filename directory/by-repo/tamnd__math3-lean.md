@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,584` (out of `1,600` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tamnd__math3-lean.jsonl.gz` (24.6 KB)
 - **Upstream Git Size:** `8.20 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T14:48:24Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T10:30:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

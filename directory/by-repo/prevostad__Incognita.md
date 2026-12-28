@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,730` (out of `4,799` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/prevostad__Incognita.jsonl.gz` (21.0 KB)
 - **Upstream Git Size:** `16.56 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-28T02:47:24Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-28T12:19:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

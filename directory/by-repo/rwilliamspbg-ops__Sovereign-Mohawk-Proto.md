@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fc3d6189641935080684adc96c125ce3ea6087a0`
 - **Formal Proof Files:** `152` (out of `3,046` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rwilliamspbg-ops__Sovereign-Mohawk-Proto.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `207.85 MB` | **Stars:** `14` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `208.01 MB` | **Stars:** `14` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:18:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

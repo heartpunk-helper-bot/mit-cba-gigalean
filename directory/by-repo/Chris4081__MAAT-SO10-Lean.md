@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `025e438e2de3ecb675bc66fb8b4333275e81b490`
 - **Formal Proof Files:** `1,982` (out of `2,377` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Chris4081__MAAT-SO10-Lean.jsonl.gz` (20.1 KB)
-- **Upstream Git Size:** `6.66 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `7.45 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-28T05:50:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

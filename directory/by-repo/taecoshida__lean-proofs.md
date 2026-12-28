@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/taecoshida/lean-proofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `79407cfcf2b88e2cb706fc116e1ce0ebc4c24c97`
+- **Pinned Commit (`main`):** `e79c2ae0feee286722feb52ff0ef14c63fafcbea`
 - **Formal Proof Files:** `665` (out of `828` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/taecoshida__lean-proofs.jsonl.gz` (8.7 KB)
-- **Upstream Git Size:** `3.51 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T04:33:40Z`
+- **Upstream Git Size:** `3.52 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T09:05:14Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exact extremal heights of integer kernels under Kronecker products.
 
 ## Agent Commands
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch taecoshida/lean-proofs --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`bruhat/FieldClasses.lean`](https://github.com/taecoshida/lean-proofs/blob/79407cfcf2b88e2cb706fc116e1ce0ebc4c24c97/bruhat/FieldClasses.lean)
-- `algebra`: [`bruhat/FieldLattices.lean`](https://github.com/taecoshida/lean-proofs/blob/79407cfcf2b88e2cb706fc116e1ce0ebc4c24c97/bruhat/FieldLattices.lean)
-- `algebra`: [`exchange/Groups.lean`](https://github.com/taecoshida/lean-proofs/blob/79407cfcf2b88e2cb706fc116e1ce0ebc4c24c97/exchange/Groups.lean)
-- `analysis`: [`allowing-interference/Asymptotic.lean`](https://github.com/taecoshida/lean-proofs/blob/79407cfcf2b88e2cb706fc116e1ce0ebc4c24c97/allowing-interference/Asymptotic.lean)
-- `analysis`: [`dedekind/Asymptotic.lean`](https://github.com/taecoshida/lean-proofs/blob/79407cfcf2b88e2cb706fc116e1ce0ebc4c24c97/dedekind/Asymptotic.lean)
-- `combinatorics`: [`bruhat/LatticeBridge.lean`](https://github.com/taecoshida/lean-proofs/blob/79407cfcf2b88e2cb706fc116e1ce0ebc4c24c97/bruhat/LatticeBridge.lean)
-- `combinatorics`: [`bruhat/LatticeClass.lean`](https://github.com/taecoshida/lean-proofs/blob/79407cfcf2b88e2cb706fc116e1ce0ebc4c24c97/bruhat/LatticeClass.lean)
-- `combinatorics`: [`bruhat/LatticeGraph.lean`](https://github.com/taecoshida/lean-proofs/blob/79407cfcf2b88e2cb706fc116e1ce0ebc4c24c97/bruhat/LatticeGraph.lean)
-- `geometry-topology`: [`allowing-interference/HomologyComparison.lean`](https://github.com/taecoshida/lean-proofs/blob/79407cfcf2b88e2cb706fc116e1ce0ebc4c24c97/allowing-interference/HomologyComparison.lean)
-- `geometry-topology`: [`allowing-interference/HomotopyTypes/Homology.lean`](https://github.com/taecoshida/lean-proofs/blob/79407cfcf2b88e2cb706fc116e1ce0ebc4c24c97/allowing-interference/HomotopyTypes/Homology.lean)
-- `geometry-topology`: [`allowing-interference/Polyhedron.lean`](https://github.com/taecoshida/lean-proofs/blob/79407cfcf2b88e2cb706fc116e1ce0ebc4c24c97/allowing-interference/Polyhedron.lean)
-- `hardware-circuits-zk`: [`companions/homology-deck/Circuit.lean`](https://github.com/taecoshida/lean-proofs/blob/79407cfcf2b88e2cb706fc116e1ce0ebc4c24c97/companions/homology-deck/Circuit.lean)
-- `hardware-circuits-zk`: [`direct/ShortCircuit.lean`](https://github.com/taecoshida/lean-proofs/blob/79407cfcf2b88e2cb706fc116e1ce0ebc4c24c97/direct/ShortCircuit.lean)
-- `information-game-theory`: [`exchange/Entropy.lean`](https://github.com/taecoshida/lean-proofs/blob/79407cfcf2b88e2cb706fc116e1ce0ebc4c24c97/exchange/Entropy.lean)
-- `linear-representation`: [`allowing-interference/Audit.lean`](https://github.com/taecoshida/lean-proofs/blob/79407cfcf2b88e2cb706fc116e1ce0ebc4c24c97/allowing-interference/Audit.lean)
-- `linear-representation`: [`allowing-interference/Base.lean`](https://github.com/taecoshida/lean-proofs/blob/79407cfcf2b88e2cb706fc116e1ce0ebc4c24c97/allowing-interference/Base.lean)
-- `linear-representation`: [`allowing-interference/Boxes.lean`](https://github.com/taecoshida/lean-proofs/blob/79407cfcf2b88e2cb706fc116e1ce0ebc4c24c97/allowing-interference/Boxes.lean)
-- `logic-foundations`: [`companions/line-sum-hia/HexMin/Forcing.lean`](https://github.com/taecoshida/lean-proofs/blob/79407cfcf2b88e2cb706fc116e1ce0ebc4c24c97/companions/line-sum-hia/HexMin/Forcing.lean)
+- `algebra`: [`bruhat/FieldClasses.lean`](https://github.com/taecoshida/lean-proofs/blob/e79c2ae0feee286722feb52ff0ef14c63fafcbea/bruhat/FieldClasses.lean)
+- `algebra`: [`bruhat/FieldLattices.lean`](https://github.com/taecoshida/lean-proofs/blob/e79c2ae0feee286722feb52ff0ef14c63fafcbea/bruhat/FieldLattices.lean)
+- `algebra`: [`exchange/Groups.lean`](https://github.com/taecoshida/lean-proofs/blob/e79c2ae0feee286722feb52ff0ef14c63fafcbea/exchange/Groups.lean)
+- `analysis`: [`allowing-interference/Asymptotic.lean`](https://github.com/taecoshida/lean-proofs/blob/e79c2ae0feee286722feb52ff0ef14c63fafcbea/allowing-interference/Asymptotic.lean)
+- `analysis`: [`dedekind/Asymptotic.lean`](https://github.com/taecoshida/lean-proofs/blob/e79c2ae0feee286722feb52ff0ef14c63fafcbea/dedekind/Asymptotic.lean)
+- `combinatorics`: [`bruhat/LatticeBridge.lean`](https://github.com/taecoshida/lean-proofs/blob/e79c2ae0feee286722feb52ff0ef14c63fafcbea/bruhat/LatticeBridge.lean)
+- `combinatorics`: [`bruhat/LatticeClass.lean`](https://github.com/taecoshida/lean-proofs/blob/e79c2ae0feee286722feb52ff0ef14c63fafcbea/bruhat/LatticeClass.lean)
+- `combinatorics`: [`bruhat/LatticeGraph.lean`](https://github.com/taecoshida/lean-proofs/blob/e79c2ae0feee286722feb52ff0ef14c63fafcbea/bruhat/LatticeGraph.lean)
+- `geometry-topology`: [`allowing-interference/HomologyComparison.lean`](https://github.com/taecoshida/lean-proofs/blob/e79c2ae0feee286722feb52ff0ef14c63fafcbea/allowing-interference/HomologyComparison.lean)
+- `geometry-topology`: [`allowing-interference/HomotopyTypes/Homology.lean`](https://github.com/taecoshida/lean-proofs/blob/e79c2ae0feee286722feb52ff0ef14c63fafcbea/allowing-interference/HomotopyTypes/Homology.lean)
+- `geometry-topology`: [`allowing-interference/Polyhedron.lean`](https://github.com/taecoshida/lean-proofs/blob/e79c2ae0feee286722feb52ff0ef14c63fafcbea/allowing-interference/Polyhedron.lean)
+- `hardware-circuits-zk`: [`companions/homology-deck/Circuit.lean`](https://github.com/taecoshida/lean-proofs/blob/e79c2ae0feee286722feb52ff0ef14c63fafcbea/companions/homology-deck/Circuit.lean)
+- `hardware-circuits-zk`: [`direct/ShortCircuit.lean`](https://github.com/taecoshida/lean-proofs/blob/e79c2ae0feee286722feb52ff0ef14c63fafcbea/direct/ShortCircuit.lean)
+- `information-game-theory`: [`exchange/Entropy.lean`](https://github.com/taecoshida/lean-proofs/blob/e79c2ae0feee286722feb52ff0ef14c63fafcbea/exchange/Entropy.lean)
+- `linear-representation`: [`allowing-interference/Audit.lean`](https://github.com/taecoshida/lean-proofs/blob/e79c2ae0feee286722feb52ff0ef14c63fafcbea/allowing-interference/Audit.lean)
+- `linear-representation`: [`allowing-interference/Base.lean`](https://github.com/taecoshida/lean-proofs/blob/e79c2ae0feee286722feb52ff0ef14c63fafcbea/allowing-interference/Base.lean)
+- `linear-representation`: [`allowing-interference/Boxes.lean`](https://github.com/taecoshida/lean-proofs/blob/e79c2ae0feee286722feb52ff0ef14c63fafcbea/allowing-interference/Boxes.lean)
+- `logic-foundations`: [`companions/line-sum-hia/HexMin/Forcing.lean`](https://github.com/taecoshida/lean-proofs/blob/e79c2ae0feee286722feb52ff0ef14c63fafcbea/companions/line-sum-hia/HexMin/Forcing.lean)
