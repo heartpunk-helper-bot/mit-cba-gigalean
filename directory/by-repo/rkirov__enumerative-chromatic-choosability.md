@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/rkirov/enumerative-chromatic-choosability
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `73822ce22d9c55902de8ea6a4c723c7b17938495`
+- **Pinned Commit (`main`):** `49a6e6ede444e0b31f6ee7d09a1ce80800abeb12`
 - **Formal Proof Files:** `2,005` (out of `2,092` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rkirov__enumerative-chromatic-choosability.jsonl.gz` (17.2 KB)
 - **Upstream Git Size:** `59.63 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T01:12:31Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T16:17:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -54,21 +54,21 @@ python3 scripts/gigalean.py fetch rkirov/enumerative-chromatic-choosability --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`book/Book/Polynomial.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/73822ce22d9c55902de8ea6a4c723c7b17938495/book/Book/Polynomial.lean)
-- `analysis`: [`GridGen/Five/K5/BitLP.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/73822ce22d9c55902de8ea6a4c723c7b17938495/GridGen/Five/K5/BitLP.lean)
-- `analysis`: [`GridGen/Five/K5/PatLP.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/73822ce22d9c55902de8ea6a4c723c7b17938495/GridGen/Five/K5/PatLP.lean)
-- `analysis`: [`GridGen/Six/BitLP.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/73822ce22d9c55902de8ea6a4c723c7b17938495/GridGen/Six/BitLP.lean)
-- `combinatorics`: [`Cacti.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/73822ce22d9c55902de8ea6a4c723c7b17938495/Cacti.lean)
-- `combinatorics`: [`Cacti/Absorb.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/73822ce22d9c55902de8ea6a4c723c7b17938495/Cacti/Absorb.lean)
-- `combinatorics`: [`Cacti/BalancedCore.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/73822ce22d9c55902de8ea6a4c723c7b17938495/Cacti/BalancedCore.lean)
-- `information-game-theory`: [`Grid3/Three/CertifiedEntropy.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/73822ce22d9c55902de8ea6a4c723c7b17938495/Grid3/Three/CertifiedEntropy.lean)
-- `information-game-theory`: [`Grid3/Three/Entropy.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/73822ce22d9c55902de8ea6a4c723c7b17938495/Grid3/Three/Entropy.lean)
-- `information-game-theory`: [`Outerplanar/Capacity.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/73822ce22d9c55902de8ea6a4c723c7b17938495/Outerplanar/Capacity.lean)
-- `linear-representation`: [`Cacti/EvenTensor.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/73822ce22d9c55902de8ea6a4c723c7b17938495/Cacti/EvenTensor.lean)
-- `linear-representation`: [`Cacti/RefTensor.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/73822ce22d9c55902de8ea6a4c723c7b17938495/Cacti/RefTensor.lean)
-- `linear-representation`: [`Cacti/TransferMatrix.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/73822ce22d9c55902de8ea6a4c723c7b17938495/Cacti/TransferMatrix.lean)
-- `measure-dynamics`: [`Outerplanar/Wecc/ChainP1Flow.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/73822ce22d9c55902de8ea6a4c723c7b17938495/Outerplanar/Wecc/ChainP1Flow.lean)
-- `number-theory`: [`GridGen/PolymerGraphPartition.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/73822ce22d9c55902de8ea6a4c723c7b17938495/GridGen/PolymerGraphPartition.lean)
-- `number-theory`: [`GridGen/PolymerPartition.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/73822ce22d9c55902de8ea6a4c723c7b17938495/GridGen/PolymerPartition.lean)
-- `number-theory`: [`Outerplanar/Wecc/Dichotomy/Top/Quadratic.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/73822ce22d9c55902de8ea6a4c723c7b17938495/Outerplanar/Wecc/Dichotomy/Top/Quadratic.lean)
-- `tensors-ml-gpu`: [`Cacti/Tensor.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/73822ce22d9c55902de8ea6a4c723c7b17938495/Cacti/Tensor.lean)
+- `algebra`: [`book/Book/Polynomial.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/49a6e6ede444e0b31f6ee7d09a1ce80800abeb12/book/Book/Polynomial.lean)
+- `analysis`: [`GridGen/Five/K5/BitLP.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/49a6e6ede444e0b31f6ee7d09a1ce80800abeb12/GridGen/Five/K5/BitLP.lean)
+- `analysis`: [`GridGen/Five/K5/PatLP.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/49a6e6ede444e0b31f6ee7d09a1ce80800abeb12/GridGen/Five/K5/PatLP.lean)
+- `analysis`: [`GridGen/Six/BitLP.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/49a6e6ede444e0b31f6ee7d09a1ce80800abeb12/GridGen/Six/BitLP.lean)
+- `combinatorics`: [`Cacti.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/49a6e6ede444e0b31f6ee7d09a1ce80800abeb12/Cacti.lean)
+- `combinatorics`: [`Cacti/Absorb.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/49a6e6ede444e0b31f6ee7d09a1ce80800abeb12/Cacti/Absorb.lean)
+- `combinatorics`: [`Cacti/BalancedCore.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/49a6e6ede444e0b31f6ee7d09a1ce80800abeb12/Cacti/BalancedCore.lean)
+- `information-game-theory`: [`Grid3/Three/CertifiedEntropy.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/49a6e6ede444e0b31f6ee7d09a1ce80800abeb12/Grid3/Three/CertifiedEntropy.lean)
+- `information-game-theory`: [`Grid3/Three/Entropy.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/49a6e6ede444e0b31f6ee7d09a1ce80800abeb12/Grid3/Three/Entropy.lean)
+- `information-game-theory`: [`Outerplanar/Capacity.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/49a6e6ede444e0b31f6ee7d09a1ce80800abeb12/Outerplanar/Capacity.lean)
+- `linear-representation`: [`Cacti/EvenTensor.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/49a6e6ede444e0b31f6ee7d09a1ce80800abeb12/Cacti/EvenTensor.lean)
+- `linear-representation`: [`Cacti/RefTensor.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/49a6e6ede444e0b31f6ee7d09a1ce80800abeb12/Cacti/RefTensor.lean)
+- `linear-representation`: [`Cacti/TransferMatrix.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/49a6e6ede444e0b31f6ee7d09a1ce80800abeb12/Cacti/TransferMatrix.lean)
+- `measure-dynamics`: [`Outerplanar/Wecc/ChainP1Flow.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/49a6e6ede444e0b31f6ee7d09a1ce80800abeb12/Outerplanar/Wecc/ChainP1Flow.lean)
+- `number-theory`: [`GridGen/PolymerGraphPartition.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/49a6e6ede444e0b31f6ee7d09a1ce80800abeb12/GridGen/PolymerGraphPartition.lean)
+- `number-theory`: [`GridGen/PolymerPartition.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/49a6e6ede444e0b31f6ee7d09a1ce80800abeb12/GridGen/PolymerPartition.lean)
+- `number-theory`: [`Outerplanar/Wecc/Dichotomy/Top/Quadratic.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/49a6e6ede444e0b31f6ee7d09a1ce80800abeb12/Outerplanar/Wecc/Dichotomy/Top/Quadratic.lean)
+- `tensors-ml-gpu`: [`Cacti/Tensor.lean`](https://github.com/rkirov/enumerative-chromatic-choosability/blob/49a6e6ede444e0b31f6ee7d09a1ce80800abeb12/Cacti/Tensor.lean)

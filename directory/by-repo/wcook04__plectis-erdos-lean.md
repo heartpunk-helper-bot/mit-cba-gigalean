@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5411c40344eeb0371a5f34eafc9b22f6b4499017`
 - **Formal Proof Files:** `4,610` (out of `5,841` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wcook04__plectis-erdos-lean.jsonl.gz` (58.1 KB)
-- **Upstream Git Size:** `56.05 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-18T21:03:19Z`
+- **Upstream Git Size:** `56.15 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-28T14:58:53Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (10 entries) — Carry and divisor-channel criteria for the factorial-minus-one reciprocal series.
 
 ## Agent Commands

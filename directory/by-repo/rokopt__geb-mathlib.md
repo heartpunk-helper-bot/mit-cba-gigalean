@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c94c4afc356b8321b3e1b7cb5a47b5b23fe3b4e0`
 - **Formal Proof Files:** `1,370` (out of `1,983` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rokopt__geb-mathlib.jsonl.gz` (15.5 KB)
-- **Upstream Git Size:** `92.77 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-27T14:08:21Z`
+- **Upstream Git Size:** `92.88 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-28T17:19:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

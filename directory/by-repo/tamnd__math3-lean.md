@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/tamnd/math3-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `531be4f15d140cfb2c6cc0bed14de0452bc300b4`
+- **Pinned Commit (`main`):** `16f09d3030e1ffd404971978463dca5a74c7ac3e`
 - **Formal Proof Files:** `1,584` (out of `1,600` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tamnd__math3-lean.jsonl.gz` (24.6 KB)
-- **Upstream Git Size:** `8.20 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T10:30:22Z`
+- **Upstream Git Size:** `9.22 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T16:17:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch tamnd/math3-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Math3/A3/Ch04GroupActions.lean`](https://github.com/tamnd/math3-lean/blob/531be4f15d140cfb2c6cc0bed14de0452bc300b4/Math3/A3/Ch04GroupActions.lean)
-- `algebra`: [`Math3/A3/Ch11FreeGroups.lean`](https://github.com/tamnd/math3-lean/blob/531be4f15d140cfb2c6cc0bed14de0452bc300b4/Math3/A3/Ch11FreeGroups.lean)
-- `algebra`: [`Math3/A3/Ch12SmallGroups.lean`](https://github.com/tamnd/math3-lean/blob/531be4f15d140cfb2c6cc0bed14de0452bc300b4/Math3/A3/Ch12SmallGroups.lean)
-- `algebraic-geometry`: [`Math3/A4/Ch11NoetherianRings.lean`](https://github.com/tamnd/math3-lean/blob/531be4f15d140cfb2c6cc0bed14de0452bc300b4/Math3/A4/Ch11NoetherianRings.lean)
-- `algebraic-geometry`: [`Math3/A7/Ch03NoetherianArtinian.lean`](https://github.com/tamnd/math3-lean/blob/531be4f15d140cfb2c6cc0bed14de0452bc300b4/Math3/A7/Ch03NoetherianArtinian.lean)
-- `algebraic-geometry`: [`Math3/Exercises/A7/Ch03NoetherianArtinian.lean`](https://github.com/tamnd/math3-lean/blob/531be4f15d140cfb2c6cc0bed14de0452bc300b4/Math3/Exercises/A7/Ch03NoetherianArtinian.lean)
-- `analysis`: [`Math3/A10/Ch08SpectralSequences.lean`](https://github.com/tamnd/math3-lean/blob/531be4f15d140cfb2c6cc0bed14de0452bc300b4/Math3/A10/Ch08SpectralSequences.lean)
-- `analysis`: [`Math3/A10/Ch10GrothendieckSpectralSequence.lean`](https://github.com/tamnd/math3-lean/blob/531be4f15d140cfb2c6cc0bed14de0452bc300b4/Math3/A10/Ch10GrothendieckSpectralSequence.lean)
-- `analysis`: [`Math3/A2/Ch09Spectral.lean`](https://github.com/tamnd/math3-lean/blob/531be4f15d140cfb2c6cc0bed14de0452bc300b4/Math3/A2/Ch09Spectral.lean)
-- `category-theory`: [`Math3/A10/Ch04DerivedFunctors.lean`](https://github.com/tamnd/math3-lean/blob/531be4f15d140cfb2c6cc0bed14de0452bc300b4/Math3/A10/Ch04DerivedFunctors.lean)
-- `category-theory`: [`Math3/A10/Ch11TriangulatedCategories.lean`](https://github.com/tamnd/math3-lean/blob/531be4f15d140cfb2c6cc0bed14de0452bc300b4/Math3/A10/Ch11TriangulatedCategories.lean)
-- `category-theory`: [`Math3/A10/Ch12DerivedCategories.lean`](https://github.com/tamnd/math3-lean/blob/531be4f15d140cfb2c6cc0bed14de0452bc300b4/Math3/A10/Ch12DerivedCategories.lean)
-- `combinatorics`: [`Math3/D1/Ch08PartitionsStirling.lean`](https://github.com/tamnd/math3-lean/blob/531be4f15d140cfb2c6cc0bed14de0452bc300b4/Math3/D1/Ch08PartitionsStirling.lean)
-- `combinatorics`: [`Math3/D1/Ch09Graphs.lean`](https://github.com/tamnd/math3-lean/blob/531be4f15d140cfb2c6cc0bed14de0452bc300b4/Math3/D1/Ch09Graphs.lean)
-- `combinatorics`: [`Math3/D1/Ch13ColoringsPlanar.lean`](https://github.com/tamnd/math3-lean/blob/531be4f15d140cfb2c6cc0bed14de0452bc300b4/Math3/D1/Ch13ColoringsPlanar.lean)
-- `computer-science-verification`: [`Math3/D12/Ch02SortingSelection.lean`](https://github.com/tamnd/math3-lean/blob/531be4f15d140cfb2c6cc0bed14de0452bc300b4/Math3/D12/Ch02SortingSelection.lean)
-- `computer-science-verification`: [`Math3/Exercises/F5/Ch02TuringMachines.lean`](https://github.com/tamnd/math3-lean/blob/531be4f15d140cfb2c6cc0bed14de0452bc300b4/Math3/Exercises/F5/Ch02TuringMachines.lean)
-- `computer-science-verification`: [`Math3/Exercises/F5/Ch05LambdaCalculus.lean`](https://github.com/tamnd/math3-lean/blob/531be4f15d140cfb2c6cc0bed14de0452bc300b4/Math3/Exercises/F5/Ch05LambdaCalculus.lean)
+- `algebra`: [`Math3/A3/Ch04GroupActions.lean`](https://github.com/tamnd/math3-lean/blob/16f09d3030e1ffd404971978463dca5a74c7ac3e/Math3/A3/Ch04GroupActions.lean)
+- `algebra`: [`Math3/A3/Ch11FreeGroups.lean`](https://github.com/tamnd/math3-lean/blob/16f09d3030e1ffd404971978463dca5a74c7ac3e/Math3/A3/Ch11FreeGroups.lean)
+- `algebra`: [`Math3/A3/Ch12SmallGroups.lean`](https://github.com/tamnd/math3-lean/blob/16f09d3030e1ffd404971978463dca5a74c7ac3e/Math3/A3/Ch12SmallGroups.lean)
+- `algebraic-geometry`: [`Math3/A4/Ch11NoetherianRings.lean`](https://github.com/tamnd/math3-lean/blob/16f09d3030e1ffd404971978463dca5a74c7ac3e/Math3/A4/Ch11NoetherianRings.lean)
+- `algebraic-geometry`: [`Math3/A7/Ch03NoetherianArtinian.lean`](https://github.com/tamnd/math3-lean/blob/16f09d3030e1ffd404971978463dca5a74c7ac3e/Math3/A7/Ch03NoetherianArtinian.lean)
+- `algebraic-geometry`: [`Math3/Exercises/A7/Ch03NoetherianArtinian.lean`](https://github.com/tamnd/math3-lean/blob/16f09d3030e1ffd404971978463dca5a74c7ac3e/Math3/Exercises/A7/Ch03NoetherianArtinian.lean)
+- `analysis`: [`Math3/A10/Ch08SpectralSequences.lean`](https://github.com/tamnd/math3-lean/blob/16f09d3030e1ffd404971978463dca5a74c7ac3e/Math3/A10/Ch08SpectralSequences.lean)
+- `analysis`: [`Math3/A10/Ch10GrothendieckSpectralSequence.lean`](https://github.com/tamnd/math3-lean/blob/16f09d3030e1ffd404971978463dca5a74c7ac3e/Math3/A10/Ch10GrothendieckSpectralSequence.lean)
+- `analysis`: [`Math3/A2/Ch09Spectral.lean`](https://github.com/tamnd/math3-lean/blob/16f09d3030e1ffd404971978463dca5a74c7ac3e/Math3/A2/Ch09Spectral.lean)
+- `category-theory`: [`Math3/A10/Ch04DerivedFunctors.lean`](https://github.com/tamnd/math3-lean/blob/16f09d3030e1ffd404971978463dca5a74c7ac3e/Math3/A10/Ch04DerivedFunctors.lean)
+- `category-theory`: [`Math3/A10/Ch11TriangulatedCategories.lean`](https://github.com/tamnd/math3-lean/blob/16f09d3030e1ffd404971978463dca5a74c7ac3e/Math3/A10/Ch11TriangulatedCategories.lean)
+- `category-theory`: [`Math3/A10/Ch12DerivedCategories.lean`](https://github.com/tamnd/math3-lean/blob/16f09d3030e1ffd404971978463dca5a74c7ac3e/Math3/A10/Ch12DerivedCategories.lean)
+- `combinatorics`: [`Math3/D1/Ch08PartitionsStirling.lean`](https://github.com/tamnd/math3-lean/blob/16f09d3030e1ffd404971978463dca5a74c7ac3e/Math3/D1/Ch08PartitionsStirling.lean)
+- `combinatorics`: [`Math3/D1/Ch09Graphs.lean`](https://github.com/tamnd/math3-lean/blob/16f09d3030e1ffd404971978463dca5a74c7ac3e/Math3/D1/Ch09Graphs.lean)
+- `combinatorics`: [`Math3/D1/Ch13ColoringsPlanar.lean`](https://github.com/tamnd/math3-lean/blob/16f09d3030e1ffd404971978463dca5a74c7ac3e/Math3/D1/Ch13ColoringsPlanar.lean)
+- `computer-science-verification`: [`Math3/D12/Ch02SortingSelection.lean`](https://github.com/tamnd/math3-lean/blob/16f09d3030e1ffd404971978463dca5a74c7ac3e/Math3/D12/Ch02SortingSelection.lean)
+- `computer-science-verification`: [`Math3/Exercises/F5/Ch02TuringMachines.lean`](https://github.com/tamnd/math3-lean/blob/16f09d3030e1ffd404971978463dca5a74c7ac3e/Math3/Exercises/F5/Ch02TuringMachines.lean)
+- `computer-science-verification`: [`Math3/Exercises/F5/Ch05LambdaCalculus.lean`](https://github.com/tamnd/math3-lean/blob/16f09d3030e1ffd404971978463dca5a74c7ac3e/Math3/Exercises/F5/Ch05LambdaCalculus.lean)

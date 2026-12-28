@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sergey-gusev94/minlp-bench
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2ce237a73aadf2dc2055d83673a05d0d58df3044`
-- **Formal Proof Files:** `632` (out of `3,658` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `8b594b54489f369b1dbf11ee1343f704a2b3d8ef`
+- **Formal Proof Files:** `632` (out of `3,663` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sergey-gusev94__minlp-bench.jsonl.gz` (6.9 KB)
 - **Upstream Git Size:** `6.07 GB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:16:16Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:45:40Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -51,21 +51,21 @@ python3 scripts/gigalean.py fetch sergey-gusev94/minlp-bench --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/Minlp/ActivationRegionsAlgebra.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/2ce237a73aadf2dc2055d83673a05d0d58df3044/formal/Minlp/ActivationRegionsAlgebra.lean)
-- `algebra`: [`formal/Minlp/BooleanComponents.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/2ce237a73aadf2dc2055d83673a05d0d58df3044/formal/Minlp/BooleanComponents.lean)
-- `algebra`: [`formal/Minlp/BooleanDP.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/2ce237a73aadf2dc2055d83673a05d0d58df3044/formal/Minlp/BooleanDP.lean)
-- `analysis`: [`formal/Minlp/ActivationFacesLP.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/2ce237a73aadf2dc2055d83673a05d0d58df3044/formal/Minlp/ActivationFacesLP.lean)
-- `analysis`: [`formal/Minlp/ActivationWorkLP.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/2ce237a73aadf2dc2055d83673a05d0d58df3044/formal/Minlp/ActivationWorkLP.lean)
-- `analysis`: [`formal/Minlp/HubReachLP.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/2ce237a73aadf2dc2055d83673a05d0d58df3044/formal/Minlp/HubReachLP.lean)
-- `combinatorics`: [`formal/Minlp/AllocationLiftGraph.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/2ce237a73aadf2dc2055d83673a05d0d58df3044/formal/Minlp/AllocationLiftGraph.lean)
-- `combinatorics`: [`formal/Minlp/DissectionTiling.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/2ce237a73aadf2dc2055d83673a05d0d58df3044/formal/Minlp/DissectionTiling.lean)
-- `combinatorics`: [`formal/Minlp/MatchingCertificate.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/2ce237a73aadf2dc2055d83673a05d0d58df3044/formal/Minlp/MatchingCertificate.lean)
-- `computer-science-verification`: [`formal/Minlp/ShortestAugmentDijkstra.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/2ce237a73aadf2dc2055d83673a05d0d58df3044/formal/Minlp/ShortestAugmentDijkstra.lean)
-- `formalized-papers-general`: [`formal/Audit.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/2ce237a73aadf2dc2055d83673a05d0d58df3044/formal/Audit.lean)
-- `formalized-papers-general`: [`formal/Minlp.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/2ce237a73aadf2dc2055d83673a05d0d58df3044/formal/Minlp.lean)
-- `formalized-papers-general`: [`formal/Minlp/ActivationCharts.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/2ce237a73aadf2dc2055d83673a05d0d58df3044/formal/Minlp/ActivationCharts.lean)
-- `geometry-topology`: [`formal/Minlp/ActivationChartsAffine.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/2ce237a73aadf2dc2055d83673a05d0d58df3044/formal/Minlp/ActivationChartsAffine.lean)
-- `geometry-topology`: [`formal/Minlp/AffineLaws.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/2ce237a73aadf2dc2055d83673a05d0d58df3044/formal/Minlp/AffineLaws.lean)
-- `geometry-topology`: [`formal/Minlp/DoubleAnchorAffine.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/2ce237a73aadf2dc2055d83673a05d0d58df3044/formal/Minlp/DoubleAnchorAffine.lean)
-- `linear-representation`: [`formal/Minlp/LeafMatrix.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/2ce237a73aadf2dc2055d83673a05d0d58df3044/formal/Minlp/LeafMatrix.lean)
-- `linear-representation`: [`formal/Minlp/LeafMatrixDefs.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/2ce237a73aadf2dc2055d83673a05d0d58df3044/formal/Minlp/LeafMatrixDefs.lean)
+- `algebra`: [`formal/Minlp/ActivationRegionsAlgebra.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/8b594b54489f369b1dbf11ee1343f704a2b3d8ef/formal/Minlp/ActivationRegionsAlgebra.lean)
+- `algebra`: [`formal/Minlp/BooleanComponents.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/8b594b54489f369b1dbf11ee1343f704a2b3d8ef/formal/Minlp/BooleanComponents.lean)
+- `algebra`: [`formal/Minlp/BooleanDP.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/8b594b54489f369b1dbf11ee1343f704a2b3d8ef/formal/Minlp/BooleanDP.lean)
+- `analysis`: [`formal/Minlp/ActivationFacesLP.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/8b594b54489f369b1dbf11ee1343f704a2b3d8ef/formal/Minlp/ActivationFacesLP.lean)
+- `analysis`: [`formal/Minlp/ActivationWorkLP.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/8b594b54489f369b1dbf11ee1343f704a2b3d8ef/formal/Minlp/ActivationWorkLP.lean)
+- `analysis`: [`formal/Minlp/HubReachLP.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/8b594b54489f369b1dbf11ee1343f704a2b3d8ef/formal/Minlp/HubReachLP.lean)
+- `combinatorics`: [`formal/Minlp/AllocationLiftGraph.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/8b594b54489f369b1dbf11ee1343f704a2b3d8ef/formal/Minlp/AllocationLiftGraph.lean)
+- `combinatorics`: [`formal/Minlp/DissectionTiling.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/8b594b54489f369b1dbf11ee1343f704a2b3d8ef/formal/Minlp/DissectionTiling.lean)
+- `combinatorics`: [`formal/Minlp/MatchingCertificate.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/8b594b54489f369b1dbf11ee1343f704a2b3d8ef/formal/Minlp/MatchingCertificate.lean)
+- `computer-science-verification`: [`formal/Minlp/ShortestAugmentDijkstra.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/8b594b54489f369b1dbf11ee1343f704a2b3d8ef/formal/Minlp/ShortestAugmentDijkstra.lean)
+- `formalized-papers-general`: [`formal/Audit.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/8b594b54489f369b1dbf11ee1343f704a2b3d8ef/formal/Audit.lean)
+- `formalized-papers-general`: [`formal/Minlp.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/8b594b54489f369b1dbf11ee1343f704a2b3d8ef/formal/Minlp.lean)
+- `formalized-papers-general`: [`formal/Minlp/ActivationCharts.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/8b594b54489f369b1dbf11ee1343f704a2b3d8ef/formal/Minlp/ActivationCharts.lean)
+- `geometry-topology`: [`formal/Minlp/ActivationChartsAffine.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/8b594b54489f369b1dbf11ee1343f704a2b3d8ef/formal/Minlp/ActivationChartsAffine.lean)
+- `geometry-topology`: [`formal/Minlp/AffineLaws.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/8b594b54489f369b1dbf11ee1343f704a2b3d8ef/formal/Minlp/AffineLaws.lean)
+- `geometry-topology`: [`formal/Minlp/DoubleAnchorAffine.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/8b594b54489f369b1dbf11ee1343f704a2b3d8ef/formal/Minlp/DoubleAnchorAffine.lean)
+- `linear-representation`: [`formal/Minlp/LeafMatrix.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/8b594b54489f369b1dbf11ee1343f704a2b3d8ef/formal/Minlp/LeafMatrix.lean)
+- `linear-representation`: [`formal/Minlp/LeafMatrixDefs.lean`](https://github.com/sergey-gusev94/minlp-bench/blob/8b594b54489f369b1dbf11ee1343f704a2b3d8ef/formal/Minlp/LeafMatrixDefs.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `96aa36290b214e7c3c7014124cce740dc44e4cdd`
 - **Formal Proof Files:** `140` (out of `170` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lin522026298__three-commuting-matrices.jsonl.gz` (2.6 KB)
-- **Upstream Git Size:** `427.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `429.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-28T12:04:55Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Gerstenhaber dimension bound for three commuting matrices over arbitrary fields.
 

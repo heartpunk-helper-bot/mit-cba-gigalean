@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3ab5eeda2fb1a115c7e8951505f7da285dd41980`
 - **Formal Proof Files:** `633` (out of `654` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kejace__tetrahedron-obstructions.jsonl.gz` (7.8 KB)
-- **Upstream Git Size:** `7.62 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `7.62 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T02:10:07Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Gauge obstructions to the tetrahedron and higher simplex equations: local refactorization, rigidity, and birational clas.
 

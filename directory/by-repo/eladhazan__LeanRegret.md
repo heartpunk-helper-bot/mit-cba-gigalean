@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/eladhazan/LeanRegret
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cf4cc76143f900b24a3f09bc9a26d2fa227b8486`
-- **Formal Proof Files:** `457` (out of `519` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/eladhazan__LeanRegret.jsonl.gz` (5.7 KB)
-- **Upstream Git Size:** `3.40 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-23T12:06:29Z`
+- **Pinned Commit (`main`):** `4d4f4342fa39d22f1b09d6e0e7c1cbf95741773d`
+- **Formal Proof Files:** `465` (out of `527` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/eladhazan__LeanRegret.jsonl.gz` (5.8 KB)
+- **Upstream Git Size:** `3.53 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T17:43:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch eladhazan/LeanRegret --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 410 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 418 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 21 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 6 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 5 |
@@ -35,10 +35,10 @@ python3 scripts/gigalean.py fetch eladhazan/LeanRegret --dest .cache/checkouts
 | Domain | Subarea | Files |
 |---|---|---:|
 | `optimization-numerical` | `LeanOCO` | 168 |
-| `optimization-numerical` | `LeanControl` | 71 |
+| `optimization-numerical` | `LeanControl` | 78 |
 | `optimization-numerical` | `LeanOptimization` | 50 |
 | `optimization-numerical` | `LeanOptML` | 32 |
-| `optimization-numerical` | `ControlSolutions` | 23 |
+| `optimization-numerical` | `ControlSolutions` | 24 |
 | `optimization-numerical` | `tests` | 23 |
 | `optimization-numerical` | `OCOSolutions` | 18 |
 | `optimization-numerical` | `OptMLSolutions` | 12 |
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch eladhazan/LeanRegret --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`LeanControl/Spectral.lean`](https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/LeanControl/Spectral.lean)
-- `analysis`: [`LeanControl/SpectralPrediction.lean`](https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/LeanControl/SpectralPrediction.lean)
-- `analysis`: [`LeanOptML/Fourier.lean`](https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/LeanOptML/Fourier.lean)
-- `computer-science-verification`: [`LeanOCO/Chapter09/Compression.lean`](https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/LeanOCO/Chapter09/Compression.lean)
-- `computer-science-verification`: [`LeanOCO/Chapter09/MeasureCompression.lean`](https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/LeanOCO/Chapter09/MeasureCompression.lean)
-- `formalized-papers-general`: [`examples/DependentNoise.lean`](https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/examples/DependentNoise.lean)
-- `formalized-papers-general`: [`examples/LeastSquares.lean`](https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/examples/LeastSquares.lean)
-- `geometry-topology`: [`LeanOCO/Chapter05/Euclidean.lean`](https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/LeanOCO/Chapter05/Euclidean.lean)
-- `information-game-theory`: [`LeanOCO/Chapter05/Entropy.lean`](https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/LeanOCO/Chapter05/Entropy.lean)
-- `information-game-theory`: [`LeanOCO/Chapter08/Game.lean`](https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/LeanOCO/Chapter08/Game.lean)
-- `information-game-theory`: [`LeanOCO/Chapter13/VectorGame.lean`](https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/LeanOCO/Chapter13/VectorGame.lean)
-- `linear-representation`: [`LeanOCO/Chapter07/MatrixCompletion.lean`](https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/LeanOCO/Chapter07/MatrixCompletion.lean)
-- `linear-representation`: [`LeanOCO/Chapter07/MatrixLoss.lean`](https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/LeanOCO/Chapter07/MatrixLoss.lean)
-- `linear-representation`: [`LeanOCO/Chapter07/MatrixOracle.lean`](https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/LeanOCO/Chapter07/MatrixOracle.lean)
-- `measure-dynamics`: [`LeanOCO/Chapter03/MeasureLowerBound.lean`](https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/LeanOCO/Chapter03/MeasureLowerBound.lean)
-- `measure-dynamics`: [`LeanOCO/Chapter03/MeasureSGD.lean`](https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/LeanOCO/Chapter03/MeasureSGD.lean)
-- `measure-dynamics`: [`LeanOCO/Chapter09/MeasureAzuma.lean`](https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/LeanOCO/Chapter09/MeasureAzuma.lean)
-- `number-theory`: [`LeanControl/Quadratic.lean`](https://github.com/eladhazan/LeanRegret/blob/cf4cc76143f900b24a3f09bc9a26d2fa227b8486/LeanControl/Quadratic.lean)
+- `analysis`: [`LeanControl/Spectral.lean`](https://github.com/eladhazan/LeanRegret/blob/4d4f4342fa39d22f1b09d6e0e7c1cbf95741773d/LeanControl/Spectral.lean)
+- `analysis`: [`LeanControl/SpectralPrediction.lean`](https://github.com/eladhazan/LeanRegret/blob/4d4f4342fa39d22f1b09d6e0e7c1cbf95741773d/LeanControl/SpectralPrediction.lean)
+- `analysis`: [`LeanOptML/Fourier.lean`](https://github.com/eladhazan/LeanRegret/blob/4d4f4342fa39d22f1b09d6e0e7c1cbf95741773d/LeanOptML/Fourier.lean)
+- `computer-science-verification`: [`LeanOCO/Chapter09/Compression.lean`](https://github.com/eladhazan/LeanRegret/blob/4d4f4342fa39d22f1b09d6e0e7c1cbf95741773d/LeanOCO/Chapter09/Compression.lean)
+- `computer-science-verification`: [`LeanOCO/Chapter09/MeasureCompression.lean`](https://github.com/eladhazan/LeanRegret/blob/4d4f4342fa39d22f1b09d6e0e7c1cbf95741773d/LeanOCO/Chapter09/MeasureCompression.lean)
+- `formalized-papers-general`: [`examples/DependentNoise.lean`](https://github.com/eladhazan/LeanRegret/blob/4d4f4342fa39d22f1b09d6e0e7c1cbf95741773d/examples/DependentNoise.lean)
+- `formalized-papers-general`: [`examples/LeastSquares.lean`](https://github.com/eladhazan/LeanRegret/blob/4d4f4342fa39d22f1b09d6e0e7c1cbf95741773d/examples/LeastSquares.lean)
+- `geometry-topology`: [`LeanOCO/Chapter05/Euclidean.lean`](https://github.com/eladhazan/LeanRegret/blob/4d4f4342fa39d22f1b09d6e0e7c1cbf95741773d/LeanOCO/Chapter05/Euclidean.lean)
+- `information-game-theory`: [`LeanOCO/Chapter05/Entropy.lean`](https://github.com/eladhazan/LeanRegret/blob/4d4f4342fa39d22f1b09d6e0e7c1cbf95741773d/LeanOCO/Chapter05/Entropy.lean)
+- `information-game-theory`: [`LeanOCO/Chapter08/Game.lean`](https://github.com/eladhazan/LeanRegret/blob/4d4f4342fa39d22f1b09d6e0e7c1cbf95741773d/LeanOCO/Chapter08/Game.lean)
+- `information-game-theory`: [`LeanOCO/Chapter13/VectorGame.lean`](https://github.com/eladhazan/LeanRegret/blob/4d4f4342fa39d22f1b09d6e0e7c1cbf95741773d/LeanOCO/Chapter13/VectorGame.lean)
+- `linear-representation`: [`LeanOCO/Chapter07/MatrixCompletion.lean`](https://github.com/eladhazan/LeanRegret/blob/4d4f4342fa39d22f1b09d6e0e7c1cbf95741773d/LeanOCO/Chapter07/MatrixCompletion.lean)
+- `linear-representation`: [`LeanOCO/Chapter07/MatrixLoss.lean`](https://github.com/eladhazan/LeanRegret/blob/4d4f4342fa39d22f1b09d6e0e7c1cbf95741773d/LeanOCO/Chapter07/MatrixLoss.lean)
+- `linear-representation`: [`LeanOCO/Chapter07/MatrixOracle.lean`](https://github.com/eladhazan/LeanRegret/blob/4d4f4342fa39d22f1b09d6e0e7c1cbf95741773d/LeanOCO/Chapter07/MatrixOracle.lean)
+- `measure-dynamics`: [`LeanOCO/Chapter03/MeasureLowerBound.lean`](https://github.com/eladhazan/LeanRegret/blob/4d4f4342fa39d22f1b09d6e0e7c1cbf95741773d/LeanOCO/Chapter03/MeasureLowerBound.lean)
+- `measure-dynamics`: [`LeanOCO/Chapter03/MeasureSGD.lean`](https://github.com/eladhazan/LeanRegret/blob/4d4f4342fa39d22f1b09d6e0e7c1cbf95741773d/LeanOCO/Chapter03/MeasureSGD.lean)
+- `measure-dynamics`: [`LeanOCO/Chapter09/MeasureAzuma.lean`](https://github.com/eladhazan/LeanRegret/blob/4d4f4342fa39d22f1b09d6e0e7c1cbf95741773d/LeanOCO/Chapter09/MeasureAzuma.lean)
+- `number-theory`: [`LeanControl/Quadratic.lean`](https://github.com/eladhazan/LeanRegret/blob/4d4f4342fa39d22f1b09d6e0e7c1cbf95741773d/LeanControl/Quadratic.lean)

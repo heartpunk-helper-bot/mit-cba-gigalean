@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ericeallen/arta
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c3dab83a0f66278576c9c480a66b0d0fc122c8ed`
-- **Formal Proof Files:** `853` (out of `1,450` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/ericeallen__arta.jsonl.gz` (10.4 KB)
-- **Upstream Git Size:** `35.39 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T16:10:51Z`
+- **Pinned Commit (`main`):** `2edf352c5dd89f67e6b3bc5fa432cd303833a200`
+- **Formal Proof Files:** `867` (out of `1,476` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/ericeallen__arta.jsonl.gz` (10.6 KB)
+- **Upstream Git Size:** `34.66 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T13:13:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch ericeallen/arta --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 771 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 785 |
 | [`algebra`](../by-domain/algebra.md) | 28 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 22 |
 | [`number-theory`](../by-domain/number-theory.md) | 12 |
@@ -33,7 +33,7 @@ python3 scripts/gigalean.py fetch ericeallen/arta --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `checker` | 531 |
+| `formalized-papers-general` | `checker` | 545 |
 | `formalized-papers-general` | `engine` | 188 |
 | `formalized-papers-general` | `metatheory` | 30 |
 | `algebra` | `checker` | 27 |
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch ericeallen/arta --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`checker/ArtaCore/Input/ModuleExports.lean`](https://github.com/ericeallen/arta/blob/c3dab83a0f66278576c9c480a66b0d0fc122c8ed/checker/ArtaCore/Input/ModuleExports.lean)
-- `algebra`: [`checker/ArtaCore/Input/ModuleExportsControls.lean`](https://github.com/ericeallen/arta/blob/c3dab83a0f66278576c9c480a66b0d0fc122c8ed/checker/ArtaCore/Input/ModuleExportsControls.lean)
-- `algebra`: [`checker/ArtaCore/Input/ModuleReplay.lean`](https://github.com/ericeallen/arta/blob/c3dab83a0f66278576c9c480a66b0d0fc122c8ed/checker/ArtaCore/Input/ModuleReplay.lean)
-- `combinatorics`: [`checker/ArtaReader/Almanac/Combinatorics.lean`](https://github.com/ericeallen/arta/blob/c3dab83a0f66278576c9c480a66b0d0fc122c8ed/checker/ArtaReader/Almanac/Combinatorics.lean)
-- `computer-science-verification`: [`checker/ArtaCore/Input/HeadingProtocol.lean`](https://github.com/ericeallen/arta/blob/c3dab83a0f66278576c9c480a66b0d0fc122c8ed/checker/ArtaCore/Input/HeadingProtocol.lean)
-- `computer-science-verification`: [`checker/ArtaCore/Input/Parser.lean`](https://github.com/ericeallen/arta/blob/c3dab83a0f66278576c9c480a66b0d0fc122c8ed/checker/ArtaCore/Input/Parser.lean)
-- `computer-science-verification`: [`checker/ArtaCore/Input/ParserControls.lean`](https://github.com/ericeallen/arta/blob/c3dab83a0f66278576c9c480a66b0d0fc122c8ed/checker/ArtaCore/Input/ParserControls.lean)
-- `formalized-papers-general`: [`checker/ArtaCli.lean`](https://github.com/ericeallen/arta/blob/c3dab83a0f66278576c9c480a66b0d0fc122c8ed/checker/ArtaCli.lean)
-- `formalized-papers-general`: [`checker/ArtaCli/ConvertPeriods.lean`](https://github.com/ericeallen/arta/blob/c3dab83a0f66278576c9c480a66b0d0fc122c8ed/checker/ArtaCli/ConvertPeriods.lean)
-- `formalized-papers-general`: [`checker/ArtaCli/Project.lean`](https://github.com/ericeallen/arta/blob/c3dab83a0f66278576c9c480a66b0d0fc122c8ed/checker/ArtaCli/Project.lean)
-- `information-game-theory`: [`checker/Corpus/OpenAIMath/F132Support/HammingBase.lean`](https://github.com/ericeallen/arta/blob/c3dab83a0f66278576c9c480a66b0d0fc122c8ed/checker/Corpus/OpenAIMath/F132Support/HammingBase.lean)
-- `information-game-theory`: [`engine/validation/arta-engine/step0/MutualProbe.lean`](https://github.com/ericeallen/arta/blob/c3dab83a0f66278576c9c480a66b0d0fc122c8ed/engine/validation/arta-engine/step0/MutualProbe.lean)
-- `linear-representation`: [`checker/ArtaReader/Almanac/Matrix.lean`](https://github.com/ericeallen/arta/blob/c3dab83a0f66278576c9c480a66b0d0fc122c8ed/checker/ArtaReader/Almanac/Matrix.lean)
-- `linear-representation`: [`checker/ArtaReader/Almanac/PolynomialFunctions/Representation.lean`](https://github.com/ericeallen/arta/blob/c3dab83a0f66278576c9c480a66b0d0fc122c8ed/checker/ArtaReader/Almanac/PolynomialFunctions/Representation.lean)
-- `linear-representation`: [`checker/Corpus/Axler/TriangularMatrices.lean`](https://github.com/ericeallen/arta/blob/c3dab83a0f66278576c9c480a66b0d0fc122c8ed/checker/Corpus/Axler/TriangularMatrices.lean)
-- `logic-foundations`: [`checker/ArtaReader/Almanac/Logic.lean`](https://github.com/ericeallen/arta/blob/c3dab83a0f66278576c9c480a66b0d0fc122c8ed/checker/ArtaReader/Almanac/Logic.lean)
-- `measure-dynamics`: [`checker/ArtaReader/Almanac/Measure.lean`](https://github.com/ericeallen/arta/blob/c3dab83a0f66278576c9c480a66b0d0fc122c8ed/checker/ArtaReader/Almanac/Measure.lean)
-- `measure-dynamics`: [`checker/ArtaReader/Certify/Measure.lean`](https://github.com/ericeallen/arta/blob/c3dab83a0f66278576c9c480a66b0d0fc122c8ed/checker/ArtaReader/Certify/Measure.lean)
+- `algebra`: [`checker/ArtaCore/Input/ModuleExports.lean`](https://github.com/ericeallen/arta/blob/2edf352c5dd89f67e6b3bc5fa432cd303833a200/checker/ArtaCore/Input/ModuleExports.lean)
+- `algebra`: [`checker/ArtaCore/Input/ModuleExportsControls.lean`](https://github.com/ericeallen/arta/blob/2edf352c5dd89f67e6b3bc5fa432cd303833a200/checker/ArtaCore/Input/ModuleExportsControls.lean)
+- `algebra`: [`checker/ArtaCore/Input/ModuleReplay.lean`](https://github.com/ericeallen/arta/blob/2edf352c5dd89f67e6b3bc5fa432cd303833a200/checker/ArtaCore/Input/ModuleReplay.lean)
+- `combinatorics`: [`checker/ArtaReader/Almanac/Combinatorics.lean`](https://github.com/ericeallen/arta/blob/2edf352c5dd89f67e6b3bc5fa432cd303833a200/checker/ArtaReader/Almanac/Combinatorics.lean)
+- `computer-science-verification`: [`checker/ArtaCore/Input/HeadingProtocol.lean`](https://github.com/ericeallen/arta/blob/2edf352c5dd89f67e6b3bc5fa432cd303833a200/checker/ArtaCore/Input/HeadingProtocol.lean)
+- `computer-science-verification`: [`checker/ArtaCore/Input/Parser.lean`](https://github.com/ericeallen/arta/blob/2edf352c5dd89f67e6b3bc5fa432cd303833a200/checker/ArtaCore/Input/Parser.lean)
+- `computer-science-verification`: [`checker/ArtaCore/Input/ParserControls.lean`](https://github.com/ericeallen/arta/blob/2edf352c5dd89f67e6b3bc5fa432cd303833a200/checker/ArtaCore/Input/ParserControls.lean)
+- `formalized-papers-general`: [`checker/ArtaCli.lean`](https://github.com/ericeallen/arta/blob/2edf352c5dd89f67e6b3bc5fa432cd303833a200/checker/ArtaCli.lean)
+- `formalized-papers-general`: [`checker/ArtaCli/ConvertPeriods.lean`](https://github.com/ericeallen/arta/blob/2edf352c5dd89f67e6b3bc5fa432cd303833a200/checker/ArtaCli/ConvertPeriods.lean)
+- `formalized-papers-general`: [`checker/ArtaCli/Project.lean`](https://github.com/ericeallen/arta/blob/2edf352c5dd89f67e6b3bc5fa432cd303833a200/checker/ArtaCli/Project.lean)
+- `information-game-theory`: [`checker/Corpus/OpenAIMath/F132Support/HammingBase.lean`](https://github.com/ericeallen/arta/blob/2edf352c5dd89f67e6b3bc5fa432cd303833a200/checker/Corpus/OpenAIMath/F132Support/HammingBase.lean)
+- `information-game-theory`: [`engine/validation/arta-engine/step0/MutualProbe.lean`](https://github.com/ericeallen/arta/blob/2edf352c5dd89f67e6b3bc5fa432cd303833a200/engine/validation/arta-engine/step0/MutualProbe.lean)
+- `linear-representation`: [`checker/ArtaReader/Almanac/Matrix.lean`](https://github.com/ericeallen/arta/blob/2edf352c5dd89f67e6b3bc5fa432cd303833a200/checker/ArtaReader/Almanac/Matrix.lean)
+- `linear-representation`: [`checker/ArtaReader/Almanac/PolynomialFunctions/Representation.lean`](https://github.com/ericeallen/arta/blob/2edf352c5dd89f67e6b3bc5fa432cd303833a200/checker/ArtaReader/Almanac/PolynomialFunctions/Representation.lean)
+- `linear-representation`: [`checker/Corpus/Axler/TriangularMatrices.lean`](https://github.com/ericeallen/arta/blob/2edf352c5dd89f67e6b3bc5fa432cd303833a200/checker/Corpus/Axler/TriangularMatrices.lean)
+- `logic-foundations`: [`checker/ArtaReader/Almanac/Logic.lean`](https://github.com/ericeallen/arta/blob/2edf352c5dd89f67e6b3bc5fa432cd303833a200/checker/ArtaReader/Almanac/Logic.lean)
+- `measure-dynamics`: [`checker/ArtaReader/Almanac/Measure.lean`](https://github.com/ericeallen/arta/blob/2edf352c5dd89f67e6b3bc5fa432cd303833a200/checker/ArtaReader/Almanac/Measure.lean)
+- `measure-dynamics`: [`checker/ArtaReader/Certify/Measure.lean`](https://github.com/ericeallen/arta/blob/2edf352c5dd89f67e6b3bc5fa432cd303833a200/checker/ArtaReader/Certify/Measure.lean)

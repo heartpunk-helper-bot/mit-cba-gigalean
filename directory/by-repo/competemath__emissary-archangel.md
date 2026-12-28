@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/competemath/emissary-archangel
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a482099ec33f71e781d93b9027d9aee9367087dd`
+- **Pinned Commit (`main`):** `25aaba3152bf67e8c4b1cee4231bc53c3110861c`
 - **Formal Proof Files:** `25,983` (out of `75,032` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/competemath__emissary-archangel__part01.jsonl.gz`, `index/repos/competemath__emissary-archangel__part02.jsonl.gz` (313.7 KB)
 - **Upstream Git Size:** `3.58 GB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:04:16Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T13:22:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -40,18 +40,18 @@ python3 scripts/gigalean.py fetch competemath/emissary-archangel --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`scripts/bump/ModuleAxioms.lean`](https://github.com/competemath/emissary-archangel/blob/a482099ec33f71e781d93b9027d9aee9367087dd/scripts/bump/ModuleAxioms.lean)
-- `algebra`: [`scripts/bump/ModuleClashes.lean`](https://github.com/competemath/emissary-archangel/blob/a482099ec33f71e781d93b9027d9aee9367087dd/scripts/bump/ModuleClashes.lean)
-- `algebra`: [`scripts/bump/ModuleFingerprint.lean`](https://github.com/competemath/emissary-archangel/blob/a482099ec33f71e781d93b9027d9aee9367087dd/scripts/bump/ModuleFingerprint.lean)
-- `algebraic-geometry`: [`scripts/bump/tests/fixtures/p2m-real/S_AlgebraicGeometry_Scheme_Modules_IsLocallyFreeOfRank_pullback.lean`](https://github.com/competemath/emissary-archangel/blob/a482099ec33f71e781d93b9027d9aee9367087dd/scripts/bump/tests/fixtures/p2m-real/S_AlgebraicGeometry_Scheme_Modules_IsLocallyFreeOfRank_pullback.lean)
-- `formalized-papers-general`: [`gate2/Vendor.lean`](https://github.com/competemath/emissary-archangel/blob/a482099ec33f71e781d93b9027d9aee9367087dd/gate2/Vendor.lean)
-- `formalized-papers-general`: [`gate2/Vendor/DriverState.lean`](https://github.com/competemath/emissary-archangel/blob/a482099ec33f71e781d93b9027d9aee9367087dd/gate2/Vendor/DriverState.lean)
-- `formalized-papers-general`: [`gate2/Vendor/Gate2.lean`](https://github.com/competemath/emissary-archangel/blob/a482099ec33f71e781d93b9027d9aee9367087dd/gate2/Vendor/Gate2.lean)
-- `linear-representation`: [`scripts/bump/tests/fixtures/p2m-real/S_AlgebraicCurve_IsFrobeniusEndo_restrictAlong_injective.lean`](https://github.com/competemath/emissary-archangel/blob/a482099ec33f71e781d93b9027d9aee9367087dd/scripts/bump/tests/fixtures/p2m-real/S_AlgebraicCurve_IsFrobeniusEndo_restrictAlong_injective.lean)
-- `number-theory`: [`scripts/bump/tests/fixtures/p2m-real/S_ModularCurve_UVCrossingModel_chartHom_C.lean`](https://github.com/competemath/emissary-archangel/blob/a482099ec33f71e781d93b9027d9aee9367087dd/scripts/bump/tests/fixtures/p2m-real/S_ModularCurve_UVCrossingModel_chartHom_C.lean)
-- `number-theory`: [`scripts/bump/tests/fixtures/p2m-real/S_ModularCurve_legendreJ_one_sub.lean`](https://github.com/competemath/emissary-archangel/blob/a482099ec33f71e781d93b9027d9aee9367087dd/scripts/bump/tests/fixtures/p2m-real/S_ModularCurve_legendreJ_one_sub.lean)
-- `number-theory`: [`scripts/bump/tests/fixtures/p2m-real/Thm_LanglandsTunnell_CubicInduction_isOpen_congruenceK1.lean`](https://github.com/competemath/emissary-archangel/blob/a482099ec33f71e781d93b9027d9aee9367087dd/scripts/bump/tests/fixtures/p2m-real/Thm_LanglandsTunnell_CubicInduction_isOpen_congruenceK1.lean)
-- `optimization-numerical`: [`scripts/bump/tests/fixtures/p2m-real/Thm_CuspForm_exists_isNewform_descent.lean`](https://github.com/competemath/emissary-archangel/blob/a482099ec33f71e781d93b9027d9aee9367087dd/scripts/bump/tests/fixtures/p2m-real/Thm_CuspForm_exists_isNewform_descent.lean)
-- `tactics-meta-infrastructure`: [`data/exports/abel-formalization/AbelFormalization.RankOneLexicographicWindowCompatibility.expanded.lean`](https://github.com/competemath/emissary-archangel/blob/a482099ec33f71e781d93b9027d9aee9367087dd/data/exports/abel-formalization/AbelFormalization.RankOneLexicographicWindowCompatibility.expanded.lean)
-- `tactics-meta-infrastructure`: [`data/exports/acl-geom/AclGeom.Correspondence.LocusComponentField.expanded.lean`](https://github.com/competemath/emissary-archangel/blob/a482099ec33f71e781d93b9027d9aee9367087dd/data/exports/acl-geom/AclGeom.Correspondence.LocusComponentField.expanded.lean)
-- `tactics-meta-infrastructure`: [`data/exports/acl-geom/AclGeom.Correspondence.LocusEndDominance.expanded.lean`](https://github.com/competemath/emissary-archangel/blob/a482099ec33f71e781d93b9027d9aee9367087dd/data/exports/acl-geom/AclGeom.Correspondence.LocusEndDominance.expanded.lean)
+- `algebra`: [`scripts/bump/ModuleAxioms.lean`](https://github.com/competemath/emissary-archangel/blob/25aaba3152bf67e8c4b1cee4231bc53c3110861c/scripts/bump/ModuleAxioms.lean)
+- `algebra`: [`scripts/bump/ModuleClashes.lean`](https://github.com/competemath/emissary-archangel/blob/25aaba3152bf67e8c4b1cee4231bc53c3110861c/scripts/bump/ModuleClashes.lean)
+- `algebra`: [`scripts/bump/ModuleFingerprint.lean`](https://github.com/competemath/emissary-archangel/blob/25aaba3152bf67e8c4b1cee4231bc53c3110861c/scripts/bump/ModuleFingerprint.lean)
+- `algebraic-geometry`: [`scripts/bump/tests/fixtures/p2m-real/S_AlgebraicGeometry_Scheme_Modules_IsLocallyFreeOfRank_pullback.lean`](https://github.com/competemath/emissary-archangel/blob/25aaba3152bf67e8c4b1cee4231bc53c3110861c/scripts/bump/tests/fixtures/p2m-real/S_AlgebraicGeometry_Scheme_Modules_IsLocallyFreeOfRank_pullback.lean)
+- `formalized-papers-general`: [`gate2/Vendor.lean`](https://github.com/competemath/emissary-archangel/blob/25aaba3152bf67e8c4b1cee4231bc53c3110861c/gate2/Vendor.lean)
+- `formalized-papers-general`: [`gate2/Vendor/DriverState.lean`](https://github.com/competemath/emissary-archangel/blob/25aaba3152bf67e8c4b1cee4231bc53c3110861c/gate2/Vendor/DriverState.lean)
+- `formalized-papers-general`: [`gate2/Vendor/Gate2.lean`](https://github.com/competemath/emissary-archangel/blob/25aaba3152bf67e8c4b1cee4231bc53c3110861c/gate2/Vendor/Gate2.lean)
+- `linear-representation`: [`scripts/bump/tests/fixtures/p2m-real/S_AlgebraicCurve_IsFrobeniusEndo_restrictAlong_injective.lean`](https://github.com/competemath/emissary-archangel/blob/25aaba3152bf67e8c4b1cee4231bc53c3110861c/scripts/bump/tests/fixtures/p2m-real/S_AlgebraicCurve_IsFrobeniusEndo_restrictAlong_injective.lean)
+- `number-theory`: [`scripts/bump/tests/fixtures/p2m-real/S_ModularCurve_UVCrossingModel_chartHom_C.lean`](https://github.com/competemath/emissary-archangel/blob/25aaba3152bf67e8c4b1cee4231bc53c3110861c/scripts/bump/tests/fixtures/p2m-real/S_ModularCurve_UVCrossingModel_chartHom_C.lean)
+- `number-theory`: [`scripts/bump/tests/fixtures/p2m-real/S_ModularCurve_legendreJ_one_sub.lean`](https://github.com/competemath/emissary-archangel/blob/25aaba3152bf67e8c4b1cee4231bc53c3110861c/scripts/bump/tests/fixtures/p2m-real/S_ModularCurve_legendreJ_one_sub.lean)
+- `number-theory`: [`scripts/bump/tests/fixtures/p2m-real/Thm_LanglandsTunnell_CubicInduction_isOpen_congruenceK1.lean`](https://github.com/competemath/emissary-archangel/blob/25aaba3152bf67e8c4b1cee4231bc53c3110861c/scripts/bump/tests/fixtures/p2m-real/Thm_LanglandsTunnell_CubicInduction_isOpen_congruenceK1.lean)
+- `optimization-numerical`: [`scripts/bump/tests/fixtures/p2m-real/Thm_CuspForm_exists_isNewform_descent.lean`](https://github.com/competemath/emissary-archangel/blob/25aaba3152bf67e8c4b1cee4231bc53c3110861c/scripts/bump/tests/fixtures/p2m-real/Thm_CuspForm_exists_isNewform_descent.lean)
+- `tactics-meta-infrastructure`: [`data/exports/abel-formalization/AbelFormalization.RankOneLexicographicWindowCompatibility.expanded.lean`](https://github.com/competemath/emissary-archangel/blob/25aaba3152bf67e8c4b1cee4231bc53c3110861c/data/exports/abel-formalization/AbelFormalization.RankOneLexicographicWindowCompatibility.expanded.lean)
+- `tactics-meta-infrastructure`: [`data/exports/acl-geom/AclGeom.Correspondence.LocusComponentField.expanded.lean`](https://github.com/competemath/emissary-archangel/blob/25aaba3152bf67e8c4b1cee4231bc53c3110861c/data/exports/acl-geom/AclGeom.Correspondence.LocusComponentField.expanded.lean)
+- `tactics-meta-infrastructure`: [`data/exports/acl-geom/AclGeom.Correspondence.LocusEndDominance.expanded.lean`](https://github.com/competemath/emissary-archangel/blob/25aaba3152bf67e8c4b1cee4231bc53c3110861c/data/exports/acl-geom/AclGeom.Correspondence.LocusEndDominance.expanded.lean)

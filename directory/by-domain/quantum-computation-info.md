@@ -2,8 +2,8 @@
 
 Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.
 
-- **Total Formal Files:** `48,675`
-- **Contributing Repositories:** `324`
+- **Total Formal Files:** `48,962`
+- **Contributing Repositories:** `333`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain quantum-computation-info`
 
 ## Contributing Repositories
@@ -11,7 +11,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 |---|---:|---:|---|
 | [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 11,039 | 11,039 | `98d8f86b` |
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 9,026 | 9,026 | `0ba5afae` |
-| [`LionSR/FTQCLean`](../by-repo/LionSR__FTQCLean.md) | 4,407 | 6,095 | `d7e3ff8e` |
+| [`LionSR/FTQCLean`](../by-repo/LionSR__FTQCLean.md) | 4,413 | 6,101 | `37f283ab` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 2,450 | 2,450 | `454ea02d` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 1,921 | 337,495 | `f92e21f0` |
 | [`VerifiedQC/ForShor`](../by-repo/VerifiedQC__ForShor.md) | 1,688 | 1,963 | `1c34d96e` |
@@ -24,10 +24,10 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | [`Layr-Labs/shor-ecdlp-lean`](../by-repo/Layr-Labs__shor-ecdlp-lean.md) | 599 | 651 | `8d04e35f` |
 | [`DakeBU/QuantumComputinglib-QuantumComputingBench`](../by-repo/DakeBU__QuantumComputinglib-QuantumComputingBench.md) | 516 | 516 | `287dfb7a` |
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 469 | 74,398 | `1bfed6b6` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 439 | 124,802 | `b326c62a` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 440 | 125,154 | `a879220b` |
 | [`Timeroot/Lean-QuantumInfo`](../by-repo/Timeroot__Lean-QuantumInfo.md) | 410 | 410 | `94d3fdd8` |
 | [`tejasvi/surface-code-matching-threshold-theorem-1-1-lean`](../by-repo/tejasvi__surface-code-matching-threshold-theorem-1-1-lean.md) | 400 | 435 | `0013b580` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 378 | 348,276 | `1d4e5ff9` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 378 | 348,278 | `e52aa9d1` |
 | [`Imine20/critical-depth-for-the-infinite-logical-set`](../by-repo/Imine20__critical-depth-for-the-infinite-logical-set.md) | 321 | 402 | `2011fff1` |
 
 ## Top Auto-Classified Subareas
@@ -35,7 +35,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 |---|---:|
 | `Qatlib` | 11,033 |
 | `QuantumAlg` | 9,025 |
-| `FTQCLean` | 4,181 |
+| `FTQCLean` | 4,187 |
 | `QICLean` | 2,437 |
 | `_ports` | 1,826 |
 | `Bloch` | 1,630 |
@@ -50,7 +50,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | `formal` | 588 |
 | `Root` | 540 |
 | `CFSG` | 462 |
-| `LeanPool` | 443 |
+| `LeanPool` | 444 |
 | `QuantumLib` | 408 |
 | `Theory` | 355 |
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a084e0527ae0619d8b65ab563889b9cc8956526f`
 - **Formal Proof Files:** `1,763` (out of `2,238` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ryanmickler__StanleyConjecture.jsonl.gz` (17.8 KB)
-- **Upstream Git Size:** `8.12 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-28T08:25:56Z`
+- **Upstream Git Size:** `8.27 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-28T16:43:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

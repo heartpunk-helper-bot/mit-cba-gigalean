@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c9e0439e03bba55397980be338b44bcf860fc591`
 - **Formal Proof Files:** `523` (out of `759` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/verse-lab__veil.jsonl.gz` (7.3 KB)
-- **Upstream Git Size:** `58.01 MB` | **Stars:** `522` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T09:59:43Z`
+- **Upstream Git Size:** `58.01 MB` | **Stars:** `524` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T16:12:55Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
