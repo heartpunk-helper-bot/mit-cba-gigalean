@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/amlalabs/fictionet-sdk
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6038fb211ed3b4f8c1cc5831c879b544e3dc1fa3`
-- **Formal Proof Files:** `28,392` (out of `30,037` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/amlalabs__fictionet-sdk__part01.jsonl.gz`, `index/repos/amlalabs__fictionet-sdk__part02.jsonl.gz` (325.3 KB)
-- **Upstream Git Size:** `306.83 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-28T02:16:23Z`
+- **Pinned Commit (`main`):** `e5c5683b6ddba52a499abc02540c8e3386fd9739`
+- **Formal Proof Files:** `28,373` (out of `30,025` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/amlalabs__fictionet-sdk__part01.jsonl.gz`, `index/repos/amlalabs__fictionet-sdk__part02.jsonl.gz` (325.4 KB)
+- **Upstream Git Size:** `309.16 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-28T10:01:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,9 +18,9 @@ python3 scripts/gigalean.py fetch amlalabs/fictionet-sdk --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 11,857 |
-| [`algebra`](../by-domain/algebra.md) | 11,259 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 4,755 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 11,936 |
+| [`algebra`](../by-domain/algebra.md) | 11,287 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 4,629 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 151 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 150 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 140 |
@@ -37,10 +37,10 @@ python3 scripts/gigalean.py fetch amlalabs/fictionet-sdk --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `algebra` | `crates` | 11,218 |
-| `formalized-papers-general` | `crates` | 10,666 |
-| `computer-science-verification` | `crates` | 4,708 |
-| `formalized-papers-general` | `rfc` | 1,190 |
+| `algebra` | `crates` | 11,246 |
+| `formalized-papers-general` | `crates` | 10,743 |
+| `computer-science-verification` | `crates` | 4,582 |
+| `formalized-papers-general` | `rfc` | 1,192 |
 | `information-game-theory` | `crates` | 150 |
 | `hardware-circuits-zk` | `crates` | 150 |
 | `tactics-meta-infrastructure` | `tools` | 140 |
@@ -60,21 +60,21 @@ python3 scripts/gigalean.py fetch amlalabs/fictionet-sdk --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`crates/base/codec/verification/generated/FictionetCodec/Groups/P_Insts_CoreOpsFunctionFnOnceTupleASeqError_call_once.lean`](https://github.com/amlalabs/fictionet-sdk/blob/6038fb211ed3b4f8c1cc5831c879b544e3dc1fa3/crates/base/codec/verification/generated/FictionetCodec/Groups/P_Insts_CoreOpsFunctionFnOnceTupleASeqError_call_once.lean)
-- `algebra`: [`crates/base/codec/verification/generated/FictionetCodec/Groups/P_Insts_CoreOpsFunctionFnOnceTupleBSeqError_call_once.lean`](https://github.com/amlalabs/fictionet-sdk/blob/6038fb211ed3b4f8c1cc5831c879b544e3dc1fa3/crates/base/codec/verification/generated/FictionetCodec/Groups/P_Insts_CoreOpsFunctionFnOnceTupleBSeqError_call_once.lean)
-- `algebra`: [`crates/base/codec/verification/generated/FictionetCodec/Groups/P_Insts_CoreOpsFunctionFnOnceTupleYPart_call_once.lean`](https://github.com/amlalabs/fictionet-sdk/blob/6038fb211ed3b4f8c1cc5831c879b544e3dc1fa3/crates/base/codec/verification/generated/FictionetCodec/Groups/P_Insts_CoreOpsFunctionFnOnceTupleYPart_call_once.lean)
-- `algebraic-geometry`: [`crates/layers/tcp/verification/generated/FictionetLayerTcp/Groups/congestion_CSS_GROWTH_DIVISOR.lean`](https://github.com/amlalabs/fictionet-sdk/blob/6038fb211ed3b4f8c1cc5831c879b544e3dc1fa3/crates/layers/tcp/verification/generated/FictionetLayerTcp/Groups/congestion_CSS_GROWTH_DIVISOR.lean)
-- `algebraic-geometry`: [`crates/layers/tcp/verification/generated/FictionetLayerTcp/Groups/congestion_MIN_RTT_DIVISOR.lean`](https://github.com/amlalabs/fictionet-sdk/blob/6038fb211ed3b4f8c1cc5831c879b544e3dc1fa3/crates/layers/tcp/verification/generated/FictionetLayerTcp/Groups/congestion_MIN_RTT_DIVISOR.lean)
-- `algebraic-geometry`: [`crates/protocols/http1/verification/generated/FictionetProtoHttp1/Groups/http1_uri_http_scheme.lean`](https://github.com/amlalabs/fictionet-sdk/blob/6038fb211ed3b4f8c1cc5831c879b544e3dc1fa3/crates/protocols/http1/verification/generated/FictionetProtoHttp1/Groups/http1_uri_http_scheme.lean)
-- `analysis`: [`crates/engines/dhcp/verification/generated/FictionetEngineDhcp/Groups/server_table_sole_holder_loop.lean`](https://github.com/amlalabs/fictionet-sdk/blob/6038fb211ed3b4f8c1cc5831c879b544e3dc1fa3/crates/engines/dhcp/verification/generated/FictionetEngineDhcp/Groups/server_table_sole_holder_loop.lean)
-- `analysis`: [`crates/engines/dhcp/verification/proofs/DhcpEngine/Effect/Server/Table/SoleHolder.lean`](https://github.com/amlalabs/fictionet-sdk/blob/6038fb211ed3b4f8c1cc5831c879b544e3dc1fa3/crates/engines/dhcp/verification/proofs/DhcpEngine/Effect/Server/Table/SoleHolder.lean)
-- `analysis`: [`crates/layers/tcp/verification/proofs/TcpLayer/Lemmas/Timers/Burst/Sent/Sent/Holder.lean`](https://github.com/amlalabs/fictionet-sdk/blob/6038fb211ed3b4f8c1cc5831c879b544e3dc1fa3/crates/layers/tcp/verification/proofs/TcpLayer/Lemmas/Timers/Burst/Sent/Sent/Holder.lean)
-- `computer-science-verification`: [`crates/base/core-examples/verification/generated/FictionetCoreExamples/Groups/quiet_stack_Packet_Insts_Fictionet_coreLayerRouted_protocol.lean`](https://github.com/amlalabs/fictionet-sdk/blob/6038fb211ed3b4f8c1cc5831c879b544e3dc1fa3/crates/base/core-examples/verification/generated/FictionetCoreExamples/Groups/quiet_stack_Packet_Insts_Fictionet_coreLayerRouted_protocol.lean)
-- `computer-science-verification`: [`crates/base/core/verification/counted/FictionetCoreCounted/endpoints_endpoint_4tuple_hash.lean`](https://github.com/amlalabs/fictionet-sdk/blob/6038fb211ed3b4f8c1cc5831c879b544e3dc1fa3/crates/base/core/verification/counted/FictionetCoreCounted/endpoints_endpoint_4tuple_hash.lean)
-- `computer-science-verification`: [`crates/base/core/verification/counted/FictionetCoreCounted/endpoints_isn_hash.lean`](https://github.com/amlalabs/fictionet-sdk/blob/6038fb211ed3b4f8c1cc5831c879b544e3dc1fa3/crates/base/core/verification/counted/FictionetCoreCounted/endpoints_isn_hash.lean)
-- `formalized-papers-general`: [`crates/base/codec/verification/acceptance/CodecAcceptance.lean`](https://github.com/amlalabs/fictionet-sdk/blob/6038fb211ed3b4f8c1cc5831c879b544e3dc1fa3/crates/base/codec/verification/acceptance/CodecAcceptance.lean)
-- `formalized-papers-general`: [`crates/base/codec/verification/checksum-simd/CodecChecksumSimd.lean`](https://github.com/amlalabs/fictionet-sdk/blob/6038fb211ed3b4f8c1cc5831c879b544e3dc1fa3/crates/base/codec/verification/checksum-simd/CodecChecksumSimd.lean)
-- `formalized-papers-general`: [`crates/base/codec/verification/checksum-simd/CodecChecksumSimdExamples.lean`](https://github.com/amlalabs/fictionet-sdk/blob/6038fb211ed3b4f8c1cc5831c879b544e3dc1fa3/crates/base/codec/verification/checksum-simd/CodecChecksumSimdExamples.lean)
-- `geometry-topology`: [`crates/layers/tcp/verification/proofs/TcpLayer/Lemmas/Data/Arrive/Quiet/Residual/EstAdvCubicCwBound.lean`](https://github.com/amlalabs/fictionet-sdk/blob/6038fb211ed3b4f8c1cc5831c879b544e3dc1fa3/crates/layers/tcp/verification/proofs/TcpLayer/Lemmas/Data/Arrive/Quiet/Residual/EstAdvCubicCwBound.lean)
-- `hardware-circuits-zk`: [`crates/base/core/verification/generated/FictionetCore/Groups/endpoints_Endpoints_lookup.lean`](https://github.com/amlalabs/fictionet-sdk/blob/6038fb211ed3b4f8c1cc5831c879b544e3dc1fa3/crates/base/core/verification/generated/FictionetCore/Groups/endpoints_Endpoints_lookup.lean)
-- `hardware-circuits-zk`: [`crates/engines/dhcp/verification/generated/FictionetEngineDhcp/Groups/hardware.lean`](https://github.com/amlalabs/fictionet-sdk/blob/6038fb211ed3b4f8c1cc5831c879b544e3dc1fa3/crates/engines/dhcp/verification/generated/FictionetEngineDhcp/Groups/hardware.lean)
+- `algebra`: [`crates/base/codec/verification/generated/FictionetCodec/Groups/P_Insts_CoreOpsFunctionFnOnceTupleASeqError_call_once.lean`](https://github.com/amlalabs/fictionet-sdk/blob/e5c5683b6ddba52a499abc02540c8e3386fd9739/crates/base/codec/verification/generated/FictionetCodec/Groups/P_Insts_CoreOpsFunctionFnOnceTupleASeqError_call_once.lean)
+- `algebra`: [`crates/base/codec/verification/generated/FictionetCodec/Groups/P_Insts_CoreOpsFunctionFnOnceTupleBSeqError_call_once.lean`](https://github.com/amlalabs/fictionet-sdk/blob/e5c5683b6ddba52a499abc02540c8e3386fd9739/crates/base/codec/verification/generated/FictionetCodec/Groups/P_Insts_CoreOpsFunctionFnOnceTupleBSeqError_call_once.lean)
+- `algebra`: [`crates/base/codec/verification/generated/FictionetCodec/Groups/P_Insts_CoreOpsFunctionFnOnceTupleYPart_call_once.lean`](https://github.com/amlalabs/fictionet-sdk/blob/e5c5683b6ddba52a499abc02540c8e3386fd9739/crates/base/codec/verification/generated/FictionetCodec/Groups/P_Insts_CoreOpsFunctionFnOnceTupleYPart_call_once.lean)
+- `algebraic-geometry`: [`crates/layers/tcp/verification/generated/FictionetLayerTcp/Groups/congestion_CSS_GROWTH_DIVISOR.lean`](https://github.com/amlalabs/fictionet-sdk/blob/e5c5683b6ddba52a499abc02540c8e3386fd9739/crates/layers/tcp/verification/generated/FictionetLayerTcp/Groups/congestion_CSS_GROWTH_DIVISOR.lean)
+- `algebraic-geometry`: [`crates/layers/tcp/verification/generated/FictionetLayerTcp/Groups/congestion_MIN_RTT_DIVISOR.lean`](https://github.com/amlalabs/fictionet-sdk/blob/e5c5683b6ddba52a499abc02540c8e3386fd9739/crates/layers/tcp/verification/generated/FictionetLayerTcp/Groups/congestion_MIN_RTT_DIVISOR.lean)
+- `algebraic-geometry`: [`crates/protocols/http1/verification/generated/FictionetProtoHttp1/Groups/http1_uri_http_scheme.lean`](https://github.com/amlalabs/fictionet-sdk/blob/e5c5683b6ddba52a499abc02540c8e3386fd9739/crates/protocols/http1/verification/generated/FictionetProtoHttp1/Groups/http1_uri_http_scheme.lean)
+- `analysis`: [`crates/engines/dhcp/verification/generated/FictionetEngineDhcp/Groups/server_table_sole_holder_loop.lean`](https://github.com/amlalabs/fictionet-sdk/blob/e5c5683b6ddba52a499abc02540c8e3386fd9739/crates/engines/dhcp/verification/generated/FictionetEngineDhcp/Groups/server_table_sole_holder_loop.lean)
+- `analysis`: [`crates/engines/dhcp/verification/proofs/DhcpEngine/Effect/Server/Table/SoleHolder.lean`](https://github.com/amlalabs/fictionet-sdk/blob/e5c5683b6ddba52a499abc02540c8e3386fd9739/crates/engines/dhcp/verification/proofs/DhcpEngine/Effect/Server/Table/SoleHolder.lean)
+- `analysis`: [`crates/layers/tcp/verification/proofs/TcpLayer/Lemmas/Timers/Burst/Sent/Sent/Holder.lean`](https://github.com/amlalabs/fictionet-sdk/blob/e5c5683b6ddba52a499abc02540c8e3386fd9739/crates/layers/tcp/verification/proofs/TcpLayer/Lemmas/Timers/Burst/Sent/Sent/Holder.lean)
+- `computer-science-verification`: [`crates/base/core-examples/verification/generated/FictionetCoreExamples/Groups/quiet_stack_Packet_Insts_Fictionet_coreLayerRouted_protocol.lean`](https://github.com/amlalabs/fictionet-sdk/blob/e5c5683b6ddba52a499abc02540c8e3386fd9739/crates/base/core-examples/verification/generated/FictionetCoreExamples/Groups/quiet_stack_Packet_Insts_Fictionet_coreLayerRouted_protocol.lean)
+- `computer-science-verification`: [`crates/base/core/verification/counted/FictionetCoreCounted/endpoints_endpoint_4tuple_hash.lean`](https://github.com/amlalabs/fictionet-sdk/blob/e5c5683b6ddba52a499abc02540c8e3386fd9739/crates/base/core/verification/counted/FictionetCoreCounted/endpoints_endpoint_4tuple_hash.lean)
+- `computer-science-verification`: [`crates/base/core/verification/counted/FictionetCoreCounted/endpoints_isn_hash.lean`](https://github.com/amlalabs/fictionet-sdk/blob/e5c5683b6ddba52a499abc02540c8e3386fd9739/crates/base/core/verification/counted/FictionetCoreCounted/endpoints_isn_hash.lean)
+- `formalized-papers-general`: [`crates/base/codec/verification/acceptance/CodecAcceptance.lean`](https://github.com/amlalabs/fictionet-sdk/blob/e5c5683b6ddba52a499abc02540c8e3386fd9739/crates/base/codec/verification/acceptance/CodecAcceptance.lean)
+- `formalized-papers-general`: [`crates/base/codec/verification/checksum-simd/CodecChecksumSimd.lean`](https://github.com/amlalabs/fictionet-sdk/blob/e5c5683b6ddba52a499abc02540c8e3386fd9739/crates/base/codec/verification/checksum-simd/CodecChecksumSimd.lean)
+- `formalized-papers-general`: [`crates/base/codec/verification/checksum-simd/CodecChecksumSimdExamples.lean`](https://github.com/amlalabs/fictionet-sdk/blob/e5c5683b6ddba52a499abc02540c8e3386fd9739/crates/base/codec/verification/checksum-simd/CodecChecksumSimdExamples.lean)
+- `geometry-topology`: [`crates/layers/tcp/verification/proofs/TcpLayer/Lemmas/Data/Arrive/Quiet/Residual/EstAdvCubicCwBound.lean`](https://github.com/amlalabs/fictionet-sdk/blob/e5c5683b6ddba52a499abc02540c8e3386fd9739/crates/layers/tcp/verification/proofs/TcpLayer/Lemmas/Data/Arrive/Quiet/Residual/EstAdvCubicCwBound.lean)
+- `hardware-circuits-zk`: [`crates/base/core/verification/generated/FictionetCore/Groups/endpoints_Endpoints_lookup.lean`](https://github.com/amlalabs/fictionet-sdk/blob/e5c5683b6ddba52a499abc02540c8e3386fd9739/crates/base/core/verification/generated/FictionetCore/Groups/endpoints_Endpoints_lookup.lean)
+- `hardware-circuits-zk`: [`crates/engines/dhcp/verification/generated/FictionetEngineDhcp/Groups/hardware.lean`](https://github.com/amlalabs/fictionet-sdk/blob/e5c5683b6ddba52a499abc02540c8e3386fd9739/crates/engines/dhcp/verification/generated/FictionetEngineDhcp/Groups/hardware.lean)

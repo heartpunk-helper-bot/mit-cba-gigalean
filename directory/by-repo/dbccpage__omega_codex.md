@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dbccpage/omega_codex
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4ff48fcc3c063f9f2823e31dca3b6192528e0748`
-- **Formal Proof Files:** `228,667` (out of `305,924` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `061a17ae22e6b37a3e7c9892e081edde993cb5cd`
+- **Formal Proof Files:** `228,655` (out of `305,833` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dbccpage__omega_codex__part01.jsonl.gz`, `index/repos/dbccpage__omega_codex__part02.jsonl.gz`, `index/repos/dbccpage__omega_codex__part03.jsonl.gz`, `index/repos/dbccpage__omega_codex__part04.jsonl.gz`, `index/repos/dbccpage__omega_codex__part05.jsonl.gz`, `index/repos/dbccpage__omega_codex__part06.jsonl.gz`, `index/repos/dbccpage__omega_codex__part07.jsonl.gz`, `index/repos/dbccpage__omega_codex__part08.jsonl.gz`, `index/repos/dbccpage__omega_codex__part09.jsonl.gz`, `index/repos/dbccpage__omega_codex__part10.jsonl.gz` (2.57 MB)
 - **Upstream Git Size:** `2.36 GB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:28:29Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T07:05:12Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch dbccpage/omega_codex --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 220,416 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 220,404 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 5,104 |
 | [`number-theory`](../by-domain/number-theory.md) | 1,669 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 697 |
@@ -42,7 +42,7 @@ python3 scripts/gigalean.py fetch dbccpage/omega_codex --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `fm` | 220,402 |
+| `tactics-meta-infrastructure` | `fm` | 220,390 |
 | `formalized-papers-general` | `atlas` | 4,922 |
 | `number-theory` | `atlas` | 1,664 |
 | `linear-representation` | `atlas` | 692 |
@@ -65,21 +65,21 @@ python3 scripts/gigalean.py fetch dbccpage/omega_codex --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`atlas/ANA-101-CODA-A/lean4/Algebra.lean`](https://github.com/dbccpage/omega_codex/blob/4ff48fcc3c063f9f2823e31dca3b6192528e0748/atlas/ANA-101-CODA-A/lean4/Algebra.lean)
-- `algebra`: [`atlas/ANA-102-CODA-Q/lean4/Algebra.lean`](https://github.com/dbccpage/omega_codex/blob/4ff48fcc3c063f9f2823e31dca3b6192528e0748/atlas/ANA-102-CODA-Q/lean4/Algebra.lean)
-- `algebra`: [`atlas/ANA-103-CODA-CS-Q/lean4/Algebra.lean`](https://github.com/dbccpage/omega_codex/blob/4ff48fcc3c063f9f2823e31dca3b6192528e0748/atlas/ANA-103-CODA-CS-Q/lean4/Algebra.lean)
-- `algebraic-geometry`: [`atlas/ANA-000-ALEPH/levels/mssn/ansi_sql/lean4/ToricSurfaceCodeCore.lean`](https://github.com/dbccpage/omega_codex/blob/4ff48fcc3c063f9f2823e31dca3b6192528e0748/atlas/ANA-000-ALEPH/levels/mssn/ansi_sql/lean4/ToricSurfaceCodeCore.lean)
-- `algebraic-geometry`: [`atlas/ANA-300-TFQM/lean4/ChallengeMub6EmptyVarietyMomentNonpsd.lean`](https://github.com/dbccpage/omega_codex/blob/4ff48fcc3c063f9f2823e31dca3b6192528e0748/atlas/ANA-300-TFQM/lean4/ChallengeMub6EmptyVarietyMomentNonpsd.lean)
-- `algebraic-geometry`: [`atlas/ANA-300-TFQM/lean4/ChallengeMub6FixedTripleVariety.lean`](https://github.com/dbccpage/omega_codex/blob/4ff48fcc3c063f9f2823e31dca3b6192528e0748/atlas/ANA-300-TFQM/lean4/ChallengeMub6FixedTripleVariety.lean)
-- `analysis`: [`atlas/ANA-011-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainAsymptotic.lean`](https://github.com/dbccpage/omega_codex/blob/4ff48fcc3c063f9f2823e31dca3b6192528e0748/atlas/ANA-011-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainAsymptotic.lean)
-- `analysis`: [`atlas/ANA-020-FIN-OBS-CALC/000_l1_native_cohomology/lean4/l1c_lp_cochains.lean`](https://github.com/dbccpage/omega_codex/blob/4ff48fcc3c063f9f2823e31dca3b6192528e0748/atlas/ANA-020-FIN-OBS-CALC/000_l1_native_cohomology/lean4/l1c_lp_cochains.lean)
-- `analysis`: [`atlas/ANA-020-FIN-OBS-CALC/000_l1_native_cohomology/lean4/l1c_lp_duality.lean`](https://github.com/dbccpage/omega_codex/blob/4ff48fcc3c063f9f2823e31dca3b6192528e0748/atlas/ANA-020-FIN-OBS-CALC/000_l1_native_cohomology/lean4/l1c_lp_duality.lean)
-- `category-theory`: [`atlas/ANA-000-ALEPH/levels/mssn/ansi_sql/lean4/NonAbelianAnyonCore.lean`](https://github.com/dbccpage/omega_codex/blob/4ff48fcc3c063f9f2823e31dca3b6192528e0748/atlas/ANA-000-ALEPH/levels/mssn/ansi_sql/lean4/NonAbelianAnyonCore.lean)
-- `category-theory`: [`atlas/ANA-300-TFQM/lean4/BellOperad.lean`](https://github.com/dbccpage/omega_codex/blob/4ff48fcc3c063f9f2823e31dca3b6192528e0748/atlas/ANA-300-TFQM/lean4/BellOperad.lean)
-- `category-theory`: [`atlas/ANA-300-TFQM/lean4/ChallengeOpsPushforwardFunctorLean.lean`](https://github.com/dbccpage/omega_codex/blob/4ff48fcc3c063f9f2823e31dca3b6192528e0748/atlas/ANA-300-TFQM/lean4/ChallengeOpsPushforwardFunctorLean.lean)
-- `combinatorics`: [`atlas/ANA-020-FIN-OBS-CALC/003_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/ConcreteIncidence.lean`](https://github.com/dbccpage/omega_codex/blob/4ff48fcc3c063f9f2823e31dca3b6192528e0748/atlas/ANA-020-FIN-OBS-CALC/003_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/ConcreteIncidence.lean)
-- `combinatorics`: [`atlas/ANA-020-FIN-OBS-CALC/003_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean`](https://github.com/dbccpage/omega_codex/blob/4ff48fcc3c063f9f2823e31dca3b6192528e0748/atlas/ANA-020-FIN-OBS-CALC/003_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean)
-- `combinatorics`: [`atlas/ANA-021-PROJ-OBS/060_covering_edge_descent_to_functorial_presheaves/lean4/ConcreteIncidence.lean`](https://github.com/dbccpage/omega_codex/blob/4ff48fcc3c063f9f2823e31dca3b6192528e0748/atlas/ANA-021-PROJ-OBS/060_covering_edge_descent_to_functorial_presheaves/lean4/ConcreteIncidence.lean)
-- `computer-science-verification`: [`atlas/ANA-000-ALEPH/levels/mssn/ansi_sql/lean4/ByzantineConsensusCore.lean`](https://github.com/dbccpage/omega_codex/blob/4ff48fcc3c063f9f2823e31dca3b6192528e0748/atlas/ANA-000-ALEPH/levels/mssn/ansi_sql/lean4/ByzantineConsensusCore.lean)
-- `computer-science-verification`: [`atlas/ANA-000-ALEPH/levels/mssn/ansi_sql/lean4/DistributedShardingCore.lean`](https://github.com/dbccpage/omega_codex/blob/4ff48fcc3c063f9f2823e31dca3b6192528e0748/atlas/ANA-000-ALEPH/levels/mssn/ansi_sql/lean4/DistributedShardingCore.lean)
-- `computer-science-verification`: [`atlas/ANA-030-SMPLX/000_simplex_autop/archive/content_autoP/AutopoieticCompiler.lean`](https://github.com/dbccpage/omega_codex/blob/4ff48fcc3c063f9f2823e31dca3b6192528e0748/atlas/ANA-030-SMPLX/000_simplex_autop/archive/content_autoP/AutopoieticCompiler.lean)
+- `algebra`: [`atlas/ANA-101-CODA-A/lean4/Algebra.lean`](https://github.com/dbccpage/omega_codex/blob/061a17ae22e6b37a3e7c9892e081edde993cb5cd/atlas/ANA-101-CODA-A/lean4/Algebra.lean)
+- `algebra`: [`atlas/ANA-102-CODA-Q/lean4/Algebra.lean`](https://github.com/dbccpage/omega_codex/blob/061a17ae22e6b37a3e7c9892e081edde993cb5cd/atlas/ANA-102-CODA-Q/lean4/Algebra.lean)
+- `algebra`: [`atlas/ANA-103-CODA-CS-Q/lean4/Algebra.lean`](https://github.com/dbccpage/omega_codex/blob/061a17ae22e6b37a3e7c9892e081edde993cb5cd/atlas/ANA-103-CODA-CS-Q/lean4/Algebra.lean)
+- `algebraic-geometry`: [`atlas/ANA-000-ALEPH/levels/mssn/ansi_sql/lean4/ToricSurfaceCodeCore.lean`](https://github.com/dbccpage/omega_codex/blob/061a17ae22e6b37a3e7c9892e081edde993cb5cd/atlas/ANA-000-ALEPH/levels/mssn/ansi_sql/lean4/ToricSurfaceCodeCore.lean)
+- `algebraic-geometry`: [`atlas/ANA-300-TFQM/lean4/ChallengeMub6EmptyVarietyMomentNonpsd.lean`](https://github.com/dbccpage/omega_codex/blob/061a17ae22e6b37a3e7c9892e081edde993cb5cd/atlas/ANA-300-TFQM/lean4/ChallengeMub6EmptyVarietyMomentNonpsd.lean)
+- `algebraic-geometry`: [`atlas/ANA-300-TFQM/lean4/ChallengeMub6FixedTripleVariety.lean`](https://github.com/dbccpage/omega_codex/blob/061a17ae22e6b37a3e7c9892e081edde993cb5cd/atlas/ANA-300-TFQM/lean4/ChallengeMub6FixedTripleVariety.lean)
+- `analysis`: [`atlas/ANA-011-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainAsymptotic.lean`](https://github.com/dbccpage/omega_codex/blob/061a17ae22e6b37a3e7c9892e081edde993cb5cd/atlas/ANA-011-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainAsymptotic.lean)
+- `analysis`: [`atlas/ANA-020-FIN-OBS-CALC/000_l1_native_cohomology/lean4/l1c_lp_cochains.lean`](https://github.com/dbccpage/omega_codex/blob/061a17ae22e6b37a3e7c9892e081edde993cb5cd/atlas/ANA-020-FIN-OBS-CALC/000_l1_native_cohomology/lean4/l1c_lp_cochains.lean)
+- `analysis`: [`atlas/ANA-020-FIN-OBS-CALC/000_l1_native_cohomology/lean4/l1c_lp_duality.lean`](https://github.com/dbccpage/omega_codex/blob/061a17ae22e6b37a3e7c9892e081edde993cb5cd/atlas/ANA-020-FIN-OBS-CALC/000_l1_native_cohomology/lean4/l1c_lp_duality.lean)
+- `category-theory`: [`atlas/ANA-000-ALEPH/levels/mssn/ansi_sql/lean4/NonAbelianAnyonCore.lean`](https://github.com/dbccpage/omega_codex/blob/061a17ae22e6b37a3e7c9892e081edde993cb5cd/atlas/ANA-000-ALEPH/levels/mssn/ansi_sql/lean4/NonAbelianAnyonCore.lean)
+- `category-theory`: [`atlas/ANA-300-TFQM/lean4/BellOperad.lean`](https://github.com/dbccpage/omega_codex/blob/061a17ae22e6b37a3e7c9892e081edde993cb5cd/atlas/ANA-300-TFQM/lean4/BellOperad.lean)
+- `category-theory`: [`atlas/ANA-300-TFQM/lean4/ChallengeOpsPushforwardFunctorLean.lean`](https://github.com/dbccpage/omega_codex/blob/061a17ae22e6b37a3e7c9892e081edde993cb5cd/atlas/ANA-300-TFQM/lean4/ChallengeOpsPushforwardFunctorLean.lean)
+- `combinatorics`: [`atlas/ANA-020-FIN-OBS-CALC/003_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/ConcreteIncidence.lean`](https://github.com/dbccpage/omega_codex/blob/061a17ae22e6b37a3e7c9892e081edde993cb5cd/atlas/ANA-020-FIN-OBS-CALC/003_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/ConcreteIncidence.lean)
+- `combinatorics`: [`atlas/ANA-020-FIN-OBS-CALC/003_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean`](https://github.com/dbccpage/omega_codex/blob/061a17ae22e6b37a3e7c9892e081edde993cb5cd/atlas/ANA-020-FIN-OBS-CALC/003_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean)
+- `combinatorics`: [`atlas/ANA-021-PROJ-OBS/060_covering_edge_descent_to_functorial_presheaves/lean4/ConcreteIncidence.lean`](https://github.com/dbccpage/omega_codex/blob/061a17ae22e6b37a3e7c9892e081edde993cb5cd/atlas/ANA-021-PROJ-OBS/060_covering_edge_descent_to_functorial_presheaves/lean4/ConcreteIncidence.lean)
+- `computer-science-verification`: [`atlas/ANA-000-ALEPH/levels/mssn/ansi_sql/lean4/ByzantineConsensusCore.lean`](https://github.com/dbccpage/omega_codex/blob/061a17ae22e6b37a3e7c9892e081edde993cb5cd/atlas/ANA-000-ALEPH/levels/mssn/ansi_sql/lean4/ByzantineConsensusCore.lean)
+- `computer-science-verification`: [`atlas/ANA-000-ALEPH/levels/mssn/ansi_sql/lean4/DistributedShardingCore.lean`](https://github.com/dbccpage/omega_codex/blob/061a17ae22e6b37a3e7c9892e081edde993cb5cd/atlas/ANA-000-ALEPH/levels/mssn/ansi_sql/lean4/DistributedShardingCore.lean)
+- `computer-science-verification`: [`atlas/ANA-030-SMPLX/000_simplex_autop/archive/content_autoP/AutopoieticCompiler.lean`](https://github.com/dbccpage/omega_codex/blob/061a17ae22e6b37a3e7c9892e081edde993cb5cd/atlas/ANA-030-SMPLX/000_simplex_autop/archive/content_autoP/AutopoieticCompiler.lean)

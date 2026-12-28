@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/obinnaokechukwu/math-results
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e802812f1ec96c13f8b8b03f0516d25471c4c65a`
-- **Formal Proof Files:** `6,167` (out of `6,242` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/obinnaokechukwu__math-results.jsonl.gz` (86.9 KB)
-- **Upstream Git Size:** `11.05 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T00:19:38Z`
+- **Pinned Commit (`main`):** `4d479720fe0e33cdeb6395613dcc052dda22e07e`
+- **Formal Proof Files:** `6,385` (out of `6,464` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/obinnaokechukwu__math-results.jsonl.gz` (89.7 KB)
+- **Upstream Git Size:** `11.45 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T09:12:25Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Independent blow-ups and the asymptotic spectrum of graphs.
 
 ## Agent Commands
@@ -18,58 +18,58 @@ python3 scripts/gigalean.py fetch obinnaokechukwu/math-results --dest .cache/che
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`analysis`](../by-domain/analysis.md) | 3,988 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 1,226 |
-| [`algebra`](../by-domain/algebra.md) | 326 |
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 148 |
+| [`analysis`](../by-domain/analysis.md) | 4,189 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 1,231 |
+| [`algebra`](../by-domain/algebra.md) | 329 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 149 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 124 |
-| [`number-theory`](../by-domain/number-theory.md) | 100 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 77 |
+| [`number-theory`](../by-domain/number-theory.md) | 103 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 78 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 53 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 30 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 26 |
-| [`information-game-theory`](../by-domain/information-game-theory.md) | 23 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 25 |
 | [`category-theory`](../by-domain/category-theory.md) | 16 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 15 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 8 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 10 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 7 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `analysis` | `results` | 3,988 |
-| `combinatorics` | `results` | 1,226 |
-| `algebra` | `results` | 326 |
-| `probability-statistics` | `results` | 148 |
+| `analysis` | `results` | 4,189 |
+| `combinatorics` | `results` | 1,231 |
+| `algebra` | `results` | 329 |
+| `probability-statistics` | `results` | 149 |
 | `hardware-circuits-zk` | `results` | 124 |
-| `number-theory` | `results` | 100 |
-| `linear-representation` | `results` | 77 |
+| `number-theory` | `results` | 103 |
+| `linear-representation` | `results` | 78 |
 | `theoretical-physics-quantum-gravity` | `results` | 53 |
 | `tensors-ml-gpu` | `results` | 30 |
 | `optimization-numerical` | `results` | 26 |
-| `information-game-theory` | `results` | 23 |
+| `information-game-theory` | `results` | 25 |
 | `category-theory` | `results` | 16 |
 | `computer-science-verification` | `results` | 15 |
-| `geometry-topology` | `results` | 8 |
+| `geometry-topology` | `results` | 10 |
 | `algebraic-geometry` | `results` | 7 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`results/simultaneous-patience/OAI/NumberTheory/SiegelZeros/EntireFunctions/PolynomialGrowthRanks.lean`](https://github.com/obinnaokechukwu/math-results/blob/e802812f1ec96c13f8b8b03f0516d25471c4c65a/results/simultaneous-patience/OAI/NumberTheory/SiegelZeros/EntireFunctions/PolynomialGrowthRanks.lean)
-- `algebra`: [`results/simultaneous-patience/OAI/NumberTheory/SiegelZeros/Intersection/TorusPolynomial.lean`](https://github.com/obinnaokechukwu/math-results/blob/e802812f1ec96c13f8b8b03f0516d25471c4c65a/results/simultaneous-patience/OAI/NumberTheory/SiegelZeros/Intersection/TorusPolynomial.lean)
-- `algebra`: [`results/simultaneous-patience/OAI/NumberTheory/SiegelZeros/LocalAlgebra/BoxPolynomials.lean`](https://github.com/obinnaokechukwu/math-results/blob/e802812f1ec96c13f8b8b03f0516d25471c4c65a/results/simultaneous-patience/OAI/NumberTheory/SiegelZeros/LocalAlgebra/BoxPolynomials.lean)
-- `algebraic-geometry`: [`results/simultaneous-patience/OAI/NumberTheory/SiegelZeros/Intersection/DivisorSmoothness.lean`](https://github.com/obinnaokechukwu/math-results/blob/e802812f1ec96c13f8b8b03f0516d25471c4c65a/results/simultaneous-patience/OAI/NumberTheory/SiegelZeros/Intersection/DivisorSmoothness.lean)
-- `algebraic-geometry`: [`results/simultaneous-patience/OAI/NumberTheory/SiegelZeros/Structure/CanonicalDivisorScalars.lean`](https://github.com/obinnaokechukwu/math-results/blob/e802812f1ec96c13f8b8b03f0516d25471c4c65a/results/simultaneous-patience/OAI/NumberTheory/SiegelZeros/Structure/CanonicalDivisorScalars.lean)
-- `algebraic-geometry`: [`results/simultaneous-patience/Patience/ButsonMinorMomentDivisorBound.lean`](https://github.com/obinnaokechukwu/math-results/blob/e802812f1ec96c13f8b8b03f0516d25471c4c65a/results/simultaneous-patience/Patience/ButsonMinorMomentDivisorBound.lean)
-- `analysis`: [`results/positive-square-energy/Challenge.lean`](https://github.com/obinnaokechukwu/math-results/blob/e802812f1ec96c13f8b8b03f0516d25471c4c65a/results/positive-square-energy/Challenge.lean)
-- `analysis`: [`results/positive-square-energy/PositiveSquareEnergy.lean`](https://github.com/obinnaokechukwu/math-results/blob/e802812f1ec96c13f8b8b03f0516d25471c4c65a/results/positive-square-energy/PositiveSquareEnergy.lean)
-- `analysis`: [`results/positive-square-energy/PositiveSquareEnergy/AdjacencyRankTwo.lean`](https://github.com/obinnaokechukwu/math-results/blob/e802812f1ec96c13f8b8b03f0516d25471c4c65a/results/positive-square-energy/PositiveSquareEnergy/AdjacencyRankTwo.lean)
-- `category-theory`: [`results/two-tapes/Proof/Simulation/Entry/Ingress/WindowTexActualSelectedEnlargedMeasuredFirstIngressThenResetParentEnrichedIHMaterial.lean`](https://github.com/obinnaokechukwu/math-results/blob/e802812f1ec96c13f8b8b03f0516d25471c4c65a/results/two-tapes/Proof/Simulation/Entry/Ingress/WindowTexActualSelectedEnlargedMeasuredFirstIngressThenResetParentEnrichedIHMaterial.lean)
-- `category-theory`: [`results/two-tapes/Proof/Simulation/Entry/Ingress/WindowTexActualSelectedEnlargedMeasuredFirstIngressThenResetParentEnrichedIHMaterialAndSlices.lean`](https://github.com/obinnaokechukwu/math-results/blob/e802812f1ec96c13f8b8b03f0516d25471c4c65a/results/two-tapes/Proof/Simulation/Entry/Ingress/WindowTexActualSelectedEnlargedMeasuredFirstIngressThenResetParentEnrichedIHMaterialAndSlices.lean)
-- `category-theory`: [`results/two-tapes/Proof/Simulation/Entry/Startup/WindowTexActualSelectedEnlargedGuidedStartupFirstIngressThenResetParentCustodyEnrichedIHNarrowAMaterial.lean`](https://github.com/obinnaokechukwu/math-results/blob/e802812f1ec96c13f8b8b03f0516d25471c4c65a/results/two-tapes/Proof/Simulation/Entry/Startup/WindowTexActualSelectedEnlargedGuidedStartupFirstIngressThenResetParentCustodyEnrichedIHNarrowAMaterial.lean)
-- `combinatorics`: [`results/independent-blowups-graph-spectrum/Challenge.lean`](https://github.com/obinnaokechukwu/math-results/blob/e802812f1ec96c13f8b8b03f0516d25471c4c65a/results/independent-blowups-graph-spectrum/Challenge.lean)
-- `combinatorics`: [`results/independent-blowups-graph-spectrum/GraphSpectrum.lean`](https://github.com/obinnaokechukwu/math-results/blob/e802812f1ec96c13f8b8b03f0516d25471c4c65a/results/independent-blowups-graph-spectrum/GraphSpectrum.lean)
-- `combinatorics`: [`results/independent-blowups-graph-spectrum/GraphSpectrum/Amplification.lean`](https://github.com/obinnaokechukwu/math-results/blob/e802812f1ec96c13f8b8b03f0516d25471c4c65a/results/independent-blowups-graph-spectrum/GraphSpectrum/Amplification.lean)
-- `computer-science-verification`: [`results/simultaneous-patience/Patience/OrdersCountedStackCompiler.lean`](https://github.com/obinnaokechukwu/math-results/blob/e802812f1ec96c13f8b8b03f0516d25471c4c65a/results/simultaneous-patience/Patience/OrdersCountedStackCompiler.lean)
-- `computer-science-verification`: [`results/two-tapes/Proof/Hierarchy/Interpreter/WindowTexOriginalHierarchyIntegerLambdaPhysicalCostMaterial.lean`](https://github.com/obinnaokechukwu/math-results/blob/e802812f1ec96c13f8b8b03f0516d25471c4c65a/results/two-tapes/Proof/Hierarchy/Interpreter/WindowTexOriginalHierarchyIntegerLambdaPhysicalCostMaterial.lean)
-- `computer-science-verification`: [`results/two-tapes/Proof/Hierarchy/Interpreter/WindowTexOriginalHierarchyIntegerLambdaSelectorMaterial.lean`](https://github.com/obinnaokechukwu/math-results/blob/e802812f1ec96c13f8b8b03f0516d25471c4c65a/results/two-tapes/Proof/Hierarchy/Interpreter/WindowTexOriginalHierarchyIntegerLambdaSelectorMaterial.lean)
+- `algebra`: [`results/double-critical-conjecture/DoubleCritical/PrivateCover/NarrowField.lean`](https://github.com/obinnaokechukwu/math-results/blob/4d479720fe0e33cdeb6395613dcc052dda22e07e/results/double-critical-conjecture/DoubleCritical/PrivateCover/NarrowField.lean)
+- `algebra`: [`results/double-critical-conjecture/DoubleCritical/TernaryFieldFoundation.lean`](https://github.com/obinnaokechukwu/math-results/blob/4d479720fe0e33cdeb6395613dcc052dda22e07e/results/double-critical-conjecture/DoubleCritical/TernaryFieldFoundation.lean)
+- `algebra`: [`results/double-critical-conjecture/DoubleCritical/ThreeFieldSpecialSets.lean`](https://github.com/obinnaokechukwu/math-results/blob/4d479720fe0e33cdeb6395613dcc052dda22e07e/results/double-critical-conjecture/DoubleCritical/ThreeFieldSpecialSets.lean)
+- `algebraic-geometry`: [`results/simultaneous-patience/OAI/NumberTheory/SiegelZeros/Intersection/DivisorSmoothness.lean`](https://github.com/obinnaokechukwu/math-results/blob/4d479720fe0e33cdeb6395613dcc052dda22e07e/results/simultaneous-patience/OAI/NumberTheory/SiegelZeros/Intersection/DivisorSmoothness.lean)
+- `algebraic-geometry`: [`results/simultaneous-patience/OAI/NumberTheory/SiegelZeros/Structure/CanonicalDivisorScalars.lean`](https://github.com/obinnaokechukwu/math-results/blob/4d479720fe0e33cdeb6395613dcc052dda22e07e/results/simultaneous-patience/OAI/NumberTheory/SiegelZeros/Structure/CanonicalDivisorScalars.lean)
+- `algebraic-geometry`: [`results/simultaneous-patience/Patience/ButsonMinorMomentDivisorBound.lean`](https://github.com/obinnaokechukwu/math-results/blob/4d479720fe0e33cdeb6395613dcc052dda22e07e/results/simultaneous-patience/Patience/ButsonMinorMomentDivisorBound.lean)
+- `analysis`: [`results/double-critical-conjecture/DoubleCritical/ActualExactSelectedSample.lean`](https://github.com/obinnaokechukwu/math-results/blob/4d479720fe0e33cdeb6395613dcc052dda22e07e/results/double-critical-conjecture/DoubleCritical/ActualExactSelectedSample.lean)
+- `analysis`: [`results/double-critical-conjecture/DoubleCritical/ActualFiveEventBounds.lean`](https://github.com/obinnaokechukwu/math-results/blob/4d479720fe0e33cdeb6395613dcc052dda22e07e/results/double-critical-conjecture/DoubleCritical/ActualFiveEventBounds.lean)
+- `analysis`: [`results/double-critical-conjecture/DoubleCritical/ActualReportSystem.lean`](https://github.com/obinnaokechukwu/math-results/blob/4d479720fe0e33cdeb6395613dcc052dda22e07e/results/double-critical-conjecture/DoubleCritical/ActualReportSystem.lean)
+- `category-theory`: [`results/two-tapes/Proof/Simulation/Entry/Ingress/WindowTexActualSelectedEnlargedMeasuredFirstIngressThenResetParentEnrichedIHMaterial.lean`](https://github.com/obinnaokechukwu/math-results/blob/4d479720fe0e33cdeb6395613dcc052dda22e07e/results/two-tapes/Proof/Simulation/Entry/Ingress/WindowTexActualSelectedEnlargedMeasuredFirstIngressThenResetParentEnrichedIHMaterial.lean)
+- `category-theory`: [`results/two-tapes/Proof/Simulation/Entry/Ingress/WindowTexActualSelectedEnlargedMeasuredFirstIngressThenResetParentEnrichedIHMaterialAndSlices.lean`](https://github.com/obinnaokechukwu/math-results/blob/4d479720fe0e33cdeb6395613dcc052dda22e07e/results/two-tapes/Proof/Simulation/Entry/Ingress/WindowTexActualSelectedEnlargedMeasuredFirstIngressThenResetParentEnrichedIHMaterialAndSlices.lean)
+- `category-theory`: [`results/two-tapes/Proof/Simulation/Entry/Startup/WindowTexActualSelectedEnlargedGuidedStartupFirstIngressThenResetParentCustodyEnrichedIHNarrowAMaterial.lean`](https://github.com/obinnaokechukwu/math-results/blob/4d479720fe0e33cdeb6395613dcc052dda22e07e/results/two-tapes/Proof/Simulation/Entry/Startup/WindowTexActualSelectedEnlargedGuidedStartupFirstIngressThenResetParentCustodyEnrichedIHNarrowAMaterial.lean)
+- `combinatorics`: [`results/double-critical-conjecture/DoubleCritical/GraphIsoUniversalityRetention.lean`](https://github.com/obinnaokechukwu/math-results/blob/4d479720fe0e33cdeb6395613dcc052dda22e07e/results/double-critical-conjecture/DoubleCritical/GraphIsoUniversalityRetention.lean)
+- `combinatorics`: [`results/double-critical-conjecture/DoubleCritical/IncidencePlane.lean`](https://github.com/obinnaokechukwu/math-results/blob/4d479720fe0e33cdeb6395613dcc052dda22e07e/results/double-critical-conjecture/DoubleCritical/IncidencePlane.lean)
+- `combinatorics`: [`results/double-critical-conjecture/DoubleCritical/PhaseGraph.lean`](https://github.com/obinnaokechukwu/math-results/blob/4d479720fe0e33cdeb6395613dcc052dda22e07e/results/double-critical-conjecture/DoubleCritical/PhaseGraph.lean)
+- `computer-science-verification`: [`results/simultaneous-patience/Patience/OrdersCountedStackCompiler.lean`](https://github.com/obinnaokechukwu/math-results/blob/4d479720fe0e33cdeb6395613dcc052dda22e07e/results/simultaneous-patience/Patience/OrdersCountedStackCompiler.lean)
+- `computer-science-verification`: [`results/two-tapes/Proof/Hierarchy/Interpreter/WindowTexOriginalHierarchyIntegerLambdaPhysicalCostMaterial.lean`](https://github.com/obinnaokechukwu/math-results/blob/4d479720fe0e33cdeb6395613dcc052dda22e07e/results/two-tapes/Proof/Hierarchy/Interpreter/WindowTexOriginalHierarchyIntegerLambdaPhysicalCostMaterial.lean)
+- `computer-science-verification`: [`results/two-tapes/Proof/Hierarchy/Interpreter/WindowTexOriginalHierarchyIntegerLambdaSelectorMaterial.lean`](https://github.com/obinnaokechukwu/math-results/blob/4d479720fe0e33cdeb6395613dcc052dda22e07e/results/two-tapes/Proof/Hierarchy/Interpreter/WindowTexOriginalHierarchyIntegerLambdaSelectorMaterial.lean)

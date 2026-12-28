@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `786d4f60271db8d56f4ee3b02d33cc8ceb655ab1`
 - **Formal Proof Files:** `821` (out of `4,095` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HuggingMath__theorem-os-harness.jsonl.gz` (14.9 KB)
-- **Upstream Git Size:** `69.17 MB` | **Stars:** `7` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:27:18Z`
+- **Upstream Git Size:** `69.10 MB` | **Stars:** `7` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:42:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
