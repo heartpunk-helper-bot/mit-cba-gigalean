@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `58e47114b4201b17cc21fe5def2ba894915d503b`
 - **Formal Proof Files:** `439` (out of `972` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Theo7c__open-maths-results.jsonl.gz` (5.3 KB)
-- **Upstream Git Size:** `3.82 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `4.19 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T23:48:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

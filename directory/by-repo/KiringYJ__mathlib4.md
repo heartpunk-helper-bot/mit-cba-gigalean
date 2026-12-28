@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `779a867e1445848d1f4683b96a93dbf3315af9fa`
 - **Formal Proof Files:** `9,542` (out of `9,974` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/KiringYJ__mathlib4.jsonl.gz` (112.4 KB)
-- **Upstream Git Size:** `411.84 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `411.87 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:25:12Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Broughton--Huff theorem on increasing unions of sigma-fields.
 

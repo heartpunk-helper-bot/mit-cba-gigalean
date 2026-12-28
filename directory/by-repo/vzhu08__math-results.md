@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/vzhu08/math-results
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7c1de124f7b2aa213a3115698c4413c6150609ab`
+- **Pinned Commit (`main`):** `0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23`
 - **Formal Proof Files:** `1,500` (out of `2,838` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vzhu08__math-results.jsonl.gz` (17.8 KB)
-- **Upstream Git Size:** `60.69 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T15:33:04Z`
+- **Upstream Git Size:** `63.15 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T01:09:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -55,21 +55,21 @@ python3 scripts/gigalean.py fetch vzhu08/math-results --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`results/weighted-uniform-recurrence/AstraLive/CompactGroup.lean`](https://github.com/vzhu08/math-results/blob/7c1de124f7b2aa213a3115698c4413c6150609ab/results/weighted-uniform-recurrence/AstraLive/CompactGroup.lean)
-- `algebra`: [`results/young-runs/1a/AstraLive/WeakLogAlgebra.lean`](https://github.com/vzhu08/math-results/blob/7c1de124f7b2aa213a3115698c4413c6150609ab/results/young-runs/1a/AstraLive/WeakLogAlgebra.lean)
-- `algebra`: [`results/young-runs/1b/AstraLive/WeakLogAlgebra.lean`](https://github.com/vzhu08/math-results/blob/7c1de124f7b2aa213a3115698c4413c6150609ab/results/young-runs/1b/AstraLive/WeakLogAlgebra.lean)
-- `analysis`: [`results/bar-natan-equations/classification/AstraLive/RootAnalytic.lean`](https://github.com/vzhu08/math-results/blob/7c1de124f7b2aa213a3115698c4413c6150609ab/results/bar-natan-equations/classification/AstraLive/RootAnalytic.lean)
-- `analysis`: [`results/eulerian-orientations/packing/AstraLive/Harmonic.lean`](https://github.com/vzhu08/math-results/blob/7c1de124f7b2aa213a3115698c4413c6150609ab/results/eulerian-orientations/packing/AstraLive/Harmonic.lean)
-- `analysis`: [`results/eulerian-orientations/uniform/AstraLive/Harmonic.lean`](https://github.com/vzhu08/math-results/blob/7c1de124f7b2aa213a3115698c4413c6150609ab/results/eulerian-orientations/uniform/AstraLive/Harmonic.lean)
-- `combinatorics`: [`results/fibonacci-density/AstraLive/Incidence.lean`](https://github.com/vzhu08/math-results/blob/7c1de124f7b2aa213a3115698c4413c6150609ab/results/fibonacci-density/AstraLive/Incidence.lean)
-- `combinatorics`: [`results/graph-alignment/AstraLive.lean`](https://github.com/vzhu08/math-results/blob/7c1de124f7b2aa213a3115698c4413c6150609ab/results/graph-alignment/AstraLive.lean)
-- `combinatorics`: [`results/graph-alignment/AstraLive/Gap.lean`](https://github.com/vzhu08/math-results/blob/7c1de124f7b2aa213a3115698c4413c6150609ab/results/graph-alignment/AstraLive/Gap.lean)
-- `computer-science-verification`: [`results/young-runs/1a/AstraLive/YoungRuns1a/Compression.lean`](https://github.com/vzhu08/math-results/blob/7c1de124f7b2aa213a3115698c4413c6150609ab/results/young-runs/1a/AstraLive/YoungRuns1a/Compression.lean)
-- `computer-science-verification`: [`results/young-runs/1b/AstraLive/OddCompression.lean`](https://github.com/vzhu08/math-results/blob/7c1de124f7b2aa213a3115698c4413c6150609ab/results/young-runs/1b/AstraLive/OddCompression.lean)
-- `computer-science-verification`: [`results/young-runs/1b/AstraLive/PeerCompression.lean`](https://github.com/vzhu08/math-results/blob/7c1de124f7b2aa213a3115698c4413c6150609ab/results/young-runs/1b/AstraLive/PeerCompression.lean)
-- `formalized-papers-general`: [`results/additive-basis/AstraLive.lean`](https://github.com/vzhu08/math-results/blob/7c1de124f7b2aa213a3115698c4413c6150609ab/results/additive-basis/AstraLive.lean)
-- `formalized-papers-general`: [`results/additive-basis/AstraLive/Model.lean`](https://github.com/vzhu08/math-results/blob/7c1de124f7b2aa213a3115698c4413c6150609ab/results/additive-basis/AstraLive/Model.lean)
-- `formalized-papers-general`: [`results/additive-basis/AstraLive/Solution.lean`](https://github.com/vzhu08/math-results/blob/7c1de124f7b2aa213a3115698c4413c6150609ab/results/additive-basis/AstraLive/Solution.lean)
-- `geometry-topology`: [`results/young-runs/1a/AstraLive/AffineEuler.lean`](https://github.com/vzhu08/math-results/blob/7c1de124f7b2aa213a3115698c4413c6150609ab/results/young-runs/1a/AstraLive/AffineEuler.lean)
-- `geometry-topology`: [`results/young-runs/1b/AstraLive/AffineEuler.lean`](https://github.com/vzhu08/math-results/blob/7c1de124f7b2aa213a3115698c4413c6150609ab/results/young-runs/1b/AstraLive/AffineEuler.lean)
-- `hardware-circuits-zk`: [`results/eulerian-orientations/CircuitChecks.lean`](https://github.com/vzhu08/math-results/blob/7c1de124f7b2aa213a3115698c4413c6150609ab/results/eulerian-orientations/CircuitChecks.lean)
+- `algebra`: [`results/weighted-uniform-recurrence/AstraLive/CompactGroup.lean`](https://github.com/vzhu08/math-results/blob/0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23/results/weighted-uniform-recurrence/AstraLive/CompactGroup.lean)
+- `algebra`: [`results/young-runs/1a/AstraLive/WeakLogAlgebra.lean`](https://github.com/vzhu08/math-results/blob/0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23/results/young-runs/1a/AstraLive/WeakLogAlgebra.lean)
+- `algebra`: [`results/young-runs/1b/AstraLive/WeakLogAlgebra.lean`](https://github.com/vzhu08/math-results/blob/0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23/results/young-runs/1b/AstraLive/WeakLogAlgebra.lean)
+- `analysis`: [`results/bar-natan-equations/classification/AstraLive/RootAnalytic.lean`](https://github.com/vzhu08/math-results/blob/0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23/results/bar-natan-equations/classification/AstraLive/RootAnalytic.lean)
+- `analysis`: [`results/eulerian-orientations/packing/AstraLive/Harmonic.lean`](https://github.com/vzhu08/math-results/blob/0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23/results/eulerian-orientations/packing/AstraLive/Harmonic.lean)
+- `analysis`: [`results/eulerian-orientations/uniform/AstraLive/Harmonic.lean`](https://github.com/vzhu08/math-results/blob/0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23/results/eulerian-orientations/uniform/AstraLive/Harmonic.lean)
+- `combinatorics`: [`results/fibonacci-density/AstraLive/Incidence.lean`](https://github.com/vzhu08/math-results/blob/0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23/results/fibonacci-density/AstraLive/Incidence.lean)
+- `combinatorics`: [`results/graph-alignment/AstraLive.lean`](https://github.com/vzhu08/math-results/blob/0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23/results/graph-alignment/AstraLive.lean)
+- `combinatorics`: [`results/graph-alignment/AstraLive/Gap.lean`](https://github.com/vzhu08/math-results/blob/0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23/results/graph-alignment/AstraLive/Gap.lean)
+- `computer-science-verification`: [`results/young-runs/1a/AstraLive/YoungRuns1a/Compression.lean`](https://github.com/vzhu08/math-results/blob/0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23/results/young-runs/1a/AstraLive/YoungRuns1a/Compression.lean)
+- `computer-science-verification`: [`results/young-runs/1b/AstraLive/OddCompression.lean`](https://github.com/vzhu08/math-results/blob/0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23/results/young-runs/1b/AstraLive/OddCompression.lean)
+- `computer-science-verification`: [`results/young-runs/1b/AstraLive/PeerCompression.lean`](https://github.com/vzhu08/math-results/blob/0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23/results/young-runs/1b/AstraLive/PeerCompression.lean)
+- `formalized-papers-general`: [`results/additive-basis/AstraLive.lean`](https://github.com/vzhu08/math-results/blob/0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23/results/additive-basis/AstraLive.lean)
+- `formalized-papers-general`: [`results/additive-basis/AstraLive/Model.lean`](https://github.com/vzhu08/math-results/blob/0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23/results/additive-basis/AstraLive/Model.lean)
+- `formalized-papers-general`: [`results/additive-basis/AstraLive/Solution.lean`](https://github.com/vzhu08/math-results/blob/0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23/results/additive-basis/AstraLive/Solution.lean)
+- `geometry-topology`: [`results/young-runs/1a/AstraLive/AffineEuler.lean`](https://github.com/vzhu08/math-results/blob/0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23/results/young-runs/1a/AstraLive/AffineEuler.lean)
+- `geometry-topology`: [`results/young-runs/1b/AstraLive/AffineEuler.lean`](https://github.com/vzhu08/math-results/blob/0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23/results/young-runs/1b/AstraLive/AffineEuler.lean)
+- `hardware-circuits-zk`: [`results/eulerian-orientations/CircuitChecks.lean`](https://github.com/vzhu08/math-results/blob/0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23/results/eulerian-orientations/CircuitChecks.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/PerAlexandersson/RealRooted
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b28b69617806874033874fca45d7871d8b3c93b0`
+- **Pinned Commit (`main`):** `cea2d6f9de923deee091525c78791586747d5a65`
 - **Formal Proof Files:** `3,283` (out of `3,530` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PerAlexandersson__RealRooted.jsonl.gz` (43.5 KB)
-- **Upstream Git Size:** `48.30 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T23:06:17Z`
+- **Upstream Git Size:** `50.37 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T06:22:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch PerAlexandersson/RealRooted --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`RealRooted/ArrayPolynomialDeterminant.lean`](https://github.com/PerAlexandersson/RealRooted/blob/b28b69617806874033874fca45d7871d8b3c93b0/RealRooted/ArrayPolynomialDeterminant.lean)
-- `algebra`: [`RealRooted/ArrayPolynomialDeterminantIdentification.lean`](https://github.com/PerAlexandersson/RealRooted/blob/b28b69617806874033874fca45d7871d8b3c93b0/RealRooted/ArrayPolynomialDeterminantIdentification.lean)
-- `algebra`: [`RealRooted/ArrayPolynomialDeterminantRecurrence.lean`](https://github.com/PerAlexandersson/RealRooted/blob/b28b69617806874033874fca45d7871d8b3c93b0/RealRooted/ArrayPolynomialDeterminantRecurrence.lean)
-- `algebraic-geometry`: [`RealRooted/Applications/BinderVecchi/UniformChow.lean`](https://github.com/PerAlexandersson/RealRooted/blob/b28b69617806874033874fca45d7871d8b3c93b0/RealRooted/Applications/BinderVecchi/UniformChow.lean)
-- `algebraic-geometry`: [`RealRooted/BrandenVecchi/Chow.lean`](https://github.com/PerAlexandersson/RealRooted/blob/b28b69617806874033874fca45d7871d8b3c93b0/RealRooted/BrandenVecchi/Chow.lean)
-- `algebraic-geometry`: [`RealRooted/BrandenVecchi/ChowAugmented.lean`](https://github.com/PerAlexandersson/RealRooted/blob/b28b69617806874033874fca45d7871d8b3c93b0/RealRooted/BrandenVecchi/ChowAugmented.lean)
-- `analysis`: [`RealRooted/Analysis/FactorialTail.lean`](https://github.com/PerAlexandersson/RealRooted/blob/b28b69617806874033874fca45d7871d8b3c93b0/RealRooted/Analysis/FactorialTail.lean)
-- `analysis`: [`RealRooted/Analysis/PowerTail.lean`](https://github.com/PerAlexandersson/RealRooted/blob/b28b69617806874033874fca45d7871d8b3c93b0/RealRooted/Analysis/PowerTail.lean)
-- `analysis`: [`RealRooted/Analysis/PowerTail/Bernoulli.lean`](https://github.com/PerAlexandersson/RealRooted/blob/b28b69617806874033874fca45d7871d8b3c93b0/RealRooted/Analysis/PowerTail/Bernoulli.lean)
-- `combinatorics`: [`RealRooted.lean`](https://github.com/PerAlexandersson/RealRooted/blob/b28b69617806874033874fca45d7871d8b3c93b0/RealRooted.lean)
-- `combinatorics`: [`RealRooted/ASWKarlinSineBounds.lean`](https://github.com/PerAlexandersson/RealRooted/blob/b28b69617806874033874fca45d7871d8b3c93b0/RealRooted/ASWKarlinSineBounds.lean)
-- `combinatorics`: [`RealRooted/ASWKarlinThreshold.lean`](https://github.com/PerAlexandersson/RealRooted/blob/b28b69617806874033874fca45d7871d8b3c93b0/RealRooted/ASWKarlinThreshold.lean)
-- `computer-science-verification`: [`RealRooted/BorceaBranden/Transcendental/LambdaBar.lean`](https://github.com/PerAlexandersson/RealRooted/blob/b28b69617806874033874fca45d7871d8b3c93b0/RealRooted/BorceaBranden/Transcendental/LambdaBar.lean)
-- `computer-science-verification`: [`RealRooted/CauchyInterlacing/Compression.lean`](https://github.com/PerAlexandersson/RealRooted/blob/b28b69617806874033874fca45d7871d8b3c93b0/RealRooted/CauchyInterlacing/Compression.lean)
-- `computer-science-verification`: [`RealRooted/Challenges/Interlacing/FactorialCompression.lean`](https://github.com/PerAlexandersson/RealRooted/blob/b28b69617806874033874fca45d7871d8b3c93b0/RealRooted/Challenges/Interlacing/FactorialCompression.lean)
-- `formalized-papers-general`: [`RealRooted/EffectiveBKW/Examples/Chebyshev.lean`](https://github.com/PerAlexandersson/RealRooted/blob/b28b69617806874033874fca45d7871d8b3c93b0/RealRooted/EffectiveBKW/Examples/Chebyshev.lean)
-- `formalized-papers-general`: [`RealRooted/EffectiveBKW/Examples/FractionalRay.lean`](https://github.com/PerAlexandersson/RealRooted/blob/b28b69617806874033874fca45d7871d8b3c93b0/RealRooted/EffectiveBKW/Examples/FractionalRay.lean)
-- `geometry-topology`: [`RealRooted/AffineDerivative.lean`](https://github.com/PerAlexandersson/RealRooted/blob/b28b69617806874033874fca45d7871d8b3c93b0/RealRooted/AffineDerivative.lean)
+- `algebra`: [`RealRooted/ArrayPolynomialDeterminant.lean`](https://github.com/PerAlexandersson/RealRooted/blob/cea2d6f9de923deee091525c78791586747d5a65/RealRooted/ArrayPolynomialDeterminant.lean)
+- `algebra`: [`RealRooted/ArrayPolynomialDeterminantIdentification.lean`](https://github.com/PerAlexandersson/RealRooted/blob/cea2d6f9de923deee091525c78791586747d5a65/RealRooted/ArrayPolynomialDeterminantIdentification.lean)
+- `algebra`: [`RealRooted/ArrayPolynomialDeterminantRecurrence.lean`](https://github.com/PerAlexandersson/RealRooted/blob/cea2d6f9de923deee091525c78791586747d5a65/RealRooted/ArrayPolynomialDeterminantRecurrence.lean)
+- `algebraic-geometry`: [`RealRooted/Applications/BinderVecchi/UniformChow.lean`](https://github.com/PerAlexandersson/RealRooted/blob/cea2d6f9de923deee091525c78791586747d5a65/RealRooted/Applications/BinderVecchi/UniformChow.lean)
+- `algebraic-geometry`: [`RealRooted/BrandenVecchi/Chow.lean`](https://github.com/PerAlexandersson/RealRooted/blob/cea2d6f9de923deee091525c78791586747d5a65/RealRooted/BrandenVecchi/Chow.lean)
+- `algebraic-geometry`: [`RealRooted/BrandenVecchi/ChowAugmented.lean`](https://github.com/PerAlexandersson/RealRooted/blob/cea2d6f9de923deee091525c78791586747d5a65/RealRooted/BrandenVecchi/ChowAugmented.lean)
+- `analysis`: [`RealRooted/Analysis/FactorialTail.lean`](https://github.com/PerAlexandersson/RealRooted/blob/cea2d6f9de923deee091525c78791586747d5a65/RealRooted/Analysis/FactorialTail.lean)
+- `analysis`: [`RealRooted/Analysis/PowerTail.lean`](https://github.com/PerAlexandersson/RealRooted/blob/cea2d6f9de923deee091525c78791586747d5a65/RealRooted/Analysis/PowerTail.lean)
+- `analysis`: [`RealRooted/Analysis/PowerTail/Bernoulli.lean`](https://github.com/PerAlexandersson/RealRooted/blob/cea2d6f9de923deee091525c78791586747d5a65/RealRooted/Analysis/PowerTail/Bernoulli.lean)
+- `combinatorics`: [`RealRooted.lean`](https://github.com/PerAlexandersson/RealRooted/blob/cea2d6f9de923deee091525c78791586747d5a65/RealRooted.lean)
+- `combinatorics`: [`RealRooted/ASWKarlinSineBounds.lean`](https://github.com/PerAlexandersson/RealRooted/blob/cea2d6f9de923deee091525c78791586747d5a65/RealRooted/ASWKarlinSineBounds.lean)
+- `combinatorics`: [`RealRooted/ASWKarlinThreshold.lean`](https://github.com/PerAlexandersson/RealRooted/blob/cea2d6f9de923deee091525c78791586747d5a65/RealRooted/ASWKarlinThreshold.lean)
+- `computer-science-verification`: [`RealRooted/BorceaBranden/Transcendental/LambdaBar.lean`](https://github.com/PerAlexandersson/RealRooted/blob/cea2d6f9de923deee091525c78791586747d5a65/RealRooted/BorceaBranden/Transcendental/LambdaBar.lean)
+- `computer-science-verification`: [`RealRooted/CauchyInterlacing/Compression.lean`](https://github.com/PerAlexandersson/RealRooted/blob/cea2d6f9de923deee091525c78791586747d5a65/RealRooted/CauchyInterlacing/Compression.lean)
+- `computer-science-verification`: [`RealRooted/Challenges/Interlacing/FactorialCompression.lean`](https://github.com/PerAlexandersson/RealRooted/blob/cea2d6f9de923deee091525c78791586747d5a65/RealRooted/Challenges/Interlacing/FactorialCompression.lean)
+- `formalized-papers-general`: [`RealRooted/EffectiveBKW/Examples/Chebyshev.lean`](https://github.com/PerAlexandersson/RealRooted/blob/cea2d6f9de923deee091525c78791586747d5a65/RealRooted/EffectiveBKW/Examples/Chebyshev.lean)
+- `formalized-papers-general`: [`RealRooted/EffectiveBKW/Examples/FractionalRay.lean`](https://github.com/PerAlexandersson/RealRooted/blob/cea2d6f9de923deee091525c78791586747d5a65/RealRooted/EffectiveBKW/Examples/FractionalRay.lean)
+- `geometry-topology`: [`RealRooted/AffineDerivative.lean`](https://github.com/PerAlexandersson/RealRooted/blob/cea2d6f9de923deee091525c78791586747d5a65/RealRooted/AffineDerivative.lean)

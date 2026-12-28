@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `06921116116e58d897cd54fcf50dcb9ac1da9931`
 - **Formal Proof Files:** `3,450` (out of `4,604` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CrocSwap__CertiFFI.jsonl.gz` (36.1 KB)
-- **Upstream Git Size:** `53.70 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T22:39:43Z`
+- **Upstream Git Size:** `41.67 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T00:38:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

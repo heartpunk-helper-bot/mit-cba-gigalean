@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b0a7eecff171b2368b586fe325a1a31e3eef7221`
 - **Formal Proof Files:** `4,970` (out of `5,416` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jcguu95__verified-sectorlisp.jsonl.gz` (48.7 KB)
-- **Upstream Git Size:** `14.41 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-27T22:57:35Z`
+- **Upstream Git Size:** `9.45 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-28T05:50:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

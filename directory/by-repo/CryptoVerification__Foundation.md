@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/CryptoVerification/Foundation
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f2f2b14ac77d3303e5deea68abf135075324f5c5`
+- **Pinned Commit (`main`):** `f491daf612974d1966f7c8974acf937ff63d513c`
 - **Formal Proof Files:** `2,240` (out of `2,557` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CryptoVerification__Foundation.jsonl.gz` (25.2 KB)
-- **Upstream Git Size:** `11.58 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T19:38:18Z`
+- **Upstream Git Size:** `11.89 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-28T05:05:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -49,21 +49,21 @@ python3 scripts/gigalean.py fetch CryptoVerification/Foundation --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Foundation/Constructions/Hash/GraphFreshness.lean`](https://github.com/CryptoVerification/Foundation/blob/f2f2b14ac77d3303e5deea68abf135075324f5c5/Foundation/Constructions/Hash/GraphFreshness.lean)
-- `combinatorics`: [`Foundation/Constructions/Hash/LatentGraph.lean`](https://github.com/CryptoVerification/Foundation/blob/f2f2b14ac77d3303e5deea68abf135075324f5c5/Foundation/Constructions/Hash/LatentGraph.lean)
-- `computer-science-verification`: [`Foundation/Constructions/ElGamal/ConcreteSecurity.lean`](https://github.com/CryptoVerification/Foundation/blob/f2f2b14ac77d3303e5deea68abf135075324f5c5/Foundation/Constructions/ElGamal/ConcreteSecurity.lean)
-- `computer-science-verification`: [`Foundation/Constructions/ElGamal/MachineSecurity.lean`](https://github.com/CryptoVerification/Foundation/blob/f2f2b14ac77d3303e5deea68abf135075324f5c5/Foundation/Constructions/ElGamal/MachineSecurity.lean)
-- `computer-science-verification`: [`Foundation/Constructions/Hash/Chains.lean`](https://github.com/CryptoVerification/Foundation/blob/f2f2b14ac77d3303e5deea68abf135075324f5c5/Foundation/Constructions/Hash/Chains.lean)
-- `formalized-papers-general`: [`Foundation.lean`](https://github.com/CryptoVerification/Foundation/blob/f2f2b14ac77d3303e5deea68abf135075324f5c5/Foundation.lean)
-- `formalized-papers-general`: [`Foundation/All.lean`](https://github.com/CryptoVerification/Foundation/blob/f2f2b14ac77d3303e5deea68abf135075324f5c5/Foundation/All.lean)
-- `formalized-papers-general`: [`Foundation/Assumptions.lean`](https://github.com/CryptoVerification/Foundation/blob/f2f2b14ac77d3303e5deea68abf135075324f5c5/Foundation/Assumptions.lean)
-- `hardware-circuits-zk`: [`Foundation/Constructions/Hash/NativeSimulatorFreshAfterLookup.lean`](https://github.com/CryptoVerification/Foundation/blob/f2f2b14ac77d3303e5deea68abf135075324f5c5/Foundation/Constructions/Hash/NativeSimulatorFreshAfterLookup.lean)
-- `hardware-circuits-zk`: [`Foundation/Constructions/Hash/NativeSimulatorFreshAfterLookupResponse.lean`](https://github.com/CryptoVerification/Foundation/blob/f2f2b14ac77d3303e5deea68abf135075324f5c5/Foundation/Constructions/Hash/NativeSimulatorFreshAfterLookupResponse.lean)
-- `hardware-circuits-zk`: [`Foundation/Constructions/Hash/NativeSimulatorIdealLookup.lean`](https://github.com/CryptoVerification/Foundation/blob/f2f2b14ac77d3303e5deea68abf135075324f5c5/Foundation/Constructions/Hash/NativeSimulatorIdealLookup.lean)
-- `information-game-theory`: [`Foundation/Constructions/Symmetric/EncryptThenMAC/IntegrityGameCodec.lean`](https://github.com/CryptoVerification/Foundation/blob/f2f2b14ac77d3303e5deea68abf135075324f5c5/Foundation/Constructions/Symmetric/EncryptThenMAC/IntegrityGameCodec.lean)
-- `information-game-theory`: [`Foundation/Constructions/Symmetric/EncryptThenMAC/IntegrityGameObservation.lean`](https://github.com/CryptoVerification/Foundation/blob/f2f2b14ac77d3303e5deea68abf135075324f5c5/Foundation/Constructions/Symmetric/EncryptThenMAC/IntegrityGameObservation.lean)
-- `information-game-theory`: [`Foundation/Constructions/Symmetric/EncryptThenMAC/NativeIntegrityGame.lean`](https://github.com/CryptoVerification/Foundation/blob/f2f2b14ac77d3303e5deea68abf135075324f5c5/Foundation/Constructions/Symmetric/EncryptThenMAC/NativeIntegrityGame.lean)
-- `logic-foundations`: [`Foundation/Constructions/ElGamal/Logic.lean`](https://github.com/CryptoVerification/Foundation/blob/f2f2b14ac77d3303e5deea68abf135075324f5c5/Foundation/Constructions/ElGamal/Logic.lean)
-- `logic-foundations`: [`Foundation/Constructions/Symmetric/EncryptThenMAC/Logic.lean`](https://github.com/CryptoVerification/Foundation/blob/f2f2b14ac77d3303e5deea68abf135075324f5c5/Foundation/Constructions/Symmetric/EncryptThenMAC/Logic.lean)
-- `logic-foundations`: [`Foundation/Constructions/Symmetric/PRFCounterLogic.lean`](https://github.com/CryptoVerification/Foundation/blob/f2f2b14ac77d3303e5deea68abf135075324f5c5/Foundation/Constructions/Symmetric/PRFCounterLogic.lean)
-- `number-theory`: [`Foundation/Constructions/ElGamal/PrimeOrderArithmetic.lean`](https://github.com/CryptoVerification/Foundation/blob/f2f2b14ac77d3303e5deea68abf135075324f5c5/Foundation/Constructions/ElGamal/PrimeOrderArithmetic.lean)
+- `combinatorics`: [`Foundation/Constructions/Hash/GraphFreshness.lean`](https://github.com/CryptoVerification/Foundation/blob/f491daf612974d1966f7c8974acf937ff63d513c/Foundation/Constructions/Hash/GraphFreshness.lean)
+- `combinatorics`: [`Foundation/Constructions/Hash/LatentGraph.lean`](https://github.com/CryptoVerification/Foundation/blob/f491daf612974d1966f7c8974acf937ff63d513c/Foundation/Constructions/Hash/LatentGraph.lean)
+- `computer-science-verification`: [`Foundation/Constructions/ElGamal/ConcreteSecurity.lean`](https://github.com/CryptoVerification/Foundation/blob/f491daf612974d1966f7c8974acf937ff63d513c/Foundation/Constructions/ElGamal/ConcreteSecurity.lean)
+- `computer-science-verification`: [`Foundation/Constructions/ElGamal/MachineSecurity.lean`](https://github.com/CryptoVerification/Foundation/blob/f491daf612974d1966f7c8974acf937ff63d513c/Foundation/Constructions/ElGamal/MachineSecurity.lean)
+- `computer-science-verification`: [`Foundation/Constructions/Hash/Chains.lean`](https://github.com/CryptoVerification/Foundation/blob/f491daf612974d1966f7c8974acf937ff63d513c/Foundation/Constructions/Hash/Chains.lean)
+- `formalized-papers-general`: [`Foundation.lean`](https://github.com/CryptoVerification/Foundation/blob/f491daf612974d1966f7c8974acf937ff63d513c/Foundation.lean)
+- `formalized-papers-general`: [`Foundation/All.lean`](https://github.com/CryptoVerification/Foundation/blob/f491daf612974d1966f7c8974acf937ff63d513c/Foundation/All.lean)
+- `formalized-papers-general`: [`Foundation/Assumptions.lean`](https://github.com/CryptoVerification/Foundation/blob/f491daf612974d1966f7c8974acf937ff63d513c/Foundation/Assumptions.lean)
+- `hardware-circuits-zk`: [`Foundation/Constructions/Hash/NativeSimulatorFreshAfterLookup.lean`](https://github.com/CryptoVerification/Foundation/blob/f491daf612974d1966f7c8974acf937ff63d513c/Foundation/Constructions/Hash/NativeSimulatorFreshAfterLookup.lean)
+- `hardware-circuits-zk`: [`Foundation/Constructions/Hash/NativeSimulatorFreshAfterLookupResponse.lean`](https://github.com/CryptoVerification/Foundation/blob/f491daf612974d1966f7c8974acf937ff63d513c/Foundation/Constructions/Hash/NativeSimulatorFreshAfterLookupResponse.lean)
+- `hardware-circuits-zk`: [`Foundation/Constructions/Hash/NativeSimulatorIdealLookup.lean`](https://github.com/CryptoVerification/Foundation/blob/f491daf612974d1966f7c8974acf937ff63d513c/Foundation/Constructions/Hash/NativeSimulatorIdealLookup.lean)
+- `information-game-theory`: [`Foundation/Constructions/Symmetric/EncryptThenMAC/IntegrityGameCodec.lean`](https://github.com/CryptoVerification/Foundation/blob/f491daf612974d1966f7c8974acf937ff63d513c/Foundation/Constructions/Symmetric/EncryptThenMAC/IntegrityGameCodec.lean)
+- `information-game-theory`: [`Foundation/Constructions/Symmetric/EncryptThenMAC/IntegrityGameObservation.lean`](https://github.com/CryptoVerification/Foundation/blob/f491daf612974d1966f7c8974acf937ff63d513c/Foundation/Constructions/Symmetric/EncryptThenMAC/IntegrityGameObservation.lean)
+- `information-game-theory`: [`Foundation/Constructions/Symmetric/EncryptThenMAC/NativeIntegrityGame.lean`](https://github.com/CryptoVerification/Foundation/blob/f491daf612974d1966f7c8974acf937ff63d513c/Foundation/Constructions/Symmetric/EncryptThenMAC/NativeIntegrityGame.lean)
+- `logic-foundations`: [`Foundation/Constructions/ElGamal/Logic.lean`](https://github.com/CryptoVerification/Foundation/blob/f491daf612974d1966f7c8974acf937ff63d513c/Foundation/Constructions/ElGamal/Logic.lean)
+- `logic-foundations`: [`Foundation/Constructions/Symmetric/EncryptThenMAC/Logic.lean`](https://github.com/CryptoVerification/Foundation/blob/f491daf612974d1966f7c8974acf937ff63d513c/Foundation/Constructions/Symmetric/EncryptThenMAC/Logic.lean)
+- `logic-foundations`: [`Foundation/Constructions/Symmetric/PRFCounterLogic.lean`](https://github.com/CryptoVerification/Foundation/blob/f491daf612974d1966f7c8974acf937ff63d513c/Foundation/Constructions/Symmetric/PRFCounterLogic.lean)
+- `number-theory`: [`Foundation/Constructions/ElGamal/PrimeOrderArithmetic.lean`](https://github.com/CryptoVerification/Foundation/blob/f491daf612974d1966f7c8974acf937ff63d513c/Foundation/Constructions/ElGamal/PrimeOrderArithmetic.lean)

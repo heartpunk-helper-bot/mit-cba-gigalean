@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nasa-jpl/PropertyKindCalculus
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf`
-- **Formal Proof Files:** `595` (out of `753` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `33faacefc880eff467f43c23ab951c962714fb17`
+- **Formal Proof Files:** `596` (out of `754` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nasa-jpl__PropertyKindCalculus.jsonl.gz` (7.7 KB)
 - **Upstream Git Size:** `51.73 MB` | **Stars:** `14` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-27T16:51:00Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T06:22:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch nasa-jpl/PropertyKindCalculus --dest .cache/ch
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 506 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 507 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 40 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 29 |
 | [`analysis`](../by-domain/analysis.md) | 10 |
@@ -32,8 +32,8 @@ python3 scripts/gigalean.py fetch nasa-jpl/PropertyKindCalculus --dest .cache/ch
 |---|---|---:|
 | `formalized-papers-general` | `examples` | 77 |
 | `formalized-papers-general` | `tests` | 70 |
+| `formalized-papers-general` | `blueprint` | 54 |
 | `formalized-papers-general` | `PropertyKindCalculus` | 53 |
-| `formalized-papers-general` | `blueprint` | 53 |
 | `theoretical-physics-quantum-gravity` | `ForPhysLib` | 40 |
 | `formalized-papers-general` | `uncertainty` | 40 |
 | `formalized-papers-general` | `ForPhysLib` | 36 |
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch nasa-jpl/PropertyKindCalculus --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ForPhysLib/CaseStudies/PointParticle/Attempt1Fields.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf/ForPhysLib/CaseStudies/PointParticle/Attempt1Fields.lean)
-- `algebra`: [`PropertyKindCalculus/KindAlgebra.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf/PropertyKindCalculus/KindAlgebra.lean)
-- `algebra`: [`PropertyKindCalculus/ModuleCard.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf/PropertyKindCalculus/ModuleCard.lean)
-- `analysis`: [`ForPhysLib/CaseStudies/HarmonicOscillator.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf/ForPhysLib/CaseStudies/HarmonicOscillator.lean)
-- `analysis`: [`ForPhysLib/CaseStudies/HarmonicOscillator/Attempt1Reals.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf/ForPhysLib/CaseStudies/HarmonicOscillator/Attempt1Reals.lean)
-- `analysis`: [`ForPhysLib/CaseStudies/HarmonicOscillator/Attempt2Dimension.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf/ForPhysLib/CaseStudies/HarmonicOscillator/Attempt2Dimension.lean)
-- `combinatorics`: [`PropertyKindCalculus/KindGraphD2.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf/PropertyKindCalculus/KindGraphD2.lean)
-- `combinatorics`: [`PropertyKindCalculus/KindIncidence.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf/PropertyKindCalculus/KindIncidence.lean)
-- `combinatorics`: [`PropertyKindCalculus/Paradigm/TapeGraph.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf/PropertyKindCalculus/Paradigm/TapeGraph.lean)
-- `formalized-papers-general`: [`ForPhysLib.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf/ForPhysLib.lean)
-- `formalized-papers-general`: [`ForPhysLib/Audits.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf/ForPhysLib/Audits.lean)
-- `formalized-papers-general`: [`ForPhysLib/Audits/Numeral.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf/ForPhysLib/Audits/Numeral.lean)
-- `linear-representation`: [`tests/PropertyKindCalculus/Tests/Core/Representation.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf/tests/PropertyKindCalculus/Tests/Core/Representation.lean)
-- `logic-foundations`: [`formathlib/ForMathlib/Logic/Relation/Decidable.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf/formathlib/ForMathlib/Logic/Relation/Decidable.lean)
-- `tensors-ml-gpu`: [`apps/PropertyKindCalculus/Apps/LutCudaTParity.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf/apps/PropertyKindCalculus/Apps/LutCudaTParity.lean)
-- `tensors-ml-gpu`: [`torch/PropertyKindCalculus/Torch.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf/torch/PropertyKindCalculus/Torch.lean)
-- `tensors-ml-gpu`: [`torch/PropertyKindCalculus/Torch/Paradigm/CudaCarrier.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf/torch/PropertyKindCalculus/Torch/Paradigm/CudaCarrier.lean)
-- `theoretical-physics-quantum-gravity`: [`ForPhysLib/ClassicalMechanics/Audits.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/4bafcff719e82c2a5ba2a5c68ba66bf5330da0bf/ForPhysLib/ClassicalMechanics/Audits.lean)
+- `algebra`: [`ForPhysLib/CaseStudies/PointParticle/Attempt1Fields.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/33faacefc880eff467f43c23ab951c962714fb17/ForPhysLib/CaseStudies/PointParticle/Attempt1Fields.lean)
+- `algebra`: [`PropertyKindCalculus/KindAlgebra.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/33faacefc880eff467f43c23ab951c962714fb17/PropertyKindCalculus/KindAlgebra.lean)
+- `algebra`: [`PropertyKindCalculus/ModuleCard.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/33faacefc880eff467f43c23ab951c962714fb17/PropertyKindCalculus/ModuleCard.lean)
+- `analysis`: [`ForPhysLib/CaseStudies/HarmonicOscillator.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/33faacefc880eff467f43c23ab951c962714fb17/ForPhysLib/CaseStudies/HarmonicOscillator.lean)
+- `analysis`: [`ForPhysLib/CaseStudies/HarmonicOscillator/Attempt1Reals.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/33faacefc880eff467f43c23ab951c962714fb17/ForPhysLib/CaseStudies/HarmonicOscillator/Attempt1Reals.lean)
+- `analysis`: [`ForPhysLib/CaseStudies/HarmonicOscillator/Attempt2Dimension.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/33faacefc880eff467f43c23ab951c962714fb17/ForPhysLib/CaseStudies/HarmonicOscillator/Attempt2Dimension.lean)
+- `combinatorics`: [`PropertyKindCalculus/KindGraphD2.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/33faacefc880eff467f43c23ab951c962714fb17/PropertyKindCalculus/KindGraphD2.lean)
+- `combinatorics`: [`PropertyKindCalculus/KindIncidence.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/33faacefc880eff467f43c23ab951c962714fb17/PropertyKindCalculus/KindIncidence.lean)
+- `combinatorics`: [`PropertyKindCalculus/Paradigm/TapeGraph.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/33faacefc880eff467f43c23ab951c962714fb17/PropertyKindCalculus/Paradigm/TapeGraph.lean)
+- `formalized-papers-general`: [`ForPhysLib.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/33faacefc880eff467f43c23ab951c962714fb17/ForPhysLib.lean)
+- `formalized-papers-general`: [`ForPhysLib/Audits.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/33faacefc880eff467f43c23ab951c962714fb17/ForPhysLib/Audits.lean)
+- `formalized-papers-general`: [`ForPhysLib/Audits/Numeral.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/33faacefc880eff467f43c23ab951c962714fb17/ForPhysLib/Audits/Numeral.lean)
+- `linear-representation`: [`tests/PropertyKindCalculus/Tests/Core/Representation.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/33faacefc880eff467f43c23ab951c962714fb17/tests/PropertyKindCalculus/Tests/Core/Representation.lean)
+- `logic-foundations`: [`formathlib/ForMathlib/Logic/Relation/Decidable.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/33faacefc880eff467f43c23ab951c962714fb17/formathlib/ForMathlib/Logic/Relation/Decidable.lean)
+- `tensors-ml-gpu`: [`apps/PropertyKindCalculus/Apps/LutCudaTParity.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/33faacefc880eff467f43c23ab951c962714fb17/apps/PropertyKindCalculus/Apps/LutCudaTParity.lean)
+- `tensors-ml-gpu`: [`torch/PropertyKindCalculus/Torch.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/33faacefc880eff467f43c23ab951c962714fb17/torch/PropertyKindCalculus/Torch.lean)
+- `tensors-ml-gpu`: [`torch/PropertyKindCalculus/Torch/Paradigm/CudaCarrier.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/33faacefc880eff467f43c23ab951c962714fb17/torch/PropertyKindCalculus/Torch/Paradigm/CudaCarrier.lean)
+- `theoretical-physics-quantum-gravity`: [`ForPhysLib/ClassicalMechanics/Audits.lean`](https://github.com/nasa-jpl/PropertyKindCalculus/blob/33faacefc880eff467f43c23ab951c962714fb17/ForPhysLib/ClassicalMechanics/Audits.lean)

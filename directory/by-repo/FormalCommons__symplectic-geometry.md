@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/FormalCommons/symplectic-geometry
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7d68de63c2619b2e8017207ac5f3eceb07b11b7b`
-- **Formal Proof Files:** `4,505` (out of `4,598` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/FormalCommons__symplectic-geometry.jsonl.gz` (57.8 KB)
-- **Upstream Git Size:** `91.08 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-28T00:31:54Z`
+- **Pinned Commit (`main`):** `4f07ade9dd9eabf33cbe0e3fb2ecd7f3a8abcfe2`
+- **Formal Proof Files:** `4,550` (out of `4,643` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/FormalCommons__symplectic-geometry.jsonl.gz` (58.3 KB)
+- **Upstream Git Size:** `91.39 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-28T06:28:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,13 +18,13 @@ python3 scripts/gigalean.py fetch FormalCommons/symplectic-geometry --dest .cach
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 3,446 |
-| [`analysis`](../by-domain/analysis.md) | 497 |
-| [`algebra`](../by-domain/algebra.md) | 175 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 3,483 |
+| [`analysis`](../by-domain/analysis.md) | 499 |
+| [`algebra`](../by-domain/algebra.md) | 177 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 151 |
-| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 72 |
+| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 74 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 72 |
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 36 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 38 |
 | [`category-theory`](../by-domain/category-theory.md) | 34 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 12 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 9 |
@@ -33,13 +33,13 @@ python3 scripts/gigalean.py fetch FormalCommons/symplectic-geometry --dest .cach
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `geometry-topology` | `SymplecticGeometry` | 3,446 |
-| `analysis` | `SymplecticGeometry` | 497 |
-| `algebra` | `SymplecticGeometry` | 175 |
+| `geometry-topology` | `SymplecticGeometry` | 3,483 |
+| `analysis` | `SymplecticGeometry` | 499 |
+| `algebra` | `SymplecticGeometry` | 177 |
 | `linear-representation` | `SymplecticGeometry` | 151 |
-| `algebraic-geometry` | `SymplecticGeometry` | 72 |
+| `algebraic-geometry` | `SymplecticGeometry` | 74 |
 | `measure-dynamics` | `SymplecticGeometry` | 72 |
-| `tactics-meta-infrastructure` | `SymplecticGeometry` | 36 |
+| `tactics-meta-infrastructure` | `SymplecticGeometry` | 38 |
 | `category-theory` | `SymplecticGeometry` | 34 |
 | `combinatorics` | `SymplecticGeometry` | 12 |
 | `logic-foundations` | `SymplecticGeometry` | 9 |
@@ -47,21 +47,21 @@ python3 scripts/gigalean.py fetch FormalCommons/symplectic-geometry --dest .cach
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`SymplecticGeometry/Algebra/BigOperators/Fiber.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/7d68de63c2619b2e8017207ac5f3eceb07b11b7b/SymplecticGeometry/Algebra/BigOperators/Fiber.lean)
-- `algebra`: [`SymplecticGeometry/Algebra/BigOperators/List.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/7d68de63c2619b2e8017207ac5f3eceb07b11b7b/SymplecticGeometry/Algebra/BigOperators/List.lean)
-- `algebra`: [`SymplecticGeometry/Algebra/BigOperators/Module.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/7d68de63c2619b2e8017207ac5f3eceb07b11b7b/SymplecticGeometry/Algebra/BigOperators/Module.lean)
-- `algebraic-geometry`: [`SymplecticGeometry/AlgebraicGeometry/Curves/DualGraph/Closed.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/7d68de63c2619b2e8017207ac5f3eceb07b11b7b/SymplecticGeometry/AlgebraicGeometry/Curves/DualGraph/Closed.lean)
-- `algebraic-geometry`: [`SymplecticGeometry/AlgebraicGeometry/Curves/NodalGluing/AuxiliaryMarks.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/7d68de63c2619b2e8017207ac5f3eceb07b11b7b/SymplecticGeometry/AlgebraicGeometry/Curves/NodalGluing/AuxiliaryMarks.lean)
-- `algebraic-geometry`: [`SymplecticGeometry/AlgebraicGeometry/Curves/NodalGluing/Basic.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/7d68de63c2619b2e8017207ac5f3eceb07b11b7b/SymplecticGeometry/AlgebraicGeometry/Curves/NodalGluing/Basic.lean)
-- `analysis`: [`SymplecticGeometry/Analysis/Analytic/HeatApproximation.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/7d68de63c2619b2e8017207ac5f3eceb07b11b7b/SymplecticGeometry/Analysis/Analytic/HeatApproximation.lean)
-- `analysis`: [`SymplecticGeometry/Analysis/Analytic/Linear.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/7d68de63c2619b2e8017207ac5f3eceb07b11b7b/SymplecticGeometry/Analysis/Analytic/Linear.lean)
-- `analysis`: [`SymplecticGeometry/Analysis/Analytic/Order.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/7d68de63c2619b2e8017207ac5f3eceb07b11b7b/SymplecticGeometry/Analysis/Analytic/Order.lean)
-- `category-theory`: [`SymplecticGeometry/CategoryTheory/Action/Trivial.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/7d68de63c2619b2e8017207ac5f3eceb07b11b7b/SymplecticGeometry/CategoryTheory/Action/Trivial.lean)
-- `category-theory`: [`SymplecticGeometry/CategoryTheory/Adjunction/Unique.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/7d68de63c2619b2e8017207ac5f3eceb07b11b7b/SymplecticGeometry/CategoryTheory/Adjunction/Unique.lean)
-- `category-theory`: [`SymplecticGeometry/CategoryTheory/ConcreteCategory/EqToHom.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/7d68de63c2619b2e8017207ac5f3eceb07b11b7b/SymplecticGeometry/CategoryTheory/ConcreteCategory/EqToHom.lean)
-- `combinatorics`: [`SymplecticGeometry/Combinatorics/ColoringInduction.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/7d68de63c2619b2e8017207ac5f3eceb07b11b7b/SymplecticGeometry/Combinatorics/ColoringInduction.lean)
-- `combinatorics`: [`SymplecticGeometry/Combinatorics/Graph/Serre/Between.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/7d68de63c2619b2e8017207ac5f3eceb07b11b7b/SymplecticGeometry/Combinatorics/Graph/Serre/Between.lean)
-- `combinatorics`: [`SymplecticGeometry/Combinatorics/Graph/Serre/Collapse.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/7d68de63c2619b2e8017207ac5f3eceb07b11b7b/SymplecticGeometry/Combinatorics/Graph/Serre/Collapse.lean)
-- `geometry-topology`: [`SymplecticGeometry/AlgebraicTopology/AlternatingCofaceMapComplex.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/7d68de63c2619b2e8017207ac5f3eceb07b11b7b/SymplecticGeometry/AlgebraicTopology/AlternatingCofaceMapComplex.lean)
-- `geometry-topology`: [`SymplecticGeometry/AlgebraicTopology/Cellular/ComplexProjective/BettiNumber.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/7d68de63c2619b2e8017207ac5f3eceb07b11b7b/SymplecticGeometry/AlgebraicTopology/Cellular/ComplexProjective/BettiNumber.lean)
-- `geometry-topology`: [`SymplecticGeometry/AlgebraicTopology/Cellular/Map.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/7d68de63c2619b2e8017207ac5f3eceb07b11b7b/SymplecticGeometry/AlgebraicTopology/Cellular/Map.lean)
+- `algebra`: [`SymplecticGeometry/Algebra/BigOperators/Fiber.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/4f07ade9dd9eabf33cbe0e3fb2ecd7f3a8abcfe2/SymplecticGeometry/Algebra/BigOperators/Fiber.lean)
+- `algebra`: [`SymplecticGeometry/Algebra/BigOperators/List.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/4f07ade9dd9eabf33cbe0e3fb2ecd7f3a8abcfe2/SymplecticGeometry/Algebra/BigOperators/List.lean)
+- `algebra`: [`SymplecticGeometry/Algebra/BigOperators/Module.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/4f07ade9dd9eabf33cbe0e3fb2ecd7f3a8abcfe2/SymplecticGeometry/Algebra/BigOperators/Module.lean)
+- `algebraic-geometry`: [`SymplecticGeometry/AlgebraicGeometry/Curves/DualGraph/Closed.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/4f07ade9dd9eabf33cbe0e3fb2ecd7f3a8abcfe2/SymplecticGeometry/AlgebraicGeometry/Curves/DualGraph/Closed.lean)
+- `algebraic-geometry`: [`SymplecticGeometry/AlgebraicGeometry/Curves/NodalGluing/AuxiliaryMarks.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/4f07ade9dd9eabf33cbe0e3fb2ecd7f3a8abcfe2/SymplecticGeometry/AlgebraicGeometry/Curves/NodalGluing/AuxiliaryMarks.lean)
+- `algebraic-geometry`: [`SymplecticGeometry/AlgebraicGeometry/Curves/NodalGluing/Basic.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/4f07ade9dd9eabf33cbe0e3fb2ecd7f3a8abcfe2/SymplecticGeometry/AlgebraicGeometry/Curves/NodalGluing/Basic.lean)
+- `analysis`: [`SymplecticGeometry/Analysis/Analytic/HeatApproximation.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/4f07ade9dd9eabf33cbe0e3fb2ecd7f3a8abcfe2/SymplecticGeometry/Analysis/Analytic/HeatApproximation.lean)
+- `analysis`: [`SymplecticGeometry/Analysis/Analytic/Linear.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/4f07ade9dd9eabf33cbe0e3fb2ecd7f3a8abcfe2/SymplecticGeometry/Analysis/Analytic/Linear.lean)
+- `analysis`: [`SymplecticGeometry/Analysis/Analytic/Order.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/4f07ade9dd9eabf33cbe0e3fb2ecd7f3a8abcfe2/SymplecticGeometry/Analysis/Analytic/Order.lean)
+- `category-theory`: [`SymplecticGeometry/CategoryTheory/Action/Trivial.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/4f07ade9dd9eabf33cbe0e3fb2ecd7f3a8abcfe2/SymplecticGeometry/CategoryTheory/Action/Trivial.lean)
+- `category-theory`: [`SymplecticGeometry/CategoryTheory/Adjunction/Unique.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/4f07ade9dd9eabf33cbe0e3fb2ecd7f3a8abcfe2/SymplecticGeometry/CategoryTheory/Adjunction/Unique.lean)
+- `category-theory`: [`SymplecticGeometry/CategoryTheory/ConcreteCategory/EqToHom.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/4f07ade9dd9eabf33cbe0e3fb2ecd7f3a8abcfe2/SymplecticGeometry/CategoryTheory/ConcreteCategory/EqToHom.lean)
+- `combinatorics`: [`SymplecticGeometry/Combinatorics/ColoringInduction.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/4f07ade9dd9eabf33cbe0e3fb2ecd7f3a8abcfe2/SymplecticGeometry/Combinatorics/ColoringInduction.lean)
+- `combinatorics`: [`SymplecticGeometry/Combinatorics/Graph/Serre/Between.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/4f07ade9dd9eabf33cbe0e3fb2ecd7f3a8abcfe2/SymplecticGeometry/Combinatorics/Graph/Serre/Between.lean)
+- `combinatorics`: [`SymplecticGeometry/Combinatorics/Graph/Serre/Collapse.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/4f07ade9dd9eabf33cbe0e3fb2ecd7f3a8abcfe2/SymplecticGeometry/Combinatorics/Graph/Serre/Collapse.lean)
+- `geometry-topology`: [`SymplecticGeometry/AlgebraicTopology/AlternatingCofaceMapComplex.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/4f07ade9dd9eabf33cbe0e3fb2ecd7f3a8abcfe2/SymplecticGeometry/AlgebraicTopology/AlternatingCofaceMapComplex.lean)
+- `geometry-topology`: [`SymplecticGeometry/AlgebraicTopology/Cellular/ComplexProjective/BettiNumber.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/4f07ade9dd9eabf33cbe0e3fb2ecd7f3a8abcfe2/SymplecticGeometry/AlgebraicTopology/Cellular/ComplexProjective/BettiNumber.lean)
+- `geometry-topology`: [`SymplecticGeometry/AlgebraicTopology/Cellular/Map.lean`](https://github.com/FormalCommons/symplectic-geometry/blob/4f07ade9dd9eabf33cbe0e3fb2ecd7f3a8abcfe2/SymplecticGeometry/AlgebraicTopology/Cellular/Map.lean)

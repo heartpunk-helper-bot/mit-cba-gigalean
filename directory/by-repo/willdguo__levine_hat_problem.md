@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/willdguo/levine_hat_problem
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1873254b9f5f532118b605b2bd2dff2ee02022a7`
-- **Formal Proof Files:** `61,833` (out of `62,000` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/willdguo__levine_hat_problem__part01.jsonl.gz`, `index/repos/willdguo__levine_hat_problem__part02.jsonl.gz`, `index/repos/willdguo__levine_hat_problem__part03.jsonl.gz` (469.3 KB)
-- **Upstream Git Size:** `444.42 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T23:05:06Z`
+- **Pinned Commit (`main`):** `8eb35bcf834652cea554276dfb987ec795e423a2`
+- **Formal Proof Files:** `62,257` (out of `62,463` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/willdguo__levine_hat_problem__part01.jsonl.gz`, `index/repos/willdguo__levine_hat_problem__part02.jsonl.gz`, `index/repos/willdguo__levine_hat_problem__part03.jsonl.gz` (472.2 KB)
+- **Upstream Git Size:** `1.28 GB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:28:21Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,10 +18,10 @@ python3 scripts/gigalean.py fetch willdguo/levine_hat_problem --dest .cache/chec
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 61,344 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 61,767 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 177 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 100 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 63 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 64 |
 | [`algebra`](../by-domain/algebra.md) | 53 |
 | [`number-theory`](../by-domain/number-theory.md) | 45 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 30 |
@@ -35,10 +35,10 @@ python3 scripts/gigalean.py fetch willdguo/levine_hat_problem --dest .cache/chec
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `lean formalization` | 61,344 |
+| `formalized-papers-general` | `lean formalization` | 61,767 |
 | `hardware-circuits-zk` | `lean formalization` | 177 |
 | `geometry-topology` | `lean formalization` | 100 |
-| `combinatorics` | `lean formalization` | 63 |
+| `combinatorics` | `lean formalization` | 64 |
 | `algebra` | `lean formalization` | 53 |
 | `number-theory` | `lean formalization` | 45 |
 | `optimization-numerical` | `lean formalization` | 30 |
@@ -51,21 +51,21 @@ python3 scripts/gigalean.py fetch willdguo/levine_hat_problem --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`lean formalization/upper/Levine/BookPairEndpointGroup.lean`](https://github.com/willdguo/levine_hat_problem/blob/1873254b9f5f532118b605b2bd2dff2ee02022a7/lean formalization/upper/Levine/BookPairEndpointGroup.lean)
-- `algebra`: [`lean formalization/upper/Levine/BookPairGroup.lean`](https://github.com/willdguo/levine_hat_problem/blob/1873254b9f5f532118b605b2bd2dff2ee02022a7/lean formalization/upper/Levine/BookPairGroup.lean)
-- `algebra`: [`lean formalization/upper/Levine/BookPairRectFields.lean`](https://github.com/willdguo/levine_hat_problem/blob/1873254b9f5f532118b605b2bd2dff2ee02022a7/lean formalization/upper/Levine/BookPairRectFields.lean)
-- `algebraic-geometry`: [`lean formalization/upper/Levine/ChartWalshSchemeCatalogue.lean`](https://github.com/willdguo/levine_hat_problem/blob/1873254b9f5f532118b605b2bd2dff2ee02022a7/lean formalization/upper/Levine/ChartWalshSchemeCatalogue.lean)
-- `analysis`: [`lean formalization/upper/Levine/CubeFourier.lean`](https://github.com/willdguo/levine_hat_problem/blob/1873254b9f5f532118b605b2bd2dff2ee02022a7/lean formalization/upper/Levine/CubeFourier.lean)
-- `analysis`: [`lean formalization/upper/Levine/PhysicalFourierBounds.lean`](https://github.com/willdguo/levine_hat_problem/blob/1873254b9f5f532118b605b2bd2dff2ee02022a7/lean formalization/upper/Levine/PhysicalFourierBounds.lean)
-- `analysis`: [`lean formalization/upper/Levine/RankEightFourier.lean`](https://github.com/willdguo/levine_hat_problem/blob/1873254b9f5f532118b605b2bd2dff2ee02022a7/lean formalization/upper/Levine/RankEightFourier.lean)
-- `combinatorics`: [`lean formalization/upper/Levine/Bipartite.lean`](https://github.com/willdguo/levine_hat_problem/blob/1873254b9f5f532118b605b2bd2dff2ee02022a7/lean formalization/upper/Levine/Bipartite.lean)
-- `combinatorics`: [`lean formalization/upper/Levine/CurrentGraphCounts.lean`](https://github.com/willdguo/levine_hat_problem/blob/1873254b9f5f532118b605b2bd2dff2ee02022a7/lean formalization/upper/Levine/CurrentGraphCounts.lean)
-- `combinatorics`: [`lean formalization/upper/Levine/FiveHatThreeGraphs.lean`](https://github.com/willdguo/levine_hat_problem/blob/1873254b9f5f532118b605b2bd2dff2ee02022a7/lean formalization/upper/Levine/FiveHatThreeGraphs.lean)
-- `computer-science-verification`: [`lean formalization/upper/Levine/TriangleCompression.lean`](https://github.com/willdguo/levine_hat_problem/blob/1873254b9f5f532118b605b2bd2dff2ee02022a7/lean formalization/upper/Levine/TriangleCompression.lean)
-- `formalized-papers-general`: [`lean formalization/Levine.lean`](https://github.com/willdguo/levine_hat_problem/blob/1873254b9f5f532118b605b2bd2dff2ee02022a7/lean formalization/Levine.lean)
-- `formalized-papers-general`: [`lean formalization/Levine/Finite.lean`](https://github.com/willdguo/levine_hat_problem/blob/1873254b9f5f532118b605b2bd2dff2ee02022a7/lean formalization/Levine/Finite.lean)
-- `formalized-papers-general`: [`lean formalization/Levine/Padding.lean`](https://github.com/willdguo/levine_hat_problem/blob/1873254b9f5f532118b605b2bd2dff2ee02022a7/lean formalization/Levine/Padding.lean)
-- `geometry-topology`: [`lean formalization/upper/Levine/AffineCutCompletions.lean`](https://github.com/willdguo/levine_hat_problem/blob/1873254b9f5f532118b605b2bd2dff2ee02022a7/lean formalization/upper/Levine/AffineCutCompletions.lean)
-- `geometry-topology`: [`lean formalization/upper/Levine/AffinePhysicalPrice.lean`](https://github.com/willdguo/levine_hat_problem/blob/1873254b9f5f532118b605b2bd2dff2ee02022a7/lean formalization/upper/Levine/AffinePhysicalPrice.lean)
-- `geometry-topology`: [`lean formalization/upper/Levine/AffinePrefixEleven.lean`](https://github.com/willdguo/levine_hat_problem/blob/1873254b9f5f532118b605b2bd2dff2ee02022a7/lean formalization/upper/Levine/AffinePrefixEleven.lean)
-- `hardware-circuits-zk`: [`lean formalization/upper/Levine/BookPairHashLookup.lean`](https://github.com/willdguo/levine_hat_problem/blob/1873254b9f5f532118b605b2bd2dff2ee02022a7/lean formalization/upper/Levine/BookPairHashLookup.lean)
+- `algebra`: [`lean formalization/upper/Levine/BookPairEndpointGroup.lean`](https://github.com/willdguo/levine_hat_problem/blob/8eb35bcf834652cea554276dfb987ec795e423a2/lean formalization/upper/Levine/BookPairEndpointGroup.lean)
+- `algebra`: [`lean formalization/upper/Levine/BookPairGroup.lean`](https://github.com/willdguo/levine_hat_problem/blob/8eb35bcf834652cea554276dfb987ec795e423a2/lean formalization/upper/Levine/BookPairGroup.lean)
+- `algebra`: [`lean formalization/upper/Levine/BookPairRectFields.lean`](https://github.com/willdguo/levine_hat_problem/blob/8eb35bcf834652cea554276dfb987ec795e423a2/lean formalization/upper/Levine/BookPairRectFields.lean)
+- `algebraic-geometry`: [`lean formalization/upper/Levine/ChartWalshSchemeCatalogue.lean`](https://github.com/willdguo/levine_hat_problem/blob/8eb35bcf834652cea554276dfb987ec795e423a2/lean formalization/upper/Levine/ChartWalshSchemeCatalogue.lean)
+- `analysis`: [`lean formalization/upper/Levine/CubeFourier.lean`](https://github.com/willdguo/levine_hat_problem/blob/8eb35bcf834652cea554276dfb987ec795e423a2/lean formalization/upper/Levine/CubeFourier.lean)
+- `analysis`: [`lean formalization/upper/Levine/PhysicalFourierBounds.lean`](https://github.com/willdguo/levine_hat_problem/blob/8eb35bcf834652cea554276dfb987ec795e423a2/lean formalization/upper/Levine/PhysicalFourierBounds.lean)
+- `analysis`: [`lean formalization/upper/Levine/RankEightFourier.lean`](https://github.com/willdguo/levine_hat_problem/blob/8eb35bcf834652cea554276dfb987ec795e423a2/lean formalization/upper/Levine/RankEightFourier.lean)
+- `combinatorics`: [`lean formalization/upper/Levine/Bipartite.lean`](https://github.com/willdguo/levine_hat_problem/blob/8eb35bcf834652cea554276dfb987ec795e423a2/lean formalization/upper/Levine/Bipartite.lean)
+- `combinatorics`: [`lean formalization/upper/Levine/CurrentGraphCounts.lean`](https://github.com/willdguo/levine_hat_problem/blob/8eb35bcf834652cea554276dfb987ec795e423a2/lean formalization/upper/Levine/CurrentGraphCounts.lean)
+- `combinatorics`: [`lean formalization/upper/Levine/FiveHatThreeGraphs.lean`](https://github.com/willdguo/levine_hat_problem/blob/8eb35bcf834652cea554276dfb987ec795e423a2/lean formalization/upper/Levine/FiveHatThreeGraphs.lean)
+- `computer-science-verification`: [`lean formalization/upper/Levine/TriangleCompression.lean`](https://github.com/willdguo/levine_hat_problem/blob/8eb35bcf834652cea554276dfb987ec795e423a2/lean formalization/upper/Levine/TriangleCompression.lean)
+- `formalized-papers-general`: [`lean formalization/Levine.lean`](https://github.com/willdguo/levine_hat_problem/blob/8eb35bcf834652cea554276dfb987ec795e423a2/lean formalization/Levine.lean)
+- `formalized-papers-general`: [`lean formalization/Levine/Finite.lean`](https://github.com/willdguo/levine_hat_problem/blob/8eb35bcf834652cea554276dfb987ec795e423a2/lean formalization/Levine/Finite.lean)
+- `formalized-papers-general`: [`lean formalization/Levine/Padding.lean`](https://github.com/willdguo/levine_hat_problem/blob/8eb35bcf834652cea554276dfb987ec795e423a2/lean formalization/Levine/Padding.lean)
+- `geometry-topology`: [`lean formalization/upper/Levine/AffineCutCompletions.lean`](https://github.com/willdguo/levine_hat_problem/blob/8eb35bcf834652cea554276dfb987ec795e423a2/lean formalization/upper/Levine/AffineCutCompletions.lean)
+- `geometry-topology`: [`lean formalization/upper/Levine/AffinePhysicalPrice.lean`](https://github.com/willdguo/levine_hat_problem/blob/8eb35bcf834652cea554276dfb987ec795e423a2/lean formalization/upper/Levine/AffinePhysicalPrice.lean)
+- `geometry-topology`: [`lean formalization/upper/Levine/AffinePrefixEleven.lean`](https://github.com/willdguo/levine_hat_problem/blob/8eb35bcf834652cea554276dfb987ec795e423a2/lean formalization/upper/Levine/AffinePrefixEleven.lean)
+- `hardware-circuits-zk`: [`lean formalization/upper/Levine/BookPairHashLookup.lean`](https://github.com/willdguo/levine_hat_problem/blob/8eb35bcf834652cea554276dfb987ec795e423a2/lean formalization/upper/Levine/BookPairHashLookup.lean)

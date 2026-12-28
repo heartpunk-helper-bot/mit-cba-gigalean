@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2a031216736682b665df63788d4bd66ba3b9305d`
 - **Formal Proof Files:** `1,490` (out of `2,982` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/exercism__lean.jsonl.gz` (15.0 KB)
-- **Upstream Git Size:** `1.57 MB` | **Stars:** `5` | **License:** `MIT`
+- **Upstream Git Size:** `1.58 MB` | **Stars:** `5` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:17:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

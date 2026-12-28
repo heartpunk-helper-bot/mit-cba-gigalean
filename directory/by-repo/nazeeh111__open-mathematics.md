@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nazeeh111/open-mathematics
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b8ba4259a63ec33a2e00854c9d54676a85bc93eb`
-- **Formal Proof Files:** `3,190` (out of `11,323` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/nazeeh111__open-mathematics.jsonl.gz` (36.1 KB)
-- **Upstream Git Size:** `3.63 GB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:07:16Z`
+- **Pinned Commit (`main`):** `1a696755b7cd57452e37bed23aa643cbad656983`
+- **Formal Proof Files:** `3,232` (out of `11,394` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/nazeeh111__open-mathematics.jsonl.gz` (36.5 KB)
+- **Upstream Git Size:** `3.64 GB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T05:46:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,9 +18,9 @@ python3 scripts/gigalean.py fetch nazeeh111/open-mathematics --dest .cache/check
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1,936 |
-| [`algebra`](../by-domain/algebra.md) | 1,127 |
-| [`number-theory`](../by-domain/number-theory.md) | 29 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1,952 |
+| [`algebra`](../by-domain/algebra.md) | 1,152 |
+| [`number-theory`](../by-domain/number-theory.md) | 30 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 28 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 16 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 14 |
@@ -36,9 +36,9 @@ python3 scripts/gigalean.py fetch nazeeh111/open-mathematics --dest .cache/check
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `problems` | 1,936 |
-| `algebra` | `problems` | 1,127 |
-| `number-theory` | `problems` | 29 |
+| `tactics-meta-infrastructure` | `problems` | 1,952 |
+| `algebra` | `problems` | 1,152 |
+| `number-theory` | `problems` | 30 |
 | `linear-representation` | `problems` | 28 |
 | `computer-science-verification` | `problems` | 16 |
 | `combinatorics` | `problems` | 14 |
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch nazeeh111/open-mathematics --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`problems/02-formula-avoidability/library-check/StdReplay.lean`](https://github.com/nazeeh111/open-mathematics/blob/b8ba4259a63ec33a2e00854c9d54676a85bc93eb/problems/02-formula-avoidability/library-check/StdReplay.lean)
-- `algebra`: [`problems/05-state-avoidance/resolution/lean/Acceptance.lean`](https://github.com/nazeeh111/open-mathematics/blob/b8ba4259a63ec33a2e00854c9d54676a85bc93eb/problems/05-state-avoidance/resolution/lean/Acceptance.lean)
-- `algebra`: [`problems/05-state-avoidance/resolution/lean/BitWitness.lean`](https://github.com/nazeeh111/open-mathematics/blob/b8ba4259a63ec33a2e00854c9d54676a85bc93eb/problems/05-state-avoidance/resolution/lean/BitWitness.lean)
-- `analysis`: [`problems/27-alon-jaeger-tarsi/formal/MatrixWeights/Wave.lean`](https://github.com/nazeeh111/open-mathematics/blob/b8ba4259a63ec33a2e00854c9d54676a85bc93eb/problems/27-alon-jaeger-tarsi/formal/MatrixWeights/Wave.lean)
-- `analysis`: [`problems/balan-wang/symmetry/HarmonicCertificates.lean`](https://github.com/nazeeh111/open-mathematics/blob/b8ba4259a63ec33a2e00854c9d54676a85bc93eb/problems/balan-wang/symmetry/HarmonicCertificates.lean)
-- `combinatorics`: [`problems/10-golay-pairs/compression/GraphSymmetry.lean`](https://github.com/nazeeh111/open-mathematics/blob/b8ba4259a63ec33a2e00854c9d54676a85bc93eb/problems/10-golay-pairs/compression/GraphSymmetry.lean)
-- `combinatorics`: [`problems/23-decision-tree-learning/barrier/lean/Direct/EdgeGateMatching.lean`](https://github.com/nazeeh111/open-mathematics/blob/b8ba4259a63ec33a2e00854c9d54676a85bc93eb/problems/23-decision-tree-learning/barrier/lean/Direct/EdgeGateMatching.lean)
-- `combinatorics`: [`problems/23-decision-tree-learning/barrier/lean/Direct/Graphs.lean`](https://github.com/nazeeh111/open-mathematics/blob/b8ba4259a63ec33a2e00854c9d54676a85bc93eb/problems/23-decision-tree-learning/barrier/lean/Direct/Graphs.lean)
-- `computer-science-verification`: [`problems/05-state-avoidance/resolution/lean/Automaton.lean`](https://github.com/nazeeh111/open-mathematics/blob/b8ba4259a63ec33a2e00854c9d54676a85bc93eb/problems/05-state-avoidance/resolution/lean/Automaton.lean)
-- `computer-science-verification`: [`problems/05-state-avoidance/resolution/lean/AutomatonFin.lean`](https://github.com/nazeeh111/open-mathematics/blob/b8ba4259a63ec33a2e00854c9d54676a85bc93eb/problems/05-state-avoidance/resolution/lean/AutomatonFin.lean)
-- `computer-science-verification`: [`problems/05-state-avoidance/resolution/lean/AutomatonWord.lean`](https://github.com/nazeeh111/open-mathematics/blob/b8ba4259a63ec33a2e00854c9d54676a85bc93eb/problems/05-state-avoidance/resolution/lean/AutomatonWord.lean)
-- `geometry-topology`: [`problems/06-extremal-persistence/homology/Acceptance.lean`](https://github.com/nazeeh111/open-mathematics/blob/b8ba4259a63ec33a2e00854c9d54676a85bc93eb/problems/06-extremal-persistence/homology/Acceptance.lean)
-- `geometry-topology`: [`problems/06-extremal-persistence/homology/Extremal.lean`](https://github.com/nazeeh111/open-mathematics/blob/b8ba4259a63ec33a2e00854c9d54676a85bc93eb/problems/06-extremal-persistence/homology/Extremal.lean)
-- `geometry-topology`: [`problems/06-extremal-persistence/homology/FlagHomology.lean`](https://github.com/nazeeh111/open-mathematics/blob/b8ba4259a63ec33a2e00854c9d54676a85bc93eb/problems/06-extremal-persistence/homology/FlagHomology.lean)
-- `information-game-theory`: [`problems/23-decision-tree-learning/barrier/lean/Direct/CompareEntropy.lean`](https://github.com/nazeeh111/open-mathematics/blob/b8ba4259a63ec33a2e00854c9d54676a85bc93eb/problems/23-decision-tree-learning/barrier/lean/Direct/CompareEntropy.lean)
-- `information-game-theory`: [`problems/23-decision-tree-learning/barrier/lean/Direct/TwinCapacity.lean`](https://github.com/nazeeh111/open-mathematics/blob/b8ba4259a63ec33a2e00854c9d54676a85bc93eb/problems/23-decision-tree-learning/barrier/lean/Direct/TwinCapacity.lean)
-- `information-game-theory`: [`problems/37-even-cycle-decompositions/splits/lean/Capacity.lean`](https://github.com/nazeeh111/open-mathematics/blob/b8ba4259a63ec33a2e00854c9d54676a85bc93eb/problems/37-even-cycle-decompositions/splits/lean/Capacity.lean)
-- `linear-representation`: [`problems/10-golay-pairs/dyadic/DyadicGram.lean`](https://github.com/nazeeh111/open-mathematics/blob/b8ba4259a63ec33a2e00854c9d54676a85bc93eb/problems/10-golay-pairs/dyadic/DyadicGram.lean)
+- `algebra`: [`problems/02-formula-avoidability/library-check/StdReplay.lean`](https://github.com/nazeeh111/open-mathematics/blob/1a696755b7cd57452e37bed23aa643cbad656983/problems/02-formula-avoidability/library-check/StdReplay.lean)
+- `algebra`: [`problems/05-state-avoidance/resolution/lean/Acceptance.lean`](https://github.com/nazeeh111/open-mathematics/blob/1a696755b7cd57452e37bed23aa643cbad656983/problems/05-state-avoidance/resolution/lean/Acceptance.lean)
+- `algebra`: [`problems/05-state-avoidance/resolution/lean/BitWitness.lean`](https://github.com/nazeeh111/open-mathematics/blob/1a696755b7cd57452e37bed23aa643cbad656983/problems/05-state-avoidance/resolution/lean/BitWitness.lean)
+- `analysis`: [`problems/27-alon-jaeger-tarsi/formal/MatrixWeights/Wave.lean`](https://github.com/nazeeh111/open-mathematics/blob/1a696755b7cd57452e37bed23aa643cbad656983/problems/27-alon-jaeger-tarsi/formal/MatrixWeights/Wave.lean)
+- `analysis`: [`problems/balan-wang/symmetry/HarmonicCertificates.lean`](https://github.com/nazeeh111/open-mathematics/blob/1a696755b7cd57452e37bed23aa643cbad656983/problems/balan-wang/symmetry/HarmonicCertificates.lean)
+- `combinatorics`: [`problems/10-golay-pairs/compression/GraphSymmetry.lean`](https://github.com/nazeeh111/open-mathematics/blob/1a696755b7cd57452e37bed23aa643cbad656983/problems/10-golay-pairs/compression/GraphSymmetry.lean)
+- `combinatorics`: [`problems/23-decision-tree-learning/barrier/lean/Direct/EdgeGateMatching.lean`](https://github.com/nazeeh111/open-mathematics/blob/1a696755b7cd57452e37bed23aa643cbad656983/problems/23-decision-tree-learning/barrier/lean/Direct/EdgeGateMatching.lean)
+- `combinatorics`: [`problems/23-decision-tree-learning/barrier/lean/Direct/Graphs.lean`](https://github.com/nazeeh111/open-mathematics/blob/1a696755b7cd57452e37bed23aa643cbad656983/problems/23-decision-tree-learning/barrier/lean/Direct/Graphs.lean)
+- `computer-science-verification`: [`problems/05-state-avoidance/resolution/lean/Automaton.lean`](https://github.com/nazeeh111/open-mathematics/blob/1a696755b7cd57452e37bed23aa643cbad656983/problems/05-state-avoidance/resolution/lean/Automaton.lean)
+- `computer-science-verification`: [`problems/05-state-avoidance/resolution/lean/AutomatonFin.lean`](https://github.com/nazeeh111/open-mathematics/blob/1a696755b7cd57452e37bed23aa643cbad656983/problems/05-state-avoidance/resolution/lean/AutomatonFin.lean)
+- `computer-science-verification`: [`problems/05-state-avoidance/resolution/lean/AutomatonWord.lean`](https://github.com/nazeeh111/open-mathematics/blob/1a696755b7cd57452e37bed23aa643cbad656983/problems/05-state-avoidance/resolution/lean/AutomatonWord.lean)
+- `geometry-topology`: [`problems/06-extremal-persistence/homology/Acceptance.lean`](https://github.com/nazeeh111/open-mathematics/blob/1a696755b7cd57452e37bed23aa643cbad656983/problems/06-extremal-persistence/homology/Acceptance.lean)
+- `geometry-topology`: [`problems/06-extremal-persistence/homology/Extremal.lean`](https://github.com/nazeeh111/open-mathematics/blob/1a696755b7cd57452e37bed23aa643cbad656983/problems/06-extremal-persistence/homology/Extremal.lean)
+- `geometry-topology`: [`problems/06-extremal-persistence/homology/FlagHomology.lean`](https://github.com/nazeeh111/open-mathematics/blob/1a696755b7cd57452e37bed23aa643cbad656983/problems/06-extremal-persistence/homology/FlagHomology.lean)
+- `information-game-theory`: [`problems/23-decision-tree-learning/barrier/lean/Direct/CompareEntropy.lean`](https://github.com/nazeeh111/open-mathematics/blob/1a696755b7cd57452e37bed23aa643cbad656983/problems/23-decision-tree-learning/barrier/lean/Direct/CompareEntropy.lean)
+- `information-game-theory`: [`problems/23-decision-tree-learning/barrier/lean/Direct/TwinCapacity.lean`](https://github.com/nazeeh111/open-mathematics/blob/1a696755b7cd57452e37bed23aa643cbad656983/problems/23-decision-tree-learning/barrier/lean/Direct/TwinCapacity.lean)
+- `information-game-theory`: [`problems/37-even-cycle-decompositions/splits/lean/Capacity.lean`](https://github.com/nazeeh111/open-mathematics/blob/1a696755b7cd57452e37bed23aa643cbad656983/problems/37-even-cycle-decompositions/splits/lean/Capacity.lean)
+- `linear-representation`: [`problems/10-golay-pairs/dyadic/DyadicGram.lean`](https://github.com/nazeeh111/open-mathematics/blob/1a696755b7cd57452e37bed23aa643cbad656983/problems/10-golay-pairs/dyadic/DyadicGram.lean)
