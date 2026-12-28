@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DavidFox998/steward-counting
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1b7549b7185209e856672088effc0f67c5cfbbfd`
-- **Formal Proof Files:** `1,270` (out of `2,920` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `d4f8106c37320797333c437a52ad0d2a62747265`
+- **Formal Proof Files:** `1,272` (out of `2,940` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DavidFox998__steward-counting.jsonl.gz` (12.4 KB)
-- **Upstream Git Size:** `112.35 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `2026-12-27T21:46:59Z`
+- **Upstream Git Size:** `112.77 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `2026-12-28T06:12:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch DavidFox998/steward-counting --dest .cache/che
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1,254 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1,256 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 8 |
 | [`algebra`](../by-domain/algebra.md) | 2 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 2 |
@@ -34,7 +34,7 @@ python3 scripts/gigalean.py fetch DavidFox998/steward-counting --dest .cache/che
 | `tensors-ml-gpu` | `south-america` | 279 |
 | `tensors-ml-gpu` | `Tapestry` | 237 |
 | `tensors-ml-gpu` | `LeningradCodex` | 152 |
-| `tensors-ml-gpu` | `Steward` | 38 |
+| `tensors-ml-gpu` | `Steward` | 40 |
 | `tensors-ml-gpu` | `psych` | 36 |
 | `tensors-ml-gpu` | `Liturgy` | 22 |
 | `tensors-ml-gpu` | `Studies` | 16 |
@@ -53,17 +53,17 @@ python3 scripts/gigalean.py fetch DavidFox998/steward-counting --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Liturgy/WordFields/WordFields.lean`](https://github.com/DavidFox998/steward-counting/blob/1b7549b7185209e856672088effc0f67c5cfbbfd/Liturgy/WordFields/WordFields.lean)
-- `algebra`: [`Steward/Steward/Algebra.lean`](https://github.com/DavidFox998/steward-counting/blob/1b7549b7185209e856672088effc0f67c5cfbbfd/Steward/Steward/Algebra.lean)
-- `combinatorics`: [`Steward/Steward/AddressGraph.lean`](https://github.com/DavidFox998/steward-counting/blob/1b7549b7185209e856672088effc0f67c5cfbbfd/Steward/Steward/AddressGraph.lean)
-- `formalized-papers-general`: [`Steward/examples/Example.lean`](https://github.com/DavidFox998/steward-counting/blob/1b7549b7185209e856672088effc0f67c5cfbbfd/Steward/examples/Example.lean)
-- `formalized-papers-general`: [`Steward/examples/Quickstart.lean`](https://github.com/DavidFox998/steward-counting/blob/1b7549b7185209e856672088effc0f67c5cfbbfd/Steward/examples/Quickstart.lean)
-- `formalized-papers-general`: [`Steward/examples/ScriptureMeasurementAdapter.lean`](https://github.com/DavidFox998/steward-counting/blob/1b7549b7185209e856672088effc0f67c5cfbbfd/Steward/examples/ScriptureMeasurementAdapter.lean)
-- `hardware-circuits-zk`: [`Steward/Steward/Pipeline.lean`](https://github.com/DavidFox998/steward-counting/blob/1b7549b7185209e856672088effc0f67c5cfbbfd/Steward/Steward/Pipeline.lean)
-- `information-game-theory`: [`Steward/Steward/Solomon.lean`](https://github.com/DavidFox998/steward-counting/blob/1b7549b7185209e856672088effc0f67c5cfbbfd/Steward/Steward/Solomon.lean)
-- `measure-dynamics`: [`Steward/Steward/Measure.lean`](https://github.com/DavidFox998/steward-counting/blob/1b7549b7185209e856672088effc0f67c5cfbbfd/Steward/Steward/Measure.lean)
-- `tensors-ml-gpu`: [`Acrostics/AcrosticFramework.lean`](https://github.com/DavidFox998/steward-counting/blob/1b7549b7185209e856672088effc0f67c5cfbbfd/Acrostics/AcrosticFramework.lean)
-- `tensors-ml-gpu`: [`Acrostics/AcrosticPsalms.lean`](https://github.com/DavidFox998/steward-counting/blob/1b7549b7185209e856672088effc0f67c5cfbbfd/Acrostics/AcrosticPsalms.lean)
-- `tensors-ml-gpu`: [`Acrostics/BeyondPsalms/BeyondPsalms.lean`](https://github.com/DavidFox998/steward-counting/blob/1b7549b7185209e856672088effc0f67c5cfbbfd/Acrostics/BeyondPsalms/BeyondPsalms.lean)
-- `theoretical-physics-quantum-gravity`: [`FrancisDeSales/FrancisDeSalesSpots.lean`](https://github.com/DavidFox998/steward-counting/blob/1b7549b7185209e856672088effc0f67c5cfbbfd/FrancisDeSales/FrancisDeSalesSpots.lean)
-- `theoretical-physics-quantum-gravity`: [`LouisDeMontfort/Spots.lean`](https://github.com/DavidFox998/steward-counting/blob/1b7549b7185209e856672088effc0f67c5cfbbfd/LouisDeMontfort/Spots.lean)
+- `algebra`: [`Liturgy/WordFields/WordFields.lean`](https://github.com/DavidFox998/steward-counting/blob/d4f8106c37320797333c437a52ad0d2a62747265/Liturgy/WordFields/WordFields.lean)
+- `algebra`: [`Steward/Steward/Algebra.lean`](https://github.com/DavidFox998/steward-counting/blob/d4f8106c37320797333c437a52ad0d2a62747265/Steward/Steward/Algebra.lean)
+- `combinatorics`: [`Steward/Steward/AddressGraph.lean`](https://github.com/DavidFox998/steward-counting/blob/d4f8106c37320797333c437a52ad0d2a62747265/Steward/Steward/AddressGraph.lean)
+- `formalized-papers-general`: [`Steward/examples/Example.lean`](https://github.com/DavidFox998/steward-counting/blob/d4f8106c37320797333c437a52ad0d2a62747265/Steward/examples/Example.lean)
+- `formalized-papers-general`: [`Steward/examples/Quickstart.lean`](https://github.com/DavidFox998/steward-counting/blob/d4f8106c37320797333c437a52ad0d2a62747265/Steward/examples/Quickstart.lean)
+- `formalized-papers-general`: [`Steward/examples/ScriptureMeasurementAdapter.lean`](https://github.com/DavidFox998/steward-counting/blob/d4f8106c37320797333c437a52ad0d2a62747265/Steward/examples/ScriptureMeasurementAdapter.lean)
+- `hardware-circuits-zk`: [`Steward/Steward/Pipeline.lean`](https://github.com/DavidFox998/steward-counting/blob/d4f8106c37320797333c437a52ad0d2a62747265/Steward/Steward/Pipeline.lean)
+- `information-game-theory`: [`Steward/Steward/Solomon.lean`](https://github.com/DavidFox998/steward-counting/blob/d4f8106c37320797333c437a52ad0d2a62747265/Steward/Steward/Solomon.lean)
+- `measure-dynamics`: [`Steward/Steward/Measure.lean`](https://github.com/DavidFox998/steward-counting/blob/d4f8106c37320797333c437a52ad0d2a62747265/Steward/Steward/Measure.lean)
+- `tensors-ml-gpu`: [`Acrostics/AcrosticFramework.lean`](https://github.com/DavidFox998/steward-counting/blob/d4f8106c37320797333c437a52ad0d2a62747265/Acrostics/AcrosticFramework.lean)
+- `tensors-ml-gpu`: [`Acrostics/AcrosticPsalms.lean`](https://github.com/DavidFox998/steward-counting/blob/d4f8106c37320797333c437a52ad0d2a62747265/Acrostics/AcrosticPsalms.lean)
+- `tensors-ml-gpu`: [`Acrostics/BeyondPsalms/BeyondPsalms.lean`](https://github.com/DavidFox998/steward-counting/blob/d4f8106c37320797333c437a52ad0d2a62747265/Acrostics/BeyondPsalms/BeyondPsalms.lean)
+- `theoretical-physics-quantum-gravity`: [`FrancisDeSales/FrancisDeSalesSpots.lean`](https://github.com/DavidFox998/steward-counting/blob/d4f8106c37320797333c437a52ad0d2a62747265/FrancisDeSales/FrancisDeSalesSpots.lean)
+- `theoretical-physics-quantum-gravity`: [`LouisDeMontfort/Spots.lean`](https://github.com/DavidFox998/steward-counting/blob/d4f8106c37320797333c437a52ad0d2a62747265/LouisDeMontfort/Spots.lean)

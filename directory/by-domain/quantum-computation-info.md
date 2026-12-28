@@ -2,8 +2,8 @@
 
 Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.
 
-- **Total Formal Files:** `48,505`
-- **Contributing Repositories:** `308`
+- **Total Formal Files:** `48,605`
+- **Contributing Repositories:** `319`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain quantum-computation-info`
 
 ## Contributing Repositories
@@ -11,7 +11,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 |---|---:|---:|---|
 | [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 11,039 | 11,039 | `98d8f86b` |
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 9,026 | 9,026 | `0ba5afae` |
-| [`LionSR/FTQCLean`](../by-repo/LionSR__FTQCLean.md) | 4,396 | 6,082 | `2dd6159f` |
+| [`LionSR/FTQCLean`](../by-repo/LionSR__FTQCLean.md) | 4,403 | 6,090 | `c6e6e78d` |
 | [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 2,450 | 2,450 | `454ea02d` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 1,921 | 337,495 | `f92e21f0` |
 | [`VerifiedQC/ForShor`](../by-repo/VerifiedQC__ForShor.md) | 1,688 | 1,963 | `1c34d96e` |
@@ -24,7 +24,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | [`Layr-Labs/shor-ecdlp-lean`](../by-repo/Layr-Labs__shor-ecdlp-lean.md) | 599 | 651 | `8d04e35f` |
 | [`DakeBU/QuantumComputinglib-QuantumComputingBench`](../by-repo/DakeBU__QuantumComputinglib-QuantumComputingBench.md) | 516 | 516 | `795b07ef` |
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 469 | 74,398 | `1bfed6b6` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 439 | 123,119 | `f7c31f60` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 439 | 123,337 | `1e6feb2d` |
 | [`Timeroot/Lean-QuantumInfo`](../by-repo/Timeroot__Lean-QuantumInfo.md) | 410 | 410 | `94d3fdd8` |
 | [`tejasvi/surface-code-matching-threshold-theorem-1-1-lean`](../by-repo/tejasvi__surface-code-matching-threshold-theorem-1-1-lean.md) | 400 | 435 | `0013b580` |
 | [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 378 | 348,276 | `a0acd89e` |
@@ -35,7 +35,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 |---|---:|
 | `Qatlib` | 11,033 |
 | `QuantumAlg` | 9,025 |
-| `FTQCLean` | 4,170 |
+| `FTQCLean` | 4,177 |
 | `QICLean` | 2,437 |
 | `_ports` | 1,826 |
 | `Bloch` | 1,630 |
@@ -48,7 +48,7 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | `ShorECDLP` | 596 |
 | `Development` | 595 |
 | `formal` | 573 |
-| `Root` | 509 |
+| `Root` | 540 |
 | `CFSG` | 462 |
 | `LeanPool` | 443 |
 | `QuantumLib` | 408 |

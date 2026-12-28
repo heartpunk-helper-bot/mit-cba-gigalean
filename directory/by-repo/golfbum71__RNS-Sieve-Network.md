@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/golfbum71/RNS-Sieve-Network
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `be378b963efa657261c67b3a63d1d9e98e770a2c`
+- **Pinned Commit (`main`):** `0333516f4002cbb3a53dcf2ac4258a7ed938c0a9`
 - **Formal Proof Files:** `259` (out of `841` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/golfbum71__RNS-Sieve-Network.jsonl.gz` (3.3 KB)
-- **Upstream Git Size:** `9.12 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T22:56:09Z`
+- **Upstream Git Size:** `9.33 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T05:50:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -47,21 +47,21 @@ python3 scripts/gigalean.py fetch golfbum71/RNS-Sieve-Network --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`RNSNetwork/Nodes/FieldSizeTimes/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/be378b963efa657261c67b3a63d1d9e98e770a2c/RNSNetwork/Nodes/FieldSizeTimes/Conclusions.lean)
-- `algebra`: [`RNSNetwork/Nodes/PolynomialPatterns/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/be378b963efa657261c67b3a63d1d9e98e770a2c/RNSNetwork/Nodes/PolynomialPatterns/Conclusions.lean)
-- `algebra`: [`RNSSolutions/FieldSizeTimes.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/be378b963efa657261c67b3a63d1d9e98e770a2c/RNSSolutions/FieldSizeTimes.lean)
-- `algebraic-geometry`: [`RNSNetwork/Nodes/SmallDivisorPulse/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/be378b963efa657261c67b3a63d1d9e98e770a2c/RNSNetwork/Nodes/SmallDivisorPulse/Conclusions.lean)
-- `algebraic-geometry`: [`RNSSolutions/SmallDivisorPulse.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/be378b963efa657261c67b3a63d1d9e98e770a2c/RNSSolutions/SmallDivisorPulse.lean)
-- `analysis`: [`RNSNetwork/Nodes/BrunAnalytic/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/be378b963efa657261c67b3a63d1d9e98e770a2c/RNSNetwork/Nodes/BrunAnalytic/Conclusions.lean)
-- `analysis`: [`RNSNetwork/Nodes/HardyLittlewood/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/be378b963efa657261c67b3a63d1d9e98e770a2c/RNSNetwork/Nodes/HardyLittlewood/Conclusions.lean)
-- `analysis`: [`RNSSolutions/BrunAnalytic.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/be378b963efa657261c67b3a63d1d9e98e770a2c/RNSSolutions/BrunAnalytic.lean)
-- `combinatorics`: [`RNSNetwork/Nodes/ErdosRankin/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/be378b963efa657261c67b3a63d1d9e98e770a2c/RNSNetwork/Nodes/ErdosRankin/Conclusions.lean)
-- `combinatorics`: [`RNSNetwork/Nodes/ErdosRankinBound/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/be378b963efa657261c67b3a63d1d9e98e770a2c/RNSNetwork/Nodes/ErdosRankinBound/Conclusions.lean)
-- `combinatorics`: [`RNSNetwork/Nodes/ErdosSmallGaps/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/be378b963efa657261c67b3a63d1d9e98e770a2c/RNSNetwork/Nodes/ErdosSmallGaps/Conclusions.lean)
-- `linear-representation`: [`RNSNetwork/Nodes/MaierMatrix/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/be378b963efa657261c67b3a63d1d9e98e770a2c/RNSNetwork/Nodes/MaierMatrix/Conclusions.lean)
-- `linear-representation`: [`RNSSolutions/MaierMatrix.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/be378b963efa657261c67b3a63d1d9e98e770a2c/RNSSolutions/MaierMatrix.lean)
-- `number-theory`: [`RNSNetwork.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/be378b963efa657261c67b3a63d1d9e98e770a2c/RNSNetwork.lean)
-- `number-theory`: [`RNSNetwork/Nodes/Admissibility/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/be378b963efa657261c67b3a63d1d9e98e770a2c/RNSNetwork/Nodes/Admissibility/Conclusions.lean)
-- `number-theory`: [`RNSNetwork/Nodes/AdmissibleTuplesTauCeti/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/be378b963efa657261c67b3a63d1d9e98e770a2c/RNSNetwork/Nodes/AdmissibleTuplesTauCeti/Conclusions.lean)
-- `probability-statistics`: [`RNSNetwork/Nodes/RandomRotation/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/be378b963efa657261c67b3a63d1d9e98e770a2c/RNSNetwork/Nodes/RandomRotation/Conclusions.lean)
-- `probability-statistics`: [`RNSSolutions/RandomRotation.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/be378b963efa657261c67b3a63d1d9e98e770a2c/RNSSolutions/RandomRotation.lean)
+- `algebra`: [`RNSNetwork/Nodes/FieldSizeTimes/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/0333516f4002cbb3a53dcf2ac4258a7ed938c0a9/RNSNetwork/Nodes/FieldSizeTimes/Conclusions.lean)
+- `algebra`: [`RNSNetwork/Nodes/PolynomialPatterns/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/0333516f4002cbb3a53dcf2ac4258a7ed938c0a9/RNSNetwork/Nodes/PolynomialPatterns/Conclusions.lean)
+- `algebra`: [`RNSSolutions/FieldSizeTimes.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/0333516f4002cbb3a53dcf2ac4258a7ed938c0a9/RNSSolutions/FieldSizeTimes.lean)
+- `algebraic-geometry`: [`RNSNetwork/Nodes/SmallDivisorPulse/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/0333516f4002cbb3a53dcf2ac4258a7ed938c0a9/RNSNetwork/Nodes/SmallDivisorPulse/Conclusions.lean)
+- `algebraic-geometry`: [`RNSSolutions/SmallDivisorPulse.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/0333516f4002cbb3a53dcf2ac4258a7ed938c0a9/RNSSolutions/SmallDivisorPulse.lean)
+- `analysis`: [`RNSNetwork/Nodes/BrunAnalytic/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/0333516f4002cbb3a53dcf2ac4258a7ed938c0a9/RNSNetwork/Nodes/BrunAnalytic/Conclusions.lean)
+- `analysis`: [`RNSNetwork/Nodes/HardyLittlewood/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/0333516f4002cbb3a53dcf2ac4258a7ed938c0a9/RNSNetwork/Nodes/HardyLittlewood/Conclusions.lean)
+- `analysis`: [`RNSSolutions/BrunAnalytic.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/0333516f4002cbb3a53dcf2ac4258a7ed938c0a9/RNSSolutions/BrunAnalytic.lean)
+- `combinatorics`: [`RNSNetwork/Nodes/ErdosRankin/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/0333516f4002cbb3a53dcf2ac4258a7ed938c0a9/RNSNetwork/Nodes/ErdosRankin/Conclusions.lean)
+- `combinatorics`: [`RNSNetwork/Nodes/ErdosRankinBound/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/0333516f4002cbb3a53dcf2ac4258a7ed938c0a9/RNSNetwork/Nodes/ErdosRankinBound/Conclusions.lean)
+- `combinatorics`: [`RNSNetwork/Nodes/ErdosSmallGaps/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/0333516f4002cbb3a53dcf2ac4258a7ed938c0a9/RNSNetwork/Nodes/ErdosSmallGaps/Conclusions.lean)
+- `linear-representation`: [`RNSNetwork/Nodes/MaierMatrix/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/0333516f4002cbb3a53dcf2ac4258a7ed938c0a9/RNSNetwork/Nodes/MaierMatrix/Conclusions.lean)
+- `linear-representation`: [`RNSSolutions/MaierMatrix.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/0333516f4002cbb3a53dcf2ac4258a7ed938c0a9/RNSSolutions/MaierMatrix.lean)
+- `number-theory`: [`RNSNetwork.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/0333516f4002cbb3a53dcf2ac4258a7ed938c0a9/RNSNetwork.lean)
+- `number-theory`: [`RNSNetwork/Nodes/Admissibility/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/0333516f4002cbb3a53dcf2ac4258a7ed938c0a9/RNSNetwork/Nodes/Admissibility/Conclusions.lean)
+- `number-theory`: [`RNSNetwork/Nodes/AdmissibleTuplesTauCeti/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/0333516f4002cbb3a53dcf2ac4258a7ed938c0a9/RNSNetwork/Nodes/AdmissibleTuplesTauCeti/Conclusions.lean)
+- `probability-statistics`: [`RNSNetwork/Nodes/RandomRotation/Conclusions.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/0333516f4002cbb3a53dcf2ac4258a7ed938c0a9/RNSNetwork/Nodes/RandomRotation/Conclusions.lean)
+- `probability-statistics`: [`RNSSolutions/RandomRotation.lean`](https://github.com/golfbum71/RNS-Sieve-Network/blob/0333516f4002cbb3a53dcf2ac4258a7ed938c0a9/RNSSolutions/RandomRotation.lean)

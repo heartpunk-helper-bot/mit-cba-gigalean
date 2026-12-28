@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ssm123ssm/statClaim
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31`
-- **Formal Proof Files:** `100` (out of `630` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `e25c59c60010e6ddb29d2356ffdc607cc1bdf118`
+- **Formal Proof Files:** `100` (out of `632` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ssm123ssm__statClaim.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `8.13 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T16:42:54Z`
+- **Upstream Git Size:** `8.22 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T02:34:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -42,20 +42,20 @@ python3 scripts/gigalean.py fetch ssm123ssm/statClaim --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`StatClaim/Foundations/BinomialPolynomial.lean`](https://github.com/ssm123ssm/statClaim/blob/9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31/StatClaim/Foundations/BinomialPolynomial.lean)
-- `algebra`: [`StatClaim/Foundations/PolynomialBound.lean`](https://github.com/ssm123ssm/statClaim/blob/9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31/StatClaim/Foundations/PolynomialBound.lean)
-- `analysis`: [`StatClaim/Methods/McNemarAsymptotic.lean`](https://github.com/ssm123ssm/statClaim/blob/9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31/StatClaim/Methods/McNemarAsymptotic.lean)
-- `analysis`: [`StatClaim/Modules/McNemarAsymptotic.lean`](https://github.com/ssm123ssm/statClaim/blob/9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31/StatClaim/Modules/McNemarAsymptotic.lean)
-- `combinatorics`: [`StatClaim/Modules/Incidence.lean`](https://github.com/ssm123ssm/statClaim/blob/9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31/StatClaim/Modules/Incidence.lean)
-- `computer-science-verification`: [`StatClaim/Semantics/Contracts.lean`](https://github.com/ssm123ssm/statClaim/blob/9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31/StatClaim/Semantics/Contracts.lean)
-- `computer-science-verification`: [`StatClaim/Semantics/Encode.lean`](https://github.com/ssm123ssm/statClaim/blob/9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31/StatClaim/Semantics/Encode.lean)
-- `computer-science-verification`: [`StatClaim/Semantics/Grades.lean`](https://github.com/ssm123ssm/statClaim/blob/9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31/StatClaim/Semantics/Grades.lean)
-- `formalized-papers-general`: [`examples/ConfigurableAlpha.lean`](https://github.com/ssm123ssm/statClaim/blob/9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31/examples/ConfigurableAlpha.lean)
-- `formalized-papers-general`: [`examples/DesignGuarantee.lean`](https://github.com/ssm123ssm/statClaim/blob/9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31/examples/DesignGuarantee.lean)
-- `formalized-papers-general`: [`examples/FisherObjects.lean`](https://github.com/ssm123ssm/statClaim/blob/9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31/examples/FisherObjects.lean)
-- `probability-statistics`: [`StatClaim.lean`](https://github.com/ssm123ssm/statClaim/blob/9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31/StatClaim.lean)
-- `probability-statistics`: [`StatClaim/Core/Objects.lean`](https://github.com/ssm123ssm/statClaim/blob/9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31/StatClaim/Core/Objects.lean)
-- `probability-statistics`: [`StatClaim/Core/Policy.lean`](https://github.com/ssm123ssm/statClaim/blob/9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31/StatClaim/Core/Policy.lean)
-- `tactics-meta-infrastructure`: [`tests/lean/Composition.lean`](https://github.com/ssm123ssm/statClaim/blob/9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31/tests/lean/Composition.lean)
-- `tactics-meta-infrastructure`: [`tests/lean/CoreObjects.lean`](https://github.com/ssm123ssm/statClaim/blob/9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31/tests/lean/CoreObjects.lean)
-- `tactics-meta-infrastructure`: [`tests/lean/Encoding.lean`](https://github.com/ssm123ssm/statClaim/blob/9b7fd9b89d9e73fbafe45048f20c34dcc43a2c31/tests/lean/Encoding.lean)
+- `algebra`: [`StatClaim/Foundations/BinomialPolynomial.lean`](https://github.com/ssm123ssm/statClaim/blob/e25c59c60010e6ddb29d2356ffdc607cc1bdf118/StatClaim/Foundations/BinomialPolynomial.lean)
+- `algebra`: [`StatClaim/Foundations/PolynomialBound.lean`](https://github.com/ssm123ssm/statClaim/blob/e25c59c60010e6ddb29d2356ffdc607cc1bdf118/StatClaim/Foundations/PolynomialBound.lean)
+- `analysis`: [`StatClaim/Methods/McNemarAsymptotic.lean`](https://github.com/ssm123ssm/statClaim/blob/e25c59c60010e6ddb29d2356ffdc607cc1bdf118/StatClaim/Methods/McNemarAsymptotic.lean)
+- `analysis`: [`StatClaim/Modules/McNemarAsymptotic.lean`](https://github.com/ssm123ssm/statClaim/blob/e25c59c60010e6ddb29d2356ffdc607cc1bdf118/StatClaim/Modules/McNemarAsymptotic.lean)
+- `combinatorics`: [`StatClaim/Modules/Incidence.lean`](https://github.com/ssm123ssm/statClaim/blob/e25c59c60010e6ddb29d2356ffdc607cc1bdf118/StatClaim/Modules/Incidence.lean)
+- `computer-science-verification`: [`StatClaim/Semantics/Contracts.lean`](https://github.com/ssm123ssm/statClaim/blob/e25c59c60010e6ddb29d2356ffdc607cc1bdf118/StatClaim/Semantics/Contracts.lean)
+- `computer-science-verification`: [`StatClaim/Semantics/Encode.lean`](https://github.com/ssm123ssm/statClaim/blob/e25c59c60010e6ddb29d2356ffdc607cc1bdf118/StatClaim/Semantics/Encode.lean)
+- `computer-science-verification`: [`StatClaim/Semantics/Grades.lean`](https://github.com/ssm123ssm/statClaim/blob/e25c59c60010e6ddb29d2356ffdc607cc1bdf118/StatClaim/Semantics/Grades.lean)
+- `formalized-papers-general`: [`examples/ConfigurableAlpha.lean`](https://github.com/ssm123ssm/statClaim/blob/e25c59c60010e6ddb29d2356ffdc607cc1bdf118/examples/ConfigurableAlpha.lean)
+- `formalized-papers-general`: [`examples/DesignGuarantee.lean`](https://github.com/ssm123ssm/statClaim/blob/e25c59c60010e6ddb29d2356ffdc607cc1bdf118/examples/DesignGuarantee.lean)
+- `formalized-papers-general`: [`examples/FisherObjects.lean`](https://github.com/ssm123ssm/statClaim/blob/e25c59c60010e6ddb29d2356ffdc607cc1bdf118/examples/FisherObjects.lean)
+- `probability-statistics`: [`StatClaim.lean`](https://github.com/ssm123ssm/statClaim/blob/e25c59c60010e6ddb29d2356ffdc607cc1bdf118/StatClaim.lean)
+- `probability-statistics`: [`StatClaim/Core/Objects.lean`](https://github.com/ssm123ssm/statClaim/blob/e25c59c60010e6ddb29d2356ffdc607cc1bdf118/StatClaim/Core/Objects.lean)
+- `probability-statistics`: [`StatClaim/Core/Policy.lean`](https://github.com/ssm123ssm/statClaim/blob/e25c59c60010e6ddb29d2356ffdc607cc1bdf118/StatClaim/Core/Policy.lean)
+- `tactics-meta-infrastructure`: [`tests/lean/Composition.lean`](https://github.com/ssm123ssm/statClaim/blob/e25c59c60010e6ddb29d2356ffdc607cc1bdf118/tests/lean/Composition.lean)
+- `tactics-meta-infrastructure`: [`tests/lean/CoreObjects.lean`](https://github.com/ssm123ssm/statClaim/blob/e25c59c60010e6ddb29d2356ffdc607cc1bdf118/tests/lean/CoreObjects.lean)
+- `tactics-meta-infrastructure`: [`tests/lean/Encoding.lean`](https://github.com/ssm123ssm/statClaim/blob/e25c59c60010e6ddb29d2356ffdc607cc1bdf118/tests/lean/Encoding.lean)

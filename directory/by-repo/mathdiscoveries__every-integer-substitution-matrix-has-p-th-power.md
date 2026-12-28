@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7a644fc5354fa2c9e1ee2905249a94921e09f1c1`
 - **Formal Proof Files:** `49` (out of `71` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__every-integer-substitution-matrix-has-p-th-power.jsonl.gz` (868 B)
-- **Upstream Git Size:** `254.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `256.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T00:16:11Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Every integer substitution matrix has p-th power I modulo p up to size C(p,2)+2, and one size further iff p | a_2 a_p.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/OathTech/ACL2Lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3532cfed35bdc7b9be4edcf25fec6fad3ac366d8`
-- **Formal Proof Files:** `238` (out of `594` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/OathTech__ACL2Lean.jsonl.gz` (3.0 KB)
-- **Upstream Git Size:** `12.50 MB` | **Stars:** `13` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-25T07:10:35Z`
+- **Pinned Commit (`main`):** `6b03784067bf4554b5ba377f8491d6948b755182`
+- **Formal Proof Files:** `246` (out of `609` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/OathTech__ACL2Lean.jsonl.gz` (3.1 KB)
+- **Upstream Git Size:** `12.88 MB` | **Stars:** `13` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T01:14:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch OathTech/ACL2Lean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 207 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 215 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 18 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 4 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 4 |
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch OathTech/ACL2Lean --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tensors-ml-gpu` | `ACL2Lean` | 117 |
+| `tensors-ml-gpu` | `ACL2Lean` | 125 |
 | `tensors-ml-gpu` | `Tests` | 49 |
 | `tensors-ml-gpu` | `Soundness` | 33 |
 | `computer-science-verification` | `ACL2Lean` | 15 |
@@ -50,20 +50,20 @@ python3 scripts/gigalean.py fetch OathTech/ACL2Lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ACL2Lean/ProofLog/Fields.lean`](https://github.com/OathTech/ACL2Lean/blob/3532cfed35bdc7b9be4edcf25fec6fad3ac366d8/ACL2Lean/ProofLog/Fields.lean)
-- `algebra`: [`ACL2Lean/Replay/Lemmas/TsAlgebra.lean`](https://github.com/OathTech/ACL2Lean/blob/3532cfed35bdc7b9be4edcf25fec6fad3ac366d8/ACL2Lean/Replay/Lemmas/TsAlgebra.lean)
-- `computer-science-verification`: [`ACL2Lean/Imported/Sorting.lean`](https://github.com/OathTech/ACL2Lean/blob/3532cfed35bdc7b9be4edcf25fec6fad3ac366d8/ACL2Lean/Imported/Sorting.lean)
-- `computer-science-verification`: [`ACL2Lean/Imported/SortingBsort.lean`](https://github.com/OathTech/ACL2Lean/blob/3532cfed35bdc7b9be4edcf25fec6fad3ac366d8/ACL2Lean/Imported/SortingBsort.lean)
-- `computer-science-verification`: [`ACL2Lean/Imported/SortingBsortKit.lean`](https://github.com/OathTech/ACL2Lean/blob/3532cfed35bdc7b9be4edcf25fec6fad3ac366d8/ACL2Lean/Imported/SortingBsortKit.lean)
-- `information-game-theory`: [`Tests/Coverage/BN07MutualRecursion.lean`](https://github.com/OathTech/ACL2Lean/blob/3532cfed35bdc7b9be4edcf25fec6fad3ac366d8/Tests/Coverage/BN07MutualRecursion.lean)
-- `logic-foundations`: [`ACL2Lean/Logic.lean`](https://github.com/OathTech/ACL2Lean/blob/3532cfed35bdc7b9be4edcf25fec6fad3ac366d8/ACL2Lean/Logic.lean)
-- `logic-foundations`: [`ACL2Lean/Replay/OrdinalSim.lean`](https://github.com/OathTech/ACL2Lean/blob/3532cfed35bdc7b9be4edcf25fec6fad3ac366d8/ACL2Lean/Replay/OrdinalSim.lean)
-- `logic-foundations`: [`Soundness/Ordinal.lean`](https://github.com/OathTech/ACL2Lean/blob/3532cfed35bdc7b9be4edcf25fec6fad3ac366d8/Soundness/Ordinal.lean)
-- `measure-dynamics`: [`ACL2Lean/Replay/Lemmas/MeasureMu.lean`](https://github.com/OathTech/ACL2Lean/blob/3532cfed35bdc7b9be4edcf25fec6fad3ac366d8/ACL2Lean/Replay/Lemmas/MeasureMu.lean)
-- `measure-dynamics`: [`ACL2Lean/Replay/MeasureTable.lean`](https://github.com/OathTech/ACL2Lean/blob/3532cfed35bdc7b9be4edcf25fec6fad3ac366d8/ACL2Lean/Replay/MeasureTable.lean)
-- `measure-dynamics`: [`Tests/Coverage/BN06Measure.lean`](https://github.com/OathTech/ACL2Lean/blob/3532cfed35bdc7b9be4edcf25fec6fad3ac366d8/Tests/Coverage/BN06Measure.lean)
-- `number-theory`: [`ACL2Lean/Replay/Driver/NodeCore/Congruence.lean`](https://github.com/OathTech/ACL2Lean/blob/3532cfed35bdc7b9be4edcf25fec6fad3ac366d8/ACL2Lean/Replay/Driver/NodeCore/Congruence.lean)
-- `optimization-numerical`: [`ACL2Lean/Replay/Lemmas/DescentExt.lean`](https://github.com/OathTech/ACL2Lean/blob/3532cfed35bdc7b9be4edcf25fec6fad3ac366d8/ACL2Lean/Replay/Lemmas/DescentExt.lean)
-- `tensors-ml-gpu`: [`ACL2Lean.lean`](https://github.com/OathTech/ACL2Lean/blob/3532cfed35bdc7b9be4edcf25fec6fad3ac366d8/ACL2Lean.lean)
-- `tensors-ml-gpu`: [`ACL2Lean/ClauseId.lean`](https://github.com/OathTech/ACL2Lean/blob/3532cfed35bdc7b9be4edcf25fec6fad3ac366d8/ACL2Lean/ClauseId.lean)
-- `tensors-ml-gpu`: [`ACL2Lean/ClauseTree.lean`](https://github.com/OathTech/ACL2Lean/blob/3532cfed35bdc7b9be4edcf25fec6fad3ac366d8/ACL2Lean/ClauseTree.lean)
+- `algebra`: [`ACL2Lean/ProofLog/Fields.lean`](https://github.com/OathTech/ACL2Lean/blob/6b03784067bf4554b5ba377f8491d6948b755182/ACL2Lean/ProofLog/Fields.lean)
+- `algebra`: [`ACL2Lean/Replay/Lemmas/TsAlgebra.lean`](https://github.com/OathTech/ACL2Lean/blob/6b03784067bf4554b5ba377f8491d6948b755182/ACL2Lean/Replay/Lemmas/TsAlgebra.lean)
+- `computer-science-verification`: [`ACL2Lean/Imported/Sorting.lean`](https://github.com/OathTech/ACL2Lean/blob/6b03784067bf4554b5ba377f8491d6948b755182/ACL2Lean/Imported/Sorting.lean)
+- `computer-science-verification`: [`ACL2Lean/Imported/SortingBsort.lean`](https://github.com/OathTech/ACL2Lean/blob/6b03784067bf4554b5ba377f8491d6948b755182/ACL2Lean/Imported/SortingBsort.lean)
+- `computer-science-verification`: [`ACL2Lean/Imported/SortingBsortKit.lean`](https://github.com/OathTech/ACL2Lean/blob/6b03784067bf4554b5ba377f8491d6948b755182/ACL2Lean/Imported/SortingBsortKit.lean)
+- `information-game-theory`: [`Tests/Coverage/BN07MutualRecursion.lean`](https://github.com/OathTech/ACL2Lean/blob/6b03784067bf4554b5ba377f8491d6948b755182/Tests/Coverage/BN07MutualRecursion.lean)
+- `logic-foundations`: [`ACL2Lean/Logic.lean`](https://github.com/OathTech/ACL2Lean/blob/6b03784067bf4554b5ba377f8491d6948b755182/ACL2Lean/Logic.lean)
+- `logic-foundations`: [`ACL2Lean/Replay/OrdinalSim.lean`](https://github.com/OathTech/ACL2Lean/blob/6b03784067bf4554b5ba377f8491d6948b755182/ACL2Lean/Replay/OrdinalSim.lean)
+- `logic-foundations`: [`Soundness/Ordinal.lean`](https://github.com/OathTech/ACL2Lean/blob/6b03784067bf4554b5ba377f8491d6948b755182/Soundness/Ordinal.lean)
+- `measure-dynamics`: [`ACL2Lean/Replay/Lemmas/MeasureMu.lean`](https://github.com/OathTech/ACL2Lean/blob/6b03784067bf4554b5ba377f8491d6948b755182/ACL2Lean/Replay/Lemmas/MeasureMu.lean)
+- `measure-dynamics`: [`ACL2Lean/Replay/MeasureTable.lean`](https://github.com/OathTech/ACL2Lean/blob/6b03784067bf4554b5ba377f8491d6948b755182/ACL2Lean/Replay/MeasureTable.lean)
+- `measure-dynamics`: [`Tests/Coverage/BN06Measure.lean`](https://github.com/OathTech/ACL2Lean/blob/6b03784067bf4554b5ba377f8491d6948b755182/Tests/Coverage/BN06Measure.lean)
+- `number-theory`: [`ACL2Lean/Replay/Driver/NodeCore/Congruence.lean`](https://github.com/OathTech/ACL2Lean/blob/6b03784067bf4554b5ba377f8491d6948b755182/ACL2Lean/Replay/Driver/NodeCore/Congruence.lean)
+- `optimization-numerical`: [`ACL2Lean/Replay/Lemmas/DescentExt.lean`](https://github.com/OathTech/ACL2Lean/blob/6b03784067bf4554b5ba377f8491d6948b755182/ACL2Lean/Replay/Lemmas/DescentExt.lean)
+- `tensors-ml-gpu`: [`ACL2Lean.lean`](https://github.com/OathTech/ACL2Lean/blob/6b03784067bf4554b5ba377f8491d6948b755182/ACL2Lean.lean)
+- `tensors-ml-gpu`: [`ACL2Lean/ClauseId.lean`](https://github.com/OathTech/ACL2Lean/blob/6b03784067bf4554b5ba377f8491d6948b755182/ACL2Lean/ClauseId.lean)
+- `tensors-ml-gpu`: [`ACL2Lean/ClauseTree.lean`](https://github.com/OathTech/ACL2Lean/blob/6b03784067bf4554b5ba377f8491d6948b755182/ACL2Lean/ClauseTree.lean)

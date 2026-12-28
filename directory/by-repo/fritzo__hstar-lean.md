@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fritzo/hstar-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b8e5676d8404adb7c0ea5f5a2961ed27fee7cdf7`
-- **Formal Proof Files:** `973` (out of `1,094` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `981d1ad49866c2a15618d86b3838b237816ced1f`
+- **Formal Proof Files:** `976` (out of `1,097` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fritzo__hstar-lean.jsonl.gz` (11.3 KB)
-- **Upstream Git Size:** `6.82 MB` | **Stars:** `11` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T23:53:32Z`
+- **Upstream Git Size:** `6.88 MB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T03:39:22Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch fritzo/hstar-lean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 729 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 732 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 88 |
 | [`number-theory`](../by-domain/number-theory.md) | 68 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 39 |
@@ -33,7 +33,7 @@ python3 scripts/gigalean.py fetch fritzo/hstar-lean --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `Hstar` | 693 |
+| `computer-science-verification` | `Hstar` | 696 |
 | `probability-statistics` | `Hstar` | 86 |
 | `number-theory` | `Hstar` | 67 |
 | `tensors-ml-gpu` | `Hstar` | 38 |
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch fritzo/hstar-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Hstar/A/BindFieldBoxes.lean`](https://github.com/fritzo/hstar-lean/blob/b8e5676d8404adb7c0ea5f5a2961ed27fee7cdf7/Hstar/A/BindFieldBoxes.lean)
-- `algebra`: [`Hstar/Algebra.lean`](https://github.com/fritzo/hstar-lean/blob/b8e5676d8404adb7c0ea5f5a2961ed27fee7cdf7/Hstar/Algebra.lean)
-- `algebra`: [`Hstar/Archive/PolynomialDisambiguation.lean`](https://github.com/fritzo/hstar-lean/blob/b8e5676d8404adb7c0ea5f5a2961ed27fee7cdf7/Hstar/Archive/PolynomialDisambiguation.lean)
-- `combinatorics`: [`Hstar/PermutationReconstruction.lean`](https://github.com/fritzo/hstar-lean/blob/b8e5676d8404adb7c0ea5f5a2961ed27fee7cdf7/Hstar/PermutationReconstruction.lean)
-- `computer-science-verification`: [`Hstar.lean`](https://github.com/fritzo/hstar-lean/blob/b8e5676d8404adb7c0ea5f5a2961ed27fee7cdf7/Hstar.lean)
-- `computer-science-verification`: [`Hstar/A/Applications.lean`](https://github.com/fritzo/hstar-lean/blob/b8e5676d8404adb7c0ea5f5a2961ed27fee7cdf7/Hstar/A/Applications.lean)
-- `computer-science-verification`: [`Hstar/A/Basis.lean`](https://github.com/fritzo/hstar-lean/blob/b8e5676d8404adb7c0ea5f5a2961ed27fee7cdf7/Hstar/A/Basis.lean)
-- `geometry-topology`: [`Hstar/AffineData.lean`](https://github.com/fritzo/hstar-lean/blob/b8e5676d8404adb7c0ea5f5a2961ed27fee7cdf7/Hstar/AffineData.lean)
-- `geometry-topology`: [`Hstar/AffineData/Basis.lean`](https://github.com/fritzo/hstar-lean/blob/b8e5676d8404adb7c0ea5f5a2961ed27fee7cdf7/Hstar/AffineData/Basis.lean)
-- `geometry-topology`: [`Hstar/AffineData/Extensive.lean`](https://github.com/fritzo/hstar-lean/blob/b8e5676d8404adb7c0ea5f5a2961ed27fee7cdf7/Hstar/AffineData/Extensive.lean)
-- `information-game-theory`: [`Hstar/ArrowDegree.lean`](https://github.com/fritzo/hstar-lean/blob/b8e5676d8404adb7c0ea5f5a2961ed27fee7cdf7/Hstar/ArrowDegree.lean)
-- `information-game-theory`: [`Hstar/ArrowObserver.lean`](https://github.com/fritzo/hstar-lean/blob/b8e5676d8404adb7c0ea5f5a2961ed27fee7cdf7/Hstar/ArrowObserver.lean)
-- `information-game-theory`: [`Hstar/BoolArrowDegree.lean`](https://github.com/fritzo/hstar-lean/blob/b8e5676d8404adb7c0ea5f5a2961ed27fee7cdf7/Hstar/BoolArrowDegree.lean)
-- `linear-representation`: [`Hstar/Oracle/Representation.lean`](https://github.com/fritzo/hstar-lean/blob/b8e5676d8404adb7c0ea5f5a2961ed27fee7cdf7/Hstar/Oracle/Representation.lean)
-- `logic-foundations`: [`Hstar/Archive/TestingLogicComplexity.lean`](https://github.com/fritzo/hstar-lean/blob/b8e5676d8404adb7c0ea5f5a2961ed27fee7cdf7/Hstar/Archive/TestingLogicComplexity.lean)
-- `logic-foundations`: [`Hstar/KappaDomain/ExtLogic.lean`](https://github.com/fritzo/hstar-lean/blob/b8e5676d8404adb7c0ea5f5a2961ed27fee7cdf7/Hstar/KappaDomain/ExtLogic.lean)
-- `logic-foundations`: [`Hstar/Oracle/ClosureOrdinal.lean`](https://github.com/fritzo/hstar-lean/blob/b8e5676d8404adb7c0ea5f5a2961ed27fee7cdf7/Hstar/Oracle/ClosureOrdinal.lean)
-- `number-theory`: [`Hstar/Diffusion/GroundCongruence.lean`](https://github.com/fritzo/hstar-lean/blob/b8e5676d8404adb7c0ea5f5a2961ed27fee7cdf7/Hstar/Diffusion/GroundCongruence.lean)
+- `algebra`: [`Hstar/A/BindFieldBoxes.lean`](https://github.com/fritzo/hstar-lean/blob/981d1ad49866c2a15618d86b3838b237816ced1f/Hstar/A/BindFieldBoxes.lean)
+- `algebra`: [`Hstar/Algebra.lean`](https://github.com/fritzo/hstar-lean/blob/981d1ad49866c2a15618d86b3838b237816ced1f/Hstar/Algebra.lean)
+- `algebra`: [`Hstar/Archive/PolynomialDisambiguation.lean`](https://github.com/fritzo/hstar-lean/blob/981d1ad49866c2a15618d86b3838b237816ced1f/Hstar/Archive/PolynomialDisambiguation.lean)
+- `combinatorics`: [`Hstar/PermutationReconstruction.lean`](https://github.com/fritzo/hstar-lean/blob/981d1ad49866c2a15618d86b3838b237816ced1f/Hstar/PermutationReconstruction.lean)
+- `computer-science-verification`: [`Hstar.lean`](https://github.com/fritzo/hstar-lean/blob/981d1ad49866c2a15618d86b3838b237816ced1f/Hstar.lean)
+- `computer-science-verification`: [`Hstar/A/Applications.lean`](https://github.com/fritzo/hstar-lean/blob/981d1ad49866c2a15618d86b3838b237816ced1f/Hstar/A/Applications.lean)
+- `computer-science-verification`: [`Hstar/A/Basis.lean`](https://github.com/fritzo/hstar-lean/blob/981d1ad49866c2a15618d86b3838b237816ced1f/Hstar/A/Basis.lean)
+- `geometry-topology`: [`Hstar/AffineData.lean`](https://github.com/fritzo/hstar-lean/blob/981d1ad49866c2a15618d86b3838b237816ced1f/Hstar/AffineData.lean)
+- `geometry-topology`: [`Hstar/AffineData/Basis.lean`](https://github.com/fritzo/hstar-lean/blob/981d1ad49866c2a15618d86b3838b237816ced1f/Hstar/AffineData/Basis.lean)
+- `geometry-topology`: [`Hstar/AffineData/Extensive.lean`](https://github.com/fritzo/hstar-lean/blob/981d1ad49866c2a15618d86b3838b237816ced1f/Hstar/AffineData/Extensive.lean)
+- `information-game-theory`: [`Hstar/ArrowDegree.lean`](https://github.com/fritzo/hstar-lean/blob/981d1ad49866c2a15618d86b3838b237816ced1f/Hstar/ArrowDegree.lean)
+- `information-game-theory`: [`Hstar/ArrowObserver.lean`](https://github.com/fritzo/hstar-lean/blob/981d1ad49866c2a15618d86b3838b237816ced1f/Hstar/ArrowObserver.lean)
+- `information-game-theory`: [`Hstar/BoolArrowDegree.lean`](https://github.com/fritzo/hstar-lean/blob/981d1ad49866c2a15618d86b3838b237816ced1f/Hstar/BoolArrowDegree.lean)
+- `linear-representation`: [`Hstar/Oracle/Representation.lean`](https://github.com/fritzo/hstar-lean/blob/981d1ad49866c2a15618d86b3838b237816ced1f/Hstar/Oracle/Representation.lean)
+- `logic-foundations`: [`Hstar/Archive/TestingLogicComplexity.lean`](https://github.com/fritzo/hstar-lean/blob/981d1ad49866c2a15618d86b3838b237816ced1f/Hstar/Archive/TestingLogicComplexity.lean)
+- `logic-foundations`: [`Hstar/KappaDomain/ExtLogic.lean`](https://github.com/fritzo/hstar-lean/blob/981d1ad49866c2a15618d86b3838b237816ced1f/Hstar/KappaDomain/ExtLogic.lean)
+- `logic-foundations`: [`Hstar/Oracle/ClosureOrdinal.lean`](https://github.com/fritzo/hstar-lean/blob/981d1ad49866c2a15618d86b3838b237816ced1f/Hstar/Oracle/ClosureOrdinal.lean)
+- `number-theory`: [`Hstar/Diffusion/GroundCongruence.lean`](https://github.com/fritzo/hstar-lean/blob/981d1ad49866c2a15618d86b3838b237816ced1f/Hstar/Diffusion/GroundCongruence.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/BasisResearch/mochi
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9e4e9836276deb97301e9a68a22471f8e6ddf82c`
-- **Formal Proof Files:** `2,697` (out of `4,499` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `5e17b1fdced298cd81b74dd66d4c48b1409a5c4d`
+- **Formal Proof Files:** `2,697` (out of `4,503` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BasisResearch__mochi.jsonl.gz` (26.2 KB)
-- **Upstream Git Size:** `19.19 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T21:31:05Z`
+- **Upstream Git Size:** `19.45 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T05:33:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -50,21 +50,21 @@ python3 scripts/gigalean.py fetch BasisResearch/mochi --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`spec/Mochi/Cold/Group.lean`](https://github.com/BasisResearch/mochi/blob/9e4e9836276deb97301e9a68a22471f8e6ddf82c/spec/Mochi/Cold/Group.lean)
-- `algebra`: [`spec/Mochi/Fields/Basic.lean`](https://github.com/BasisResearch/mochi/blob/9e4e9836276deb97301e9a68a22471f8e6ddf82c/spec/Mochi/Fields/Basic.lean)
-- `algebra`: [`spec/Mochi/Fields/Board.lean`](https://github.com/BasisResearch/mochi/blob/9e4e9836276deb97301e9a68a22471f8e6ddf82c/spec/Mochi/Fields/Board.lean)
-- `combinatorics`: [`spec/Mochi/Facts/Graph.lean`](https://github.com/BasisResearch/mochi/blob/9e4e9836276deb97301e9a68a22471f8e6ddf82c/spec/Mochi/Facts/Graph.lean)
-- `combinatorics`: [`spec/Mochi/Facts/Proof/Graph.lean`](https://github.com/BasisResearch/mochi/blob/9e4e9836276deb97301e9a68a22471f8e6ddf82c/spec/Mochi/Facts/Proof/Graph.lean)
-- `combinatorics`: [`spec/Mochi/Impl/Agent/BuildGraph.lean`](https://github.com/BasisResearch/mochi/blob/9e4e9836276deb97301e9a68a22471f8e6ddf82c/spec/Mochi/Impl/Agent/BuildGraph.lean)
-- `computer-science-verification`: [`machine/kraken/Axioms.lean`](https://github.com/BasisResearch/mochi/blob/9e4e9836276deb97301e9a68a22471f8e6ddf82c/machine/kraken/Axioms.lean)
-- `computer-science-verification`: [`machine/kraken/AxiomsMread.lean`](https://github.com/BasisResearch/mochi/blob/9e4e9836276deb97301e9a68a22471f8e6ddf82c/machine/kraken/AxiomsMread.lean)
-- `computer-science-verification`: [`machine/kraken/CrossCheck.lean`](https://github.com/BasisResearch/mochi/blob/9e4e9836276deb97301e9a68a22471f8e6ddf82c/machine/kraken/CrossCheck.lean)
-- `hardware-circuits-zk`: [`spec/Mochi/Foot/AfterLookup.lean`](https://github.com/BasisResearch/mochi/blob/9e4e9836276deb97301e9a68a22471f8e6ddf82c/spec/Mochi/Foot/AfterLookup.lean)
-- `hardware-circuits-zk`: [`spec/Mochi/Foot/IdLookup.lean`](https://github.com/BasisResearch/mochi/blob/9e4e9836276deb97301e9a68a22471f8e6ddf82c/spec/Mochi/Foot/IdLookup.lean)
-- `information-game-theory`: [`machine/kraken/MochiMread/NumberCapacity.lean`](https://github.com/BasisResearch/mochi/blob/9e4e9836276deb97301e9a68a22471f8e6ddf82c/machine/kraken/MochiMread/NumberCapacity.lean)
-- `information-game-theory`: [`machine/kraken/MochiMread/StringCapacity.lean`](https://github.com/BasisResearch/mochi/blob/9e4e9836276deb97301e9a68a22471f8e6ddf82c/machine/kraken/MochiMread/StringCapacity.lean)
-- `information-game-theory`: [`machine/kraken/MochiMread/StringCapacityWorld.lean`](https://github.com/BasisResearch/mochi/blob/9e4e9836276deb97301e9a68a22471f8e6ddf82c/machine/kraken/MochiMread/StringCapacityWorld.lean)
-- `linear-representation`: [`machine/kraken/MochiMmap/ConstructorRepresentation.lean`](https://github.com/BasisResearch/mochi/blob/9e4e9836276deb97301e9a68a22471f8e6ddf82c/machine/kraken/MochiMmap/ConstructorRepresentation.lean)
-- `linear-representation`: [`machine/kraken/MochiMread/NumberDigitRepresentation.lean`](https://github.com/BasisResearch/mochi/blob/9e4e9836276deb97301e9a68a22471f8e6ddf82c/machine/kraken/MochiMread/NumberDigitRepresentation.lean)
-- `linear-representation`: [`machine/kraken/MochiMread/NumberRepresentationLoop.lean`](https://github.com/BasisResearch/mochi/blob/9e4e9836276deb97301e9a68a22471f8e6ddf82c/machine/kraken/MochiMread/NumberRepresentationLoop.lean)
-- `logic-foundations`: [`machine/kraken/MochiMread/TextLogic.lean`](https://github.com/BasisResearch/mochi/blob/9e4e9836276deb97301e9a68a22471f8e6ddf82c/machine/kraken/MochiMread/TextLogic.lean)
+- `algebra`: [`spec/Mochi/Cold/Group.lean`](https://github.com/BasisResearch/mochi/blob/5e17b1fdced298cd81b74dd66d4c48b1409a5c4d/spec/Mochi/Cold/Group.lean)
+- `algebra`: [`spec/Mochi/Fields/Basic.lean`](https://github.com/BasisResearch/mochi/blob/5e17b1fdced298cd81b74dd66d4c48b1409a5c4d/spec/Mochi/Fields/Basic.lean)
+- `algebra`: [`spec/Mochi/Fields/Board.lean`](https://github.com/BasisResearch/mochi/blob/5e17b1fdced298cd81b74dd66d4c48b1409a5c4d/spec/Mochi/Fields/Board.lean)
+- `combinatorics`: [`spec/Mochi/Facts/Graph.lean`](https://github.com/BasisResearch/mochi/blob/5e17b1fdced298cd81b74dd66d4c48b1409a5c4d/spec/Mochi/Facts/Graph.lean)
+- `combinatorics`: [`spec/Mochi/Facts/Proof/Graph.lean`](https://github.com/BasisResearch/mochi/blob/5e17b1fdced298cd81b74dd66d4c48b1409a5c4d/spec/Mochi/Facts/Proof/Graph.lean)
+- `combinatorics`: [`spec/Mochi/Impl/Agent/BuildGraph.lean`](https://github.com/BasisResearch/mochi/blob/5e17b1fdced298cd81b74dd66d4c48b1409a5c4d/spec/Mochi/Impl/Agent/BuildGraph.lean)
+- `computer-science-verification`: [`machine/kraken/Axioms.lean`](https://github.com/BasisResearch/mochi/blob/5e17b1fdced298cd81b74dd66d4c48b1409a5c4d/machine/kraken/Axioms.lean)
+- `computer-science-verification`: [`machine/kraken/AxiomsMread.lean`](https://github.com/BasisResearch/mochi/blob/5e17b1fdced298cd81b74dd66d4c48b1409a5c4d/machine/kraken/AxiomsMread.lean)
+- `computer-science-verification`: [`machine/kraken/CrossCheck.lean`](https://github.com/BasisResearch/mochi/blob/5e17b1fdced298cd81b74dd66d4c48b1409a5c4d/machine/kraken/CrossCheck.lean)
+- `hardware-circuits-zk`: [`spec/Mochi/Foot/AfterLookup.lean`](https://github.com/BasisResearch/mochi/blob/5e17b1fdced298cd81b74dd66d4c48b1409a5c4d/spec/Mochi/Foot/AfterLookup.lean)
+- `hardware-circuits-zk`: [`spec/Mochi/Foot/IdLookup.lean`](https://github.com/BasisResearch/mochi/blob/5e17b1fdced298cd81b74dd66d4c48b1409a5c4d/spec/Mochi/Foot/IdLookup.lean)
+- `information-game-theory`: [`machine/kraken/MochiMread/NumberCapacity.lean`](https://github.com/BasisResearch/mochi/blob/5e17b1fdced298cd81b74dd66d4c48b1409a5c4d/machine/kraken/MochiMread/NumberCapacity.lean)
+- `information-game-theory`: [`machine/kraken/MochiMread/StringCapacity.lean`](https://github.com/BasisResearch/mochi/blob/5e17b1fdced298cd81b74dd66d4c48b1409a5c4d/machine/kraken/MochiMread/StringCapacity.lean)
+- `information-game-theory`: [`machine/kraken/MochiMread/StringCapacityWorld.lean`](https://github.com/BasisResearch/mochi/blob/5e17b1fdced298cd81b74dd66d4c48b1409a5c4d/machine/kraken/MochiMread/StringCapacityWorld.lean)
+- `linear-representation`: [`machine/kraken/MochiMmap/ConstructorRepresentation.lean`](https://github.com/BasisResearch/mochi/blob/5e17b1fdced298cd81b74dd66d4c48b1409a5c4d/machine/kraken/MochiMmap/ConstructorRepresentation.lean)
+- `linear-representation`: [`machine/kraken/MochiMread/NumberDigitRepresentation.lean`](https://github.com/BasisResearch/mochi/blob/5e17b1fdced298cd81b74dd66d4c48b1409a5c4d/machine/kraken/MochiMread/NumberDigitRepresentation.lean)
+- `linear-representation`: [`machine/kraken/MochiMread/NumberRepresentationLoop.lean`](https://github.com/BasisResearch/mochi/blob/5e17b1fdced298cd81b74dd66d4c48b1409a5c4d/machine/kraken/MochiMread/NumberRepresentationLoop.lean)
+- `logic-foundations`: [`machine/kraken/MochiMread/TextLogic.lean`](https://github.com/BasisResearch/mochi/blob/5e17b1fdced298cd81b74dd66d4c48b1409a5c4d/machine/kraken/MochiMread/TextLogic.lean)

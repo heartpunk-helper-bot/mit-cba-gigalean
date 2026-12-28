@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/0xbow-io/anon-rpc-rs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`polyglot_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `16ded8a27035e77032aae5a4dc9ce1efd5c24b81`
+- **Pinned Commit (`main`):** `b3b3c3e2b025ede015f10122295cdad27b2aa1e7`
 - **Formal Proof Files:** `1,914` (out of `27,710` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/0xbow-io__anon-rpc-rs.jsonl.gz` (19.5 KB)
-- **Upstream Git Size:** `55.37 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T18:16:00Z`
+- **Upstream Git Size:** `55.38 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T04:34:33Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.lean mathlib).
 
 ## Agent Commands
@@ -41,20 +41,20 @@ python3 scripts/gigalean.py fetch 0xbow-io/anon-rpc-rs --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`libs/ecc/crates/curve25519/lean/Ecc25519/Armv7/Proofs/Field.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/16ded8a27035e77032aae5a4dc9ce1efd5c24b81/libs/ecc/crates/curve25519/lean/Ecc25519/Armv7/Proofs/Field.lean)
-- `algebra`: [`libs/ecc/crates/curve25519/lean/Ecc25519/I686/Proofs/Field.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/16ded8a27035e77032aae5a4dc9ce1efd5c24b81/libs/ecc/crates/curve25519/lean/Ecc25519/I686/Proofs/Field.lean)
-- `algebra`: [`libs/ecc/crates/curve25519/lean/Ecc25519/Proofs/EdwardsField.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/16ded8a27035e77032aae5a4dc9ce1efd5c24b81/libs/ecc/crates/curve25519/lean/Ecc25519/Proofs/EdwardsField.lean)
-- `combinatorics`: [`libs/x509/crates/x509-verify/lean/X509Verify/Proofs/PathGraph.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/16ded8a27035e77032aae5a4dc9ce1efd5c24b81/libs/x509/crates/x509-verify/lean/X509Verify/Proofs/PathGraph.lean)
-- `computer-science-verification`: [`libs/aead/crates/aes-gcm/lean/AesGcm/Android/Funs.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/16ded8a27035e77032aae5a4dc9ce1efd5c24b81/libs/aead/crates/aes-gcm/lean/AesGcm/Android/Funs.lean)
-- `computer-science-verification`: [`libs/aead/crates/aes-gcm/lean/AesGcm/Android/FunsExternal.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/16ded8a27035e77032aae5a4dc9ce1efd5c24b81/libs/aead/crates/aes-gcm/lean/AesGcm/Android/FunsExternal.lean)
-- `computer-science-verification`: [`libs/aead/crates/aes-gcm/lean/AesGcm/Android/Types.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/16ded8a27035e77032aae5a4dc9ce1efd5c24b81/libs/aead/crates/aes-gcm/lean/AesGcm/Android/Types.lean)
-- `formalized-papers-general`: [`libs/aead/crates/aead-ciphers/lean/AeadCiphers/Audit.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/16ded8a27035e77032aae5a4dc9ce1efd5c24b81/libs/aead/crates/aead-ciphers/lean/AeadCiphers/Audit.lean)
-- `formalized-papers-general`: [`libs/aead/crates/aead-ciphers/lean/AeadCiphers/Funs.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/16ded8a27035e77032aae5a4dc9ce1efd5c24b81/libs/aead/crates/aead-ciphers/lean/AeadCiphers/Funs.lean)
-- `formalized-papers-general`: [`libs/aead/crates/aead-ciphers/lean/AeadCiphers/FunsExternal.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/16ded8a27035e77032aae5a4dc9ce1efd5c24b81/libs/aead/crates/aead-ciphers/lean/AeadCiphers/FunsExternal.lean)
-- `number-theory`: [`libs/ecc/crates/curve25519/lean/Ecc25519/Proofs/Primes.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/16ded8a27035e77032aae5a4dc9ce1efd5c24b81/libs/ecc/crates/curve25519/lean/Ecc25519/Proofs/Primes.lean)
-- `number-theory`: [`libs/ecc/crates/k256/lean/EccK256/Proofs/Primes.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/16ded8a27035e77032aae5a4dc9ce1efd5c24b81/libs/ecc/crates/k256/lean/EccK256/Proofs/Primes.lean)
-- `number-theory`: [`libs/ecc/crates/p256/lean/EccP256/Proofs/Primes.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/16ded8a27035e77032aae5a4dc9ce1efd5c24b81/libs/ecc/crates/p256/lean/EccP256/Proofs/Primes.lean)
-- `tactics-meta-infrastructure`: [`crates/anon-rpc-tor/lean/AnonRpcTor/Android/Funs.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/16ded8a27035e77032aae5a4dc9ce1efd5c24b81/crates/anon-rpc-tor/lean/AnonRpcTor/Android/Funs.lean)
-- `tactics-meta-infrastructure`: [`crates/anon-rpc-tor/lean/AnonRpcTor/Android/FunsExternal.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/16ded8a27035e77032aae5a4dc9ce1efd5c24b81/crates/anon-rpc-tor/lean/AnonRpcTor/Android/FunsExternal.lean)
-- `tactics-meta-infrastructure`: [`crates/anon-rpc-tor/lean/AnonRpcTor/Android/Proofs/Carried.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/16ded8a27035e77032aae5a4dc9ce1efd5c24b81/crates/anon-rpc-tor/lean/AnonRpcTor/Android/Proofs/Carried.lean)
-- `tensors-ml-gpu`: [`libs/aead/crates/aes-gcm/lean/AesGcm/Proofs/PolyvalPmullKernel.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/16ded8a27035e77032aae5a4dc9ce1efd5c24b81/libs/aead/crates/aes-gcm/lean/AesGcm/Proofs/PolyvalPmullKernel.lean)
+- `algebra`: [`libs/ecc/crates/curve25519/lean/Ecc25519/Armv7/Proofs/Field.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/b3b3c3e2b025ede015f10122295cdad27b2aa1e7/libs/ecc/crates/curve25519/lean/Ecc25519/Armv7/Proofs/Field.lean)
+- `algebra`: [`libs/ecc/crates/curve25519/lean/Ecc25519/I686/Proofs/Field.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/b3b3c3e2b025ede015f10122295cdad27b2aa1e7/libs/ecc/crates/curve25519/lean/Ecc25519/I686/Proofs/Field.lean)
+- `algebra`: [`libs/ecc/crates/curve25519/lean/Ecc25519/Proofs/EdwardsField.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/b3b3c3e2b025ede015f10122295cdad27b2aa1e7/libs/ecc/crates/curve25519/lean/Ecc25519/Proofs/EdwardsField.lean)
+- `combinatorics`: [`libs/x509/crates/x509-verify/lean/X509Verify/Proofs/PathGraph.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/b3b3c3e2b025ede015f10122295cdad27b2aa1e7/libs/x509/crates/x509-verify/lean/X509Verify/Proofs/PathGraph.lean)
+- `computer-science-verification`: [`libs/aead/crates/aes-gcm/lean/AesGcm/Android/Funs.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/b3b3c3e2b025ede015f10122295cdad27b2aa1e7/libs/aead/crates/aes-gcm/lean/AesGcm/Android/Funs.lean)
+- `computer-science-verification`: [`libs/aead/crates/aes-gcm/lean/AesGcm/Android/FunsExternal.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/b3b3c3e2b025ede015f10122295cdad27b2aa1e7/libs/aead/crates/aes-gcm/lean/AesGcm/Android/FunsExternal.lean)
+- `computer-science-verification`: [`libs/aead/crates/aes-gcm/lean/AesGcm/Android/Types.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/b3b3c3e2b025ede015f10122295cdad27b2aa1e7/libs/aead/crates/aes-gcm/lean/AesGcm/Android/Types.lean)
+- `formalized-papers-general`: [`libs/aead/crates/aead-ciphers/lean/AeadCiphers/Audit.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/b3b3c3e2b025ede015f10122295cdad27b2aa1e7/libs/aead/crates/aead-ciphers/lean/AeadCiphers/Audit.lean)
+- `formalized-papers-general`: [`libs/aead/crates/aead-ciphers/lean/AeadCiphers/Funs.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/b3b3c3e2b025ede015f10122295cdad27b2aa1e7/libs/aead/crates/aead-ciphers/lean/AeadCiphers/Funs.lean)
+- `formalized-papers-general`: [`libs/aead/crates/aead-ciphers/lean/AeadCiphers/FunsExternal.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/b3b3c3e2b025ede015f10122295cdad27b2aa1e7/libs/aead/crates/aead-ciphers/lean/AeadCiphers/FunsExternal.lean)
+- `number-theory`: [`libs/ecc/crates/curve25519/lean/Ecc25519/Proofs/Primes.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/b3b3c3e2b025ede015f10122295cdad27b2aa1e7/libs/ecc/crates/curve25519/lean/Ecc25519/Proofs/Primes.lean)
+- `number-theory`: [`libs/ecc/crates/k256/lean/EccK256/Proofs/Primes.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/b3b3c3e2b025ede015f10122295cdad27b2aa1e7/libs/ecc/crates/k256/lean/EccK256/Proofs/Primes.lean)
+- `number-theory`: [`libs/ecc/crates/p256/lean/EccP256/Proofs/Primes.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/b3b3c3e2b025ede015f10122295cdad27b2aa1e7/libs/ecc/crates/p256/lean/EccP256/Proofs/Primes.lean)
+- `tactics-meta-infrastructure`: [`crates/anon-rpc-tor/lean/AnonRpcTor/Android/Funs.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/b3b3c3e2b025ede015f10122295cdad27b2aa1e7/crates/anon-rpc-tor/lean/AnonRpcTor/Android/Funs.lean)
+- `tactics-meta-infrastructure`: [`crates/anon-rpc-tor/lean/AnonRpcTor/Android/FunsExternal.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/b3b3c3e2b025ede015f10122295cdad27b2aa1e7/crates/anon-rpc-tor/lean/AnonRpcTor/Android/FunsExternal.lean)
+- `tactics-meta-infrastructure`: [`crates/anon-rpc-tor/lean/AnonRpcTor/Android/Proofs/Carried.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/b3b3c3e2b025ede015f10122295cdad27b2aa1e7/crates/anon-rpc-tor/lean/AnonRpcTor/Android/Proofs/Carried.lean)
+- `tensors-ml-gpu`: [`libs/aead/crates/aes-gcm/lean/AesGcm/Proofs/PolyvalPmullKernel.lean`](https://github.com/0xbow-io/anon-rpc-rs/blob/b3b3c3e2b025ede015f10122295cdad27b2aa1e7/libs/aead/crates/aes-gcm/lean/AesGcm/Proofs/PolyvalPmullKernel.lean)
