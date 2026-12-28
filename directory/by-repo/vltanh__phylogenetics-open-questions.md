@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a52b35df2cf9e39955e033128988b7b0e90490f6`
 - **Formal Proof Files:** `18,341` (out of `84,501` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vltanh__phylogenetics-open-questions.jsonl.gz` (265.3 KB)
-- **Upstream Git Size:** `985.49 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:10:49Z`
+- **Upstream Git Size:** `996.43 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:19:26Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

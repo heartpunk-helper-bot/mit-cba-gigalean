@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mxym/math
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `033ae6b9f2fc944496b69312f080ab0744a6fbde`
-- **Formal Proof Files:** `5,779` (out of `36,439` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `09893984dc6636d4459fa2c663e7ea6294b6c622`
+- **Formal Proof Files:** `5,779` (out of `37,140` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mxym__math.jsonl.gz` (77.3 KB)
-- **Upstream Git Size:** `609.85 MB` | **Stars:** `3` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:17:21Z`
+- **Upstream Git Size:** `593.24 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:13:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -62,21 +62,21 @@ python3 scripts/gigalean.py fetch mxym/math --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formalizations/appt-high-dimensional-review/APPTReview/SparseScaleAlgebra.lean`](https://github.com/mxym/math/blob/033ae6b9f2fc944496b69312f080ab0744a6fbde/formalizations/appt-high-dimensional-review/APPTReview/SparseScaleAlgebra.lean)
-- `algebra`: [`formalizations/appt-qutrit-purity/APPT/SparsePolynomial.lean`](https://github.com/mxym/math/blob/033ae6b9f2fc944496b69312f080ab0744a6fbde/formalizations/appt-qutrit-purity/APPT/SparsePolynomial.lean)
-- `algebra`: [`formalizations/appt-qutrit-purity/APPT/SparsePolynomialCubic.lean`](https://github.com/mxym/math/blob/033ae6b9f2fc944496b69312f080ab0744a6fbde/formalizations/appt-qutrit-purity/APPT/SparsePolynomialCubic.lean)
-- `analysis`: [`formalizations/appt-high-dimensional-review/APPTReview/AsymptoticUpper.lean`](https://github.com/mxym/math/blob/033ae6b9f2fc944496b69312f080ab0744a6fbde/formalizations/appt-high-dimensional-review/APPTReview/AsymptoticUpper.lean)
-- `analysis`: [`formalizations/appt-high-dimensional-review/APPTReview/EffectiveAsymptotic.lean`](https://github.com/mxym/math/blob/033ae6b9f2fc944496b69312f080ab0744a6fbde/formalizations/appt-high-dimensional-review/APPTReview/EffectiveAsymptotic.lean)
-- `analysis`: [`formalizations/appt-high-dimensional-review/APPTReview/SpectralBaseline.lean`](https://github.com/mxym/math/blob/033ae6b9f2fc944496b69312f080ab0744a6fbde/formalizations/appt-high-dimensional-review/APPTReview/SpectralBaseline.lean)
-- `combinatorics`: [`formalizations/appt-high-dimensional-review/APPTReview/BaselineGraph.lean`](https://github.com/mxym/math/blob/033ae6b9f2fc944496b69312f080ab0744a6fbde/formalizations/appt-high-dimensional-review/APPTReview/BaselineGraph.lean)
-- `combinatorics`: [`formalizations/appt-high-dimensional-review/APPTReview/GraphBounds.lean`](https://github.com/mxym/math/blob/033ae6b9f2fc944496b69312f080ab0744a6fbde/formalizations/appt-high-dimensional-review/APPTReview/GraphBounds.lean)
-- `combinatorics`: [`formalizations/appt-high-dimensional-review/APPTReview/GraphEnergy.lean`](https://github.com/mxym/math/blob/033ae6b9f2fc944496b69312f080ab0744a6fbde/formalizations/appt-high-dimensional-review/APPTReview/GraphEnergy.lean)
-- `computer-science-verification`: [`formalizations/appt-high-dimensional-review/APPTReview/CompressionTrace.lean`](https://github.com/mxym/math/blob/033ae6b9f2fc944496b69312f080ab0744a6fbde/formalizations/appt-high-dimensional-review/APPTReview/CompressionTrace.lean)
-- `computer-science-verification`: [`formalizations/appt-high-dimensional-review/verification/ci-991d4739/APPTReview.lean`](https://github.com/mxym/math/blob/033ae6b9f2fc944496b69312f080ab0744a6fbde/formalizations/appt-high-dimensional-review/verification/ci-991d4739/APPTReview.lean)
-- `computer-science-verification`: [`formalizations/appt-high-dimensional-review/verification/ci-991d4739/APPTReview/Basic.lean`](https://github.com/mxym/math/blob/033ae6b9f2fc944496b69312f080ab0744a6fbde/formalizations/appt-high-dimensional-review/verification/ci-991d4739/APPTReview/Basic.lean)
-- `formalized-papers-general`: [`formalizations/appt-high-dimensional-review/APPTReview.lean`](https://github.com/mxym/math/blob/033ae6b9f2fc944496b69312f080ab0744a6fbde/formalizations/appt-high-dimensional-review/APPTReview.lean)
-- `formalized-papers-general`: [`formalizations/appt-high-dimensional-review/APPTReview/AllDimensionUpper.lean`](https://github.com/mxym/math/blob/033ae6b9f2fc944496b69312f080ab0744a6fbde/formalizations/appt-high-dimensional-review/APPTReview/AllDimensionUpper.lean)
-- `formalized-papers-general`: [`formalizations/appt-high-dimensional-review/APPTReview/Basic.lean`](https://github.com/mxym/math/blob/033ae6b9f2fc944496b69312f080ab0744a6fbde/formalizations/appt-high-dimensional-review/APPTReview/Basic.lean)
-- `hardware-circuits-zk`: [`formalizations/extraction-circuit-completion/Check.lean`](https://github.com/mxym/math/blob/033ae6b9f2fc944496b69312f080ab0744a6fbde/formalizations/extraction-circuit-completion/Check.lean)
-- `hardware-circuits-zk`: [`formalizations/extraction-circuit-completion/CircuitCompletion.lean`](https://github.com/mxym/math/blob/033ae6b9f2fc944496b69312f080ab0744a6fbde/formalizations/extraction-circuit-completion/CircuitCompletion.lean)
-- `hardware-circuits-zk`: [`formalizations/extraction-circuit-completion/CircuitCompletion/ActiveWidth.lean`](https://github.com/mxym/math/blob/033ae6b9f2fc944496b69312f080ab0744a6fbde/formalizations/extraction-circuit-completion/CircuitCompletion/ActiveWidth.lean)
+- `algebra`: [`formalizations/appt-high-dimensional-review/APPTReview/SparseScaleAlgebra.lean`](https://github.com/mxym/math/blob/09893984dc6636d4459fa2c663e7ea6294b6c622/formalizations/appt-high-dimensional-review/APPTReview/SparseScaleAlgebra.lean)
+- `algebra`: [`formalizations/appt-qutrit-purity/APPT/SparsePolynomial.lean`](https://github.com/mxym/math/blob/09893984dc6636d4459fa2c663e7ea6294b6c622/formalizations/appt-qutrit-purity/APPT/SparsePolynomial.lean)
+- `algebra`: [`formalizations/appt-qutrit-purity/APPT/SparsePolynomialCubic.lean`](https://github.com/mxym/math/blob/09893984dc6636d4459fa2c663e7ea6294b6c622/formalizations/appt-qutrit-purity/APPT/SparsePolynomialCubic.lean)
+- `analysis`: [`formalizations/appt-high-dimensional-review/APPTReview/AsymptoticUpper.lean`](https://github.com/mxym/math/blob/09893984dc6636d4459fa2c663e7ea6294b6c622/formalizations/appt-high-dimensional-review/APPTReview/AsymptoticUpper.lean)
+- `analysis`: [`formalizations/appt-high-dimensional-review/APPTReview/EffectiveAsymptotic.lean`](https://github.com/mxym/math/blob/09893984dc6636d4459fa2c663e7ea6294b6c622/formalizations/appt-high-dimensional-review/APPTReview/EffectiveAsymptotic.lean)
+- `analysis`: [`formalizations/appt-high-dimensional-review/APPTReview/SpectralBaseline.lean`](https://github.com/mxym/math/blob/09893984dc6636d4459fa2c663e7ea6294b6c622/formalizations/appt-high-dimensional-review/APPTReview/SpectralBaseline.lean)
+- `combinatorics`: [`formalizations/appt-high-dimensional-review/APPTReview/BaselineGraph.lean`](https://github.com/mxym/math/blob/09893984dc6636d4459fa2c663e7ea6294b6c622/formalizations/appt-high-dimensional-review/APPTReview/BaselineGraph.lean)
+- `combinatorics`: [`formalizations/appt-high-dimensional-review/APPTReview/GraphBounds.lean`](https://github.com/mxym/math/blob/09893984dc6636d4459fa2c663e7ea6294b6c622/formalizations/appt-high-dimensional-review/APPTReview/GraphBounds.lean)
+- `combinatorics`: [`formalizations/appt-high-dimensional-review/APPTReview/GraphEnergy.lean`](https://github.com/mxym/math/blob/09893984dc6636d4459fa2c663e7ea6294b6c622/formalizations/appt-high-dimensional-review/APPTReview/GraphEnergy.lean)
+- `computer-science-verification`: [`formalizations/appt-high-dimensional-review/APPTReview/CompressionTrace.lean`](https://github.com/mxym/math/blob/09893984dc6636d4459fa2c663e7ea6294b6c622/formalizations/appt-high-dimensional-review/APPTReview/CompressionTrace.lean)
+- `computer-science-verification`: [`formalizations/appt-high-dimensional-review/verification/ci-991d4739/APPTReview.lean`](https://github.com/mxym/math/blob/09893984dc6636d4459fa2c663e7ea6294b6c622/formalizations/appt-high-dimensional-review/verification/ci-991d4739/APPTReview.lean)
+- `computer-science-verification`: [`formalizations/appt-high-dimensional-review/verification/ci-991d4739/APPTReview/Basic.lean`](https://github.com/mxym/math/blob/09893984dc6636d4459fa2c663e7ea6294b6c622/formalizations/appt-high-dimensional-review/verification/ci-991d4739/APPTReview/Basic.lean)
+- `formalized-papers-general`: [`formalizations/appt-high-dimensional-review/APPTReview.lean`](https://github.com/mxym/math/blob/09893984dc6636d4459fa2c663e7ea6294b6c622/formalizations/appt-high-dimensional-review/APPTReview.lean)
+- `formalized-papers-general`: [`formalizations/appt-high-dimensional-review/APPTReview/AllDimensionUpper.lean`](https://github.com/mxym/math/blob/09893984dc6636d4459fa2c663e7ea6294b6c622/formalizations/appt-high-dimensional-review/APPTReview/AllDimensionUpper.lean)
+- `formalized-papers-general`: [`formalizations/appt-high-dimensional-review/APPTReview/Basic.lean`](https://github.com/mxym/math/blob/09893984dc6636d4459fa2c663e7ea6294b6c622/formalizations/appt-high-dimensional-review/APPTReview/Basic.lean)
+- `hardware-circuits-zk`: [`formalizations/extraction-circuit-completion/Check.lean`](https://github.com/mxym/math/blob/09893984dc6636d4459fa2c663e7ea6294b6c622/formalizations/extraction-circuit-completion/Check.lean)
+- `hardware-circuits-zk`: [`formalizations/extraction-circuit-completion/CircuitCompletion.lean`](https://github.com/mxym/math/blob/09893984dc6636d4459fa2c663e7ea6294b6c622/formalizations/extraction-circuit-completion/CircuitCompletion.lean)
+- `hardware-circuits-zk`: [`formalizations/extraction-circuit-completion/CircuitCompletion/ActiveWidth.lean`](https://github.com/mxym/math/blob/09893984dc6636d4459fa2c663e7ea6294b6c622/formalizations/extraction-circuit-completion/CircuitCompletion/ActiveWidth.lean)

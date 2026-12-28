@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `09622a89fba1149dfdb3301e46b01e7fcb710e70`
 - **Formal Proof Files:** `37,346` (out of `38,159` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Xuanxuan-Zhao__MathGenome__part01.jsonl.gz`, `index/repos/Xuanxuan-Zhao__MathGenome__part02.jsonl.gz` (486.8 KB)
-- **Upstream Git Size:** `219.96 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T07:27:21Z`
+- **Upstream Git Size:** `233.50 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T12:24:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
