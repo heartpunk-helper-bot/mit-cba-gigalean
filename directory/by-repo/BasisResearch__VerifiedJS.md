@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b6eabd76a1eab6573c0d422db8142869133eabb4`
 - **Formal Proof Files:** `52` (out of `3,015` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BasisResearch__VerifiedJS.jsonl.gz` (806 B)
-- **Upstream Git Size:** `84.64 MB` | **Stars:** `12` | **License:** `Unknown`
+- **Upstream Git Size:** `84.64 MB` | **Stars:** `13` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc6` | **Last Pushed:** `2026-04-12T19:12:16Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 

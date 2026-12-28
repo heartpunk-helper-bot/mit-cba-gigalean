@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/tuza-triangle-cover
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `81720479ef66159a04a3e0be49c5a86aca452718`
+- **Pinned Commit (`main`):** `0222825ce0b49f3badeeab5ed4d62f20515d6c6b`
 - **Formal Proof Files:** `39` (out of `61` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__tuza-triangle-cover.jsonl.gz` (718 B)
-- **Upstream Git Size:** `748.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T05:18:17Z`
+- **Upstream Git Size:** `750.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T06:58:42Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Universal 81/29 Bound for Tuza's Triangle-Cover Conjecture.
 
 ## Agent Commands
@@ -32,12 +32,12 @@ python3 scripts/gigalean.py fetch mathdiscoveries/tuza-triangle-cover --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/tuza-triangle-cover/blob/81720479ef66159a04a3e0be49c5a86aca452718/Challenge.lean)
-- `combinatorics`: [`Solution.lean`](https://github.com/mathdiscoveries/tuza-triangle-cover/blob/81720479ef66159a04a3e0be49c5a86aca452718/Solution.lean)
-- `combinatorics`: [`TuzaBound.lean`](https://github.com/mathdiscoveries/tuza-triangle-cover/blob/81720479ef66159a04a3e0be49c5a86aca452718/TuzaBound.lean)
-- `probability-statistics`: [`TuzaBound/Construction/RandomCover.lean`](https://github.com/mathdiscoveries/tuza-triangle-cover/blob/81720479ef66159a04a3e0be49c5a86aca452718/TuzaBound/Construction/RandomCover.lean)
-- `probability-statistics`: [`TuzaBound/Probability/Arborescence.lean`](https://github.com/mathdiscoveries/tuza-triangle-cover/blob/81720479ef66159a04a3e0be49c5a86aca452718/TuzaBound/Probability/Arborescence.lean)
-- `probability-statistics`: [`TuzaBound/Probability/Average.lean`](https://github.com/mathdiscoveries/tuza-triangle-cover/blob/81720479ef66159a04a3e0be49c5a86aca452718/TuzaBound/Probability/Average.lean)
-- `tactics-meta-infrastructure`: [`TuzaBound/Basic/Arithmetic.lean`](https://github.com/mathdiscoveries/tuza-triangle-cover/blob/81720479ef66159a04a3e0be49c5a86aca452718/TuzaBound/Basic/Arithmetic.lean)
-- `tactics-meta-infrastructure`: [`TuzaBound/Basic/Coloring.lean`](https://github.com/mathdiscoveries/tuza-triangle-cover/blob/81720479ef66159a04a3e0be49c5a86aca452718/TuzaBound/Basic/Coloring.lean)
-- `tactics-meta-infrastructure`: [`TuzaBound/Basic/Geometry.lean`](https://github.com/mathdiscoveries/tuza-triangle-cover/blob/81720479ef66159a04a3e0be49c5a86aca452718/TuzaBound/Basic/Geometry.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/tuza-triangle-cover/blob/0222825ce0b49f3badeeab5ed4d62f20515d6c6b/Challenge.lean)
+- `combinatorics`: [`Solution.lean`](https://github.com/mathdiscoveries/tuza-triangle-cover/blob/0222825ce0b49f3badeeab5ed4d62f20515d6c6b/Solution.lean)
+- `combinatorics`: [`TuzaBound.lean`](https://github.com/mathdiscoveries/tuza-triangle-cover/blob/0222825ce0b49f3badeeab5ed4d62f20515d6c6b/TuzaBound.lean)
+- `probability-statistics`: [`TuzaBound/Construction/RandomCover.lean`](https://github.com/mathdiscoveries/tuza-triangle-cover/blob/0222825ce0b49f3badeeab5ed4d62f20515d6c6b/TuzaBound/Construction/RandomCover.lean)
+- `probability-statistics`: [`TuzaBound/Probability/Arborescence.lean`](https://github.com/mathdiscoveries/tuza-triangle-cover/blob/0222825ce0b49f3badeeab5ed4d62f20515d6c6b/TuzaBound/Probability/Arborescence.lean)
+- `probability-statistics`: [`TuzaBound/Probability/Average.lean`](https://github.com/mathdiscoveries/tuza-triangle-cover/blob/0222825ce0b49f3badeeab5ed4d62f20515d6c6b/TuzaBound/Probability/Average.lean)
+- `tactics-meta-infrastructure`: [`TuzaBound/Basic/Arithmetic.lean`](https://github.com/mathdiscoveries/tuza-triangle-cover/blob/0222825ce0b49f3badeeab5ed4d62f20515d6c6b/TuzaBound/Basic/Arithmetic.lean)
+- `tactics-meta-infrastructure`: [`TuzaBound/Basic/Coloring.lean`](https://github.com/mathdiscoveries/tuza-triangle-cover/blob/0222825ce0b49f3badeeab5ed4d62f20515d6c6b/TuzaBound/Basic/Coloring.lean)
+- `tactics-meta-infrastructure`: [`TuzaBound/Basic/Geometry.lean`](https://github.com/mathdiscoveries/tuza-triangle-cover/blob/0222825ce0b49f3badeeab5ed4d62f20515d6c6b/TuzaBound/Basic/Geometry.lean)

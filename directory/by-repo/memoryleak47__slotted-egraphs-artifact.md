@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `83f2e5bee2b3aa45bf97ef1e3a8abe953790c735`
 - **Formal Proof Files:** `5,573` (out of `5,968` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/memoryleak47__slotted-egraphs-artifact.jsonl.gz` (67.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `18.05 MB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-04-17T12:16:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

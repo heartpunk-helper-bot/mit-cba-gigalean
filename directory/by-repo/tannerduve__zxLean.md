@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ee1b2a407955aefc6f850f1c3dfeb2c6cd91bcd2`
 - **Formal Proof Files:** `25` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tannerduve__zxLean.jsonl.gz` (513 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `192.0 KB` | **Stars:** `6` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.0-rc2` | **Last Pushed:** `2026-03-29T02:08:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

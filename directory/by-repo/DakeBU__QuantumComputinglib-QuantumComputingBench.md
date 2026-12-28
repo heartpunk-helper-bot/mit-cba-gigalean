@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DakeBU/QuantumComputinglib-QuantumComputingBench
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `795b07efc95f09c1f4104f747748222fd924c49b`
-- **Formal Proof Files:** `516` (out of `6,576` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `287dfb7ad50da38142e210d125cadb88cbd2f65f`
+- **Formal Proof Files:** `516` (out of `6,588` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DakeBU__QuantumComputinglib-QuantumComputingBench.jsonl.gz` (8.1 KB)
 - **Upstream Git Size:** `114.40 MB` | **Stars:** `4` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-27T08:40:18Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-28T11:43:21Z`
 - **Notes:** Lean 4 library and benchmark for gate-level block-encoding and oracle-construction certificates.
 
 ## Agent Commands
@@ -36,6 +36,6 @@ python3 scripts/gigalean.py fetch DakeBU/QuantumComputinglib-QuantumComputingBen
 
 ## Sample Module Links (Pinned SHA)
 
-- `quantum-computation-info`: [`ABEISBlueprint.lean`](https://github.com/DakeBU/QuantumComputinglib-QuantumComputingBench/blob/795b07efc95f09c1f4104f747748222fd924c49b/ABEISBlueprint.lean)
-- `quantum-computation-info`: [`ABEISBlueprint/Assembly.lean`](https://github.com/DakeBU/QuantumComputinglib-QuantumComputingBench/blob/795b07efc95f09c1f4104f747748222fd924c49b/ABEISBlueprint/Assembly.lean)
-- `quantum-computation-info`: [`ABEISBlueprint/Blueprint.lean`](https://github.com/DakeBU/QuantumComputinglib-QuantumComputingBench/blob/795b07efc95f09c1f4104f747748222fd924c49b/ABEISBlueprint/Blueprint.lean)
+- `quantum-computation-info`: [`ABEISBlueprint.lean`](https://github.com/DakeBU/QuantumComputinglib-QuantumComputingBench/blob/287dfb7ad50da38142e210d125cadb88cbd2f65f/ABEISBlueprint.lean)
+- `quantum-computation-info`: [`ABEISBlueprint/Assembly.lean`](https://github.com/DakeBU/QuantumComputinglib-QuantumComputingBench/blob/287dfb7ad50da38142e210d125cadb88cbd2f65f/ABEISBlueprint/Assembly.lean)
+- `quantum-computation-info`: [`ABEISBlueprint/Blueprint.lean`](https://github.com/DakeBU/QuantumComputinglib-QuantumComputingBench/blob/287dfb7ad50da38142e210d125cadb88cbd2f65f/ABEISBlueprint/Blueprint.lean)

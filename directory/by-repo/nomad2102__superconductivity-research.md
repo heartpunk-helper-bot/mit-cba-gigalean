@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `967e4a9155772a8c6e03d697799c550d6fe6105b`
 - **Formal Proof Files:** `98` (out of `238` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nomad2102__superconductivity-research.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `1.98 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `12.17 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:11:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

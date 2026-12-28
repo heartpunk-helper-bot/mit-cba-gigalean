@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `55c4d4c2b544f6d1f4cc2f50f29f11119988492e`
 - **Formal Proof Files:** `17` (out of `45` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ATOMSLab__LeanBET.jsonl.gz` (407 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `184.0 KB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-23T17:40:37Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

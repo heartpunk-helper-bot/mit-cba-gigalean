@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cd0c37b20598861e5b9a68f9f33617a51cef45cc`
 - **Formal Proof Files:** `565` (out of `996` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ColombanD__open-source-game-theory.jsonl.gz` (6.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `11.13 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-08T10:22:16Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

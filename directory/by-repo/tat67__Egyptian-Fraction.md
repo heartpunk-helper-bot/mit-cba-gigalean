@@ -5,8 +5,8 @@
 - **Pinned Commit (`claude/squarefree-semiprimes-reciprocal-l715dy`):** `e7d2e000c493431a11809c5bae9f94bcc5c0a3b1`
 - **Formal Proof Files:** `24` (out of `124` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tat67__Egyptian-Fraction.jsonl.gz` (478 B)
-- **Upstream Git Size:** `86.22 MB` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T01:16:56Z`
+- **Upstream Git Size:** `89.34 MB` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T10:11:09Z`
 - **Notes:** Auto-discovered from arXiv:2612.20843 — Integral sums of reciprocals of distinct squarefree semiprimes: The minimum of 47 terms and all representations of 1 wit
 
 ## Agent Commands

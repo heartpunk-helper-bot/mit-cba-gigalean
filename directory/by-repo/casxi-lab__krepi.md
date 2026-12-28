@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/casxi-lab/krepi
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fcc3f0eaf6fedb249bc7fdd8589c1e51ce9c6718`
+- **Pinned Commit (`main`):** `d36116d2f3aafb3dc42c1f83107485a1ac543073`
 - **Formal Proof Files:** `836` (out of `1,603` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/casxi-lab__krepi.jsonl.gz` (8.9 KB)
-- **Upstream Git Size:** `17.71 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:07:14Z`
+- **Upstream Git Size:** `18.43 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T10:35:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,12 +31,12 @@ python3 scripts/gigalean.py fetch casxi-lab/krepi --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`verification/Krepi/Proofs/BudgetLedger/AccountLemmas.lean`](https://github.com/casxi-lab/krepi/blob/fcc3f0eaf6fedb249bc7fdd8589c1e51ce9c6718/verification/Krepi/Proofs/BudgetLedger/AccountLemmas.lean)
-- `computer-science-verification`: [`verification/Krepi/Proofs/BudgetLedger/AdmissionLemmas.lean`](https://github.com/casxi-lab/krepi/blob/fcc3f0eaf6fedb249bc7fdd8589c1e51ce9c6718/verification/Krepi/Proofs/BudgetLedger/AdmissionLemmas.lean)
-- `computer-science-verification`: [`verification/Krepi/Proofs/BudgetLedger/ArithLemmas.lean`](https://github.com/casxi-lab/krepi/blob/fcc3f0eaf6fedb249bc7fdd8589c1e51ce9c6718/verification/Krepi/Proofs/BudgetLedger/ArithLemmas.lean)
-- `formalized-papers-general`: [`xtask/src/formal/fixtures/base/audit/base.lean`](https://github.com/casxi-lab/krepi/blob/fcc3f0eaf6fedb249bc7fdd8589c1e51ce9c6718/xtask/src/formal/fixtures/base/audit/base.lean)
-- `formalized-papers-general`: [`xtask/src/formal/fixtures/base/audit/counter.lean`](https://github.com/casxi-lab/krepi/blob/fcc3f0eaf6fedb249bc7fdd8589c1e51ce9c6718/xtask/src/formal/fixtures/base/audit/counter.lean)
-- `formalized-papers-general`: [`xtask/src/formal/fixtures/base/audit/native.lean`](https://github.com/casxi-lab/krepi/blob/fcc3f0eaf6fedb249bc7fdd8589c1e51ce9c6718/xtask/src/formal/fixtures/base/audit/native.lean)
-- `number-theory`: [`xtask/src/formal/fixtures/base/heartbeats/Krepi/Qualification/Arithmetic.lean`](https://github.com/casxi-lab/krepi/blob/fcc3f0eaf6fedb249bc7fdd8589c1e51ce9c6718/xtask/src/formal/fixtures/base/heartbeats/Krepi/Qualification/Arithmetic.lean)
-- `number-theory`: [`xtask/src/formal/fixtures/extraction/arithmetic/KrepiGen/Qual/Arithmetic/Funs.lean`](https://github.com/casxi-lab/krepi/blob/fcc3f0eaf6fedb249bc7fdd8589c1e51ce9c6718/xtask/src/formal/fixtures/extraction/arithmetic/KrepiGen/Qual/Arithmetic/Funs.lean)
-- `number-theory`: [`xtask/src/formal/fixtures/extraction/arithmetic/KrepiGen/Qual/Arithmetic/Types.lean`](https://github.com/casxi-lab/krepi/blob/fcc3f0eaf6fedb249bc7fdd8589c1e51ce9c6718/xtask/src/formal/fixtures/extraction/arithmetic/KrepiGen/Qual/Arithmetic/Types.lean)
+- `computer-science-verification`: [`verification/Krepi/Proofs/BudgetLedger/AccountLemmas.lean`](https://github.com/casxi-lab/krepi/blob/d36116d2f3aafb3dc42c1f83107485a1ac543073/verification/Krepi/Proofs/BudgetLedger/AccountLemmas.lean)
+- `computer-science-verification`: [`verification/Krepi/Proofs/BudgetLedger/AdmissionLemmas.lean`](https://github.com/casxi-lab/krepi/blob/d36116d2f3aafb3dc42c1f83107485a1ac543073/verification/Krepi/Proofs/BudgetLedger/AdmissionLemmas.lean)
+- `computer-science-verification`: [`verification/Krepi/Proofs/BudgetLedger/ArithLemmas.lean`](https://github.com/casxi-lab/krepi/blob/d36116d2f3aafb3dc42c1f83107485a1ac543073/verification/Krepi/Proofs/BudgetLedger/ArithLemmas.lean)
+- `formalized-papers-general`: [`xtask/src/formal/fixtures/base/audit/base.lean`](https://github.com/casxi-lab/krepi/blob/d36116d2f3aafb3dc42c1f83107485a1ac543073/xtask/src/formal/fixtures/base/audit/base.lean)
+- `formalized-papers-general`: [`xtask/src/formal/fixtures/base/audit/counter.lean`](https://github.com/casxi-lab/krepi/blob/d36116d2f3aafb3dc42c1f83107485a1ac543073/xtask/src/formal/fixtures/base/audit/counter.lean)
+- `formalized-papers-general`: [`xtask/src/formal/fixtures/base/audit/native.lean`](https://github.com/casxi-lab/krepi/blob/d36116d2f3aafb3dc42c1f83107485a1ac543073/xtask/src/formal/fixtures/base/audit/native.lean)
+- `number-theory`: [`xtask/src/formal/fixtures/base/heartbeats/Krepi/Qualification/Arithmetic.lean`](https://github.com/casxi-lab/krepi/blob/d36116d2f3aafb3dc42c1f83107485a1ac543073/xtask/src/formal/fixtures/base/heartbeats/Krepi/Qualification/Arithmetic.lean)
+- `number-theory`: [`xtask/src/formal/fixtures/extraction/arithmetic/KrepiGen/Qual/Arithmetic/Funs.lean`](https://github.com/casxi-lab/krepi/blob/d36116d2f3aafb3dc42c1f83107485a1ac543073/xtask/src/formal/fixtures/extraction/arithmetic/KrepiGen/Qual/Arithmetic/Funs.lean)
+- `number-theory`: [`xtask/src/formal/fixtures/extraction/arithmetic/KrepiGen/Qual/Arithmetic/Types.lean`](https://github.com/casxi-lab/krepi/blob/d36116d2f3aafb3dc42c1f83107485a1ac543073/xtask/src/formal/fixtures/extraction/arithmetic/KrepiGen/Qual/Arithmetic/Types.lean)

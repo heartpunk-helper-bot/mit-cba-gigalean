@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `db271cb1737c2ae448dd3aabefa4f4fed9201bc3`
 - **Formal Proof Files:** `485` (out of `3,020` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vwulf__ettuge.jsonl.gz` (5.4 KB)
-- **Upstream Git Size:** `99.11 MB` | **Stars:** `3` | **License:** `MIT`
+- **Upstream Git Size:** `99.46 MB` | **Stars:** `3` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:26:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

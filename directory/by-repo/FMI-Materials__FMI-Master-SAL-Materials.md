@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e9358db4d41dcba630ef4ce718364e02e52ee5eb`
 - **Formal Proof Files:** `10` (out of `662` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FMI-Materials__FMI-Master-SAL-Materials.jsonl.gz` (350 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `753.23 MB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-09-26T14:13:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

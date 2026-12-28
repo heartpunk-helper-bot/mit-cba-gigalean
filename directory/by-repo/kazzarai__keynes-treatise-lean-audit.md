@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kazzarai/keynes-treatise-lean-audit
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `78eef6bce680839be763ecc7d47eb899c8af4db2`
+- **Pinned Commit (`main`):** `045403f8054683d99fe11bfc05da225411c38c69`
 - **Formal Proof Files:** `94` (out of `1,829` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kazzarai__keynes-treatise-lean-audit.jsonl.gz` (1.3 KB)
 - **Upstream Git Size:** `8.25 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-28T01:01:25Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-28T06:46:45Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -33,9 +33,9 @@ python3 scripts/gigalean.py fetch kazzarai/keynes-treatise-lean-audit --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`phases/keynes_part_v_phase15b_laplace.lean`](https://github.com/kazzarai/keynes-treatise-lean-audit/blob/78eef6bce680839be763ecc7d47eb899c8af4db2/phases/keynes_part_v_phase15b_laplace.lean)
-- `combinatorics`: [`others/tp03/diagram_lattice.lean`](https://github.com/kazzarai/keynes-treatise-lean-audit/blob/78eef6bce680839be763ecc7d47eb899c8af4db2/others/tp03/diagram_lattice.lean)
-- `combinatorics`: [`ramsey/keynes_ramsey_flag.lean`](https://github.com/kazzarai/keynes-treatise-lean-audit/blob/78eef6bce680839be763ecc7d47eb899c8af4db2/ramsey/keynes_ramsey_flag.lean)
-- `probability-statistics`: [`others/boole/boole_1854.lean`](https://github.com/kazzarai/keynes-treatise-lean-audit/blob/78eef6bce680839be763ecc7d47eb899c8af4db2/others/boole/boole_1854.lean)
-- `probability-statistics`: [`others/boole/compare_keynes_56.lean`](https://github.com/kazzarai/keynes-treatise-lean-audit/blob/78eef6bce680839be763ecc7d47eb899c8af4db2/others/boole/compare_keynes_56.lean)
-- `probability-statistics`: [`others/gt12/interval_decision.lean`](https://github.com/kazzarai/keynes-treatise-lean-audit/blob/78eef6bce680839be763ecc7d47eb899c8af4db2/others/gt12/interval_decision.lean)
+- `analysis`: [`phases/keynes_part_v_phase15b_laplace.lean`](https://github.com/kazzarai/keynes-treatise-lean-audit/blob/045403f8054683d99fe11bfc05da225411c38c69/phases/keynes_part_v_phase15b_laplace.lean)
+- `combinatorics`: [`others/tp03/diagram_lattice.lean`](https://github.com/kazzarai/keynes-treatise-lean-audit/blob/045403f8054683d99fe11bfc05da225411c38c69/others/tp03/diagram_lattice.lean)
+- `combinatorics`: [`ramsey/keynes_ramsey_flag.lean`](https://github.com/kazzarai/keynes-treatise-lean-audit/blob/045403f8054683d99fe11bfc05da225411c38c69/ramsey/keynes_ramsey_flag.lean)
+- `probability-statistics`: [`others/boole/boole_1854.lean`](https://github.com/kazzarai/keynes-treatise-lean-audit/blob/045403f8054683d99fe11bfc05da225411c38c69/others/boole/boole_1854.lean)
+- `probability-statistics`: [`others/boole/compare_keynes_56.lean`](https://github.com/kazzarai/keynes-treatise-lean-audit/blob/045403f8054683d99fe11bfc05da225411c38c69/others/boole/compare_keynes_56.lean)
+- `probability-statistics`: [`others/gt12/interval_decision.lean`](https://github.com/kazzarai/keynes-treatise-lean-audit/blob/045403f8054683d99fe11bfc05da225411c38c69/others/gt12/interval_decision.lean)

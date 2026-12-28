@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c43a1d83ced70d94c87d87da79a093288c270bf9`
 - **Formal Proof Files:** `13` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david-christiansen__lean-fkbh-24-2.jsonl.gz` (320 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2024-09-17` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `12.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2024-09-17` | **Last Pushed:** `2024-09-24T11:29:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

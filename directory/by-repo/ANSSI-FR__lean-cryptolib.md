@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `45fbdc118e35d94b03264c193756bdcefb07abf6`
 - **Formal Proof Files:** `11` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ANSSI-FR__lean-cryptolib.jsonl.gz` (349 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.21.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `99.0 KB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.21.0` | **Last Pushed:** `2026-04-01T15:04:54Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

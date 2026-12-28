@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f368e9c2a6c63aa0e56a27eac7cef3423cf5390b`
 - **Formal Proof Files:** `106` (out of `277` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/barislabs__math-research.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `10.96 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `10.99 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-28T06:12:25Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (3 entries) — Repeated final digits of squares in nine exceptional bases.
 

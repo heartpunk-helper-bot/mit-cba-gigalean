@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `172` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ChristianFranchi__Brahman.jsonl.gz` (382 B)
 - **Upstream Git Size:** `4.67 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T22:19:31Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:42:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

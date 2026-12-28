@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f6fe7c4b00026897ce7ef184fb26c654ba6c7e7e`
 - **Formal Proof Files:** `33` (out of `45` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/brown-cs22__CS22-Lean-2025.jsonl.gz` (577 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.4.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `57.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.4.0` | **Last Pushed:** `2025-03-07T16:40:19Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1347b7bc5ed1a68ace363eb610b24d5ca64a8710`
 - **Formal Proof Files:** `47` (out of `51` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chinawat__cpe-frap.jsonl.gz` (612 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.9.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `225.0 KB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.9.0-rc2` | **Last Pushed:** `2024-10-12T14:18:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

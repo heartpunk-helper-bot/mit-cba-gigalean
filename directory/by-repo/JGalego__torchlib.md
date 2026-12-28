@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3aa6b88e5ea5f65fde6a44f19c099b93db22baee`
 - **Formal Proof Files:** `39` (out of `53` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JGalego__torchlib.jsonl.gz` (702 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc4` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.59 MB` | **Stars:** `5` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc4` | **Last Pushed:** `2026-06-23T22:16:01Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

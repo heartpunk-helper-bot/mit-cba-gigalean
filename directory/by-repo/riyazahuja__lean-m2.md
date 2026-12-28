@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c51074d1a10462a45b108e4455ff3b3b93a8fb4a`
 - **Formal Proof Files:** `20` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/riyazahuja__lean-m2.jsonl.gz` (430 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `119.0 KB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-06-07T16:49:10Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

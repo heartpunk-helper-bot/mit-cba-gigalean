@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3d04e6c5a2c39a9d6c3088ea472431478d48a607`
 - **Formal Proof Files:** `40` (out of `1,100` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/richardsondx__lean-saskatchewan-law.jsonl.gz` (573 B)
-- **Upstream Git Size:** `2.83 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `2.84 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:07:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

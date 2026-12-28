@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/conao3/clojure-grafir
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `5a38d342c02fe865b94f6d63efbacfa20ba18c31`
+- **Pinned Commit (`master`):** `3706e976d51f0d7d64102509d86152cea26ecb8e`
 - **Formal Proof Files:** `10` (out of `172` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/conao3__clojure-grafir.jsonl.gz` (289 B)
-- **Upstream Git Size:** `2.94 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T22:59:51Z`
+- **Upstream Git Size:** `2.95 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T10:05:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,9 +29,9 @@ python3 scripts/gigalean.py fetch conao3/clojure-grafir --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Grafir.lean`](https://github.com/conao3/clojure-grafir/blob/5a38d342c02fe865b94f6d63efbacfa20ba18c31/lean/Grafir.lean)
-- `tactics-meta-infrastructure`: [`lean/Grafir/Batching.lean`](https://github.com/conao3/clojure-grafir/blob/5a38d342c02fe865b94f6d63efbacfa20ba18c31/lean/Grafir/Batching.lean)
-- `tactics-meta-infrastructure`: [`lean/Grafir/Cost.lean`](https://github.com/conao3/clojure-grafir/blob/5a38d342c02fe865b94f6d63efbacfa20ba18c31/lean/Grafir/Cost.lean)
-- `tensors-ml-gpu`: [`audit/Audit.lean`](https://github.com/conao3/clojure-grafir/blob/5a38d342c02fe865b94f6d63efbacfa20ba18c31/audit/Audit.lean)
-- `tensors-ml-gpu`: [`audit/Audit/Batching.lean`](https://github.com/conao3/clojure-grafir/blob/5a38d342c02fe865b94f6d63efbacfa20ba18c31/audit/Audit/Batching.lean)
-- `tensors-ml-gpu`: [`audit/Audit/Cost.lean`](https://github.com/conao3/clojure-grafir/blob/5a38d342c02fe865b94f6d63efbacfa20ba18c31/audit/Audit/Cost.lean)
+- `tactics-meta-infrastructure`: [`lean/Grafir.lean`](https://github.com/conao3/clojure-grafir/blob/3706e976d51f0d7d64102509d86152cea26ecb8e/lean/Grafir.lean)
+- `tactics-meta-infrastructure`: [`lean/Grafir/Batching.lean`](https://github.com/conao3/clojure-grafir/blob/3706e976d51f0d7d64102509d86152cea26ecb8e/lean/Grafir/Batching.lean)
+- `tactics-meta-infrastructure`: [`lean/Grafir/Cost.lean`](https://github.com/conao3/clojure-grafir/blob/3706e976d51f0d7d64102509d86152cea26ecb8e/lean/Grafir/Cost.lean)
+- `tensors-ml-gpu`: [`audit/Audit.lean`](https://github.com/conao3/clojure-grafir/blob/3706e976d51f0d7d64102509d86152cea26ecb8e/audit/Audit.lean)
+- `tensors-ml-gpu`: [`audit/Audit/Batching.lean`](https://github.com/conao3/clojure-grafir/blob/3706e976d51f0d7d64102509d86152cea26ecb8e/audit/Audit/Batching.lean)
+- `tensors-ml-gpu`: [`audit/Audit/Cost.lean`](https://github.com/conao3/clojure-grafir/blob/3706e976d51f0d7d64102509d86152cea26ecb8e/audit/Audit/Cost.lean)

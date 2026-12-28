@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `239e5d2854d84365c0b63bff3670fbbc4ef15958`
 - **Formal Proof Files:** `84` (out of `171` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/libtmux__libtmux-lean.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `1.33 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T03:05:34Z`
+- **Upstream Git Size:** `1.36 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T12:04:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

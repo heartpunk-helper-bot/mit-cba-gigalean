@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `067b85bc05a8bab9eb736e8db99394d57adedc11`
 - **Formal Proof Files:** `34` (out of `65` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hylophile__rise-lean.jsonl.gz` (607 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `536.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-06-14T09:22:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

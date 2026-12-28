@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/BogdanDidenko/biocore-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `80f493941f733b434af502f658aeae103d7f9707`
+- **Pinned Commit (`main`):** `37ee5485161817a8023ff8defc09285906313f75`
 - **Formal Proof Files:** `140` (out of `264` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BogdanDidenko__biocore-lean.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `68.49 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T02:25:29Z`
+- **Upstream Git Size:** `68.52 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T11:53:47Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -35,11 +35,11 @@ python3 scripts/gigalean.py fetch BogdanDidenko/biocore-lean --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `information-game-theory`: [`BioCore/Laws/IdealEquilibrium.lean`](https://github.com/BogdanDidenko/biocore-lean/blob/80f493941f733b434af502f658aeae103d7f9707/BioCore/Laws/IdealEquilibrium.lean)
-- `information-game-theory`: [`BioCoreMaterial/Tables/Equilibrium.lean`](https://github.com/BogdanDidenko/biocore-lean/blob/80f493941f733b434af502f658aeae103d7f9707/BioCoreMaterial/Tables/Equilibrium.lean)
-- `tactics-meta-infrastructure`: [`BioCore/Data/Core.lean`](https://github.com/BogdanDidenko/biocore-lean/blob/80f493941f733b434af502f658aeae103d7f9707/BioCore/Data/Core.lean)
-- `tactics-meta-infrastructure`: [`BioCore/Data/Mass.lean`](https://github.com/BogdanDidenko/biocore-lean/blob/80f493941f733b434af502f658aeae103d7f9707/BioCore/Data/Mass.lean)
-- `tactics-meta-infrastructure`: [`BioCore/Data/Polymer.lean`](https://github.com/BogdanDidenko/biocore-lean/blob/80f493941f733b434af502f658aeae103d7f9707/BioCore/Data/Polymer.lean)
-- `tensors-ml-gpu`: [`BioCore.lean`](https://github.com/BogdanDidenko/biocore-lean/blob/80f493941f733b434af502f658aeae103d7f9707/BioCore.lean)
-- `tensors-ml-gpu`: [`BioCore/Bridge.lean`](https://github.com/BogdanDidenko/biocore-lean/blob/80f493941f733b434af502f658aeae103d7f9707/BioCore/Bridge.lean)
-- `tensors-ml-gpu`: [`BioCore/Imported/LinearProgramming.lean`](https://github.com/BogdanDidenko/biocore-lean/blob/80f493941f733b434af502f658aeae103d7f9707/BioCore/Imported/LinearProgramming.lean)
+- `information-game-theory`: [`BioCore/Laws/IdealEquilibrium.lean`](https://github.com/BogdanDidenko/biocore-lean/blob/37ee5485161817a8023ff8defc09285906313f75/BioCore/Laws/IdealEquilibrium.lean)
+- `information-game-theory`: [`BioCoreMaterial/Tables/Equilibrium.lean`](https://github.com/BogdanDidenko/biocore-lean/blob/37ee5485161817a8023ff8defc09285906313f75/BioCoreMaterial/Tables/Equilibrium.lean)
+- `tactics-meta-infrastructure`: [`BioCore/Data/Core.lean`](https://github.com/BogdanDidenko/biocore-lean/blob/37ee5485161817a8023ff8defc09285906313f75/BioCore/Data/Core.lean)
+- `tactics-meta-infrastructure`: [`BioCore/Data/Mass.lean`](https://github.com/BogdanDidenko/biocore-lean/blob/37ee5485161817a8023ff8defc09285906313f75/BioCore/Data/Mass.lean)
+- `tactics-meta-infrastructure`: [`BioCore/Data/Polymer.lean`](https://github.com/BogdanDidenko/biocore-lean/blob/37ee5485161817a8023ff8defc09285906313f75/BioCore/Data/Polymer.lean)
+- `tensors-ml-gpu`: [`BioCore.lean`](https://github.com/BogdanDidenko/biocore-lean/blob/37ee5485161817a8023ff8defc09285906313f75/BioCore.lean)
+- `tensors-ml-gpu`: [`BioCore/Bridge.lean`](https://github.com/BogdanDidenko/biocore-lean/blob/37ee5485161817a8023ff8defc09285906313f75/BioCore/Bridge.lean)
+- `tensors-ml-gpu`: [`BioCore/Imported/LinearProgramming.lean`](https://github.com/BogdanDidenko/biocore-lean/blob/37ee5485161817a8023ff8defc09285906313f75/BioCore/Imported/LinearProgramming.lean)

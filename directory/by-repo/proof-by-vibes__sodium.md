@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `003da99bd453c6c4e242e69e4c4d695e9ce7b319`
 - **Formal Proof Files:** `32` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/proof-by-vibes__sodium.jsonl.gz` (621 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `389.0 KB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-08-03T19:58:21Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

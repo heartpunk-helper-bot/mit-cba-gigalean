@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sunyrain/Forward-Dissipation
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ec3f6ba48c1ab09491396f124d37559f8f24622b`
-- **Formal Proof Files:** `41` (out of `367` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `e0746ffba359f931f84938585f8bfdfd5578bbe0`
+- **Formal Proof Files:** `41` (out of `447` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sunyrain__Forward-Dissipation.jsonl.gz` (733 B)
-- **Upstream Git Size:** `22.04 MB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:26:00Z`
+- **Upstream Git Size:** `28.73 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T11:38:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -33,11 +33,11 @@ python3 scripts/gigalean.py fetch sunyrain/Forward-Dissipation --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`research/ThirdGraphs.lean`](https://github.com/sunyrain/Forward-Dissipation/blob/ec3f6ba48c1ab09491396f124d37559f8f24622b/research/ThirdGraphs.lean)
-- `geometry-topology`: [`research/AffineLine.lean`](https://github.com/sunyrain/Forward-Dissipation/blob/ec3f6ba48c1ab09491396f124d37559f8f24622b/research/AffineLine.lean)
-- `probability-statistics`: [`research/ActiveClass.lean`](https://github.com/sunyrain/Forward-Dissipation/blob/ec3f6ba48c1ab09491396f124d37559f8f24622b/research/ActiveClass.lean)
-- `probability-statistics`: [`research/EqualPeriods.lean`](https://github.com/sunyrain/Forward-Dissipation/blob/ec3f6ba48c1ab09491396f124d37559f8f24622b/research/EqualPeriods.lean)
-- `probability-statistics`: [`research/FiveActiveLaws.lean`](https://github.com/sunyrain/Forward-Dissipation/blob/ec3f6ba48c1ab09491396f124d37559f8f24622b/research/FiveActiveLaws.lean)
-- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/sunyrain/Forward-Dissipation/blob/ec3f6ba48c1ab09491396f124d37559f8f24622b/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`lean/ForwardDissipation.lean`](https://github.com/sunyrain/Forward-Dissipation/blob/ec3f6ba48c1ab09491396f124d37559f8f24622b/lean/ForwardDissipation.lean)
-- `tactics-meta-infrastructure`: [`lean/ForwardDissipation/Chain.lean`](https://github.com/sunyrain/Forward-Dissipation/blob/ec3f6ba48c1ab09491396f124d37559f8f24622b/lean/ForwardDissipation/Chain.lean)
+- `combinatorics`: [`research/ThirdGraphs.lean`](https://github.com/sunyrain/Forward-Dissipation/blob/e0746ffba359f931f84938585f8bfdfd5578bbe0/research/ThirdGraphs.lean)
+- `geometry-topology`: [`research/AffineLine.lean`](https://github.com/sunyrain/Forward-Dissipation/blob/e0746ffba359f931f84938585f8bfdfd5578bbe0/research/AffineLine.lean)
+- `probability-statistics`: [`research/ActiveClass.lean`](https://github.com/sunyrain/Forward-Dissipation/blob/e0746ffba359f931f84938585f8bfdfd5578bbe0/research/ActiveClass.lean)
+- `probability-statistics`: [`research/EqualPeriods.lean`](https://github.com/sunyrain/Forward-Dissipation/blob/e0746ffba359f931f84938585f8bfdfd5578bbe0/research/EqualPeriods.lean)
+- `probability-statistics`: [`research/FiveActiveLaws.lean`](https://github.com/sunyrain/Forward-Dissipation/blob/e0746ffba359f931f84938585f8bfdfd5578bbe0/research/FiveActiveLaws.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/sunyrain/Forward-Dissipation/blob/e0746ffba359f931f84938585f8bfdfd5578bbe0/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`lean/ForwardDissipation.lean`](https://github.com/sunyrain/Forward-Dissipation/blob/e0746ffba359f931f84938585f8bfdfd5578bbe0/lean/ForwardDissipation.lean)
+- `tactics-meta-infrastructure`: [`lean/ForwardDissipation/Chain.lean`](https://github.com/sunyrain/Forward-Dissipation/blob/e0746ffba359f931f84938585f8bfdfd5578bbe0/lean/ForwardDissipation/Chain.lean)

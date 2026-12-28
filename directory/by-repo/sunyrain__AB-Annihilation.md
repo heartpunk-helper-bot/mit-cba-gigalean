@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sunyrain/AB-Annihilation
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `bd534bec42f797f92871796fc049e73548f52a29`
-- **Formal Proof Files:** `56` (out of `368` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `babb73c3d07852a374ddb3b061ae729f563dc1b1`
+- **Formal Proof Files:** `56` (out of `433` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sunyrain__AB-Annihilation.jsonl.gz` (966 B)
-- **Upstream Git Size:** `21.41 MB` | **Stars:** `1` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:03:32Z`
+- **Upstream Git Size:** `28.29 MB` | **Stars:** `1` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T11:37:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -35,13 +35,13 @@ python3 scripts/gigalean.py fetch sunyrain/AB-Annihilation --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `geometry-topology`: [`research/StrongCurvature.lean`](https://github.com/sunyrain/AB-Annihilation/blob/bd534bec42f797f92871796fc049e73548f52a29/research/StrongCurvature.lean)
-- `information-game-theory`: [`research/CapacityLimit.lean`](https://github.com/sunyrain/AB-Annihilation/blob/bd534bec42f797f92871796fc049e73548f52a29/research/CapacityLimit.lean)
-- `information-game-theory`: [`research/HittingCapacity.lean`](https://github.com/sunyrain/AB-Annihilation/blob/bd534bec42f797f92871796fc049e73548f52a29/research/HittingCapacity.lean)
-- `measure-dynamics`: [`research/UnfrozenMeasure.lean`](https://github.com/sunyrain/AB-Annihilation/blob/bd534bec42f797f92871796fc049e73548f52a29/research/UnfrozenMeasure.lean)
-- `tactics-meta-infrastructure`: [`lean/Bounds.lean`](https://github.com/sunyrain/AB-Annihilation/blob/bd534bec42f797f92871796fc049e73548f52a29/lean/Bounds.lean)
-- `tactics-meta-infrastructure`: [`lean/Contact.lean`](https://github.com/sunyrain/AB-Annihilation/blob/bd534bec42f797f92871796fc049e73548f52a29/lean/Contact.lean)
-- `tactics-meta-infrastructure`: [`lean/Direct.lean`](https://github.com/sunyrain/AB-Annihilation/blob/bd534bec42f797f92871796fc049e73548f52a29/lean/Direct.lean)
-- `theoretical-physics-quantum-gravity`: [`research/AmplitudeResponse.lean`](https://github.com/sunyrain/AB-Annihilation/blob/bd534bec42f797f92871796fc049e73548f52a29/research/AmplitudeResponse.lean)
-- `theoretical-physics-quantum-gravity`: [`research/ChaosLimit.lean`](https://github.com/sunyrain/AB-Annihilation/blob/bd534bec42f797f92871796fc049e73548f52a29/research/ChaosLimit.lean)
-- `theoretical-physics-quantum-gravity`: [`research/ContactContent.lean`](https://github.com/sunyrain/AB-Annihilation/blob/bd534bec42f797f92871796fc049e73548f52a29/research/ContactContent.lean)
+- `geometry-topology`: [`research/StrongCurvature.lean`](https://github.com/sunyrain/AB-Annihilation/blob/babb73c3d07852a374ddb3b061ae729f563dc1b1/research/StrongCurvature.lean)
+- `information-game-theory`: [`research/CapacityLimit.lean`](https://github.com/sunyrain/AB-Annihilation/blob/babb73c3d07852a374ddb3b061ae729f563dc1b1/research/CapacityLimit.lean)
+- `information-game-theory`: [`research/HittingCapacity.lean`](https://github.com/sunyrain/AB-Annihilation/blob/babb73c3d07852a374ddb3b061ae729f563dc1b1/research/HittingCapacity.lean)
+- `measure-dynamics`: [`research/UnfrozenMeasure.lean`](https://github.com/sunyrain/AB-Annihilation/blob/babb73c3d07852a374ddb3b061ae729f563dc1b1/research/UnfrozenMeasure.lean)
+- `tactics-meta-infrastructure`: [`lean/Bounds.lean`](https://github.com/sunyrain/AB-Annihilation/blob/babb73c3d07852a374ddb3b061ae729f563dc1b1/lean/Bounds.lean)
+- `tactics-meta-infrastructure`: [`lean/Contact.lean`](https://github.com/sunyrain/AB-Annihilation/blob/babb73c3d07852a374ddb3b061ae729f563dc1b1/lean/Contact.lean)
+- `tactics-meta-infrastructure`: [`lean/Direct.lean`](https://github.com/sunyrain/AB-Annihilation/blob/babb73c3d07852a374ddb3b061ae729f563dc1b1/lean/Direct.lean)
+- `theoretical-physics-quantum-gravity`: [`research/AmplitudeResponse.lean`](https://github.com/sunyrain/AB-Annihilation/blob/babb73c3d07852a374ddb3b061ae729f563dc1b1/research/AmplitudeResponse.lean)
+- `theoretical-physics-quantum-gravity`: [`research/ChaosLimit.lean`](https://github.com/sunyrain/AB-Annihilation/blob/babb73c3d07852a374ddb3b061ae729f563dc1b1/research/ChaosLimit.lean)
+- `theoretical-physics-quantum-gravity`: [`research/ContactContent.lean`](https://github.com/sunyrain/AB-Annihilation/blob/babb73c3d07852a374ddb3b061ae729f563dc1b1/research/ContactContent.lean)

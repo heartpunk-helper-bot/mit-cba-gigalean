@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `525151c24254f532093d0fb286710c66a1b0d169`
 - **Formal Proof Files:** `62` (out of `482` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xccElephant__justin-sun-prize-lean.jsonl.gz` (935 B)
-- **Upstream Git Size:** `3.99 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-10T18:35:07Z`
+- **Upstream Git Size:** `5.04 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-28T10:34:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (5 entries) — Erdős Problem 831: Szekeres's Orthocenter Equal-Circumradius Uniqueness Theorem.
 
 ## Agent Commands

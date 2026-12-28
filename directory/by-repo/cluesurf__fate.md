@@ -5,7 +5,7 @@
 - **Pinned Commit (`make`):** `43e76934a5b9d4230c326b9146f21b4754af227a`
 - **Formal Proof Files:** `15` (out of `25,440` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cluesurf__fate.jsonl.gz` (430 B)
-- **Upstream Git Size:** `369.74 MB` | **Stars:** `10` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `369.76 MB` | **Stars:** `10` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:28:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

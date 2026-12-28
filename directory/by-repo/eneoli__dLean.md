@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `902f77847bdb7a6313503bb6df518b31aa00cfd9`
 - **Formal Proof Files:** `35` (out of `42` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/eneoli__dLean.jsonl.gz` (618 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `512.0 KB` | **Stars:** `5` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-09-11T01:33:54Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

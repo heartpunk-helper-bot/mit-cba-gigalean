@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `92227835aac515b4a33a0fafd14a2522749efa63`
 - **Formal Proof Files:** `86` (out of `137` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Equilibris__dissertation.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `15.35 MB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-29T23:15:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c14a8d07b2df61798fc184fd53ff6f72d858ae48`
 - **Formal Proof Files:** `22` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/uw-math-ai__FormalizingGMT.jsonl.gz` (543 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `86.95 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-10-05T16:49:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

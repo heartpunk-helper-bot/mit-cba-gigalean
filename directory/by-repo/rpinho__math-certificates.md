@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1a408fae6f240d77e92cf3ce82e7f7b8dd6faae5`
 - **Formal Proof Files:** `54` (out of `18,608` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rpinho__math-certificates.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `385.00 MB` | **Stars:** `2` | **License:** `MIT`
+- **Upstream Git Size:** `385.09 MB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T05:44:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (6 entries) — Monotonicity and derivative signs of normalized dichromatic polynomials.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2d34287d33a7cc53df39df8d5526440030eecf3e`
 - **Formal Proof Files:** `104` (out of `107` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/haotong-yang__analysis_clone.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `425.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-12-19T08:43:44Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9275bfd5364b9c7f4f76793d148b78bc81c58121`
 - **Formal Proof Files:** `608` (out of `1,329` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ataylor24__TaoAnalysisBench.jsonl.gz` (6.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `20.64 MB` | **Stars:** `6` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-07-21T21:50:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
