@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `77fc05e7ba2f5dcf38e8aff84feb3317a1b36a6b`
 - **Formal Proof Files:** `13` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/madvorak__formalisms.jsonl.gz` (285 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.13.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `51.0 KB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.13.0-rc3` | **Last Pushed:** `2025-03-13T12:40:58Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
