@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `04544edca39aaa28d297e7c800fbba39e48db5f5`
 - **Formal Proof Files:** `59,770` (out of `60,072` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Layr-Labs__evm.fast__part01.jsonl.gz`, `index/repos/Layr-Labs__evm.fast__part02.jsonl.gz`, `index/repos/Layr-Labs__evm.fast__part03.jsonl.gz` (387.0 KB)
-- **Upstream Git Size:** `131.02 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-27T13:19:41Z`
+- **Upstream Git Size:** `130.90 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-27T20:27:17Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

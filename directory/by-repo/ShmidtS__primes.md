@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ShmidtS/primes
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7a00fdf0f1ef2d0a8bb1d2eda8bc66f3ab8b35d7`
+- **Pinned Commit (`main`):** `f449fe2ee9a23827a14fbfb9c3f653c3143e8fcd`
 - **Formal Proof Files:** `882` (out of `988` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ShmidtS__primes.jsonl.gz` (12.2 KB)
 - **Upstream Git Size:** `25.22 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `C:\Users\shmid\lean-toolchains\lean-4.37.1-windows` | **Last Pushed:** `2026-12-27T13:08:00Z`
+- **Lean Toolchain:** `C:\Users\shmid\lean-toolchains\lean-4.37.1-windows` | **Last Pushed:** `2026-12-27T23:56:45Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch ShmidtS/primes --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Hagi/Model/EnergyReasoning/Pseudolikelihood/LocalField.lean`](https://github.com/ShmidtS/primes/blob/7a00fdf0f1ef2d0a8bb1d2eda8bc66f3ab8b35d7/Hagi/Model/EnergyReasoning/Pseudolikelihood/LocalField.lean)
-- `algebra`: [`Hagi/Theory/ThermoFieldEcology.lean`](https://github.com/ShmidtS/primes/blob/7a00fdf0f1ef2d0a8bb1d2eda8bc66f3ab8b35d7/Hagi/Theory/ThermoFieldEcology.lean)
-- `algebra`: [`Hagi/Unified/IdealModel.lean`](https://github.com/ShmidtS/primes/blob/7a00fdf0f1ef2d0a8bb1d2eda8bc66f3ab8b35d7/Hagi/Unified/IdealModel.lean)
-- `analysis`: [`Hagi/External/Flywheel/MuonSpectral.lean`](https://github.com/ShmidtS/primes/blob/7a00fdf0f1ef2d0a8bb1d2eda8bc66f3ab8b35d7/Hagi/External/Flywheel/MuonSpectral.lean)
-- `analysis`: [`Hagi/External/Flywheel/SpectralNormGap.lean`](https://github.com/ShmidtS/primes/blob/7a00fdf0f1ef2d0a8bb1d2eda8bc66f3ab8b35d7/Hagi/External/Flywheel/SpectralNormGap.lean)
-- `analysis`: [`Hagi/External/MemT/GDN2Spectral.lean`](https://github.com/ShmidtS/primes/blob/7a00fdf0f1ef2d0a8bb1d2eda8bc66f3ab8b35d7/Hagi/External/MemT/GDN2Spectral.lean)
-- `combinatorics`: [`Hagi/Model/GraphTikhonov.lean`](https://github.com/ShmidtS/primes/blob/7a00fdf0f1ef2d0a8bb1d2eda8bc66f3ab8b35d7/Hagi/Model/GraphTikhonov.lean)
-- `combinatorics`: [`Hagi/Model/MixPermutationContractive.lean`](https://github.com/ShmidtS/primes/blob/7a00fdf0f1ef2d0a8bb1d2eda8bc66f3ab8b35d7/Hagi/Model/MixPermutationContractive.lean)
-- `combinatorics`: [`Hagi/Theory/FlowMatching.lean`](https://github.com/ShmidtS/primes/blob/7a00fdf0f1ef2d0a8bb1d2eda8bc66f3ab8b35d7/Hagi/Theory/FlowMatching.lean)
-- `computer-science-verification`: [`Hagi/Model/RamProtocol.lean`](https://github.com/ShmidtS/primes/blob/7a00fdf0f1ef2d0a8bb1d2eda8bc66f3ab8b35d7/Hagi/Model/RamProtocol.lean)
-- `computer-science-verification`: [`Hagi/Runtime/UTF8Automaton.lean`](https://github.com/ShmidtS/primes/blob/7a00fdf0f1ef2d0a8bb1d2eda8bc66f3ab8b35d7/Hagi/Runtime/UTF8Automaton.lean)
-- `computer-science-verification`: [`Hagi/Semantics/CanonicalParams.lean`](https://github.com/ShmidtS/primes/blob/7a00fdf0f1ef2d0a8bb1d2eda8bc66f3ab8b35d7/Hagi/Semantics/CanonicalParams.lean)
-- `geometry-topology`: [`Hagi/Architecture/ManifoldHyperConn.lean`](https://github.com/ShmidtS/primes/blob/7a00fdf0f1ef2d0a8bb1d2eda8bc66f3ab8b35d7/Hagi/Architecture/ManifoldHyperConn.lean)
-- `hardware-circuits-zk`: [`Hagi/Contracts/GatePipeline.lean`](https://github.com/ShmidtS/primes/blob/7a00fdf0f1ef2d0a8bb1d2eda8bc66f3ab8b35d7/Hagi/Contracts/GatePipeline.lean)
-- `hardware-circuits-zk`: [`Hagi/Theory/FullPipeline.lean`](https://github.com/ShmidtS/primes/blob/7a00fdf0f1ef2d0a8bb1d2eda8bc66f3ab8b35d7/Hagi/Theory/FullPipeline.lean)
-- `information-game-theory`: [`Hagi/Energy/EntropyProduction.lean`](https://github.com/ShmidtS/primes/blob/7a00fdf0f1ef2d0a8bb1d2eda8bc66f3ab8b35d7/Hagi/Energy/EntropyProduction.lean)
-- `information-game-theory`: [`Hagi/Information/Capacity.lean`](https://github.com/ShmidtS/primes/blob/7a00fdf0f1ef2d0a8bb1d2eda8bc66f3ab8b35d7/Hagi/Information/Capacity.lean)
-- `information-game-theory`: [`Hagi/Information/WreathCapacity.lean`](https://github.com/ShmidtS/primes/blob/7a00fdf0f1ef2d0a8bb1d2eda8bc66f3ab8b35d7/Hagi/Information/WreathCapacity.lean)
+- `algebra`: [`Hagi/Model/EnergyReasoning/Pseudolikelihood/LocalField.lean`](https://github.com/ShmidtS/primes/blob/f449fe2ee9a23827a14fbfb9c3f653c3143e8fcd/Hagi/Model/EnergyReasoning/Pseudolikelihood/LocalField.lean)
+- `algebra`: [`Hagi/Theory/ThermoFieldEcology.lean`](https://github.com/ShmidtS/primes/blob/f449fe2ee9a23827a14fbfb9c3f653c3143e8fcd/Hagi/Theory/ThermoFieldEcology.lean)
+- `algebra`: [`Hagi/Unified/IdealModel.lean`](https://github.com/ShmidtS/primes/blob/f449fe2ee9a23827a14fbfb9c3f653c3143e8fcd/Hagi/Unified/IdealModel.lean)
+- `analysis`: [`Hagi/External/Flywheel/MuonSpectral.lean`](https://github.com/ShmidtS/primes/blob/f449fe2ee9a23827a14fbfb9c3f653c3143e8fcd/Hagi/External/Flywheel/MuonSpectral.lean)
+- `analysis`: [`Hagi/External/Flywheel/SpectralNormGap.lean`](https://github.com/ShmidtS/primes/blob/f449fe2ee9a23827a14fbfb9c3f653c3143e8fcd/Hagi/External/Flywheel/SpectralNormGap.lean)
+- `analysis`: [`Hagi/External/MemT/GDN2Spectral.lean`](https://github.com/ShmidtS/primes/blob/f449fe2ee9a23827a14fbfb9c3f653c3143e8fcd/Hagi/External/MemT/GDN2Spectral.lean)
+- `combinatorics`: [`Hagi/Model/GraphTikhonov.lean`](https://github.com/ShmidtS/primes/blob/f449fe2ee9a23827a14fbfb9c3f653c3143e8fcd/Hagi/Model/GraphTikhonov.lean)
+- `combinatorics`: [`Hagi/Model/MixPermutationContractive.lean`](https://github.com/ShmidtS/primes/blob/f449fe2ee9a23827a14fbfb9c3f653c3143e8fcd/Hagi/Model/MixPermutationContractive.lean)
+- `combinatorics`: [`Hagi/Theory/FlowMatching.lean`](https://github.com/ShmidtS/primes/blob/f449fe2ee9a23827a14fbfb9c3f653c3143e8fcd/Hagi/Theory/FlowMatching.lean)
+- `computer-science-verification`: [`Hagi/Model/RamProtocol.lean`](https://github.com/ShmidtS/primes/blob/f449fe2ee9a23827a14fbfb9c3f653c3143e8fcd/Hagi/Model/RamProtocol.lean)
+- `computer-science-verification`: [`Hagi/Runtime/UTF8Automaton.lean`](https://github.com/ShmidtS/primes/blob/f449fe2ee9a23827a14fbfb9c3f653c3143e8fcd/Hagi/Runtime/UTF8Automaton.lean)
+- `computer-science-verification`: [`Hagi/Semantics/CanonicalParams.lean`](https://github.com/ShmidtS/primes/blob/f449fe2ee9a23827a14fbfb9c3f653c3143e8fcd/Hagi/Semantics/CanonicalParams.lean)
+- `geometry-topology`: [`Hagi/Architecture/ManifoldHyperConn.lean`](https://github.com/ShmidtS/primes/blob/f449fe2ee9a23827a14fbfb9c3f653c3143e8fcd/Hagi/Architecture/ManifoldHyperConn.lean)
+- `hardware-circuits-zk`: [`Hagi/Contracts/GatePipeline.lean`](https://github.com/ShmidtS/primes/blob/f449fe2ee9a23827a14fbfb9c3f653c3143e8fcd/Hagi/Contracts/GatePipeline.lean)
+- `hardware-circuits-zk`: [`Hagi/Theory/FullPipeline.lean`](https://github.com/ShmidtS/primes/blob/f449fe2ee9a23827a14fbfb9c3f653c3143e8fcd/Hagi/Theory/FullPipeline.lean)
+- `information-game-theory`: [`Hagi/Energy/EntropyProduction.lean`](https://github.com/ShmidtS/primes/blob/f449fe2ee9a23827a14fbfb9c3f653c3143e8fcd/Hagi/Energy/EntropyProduction.lean)
+- `information-game-theory`: [`Hagi/Information/Capacity.lean`](https://github.com/ShmidtS/primes/blob/f449fe2ee9a23827a14fbfb9c3f653c3143e8fcd/Hagi/Information/Capacity.lean)
+- `information-game-theory`: [`Hagi/Information/WreathCapacity.lean`](https://github.com/ShmidtS/primes/blob/f449fe2ee9a23827a14fbfb9c3f653c3143e8fcd/Hagi/Information/WreathCapacity.lean)

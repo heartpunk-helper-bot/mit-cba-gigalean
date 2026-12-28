@@ -2,8 +2,8 @@
 
 Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scientific computing.
 
-- **Total Formal Files:** `96,511`
-- **Contributing Repositories:** `1161`
+- **Total Formal Files:** `97,512`
+- **Contributing Repositories:** `1206`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain optimization-numerical`
 
 ## Contributing Repositories
@@ -21,14 +21,14 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 2,334 | 356,344 | `4934c65b` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 2,127 | 38,418 | `35194a3e` |
 | [`CocoSgt/riemann-hypothesis-lean`](../by-repo/CocoSgt__riemann-hypothesis-lean.md) | 1,792 | 175,187 | `7cbf7a0c` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,754 | 122,916 | `c24ab6fd` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 1,754 | 123,119 | `f7c31f60` |
 | [`lean-dojo/FloatLib`](../by-repo/lean-dojo__FloatLib.md) | 1,732 | 2,380 | `fdbbf094` |
 | [`exaspec/leanexe`](../by-repo/exaspec__leanexe.md) | 1,668 | 6,456 | `390be4f5` |
-| [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 1,033 | 48,770 | `783145ee` |
+| [`competemath/tengoku`](../by-repo/competemath__tengoku.md) | 1,033 | 48,770 | `468b623c` |
 | [`mccorvie/arithmetic-deformations-masullo`](../by-repo/mccorvie__arithmetic-deformations-masullo.md) | 1,008 | 5,964 | `6737fd83` |
 | [`alpha-squared-labs/Lean-Dimension-Growth`](../by-repo/alpha-squared-labs__Lean-Dimension-Growth.md) | 936 | 30,964 | `6028a8af` |
 | [`artnoage/lean_for_optimal_transport`](../by-repo/artnoage__lean_for_optimal_transport.md) | 847 | 1,278 | `cb0ff45b` |
-| [`FractalDevTeam/Principia-Fractalis`](../by-repo/FractalDevTeam__Principia-Fractalis.md) | 781 | 11,205 | `ab6ca263` |
+| [`FractalDevTeam/Principia-Fractalis`](../by-repo/FractalDevTeam__Principia-Fractalis.md) | 781 | 11,206 | `4e776941` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -42,12 +42,12 @@ Convex and nonconvex optimization, SDP/LP bounds, numerical methods, and scienti
 | `projects` | 2,246 |
 | `resolutionOfSingularities` | 2,128 |
 | `_ports` | 1,872 |
+| `Optimization` | 1,859 |
 | `Desingularization` | 1,859 |
-| `Optimization` | 1,858 |
 | `openai-math` | 1,821 |
 | `LeanPool` | 1,754 |
 | `Library` | 1,620 |
-| `NumericalAnalysis` | 1,542 |
+| `NumericalAnalysis` | 1,543 |
 | `Development` | 1,536 |
 | `FloatLib` | 1,535 |
 | `NLA` | 1,475 |

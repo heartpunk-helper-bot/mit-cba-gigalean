@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ai-personas/field-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `55582e1014d682ada68b2f2a56ff0f33e63e7a0b`
+- **Pinned Commit (`main`):** `8e268a5453740918db218dc937053becbf6c1867`
 - **Formal Proof Files:** `132` (out of `562` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ai-personas__field-lean.jsonl.gz` (2.9 KB)
 - **Upstream Git Size:** `1.46 GB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-12-27T16:13:08Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T21:34:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -48,21 +48,21 @@ python3 scripts/gigalean.py fetch ai-personas/field-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`FieldLean/Algebra/HochschildAndMultiSystem.lean`](https://github.com/ai-personas/field-lean/blob/55582e1014d682ada68b2f2a56ff0f33e63e7a0b/FieldLean/Algebra/HochschildAndMultiSystem.lean)
-- `algebra`: [`FieldLean/Algebra/MultivariatePolynomial.lean`](https://github.com/ai-personas/field-lean/blob/55582e1014d682ada68b2f2a56ff0f33e63e7a0b/FieldLean/Algebra/MultivariatePolynomial.lean)
-- `algebra`: [`FieldLean/Algebra/OrderedAndFiniteFields.lean`](https://github.com/ai-personas/field-lean/blob/55582e1014d682ada68b2f2a56ff0f33e63e7a0b/FieldLean/Algebra/OrderedAndFiniteFields.lean)
-- `algebraic-geometry`: [`FieldLean/Core/Functors/GrothendieckAndLocalization.lean`](https://github.com/ai-personas/field-lean/blob/55582e1014d682ada68b2f2a56ff0f33e63e7a0b/FieldLean/Core/Functors/GrothendieckAndLocalization.lean)
-- `algebraic-geometry`: [`FieldLean/WeilJets/SheafPinholePolarizationJet.lean`](https://github.com/ai-personas/field-lean/blob/55582e1014d682ada68b2f2a56ff0f33e63e7a0b/FieldLean/WeilJets/SheafPinholePolarizationJet.lean)
-- `analysis`: [`FieldLean/Analysis/CauchyReal.lean`](https://github.com/ai-personas/field-lean/blob/55582e1014d682ada68b2f2a56ff0f33e63e7a0b/FieldLean/Analysis/CauchyReal.lean)
-- `analysis`: [`FieldLean/Analysis/ExponentialHyperbolic.lean`](https://github.com/ai-personas/field-lean/blob/55582e1014d682ada68b2f2a56ff0f33e63e7a0b/FieldLean/Analysis/ExponentialHyperbolic.lean)
-- `analysis`: [`FieldLean/Analysis/NonlinearMnaOde.lean`](https://github.com/ai-personas/field-lean/blob/55582e1014d682ada68b2f2a56ff0f33e63e7a0b/FieldLean/Analysis/NonlinearMnaOde.lean)
-- `category-theory`: [`FieldLean/Core/Functors/CayleyDicksonAndJets.lean`](https://github.com/ai-personas/field-lean/blob/55582e1014d682ada68b2f2a56ff0f33e63e7a0b/FieldLean/Core/Functors/CayleyDicksonAndJets.lean)
-- `computer-science-verification`: [`FieldLean/Synthesis/ElectromechanicalDistributed.lean`](https://github.com/ai-personas/field-lean/blob/55582e1014d682ada68b2f2a56ff0f33e63e7a0b/FieldLean/Synthesis/ElectromechanicalDistributed.lean)
-- `computer-science-verification`: [`verification/benchmarks/ext_corpus/ExtCorpus/BinTree.lean`](https://github.com/ai-personas/field-lean/blob/55582e1014d682ada68b2f2a56ff0f33e63e7a0b/verification/benchmarks/ext_corpus/ExtCorpus/BinTree.lean)
-- `computer-science-verification`: [`verification/benchmarks/ext_corpus/ExtCorpus/Binomial.lean`](https://github.com/ai-personas/field-lean/blob/55582e1014d682ada68b2f2a56ff0f33e63e7a0b/verification/benchmarks/ext_corpus/ExtCorpus/Binomial.lean)
-- `geometry-topology`: [`FieldLean/Synthesis/BraidMobiusBoucherot.lean`](https://github.com/ai-personas/field-lean/blob/55582e1014d682ada68b2f2a56ff0f33e63e7a0b/FieldLean/Synthesis/BraidMobiusBoucherot.lean)
-- `geometry-topology`: [`FieldLean/Synthesis/MonoidalCoherenceCohomology.lean`](https://github.com/ai-personas/field-lean/blob/55582e1014d682ada68b2f2a56ff0f33e63e7a0b/FieldLean/Synthesis/MonoidalCoherenceCohomology.lean)
-- `geometry-topology`: [`FieldLean/Synthesis/SymplecticAnyonMagnetics.lean`](https://github.com/ai-personas/field-lean/blob/55582e1014d682ada68b2f2a56ff0f33e63e7a0b/FieldLean/Synthesis/SymplecticAnyonMagnetics.lean)
-- `hardware-circuits-zk`: [`FieldLean/Circuits/ChargeFluxBraidNetworks.lean`](https://github.com/ai-personas/field-lean/blob/55582e1014d682ada68b2f2a56ff0f33e63e7a0b/FieldLean/Circuits/ChargeFluxBraidNetworks.lean)
-- `hardware-circuits-zk`: [`FieldLean/Circuits/ChiralFluctuationAndParametric.lean`](https://github.com/ai-personas/field-lean/blob/55582e1014d682ada68b2f2a56ff0f33e63e7a0b/FieldLean/Circuits/ChiralFluctuationAndParametric.lean)
-- `hardware-circuits-zk`: [`FieldLean/Circuits/ElectrodynamicConservation.lean`](https://github.com/ai-personas/field-lean/blob/55582e1014d682ada68b2f2a56ff0f33e63e7a0b/FieldLean/Circuits/ElectrodynamicConservation.lean)
+- `algebra`: [`FieldLean/Algebra/HochschildAndMultiSystem.lean`](https://github.com/ai-personas/field-lean/blob/8e268a5453740918db218dc937053becbf6c1867/FieldLean/Algebra/HochschildAndMultiSystem.lean)
+- `algebra`: [`FieldLean/Algebra/MultivariatePolynomial.lean`](https://github.com/ai-personas/field-lean/blob/8e268a5453740918db218dc937053becbf6c1867/FieldLean/Algebra/MultivariatePolynomial.lean)
+- `algebra`: [`FieldLean/Algebra/OrderedAndFiniteFields.lean`](https://github.com/ai-personas/field-lean/blob/8e268a5453740918db218dc937053becbf6c1867/FieldLean/Algebra/OrderedAndFiniteFields.lean)
+- `algebraic-geometry`: [`FieldLean/Core/Functors/GrothendieckAndLocalization.lean`](https://github.com/ai-personas/field-lean/blob/8e268a5453740918db218dc937053becbf6c1867/FieldLean/Core/Functors/GrothendieckAndLocalization.lean)
+- `algebraic-geometry`: [`FieldLean/WeilJets/SheafPinholePolarizationJet.lean`](https://github.com/ai-personas/field-lean/blob/8e268a5453740918db218dc937053becbf6c1867/FieldLean/WeilJets/SheafPinholePolarizationJet.lean)
+- `analysis`: [`FieldLean/Analysis/CauchyReal.lean`](https://github.com/ai-personas/field-lean/blob/8e268a5453740918db218dc937053becbf6c1867/FieldLean/Analysis/CauchyReal.lean)
+- `analysis`: [`FieldLean/Analysis/ExponentialHyperbolic.lean`](https://github.com/ai-personas/field-lean/blob/8e268a5453740918db218dc937053becbf6c1867/FieldLean/Analysis/ExponentialHyperbolic.lean)
+- `analysis`: [`FieldLean/Analysis/NonlinearMnaOde.lean`](https://github.com/ai-personas/field-lean/blob/8e268a5453740918db218dc937053becbf6c1867/FieldLean/Analysis/NonlinearMnaOde.lean)
+- `category-theory`: [`FieldLean/Core/Functors/CayleyDicksonAndJets.lean`](https://github.com/ai-personas/field-lean/blob/8e268a5453740918db218dc937053becbf6c1867/FieldLean/Core/Functors/CayleyDicksonAndJets.lean)
+- `computer-science-verification`: [`FieldLean/Synthesis/ElectromechanicalDistributed.lean`](https://github.com/ai-personas/field-lean/blob/8e268a5453740918db218dc937053becbf6c1867/FieldLean/Synthesis/ElectromechanicalDistributed.lean)
+- `computer-science-verification`: [`verification/benchmarks/ext_corpus/ExtCorpus/BinTree.lean`](https://github.com/ai-personas/field-lean/blob/8e268a5453740918db218dc937053becbf6c1867/verification/benchmarks/ext_corpus/ExtCorpus/BinTree.lean)
+- `computer-science-verification`: [`verification/benchmarks/ext_corpus/ExtCorpus/Binomial.lean`](https://github.com/ai-personas/field-lean/blob/8e268a5453740918db218dc937053becbf6c1867/verification/benchmarks/ext_corpus/ExtCorpus/Binomial.lean)
+- `geometry-topology`: [`FieldLean/Synthesis/BraidMobiusBoucherot.lean`](https://github.com/ai-personas/field-lean/blob/8e268a5453740918db218dc937053becbf6c1867/FieldLean/Synthesis/BraidMobiusBoucherot.lean)
+- `geometry-topology`: [`FieldLean/Synthesis/MonoidalCoherenceCohomology.lean`](https://github.com/ai-personas/field-lean/blob/8e268a5453740918db218dc937053becbf6c1867/FieldLean/Synthesis/MonoidalCoherenceCohomology.lean)
+- `geometry-topology`: [`FieldLean/Synthesis/SymplecticAnyonMagnetics.lean`](https://github.com/ai-personas/field-lean/blob/8e268a5453740918db218dc937053becbf6c1867/FieldLean/Synthesis/SymplecticAnyonMagnetics.lean)
+- `hardware-circuits-zk`: [`FieldLean/Circuits/ChargeFluxBraidNetworks.lean`](https://github.com/ai-personas/field-lean/blob/8e268a5453740918db218dc937053becbf6c1867/FieldLean/Circuits/ChargeFluxBraidNetworks.lean)
+- `hardware-circuits-zk`: [`FieldLean/Circuits/ChiralFluctuationAndParametric.lean`](https://github.com/ai-personas/field-lean/blob/8e268a5453740918db218dc937053becbf6c1867/FieldLean/Circuits/ChiralFluctuationAndParametric.lean)
+- `hardware-circuits-zk`: [`FieldLean/Circuits/ElectrodynamicConservation.lean`](https://github.com/ai-personas/field-lean/blob/8e268a5453740918db218dc937053becbf6c1867/FieldLean/Circuits/ElectrodynamicConservation.lean)

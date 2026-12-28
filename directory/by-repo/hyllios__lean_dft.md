@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2,239` (out of `2,866` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hyllios__lean_dft.jsonl.gz` (28.1 KB)
 - **Upstream Git Size:** `19.34 MB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T23:15:40Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T23:54:08Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

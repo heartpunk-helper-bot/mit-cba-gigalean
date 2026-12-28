@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/riventic/air2lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cfd7af1c52f0513cf654dcc7bce8cf8775ff1976`
-- **Formal Proof Files:** `2,808` (out of `27,093` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `5e3ad06984fb1e42e449d52c7a372fe369f2b761`
+- **Formal Proof Files:** `2,809` (out of `27,098` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/riventic__air2lean.jsonl.gz` (31.0 KB)
-- **Upstream Git Size:** `175.38 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-27T18:10:59Z`
+- **Upstream Git Size:** `178.93 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-28T00:02:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch riventic/air2lean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 2,640 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 2,641 |
 | [`algebra`](../by-domain/algebra.md) | 66 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 50 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 14 |
@@ -38,7 +38,7 @@ python3 scripts/gigalean.py fetch riventic/air2lean --dest .cache/checkouts
 | `hardware-circuits-zk` | `tests` | 1,784 |
 | `hardware-circuits-zk` | `ZigLean` | 410 |
 | `hardware-circuits-zk` | `Proofs` | 322 |
-| `hardware-circuits-zk` | `Air2Lean` | 94 |
+| `hardware-circuits-zk` | `Air2Lean` | 95 |
 | `algebra` | `tests` | 43 |
 | `computer-science-verification` | `tests` | 35 |
 | `hardware-circuits-zk` | `tutorials` | 22 |
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch riventic/air2lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Air2Lean/ModuleSplit.lean`](https://github.com/riventic/air2lean/blob/cfd7af1c52f0513cf654dcc7bce8cf8775ff1976/Air2Lean/ModuleSplit.lean)
-- `algebra`: [`Proofs/Models/Cancel/Group.lean`](https://github.com/riventic/air2lean/blob/cfd7af1c52f0513cf654dcc7bce8cf8775ff1976/Proofs/Models/Cancel/Group.lean)
-- `algebra`: [`Proofs/Shared/GroupRounds/Code.lean`](https://github.com/riventic/air2lean/blob/cfd7af1c52f0513cf654dcc7bce8cf8775ff1976/Proofs/Shared/GroupRounds/Code.lean)
-- `analysis`: [`tests/roadmap/allocation-policy/AllocPolicy/LpLinux.lean`](https://github.com/riventic/air2lean/blob/cfd7af1c52f0513cf654dcc7bce8cf8775ff1976/tests/roadmap/allocation-policy/AllocPolicy/LpLinux.lean)
-- `combinatorics`: [`ZigLean/Permutation.lean`](https://github.com/riventic/air2lean/blob/cfd7af1c52f0513cf654dcc7bce8cf8775ff1976/ZigLean/Permutation.lean)
-- `combinatorics`: [`tests/roadmap/byte-permutation/Cases.lean`](https://github.com/riventic/air2lean/blob/cfd7af1c52f0513cf654dcc7bce8cf8775ff1976/tests/roadmap/byte-permutation/Cases.lean)
-- `combinatorics`: [`tests/roadmap/byte-permutation/Contracts.lean`](https://github.com/riventic/air2lean/blob/cfd7af1c52f0513cf654dcc7bce8cf8775ff1976/tests/roadmap/byte-permutation/Contracts.lean)
-- `computer-science-verification`: [`Proofs/Shared/EventOnce/Protocol.lean`](https://github.com/riventic/air2lean/blob/cfd7af1c52f0513cf654dcc7bce8cf8775ff1976/Proofs/Shared/EventOnce/Protocol.lean)
-- `computer-science-verification`: [`Proofs/Shared/EventRounds/Protocol.lean`](https://github.com/riventic/air2lean/blob/cfd7af1c52f0513cf654dcc7bce8cf8775ff1976/Proofs/Shared/EventRounds/Protocol.lean)
-- `computer-science-verification`: [`Proofs/Shared/GroupRounds/Protocol.lean`](https://github.com/riventic/air2lean/blob/cfd7af1c52f0513cf654dcc7bce8cf8775ff1976/Proofs/Shared/GroupRounds/Protocol.lean)
-- `hardware-circuits-zk`: [`Air2Lean.lean`](https://github.com/riventic/air2lean/blob/cfd7af1c52f0513cf654dcc7bce8cf8775ff1976/Air2Lean.lean)
-- `hardware-circuits-zk`: [`Air2Lean/Air/Anon.lean`](https://github.com/riventic/air2lean/blob/cfd7af1c52f0513cf654dcc7bce8cf8775ff1976/Air2Lean/Air/Anon.lean)
-- `hardware-circuits-zk`: [`Air2Lean/Air/Canon.lean`](https://github.com/riventic/air2lean/blob/cfd7af1c52f0513cf654dcc7bce8cf8775ff1976/Air2Lean/Air/Canon.lean)
-- `linear-representation`: [`tests/roadmap/fair-gate/FairGate/Spin.lean`](https://github.com/riventic/air2lean/blob/cfd7af1c52f0513cf654dcc7bce8cf8775ff1976/tests/roadmap/fair-gate/FairGate/Spin.lean)
-- `linear-representation`: [`tests/roadmap/fair-progress/FairProgress/Spin.lean`](https://github.com/riventic/air2lean/blob/cfd7af1c52f0513cf654dcc7bce8cf8775ff1976/tests/roadmap/fair-progress/FairProgress/Spin.lean)
-- `logic-foundations`: [`ZigLean/Conc/Logic.lean`](https://github.com/riventic/air2lean/blob/cfd7af1c52f0513cf654dcc7bce8cf8775ff1976/ZigLean/Conc/Logic.lean)
-- `logic-foundations`: [`ZigLean/Sep/Core/Logic.lean`](https://github.com/riventic/air2lean/blob/cfd7af1c52f0513cf654dcc7bce8cf8775ff1976/ZigLean/Sep/Core/Logic.lean)
-- `logic-foundations`: [`tests/roadmap/one-logic/OneLogic/Arr.lean`](https://github.com/riventic/air2lean/blob/cfd7af1c52f0513cf654dcc7bce8cf8775ff1976/tests/roadmap/one-logic/OneLogic/Arr.lean)
+- `algebra`: [`Air2Lean/ModuleSplit.lean`](https://github.com/riventic/air2lean/blob/5e3ad06984fb1e42e449d52c7a372fe369f2b761/Air2Lean/ModuleSplit.lean)
+- `algebra`: [`Proofs/Models/Cancel/Group.lean`](https://github.com/riventic/air2lean/blob/5e3ad06984fb1e42e449d52c7a372fe369f2b761/Proofs/Models/Cancel/Group.lean)
+- `algebra`: [`Proofs/Shared/GroupRounds/Code.lean`](https://github.com/riventic/air2lean/blob/5e3ad06984fb1e42e449d52c7a372fe369f2b761/Proofs/Shared/GroupRounds/Code.lean)
+- `analysis`: [`tests/roadmap/allocation-policy/AllocPolicy/LpLinux.lean`](https://github.com/riventic/air2lean/blob/5e3ad06984fb1e42e449d52c7a372fe369f2b761/tests/roadmap/allocation-policy/AllocPolicy/LpLinux.lean)
+- `combinatorics`: [`ZigLean/Permutation.lean`](https://github.com/riventic/air2lean/blob/5e3ad06984fb1e42e449d52c7a372fe369f2b761/ZigLean/Permutation.lean)
+- `combinatorics`: [`tests/roadmap/byte-permutation/Cases.lean`](https://github.com/riventic/air2lean/blob/5e3ad06984fb1e42e449d52c7a372fe369f2b761/tests/roadmap/byte-permutation/Cases.lean)
+- `combinatorics`: [`tests/roadmap/byte-permutation/Contracts.lean`](https://github.com/riventic/air2lean/blob/5e3ad06984fb1e42e449d52c7a372fe369f2b761/tests/roadmap/byte-permutation/Contracts.lean)
+- `computer-science-verification`: [`Proofs/Shared/EventOnce/Protocol.lean`](https://github.com/riventic/air2lean/blob/5e3ad06984fb1e42e449d52c7a372fe369f2b761/Proofs/Shared/EventOnce/Protocol.lean)
+- `computer-science-verification`: [`Proofs/Shared/EventRounds/Protocol.lean`](https://github.com/riventic/air2lean/blob/5e3ad06984fb1e42e449d52c7a372fe369f2b761/Proofs/Shared/EventRounds/Protocol.lean)
+- `computer-science-verification`: [`Proofs/Shared/GroupRounds/Protocol.lean`](https://github.com/riventic/air2lean/blob/5e3ad06984fb1e42e449d52c7a372fe369f2b761/Proofs/Shared/GroupRounds/Protocol.lean)
+- `hardware-circuits-zk`: [`Air2Lean.lean`](https://github.com/riventic/air2lean/blob/5e3ad06984fb1e42e449d52c7a372fe369f2b761/Air2Lean.lean)
+- `hardware-circuits-zk`: [`Air2Lean/Air/Anon.lean`](https://github.com/riventic/air2lean/blob/5e3ad06984fb1e42e449d52c7a372fe369f2b761/Air2Lean/Air/Anon.lean)
+- `hardware-circuits-zk`: [`Air2Lean/Air/Canon.lean`](https://github.com/riventic/air2lean/blob/5e3ad06984fb1e42e449d52c7a372fe369f2b761/Air2Lean/Air/Canon.lean)
+- `linear-representation`: [`tests/roadmap/fair-gate/FairGate/Spin.lean`](https://github.com/riventic/air2lean/blob/5e3ad06984fb1e42e449d52c7a372fe369f2b761/tests/roadmap/fair-gate/FairGate/Spin.lean)
+- `linear-representation`: [`tests/roadmap/fair-progress/FairProgress/Spin.lean`](https://github.com/riventic/air2lean/blob/5e3ad06984fb1e42e449d52c7a372fe369f2b761/tests/roadmap/fair-progress/FairProgress/Spin.lean)
+- `logic-foundations`: [`ZigLean/Conc/Logic.lean`](https://github.com/riventic/air2lean/blob/5e3ad06984fb1e42e449d52c7a372fe369f2b761/ZigLean/Conc/Logic.lean)
+- `logic-foundations`: [`ZigLean/Sep/Core/Logic.lean`](https://github.com/riventic/air2lean/blob/5e3ad06984fb1e42e449d52c7a372fe369f2b761/ZigLean/Sep/Core/Logic.lean)
+- `logic-foundations`: [`tests/roadmap/one-logic/OneLogic/Arr.lean`](https://github.com/riventic/air2lean/blob/5e3ad06984fb1e42e449d52c7a372fe369f2b761/tests/roadmap/one-logic/OneLogic/Arr.lean)

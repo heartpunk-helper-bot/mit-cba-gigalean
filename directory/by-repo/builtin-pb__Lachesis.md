@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/builtin-pb/Lachesis
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4c6a67838ff4ae8ebd722f61a6782e6acb91663e`
-- **Formal Proof Files:** `3,614` (out of `11,862` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/builtin-pb__Lachesis.jsonl.gz` (30.6 KB)
-- **Upstream Git Size:** `41.41 MB` | **Stars:** `167` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T19:35:58Z`
+- **Pinned Commit (`main`):** `8ad66df4d5cf184a832d0054ca106868ec58edce`
+- **Formal Proof Files:** `5,787` (out of `14,149` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/builtin-pb__Lachesis.jsonl.gz` (51.0 KB)
+- **Upstream Git Size:** `45.40 MB` | **Stars:** `168` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:42:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,51 +18,55 @@ python3 scripts/gigalean.py fetch builtin-pb/Lachesis --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 3,351 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 155 |
-| [`algebra`](../by-domain/algebra.md) | 41 |
-| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 24 |
-| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 16 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 13 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 8 |
-| [`analysis`](../by-domain/analysis.md) | 2 |
-| [`number-theory`](../by-domain/number-theory.md) | 2 |
-| [`logic-foundations`](../by-domain/logic-foundations.md) | 1 |
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 1 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 5,419 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 157 |
+| [`algebra`](../by-domain/algebra.md) | 72 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 45 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 33 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 25 |
+| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 17 |
+| [`logic-foundations`](../by-domain/logic-foundations.md) | 6 |
+| [`number-theory`](../by-domain/number-theory.md) | 6 |
+| [`analysis`](../by-domain/analysis.md) | 3 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 2 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 1 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tensors-ml-gpu` | `Lachesis` | 3,351 |
-| `theoretical-physics-quantum-gravity` | `Lachesis` | 155 |
-| `algebra` | `Lachesis` | 41 |
-| `hardware-circuits-zk` | `Lachesis` | 23 |
-| `measure-dynamics` | `Lachesis` | 16 |
-| `linear-representation` | `Lachesis` | 13 |
-| `computer-science-verification` | `Lachesis` | 8 |
-| `number-theory` | `Lachesis` | 2 |
-| `analysis` | `Lachesis` | 2 |
-| `probability-statistics` | `Lachesis` | 1 |
-| `logic-foundations` | `Lachesis` | 1 |
+| `tensors-ml-gpu` | `Lachesis` | 5,419 |
+| `theoretical-physics-quantum-gravity` | `Lachesis` | 157 |
+| `algebra` | `Lachesis` | 72 |
+| `computer-science-verification` | `Lachesis` | 45 |
+| `linear-representation` | `Lachesis` | 33 |
+| `hardware-circuits-zk` | `Lachesis` | 24 |
+| `measure-dynamics` | `Lachesis` | 17 |
+| `number-theory` | `Lachesis` | 6 |
+| `logic-foundations` | `Lachesis` | 6 |
+| `analysis` | `Lachesis` | 3 |
+| `probability-statistics` | `Lachesis` | 2 |
+| `information-game-theory` | `Lachesis` | 1 |
+| `combinatorics` | `Lachesis` | 1 |
 | `hardware-circuits-zk` | `hardware` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Lachesis/Front/Module.lean`](https://github.com/builtin-pb/Lachesis/blob/4c6a67838ff4ae8ebd722f61a6782e6acb91663e/Lachesis/Front/Module.lean)
-- `algebra`: [`Lachesis/Kernels/MegaMoe/OwnRing.lean`](https://github.com/builtin-pb/Lachesis/blob/4c6a67838ff4ae8ebd722f61a6782e6acb91663e/Lachesis/Kernels/MegaMoe/OwnRing.lean)
-- `algebra`: [`Lachesis/Kernels/MegaMoe/Ring/History.lean`](https://github.com/builtin-pb/Lachesis/blob/4c6a67838ff4ae8ebd722f61a6782e6acb91663e/Lachesis/Kernels/MegaMoe/Ring/History.lean)
-- `analysis`: [`Lachesis/Proofs/Exist/Wave.lean`](https://github.com/builtin-pb/Lachesis/blob/4c6a67838ff4ae8ebd722f61a6782e6acb91663e/Lachesis/Proofs/Exist/Wave.lean)
-- `analysis`: [`Lachesis/Proofs/Exist/WaveEnd.lean`](https://github.com/builtin-pb/Lachesis/blob/4c6a67838ff4ae8ebd722f61a6782e6acb91663e/Lachesis/Proofs/Exist/WaveEnd.lean)
-- `computer-science-verification`: [`Lachesis/Kernels/Cast/Protocol/Batch.lean`](https://github.com/builtin-pb/Lachesis/blob/4c6a67838ff4ae8ebd722f61a6782e6acb91663e/Lachesis/Kernels/Cast/Protocol/Batch.lean)
-- `computer-science-verification`: [`Lachesis/Kernels/Cast/Protocol/Debt.lean`](https://github.com/builtin-pb/Lachesis/blob/4c6a67838ff4ae8ebd722f61a6782e6acb91663e/Lachesis/Kernels/Cast/Protocol/Debt.lean)
-- `computer-science-verification`: [`Lachesis/Kernels/Cast/Protocol/Match.lean`](https://github.com/builtin-pb/Lachesis/blob/4c6a67838ff4ae8ebd722f61a6782e6acb91663e/Lachesis/Kernels/Cast/Protocol/Match.lean)
-- `hardware-circuits-zk`: [`Lachesis/Kernels/Cast/Pipeline/Act.lean`](https://github.com/builtin-pb/Lachesis/blob/4c6a67838ff4ae8ebd722f61a6782e6acb91663e/Lachesis/Kernels/Cast/Pipeline/Act.lean)
-- `hardware-circuits-zk`: [`Lachesis/Kernels/Cast/Pipeline/Atoms.lean`](https://github.com/builtin-pb/Lachesis/blob/4c6a67838ff4ae8ebd722f61a6782e6acb91663e/Lachesis/Kernels/Cast/Pipeline/Atoms.lean)
-- `hardware-circuits-zk`: [`Lachesis/Kernels/Cast/Pipeline/Bank.lean`](https://github.com/builtin-pb/Lachesis/blob/4c6a67838ff4ae8ebd722f61a6782e6acb91663e/Lachesis/Kernels/Cast/Pipeline/Bank.lean)
-- `linear-representation`: [`Lachesis/Kernels/Adam/Tensors.lean`](https://github.com/builtin-pb/Lachesis/blob/4c6a67838ff4ae8ebd722f61a6782e6acb91663e/Lachesis/Kernels/Adam/Tensors.lean)
-- `linear-representation`: [`Lachesis/Kernels/MegaMoe/Spin.lean`](https://github.com/builtin-pb/Lachesis/blob/4c6a67838ff4ae8ebd722f61a6782e6acb91663e/Lachesis/Kernels/MegaMoe/Spin.lean)
-- `linear-representation`: [`Lachesis/Kernels/MegaMoeEightGpus/Spin.lean`](https://github.com/builtin-pb/Lachesis/blob/4c6a67838ff4ae8ebd722f61a6782e6acb91663e/Lachesis/Kernels/MegaMoeEightGpus/Spin.lean)
-- `logic-foundations`: [`Lachesis/Kernels/TopkMask/LaneOrdinal.lean`](https://github.com/builtin-pb/Lachesis/blob/4c6a67838ff4ae8ebd722f61a6782e6acb91663e/Lachesis/Kernels/TopkMask/LaneOrdinal.lean)
-- `measure-dynamics`: [`Lachesis/Kernels/Adam/Flow/Private.lean`](https://github.com/builtin-pb/Lachesis/blob/4c6a67838ff4ae8ebd722f61a6782e6acb91663e/Lachesis/Kernels/Adam/Flow/Private.lean)
-- `measure-dynamics`: [`Lachesis/Kernels/Adam/Flow/Rewrite.lean`](https://github.com/builtin-pb/Lachesis/blob/4c6a67838ff4ae8ebd722f61a6782e6acb91663e/Lachesis/Kernels/Adam/Flow/Rewrite.lean)
-- `measure-dynamics`: [`Lachesis/Kernels/Adam/Flow/Route.lean`](https://github.com/builtin-pb/Lachesis/blob/4c6a67838ff4ae8ebd722f61a6782e6acb91663e/Lachesis/Kernels/Adam/Flow/Route.lean)
+- `algebra`: [`Lachesis/Front/Module.lean`](https://github.com/builtin-pb/Lachesis/blob/8ad66df4d5cf184a832d0054ca106868ec58edce/Lachesis/Front/Module.lean)
+- `algebra`: [`Lachesis/Kernels/AllReduce/Field.lean`](https://github.com/builtin-pb/Lachesis/blob/8ad66df4d5cf184a832d0054ca106868ec58edce/Lachesis/Kernels/AllReduce/Field.lean)
+- `algebra`: [`Lachesis/Kernels/AllReduce/Ring.lean`](https://github.com/builtin-pb/Lachesis/blob/8ad66df4d5cf184a832d0054ca106868ec58edce/Lachesis/Kernels/AllReduce/Ring.lean)
+- `analysis`: [`Lachesis/Kernels/GatedDelta/ExistsWave.lean`](https://github.com/builtin-pb/Lachesis/blob/8ad66df4d5cf184a832d0054ca106868ec58edce/Lachesis/Kernels/GatedDelta/ExistsWave.lean)
+- `analysis`: [`Lachesis/Proofs/Exist/Wave.lean`](https://github.com/builtin-pb/Lachesis/blob/8ad66df4d5cf184a832d0054ca106868ec58edce/Lachesis/Proofs/Exist/Wave.lean)
+- `analysis`: [`Lachesis/Proofs/Exist/WaveEnd.lean`](https://github.com/builtin-pb/Lachesis/blob/8ad66df4d5cf184a832d0054ca106868ec58edce/Lachesis/Proofs/Exist/WaveEnd.lean)
+- `combinatorics`: [`Lachesis/Kernels/DeepSeekRouter/Matching.lean`](https://github.com/builtin-pb/Lachesis/blob/8ad66df4d5cf184a832d0054ca106868ec58edce/Lachesis/Kernels/DeepSeekRouter/Matching.lean)
+- `computer-science-verification`: [`Lachesis/Kernels/Cast/Protocol/Batch.lean`](https://github.com/builtin-pb/Lachesis/blob/8ad66df4d5cf184a832d0054ca106868ec58edce/Lachesis/Kernels/Cast/Protocol/Batch.lean)
+- `computer-science-verification`: [`Lachesis/Kernels/Cast/Protocol/Debt.lean`](https://github.com/builtin-pb/Lachesis/blob/8ad66df4d5cf184a832d0054ca106868ec58edce/Lachesis/Kernels/Cast/Protocol/Debt.lean)
+- `computer-science-verification`: [`Lachesis/Kernels/Cast/Protocol/Match.lean`](https://github.com/builtin-pb/Lachesis/blob/8ad66df4d5cf184a832d0054ca106868ec58edce/Lachesis/Kernels/Cast/Protocol/Match.lean)
+- `hardware-circuits-zk`: [`Lachesis/Kernels/Cast/Pipeline/Act.lean`](https://github.com/builtin-pb/Lachesis/blob/8ad66df4d5cf184a832d0054ca106868ec58edce/Lachesis/Kernels/Cast/Pipeline/Act.lean)
+- `hardware-circuits-zk`: [`Lachesis/Kernels/Cast/Pipeline/Atoms.lean`](https://github.com/builtin-pb/Lachesis/blob/8ad66df4d5cf184a832d0054ca106868ec58edce/Lachesis/Kernels/Cast/Pipeline/Atoms.lean)
+- `hardware-circuits-zk`: [`Lachesis/Kernels/Cast/Pipeline/Bank.lean`](https://github.com/builtin-pb/Lachesis/blob/8ad66df4d5cf184a832d0054ca106868ec58edce/Lachesis/Kernels/Cast/Pipeline/Bank.lean)
+- `information-game-theory`: [`Lachesis/Kernels/DeepSeekRouter/Capacity.lean`](https://github.com/builtin-pb/Lachesis/blob/8ad66df4d5cf184a832d0054ca106868ec58edce/Lachesis/Kernels/DeepSeekRouter/Capacity.lean)
+- `linear-representation`: [`Lachesis/Kernels/Adam/Tensors.lean`](https://github.com/builtin-pb/Lachesis/blob/8ad66df4d5cf184a832d0054ca106868ec58edce/Lachesis/Kernels/Adam/Tensors.lean)
+- `linear-representation`: [`Lachesis/Kernels/AllReduce/Norm/CountSpin.lean`](https://github.com/builtin-pb/Lachesis/blob/8ad66df4d5cf184a832d0054ca106868ec58edce/Lachesis/Kernels/AllReduce/Norm/CountSpin.lean)
+- `linear-representation`: [`Lachesis/Kernels/AllReduce/Poll/Spin.lean`](https://github.com/builtin-pb/Lachesis/blob/8ad66df4d5cf184a832d0054ca106868ec58edce/Lachesis/Kernels/AllReduce/Poll/Spin.lean)
+- `logic-foundations`: [`Lachesis/Kernels/DeepSeekRouter/Sync/BarOrdinal.lean`](https://github.com/builtin-pb/Lachesis/blob/8ad66df4d5cf184a832d0054ca106868ec58edce/Lachesis/Kernels/DeepSeekRouter/Sync/BarOrdinal.lean)

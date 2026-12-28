@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `eb7058dde5a1051a82d79fef8e7e0a1ff951a05f`
 - **Formal Proof Files:** `552` (out of `26,091` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Sounio-lang__sounio.jsonl.gz` (7.0 KB)
-- **Upstream Git Size:** `2.20 GB` | **Stars:** `14` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:11:09Z`
+- **Upstream Git Size:** `2.21 GB` | **Stars:** `14` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:29:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

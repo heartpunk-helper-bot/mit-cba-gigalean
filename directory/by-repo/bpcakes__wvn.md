@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/bpcakes/wvn
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `903a86c45bfa15fdb9efd7c9810d5243420ed99e`
-- **Formal Proof Files:** `709` (out of `1,141` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `313d5acdeec4e8b93f5499198ea5ed6ee68b7415`
+- **Formal Proof Files:** `709` (out of `1,154` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bpcakes__wvn.jsonl.gz` (9.0 KB)
-- **Upstream Git Size:** `3.19 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:36:18Z`
+- **Upstream Git Size:** `3.50 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T22:09:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -47,21 +47,21 @@ python3 scripts/gigalean.py fetch bpcakes/wvn --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/history/pre-single-log/specs/packs/WireFields.lean`](https://github.com/bpcakes/wvn/blob/903a86c45bfa15fdb9efd7c9810d5243420ed99e/formal/history/pre-single-log/specs/packs/WireFields.lean)
-- `algebra`: [`formal/specs/access/EntityRing.lean`](https://github.com/bpcakes/wvn/blob/903a86c45bfa15fdb9efd7c9810d5243420ed99e/formal/specs/access/EntityRing.lean)
-- `algebra`: [`formal/specs/journal/ModuleReplay.lean`](https://github.com/bpcakes/wvn/blob/903a86c45bfa15fdb9efd7c9810d5243420ed99e/formal/specs/journal/ModuleReplay.lean)
-- `analysis`: [`formal/history/pre-single-log/specs/access/OperatorReplay.lean`](https://github.com/bpcakes/wvn/blob/903a86c45bfa15fdb9efd7c9810d5243420ed99e/formal/history/pre-single-log/specs/access/OperatorReplay.lean)
-- `analysis`: [`formal/history/pre-single-log/specs/access/OperatorWire.lean`](https://github.com/bpcakes/wvn/blob/903a86c45bfa15fdb9efd7c9810d5243420ed99e/formal/history/pre-single-log/specs/access/OperatorWire.lean)
-- `combinatorics`: [`formal/history/pre-single-log/specs/access/SlotGraph.lean`](https://github.com/bpcakes/wvn/blob/903a86c45bfa15fdb9efd7c9810d5243420ed99e/formal/history/pre-single-log/specs/access/SlotGraph.lean)
-- `combinatorics`: [`formal/history/pre-single-log/specs/access/WatchGraph.lean`](https://github.com/bpcakes/wvn/blob/903a86c45bfa15fdb9efd7c9810d5243420ed99e/formal/history/pre-single-log/specs/access/WatchGraph.lean)
-- `combinatorics`: [`formal/history/pre-single-log/specs/checks/CleanupGraph.lean`](https://github.com/bpcakes/wvn/blob/903a86c45bfa15fdb9efd7c9810d5243420ed99e/formal/history/pre-single-log/specs/checks/CleanupGraph.lean)
-- `computer-science-verification`: [`formal/history/pre-single-log/specs/oracle/ProtocolArgs.lean`](https://github.com/bpcakes/wvn/blob/903a86c45bfa15fdb9efd7c9810d5243420ed99e/formal/history/pre-single-log/specs/oracle/ProtocolArgs.lean)
-- `computer-science-verification`: [`formal/history/pre-single-log/specs/packs/Merkle.lean`](https://github.com/bpcakes/wvn/blob/903a86c45bfa15fdb9efd7c9810d5243420ed99e/formal/history/pre-single-log/specs/packs/Merkle.lean)
-- `computer-science-verification`: [`formal/history/pre-single-log/specs/packs/ProtocolCbor.lean`](https://github.com/bpcakes/wvn/blob/903a86c45bfa15fdb9efd7c9810d5243420ed99e/formal/history/pre-single-log/specs/packs/ProtocolCbor.lean)
-- `hardware-circuits-zk`: [`formal/specs/compaction/HistoricalLookup.lean`](https://github.com/bpcakes/wvn/blob/903a86c45bfa15fdb9efd7c9810d5243420ed99e/formal/specs/compaction/HistoricalLookup.lean)
-- `hardware-circuits-zk`: [`formal/specs/journal/RetryLookup.lean`](https://github.com/bpcakes/wvn/blob/903a86c45bfa15fdb9efd7c9810d5243420ed99e/formal/specs/journal/RetryLookup.lean)
-- `hardware-circuits-zk`: [`formal/specs/oracle/LookupOracle.lean`](https://github.com/bpcakes/wvn/blob/903a86c45bfa15fdb9efd7c9810d5243420ed99e/formal/specs/oracle/LookupOracle.lean)
-- `information-game-theory`: [`formal/history/pre-single-log/specs/access/ProjectionCapacity.lean`](https://github.com/bpcakes/wvn/blob/903a86c45bfa15fdb9efd7c9810d5243420ed99e/formal/history/pre-single-log/specs/access/ProjectionCapacity.lean)
-- `information-game-theory`: [`formal/history/pre-single-log/specs/checks/ScopeCapacity.lean`](https://github.com/bpcakes/wvn/blob/903a86c45bfa15fdb9efd7c9810d5243420ed99e/formal/history/pre-single-log/specs/checks/ScopeCapacity.lean)
-- `information-game-theory`: [`formal/history/pre-single-log/specs/delivery/Capacity.lean`](https://github.com/bpcakes/wvn/blob/903a86c45bfa15fdb9efd7c9810d5243420ed99e/formal/history/pre-single-log/specs/delivery/Capacity.lean)
-- `linear-representation`: [`formal/specs/access/RoleMatrix.lean`](https://github.com/bpcakes/wvn/blob/903a86c45bfa15fdb9efd7c9810d5243420ed99e/formal/specs/access/RoleMatrix.lean)
+- `algebra`: [`formal/history/pre-single-log/specs/packs/WireFields.lean`](https://github.com/bpcakes/wvn/blob/313d5acdeec4e8b93f5499198ea5ed6ee68b7415/formal/history/pre-single-log/specs/packs/WireFields.lean)
+- `algebra`: [`formal/specs/access/EntityRing.lean`](https://github.com/bpcakes/wvn/blob/313d5acdeec4e8b93f5499198ea5ed6ee68b7415/formal/specs/access/EntityRing.lean)
+- `algebra`: [`formal/specs/journal/ModuleReplay.lean`](https://github.com/bpcakes/wvn/blob/313d5acdeec4e8b93f5499198ea5ed6ee68b7415/formal/specs/journal/ModuleReplay.lean)
+- `analysis`: [`formal/history/pre-single-log/specs/access/OperatorReplay.lean`](https://github.com/bpcakes/wvn/blob/313d5acdeec4e8b93f5499198ea5ed6ee68b7415/formal/history/pre-single-log/specs/access/OperatorReplay.lean)
+- `analysis`: [`formal/history/pre-single-log/specs/access/OperatorWire.lean`](https://github.com/bpcakes/wvn/blob/313d5acdeec4e8b93f5499198ea5ed6ee68b7415/formal/history/pre-single-log/specs/access/OperatorWire.lean)
+- `combinatorics`: [`formal/history/pre-single-log/specs/access/SlotGraph.lean`](https://github.com/bpcakes/wvn/blob/313d5acdeec4e8b93f5499198ea5ed6ee68b7415/formal/history/pre-single-log/specs/access/SlotGraph.lean)
+- `combinatorics`: [`formal/history/pre-single-log/specs/access/WatchGraph.lean`](https://github.com/bpcakes/wvn/blob/313d5acdeec4e8b93f5499198ea5ed6ee68b7415/formal/history/pre-single-log/specs/access/WatchGraph.lean)
+- `combinatorics`: [`formal/history/pre-single-log/specs/checks/CleanupGraph.lean`](https://github.com/bpcakes/wvn/blob/313d5acdeec4e8b93f5499198ea5ed6ee68b7415/formal/history/pre-single-log/specs/checks/CleanupGraph.lean)
+- `computer-science-verification`: [`formal/history/pre-single-log/specs/oracle/ProtocolArgs.lean`](https://github.com/bpcakes/wvn/blob/313d5acdeec4e8b93f5499198ea5ed6ee68b7415/formal/history/pre-single-log/specs/oracle/ProtocolArgs.lean)
+- `computer-science-verification`: [`formal/history/pre-single-log/specs/packs/Merkle.lean`](https://github.com/bpcakes/wvn/blob/313d5acdeec4e8b93f5499198ea5ed6ee68b7415/formal/history/pre-single-log/specs/packs/Merkle.lean)
+- `computer-science-verification`: [`formal/history/pre-single-log/specs/packs/ProtocolCbor.lean`](https://github.com/bpcakes/wvn/blob/313d5acdeec4e8b93f5499198ea5ed6ee68b7415/formal/history/pre-single-log/specs/packs/ProtocolCbor.lean)
+- `hardware-circuits-zk`: [`formal/specs/compaction/HistoricalLookup.lean`](https://github.com/bpcakes/wvn/blob/313d5acdeec4e8b93f5499198ea5ed6ee68b7415/formal/specs/compaction/HistoricalLookup.lean)
+- `hardware-circuits-zk`: [`formal/specs/journal/RetryLookup.lean`](https://github.com/bpcakes/wvn/blob/313d5acdeec4e8b93f5499198ea5ed6ee68b7415/formal/specs/journal/RetryLookup.lean)
+- `hardware-circuits-zk`: [`formal/specs/oracle/LookupOracle.lean`](https://github.com/bpcakes/wvn/blob/313d5acdeec4e8b93f5499198ea5ed6ee68b7415/formal/specs/oracle/LookupOracle.lean)
+- `information-game-theory`: [`formal/history/pre-single-log/specs/access/ProjectionCapacity.lean`](https://github.com/bpcakes/wvn/blob/313d5acdeec4e8b93f5499198ea5ed6ee68b7415/formal/history/pre-single-log/specs/access/ProjectionCapacity.lean)
+- `information-game-theory`: [`formal/history/pre-single-log/specs/checks/ScopeCapacity.lean`](https://github.com/bpcakes/wvn/blob/313d5acdeec4e8b93f5499198ea5ed6ee68b7415/formal/history/pre-single-log/specs/checks/ScopeCapacity.lean)
+- `information-game-theory`: [`formal/history/pre-single-log/specs/delivery/Capacity.lean`](https://github.com/bpcakes/wvn/blob/313d5acdeec4e8b93f5499198ea5ed6ee68b7415/formal/history/pre-single-log/specs/delivery/Capacity.lean)
+- `linear-representation`: [`formal/specs/access/RoleMatrix.lean`](https://github.com/bpcakes/wvn/blob/313d5acdeec4e8b93f5499198ea5ed6ee68b7415/formal/specs/access/RoleMatrix.lean)

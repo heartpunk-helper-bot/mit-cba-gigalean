@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c560d112f22c8f0cb724844a7a5ea364fc9ad58f`
 - **Formal Proof Files:** `914` (out of `924` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/misakaw__landau-maxwell-lean.jsonl.gz` (9.2 KB)
-- **Upstream Git Size:** `2.07 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `2.22 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:39:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
