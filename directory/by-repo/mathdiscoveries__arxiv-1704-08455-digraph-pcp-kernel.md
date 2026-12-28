@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/arxiv-1704-08455-digraph-pcp-kernel
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `835ef28f8c2ec6f97c2dbadf46332dfa2f8c025b`
-- **Formal Proof Files:** `7` (out of `23` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3fcd8e105faedb72825088616b2cb222203c5e84`
+- **Formal Proof Files:** `7` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-1704-08455-digraph-pcp-kernel.jsonl.gz` (273 B)
 - **Upstream Git Size:** `40.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-18T04:30:12Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T05:54:06Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Disproof of Bai-Fujita-Zhang Conjecture 1 (arXiv:1704.08455v1, PCP-Kernels in Arc-Colored Digraphs).
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/arxiv-1704-08455-digraph-pcp-k
 
 ## Sample Module Links (Pinned SHA)
 
-- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-1704-08455-digraph-pcp-kernel/blob/835ef28f8c2ec6f97c2dbadf46332dfa2f8c025b/Challenge.lean)
-- `tensors-ml-gpu`: [`DigraphPCPKernel.lean`](https://github.com/mathdiscoveries/arxiv-1704-08455-digraph-pcp-kernel/blob/835ef28f8c2ec6f97c2dbadf46332dfa2f8c025b/DigraphPCPKernel.lean)
-- `tensors-ml-gpu`: [`DigraphPCPKernel/Basic.lean`](https://github.com/mathdiscoveries/arxiv-1704-08455-digraph-pcp-kernel/blob/835ef28f8c2ec6f97c2dbadf46332dfa2f8c025b/DigraphPCPKernel/Basic.lean)
+- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-1704-08455-digraph-pcp-kernel/blob/3fcd8e105faedb72825088616b2cb222203c5e84/Challenge.lean)
+- `tensors-ml-gpu`: [`DigraphPCPKernel.lean`](https://github.com/mathdiscoveries/arxiv-1704-08455-digraph-pcp-kernel/blob/3fcd8e105faedb72825088616b2cb222203c5e84/DigraphPCPKernel.lean)
+- `tensors-ml-gpu`: [`DigraphPCPKernel/Basic.lean`](https://github.com/mathdiscoveries/arxiv-1704-08455-digraph-pcp-kernel/blob/3fcd8e105faedb72825088616b2cb222203c5e84/DigraphPCPKernel/Basic.lean)

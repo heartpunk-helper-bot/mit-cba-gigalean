@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nocaptheorem/TypeTheoryGym
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `63f4b656a0454ae74ba4f3f4e5863a5bae30d6d6`
+- **Pinned Commit (`main`):** `746922c3cbb76240701ef1e62fecd58d1a0b9657`
 - **Formal Proof Files:** `3` (out of `5` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nocaptheorem__TypeTheoryGym.jsonl.gz` (193 B)
-- **Upstream Git Size:** `51.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T20:28:51Z`
+- **Upstream Git Size:** `75.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T03:50:08Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch nocaptheorem/TypeTheoryGym --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`LTS.lean`](https://github.com/nocaptheorem/TypeTheoryGym/blob/63f4b656a0454ae74ba4f3f4e5863a5bae30d6d6/LTS.lean)
-- `formalized-papers-general`: [`SpecAndReflectionDrills.lean`](https://github.com/nocaptheorem/TypeTheoryGym/blob/63f4b656a0454ae74ba4f3f4e5863a5bae30d6d6/SpecAndReflectionDrills.lean)
-- `formalized-papers-general`: [`Transport.lean`](https://github.com/nocaptheorem/TypeTheoryGym/blob/63f4b656a0454ae74ba4f3f4e5863a5bae30d6d6/Transport.lean)
+- `formalized-papers-general`: [`LTS.lean`](https://github.com/nocaptheorem/TypeTheoryGym/blob/746922c3cbb76240701ef1e62fecd58d1a0b9657/LTS.lean)
+- `formalized-papers-general`: [`SpecAndReflectionDrills.lean`](https://github.com/nocaptheorem/TypeTheoryGym/blob/746922c3cbb76240701ef1e62fecd58d1a0b9657/SpecAndReflectionDrills.lean)
+- `formalized-papers-general`: [`Transport.lean`](https://github.com/nocaptheorem/TypeTheoryGym/blob/746922c3cbb76240701ef1e62fecd58d1a0b9657/Transport.lean)

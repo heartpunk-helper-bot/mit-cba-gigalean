@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/sweep-acycloids-not-oriented-matroids
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e22cc67934899ea54e48b5d05521a4c931e6f39b`
+- **Pinned Commit (`main`):** `45321bb26de589f8f043a9eb965818f63f4ecb8c`
 - **Formal Proof Files:** `16` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__sweep-acycloids-not-oriented-matroids.jsonl.gz` (383 B)
 - **Upstream Git Size:** `212.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T10:02:07Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T06:08:10Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Window Sweep Acycloids W(n, m) Answer Padrol–Philippe Question 7.21 in Every Rank r >= 4.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch mathdiscoveries/sweep-acycloids-not-oriented-m
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`SweepAcycloid/OrientedMatroid.lean`](https://github.com/mathdiscoveries/sweep-acycloids-not-oriented-matroids/blob/e22cc67934899ea54e48b5d05521a4c931e6f39b/SweepAcycloid/OrientedMatroid.lean)
-- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/mathdiscoveries/sweep-acycloids-not-oriented-matroids/blob/e22cc67934899ea54e48b5d05521a4c931e6f39b/Challenge.lean)
-- `tactics-meta-infrastructure`: [`Solution.lean`](https://github.com/mathdiscoveries/sweep-acycloids-not-oriented-matroids/blob/e22cc67934899ea54e48b5d05521a4c931e6f39b/Solution.lean)
-- `tactics-meta-infrastructure`: [`SweepAcycloid.lean`](https://github.com/mathdiscoveries/sweep-acycloids-not-oriented-matroids/blob/e22cc67934899ea54e48b5d05521a4c931e6f39b/SweepAcycloid.lean)
+- `combinatorics`: [`SweepAcycloid/OrientedMatroid.lean`](https://github.com/mathdiscoveries/sweep-acycloids-not-oriented-matroids/blob/45321bb26de589f8f043a9eb965818f63f4ecb8c/SweepAcycloid/OrientedMatroid.lean)
+- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/mathdiscoveries/sweep-acycloids-not-oriented-matroids/blob/45321bb26de589f8f043a9eb965818f63f4ecb8c/Challenge.lean)
+- `tactics-meta-infrastructure`: [`Solution.lean`](https://github.com/mathdiscoveries/sweep-acycloids-not-oriented-matroids/blob/45321bb26de589f8f043a9eb965818f63f4ecb8c/Solution.lean)
+- `tactics-meta-infrastructure`: [`SweepAcycloid.lean`](https://github.com/mathdiscoveries/sweep-acycloids-not-oriented-matroids/blob/45321bb26de589f8f043a9eb965818f63f4ecb8c/SweepAcycloid.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/NousResearch/hermes-agent-self-evolution
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`transitive_lake`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f2f35d5e4248820b092d25c17641792577e57f65`
-- **Formal Proof Files:** `1` (out of `434` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `dd4883ff7ce44082244befda8897108f16343e2f`
+- **Formal Proof Files:** `1` (out of `436` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NousResearch__hermes-agent-self-evolution.jsonl.gz` (167 B)
-- **Upstream Git Size:** `2.81 MB` | **Stars:** `6,159` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T11:01:31Z`
+- **Upstream Git Size:** `2.26 MB` | **Stars:** `6,161` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:09:47Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via nickgou-nuke/info-geometry-lean.
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch NousResearch/hermes-agent-self-evolution --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`evolution/code/Cap.lean`](https://github.com/NousResearch/hermes-agent-self-evolution/blob/f2f35d5e4248820b092d25c17641792577e57f65/evolution/code/Cap.lean)
+- `formalized-papers-general`: [`evolution/code/Cap.lean`](https://github.com/NousResearch/hermes-agent-self-evolution/blob/dd4883ff7ce44082244befda8897108f16343e2f/evolution/code/Cap.lean)

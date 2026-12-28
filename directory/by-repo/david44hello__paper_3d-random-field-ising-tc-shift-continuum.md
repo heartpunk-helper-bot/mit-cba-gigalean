@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `185bfef7fee3f7cafd06826f559ef5432878993d`
+- **Pinned Commit (`main`):** `efece8d084b99be7f3cf2da3465fc5d73d3b1e58`
 - **Formal Proof Files:** `181` (out of `227` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_3d-random-field-ising-tc-shift-continuum.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `2.75 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:56:04Z`
+- **Upstream Git Size:** `3.77 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T02:06:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The three-dimensional Ising model in a random magnetic field at and near its critical temperature.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_3d-random-field-ising-tc-sh
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/PrintAxioms.lean`](https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum/blob/185bfef7fee3f7cafd06826f559ef5432878993d/lean/PrintAxioms.lean)
-- `tactics-meta-infrastructure`: [`lean/RandomFieldIsing.lean`](https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum/blob/185bfef7fee3f7cafd06826f559ef5432878993d/lean/RandomFieldIsing.lean)
-- `tactics-meta-infrastructure`: [`lean/RandomFieldIsing/Amplitude/CellSums.lean`](https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum/blob/185bfef7fee3f7cafd06826f559ef5432878993d/lean/RandomFieldIsing/Amplitude/CellSums.lean)
+- `tactics-meta-infrastructure`: [`lean/PrintAxioms.lean`](https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum/blob/efece8d084b99be7f3cf2da3465fc5d73d3b1e58/lean/PrintAxioms.lean)
+- `tactics-meta-infrastructure`: [`lean/RandomFieldIsing.lean`](https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum/blob/efece8d084b99be7f3cf2da3465fc5d73d3b1e58/lean/RandomFieldIsing.lean)
+- `tactics-meta-infrastructure`: [`lean/RandomFieldIsing/Amplitude/CellSums.lean`](https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum/blob/efece8d084b99be7f3cf2da3465fc5d73d3b1e58/lean/RandomFieldIsing/Amplitude/CellSums.lean)

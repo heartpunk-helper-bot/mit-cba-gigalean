@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b4c6050aba1519eddfade8d33d7ed37d01168889`
 - **Formal Proof Files:** `39` (out of `556` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hzyhhzy__large-cardinal-research.jsonl.gz` (554 B)
-- **Upstream Git Size:** `1.53 MB` | **Stars:** `21` | **License:** `Unknown`
+- **Upstream Git Size:** `1.53 MB` | **Stars:** `23` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:22:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

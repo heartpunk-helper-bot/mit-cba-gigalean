@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/midspiral/LemmaScript
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1cc7e0c7b1225c551ea112187f26263165b030de`
-- **Formal Proof Files:** `162` (out of `831` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `85f7b374e2f74885bd530e89974045c03c11ff50`
+- **Formal Proof Files:** `162` (out of `835` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/midspiral__LemmaScript.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `5.04 MB` | **Stars:** `282` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T00:02:21Z`
+- **Upstream Git Size:** `4.29 MB` | **Stars:** `282` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T06:17:22Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -32,7 +32,7 @@ python3 scripts/gigalean.py fetch midspiral/LemmaScript --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`LemmaScript/HashSet.lean`](https://github.com/midspiral/LemmaScript/blob/1cc7e0c7b1225c551ea112187f26263165b030de/LemmaScript/HashSet.lean)
-- `formalized-papers-general`: [`LemmaScript.lean`](https://github.com/midspiral/LemmaScript/blob/1cc7e0c7b1225c551ea112187f26263165b030de/LemmaScript.lean)
-- `formalized-papers-general`: [`LemmaScript/ArrayM.lean`](https://github.com/midspiral/LemmaScript/blob/1cc7e0c7b1225c551ea112187f26263165b030de/LemmaScript/ArrayM.lean)
-- `formalized-papers-general`: [`LemmaScript/JSString.lean`](https://github.com/midspiral/LemmaScript/blob/1cc7e0c7b1225c551ea112187f26263165b030de/LemmaScript/JSString.lean)
+- `computer-science-verification`: [`LemmaScript/HashSet.lean`](https://github.com/midspiral/LemmaScript/blob/85f7b374e2f74885bd530e89974045c03c11ff50/LemmaScript/HashSet.lean)
+- `formalized-papers-general`: [`LemmaScript.lean`](https://github.com/midspiral/LemmaScript/blob/85f7b374e2f74885bd530e89974045c03c11ff50/LemmaScript.lean)
+- `formalized-papers-general`: [`LemmaScript/ArrayM.lean`](https://github.com/midspiral/LemmaScript/blob/85f7b374e2f74885bd530e89974045c03c11ff50/LemmaScript/ArrayM.lean)
+- `formalized-papers-general`: [`LemmaScript/JSString.lean`](https://github.com/midspiral/LemmaScript/blob/85f7b374e2f74885bd530e89974045c03c11ff50/LemmaScript/JSString.lean)

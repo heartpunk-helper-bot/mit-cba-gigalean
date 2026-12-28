@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6a3fedaa1d3823385540cc490e8c85a1b10f1039`
 - **Formal Proof Files:** `25` (out of `232` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nakanoasaservice__uuid58.jsonl.gz` (416 B)
-- **Upstream Git Size:** `2.36 MB` | **Stars:** `48` | **License:** `MIT`
+- **Upstream Git Size:** `2.40 MB` | **Stars:** `48` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:04:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

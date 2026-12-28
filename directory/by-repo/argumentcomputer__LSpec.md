@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/argumentcomputer/LSpec
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b12338b60c87cc2d2dfeeeaa16d859100ec038c8`
+- **Pinned Commit (`main`):** `5a5b03a3918164b14ecb7c172c8109e4a73500ac`
 - **Formal Proof Files:** `18` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/argumentcomputer__LSpec.jsonl.gz` (395 B)
-- **Upstream Git Size:** `244.0 KB` | **Stars:** `88` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-16T22:32:32Z`
+- **Upstream Git Size:** `246.0 KB` | **Stars:** `88` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T01:54:26Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -31,6 +31,6 @@ python3 scripts/gigalean.py fetch argumentcomputer/LSpec --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Examples/Examples.lean`](https://github.com/argumentcomputer/LSpec/blob/b12338b60c87cc2d2dfeeeaa16d859100ec038c8/Examples/Examples.lean)
-- `formalized-papers-general`: [`LSpec.lean`](https://github.com/argumentcomputer/LSpec/blob/b12338b60c87cc2d2dfeeeaa16d859100ec038c8/LSpec.lean)
-- `formalized-papers-general`: [`LSpec/Assert.lean`](https://github.com/argumentcomputer/LSpec/blob/b12338b60c87cc2d2dfeeeaa16d859100ec038c8/LSpec/Assert.lean)
+- `formalized-papers-general`: [`Examples/Examples.lean`](https://github.com/argumentcomputer/LSpec/blob/5a5b03a3918164b14ecb7c172c8109e4a73500ac/Examples/Examples.lean)
+- `formalized-papers-general`: [`LSpec.lean`](https://github.com/argumentcomputer/LSpec/blob/5a5b03a3918164b14ecb7c172c8109e4a73500ac/LSpec.lean)
+- `formalized-papers-general`: [`LSpec/Assert.lean`](https://github.com/argumentcomputer/LSpec/blob/5a5b03a3918164b14ecb7c172c8109e4a73500ac/LSpec/Assert.lean)

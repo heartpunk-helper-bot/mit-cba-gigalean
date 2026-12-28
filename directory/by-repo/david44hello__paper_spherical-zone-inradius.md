@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_spherical-zone-inradius
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5c669aa51176aa32e9f5ccecb9090f9db110853d`
-- **Formal Proof Files:** `80` (out of `132` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `e73580414b0bab42dcf295b24c29ff47016b8976`
+- **Formal Proof Files:** `80` (out of `135` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_spherical-zone-inradius.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `2.30 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T09:54:39Z`
+- **Upstream Git Size:** `2.72 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T04:23:14Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The spherical zone–inradius inequality for up to four zones or at most two antipodal pairs of complementary components.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_spherical-zone-inradius --d
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/david44hello/paper_spherical-zone-inradius/blob/5c669aa51176aa32e9f5ccecb9090f9db110853d/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`lean/PrintAxioms.lean`](https://github.com/david44hello/paper_spherical-zone-inradius/blob/5c669aa51176aa32e9f5ccecb9090f9db110853d/lean/PrintAxioms.lean)
-- `tactics-meta-infrastructure`: [`lean/RegistryChallenge.lean`](https://github.com/david44hello/paper_spherical-zone-inradius/blob/5c669aa51176aa32e9f5ccecb9090f9db110853d/lean/RegistryChallenge.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/david44hello/paper_spherical-zone-inradius/blob/e73580414b0bab42dcf295b24c29ff47016b8976/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`lean/PrintAxioms.lean`](https://github.com/david44hello/paper_spherical-zone-inradius/blob/e73580414b0bab42dcf295b24c29ff47016b8976/lean/PrintAxioms.lean)
+- `tactics-meta-infrastructure`: [`lean/RegistryChallenge.lean`](https://github.com/david44hello/paper_spherical-zone-inradius/blob/e73580414b0bab42dcf295b24c29ff47016b8976/lean/RegistryChallenge.lean)

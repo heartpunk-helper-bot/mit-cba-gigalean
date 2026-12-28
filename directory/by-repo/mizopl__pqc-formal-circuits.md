@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3b18e7e772bb4e90b0dedaa7cb7e105137543063`
 - **Formal Proof Files:** `9` (out of `75` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mizopl__pqc-formal-circuits.jsonl.gz` (297 B)
-- **Upstream Git Size:** `337.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `348.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T23:38:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/cubic-gonality-gap-4-5
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a76632d3c1b9967b7a0d53b31e88fecd6cec968e`
+- **Pinned Commit (`main`):** `7106c38a998250a56cd83a450aed441068410af6`
 - **Formal Proof Files:** `13` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__cubic-gonality-gap-4-5.jsonl.gz` (308 B)
-- **Upstream Git Size:** `282.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T23:39:12Z`
+- **Upstream Git Size:** `283.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T03:34:30Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Simple Cubic Graphs with Divisorial Gonality 4 and Multiplicity-Free Gonality 5: Complete Order Characterization.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/cubic-gonality-gap-4-5 --dest 
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/cubic-gonality-gap-4-5/blob/a76632d3c1b9967b7a0d53b31e88fecd6cec968e/Challenge.lean)
-- `combinatorics`: [`CubicGonalityGap45.lean`](https://github.com/mathdiscoveries/cubic-gonality-gap-4-5/blob/a76632d3c1b9967b7a0d53b31e88fecd6cec968e/CubicGonalityGap45.lean)
-- `combinatorics`: [`CubicGonalityGap45/ChainLower.lean`](https://github.com/mathdiscoveries/cubic-gonality-gap-4-5/blob/a76632d3c1b9967b7a0d53b31e88fecd6cec968e/CubicGonalityGap45/ChainLower.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/cubic-gonality-gap-4-5/blob/7106c38a998250a56cd83a450aed441068410af6/Challenge.lean)
+- `combinatorics`: [`CubicGonalityGap45.lean`](https://github.com/mathdiscoveries/cubic-gonality-gap-4-5/blob/7106c38a998250a56cd83a450aed441068410af6/CubicGonalityGap45.lean)
+- `combinatorics`: [`CubicGonalityGap45/ChainLower.lean`](https://github.com/mathdiscoveries/cubic-gonality-gap-4-5/blob/7106c38a998250a56cd83a450aed441068410af6/CubicGonalityGap45/ChainLower.lean)

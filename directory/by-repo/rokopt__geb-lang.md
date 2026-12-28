@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2d5e6b0949753f3c813a8eeb086384eb534205ef`
 - **Formal Proof Files:** `16` (out of `47` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rokopt__geb-lang.jsonl.gz` (405 B)
-- **Upstream Git Size:** `824.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T19:05:11Z`
+- **Upstream Git Size:** `836.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T01:40:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

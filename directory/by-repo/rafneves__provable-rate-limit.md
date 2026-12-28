@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2de2d946ac46c5d7ca65c2ee9a89c41053aa433a`
 - **Formal Proof Files:** `6` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rafneves__provable-rate-limit.jsonl.gz` (234 B)
-- **Upstream Git Size:** `34.0 KB` | **Stars:** `1` | **License:** `ISC`
+- **Upstream Git Size:** `36.0 KB` | **Stars:** `1` | **License:** `ISC`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T23:53:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

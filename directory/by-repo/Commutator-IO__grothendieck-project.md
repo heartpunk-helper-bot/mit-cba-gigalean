@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Commutator-IO/grothendieck-project
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4648436ff8dfadeebe73c1f8fb5869bf8f74648d`
+- **Pinned Commit (`main`):** `03981b6cf580d0a78d346a6de2667fecb98213c5`
 - **Formal Proof Files:** `73` (out of `4,073` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Commutator-IO__grothendieck-project.jsonl.gz` (977 B)
-- **Upstream Git Size:** `393.68 MB` | **Stars:** `3` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:28:57Z`
+- **Upstream Git Size:** `396.49 MB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:26:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch Commutator-IO/grothendieck-project --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Bourbaki.lean`](https://github.com/Commutator-IO/grothendieck-project/blob/4648436ff8dfadeebe73c1f8fb5869bf8f74648d/lean/Bourbaki.lean)
-- `tactics-meta-infrastructure`: [`lean/Bourbaki/Redaction089.lean`](https://github.com/Commutator-IO/grothendieck-project/blob/4648436ff8dfadeebe73c1f8fb5869bf8f74648d/lean/Bourbaki/Redaction089.lean)
-- `tactics-meta-infrastructure`: [`lean/Bourbaki/Redaction128.lean`](https://github.com/Commutator-IO/grothendieck-project/blob/4648436ff8dfadeebe73c1f8fb5869bf8f74648d/lean/Bourbaki/Redaction128.lean)
+- `tactics-meta-infrastructure`: [`lean/Bourbaki.lean`](https://github.com/Commutator-IO/grothendieck-project/blob/03981b6cf580d0a78d346a6de2667fecb98213c5/lean/Bourbaki.lean)
+- `tactics-meta-infrastructure`: [`lean/Bourbaki/Redaction089.lean`](https://github.com/Commutator-IO/grothendieck-project/blob/03981b6cf580d0a78d346a6de2667fecb98213c5/lean/Bourbaki/Redaction089.lean)
+- `tactics-meta-infrastructure`: [`lean/Bourbaki/Redaction128.lean`](https://github.com/Commutator-IO/grothendieck-project/blob/03981b6cf580d0a78d346a6de2667fecb98213c5/lean/Bourbaki/Redaction128.lean)

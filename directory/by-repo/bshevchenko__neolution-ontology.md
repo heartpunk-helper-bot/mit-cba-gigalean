@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/bshevchenko/neolution-ontology
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cd45a00460325da1e92377b52ff1d97846dcc064`
+- **Pinned Commit (`main`):** `33ce46774a2935dda02b0886cd6f718bd6cc4777`
 - **Formal Proof Files:** `4` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bshevchenko__neolution-ontology.jsonl.gz` (261 B)
 - **Upstream Git Size:** `6.82 MB` | **Stars:** `3` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T13:37:08Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:25:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch bshevchenko/neolution-ontology --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`formal/NEOlution.lean`](https://github.com/bshevchenko/neolution-ontology/blob/cd45a00460325da1e92377b52ff1d97846dcc064/formal/NEOlution.lean)
-- `theoretical-physics-quantum-gravity`: [`formal/NEOlution/Node1_VolitionalRegress.lean`](https://github.com/bshevchenko/neolution-ontology/blob/cd45a00460325da1e92377b52ff1d97846dcc064/formal/NEOlution/Node1_VolitionalRegress.lean)
-- `theoretical-physics-quantum-gravity`: [`formal/NEOlution/Node2_QuantumContextuality.lean`](https://github.com/bshevchenko/neolution-ontology/blob/cd45a00460325da1e92377b52ff1d97846dcc064/formal/NEOlution/Node2_QuantumContextuality.lean)
+- `theoretical-physics-quantum-gravity`: [`formal/NEOlution.lean`](https://github.com/bshevchenko/neolution-ontology/blob/33ce46774a2935dda02b0886cd6f718bd6cc4777/formal/NEOlution.lean)
+- `theoretical-physics-quantum-gravity`: [`formal/NEOlution/Node1_VolitionalRegress.lean`](https://github.com/bshevchenko/neolution-ontology/blob/33ce46774a2935dda02b0886cd6f718bd6cc4777/formal/NEOlution/Node1_VolitionalRegress.lean)
+- `theoretical-physics-quantum-gravity`: [`formal/NEOlution/Node2_QuantumContextuality.lean`](https://github.com/bshevchenko/neolution-ontology/blob/33ce46774a2935dda02b0886cd6f718bd6cc4777/formal/NEOlution/Node2_QuantumContextuality.lean)

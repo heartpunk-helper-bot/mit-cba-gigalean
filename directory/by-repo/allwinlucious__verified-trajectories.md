@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/allwinlucious/verified-trajectories
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cf33a4bf3b84355fc3d4b255cf906f920c9bab63`
-- **Formal Proof Files:** `53` (out of `1,803` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `19ba9e53986162d601baea4cbca5005bcc4d1278`
+- **Formal Proof Files:** `53` (out of `1,832` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/allwinlucious__verified-trajectories.jsonl.gz` (717 B)
-- **Upstream Git Size:** `842.70 MB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:29:51Z`
+- **Upstream Git Size:** `843.60 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T05:54:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch allwinlucious/verified-trajectories --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Promises.lean`](https://github.com/allwinlucious/verified-trajectories/blob/cf33a4bf3b84355fc3d4b255cf906f920c9bab63/lean/Promises.lean)
-- `tactics-meta-infrastructure`: [`lean/Trajectories.lean`](https://github.com/allwinlucious/verified-trajectories/blob/cf33a4bf3b84355fc3d4b255cf906f920c9bab63/lean/Trajectories.lean)
-- `tactics-meta-infrastructure`: [`lean/Trajectories/Blends/Blend.lean`](https://github.com/allwinlucious/verified-trajectories/blob/cf33a4bf3b84355fc3d4b255cf906f920c9bab63/lean/Trajectories/Blends/Blend.lean)
+- `tactics-meta-infrastructure`: [`lean/Promises.lean`](https://github.com/allwinlucious/verified-trajectories/blob/19ba9e53986162d601baea4cbca5005bcc4d1278/lean/Promises.lean)
+- `tactics-meta-infrastructure`: [`lean/Trajectories.lean`](https://github.com/allwinlucious/verified-trajectories/blob/19ba9e53986162d601baea4cbca5005bcc4d1278/lean/Trajectories.lean)
+- `tactics-meta-infrastructure`: [`lean/Trajectories/Blends/Blend.lean`](https://github.com/allwinlucious/verified-trajectories/blob/19ba9e53986162d601baea4cbca5005bcc4d1278/lean/Trajectories/Blends/Blend.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/bahira/xeno
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f1fc9ee60b835e112a198f4af051733e3da8b962`
-- **Formal Proof Files:** `2` (out of `1,382` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/bahira__xeno.jsonl.gz` (176 B)
-- **Upstream Git Size:** `179.63 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T20:59:11Z`
+- **Pinned Commit (`main`):** `b7576f7e2068b04a71559e443c6ed4c57c999601`
+- **Formal Proof Files:** `3` (out of `1,386` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/bahira__xeno.jsonl.gz` (195 B)
+- **Upstream Git Size:** `179.68 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T03:12:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,14 +18,15 @@ python3 scripts/gigalean.py fetch bahira/xeno --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 2 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 3 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tensors-ml-gpu` | `proofs` | 2 |
+| `tensors-ml-gpu` | `proofs` | 3 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `tensors-ml-gpu`: [`proofs/AegisV10.lean`](https://github.com/bahira/xeno/blob/f1fc9ee60b835e112a198f4af051733e3da8b962/proofs/AegisV10.lean)
-- `tensors-ml-gpu`: [`proofs/XPv4BucketSoundness.lean`](https://github.com/bahira/xeno/blob/f1fc9ee60b835e112a198f4af051733e3da8b962/proofs/XPv4BucketSoundness.lean)
+- `tensors-ml-gpu`: [`proofs/AegisV10.lean`](https://github.com/bahira/xeno/blob/b7576f7e2068b04a71559e443c6ed4c57c999601/proofs/AegisV10.lean)
+- `tensors-ml-gpu`: [`proofs/XPv4BucketSoundness.lean`](https://github.com/bahira/xeno/blob/b7576f7e2068b04a71559e443c6ed4c57c999601/proofs/XPv4BucketSoundness.lean)
+- `tensors-ml-gpu`: [`proofs/XenoAlgebraicJewels.lean`](https://github.com/bahira/xeno/blob/b7576f7e2068b04a71559e443c6ed4c57c999601/proofs/XenoAlgebraicJewels.lean)

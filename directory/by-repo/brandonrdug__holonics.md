@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/brandonrdug/holonics
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0191987f4c7d1ae2a16854c0708aeb7f2f763a8e`
+- **Pinned Commit (`main`):** `6ffffd0c4be3f32b48012727b6639016dcaedb1e`
 - **Formal Proof Files:** `2,111` (out of `2,305` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/brandonrdug__holonics.jsonl.gz` (27.9 KB)
-- **Upstream Git Size:** `526.30 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T22:49:57Z`
+- **Upstream Git Size:** `526.56 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:28:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch brandonrdug/holonics --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Holonics.lean`](https://github.com/brandonrdug/holonics/blob/0191987f4c7d1ae2a16854c0708aeb7f2f763a8e/lean/Holonics.lean)
-- `tactics-meta-infrastructure`: [`lean/Holonics/Aeon.lean`](https://github.com/brandonrdug/holonics/blob/0191987f4c7d1ae2a16854c0708aeb7f2f763a8e/lean/Holonics/Aeon.lean)
-- `tactics-meta-infrastructure`: [`lean/Holonics/Aeon/Clock.lean`](https://github.com/brandonrdug/holonics/blob/0191987f4c7d1ae2a16854c0708aeb7f2f763a8e/lean/Holonics/Aeon/Clock.lean)
+- `tactics-meta-infrastructure`: [`lean/Holonics.lean`](https://github.com/brandonrdug/holonics/blob/6ffffd0c4be3f32b48012727b6639016dcaedb1e/lean/Holonics.lean)
+- `tactics-meta-infrastructure`: [`lean/Holonics/Aeon.lean`](https://github.com/brandonrdug/holonics/blob/6ffffd0c4be3f32b48012727b6639016dcaedb1e/lean/Holonics/Aeon.lean)
+- `tactics-meta-infrastructure`: [`lean/Holonics/Aeon/Clock.lean`](https://github.com/brandonrdug/holonics/blob/6ffffd0c4be3f32b48012727b6639016dcaedb1e/lean/Holonics/Aeon/Clock.lean)

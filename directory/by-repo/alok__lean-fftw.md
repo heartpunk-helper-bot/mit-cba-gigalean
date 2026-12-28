@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9ff6a9f31ac7e5ae17fd988ad45fbc3db1eee283`
 - **Formal Proof Files:** `55` (out of `13,951` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__lean-fftw.jsonl.gz` (764 B)
-- **Upstream Git Size:** `16.43 MB` | **Stars:** `2` | **License:** `MIT`
+- **Upstream Git Size:** `16.52 MB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T00:28:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

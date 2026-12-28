@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ProjectZKM/Ziren
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`transitive_lake`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5f6b89a52d0e24330a1b3d2a4b79d337d9c9ad35`
+- **Pinned Commit (`main`):** `90159281f2ceb20043baaa0fdcef3b168cedd3eb`
 - **Formal Proof Files:** `29` (out of `1,266` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ProjectZKM__Ziren.jsonl.gz` (565 B)
-- **Upstream Git Size:** `551.57 MB` | **Stars:** `120` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:06:38Z`
+- **Upstream Git Size:** `551.58 MB` | **Stars:** `120` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T02:21:18Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via flamingoponderado/flapjack.
 
 ## Agent Commands
@@ -31,9 +31,9 @@ python3 scripts/gigalean.py fetch ProjectZKM/Ziren --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`crates/fv/lean4/ZirenDet/Proof/FieldOp.lean`](https://github.com/ProjectZKM/Ziren/blob/5f6b89a52d0e24330a1b3d2a4b79d337d9c9ad35/crates/fv/lean4/ZirenDet/Proof/FieldOp.lean)
-- `algebra`: [`crates/fv/lean4/ZirenDet/Spec/Field.lean`](https://github.com/ProjectZKM/Ziren/blob/5f6b89a52d0e24330a1b3d2a4b79d337d9c9ad35/crates/fv/lean4/ZirenDet/Spec/Field.lean)
-- `formalized-papers-general`: [`crates/fv/lean4/ZirenDet.lean`](https://github.com/ProjectZKM/Ziren/blob/5f6b89a52d0e24330a1b3d2a4b79d337d9c9ad35/crates/fv/lean4/ZirenDet.lean)
-- `formalized-papers-general`: [`crates/fv/lean4/ZirenDet/Basic.lean`](https://github.com/ProjectZKM/Ziren/blob/5f6b89a52d0e24330a1b3d2a4b79d337d9c9ad35/crates/fv/lean4/ZirenDet/Basic.lean)
-- `formalized-papers-general`: [`crates/fv/lean4/ZirenDet/Bridge/AddSub.lean`](https://github.com/ProjectZKM/Ziren/blob/5f6b89a52d0e24330a1b3d2a4b79d337d9c9ad35/crates/fv/lean4/ZirenDet/Bridge/AddSub.lean)
-- `number-theory`: [`crates/fv/lean4/ZirenDet/Proof/Primes.lean`](https://github.com/ProjectZKM/Ziren/blob/5f6b89a52d0e24330a1b3d2a4b79d337d9c9ad35/crates/fv/lean4/ZirenDet/Proof/Primes.lean)
+- `algebra`: [`crates/fv/lean4/ZirenDet/Proof/FieldOp.lean`](https://github.com/ProjectZKM/Ziren/blob/90159281f2ceb20043baaa0fdcef3b168cedd3eb/crates/fv/lean4/ZirenDet/Proof/FieldOp.lean)
+- `algebra`: [`crates/fv/lean4/ZirenDet/Spec/Field.lean`](https://github.com/ProjectZKM/Ziren/blob/90159281f2ceb20043baaa0fdcef3b168cedd3eb/crates/fv/lean4/ZirenDet/Spec/Field.lean)
+- `formalized-papers-general`: [`crates/fv/lean4/ZirenDet.lean`](https://github.com/ProjectZKM/Ziren/blob/90159281f2ceb20043baaa0fdcef3b168cedd3eb/crates/fv/lean4/ZirenDet.lean)
+- `formalized-papers-general`: [`crates/fv/lean4/ZirenDet/Basic.lean`](https://github.com/ProjectZKM/Ziren/blob/90159281f2ceb20043baaa0fdcef3b168cedd3eb/crates/fv/lean4/ZirenDet/Basic.lean)
+- `formalized-papers-general`: [`crates/fv/lean4/ZirenDet/Bridge/AddSub.lean`](https://github.com/ProjectZKM/Ziren/blob/90159281f2ceb20043baaa0fdcef3b168cedd3eb/crates/fv/lean4/ZirenDet/Bridge/AddSub.lean)
+- `number-theory`: [`crates/fv/lean4/ZirenDet/Proof/Primes.lean`](https://github.com/ProjectZKM/Ziren/blob/90159281f2ceb20043baaa0fdcef3b168cedd3eb/crates/fv/lean4/ZirenDet/Proof/Primes.lean)

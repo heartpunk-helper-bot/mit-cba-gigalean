@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `da3c528c16975781e21f3b7270c61331e70da8d2`
 - **Formal Proof Files:** `12` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CaptainSude__Liouville-Goldbach.jsonl.gz` (289 B)
-- **Upstream Git Size:** `338.0 KB` | **Stars:** `33` | **License:** `Unknown`
+- **Upstream Git Size:** `338.0 KB` | **Stars:** `34` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-09-16T17:00:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

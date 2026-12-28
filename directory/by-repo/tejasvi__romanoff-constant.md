@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f3615de157c4dd643c1ba6d1de7bb460f812d233`
 - **Formal Proof Files:** `8,567` (out of `8,735` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tejasvi__romanoff-constant.jsonl.gz` (53.4 KB)
-- **Upstream Git Size:** `199.84 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `199.99 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T23:39:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

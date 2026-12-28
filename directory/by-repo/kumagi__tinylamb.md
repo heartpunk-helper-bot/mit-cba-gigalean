@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kumagi/tinylamb
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `539194fc010667133ea414e24b1727e695d977a4`
-- **Formal Proof Files:** `228` (out of `2,396` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `19c30fceaafa9d7d40f5d5e80fd410bd23b6b9c7`
+- **Formal Proof Files:** `228` (out of `2,495` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kumagi__tinylamb.jsonl.gz` (4.0 KB)
-- **Upstream Git Size:** `72.10 MB` | **Stars:** `25` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:25:11Z`
+- **Upstream Git Size:** `76.16 MB` | **Stars:** `25` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T02:55:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch kumagi/tinylamb --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/CheckProofs.lean`](https://github.com/kumagi/tinylamb/blob/539194fc010667133ea414e24b1727e695d977a4/lean/CheckProofs.lean)
-- `tactics-meta-infrastructure`: [`lean/Main.lean`](https://github.com/kumagi/tinylamb/blob/539194fc010667133ea414e24b1727e695d977a4/lean/Main.lean)
-- `tactics-meta-infrastructure`: [`lean/TinylambOpt.lean`](https://github.com/kumagi/tinylamb/blob/539194fc010667133ea414e24b1727e695d977a4/lean/TinylambOpt.lean)
+- `tactics-meta-infrastructure`: [`lean/CheckProofs.lean`](https://github.com/kumagi/tinylamb/blob/19c30fceaafa9d7d40f5d5e80fd410bd23b6b9c7/lean/CheckProofs.lean)
+- `tactics-meta-infrastructure`: [`lean/Main.lean`](https://github.com/kumagi/tinylamb/blob/19c30fceaafa9d7d40f5d5e80fd410bd23b6b9c7/lean/Main.lean)
+- `tactics-meta-infrastructure`: [`lean/TinylambOpt.lean`](https://github.com/kumagi/tinylamb/blob/19c30fceaafa9d7d40f5d5e80fd410bd23b6b9c7/lean/TinylambOpt.lean)

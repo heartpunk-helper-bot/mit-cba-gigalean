@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dct-cell/graph-theory-results
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `65b6eaaa0b8390f812e088d0981eef338c08f052`
+- **Pinned Commit (`main`):** `a3a690cb91b5e7598a9222cd6c4045dc8edc2e20`
 - **Formal Proof Files:** `284` (out of `298` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dct-cell__graph-theory-results.jsonl.gz` (3.2 KB)
-- **Upstream Git Size:** `6.90 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T19:12:34Z`
+- **Upstream Git Size:** `6.87 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T02:20:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch dct-cell/graph-theory-results --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`erdos-hajnal/lean/Audit.lean`](https://github.com/dct-cell/graph-theory-results/blob/65b6eaaa0b8390f812e088d0981eef338c08f052/erdos-hajnal/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`erdos-hajnal/lean/ErdosHajnal.lean`](https://github.com/dct-cell/graph-theory-results/blob/65b6eaaa0b8390f812e088d0981eef338c08f052/erdos-hajnal/lean/ErdosHajnal.lean)
-- `tactics-meta-infrastructure`: [`erdos-hajnal/lean/ErdosHajnal/Assignment.lean`](https://github.com/dct-cell/graph-theory-results/blob/65b6eaaa0b8390f812e088d0981eef338c08f052/erdos-hajnal/lean/ErdosHajnal/Assignment.lean)
+- `tactics-meta-infrastructure`: [`erdos-hajnal/lean/Audit.lean`](https://github.com/dct-cell/graph-theory-results/blob/a3a690cb91b5e7598a9222cd6c4045dc8edc2e20/erdos-hajnal/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`erdos-hajnal/lean/ErdosHajnal.lean`](https://github.com/dct-cell/graph-theory-results/blob/a3a690cb91b5e7598a9222cd6c4045dc8edc2e20/erdos-hajnal/lean/ErdosHajnal.lean)
+- `tactics-meta-infrastructure`: [`erdos-hajnal/lean/ErdosHajnal/Assignment.lean`](https://github.com/dct-cell/graph-theory-results/blob/a3a690cb91b5e7598a9222cd6c4045dc8edc2e20/erdos-hajnal/lean/ErdosHajnal/Assignment.lean)

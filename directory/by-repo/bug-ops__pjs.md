@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `34024318ea43473c9e9bf3b3718c799bffa9b6db`
 - **Formal Proof Files:** `35` (out of `948` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bug-ops__pjs.jsonl.gz` (561 B)
-- **Upstream Git Size:** `7.00 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T23:04:15Z`
+- **Upstream Git Size:** `7.15 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T02:05:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

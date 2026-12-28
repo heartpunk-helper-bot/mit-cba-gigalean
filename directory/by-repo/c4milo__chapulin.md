@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `eb371de979c1431a5e804d2323f7e762598c4546`
 - **Formal Proof Files:** `70` (out of `5,763` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/c4milo__chapulin.jsonl.gz` (821 B)
-- **Upstream Git Size:** `34.73 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T20:09:05Z`
+- **Upstream Git Size:** `36.40 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:01:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

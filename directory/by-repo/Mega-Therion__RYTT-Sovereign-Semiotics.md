@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `bf579964d2ea11a6635448ffcc28632e7f13458a`
 - **Formal Proof Files:** `13` (out of `243` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Mega-Therion__RYTT-Sovereign-Semiotics.jsonl.gz` (326 B)
-- **Upstream Git Size:** `10.63 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `10.64 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:20:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

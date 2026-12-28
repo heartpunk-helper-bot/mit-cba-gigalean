@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jonaprieto/lean-grip-tptp
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0843f9ac634aa5f6e06e3f79c13e937ddaf40c33`
-- **Formal Proof Files:** `27` (out of `51` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c45fa802bc3780397b84d24d17bb2e70ced32011`
+- **Formal Proof Files:** `27` (out of `52` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jonaprieto__lean-grip-tptp.jsonl.gz` (452 B)
-- **Upstream Git Size:** `255.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-14T17:12:50Z`
+- **Upstream Git Size:** `257.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T03:46:49Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -30,6 +30,6 @@ python3 scripts/gigalean.py fetch jonaprieto/lean-grip-tptp --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`TPTP.lean`](https://github.com/jonaprieto/lean-grip-tptp/blob/0843f9ac634aa5f6e06e3f79c13e937ddaf40c33/TPTP.lean)
-- `formalized-papers-general`: [`TPTP/CNF.lean`](https://github.com/jonaprieto/lean-grip-tptp/blob/0843f9ac634aa5f6e06e3f79c13e937ddaf40c33/TPTP/CNF.lean)
-- `formalized-papers-general`: [`TPTP/CNF/Parse.lean`](https://github.com/jonaprieto/lean-grip-tptp/blob/0843f9ac634aa5f6e06e3f79c13e937ddaf40c33/TPTP/CNF/Parse.lean)
+- `formalized-papers-general`: [`TPTP.lean`](https://github.com/jonaprieto/lean-grip-tptp/blob/c45fa802bc3780397b84d24d17bb2e70ced32011/TPTP.lean)
+- `formalized-papers-general`: [`TPTP/CNF.lean`](https://github.com/jonaprieto/lean-grip-tptp/blob/c45fa802bc3780397b84d24d17bb2e70ced32011/TPTP/CNF.lean)
+- `formalized-papers-general`: [`TPTP/CNF/Parse.lean`](https://github.com/jonaprieto/lean-grip-tptp/blob/c45fa802bc3780397b84d24d17bb2e70ced32011/TPTP/CNF/Parse.lean)

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `23` (out of `322` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/grok-rs__draughts.jsonl.gz` (404 B)
 - **Upstream Git Size:** `2.29 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:23:39Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:27:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

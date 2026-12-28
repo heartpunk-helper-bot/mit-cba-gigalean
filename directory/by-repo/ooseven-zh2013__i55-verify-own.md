@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c166be93022b397264a7bb8b0630b7248ef5d38d`
 - **Formal Proof Files:** `3` (out of `5` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ooseven-zh2013__i55-verify-own.jsonl.gz` (193 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
+- **Upstream Git Size:** `2.0 KB` | **Stars:** `0` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:09:08Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.lean mathlib).
 

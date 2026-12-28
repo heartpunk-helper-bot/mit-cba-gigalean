@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/startigerjln/GRH-Alpoge-Shortest
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ec9b75d2307d1974331efe8e3fe13d6a44fdfa12`
+- **Pinned Commit (`main`):** `fb8b6942abf60da5c8b87009831b0bf92f55f989`
 - **Formal Proof Files:** `1` (out of `2` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/startigerjln__GRH-Alpoge-Shortest.jsonl.gz` (160 B)
-- **Upstream Git Size:** `30.0 KB` | **Stars:** `10` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T07:03:12Z`
+- **Upstream Git Size:** `33.0 KB` | **Stars:** `10` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T03:31:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch startigerjln/GRH-Alpoge-Shortest --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`GRHAlpogeShortest.lean`](https://github.com/startigerjln/GRH-Alpoge-Shortest/blob/ec9b75d2307d1974331efe8e3fe13d6a44fdfa12/GRHAlpogeShortest.lean)
+- `formalized-papers-general`: [`GRHAlpogeShortest.lean`](https://github.com/startigerjln/GRH-Alpoge-Shortest/blob/fb8b6942abf60da5c8b87009831b0bf92f55f989/GRHAlpogeShortest.lean)

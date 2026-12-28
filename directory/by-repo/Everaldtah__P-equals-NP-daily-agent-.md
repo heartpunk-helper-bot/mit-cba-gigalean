@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8cb3cd2030711db4cdc7fe18552689a14bf6bc07`
 - **Formal Proof Files:** `369` (out of `3,382` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Everaldtah__P-equals-NP-daily-agent-.jsonl.gz` (4.4 KB)
-- **Upstream Git Size:** `35.04 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Upstream Git Size:** `35.05 MB` | **Stars:** `2` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:00:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

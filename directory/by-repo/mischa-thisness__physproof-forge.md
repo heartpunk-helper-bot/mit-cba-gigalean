@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mischa-thisness/physproof-forge
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8d04016232ccff4b17a407729288f5e4955300fa`
+- **Pinned Commit (`main`):** `49c99636c512b0a814611719756af11f3ac8dd8c`
 - **Formal Proof Files:** `6` (out of `304` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mischa-thisness__physproof-forge.jsonl.gz` (242 B)
 - **Upstream Git Size:** `11.07 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T22:46:06Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:23:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch mischa-thisness/physproof-forge --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`forge/cic0/lean/CheckClosure.lean`](https://github.com/mischa-thisness/physproof-forge/blob/8d04016232ccff4b17a407729288f5e4955300fa/forge/cic0/lean/CheckClosure.lean)
-- `tactics-meta-infrastructure`: [`forge/cic0/lean/ClosureReader.lean`](https://github.com/mischa-thisness/physproof-forge/blob/8d04016232ccff4b17a407729288f5e4955300fa/forge/cic0/lean/ClosureReader.lean)
-- `tactics-meta-infrastructure`: [`forge/cic0/lean/OrdRing.lean`](https://github.com/mischa-thisness/physproof-forge/blob/8d04016232ccff4b17a407729288f5e4955300fa/forge/cic0/lean/OrdRing.lean)
+- `tactics-meta-infrastructure`: [`forge/cic0/lean/CheckClosure.lean`](https://github.com/mischa-thisness/physproof-forge/blob/49c99636c512b0a814611719756af11f3ac8dd8c/forge/cic0/lean/CheckClosure.lean)
+- `tactics-meta-infrastructure`: [`forge/cic0/lean/ClosureReader.lean`](https://github.com/mischa-thisness/physproof-forge/blob/49c99636c512b0a814611719756af11f3ac8dd8c/forge/cic0/lean/ClosureReader.lean)
+- `tactics-meta-infrastructure`: [`forge/cic0/lean/OrdRing.lean`](https://github.com/mischa-thisness/physproof-forge/blob/49c99636c512b0a814611719756af11f3ac8dd8c/forge/cic0/lean/OrdRing.lean)
