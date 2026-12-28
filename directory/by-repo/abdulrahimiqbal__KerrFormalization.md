@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2ad2af31851c83596115a9a84d013167d37e9aed`
 - **Formal Proof Files:** `104` (out of `124` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/abdulrahimiqbal__KerrFormalization.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc6` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `187.0 KB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc6` | **Last Pushed:** `2026-12-19T16:39:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
