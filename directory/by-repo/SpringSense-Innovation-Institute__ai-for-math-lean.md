@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7222fb34e4763dc4609621f0e0e8c3aa5b51a9b6`
 - **Formal Proof Files:** `210` (out of `303` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SpringSense-Innovation-Institute__ai-for-math-lean.jsonl.gz` (3.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.17 MB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-04T01:55:16Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

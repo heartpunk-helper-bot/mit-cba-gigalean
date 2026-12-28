@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,022` (out of `6,385` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/imjasonh__playground.jsonl.gz` (8.8 KB)
 - **Upstream Git Size:** `258.52 MB` | **Stars:** `4` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T05:31:50Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T07:12:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

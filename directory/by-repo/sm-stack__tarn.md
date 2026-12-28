@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sm-stack/tarn
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d6e45620d0187625d953cae5b9541f0a152ef99e`
-- **Formal Proof Files:** `946` (out of `2,466` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/sm-stack__tarn.jsonl.gz` (10.4 KB)
-- **Upstream Git Size:** `22.83 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:28:18Z`
+- **Pinned Commit (`main`):** `a0d40943b8ccecd833e3f0582b7dd979d38c17e0`
+- **Formal Proof Files:** `957` (out of `2,503` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/sm-stack__tarn.jsonl.gz` (10.5 KB)
+- **Upstream Git Size:** `24.21 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:06:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch sm-stack/tarn --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 873 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 884 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 29 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 20 |
 | [`algebra`](../by-domain/algebra.md) | 4 |
@@ -33,8 +33,8 @@ python3 scripts/gigalean.py fetch sm-stack/tarn --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `tests` | 360 |
-| `formalized-papers-general` | `formal` | 271 |
+| `formalized-papers-general` | `tests` | 367 |
+| `formalized-papers-general` | `formal` | 275 |
 | `formalized-papers-general` | `benchmarks` | 122 |
 | `formalized-papers-general` | `bridges` | 82 |
 | `tactics-meta-infrastructure` | `tests` | 29 |
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch sm-stack/tarn --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/Tarn/Swar/Fields.lean`](https://github.com/sm-stack/tarn/blob/d6e45620d0187625d953cae5b9541f0a152ef99e/formal/Tarn/Swar/Fields.lean)
-- `algebra`: [`formal/Tarn/Tx/Field.lean`](https://github.com/sm-stack/tarn/blob/d6e45620d0187625d953cae5b9541f0a152ef99e/formal/Tarn/Tx/Field.lean)
-- `algebra`: [`formal/Tarn/Tx/FieldProof.lean`](https://github.com/sm-stack/tarn/blob/d6e45620d0187625d953cae5b9541f0a152ef99e/formal/Tarn/Tx/FieldProof.lean)
-- `combinatorics`: [`formal/Tarn/Proof/GraphSplit.lean`](https://github.com/sm-stack/tarn/blob/d6e45620d0187625d953cae5b9541f0a152ef99e/formal/Tarn/Proof/GraphSplit.lean)
-- `combinatorics`: [`formal/Tarn/Tx/Graph.lean`](https://github.com/sm-stack/tarn/blob/d6e45620d0187625d953cae5b9541f0a152ef99e/formal/Tarn/Tx/Graph.lean)
-- `computer-science-verification`: [`benchmarks/lean-sphincs-160/bridge/KeccakHash.lean`](https://github.com/sm-stack/tarn/blob/d6e45620d0187625d953cae5b9541f0a152ef99e/benchmarks/lean-sphincs-160/bridge/KeccakHash.lean)
-- `computer-science-verification`: [`benchmarks/lean-xmss-160/bridge/KeccakHash.lean`](https://github.com/sm-stack/tarn/blob/d6e45620d0187625d953cae5b9541f0a152ef99e/benchmarks/lean-xmss-160/bridge/KeccakHash.lean)
-- `computer-science-verification`: [`formal/Tarn/Proof/PrefixHash.lean`](https://github.com/sm-stack/tarn/blob/d6e45620d0187625d953cae5b9541f0a152ef99e/formal/Tarn/Proof/PrefixHash.lean)
-- `formalized-papers-general`: [`benchmarks/airbender/bridge/Ark.lean`](https://github.com/sm-stack/tarn/blob/d6e45620d0187625d953cae5b9541f0a152ef99e/benchmarks/airbender/bridge/Ark.lean)
-- `formalized-papers-general`: [`benchmarks/airbender/bridge/Batch.lean`](https://github.com/sm-stack/tarn/blob/d6e45620d0187625d953cae5b9541f0a152ef99e/benchmarks/airbender/bridge/Batch.lean)
-- `formalized-papers-general`: [`benchmarks/airbender/bridge/Bridge.lean`](https://github.com/sm-stack/tarn/blob/d6e45620d0187625d953cae5b9541f0a152ef99e/benchmarks/airbender/bridge/Bridge.lean)
-- `geometry-topology`: [`tests/fixtures/control-arrays/affine/src/Main.lean`](https://github.com/sm-stack/tarn/blob/d6e45620d0187625d953cae5b9541f0a152ef99e/tests/fixtures/control-arrays/affine/src/Main.lean)
-- `hardware-circuits-zk`: [`benchmarks/airbender/src/Circuit.lean`](https://github.com/sm-stack/tarn/blob/d6e45620d0187625d953cae5b9541f0a152ef99e/benchmarks/airbender/src/Circuit.lean)
-- `hardware-circuits-zk`: [`benchmarks/ziren/src/Air.lean`](https://github.com/sm-stack/tarn/blob/d6e45620d0187625d953cae5b9541f0a152ef99e/benchmarks/ziren/src/Air.lean)
-- `hardware-circuits-zk`: [`benchmarks/ziren/src/Poseidon.lean`](https://github.com/sm-stack/tarn/blob/d6e45620d0187625d953cae5b9541f0a152ef99e/benchmarks/ziren/src/Poseidon.lean)
-- `measure-dynamics`: [`formal/Tarn/Tx/Flow.lean`](https://github.com/sm-stack/tarn/blob/d6e45620d0187625d953cae5b9541f0a152ef99e/formal/Tarn/Tx/Flow.lean)
-- `measure-dynamics`: [`formal/Test/Tx/Measure.lean`](https://github.com/sm-stack/tarn/blob/d6e45620d0187625d953cae5b9541f0a152ef99e/formal/Test/Tx/Measure.lean)
-- `measure-dynamics`: [`tests/erc20/Measure.lean`](https://github.com/sm-stack/tarn/blob/d6e45620d0187625d953cae5b9541f0a152ef99e/tests/erc20/Measure.lean)
+- `algebra`: [`formal/Tarn/Swar/Fields.lean`](https://github.com/sm-stack/tarn/blob/a0d40943b8ccecd833e3f0582b7dd979d38c17e0/formal/Tarn/Swar/Fields.lean)
+- `algebra`: [`formal/Tarn/Tx/Field.lean`](https://github.com/sm-stack/tarn/blob/a0d40943b8ccecd833e3f0582b7dd979d38c17e0/formal/Tarn/Tx/Field.lean)
+- `algebra`: [`formal/Tarn/Tx/FieldProof.lean`](https://github.com/sm-stack/tarn/blob/a0d40943b8ccecd833e3f0582b7dd979d38c17e0/formal/Tarn/Tx/FieldProof.lean)
+- `combinatorics`: [`formal/Tarn/Proof/GraphSplit.lean`](https://github.com/sm-stack/tarn/blob/a0d40943b8ccecd833e3f0582b7dd979d38c17e0/formal/Tarn/Proof/GraphSplit.lean)
+- `combinatorics`: [`formal/Tarn/Tx/Graph.lean`](https://github.com/sm-stack/tarn/blob/a0d40943b8ccecd833e3f0582b7dd979d38c17e0/formal/Tarn/Tx/Graph.lean)
+- `computer-science-verification`: [`benchmarks/lean-sphincs-160/bridge/KeccakHash.lean`](https://github.com/sm-stack/tarn/blob/a0d40943b8ccecd833e3f0582b7dd979d38c17e0/benchmarks/lean-sphincs-160/bridge/KeccakHash.lean)
+- `computer-science-verification`: [`benchmarks/lean-xmss-160/bridge/KeccakHash.lean`](https://github.com/sm-stack/tarn/blob/a0d40943b8ccecd833e3f0582b7dd979d38c17e0/benchmarks/lean-xmss-160/bridge/KeccakHash.lean)
+- `computer-science-verification`: [`formal/Tarn/Proof/PrefixHash.lean`](https://github.com/sm-stack/tarn/blob/a0d40943b8ccecd833e3f0582b7dd979d38c17e0/formal/Tarn/Proof/PrefixHash.lean)
+- `formalized-papers-general`: [`benchmarks/airbender/bridge/Ark.lean`](https://github.com/sm-stack/tarn/blob/a0d40943b8ccecd833e3f0582b7dd979d38c17e0/benchmarks/airbender/bridge/Ark.lean)
+- `formalized-papers-general`: [`benchmarks/airbender/bridge/Batch.lean`](https://github.com/sm-stack/tarn/blob/a0d40943b8ccecd833e3f0582b7dd979d38c17e0/benchmarks/airbender/bridge/Batch.lean)
+- `formalized-papers-general`: [`benchmarks/airbender/bridge/Bridge.lean`](https://github.com/sm-stack/tarn/blob/a0d40943b8ccecd833e3f0582b7dd979d38c17e0/benchmarks/airbender/bridge/Bridge.lean)
+- `geometry-topology`: [`tests/fixtures/control-arrays/affine/src/Main.lean`](https://github.com/sm-stack/tarn/blob/a0d40943b8ccecd833e3f0582b7dd979d38c17e0/tests/fixtures/control-arrays/affine/src/Main.lean)
+- `hardware-circuits-zk`: [`benchmarks/airbender/src/Circuit.lean`](https://github.com/sm-stack/tarn/blob/a0d40943b8ccecd833e3f0582b7dd979d38c17e0/benchmarks/airbender/src/Circuit.lean)
+- `hardware-circuits-zk`: [`benchmarks/ziren/src/Air.lean`](https://github.com/sm-stack/tarn/blob/a0d40943b8ccecd833e3f0582b7dd979d38c17e0/benchmarks/ziren/src/Air.lean)
+- `hardware-circuits-zk`: [`benchmarks/ziren/src/Poseidon.lean`](https://github.com/sm-stack/tarn/blob/a0d40943b8ccecd833e3f0582b7dd979d38c17e0/benchmarks/ziren/src/Poseidon.lean)
+- `measure-dynamics`: [`formal/Tarn/Tx/Flow.lean`](https://github.com/sm-stack/tarn/blob/a0d40943b8ccecd833e3f0582b7dd979d38c17e0/formal/Tarn/Tx/Flow.lean)
+- `measure-dynamics`: [`formal/Test/Tx/Measure.lean`](https://github.com/sm-stack/tarn/blob/a0d40943b8ccecd833e3f0582b7dd979d38c17e0/formal/Test/Tx/Measure.lean)
+- `measure-dynamics`: [`tests/erc20/Measure.lean`](https://github.com/sm-stack/tarn/blob/a0d40943b8ccecd833e3f0582b7dd979d38c17e0/tests/erc20/Measure.lean)

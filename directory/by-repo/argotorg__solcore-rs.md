@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/argotorg/solcore-rs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e18b05683cafc5957c3ea3c4ed2811b2df3a0e7f`
+- **Pinned Commit (`main`):** `4b50995f5a2af401f30f009630737dc1f77b0e76`
 - **Formal Proof Files:** `1,830` (out of `6,300` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/argotorg__solcore-rs.jsonl.gz` (21.8 KB)
 - **Upstream Git Size:** `88.99 MB` | **Stars:** `5` | **License:** `Apache-2.0`
@@ -40,14 +40,14 @@ python3 scripts/gigalean.py fetch argotorg/solcore-rs --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`std/proofs/StdProofs/Field.lean`](https://github.com/argotorg/solcore-rs/blob/e18b05683cafc5957c3ea3c4ed2811b2df3a0e7f/std/proofs/StdProofs/Field.lean)
-- `algebra`: [`std/proofs/StdProofs/GeneratedFields.lean`](https://github.com/argotorg/solcore-rs/blob/e18b05683cafc5957c3ea3c4ed2811b2df3a0e7f/std/proofs/StdProofs/GeneratedFields.lean)
-- `algebra`: [`tests/proofs/std-e2e/proofs/E2ETest/AbiMethodFields.lean`](https://github.com/argotorg/solcore-rs/blob/e18b05683cafc5957c3ea3c4ed2811b2df3a0e7f/tests/proofs/std-e2e/proofs/E2ETest/AbiMethodFields.lean)
-- `computer-science-verification`: [`std/proofs/StdProofs/MappingHash.lean`](https://github.com/argotorg/solcore-rs/blob/e18b05683cafc5957c3ea3c4ed2811b2df3a0e7f/std/proofs/StdProofs/MappingHash.lean)
-- `formalized-papers-general`: [`crates/driver/tests/fixtures/prove/proofs/Main.lean`](https://github.com/argotorg/solcore-rs/blob/e18b05683cafc5957c3ea3c4ed2811b2df3a0e7f/crates/driver/tests/fixtures/prove/proofs/Main.lean)
-- `formalized-papers-general`: [`examples/erc20-public/proofs/.solcore/Sol/Main.lean`](https://github.com/argotorg/solcore-rs/blob/e18b05683cafc5957c3ea3c4ed2811b2df3a0e7f/examples/erc20-public/proofs/.solcore/Sol/Main.lean)
-- `formalized-papers-general`: [`examples/erc20-public/proofs/Main.lean`](https://github.com/argotorg/solcore-rs/blob/e18b05683cafc5957c3ea3c4ed2811b2df3a0e7f/examples/erc20-public/proofs/Main.lean)
-- `number-theory`: [`std/proofs/StdProofs/Arithmetic.lean`](https://github.com/argotorg/solcore-rs/blob/e18b05683cafc5957c3ea3c4ed2811b2df3a0e7f/std/proofs/StdProofs/Arithmetic.lean)
-- `tactics-meta-infrastructure`: [`lean/Solcore.lean`](https://github.com/argotorg/solcore-rs/blob/e18b05683cafc5957c3ea3c4ed2811b2df3a0e7f/lean/Solcore.lean)
-- `tactics-meta-infrastructure`: [`lean/Solcore/Abi.lean`](https://github.com/argotorg/solcore-rs/blob/e18b05683cafc5957c3ea3c4ed2811b2df3a0e7f/lean/Solcore/Abi.lean)
-- `tactics-meta-infrastructure`: [`lean/Solcore/Abi/Keccak256.lean`](https://github.com/argotorg/solcore-rs/blob/e18b05683cafc5957c3ea3c4ed2811b2df3a0e7f/lean/Solcore/Abi/Keccak256.lean)
+- `algebra`: [`std/proofs/StdProofs/Field.lean`](https://github.com/argotorg/solcore-rs/blob/4b50995f5a2af401f30f009630737dc1f77b0e76/std/proofs/StdProofs/Field.lean)
+- `algebra`: [`std/proofs/StdProofs/GeneratedFields.lean`](https://github.com/argotorg/solcore-rs/blob/4b50995f5a2af401f30f009630737dc1f77b0e76/std/proofs/StdProofs/GeneratedFields.lean)
+- `algebra`: [`tests/proofs/std-e2e/proofs/E2ETest/AbiMethodFields.lean`](https://github.com/argotorg/solcore-rs/blob/4b50995f5a2af401f30f009630737dc1f77b0e76/tests/proofs/std-e2e/proofs/E2ETest/AbiMethodFields.lean)
+- `computer-science-verification`: [`std/proofs/StdProofs/MappingHash.lean`](https://github.com/argotorg/solcore-rs/blob/4b50995f5a2af401f30f009630737dc1f77b0e76/std/proofs/StdProofs/MappingHash.lean)
+- `formalized-papers-general`: [`crates/driver/tests/fixtures/prove/proofs/Main.lean`](https://github.com/argotorg/solcore-rs/blob/4b50995f5a2af401f30f009630737dc1f77b0e76/crates/driver/tests/fixtures/prove/proofs/Main.lean)
+- `formalized-papers-general`: [`examples/erc20-public/proofs/.solcore/Sol/Main.lean`](https://github.com/argotorg/solcore-rs/blob/4b50995f5a2af401f30f009630737dc1f77b0e76/examples/erc20-public/proofs/.solcore/Sol/Main.lean)
+- `formalized-papers-general`: [`examples/erc20-public/proofs/Main.lean`](https://github.com/argotorg/solcore-rs/blob/4b50995f5a2af401f30f009630737dc1f77b0e76/examples/erc20-public/proofs/Main.lean)
+- `number-theory`: [`std/proofs/StdProofs/Arithmetic.lean`](https://github.com/argotorg/solcore-rs/blob/4b50995f5a2af401f30f009630737dc1f77b0e76/std/proofs/StdProofs/Arithmetic.lean)
+- `tactics-meta-infrastructure`: [`lean/Solcore.lean`](https://github.com/argotorg/solcore-rs/blob/4b50995f5a2af401f30f009630737dc1f77b0e76/lean/Solcore.lean)
+- `tactics-meta-infrastructure`: [`lean/Solcore/Abi.lean`](https://github.com/argotorg/solcore-rs/blob/4b50995f5a2af401f30f009630737dc1f77b0e76/lean/Solcore/Abi.lean)
+- `tactics-meta-infrastructure`: [`lean/Solcore/Abi/Keccak256.lean`](https://github.com/argotorg/solcore-rs/blob/4b50995f5a2af401f30f009630737dc1f77b0e76/lean/Solcore/Abi/Keccak256.lean)

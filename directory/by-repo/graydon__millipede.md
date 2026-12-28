@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/graydon/millipede
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2c31e69a9e3cf7f835b43fa07450aa3a4e1fa5ab`
-- **Formal Proof Files:** `658` (out of `864` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/graydon__millipede.jsonl.gz` (6.5 KB)
-- **Upstream Git Size:** `27.85 MB` | **Stars:** `69` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T20:16:47Z`
+- **Pinned Commit (`main`):** `6ee8661163bfa0a671cb5e7bc03512e9de11d45e`
+- **Formal Proof Files:** `640` (out of `833` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/graydon__millipede.jsonl.gz` (6.3 KB)
+- **Upstream Git Size:** `29.69 MB` | **Stars:** `70` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T09:21:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,35 +18,35 @@ python3 scripts/gigalean.py fetch graydon/millipede --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 570 |
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 52 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 539 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 54 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 27 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 19 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 16 |
 | [`algebra`](../by-domain/algebra.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `Millipede` | 557 |
-| `tactics-meta-infrastructure` | `Millipede` | 52 |
+| `formalized-papers-general` | `Millipede` | 526 |
+| `tactics-meta-infrastructure` | `Millipede` | 54 |
+| `computer-science-verification` | `Millipede` | 27 |
 | `hardware-circuits-zk` | `Millipede` | 19 |
-| `computer-science-verification` | `Millipede` | 16 |
 | `formalized-papers-general` | `scripts` | 12 |
 | `formalized-papers-general` | `Root` | 1 |
 | `algebra` | `Millipede` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Millipede/Lib/Ring.lean`](https://github.com/graydon/millipede/blob/2c31e69a9e3cf7f835b43fa07450aa3a4e1fa5ab/Millipede/Lib/Ring.lean)
-- `computer-science-verification`: [`Millipede/Lib/Crypto/Aes.lean`](https://github.com/graydon/millipede/blob/2c31e69a9e3cf7f835b43fa07450aa3a4e1fa5ab/Millipede/Lib/Crypto/Aes.lean)
-- `computer-science-verification`: [`Millipede/Lib/Crypto/Ed25519.lean`](https://github.com/graydon/millipede/blob/2c31e69a9e3cf7f835b43fa07450aa3a4e1fa5ab/Millipede/Lib/Crypto/Ed25519.lean)
-- `computer-science-verification`: [`Millipede/Lib/Crypto/Field25519.lean`](https://github.com/graydon/millipede/blob/2c31e69a9e3cf7f835b43fa07450aa3a4e1fa5ab/Millipede/Lib/Crypto/Field25519.lean)
-- `formalized-papers-general`: [`Millipede.lean`](https://github.com/graydon/millipede/blob/2c31e69a9e3cf7f835b43fa07450aa3a4e1fa5ab/Millipede.lean)
-- `formalized-papers-general`: [`Millipede/Backend.lean`](https://github.com/graydon/millipede/blob/2c31e69a9e3cf7f835b43fa07450aa3a4e1fa5ab/Millipede/Backend.lean)
-- `formalized-papers-general`: [`Millipede/Backend/AllocCheck.lean`](https://github.com/graydon/millipede/blob/2c31e69a9e3cf7f835b43fa07450aa3a4e1fa5ab/Millipede/Backend/AllocCheck.lean)
-- `hardware-circuits-zk`: [`Millipede/Backend/Pipeline.lean`](https://github.com/graydon/millipede/blob/2c31e69a9e3cf7f835b43fa07450aa3a4e1fa5ab/Millipede/Backend/Pipeline.lean)
-- `hardware-circuits-zk`: [`Millipede/Backend/Pipeline/ConstFold.lean`](https://github.com/graydon/millipede/blob/2c31e69a9e3cf7f835b43fa07450aa3a4e1fa5ab/Millipede/Backend/Pipeline/ConstFold.lean)
-- `hardware-circuits-zk`: [`Millipede/Backend/Pipeline/CopyProp.lean`](https://github.com/graydon/millipede/blob/2c31e69a9e3cf7f835b43fa07450aa3a4e1fa5ab/Millipede/Backend/Pipeline/CopyProp.lean)
-- `tactics-meta-infrastructure`: [`Millipede/Meta/Accessor.lean`](https://github.com/graydon/millipede/blob/2c31e69a9e3cf7f835b43fa07450aa3a4e1fa5ab/Millipede/Meta/Accessor.lean)
-- `tactics-meta-infrastructure`: [`Millipede/Meta/Atomic.lean`](https://github.com/graydon/millipede/blob/2c31e69a9e3cf7f835b43fa07450aa3a4e1fa5ab/Millipede/Meta/Atomic.lean)
-- `tactics-meta-infrastructure`: [`Millipede/Meta/AtomicRules.lean`](https://github.com/graydon/millipede/blob/2c31e69a9e3cf7f835b43fa07450aa3a4e1fa5ab/Millipede/Meta/AtomicRules.lean)
+- `algebra`: [`Millipede/Lib/Ring.lean`](https://github.com/graydon/millipede/blob/6ee8661163bfa0a671cb5e7bc03512e9de11d45e/Millipede/Lib/Ring.lean)
+- `computer-science-verification`: [`Millipede/Lib/Crypto/Aead.lean`](https://github.com/graydon/millipede/blob/6ee8661163bfa0a671cb5e7bc03512e9de11d45e/Millipede/Lib/Crypto/Aead.lean)
+- `computer-science-verification`: [`Millipede/Lib/Crypto/AeadFacts.lean`](https://github.com/graydon/millipede/blob/6ee8661163bfa0a671cb5e7bc03512e9de11d45e/Millipede/Lib/Crypto/AeadFacts.lean)
+- `computer-science-verification`: [`Millipede/Lib/Crypto/AeadProof.lean`](https://github.com/graydon/millipede/blob/6ee8661163bfa0a671cb5e7bc03512e9de11d45e/Millipede/Lib/Crypto/AeadProof.lean)
+- `formalized-papers-general`: [`Millipede.lean`](https://github.com/graydon/millipede/blob/6ee8661163bfa0a671cb5e7bc03512e9de11d45e/Millipede.lean)
+- `formalized-papers-general`: [`Millipede/Backend.lean`](https://github.com/graydon/millipede/blob/6ee8661163bfa0a671cb5e7bc03512e9de11d45e/Millipede/Backend.lean)
+- `formalized-papers-general`: [`Millipede/Backend/AllocCheck.lean`](https://github.com/graydon/millipede/blob/6ee8661163bfa0a671cb5e7bc03512e9de11d45e/Millipede/Backend/AllocCheck.lean)
+- `hardware-circuits-zk`: [`Millipede/Backend/Pipeline.lean`](https://github.com/graydon/millipede/blob/6ee8661163bfa0a671cb5e7bc03512e9de11d45e/Millipede/Backend/Pipeline.lean)
+- `hardware-circuits-zk`: [`Millipede/Backend/Pipeline/ConstFold.lean`](https://github.com/graydon/millipede/blob/6ee8661163bfa0a671cb5e7bc03512e9de11d45e/Millipede/Backend/Pipeline/ConstFold.lean)
+- `hardware-circuits-zk`: [`Millipede/Backend/Pipeline/CopyProp.lean`](https://github.com/graydon/millipede/blob/6ee8661163bfa0a671cb5e7bc03512e9de11d45e/Millipede/Backend/Pipeline/CopyProp.lean)
+- `tactics-meta-infrastructure`: [`Millipede/Meta/Accessor.lean`](https://github.com/graydon/millipede/blob/6ee8661163bfa0a671cb5e7bc03512e9de11d45e/Millipede/Meta/Accessor.lean)
+- `tactics-meta-infrastructure`: [`Millipede/Meta/Atomic.lean`](https://github.com/graydon/millipede/blob/6ee8661163bfa0a671cb5e7bc03512e9de11d45e/Millipede/Meta/Atomic.lean)
+- `tactics-meta-infrastructure`: [`Millipede/Meta/AtomicRules.lean`](https://github.com/graydon/millipede/blob/6ee8661163bfa0a671cb5e7bc03512e9de11d45e/Millipede/Meta/AtomicRules.lean)

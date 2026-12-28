@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/9vhwud-max/ternary-double-covers
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3db757a0f82ab448e62fd7883b67bf3977679c2d`
-- **Formal Proof Files:** `3,147` (out of `3,498` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/9vhwud-max__ternary-double-covers.jsonl.gz` (26.5 KB)
-- **Upstream Git Size:** `75.46 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T06:26:40Z`
+- **Pinned Commit (`main`):** `d955dd9db6245611a15679e5ccc15cffa53b884b`
+- **Formal Proof Files:** `3,382` (out of `3,757` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/9vhwud-max__ternary-double-covers.jsonl.gz` (28.6 KB)
+- **Upstream Git Size:** `91.68 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T12:11:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,10 +18,10 @@ python3 scripts/gigalean.py fetch 9vhwud-max/ternary-double-covers --dest .cache
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 3,037 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 3,271 |
 | [`algebra`](../by-domain/algebra.md) | 37 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 18 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 13 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 14 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 12 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 10 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 5 |
@@ -35,10 +35,10 @@ python3 scripts/gigalean.py fetch 9vhwud-max/ternary-double-covers --dest .cache
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `Ternary` | 3,035 |
+| `formalized-papers-general` | `Ternary` | 3,269 |
 | `algebra` | `Ternary` | 37 |
 | `measure-dynamics` | `Ternary` | 18 |
-| `combinatorics` | `Ternary` | 13 |
+| `combinatorics` | `Ternary` | 14 |
 | `information-game-theory` | `Ternary` | 12 |
 | `linear-representation` | `Ternary` | 10 |
 | `probability-statistics` | `Ternary` | 5 |
@@ -52,21 +52,21 @@ python3 scripts/gigalean.py fetch 9vhwud-max/ternary-double-covers --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Ternary/EmberFields.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/3db757a0f82ab448e62fd7883b67bf3977679c2d/Ternary/EmberFields.lean)
-- `algebra`: [`Ternary/EuphoniaField.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/3db757a0f82ab448e62fd7883b67bf3977679c2d/Ternary/EuphoniaField.lean)
-- `algebra`: [`Ternary/FoldField.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/3db757a0f82ab448e62fd7883b67bf3977679c2d/Ternary/FoldField.lean)
-- `analysis`: [`Ternary/CanaryWave.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/3db757a0f82ab448e62fd7883b67bf3977679c2d/Ternary/CanaryWave.lean)
-- `analysis`: [`Ternary/FrontHarmonic.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/3db757a0f82ab448e62fd7883b67bf3977679c2d/Ternary/FrontHarmonic.lean)
-- `analysis`: [`Ternary/SoraHeat.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/3db757a0f82ab448e62fd7883b67bf3977679c2d/Ternary/SoraHeat.lean)
-- `combinatorics`: [`Ternary/BirchGraph.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/3db757a0f82ab448e62fd7883b67bf3977679c2d/Ternary/BirchGraph.lean)
-- `combinatorics`: [`Ternary/BitternMatching.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/3db757a0f82ab448e62fd7883b67bf3977679c2d/Ternary/BitternMatching.lean)
-- `combinatorics`: [`Ternary/BluethroatGraph.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/3db757a0f82ab448e62fd7883b67bf3977679c2d/Ternary/BluethroatGraph.lean)
-- `formalized-papers-general`: [`Check.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/3db757a0f82ab448e62fd7883b67bf3977679c2d/Check.lean)
-- `formalized-papers-general`: [`Ternary.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/3db757a0f82ab448e62fd7883b67bf3977679c2d/Ternary.lean)
-- `formalized-papers-general`: [`Ternary/Active.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/3db757a0f82ab448e62fd7883b67bf3977679c2d/Ternary/Active.lean)
-- `geometry-topology`: [`Ternary/HawfinchKnot.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/3db757a0f82ab448e62fd7883b67bf3977679c2d/Ternary/HawfinchKnot.lean)
-- `geometry-topology`: [`Ternary/OrioleAffine.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/3db757a0f82ab448e62fd7883b67bf3977679c2d/Ternary/OrioleAffine.lean)
-- `geometry-topology`: [`Ternary/WaxwingMetric.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/3db757a0f82ab448e62fd7883b67bf3977679c2d/Ternary/WaxwingMetric.lean)
-- `information-game-theory`: [`Ternary/BirchMutual.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/3db757a0f82ab448e62fd7883b67bf3977679c2d/Ternary/BirchMutual.lean)
-- `information-game-theory`: [`Ternary/BustardCapacity.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/3db757a0f82ab448e62fd7883b67bf3977679c2d/Ternary/BustardCapacity.lean)
-- `information-game-theory`: [`Ternary/FinchCapacity.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/3db757a0f82ab448e62fd7883b67bf3977679c2d/Ternary/FinchCapacity.lean)
+- `algebra`: [`Ternary/EmberFields.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/d955dd9db6245611a15679e5ccc15cffa53b884b/Ternary/EmberFields.lean)
+- `algebra`: [`Ternary/EuphoniaField.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/d955dd9db6245611a15679e5ccc15cffa53b884b/Ternary/EuphoniaField.lean)
+- `algebra`: [`Ternary/FoldField.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/d955dd9db6245611a15679e5ccc15cffa53b884b/Ternary/FoldField.lean)
+- `analysis`: [`Ternary/CanaryWave.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/d955dd9db6245611a15679e5ccc15cffa53b884b/Ternary/CanaryWave.lean)
+- `analysis`: [`Ternary/FrontHarmonic.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/d955dd9db6245611a15679e5ccc15cffa53b884b/Ternary/FrontHarmonic.lean)
+- `analysis`: [`Ternary/SoraHeat.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/d955dd9db6245611a15679e5ccc15cffa53b884b/Ternary/SoraHeat.lean)
+- `combinatorics`: [`Ternary/BirchGraph.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/d955dd9db6245611a15679e5ccc15cffa53b884b/Ternary/BirchGraph.lean)
+- `combinatorics`: [`Ternary/BitternMatching.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/d955dd9db6245611a15679e5ccc15cffa53b884b/Ternary/BitternMatching.lean)
+- `combinatorics`: [`Ternary/BluethroatGraph.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/d955dd9db6245611a15679e5ccc15cffa53b884b/Ternary/BluethroatGraph.lean)
+- `formalized-papers-general`: [`Check.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/d955dd9db6245611a15679e5ccc15cffa53b884b/Check.lean)
+- `formalized-papers-general`: [`Ternary.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/d955dd9db6245611a15679e5ccc15cffa53b884b/Ternary.lean)
+- `formalized-papers-general`: [`Ternary/Active.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/d955dd9db6245611a15679e5ccc15cffa53b884b/Ternary/Active.lean)
+- `geometry-topology`: [`Ternary/HawfinchKnot.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/d955dd9db6245611a15679e5ccc15cffa53b884b/Ternary/HawfinchKnot.lean)
+- `geometry-topology`: [`Ternary/OrioleAffine.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/d955dd9db6245611a15679e5ccc15cffa53b884b/Ternary/OrioleAffine.lean)
+- `geometry-topology`: [`Ternary/WaxwingMetric.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/d955dd9db6245611a15679e5ccc15cffa53b884b/Ternary/WaxwingMetric.lean)
+- `information-game-theory`: [`Ternary/BirchMutual.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/d955dd9db6245611a15679e5ccc15cffa53b884b/Ternary/BirchMutual.lean)
+- `information-game-theory`: [`Ternary/BustardCapacity.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/d955dd9db6245611a15679e5ccc15cffa53b884b/Ternary/BustardCapacity.lean)
+- `information-game-theory`: [`Ternary/FinchCapacity.lean`](https://github.com/9vhwud-max/ternary-double-covers/blob/d955dd9db6245611a15679e5ccc15cffa53b884b/Ternary/FinchCapacity.lean)

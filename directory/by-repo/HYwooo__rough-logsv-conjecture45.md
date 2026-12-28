@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/HYwooo/rough-logsv-conjecture45
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `617a036c270f1b19d5bb02eee469614145d53ed6`
-- **Formal Proof Files:** `255` (out of `270` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ca63d4077777ddf96977d4da876bd4ab2712741c`
+- **Formal Proof Files:** `255` (out of `272` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HYwooo__rough-logsv-conjecture45.jsonl.gz` (3.2 KB)
-- **Upstream Git Size:** `10.18 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T06:25:59Z`
+- **Upstream Git Size:** `14.92 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T10:24:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -44,19 +44,19 @@ python3 scripts/gigalean.py fetch HYwooo/rough-logsv-conjecture45 --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`RoughLogSVContinuity/CompletelyMonotone/LaplaceCM.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/617a036c270f1b19d5bb02eee469614145d53ed6/RoughLogSVContinuity/CompletelyMonotone/LaplaceCM.lean)
-- `formalized-papers-general`: [`RoughLogSV.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/617a036c270f1b19d5bb02eee469614145d53ed6/RoughLogSV.lean)
-- `formalized-papers-general`: [`RoughLogSV/Assembly.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/617a036c270f1b19d5bb02eee469614145d53ed6/RoughLogSV/Assembly.lean)
-- `formalized-papers-general`: [`RoughLogSV/Classical.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/617a036c270f1b19d5bb02eee469614145d53ed6/RoughLogSV/Classical.lean)
-- `information-game-theory`: [`RoughLogSVContinuity/Entropy/AtomCross.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/617a036c270f1b19d5bb02eee469614145d53ed6/RoughLogSVContinuity/Entropy/AtomCross.lean)
-- `information-game-theory`: [`RoughLogSVContinuity/Entropy/AtomEnergy.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/617a036c270f1b19d5bb02eee469614145d53ed6/RoughLogSVContinuity/Entropy/AtomEnergy.lean)
-- `information-game-theory`: [`RoughLogSVContinuity/Entropy/Bands.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/617a036c270f1b19d5bb02eee469614145d53ed6/RoughLogSVContinuity/Entropy/Bands.lean)
-- `measure-dynamics`: [`RoughLogSV/Singular/ConvolvedMeasurable.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/617a036c270f1b19d5bb02eee469614145d53ed6/RoughLogSV/Singular/ConvolvedMeasurable.lean)
-- `number-theory`: [`RoughLogSVContinuity/Core/RiemannItoSV.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/617a036c270f1b19d5bb02eee469614145d53ed6/RoughLogSVContinuity/Core/RiemannItoSV.lean)
-- `optimization-numerical`: [`RoughLogSVContinuity/CompletelyMonotone/Interpolation.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/617a036c270f1b19d5bb02eee469614145d53ed6/RoughLogSVContinuity/CompletelyMonotone/Interpolation.lean)
-- `probability-statistics`: [`RoughLogSV/Stochastic.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/617a036c270f1b19d5bb02eee469614145d53ed6/RoughLogSV/Stochastic.lean)
-- `probability-statistics`: [`RoughLogSVContinuity/Core/BrownianQV.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/617a036c270f1b19d5bb02eee469614145d53ed6/RoughLogSVContinuity/Core/BrownianQV.lean)
-- `probability-statistics`: [`RoughLogSVContinuity/Core/GaussianSteps.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/617a036c270f1b19d5bb02eee469614145d53ed6/RoughLogSVContinuity/Core/GaussianSteps.lean)
-- `tensors-ml-gpu`: [`RoughLogSVContinuity/CompletelyMonotone/GammaKernel.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/617a036c270f1b19d5bb02eee469614145d53ed6/RoughLogSVContinuity/CompletelyMonotone/GammaKernel.lean)
-- `tensors-ml-gpu`: [`RoughLogSVContinuity/Core/FractionalKernel.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/617a036c270f1b19d5bb02eee469614145d53ed6/RoughLogSVContinuity/Core/FractionalKernel.lean)
-- `tensors-ml-gpu`: [`RoughLogSVContinuity/Positivity/FlipKernel.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/617a036c270f1b19d5bb02eee469614145d53ed6/RoughLogSVContinuity/Positivity/FlipKernel.lean)
+- `analysis`: [`RoughLogSVContinuity/CompletelyMonotone/LaplaceCM.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/ca63d4077777ddf96977d4da876bd4ab2712741c/RoughLogSVContinuity/CompletelyMonotone/LaplaceCM.lean)
+- `formalized-papers-general`: [`RoughLogSV.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/ca63d4077777ddf96977d4da876bd4ab2712741c/RoughLogSV.lean)
+- `formalized-papers-general`: [`RoughLogSV/Assembly.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/ca63d4077777ddf96977d4da876bd4ab2712741c/RoughLogSV/Assembly.lean)
+- `formalized-papers-general`: [`RoughLogSV/Classical.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/ca63d4077777ddf96977d4da876bd4ab2712741c/RoughLogSV/Classical.lean)
+- `information-game-theory`: [`RoughLogSVContinuity/Entropy/AtomCross.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/ca63d4077777ddf96977d4da876bd4ab2712741c/RoughLogSVContinuity/Entropy/AtomCross.lean)
+- `information-game-theory`: [`RoughLogSVContinuity/Entropy/AtomEnergy.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/ca63d4077777ddf96977d4da876bd4ab2712741c/RoughLogSVContinuity/Entropy/AtomEnergy.lean)
+- `information-game-theory`: [`RoughLogSVContinuity/Entropy/Bands.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/ca63d4077777ddf96977d4da876bd4ab2712741c/RoughLogSVContinuity/Entropy/Bands.lean)
+- `measure-dynamics`: [`RoughLogSV/Singular/ConvolvedMeasurable.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/ca63d4077777ddf96977d4da876bd4ab2712741c/RoughLogSV/Singular/ConvolvedMeasurable.lean)
+- `number-theory`: [`RoughLogSVContinuity/Core/RiemannItoSV.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/ca63d4077777ddf96977d4da876bd4ab2712741c/RoughLogSVContinuity/Core/RiemannItoSV.lean)
+- `optimization-numerical`: [`RoughLogSVContinuity/CompletelyMonotone/Interpolation.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/ca63d4077777ddf96977d4da876bd4ab2712741c/RoughLogSVContinuity/CompletelyMonotone/Interpolation.lean)
+- `probability-statistics`: [`RoughLogSV/Stochastic.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/ca63d4077777ddf96977d4da876bd4ab2712741c/RoughLogSV/Stochastic.lean)
+- `probability-statistics`: [`RoughLogSVContinuity/Core/BrownianQV.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/ca63d4077777ddf96977d4da876bd4ab2712741c/RoughLogSVContinuity/Core/BrownianQV.lean)
+- `probability-statistics`: [`RoughLogSVContinuity/Core/GaussianSteps.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/ca63d4077777ddf96977d4da876bd4ab2712741c/RoughLogSVContinuity/Core/GaussianSteps.lean)
+- `tensors-ml-gpu`: [`RoughLogSVContinuity/CompletelyMonotone/GammaKernel.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/ca63d4077777ddf96977d4da876bd4ab2712741c/RoughLogSVContinuity/CompletelyMonotone/GammaKernel.lean)
+- `tensors-ml-gpu`: [`RoughLogSVContinuity/Core/FractionalKernel.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/ca63d4077777ddf96977d4da876bd4ab2712741c/RoughLogSVContinuity/Core/FractionalKernel.lean)
+- `tensors-ml-gpu`: [`RoughLogSVContinuity/Positivity/FlipKernel.lean`](https://github.com/HYwooo/rough-logsv-conjecture45/blob/ca63d4077777ddf96977d4da876bd4ab2712741c/RoughLogSVContinuity/Positivity/FlipKernel.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Halley-Lab/hee
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `65bfc2eaf35664f5dd210d41478dcc2c4d7d5f73`
-- **Formal Proof Files:** `22` (out of `238` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/Halley-Lab__hee.jsonl.gz` (631 B)
+- **Pinned Commit (`main`):** `1da9f3d4c4ba027425f34eed66ad3d577b4248c5`
+- **Formal Proof Files:** `31` (out of `256` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/Halley-Lab__hee.jsonl.gz` (837 B)
 - **Upstream Git Size:** `1.99 MB` | **Stars:** `56` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T15:43:44Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:22:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,30 +18,32 @@ python3 scripts/gigalean.py fetch Halley-Lab/hee --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 14 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 21 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 4 |
-| [`number-theory`](../by-domain/number-theory.md) | 2 |
+| [`number-theory`](../by-domain/number-theory.md) | 3 |
+| [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 2 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 1 |
-| [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `problems` | 14 |
+| `tactics-meta-infrastructure` | `problems` | 21 |
 | `formalized-papers-general` | `docs` | 4 |
-| `number-theory` | `problems` | 2 |
-| `quantum-computation-info` | `problems` | 1 |
+| `number-theory` | `problems` | 3 |
+| `quantum-computation-info` | `problems` | 2 |
 | `combinatorics` | `problems` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`problems/matching-overlap-log-concavity/problem.lean`](https://github.com/Halley-Lab/hee/blob/65bfc2eaf35664f5dd210d41478dcc2c4d7d5f73/problems/matching-overlap-log-concavity/problem.lean)
-- `formalized-papers-general`: [`docs/examples/merge-tariff/problem.lean`](https://github.com/Halley-Lab/hee/blob/65bfc2eaf35664f5dd210d41478dcc2c4d7d5f73/docs/examples/merge-tariff/problem.lean)
-- `formalized-papers-general`: [`docs/examples/merge-tariff/proof.lean`](https://github.com/Halley-Lab/hee/blob/65bfc2eaf35664f5dd210d41478dcc2c4d7d5f73/docs/examples/merge-tariff/proof.lean)
-- `formalized-papers-general`: [`docs/examples/pentagon-flip-trap/disproof.lean`](https://github.com/Halley-Lab/hee/blob/65bfc2eaf35664f5dd210d41478dcc2c4d7d5f73/docs/examples/pentagon-flip-trap/disproof.lean)
-- `number-theory`: [`problems/collatz-conjecture/problem.lean`](https://github.com/Halley-Lab/hee/blob/65bfc2eaf35664f5dd210d41478dcc2c4d7d5f73/problems/collatz-conjecture/problem.lean)
-- `number-theory`: [`problems/exponential-quadratic-divisibility/problem.lean`](https://github.com/Halley-Lab/hee/blob/65bfc2eaf35664f5dd210d41478dcc2c4d7d5f73/problems/exponential-quadratic-divisibility/problem.lean)
-- `quantum-computation-info`: [`problems/isotropic-bloch-recovery/problem.lean`](https://github.com/Halley-Lab/hee/blob/65bfc2eaf35664f5dd210d41478dcc2c4d7d5f73/problems/isotropic-bloch-recovery/problem.lean)
-- `tactics-meta-infrastructure`: [`problems/balanced-shuffle-square-gap/problem.lean`](https://github.com/Halley-Lab/hee/blob/65bfc2eaf35664f5dd210d41478dcc2c4d7d5f73/problems/balanced-shuffle-square-gap/problem.lean)
-- `tactics-meta-infrastructure`: [`problems/blind-double-buffer-crossbar/problem.lean`](https://github.com/Halley-Lab/hee/blob/65bfc2eaf35664f5dd210d41478dcc2c4d7d5f73/problems/blind-double-buffer-crossbar/problem.lean)
-- `tactics-meta-infrastructure`: [`problems/central-binomial-plus-one-square/problem.lean`](https://github.com/Halley-Lab/hee/blob/65bfc2eaf35664f5dd210d41478dcc2c4d7d5f73/problems/central-binomial-plus-one-square/problem.lean)
+- `combinatorics`: [`problems/matching-overlap-log-concavity/problem.lean`](https://github.com/Halley-Lab/hee/blob/1da9f3d4c4ba027425f34eed66ad3d577b4248c5/problems/matching-overlap-log-concavity/problem.lean)
+- `formalized-papers-general`: [`docs/examples/merge-tariff/problem.lean`](https://github.com/Halley-Lab/hee/blob/1da9f3d4c4ba027425f34eed66ad3d577b4248c5/docs/examples/merge-tariff/problem.lean)
+- `formalized-papers-general`: [`docs/examples/merge-tariff/proof.lean`](https://github.com/Halley-Lab/hee/blob/1da9f3d4c4ba027425f34eed66ad3d577b4248c5/docs/examples/merge-tariff/proof.lean)
+- `formalized-papers-general`: [`docs/examples/pentagon-flip-trap/disproof.lean`](https://github.com/Halley-Lab/hee/blob/1da9f3d4c4ba027425f34eed66ad3d577b4248c5/docs/examples/pentagon-flip-trap/disproof.lean)
+- `number-theory`: [`problems/collatz-conjecture/problem.lean`](https://github.com/Halley-Lab/hee/blob/1da9f3d4c4ba027425f34eed66ad3d577b4248c5/problems/collatz-conjecture/problem.lean)
+- `number-theory`: [`problems/cyclotomic-free-weak-tiling-gap/problem.lean`](https://github.com/Halley-Lab/hee/blob/1da9f3d4c4ba027425f34eed66ad3d577b4248c5/problems/cyclotomic-free-weak-tiling-gap/problem.lean)
+- `number-theory`: [`problems/exponential-quadratic-divisibility/problem.lean`](https://github.com/Halley-Lab/hee/blob/1da9f3d4c4ba027425f34eed66ad3d577b4248c5/problems/exponential-quadratic-divisibility/problem.lean)
+- `quantum-computation-info`: [`problems/isotropic-bloch-recovery/problem.lean`](https://github.com/Halley-Lab/hee/blob/1da9f3d4c4ba027425f34eed66ad3d577b4248c5/problems/isotropic-bloch-recovery/problem.lean)
+- `quantum-computation-info`: [`problems/two-povm-compatibility/problem.lean`](https://github.com/Halley-Lab/hee/blob/1da9f3d4c4ba027425f34eed66ad3d577b4248c5/problems/two-povm-compatibility/problem.lean)
+- `tactics-meta-infrastructure`: [`problems/balanced-shuffle-square-gap/problem.lean`](https://github.com/Halley-Lab/hee/blob/1da9f3d4c4ba027425f34eed66ad3d577b4248c5/problems/balanced-shuffle-square-gap/problem.lean)
+- `tactics-meta-infrastructure`: [`problems/blind-double-buffer-crossbar/problem.lean`](https://github.com/Halley-Lab/hee/blob/1da9f3d4c4ba027425f34eed66ad3d577b4248c5/problems/blind-double-buffer-crossbar/problem.lean)
+- `tactics-meta-infrastructure`: [`problems/central-binomial-plus-one-square/problem.lean`](https://github.com/Halley-Lab/hee/blob/1da9f3d4c4ba027425f34eed66ad3d577b4248c5/problems/central-binomial-plus-one-square/problem.lean)

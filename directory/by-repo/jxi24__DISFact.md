@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `55f9cbb2f2f0293638ebe817267ca45b4acdfdd6`
 - **Formal Proof Files:** `729` (out of `1,143` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jxi24__DISFact.jsonl.gz` (7.2 KB)
-- **Upstream Git Size:** `11.39 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T06:16:47Z`
+- **Upstream Git Size:** `11.95 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T07:18:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8e67c93adb9342d922c06bf1fbe5301a98847c0e`
 - **Formal Proof Files:** `175` (out of `192` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bjbraams__lean-SCV.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `1.58 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.58 MB` | **Stars:** `5` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2026-10-26T11:40:18Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

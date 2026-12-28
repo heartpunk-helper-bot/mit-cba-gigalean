@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `8d04e35f98708dfd97146341524b2a1dd93525a8`
 - **Formal Proof Files:** `651` (out of `1,331` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Layr-Labs__shor-ecdlp-lean.jsonl.gz` (7.2 KB)
-- **Upstream Git Size:** `29.50 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-27T15:25:30Z`
+- **Upstream Git Size:** `29.56 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-28T08:03:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

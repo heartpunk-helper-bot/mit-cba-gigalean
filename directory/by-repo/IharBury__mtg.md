@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a0f059d21e55b55c444cfdabb8f65a5fa2c5b4f6`
 - **Formal Proof Files:** `711` (out of `768` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/IharBury__mtg.jsonl.gz` (7.6 KB)
-- **Upstream Git Size:** `63.35 MB` | **Stars:** `3` | **License:** `Unlicense`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T00:21:52Z`
+- **Upstream Git Size:** `63.58 MB` | **Stars:** `3` | **License:** `Unlicense`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T11:16:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

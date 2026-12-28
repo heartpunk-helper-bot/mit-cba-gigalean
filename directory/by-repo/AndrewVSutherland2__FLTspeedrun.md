@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/AndrewVSutherland2/FLTspeedrun
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4b2b4bdf5bf2674433f70f0ac6431d2f1713228a`
+- **Pinned Commit (`main`):** `0d4325ca07411c4e86fd5507be8c9c078b3f486b`
 - **Formal Proof Files:** `964` (out of `1,113` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AndrewVSutherland2__FLTspeedrun.jsonl.gz` (12.2 KB)
 - **Upstream Git Size:** `37.67 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T03:40:16Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:04:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -47,20 +47,20 @@ python3 scripts/gigalean.py fetch AndrewVSutherland2/FLTspeedrun --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proof-axioms/OAI/Groups.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/4b2b4bdf5bf2674433f70f0ac6431d2f1713228a/proof-axioms/OAI/Groups.lean)
-- `algebra`: [`proof-axioms/OAI/Groups/One.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/4b2b4bdf5bf2674433f70f0ac6431d2f1713228a/proof-axioms/OAI/Groups/One.lean)
-- `algebra`: [`proof-axioms/OAI/Groups/Three.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/4b2b4bdf5bf2674433f70f0ac6431d2f1713228a/proof-axioms/OAI/Groups/Three.lean)
-- `combinatorics`: [`proof-axioms/OAI/Combinatorics/WeakComposition.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/4b2b4bdf5bf2674433f70f0ac6431d2f1713228a/proof-axioms/OAI/Combinatorics/WeakComposition.lean)
-- `combinatorics`: [`proof/OAI/Combinatorics/WeakComposition.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/4b2b4bdf5bf2674433f70f0ac6431d2f1713228a/proof/OAI/Combinatorics/WeakComposition.lean)
-- `information-game-theory`: [`judge/tests/reading/markerinsymbol/Arrow.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/4b2b4bdf5bf2674433f70f0ac6431d2f1713228a/judge/tests/reading/markerinsymbol/Arrow.lean)
-- `logic-foundations`: [`proof-axioms/OAI/SetTheory/CountableIncompleteness.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/4b2b4bdf5bf2674433f70f0ac6431d2f1713228a/proof-axioms/OAI/SetTheory/CountableIncompleteness.lean)
-- `logic-foundations`: [`proof/OAI/SetTheory/CountableIncompleteness.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/4b2b4bdf5bf2674433f70f0ac6431d2f1713228a/proof/OAI/SetTheory/CountableIncompleteness.lean)
-- `number-theory`: [`judge/base/ExportAll.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/4b2b4bdf5bf2674433f70f0ac6431d2f1713228a/judge/base/ExportAll.lean)
-- `number-theory`: [`judge/challenge/Challenge.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/4b2b4bdf5bf2674433f70f0ac6431d2f1713228a/judge/challenge/Challenge.lean)
-- `number-theory`: [`judge/tests/reading/atom/Atom.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/4b2b4bdf5bf2674433f70f0ac6431d2f1713228a/judge/tests/reading/atom/Atom.lean)
-- `optimization-numerical`: [`judge/tests/reading/interpolation/Interp.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/4b2b4bdf5bf2674433f70f0ac6431d2f1713228a/judge/tests/reading/interpolation/Interp.lean)
-- `tactics-meta-infrastructure`: [`proof-cost/OAI/Data/Edit00.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/4b2b4bdf5bf2674433f70f0ac6431d2f1713228a/proof-cost/OAI/Data/Edit00.lean)
-- `tactics-meta-infrastructure`: [`proof-cost/OAI/Data/Edit01.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/4b2b4bdf5bf2674433f70f0ac6431d2f1713228a/proof-cost/OAI/Data/Edit01.lean)
-- `tactics-meta-infrastructure`: [`proof-cost/OAI/Data/Edit02.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/4b2b4bdf5bf2674433f70f0ac6431d2f1713228a/proof-cost/OAI/Data/Edit02.lean)
-- `tensors-ml-gpu`: [`judge/tests/reading/native/Nn.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/4b2b4bdf5bf2674433f70f0ac6431d2f1713228a/judge/tests/reading/native/Nn.lean)
-- `tensors-ml-gpu`: [`judge/tests/trees/bomb_kernel/FLT.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/4b2b4bdf5bf2674433f70f0ac6431d2f1713228a/judge/tests/trees/bomb_kernel/FLT.lean)
+- `algebra`: [`proof-axioms/OAI/Groups.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/0d4325ca07411c4e86fd5507be8c9c078b3f486b/proof-axioms/OAI/Groups.lean)
+- `algebra`: [`proof-axioms/OAI/Groups/One.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/0d4325ca07411c4e86fd5507be8c9c078b3f486b/proof-axioms/OAI/Groups/One.lean)
+- `algebra`: [`proof-axioms/OAI/Groups/Three.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/0d4325ca07411c4e86fd5507be8c9c078b3f486b/proof-axioms/OAI/Groups/Three.lean)
+- `combinatorics`: [`proof-axioms/OAI/Combinatorics/WeakComposition.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/0d4325ca07411c4e86fd5507be8c9c078b3f486b/proof-axioms/OAI/Combinatorics/WeakComposition.lean)
+- `combinatorics`: [`proof/OAI/Combinatorics/WeakComposition.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/0d4325ca07411c4e86fd5507be8c9c078b3f486b/proof/OAI/Combinatorics/WeakComposition.lean)
+- `information-game-theory`: [`judge/tests/reading/markerinsymbol/Arrow.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/0d4325ca07411c4e86fd5507be8c9c078b3f486b/judge/tests/reading/markerinsymbol/Arrow.lean)
+- `logic-foundations`: [`proof-axioms/OAI/SetTheory/CountableIncompleteness.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/0d4325ca07411c4e86fd5507be8c9c078b3f486b/proof-axioms/OAI/SetTheory/CountableIncompleteness.lean)
+- `logic-foundations`: [`proof/OAI/SetTheory/CountableIncompleteness.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/0d4325ca07411c4e86fd5507be8c9c078b3f486b/proof/OAI/SetTheory/CountableIncompleteness.lean)
+- `number-theory`: [`judge/base/ExportAll.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/0d4325ca07411c4e86fd5507be8c9c078b3f486b/judge/base/ExportAll.lean)
+- `number-theory`: [`judge/challenge/Challenge.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/0d4325ca07411c4e86fd5507be8c9c078b3f486b/judge/challenge/Challenge.lean)
+- `number-theory`: [`judge/tests/reading/atom/Atom.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/0d4325ca07411c4e86fd5507be8c9c078b3f486b/judge/tests/reading/atom/Atom.lean)
+- `optimization-numerical`: [`judge/tests/reading/interpolation/Interp.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/0d4325ca07411c4e86fd5507be8c9c078b3f486b/judge/tests/reading/interpolation/Interp.lean)
+- `tactics-meta-infrastructure`: [`proof-cost/OAI/Data/Edit00.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/0d4325ca07411c4e86fd5507be8c9c078b3f486b/proof-cost/OAI/Data/Edit00.lean)
+- `tactics-meta-infrastructure`: [`proof-cost/OAI/Data/Edit01.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/0d4325ca07411c4e86fd5507be8c9c078b3f486b/proof-cost/OAI/Data/Edit01.lean)
+- `tactics-meta-infrastructure`: [`proof-cost/OAI/Data/Edit02.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/0d4325ca07411c4e86fd5507be8c9c078b3f486b/proof-cost/OAI/Data/Edit02.lean)
+- `tensors-ml-gpu`: [`judge/tests/reading/native/Nn.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/0d4325ca07411c4e86fd5507be8c9c078b3f486b/judge/tests/reading/native/Nn.lean)
+- `tensors-ml-gpu`: [`judge/tests/trees/bomb_kernel/FLT.lean`](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/0d4325ca07411c4e86fd5507be8c9c078b3f486b/judge/tests/trees/bomb_kernel/FLT.lean)

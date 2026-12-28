@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `339b284fe46f5586604a1876a612c147f5be5996`
 - **Formal Proof Files:** `212` (out of `366` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alluckyone__Results.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `3.71 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `3.72 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:05:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1dd57b7567a9f24c3019bcc914a6e58c92d9cdb9`
 - **Formal Proof Files:** `141` (out of `186` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/baragona__catlab.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `7.32 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-04-05T10:17:56Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

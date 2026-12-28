@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/josusanmartin/riemann
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `995423b49b3dea304f5521df01cafdd94151cbca`
-- **Formal Proof Files:** `162` (out of `875` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `325b59bd6460ca5838a8d21658730e544e5e7ade`
+- **Formal Proof Files:** `163` (out of `879` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/josusanmartin__riemann.jsonl.gz` (2.6 KB)
-- **Upstream Git Size:** `407.27 MB` | **Stars:** `5` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:03:50Z`
+- **Upstream Git Size:** `416.91 MB` | **Stars:** `5` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T10:32:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch josusanmartin/riemann --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`number-theory`](../by-domain/number-theory.md) | 150 |
+| [`number-theory`](../by-domain/number-theory.md) | 151 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 5 |
 | [`analysis`](../by-domain/analysis.md) | 2 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 2 |
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch josusanmartin/riemann --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `number-theory` | `submissions` | 131 |
+| `number-theory` | `submissions` | 132 |
 | `number-theory` | `challenge` | 9 |
 | `number-theory` | `public` | 6 |
 | `linear-representation` | `submissions` | 5 |
@@ -42,16 +42,16 @@ python3 scripts/gigalean.py fetch josusanmartin/riemann --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`submissions/devine-octic-fourier-overlap/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/995423b49b3dea304f5521df01cafdd94151cbca/submissions/devine-octic-fourier-overlap/proof/Solution.lean)
-- `analysis`: [`submissions/knausgard-ten-win10-lp/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/995423b49b3dea304f5521df01cafdd94151cbca/submissions/knausgard-ten-win10-lp/proof/Solution.lean)
-- `linear-representation`: [`submissions/distinct-k30-dual-gram-midpoint-v2/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/995423b49b3dea304f5521df01cafdd94151cbca/submissions/distinct-k30-dual-gram-midpoint-v2/proof/Solution.lean)
-- `linear-representation`: [`submissions/distinct-shared-gram-k24-r146-v2/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/995423b49b3dea304f5521df01cafdd94151cbca/submissions/distinct-shared-gram-k24-r146-v2/proof/Solution.lean)
-- `linear-representation`: [`submissions/sharp-dyads-iv-k30-gram-refit-distinct-v4/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/995423b49b3dea304f5521df01cafdd94151cbca/submissions/sharp-dyads-iv-k30-gram-refit-distinct-v4/proof/Solution.lean)
-- `measure-dynamics`: [`submissions/flow-test/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/995423b49b3dea304f5521df01cafdd94151cbca/submissions/flow-test/proof/Solution.lean)
-- `number-theory`: [`boat/compact/CompareOnly.lean`](https://github.com/josusanmartin/riemann/blob/995423b49b3dea304f5521df01cafdd94151cbca/boat/compact/CompareOnly.lean)
-- `number-theory`: [`boat/compact/LegacyFinsetSyntax.lean`](https://github.com/josusanmartin/riemann/blob/995423b49b3dea304f5521df01cafdd94151cbca/boat/compact/LegacyFinsetSyntax.lean)
-- `number-theory`: [`boat/compact/LinearCombinationPrime.lean`](https://github.com/josusanmartin/riemann/blob/995423b49b3dea304f5521df01cafdd94151cbca/boat/compact/LinearCombinationPrime.lean)
-- `optimization-numerical`: [`submissions/six-point-convex-basins-2/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/995423b49b3dea304f5521df01cafdd94151cbca/submissions/six-point-convex-basins-2/proof/Solution.lean)
-- `optimization-numerical`: [`submissions/six-point-convex-basins/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/995423b49b3dea304f5521df01cafdd94151cbca/submissions/six-point-convex-basins/proof/Solution.lean)
-- `probability-statistics`: [`submissions/shi-anchor-variance-refinement-2026/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/995423b49b3dea304f5521df01cafdd94151cbca/submissions/shi-anchor-variance-refinement-2026/proof/Solution.lean)
-- `tensors-ml-gpu`: [`submissions/knausgard-rh-reflected-kernel-8542/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/995423b49b3dea304f5521df01cafdd94151cbca/submissions/knausgard-rh-reflected-kernel-8542/proof/Solution.lean)
+- `analysis`: [`submissions/devine-octic-fourier-overlap/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/325b59bd6460ca5838a8d21658730e544e5e7ade/submissions/devine-octic-fourier-overlap/proof/Solution.lean)
+- `analysis`: [`submissions/knausgard-ten-win10-lp/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/325b59bd6460ca5838a8d21658730e544e5e7ade/submissions/knausgard-ten-win10-lp/proof/Solution.lean)
+- `linear-representation`: [`submissions/distinct-k30-dual-gram-midpoint-v2/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/325b59bd6460ca5838a8d21658730e544e5e7ade/submissions/distinct-k30-dual-gram-midpoint-v2/proof/Solution.lean)
+- `linear-representation`: [`submissions/distinct-shared-gram-k24-r146-v2/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/325b59bd6460ca5838a8d21658730e544e5e7ade/submissions/distinct-shared-gram-k24-r146-v2/proof/Solution.lean)
+- `linear-representation`: [`submissions/sharp-dyads-iv-k30-gram-refit-distinct-v4/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/325b59bd6460ca5838a8d21658730e544e5e7ade/submissions/sharp-dyads-iv-k30-gram-refit-distinct-v4/proof/Solution.lean)
+- `measure-dynamics`: [`submissions/flow-test/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/325b59bd6460ca5838a8d21658730e544e5e7ade/submissions/flow-test/proof/Solution.lean)
+- `number-theory`: [`boat/compact/CompareOnly.lean`](https://github.com/josusanmartin/riemann/blob/325b59bd6460ca5838a8d21658730e544e5e7ade/boat/compact/CompareOnly.lean)
+- `number-theory`: [`boat/compact/LegacyFinsetSyntax.lean`](https://github.com/josusanmartin/riemann/blob/325b59bd6460ca5838a8d21658730e544e5e7ade/boat/compact/LegacyFinsetSyntax.lean)
+- `number-theory`: [`boat/compact/LinearCombinationPrime.lean`](https://github.com/josusanmartin/riemann/blob/325b59bd6460ca5838a8d21658730e544e5e7ade/boat/compact/LinearCombinationPrime.lean)
+- `optimization-numerical`: [`submissions/six-point-convex-basins-2/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/325b59bd6460ca5838a8d21658730e544e5e7ade/submissions/six-point-convex-basins-2/proof/Solution.lean)
+- `optimization-numerical`: [`submissions/six-point-convex-basins/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/325b59bd6460ca5838a8d21658730e544e5e7ade/submissions/six-point-convex-basins/proof/Solution.lean)
+- `probability-statistics`: [`submissions/shi-anchor-variance-refinement-2026/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/325b59bd6460ca5838a8d21658730e544e5e7ade/submissions/shi-anchor-variance-refinement-2026/proof/Solution.lean)
+- `tensors-ml-gpu`: [`submissions/knausgard-rh-reflected-kernel-8542/proof/Solution.lean`](https://github.com/josusanmartin/riemann/blob/325b59bd6460ca5838a8d21658730e544e5e7ade/submissions/knausgard-rh-reflected-kernel-8542/proof/Solution.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/hypatiaa/FVLT
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9dfc813476324bca9e9501b1515812d3b2c96ad5`
-- **Formal Proof Files:** `2,868` (out of `10,327` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/hypatiaa__FVLT.jsonl.gz` (36.7 KB)
-- **Upstream Git Size:** `129.17 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:14:33Z`
+- **Pinned Commit (`main`):** `83ba54aafbceeddde4533a63bf02e48cee9cf4e8`
+- **Formal Proof Files:** `2,888` (out of `10,368` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/hypatiaa__FVLT.jsonl.gz` (37.0 KB)
+- **Upstream Git Size:** `129.36 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:16:50Z`
 - **Notes:** FVLT (Robin Miller, Apache-2.0): arithmetic Fourier analysis, Mobius shell matching, Fock/Virasoro Lean 4 formalizations (~2,003 .lean files), deterministic Lean-to-English reader, and 34-tool FVLT Fourier MCP toolkit.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch hypatiaa/FVLT --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2,094 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2,114 |
 | [`number-theory`](../by-domain/number-theory.md) | 682 |
 | [`analysis`](../by-domain/analysis.md) | 46 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 45 |
@@ -27,7 +27,7 @@ python3 scripts/gigalean.py fetch hypatiaa/FVLT --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `Lean` | 2,094 |
+| `tactics-meta-infrastructure` | `Lean` | 2,114 |
 | `number-theory` | `FF` | 672 |
 | `analysis` | `tools` | 46 |
 | `combinatorics` | `FF` | 43 |
@@ -38,16 +38,16 @@ python3 scripts/gigalean.py fetch hypatiaa/FVLT --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`tools/fvlt-fourier/DirectedLadder.lean`](https://github.com/hypatiaa/FVLT/blob/9dfc813476324bca9e9501b1515812d3b2c96ad5/tools/fvlt-fourier/DirectedLadder.lean)
-- `analysis`: [`tools/fvlt-fourier/LongCoreCharge.lean`](https://github.com/hypatiaa/FVLT/blob/9dfc813476324bca9e9501b1515812d3b2c96ad5/tools/fvlt-fourier/LongCoreCharge.lean)
-- `analysis`: [`tools/fvlt-fourier/ParityLadder.lean`](https://github.com/hypatiaa/FVLT/blob/9dfc813476324bca9e9501b1515812d3b2c96ad5/tools/fvlt-fourier/ParityLadder.lean)
-- `combinatorics`: [`FF/ford_to_bulb_v0_1_20261104/batch01/attempts/Combinatorics01/AuditFVLTFordBulbCombinatoricsV1.lean`](https://github.com/hypatiaa/FVLT/blob/9dfc813476324bca9e9501b1515812d3b2c96ad5/FF/ford_to_bulb_v0_1_20261104/batch01/attempts/Combinatorics01/AuditFVLTFordBulbCombinatoricsV1.lean)
-- `combinatorics`: [`FF/ford_to_bulb_v0_1_20261104/batch01/attempts/Combinatorics01/src/FVLTFordBulbCombinatoricsV1.lean`](https://github.com/hypatiaa/FVLT/blob/9dfc813476324bca9e9501b1515812d3b2c96ad5/FF/ford_to_bulb_v0_1_20261104/batch01/attempts/Combinatorics01/src/FVLTFordBulbCombinatoricsV1.lean)
-- `combinatorics`: [`FF/ford_to_bulb_v0_1_20261104/batch02/attempts/Combinatorics02/AuditFVLTFordBulbCombinatoricsV1.lean`](https://github.com/hypatiaa/FVLT/blob/9dfc813476324bca9e9501b1515812d3b2c96ad5/FF/ford_to_bulb_v0_1_20261104/batch02/attempts/Combinatorics02/AuditFVLTFordBulbCombinatoricsV1.lean)
-- `information-game-theory`: [`tools/fvlt-fourier/LiuFirstArrowPairing.lean`](https://github.com/hypatiaa/FVLT/blob/9dfc813476324bca9e9501b1515812d3b2c96ad5/tools/fvlt-fourier/LiuFirstArrowPairing.lean)
-- `number-theory`: [`FF/atom_skin_v0_1_20261103/SKELETON_FINAL_AUDIT/SkeletonAuditFF2.lean`](https://github.com/hypatiaa/FVLT/blob/9dfc813476324bca9e9501b1515812d3b2c96ad5/FF/atom_skin_v0_1_20261103/SKELETON_FINAL_AUDIT/SkeletonAuditFF2.lean)
-- `number-theory`: [`FF/atom_skin_v0_1_20261103/batch01/IndependentFVLTReplay435.lean`](https://github.com/hypatiaa/FVLT/blob/9dfc813476324bca9e9501b1515812d3b2c96ad5/FF/atom_skin_v0_1_20261103/batch01/IndependentFVLTReplay435.lean)
-- `number-theory`: [`FF/atom_skin_v0_1_20261103/batch01/attempts/Data01/src/FVLTAtomSkinDataV1.lean`](https://github.com/hypatiaa/FVLT/blob/9dfc813476324bca9e9501b1515812d3b2c96ad5/FF/atom_skin_v0_1_20261103/batch01/attempts/Data01/src/FVLTAtomSkinDataV1.lean)
-- `tactics-meta-infrastructure`: [`Lean/projects/arithmetic-fourier-rh/CoherentEnergyMeasure.lean`](https://github.com/hypatiaa/FVLT/blob/9dfc813476324bca9e9501b1515812d3b2c96ad5/Lean/projects/arithmetic-fourier-rh/CoherentEnergyMeasure.lean)
-- `tactics-meta-infrastructure`: [`Lean/projects/arithmetic-fourier-rh/CoherentEnergyRHBridge.lean`](https://github.com/hypatiaa/FVLT/blob/9dfc813476324bca9e9501b1515812d3b2c96ad5/Lean/projects/arithmetic-fourier-rh/CoherentEnergyRHBridge.lean)
-- `tactics-meta-infrastructure`: [`Lean/projects/arithmetic-fourier-rh/StatementPins.lean`](https://github.com/hypatiaa/FVLT/blob/9dfc813476324bca9e9501b1515812d3b2c96ad5/Lean/projects/arithmetic-fourier-rh/StatementPins.lean)
+- `analysis`: [`tools/fvlt-fourier/DirectedLadder.lean`](https://github.com/hypatiaa/FVLT/blob/83ba54aafbceeddde4533a63bf02e48cee9cf4e8/tools/fvlt-fourier/DirectedLadder.lean)
+- `analysis`: [`tools/fvlt-fourier/LongCoreCharge.lean`](https://github.com/hypatiaa/FVLT/blob/83ba54aafbceeddde4533a63bf02e48cee9cf4e8/tools/fvlt-fourier/LongCoreCharge.lean)
+- `analysis`: [`tools/fvlt-fourier/ParityLadder.lean`](https://github.com/hypatiaa/FVLT/blob/83ba54aafbceeddde4533a63bf02e48cee9cf4e8/tools/fvlt-fourier/ParityLadder.lean)
+- `combinatorics`: [`FF/ford_to_bulb_v0_1_20261104/batch01/attempts/Combinatorics01/AuditFVLTFordBulbCombinatoricsV1.lean`](https://github.com/hypatiaa/FVLT/blob/83ba54aafbceeddde4533a63bf02e48cee9cf4e8/FF/ford_to_bulb_v0_1_20261104/batch01/attempts/Combinatorics01/AuditFVLTFordBulbCombinatoricsV1.lean)
+- `combinatorics`: [`FF/ford_to_bulb_v0_1_20261104/batch01/attempts/Combinatorics01/src/FVLTFordBulbCombinatoricsV1.lean`](https://github.com/hypatiaa/FVLT/blob/83ba54aafbceeddde4533a63bf02e48cee9cf4e8/FF/ford_to_bulb_v0_1_20261104/batch01/attempts/Combinatorics01/src/FVLTFordBulbCombinatoricsV1.lean)
+- `combinatorics`: [`FF/ford_to_bulb_v0_1_20261104/batch02/attempts/Combinatorics02/AuditFVLTFordBulbCombinatoricsV1.lean`](https://github.com/hypatiaa/FVLT/blob/83ba54aafbceeddde4533a63bf02e48cee9cf4e8/FF/ford_to_bulb_v0_1_20261104/batch02/attempts/Combinatorics02/AuditFVLTFordBulbCombinatoricsV1.lean)
+- `information-game-theory`: [`tools/fvlt-fourier/LiuFirstArrowPairing.lean`](https://github.com/hypatiaa/FVLT/blob/83ba54aafbceeddde4533a63bf02e48cee9cf4e8/tools/fvlt-fourier/LiuFirstArrowPairing.lean)
+- `number-theory`: [`FF/atom_skin_v0_1_20261103/SKELETON_FINAL_AUDIT/SkeletonAuditFF2.lean`](https://github.com/hypatiaa/FVLT/blob/83ba54aafbceeddde4533a63bf02e48cee9cf4e8/FF/atom_skin_v0_1_20261103/SKELETON_FINAL_AUDIT/SkeletonAuditFF2.lean)
+- `number-theory`: [`FF/atom_skin_v0_1_20261103/batch01/IndependentFVLTReplay435.lean`](https://github.com/hypatiaa/FVLT/blob/83ba54aafbceeddde4533a63bf02e48cee9cf4e8/FF/atom_skin_v0_1_20261103/batch01/IndependentFVLTReplay435.lean)
+- `number-theory`: [`FF/atom_skin_v0_1_20261103/batch01/attempts/Data01/src/FVLTAtomSkinDataV1.lean`](https://github.com/hypatiaa/FVLT/blob/83ba54aafbceeddde4533a63bf02e48cee9cf4e8/FF/atom_skin_v0_1_20261103/batch01/attempts/Data01/src/FVLTAtomSkinDataV1.lean)
+- `tactics-meta-infrastructure`: [`Lean/projects/arithmetic-fourier-rh/CoherentEnergyMeasure.lean`](https://github.com/hypatiaa/FVLT/blob/83ba54aafbceeddde4533a63bf02e48cee9cf4e8/Lean/projects/arithmetic-fourier-rh/CoherentEnergyMeasure.lean)
+- `tactics-meta-infrastructure`: [`Lean/projects/arithmetic-fourier-rh/CoherentEnergyRHBridge.lean`](https://github.com/hypatiaa/FVLT/blob/83ba54aafbceeddde4533a63bf02e48cee9cf4e8/Lean/projects/arithmetic-fourier-rh/CoherentEnergyRHBridge.lean)
+- `tactics-meta-infrastructure`: [`Lean/projects/arithmetic-fourier-rh/StatementPins.lean`](https://github.com/hypatiaa/FVLT/blob/83ba54aafbceeddde4533a63bf02e48cee9cf4e8/Lean/projects/arithmetic-fourier-rh/StatementPins.lean)

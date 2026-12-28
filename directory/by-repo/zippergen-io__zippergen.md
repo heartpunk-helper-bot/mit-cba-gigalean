@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `349e0c05b150139a1e1b25243eaf0f9edcb3baad`
 - **Formal Proof Files:** `191` (out of `683` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zippergen-io__zippergen.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `23.22 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-21T18:01:57Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

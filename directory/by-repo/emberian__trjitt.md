@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/emberian/trjitt
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `421a4db72b41fb8080c2f73aee737a414159d5eb`
-- **Formal Proof Files:** `1,414` (out of `2,096` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/emberian__trjitt.jsonl.gz` (14.0 KB)
-- **Upstream Git Size:** `22.14 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-28T04:58:14Z`
+- **Pinned Commit (`main`):** `6a878969876fccfc25492b15f1d41a2210954b6b`
+- **Formal Proof Files:** `1,425` (out of `2,109` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/emberian__trjitt.jsonl.gz` (14.1 KB)
+- **Upstream Git Size:** `23.00 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-28T10:44:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch emberian/trjitt --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1,339 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1,350 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 24 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 16 |
 | [`analysis`](../by-domain/analysis.md) | 14 |
@@ -33,7 +33,7 @@ python3 scripts/gigalean.py fetch emberian/trjitt --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `Trjitt` | 1,157 |
+| `computer-science-verification` | `Trjitt` | 1,168 |
 | `computer-science-verification` | `ZellicX86` | 68 |
 | `computer-science-verification` | `Arm` | 58 |
 | `computer-science-verification` | `tests` | 50 |
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch emberian/trjitt --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Trjitt/Backend/X64ColdFields.lean`](https://github.com/emberian/trjitt/blob/421a4db72b41fb8080c2f73aee737a414159d5eb/Trjitt/Backend/X64ColdFields.lean)
-- `algebra`: [`Trjitt/Decompile/TlvAlgebra.lean`](https://github.com/emberian/trjitt/blob/421a4db72b41fb8080c2f73aee737a414159d5eb/Trjitt/Decompile/TlvAlgebra.lean)
-- `analysis`: [`Trjitt/Analysis/Analyze.lean`](https://github.com/emberian/trjitt/blob/421a4db72b41fb8080c2f73aee737a414159d5eb/Trjitt/Analysis/Analyze.lean)
-- `analysis`: [`Trjitt/Analysis/CAbi.lean`](https://github.com/emberian/trjitt/blob/421a4db72b41fb8080c2f73aee737a414159d5eb/Trjitt/Analysis/CAbi.lean)
-- `analysis`: [`Trjitt/Analysis/Cli.lean`](https://github.com/emberian/trjitt/blob/421a4db72b41fb8080c2f73aee737a414159d5eb/Trjitt/Analysis/Cli.lean)
-- `combinatorics`: [`Trjitt/Decompile/KindGraph.lean`](https://github.com/emberian/trjitt/blob/421a4db72b41fb8080c2f73aee737a414159d5eb/Trjitt/Decompile/KindGraph.lean)
-- `computer-science-verification`: [`Arm/Attr.lean`](https://github.com/emberian/trjitt/blob/421a4db72b41fb8080c2f73aee737a414159d5eb/Arm/Attr.lean)
-- `computer-science-verification`: [`Arm/BVDecideEnums.lean`](https://github.com/emberian/trjitt/blob/421a4db72b41fb8080c2f73aee737a414159d5eb/Arm/BVDecideEnums.lean)
-- `computer-science-verification`: [`Arm/BitVec.lean`](https://github.com/emberian/trjitt/blob/421a4db72b41fb8080c2f73aee737a414159d5eb/Arm/BitVec.lean)
-- `formalized-papers-general`: [`Trjitt/Examples/SolanaVault.lean`](https://github.com/emberian/trjitt/blob/421a4db72b41fb8080c2f73aee737a414159d5eb/Trjitt/Examples/SolanaVault.lean)
-- `hardware-circuits-zk`: [`Arm/Insts/DPSFP/Advanced_simd_table_lookup.lean`](https://github.com/emberian/trjitt/blob/421a4db72b41fb8080c2f73aee737a414159d5eb/Arm/Insts/DPSFP/Advanced_simd_table_lookup.lean)
-- `hardware-circuits-zk`: [`Trjitt/Backend/Arm64ColdAlu.lean`](https://github.com/emberian/trjitt/blob/421a4db72b41fb8080c2f73aee737a414159d5eb/Trjitt/Backend/Arm64ColdAlu.lean)
-- `hardware-circuits-zk`: [`Trjitt/Backend/Arm64Lookup.lean`](https://github.com/emberian/trjitt/blob/421a4db72b41fb8080c2f73aee737a414159d5eb/Trjitt/Backend/Arm64Lookup.lean)
-- `measure-dynamics`: [`Trjitt/Backend/PlanFlow.lean`](https://github.com/emberian/trjitt/blob/421a4db72b41fb8080c2f73aee737a414159d5eb/Trjitt/Backend/PlanFlow.lean)
-- `measure-dynamics`: [`Trjitt/Backend/X64CertFlow.lean`](https://github.com/emberian/trjitt/blob/421a4db72b41fb8080c2f73aee737a414159d5eb/Trjitt/Backend/X64CertFlow.lean)
-- `number-theory`: [`Trjitt/Backend/Partition.lean`](https://github.com/emberian/trjitt/blob/421a4db72b41fb8080c2f73aee737a414159d5eb/Trjitt/Backend/Partition.lean)
-- `number-theory`: [`Trjitt/Decompile/Token2022FeeArithmetic.lean`](https://github.com/emberian/trjitt/blob/421a4db72b41fb8080c2f73aee737a414159d5eb/Trjitt/Decompile/Token2022FeeArithmetic.lean)
-- `probability-statistics`: [`ZellicX86/Spec/Linux/Syscall/Random.lean`](https://github.com/emberian/trjitt/blob/421a4db72b41fb8080c2f73aee737a414159d5eb/ZellicX86/Spec/Linux/Syscall/Random.lean)
+- `algebra`: [`Trjitt/Backend/X64ColdFields.lean`](https://github.com/emberian/trjitt/blob/6a878969876fccfc25492b15f1d41a2210954b6b/Trjitt/Backend/X64ColdFields.lean)
+- `algebra`: [`Trjitt/Decompile/TlvAlgebra.lean`](https://github.com/emberian/trjitt/blob/6a878969876fccfc25492b15f1d41a2210954b6b/Trjitt/Decompile/TlvAlgebra.lean)
+- `analysis`: [`Trjitt/Analysis/Analyze.lean`](https://github.com/emberian/trjitt/blob/6a878969876fccfc25492b15f1d41a2210954b6b/Trjitt/Analysis/Analyze.lean)
+- `analysis`: [`Trjitt/Analysis/CAbi.lean`](https://github.com/emberian/trjitt/blob/6a878969876fccfc25492b15f1d41a2210954b6b/Trjitt/Analysis/CAbi.lean)
+- `analysis`: [`Trjitt/Analysis/Cli.lean`](https://github.com/emberian/trjitt/blob/6a878969876fccfc25492b15f1d41a2210954b6b/Trjitt/Analysis/Cli.lean)
+- `combinatorics`: [`Trjitt/Decompile/KindGraph.lean`](https://github.com/emberian/trjitt/blob/6a878969876fccfc25492b15f1d41a2210954b6b/Trjitt/Decompile/KindGraph.lean)
+- `computer-science-verification`: [`Arm/Attr.lean`](https://github.com/emberian/trjitt/blob/6a878969876fccfc25492b15f1d41a2210954b6b/Arm/Attr.lean)
+- `computer-science-verification`: [`Arm/BVDecideEnums.lean`](https://github.com/emberian/trjitt/blob/6a878969876fccfc25492b15f1d41a2210954b6b/Arm/BVDecideEnums.lean)
+- `computer-science-verification`: [`Arm/BitVec.lean`](https://github.com/emberian/trjitt/blob/6a878969876fccfc25492b15f1d41a2210954b6b/Arm/BitVec.lean)
+- `formalized-papers-general`: [`Trjitt/Examples/SolanaVault.lean`](https://github.com/emberian/trjitt/blob/6a878969876fccfc25492b15f1d41a2210954b6b/Trjitt/Examples/SolanaVault.lean)
+- `hardware-circuits-zk`: [`Arm/Insts/DPSFP/Advanced_simd_table_lookup.lean`](https://github.com/emberian/trjitt/blob/6a878969876fccfc25492b15f1d41a2210954b6b/Arm/Insts/DPSFP/Advanced_simd_table_lookup.lean)
+- `hardware-circuits-zk`: [`Trjitt/Backend/Arm64ColdAlu.lean`](https://github.com/emberian/trjitt/blob/6a878969876fccfc25492b15f1d41a2210954b6b/Trjitt/Backend/Arm64ColdAlu.lean)
+- `hardware-circuits-zk`: [`Trjitt/Backend/Arm64Lookup.lean`](https://github.com/emberian/trjitt/blob/6a878969876fccfc25492b15f1d41a2210954b6b/Trjitt/Backend/Arm64Lookup.lean)
+- `measure-dynamics`: [`Trjitt/Backend/PlanFlow.lean`](https://github.com/emberian/trjitt/blob/6a878969876fccfc25492b15f1d41a2210954b6b/Trjitt/Backend/PlanFlow.lean)
+- `measure-dynamics`: [`Trjitt/Backend/X64CertFlow.lean`](https://github.com/emberian/trjitt/blob/6a878969876fccfc25492b15f1d41a2210954b6b/Trjitt/Backend/X64CertFlow.lean)
+- `number-theory`: [`Trjitt/Backend/Partition.lean`](https://github.com/emberian/trjitt/blob/6a878969876fccfc25492b15f1d41a2210954b6b/Trjitt/Backend/Partition.lean)
+- `number-theory`: [`Trjitt/Decompile/Token2022FeeArithmetic.lean`](https://github.com/emberian/trjitt/blob/6a878969876fccfc25492b15f1d41a2210954b6b/Trjitt/Decompile/Token2022FeeArithmetic.lean)
+- `probability-statistics`: [`ZellicX86/Spec/Linux/Syscall/Random.lean`](https://github.com/emberian/trjitt/blob/6a878969876fccfc25492b15f1d41a2210954b6b/ZellicX86/Spec/Linux/Syscall/Random.lean)

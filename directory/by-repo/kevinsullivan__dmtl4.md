@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `da57f6620b4390f573964fb434bff9b3417387d0`
 - **Formal Proof Files:** `112` (out of `311` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kevinsullivan__dmtl4.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `16.21 MB` | **Stars:** `6` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-05-28T18:22:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
