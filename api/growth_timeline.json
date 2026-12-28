@@ -1,28 +1,28 @@
 {
-  "generated_at_utc": "2026-12-28T12:45:08Z",
+  "generated_at_utc": "2026-12-28T18:46:33Z",
   "snapshot_date": "2026-12-28",
-  "total_lean4_repos": 6777,
-  "total_lean4_files": 11113590,
+  "total_lean4_repos": 6951,
+  "total_lean4_files": 11526840,
   "exact_git_repos_count": 46,
   "exact_git_files_covered": 5766294,
-  "exact_git_coverage_pct": 51.9,
+  "exact_git_coverage_pct": 50.0,
   "summary_metrics": {
-    "growth_2022_to_now_x": 682.2,
-    "growth_2026_ytd_x": 60.1,
+    "growth_2022_to_now_x": 707.5,
+    "growth_2026_ytd_x": 62.4,
     "cagr_2022_to_2026_jan_pct": 83.5,
-    "added_since_2026_09_01": 10324178,
+    "added_since_2026_09_01": 10737428,
     "days_since_2026_09_01": 118,
-    "added_since_2026_11_01": 8561494,
-    "added_since_2026_12_01": 6896476,
-    "doubling_time_30d_days": 20.3,
-    "doubling_time_14d_days": 18.8,
-    "q4_2026_doubling_time_days": 26.9,
-    "sep_2026_doubling_time_days": 30.9,
-    "repos_added_in_2026": 5718,
+    "added_since_2026_11_01": 8974744,
+    "added_since_2026_12_01": 7309726,
+    "doubling_time_30d_days": 19.6,
+    "doubling_time_14d_days": 17.6,
+    "q4_2026_doubling_time_days": 26.5,
+    "sep_2026_doubling_time_days": 30.5,
+    "repos_added_in_2026": 5892,
     "cohort_shares_pct": {
-      "frontier": 18.0,
-      "papers": 2.3,
-      "community": 79.2,
+      "frontier": 17.4,
+      "papers": 2.2,
+      "community": 79.9,
       "core": 0.4
     }
   },
@@ -128,11 +128,11 @@
     },
     {
       "date": "2026-12-28",
-      "total_files": 11113590,
-      "repo_count": 6777,
-      "core": 49314,
-      "community": 8802078,
-      "frontier": 2003449,
+      "total_files": 11526840,
+      "repo_count": 6951,
+      "core": 49484,
+      "community": 9214027,
+      "frontier": 2004580,
       "papers": 258749
     }
   ],
@@ -152,12 +152,12 @@
       "launch_date": "2026-12-23",
       "cohort": "community",
       "primary_domain": "theoretical-physics-quantum-gravity",
-      "stars": 142,
+      "stars": 143,
       "exact_git_history": true
     },
     {
       "repo": "Stratum-Research-Group/0.LeanMathlibs_proofed",
-      "formal_files": 348276,
+      "formal_files": 348278,
       "launch_date": "2026-12-04",
       "cohort": "community",
       "primary_domain": "tactics-meta-infrastructure",
@@ -179,8 +179,17 @@
       "launch_date": "2026-10-06",
       "cohort": "frontier",
       "primary_domain": "tactics-meta-infrastructure",
-      "stars": 22275,
+      "stars": 22308,
       "exact_git_history": true
+    },
+    {
+      "repo": "eth-sri/leanlean-october",
+      "formal_files": 245521,
+      "launch_date": "2026-12-28",
+      "cohort": "community",
+      "primary_domain": "number-theory",
+      "stars": 2,
+      "exact_git_history": false
     },
     {
       "repo": "dbccpage/omega_codex",
@@ -235,15 +244,6 @@
       "primary_domain": "tactics-meta-infrastructure",
       "stars": 433,
       "exact_git_history": false
-    },
-    {
-      "repo": "anthropics/crypto-notes",
-      "formal_files": 139383,
-      "launch_date": "2026-12-22",
-      "cohort": "frontier",
-      "primary_domain": "tactics-meta-infrastructure",
-      "stars": 2715,
-      "exact_git_history": true
     }
   ],
   "series": [
@@ -1149,11 +1149,11 @@
     },
     {
       "date": "2026-12-28",
-      "total_files": 11113590,
-      "repo_count": 6777,
-      "core": 49314,
-      "community": 8802078,
-      "frontier": 2003449,
+      "total_files": 11526840,
+      "repo_count": 6951,
+      "core": 49484,
+      "community": 9214027,
+      "frontier": 2004580,
       "papers": 258749
     }
   ]
