@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-28T00:54:05Z",
+  "checked_at_utc": "2026-12-28T04:12:39Z",
   "lookback_days": 14,
-  "candidate_count": 56,
+  "candidate_count": 60,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -52,6 +52,17 @@
         "estimated_jaccard": 0.90625
       },
       "head_sha": "30008a56323ef7cd138ce4d291ec86d2920cfc46"
+    },
+    {
+      "full_name": "formal-applied-math/mathfinlib",
+      "html_url": "https://github.com/formal-applied-math/mathfinlib",
+      "stars": 71,
+      "default_branch": "main",
+      "pushed_at": "2026-12-27T11:04:57Z",
+      "description": "The Lean Financial Mathematics Library",
+      "suggested_domain": "probability-statistics",
+      "discovery_source": "reservoir_index",
+      "head_sha": "ded741cd67446124f1656762a7bd61e89f4ae514"
     },
     {
       "full_name": "agenticsnz/unsorry",
@@ -201,6 +212,17 @@
       "head_sha": "b2c36dad68ffe3f525280b89ad798c16e5b1bde5"
     },
     {
+      "full_name": "CaptainSude/physics-drop",
+      "html_url": "https://github.com/CaptainSude/physics-drop",
+      "stars": 3,
+      "default_branch": "main",
+      "pushed_at": "2026-12-17T23:42:22Z",
+      "description": "This drop contains two significant results relating to Physics:",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "github_search",
+      "head_sha": "9f3d58feb96f34f6a116dd9355ed6a5acd48739b"
+    },
+    {
       "full_name": "QED-it/zk-sdk-verification",
       "html_url": "https://github.com/QED-it/zk-sdk-verification",
       "stars": 3,
@@ -254,17 +276,6 @@
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
       "head_sha": "cfc2b190e9c4f176cedb7d1971f518cff6da97b7"
-    },
-    {
-      "full_name": "jeffgurd888/thet-logos",
-      "html_url": "https://github.com/jeffgurd888/thet-logos",
-      "stars": 3,
-      "default_branch": "master",
-      "pushed_at": "2026-12-26T23:45:00Z",
-      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
-      "suggested_domain": "category-theory",
-      "discovery_source": "github_search",
-      "head_sha": "0556df260bd5858159ac40f6f51205fef11fd8e1"
     },
     {
       "full_name": "eunomia-bpf/rupti",
@@ -405,17 +416,6 @@
       "head_sha": "1e07bee2e765b237301ef8e69491dc4f3957f010"
     },
     {
-      "full_name": "asterinas/vostd-machcsl",
-      "html_url": "https://github.com/asterinas/vostd-machcsl",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-27T16:02:08Z",
-      "description": "Hardware-level verification for Asterinas OSTD with concurrent separation logic",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "65abf942a09bfe44136f6986a880da72c85a5a07"
-    },
-    {
       "full_name": "FilSid/LeanGeometry",
       "html_url": "https://github.com/FilSid/LeanGeometry",
       "default_branch": "main",
@@ -439,6 +439,17 @@
         "estimated_jaccard": 0.890625
       },
       "head_sha": "9e547bf38b6d9bc983cf9afde51b6927f2e76054"
+    },
+    {
+      "full_name": "asterinas/vostd-machcsl",
+      "html_url": "https://github.com/asterinas/vostd-machcsl",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-28T03:47:40Z",
+      "description": "Hardware-level verification for Asterinas OSTD with concurrent separation logic",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "65abf942a09bfe44136f6986a880da72c85a5a07"
     },
     {
       "full_name": "emap-fm/FAA",
@@ -1139,6 +1150,48 @@
         "estimated_jaccard": 0.984375
       },
       "head_sha": "d25ceea3719051252680c41330c21a87160d08fd"
+    },
+    {
+      "full_name": "schlafly1/mathsearch",
+      "html_url": "https://github.com/schlafly1/mathsearch",
+      "stars": 0,
+      "default_branch": "master",
+      "pushed_at": "2026-12-12T07:23:39Z",
+      "description": "verdict: is this theorem proved in Lean? Searches PaperLib, Mathlib and formal-papers; reports PROVED / CONDITIONAL / FALSE / UNKNOWN with axiom checks",
+      "suggested_domain": "tactics-meta-infrastructure",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Machine Learning for Theorem Proving",
+      "zulip_topic": "tool for searching lean theorems",
+      "zulip_mentions": 1,
+      "head_sha": "436279cad03bbe999408beae88e777c136195779"
+    },
+    {
+      "full_name": "MichaelDevine/mathematics",
+      "html_url": "https://github.com/MichaelDevine/mathematics",
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-25T18:34:27Z",
+      "description": "Papers and formally verified proofs by Michael Devine, one directory per paper. Every push requires Michael Devine's explicit permission.",
+      "suggested_domain": "tactics-meta-infrastructure",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Machine Learning for Theorem Proving",
+      "zulip_topic": "Erdős–Gyárfás conjecture (Erdős problem #64)",
+      "zulip_mentions": 1,
+      "head_sha": "b239c400a5b0587b2a935d8c8d8b86235512c0ed"
+    },
+    {
+      "full_name": "physlib-community/physlib-website",
+      "html_url": "https://github.com/physlib-community/physlib-website",
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-27T11:03:58Z",
+      "description": "A prototype of a new website for Physlib, the library of formalized physics in Lean 4",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Physlib",
+      "zulip_topic": "Trying to get money for Physlib",
+      "zulip_mentions": 1,
+      "head_sha": "f201c0605af80a114f48c608749aa443f228338f"
     },
     {
       "full_name": "mizar/lean-fmt",
