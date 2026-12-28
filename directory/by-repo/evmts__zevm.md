@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7b58fd5d9954f3e87ab536ebd9b5721d2686b4c6`
 - **Formal Proof Files:** `14` (out of `1,404` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/evmts__zevm.jsonl.gz` (339 B)
-- **Upstream Git Size:** `16.86 MB` | **Stars:** `8` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:27:02Z`
+- **Upstream Git Size:** `16.97 MB` | **Stars:** `8` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T09:04:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

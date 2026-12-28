@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9c26146cd62985998605b1462168823063c30d17`
 - **Formal Proof Files:** `3` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/codyroux__lean-to-python.jsonl.gz` (188 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `12.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-01-07T03:45:54Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

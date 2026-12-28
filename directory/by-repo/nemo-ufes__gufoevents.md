@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b1701ba51521131f7c98565c1c9fa9133de1b92a`
 - **Formal Proof Files:** `22` (out of `171` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nemo-ufes__gufoevents.jsonl.gz` (364 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `383.0 KB` | **Stars:** `7` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-30T15:08:05Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

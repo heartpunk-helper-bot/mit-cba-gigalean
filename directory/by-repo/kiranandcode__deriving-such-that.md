@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0e1043a14ad86f3ea2820a6c98309ddb6211e7f6`
 - **Formal Proof Files:** `4` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kiranandcode__deriving-such-that.jsonl.gz` (228 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `10.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-07-24T03:35:50Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

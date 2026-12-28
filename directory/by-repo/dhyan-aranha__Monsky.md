@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `355f153f9007dbbbd0c2eed127dc194a5c1ef10f`
 - **Formal Proof Files:** `12` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dhyan-aranha__Monsky.jsonl.gz` (342 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `182.0 KB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-10-30T11:30:44Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

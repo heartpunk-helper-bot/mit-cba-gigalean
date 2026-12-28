@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b8c8b983715f86ad743521e4b9f656916c3904de`
 - **Formal Proof Files:** `9` (out of `71` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__spsp-psi20.jsonl.gz` (249 B)
-- **Upstream Git Size:** `260.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.68 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T06:04:45Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Two 37-Digit 20-Base Strong Pseudoprimes (psi_20 <= n1 < 2^121), Order Criteria, and Exact Sieve Laws.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5a0043f56902aac6398cc31edb75ed4eda98f79a`
 - **Formal Proof Files:** `96` (out of `220` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gpeyre__flow-sinkhorn.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `22.36 MB` | **Stars:** `6` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-09-27T09:53:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

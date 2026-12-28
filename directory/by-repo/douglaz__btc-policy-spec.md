@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/douglaz/btc-policy-spec
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `800692bcf0600bdd55b9a4c27a60c3c0d94c830f`
+- **Pinned Commit (`main`):** `9b1480f868a2c0abff12ed6fb1b753528c77ecee`
 - **Formal Proof Files:** `56` (out of `177` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/douglaz__btc-policy-spec.jsonl.gz` (767 B)
 - **Upstream Git Size:** `25.71 MB` | **Stars:** `1` | **License:** `Unknown`
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch douglaz/btc-policy-spec --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`tools/formal/Gate.lean`](https://github.com/douglaz/btc-policy-spec/blob/800692bcf0600bdd55b9a4c27a60c3c0d94c830f/tools/formal/Gate.lean)
-- `computer-science-verification`: [`tools/formal/Render.lean`](https://github.com/douglaz/btc-policy-spec/blob/800692bcf0600bdd55b9a4c27a60c3c0d94c830f/tools/formal/Render.lean)
-- `computer-science-verification`: [`tools/formal/S25Core.lean`](https://github.com/douglaz/btc-policy-spec/blob/800692bcf0600bdd55b9a4c27a60c3c0d94c830f/tools/formal/S25Core.lean)
+- `computer-science-verification`: [`tools/formal/Gate.lean`](https://github.com/douglaz/btc-policy-spec/blob/9b1480f868a2c0abff12ed6fb1b753528c77ecee/tools/formal/Gate.lean)
+- `computer-science-verification`: [`tools/formal/Render.lean`](https://github.com/douglaz/btc-policy-spec/blob/9b1480f868a2c0abff12ed6fb1b753528c77ecee/tools/formal/Render.lean)
+- `computer-science-verification`: [`tools/formal/S25Core.lean`](https://github.com/douglaz/btc-policy-spec/blob/9b1480f868a2c0abff12ed6fb1b753528c77ecee/tools/formal/S25Core.lean)

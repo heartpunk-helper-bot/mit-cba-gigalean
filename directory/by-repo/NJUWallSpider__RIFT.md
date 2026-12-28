@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `88ac78c9990397c2523bcd9b0b885e760dd2ab60`
 - **Formal Proof Files:** `28` (out of `262` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NJUWallSpider__RIFT.jsonl.gz` (469 B)
-- **Upstream Git Size:** `5.06 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `5.06 MB` | **Stars:** `5` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T11:29:08Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

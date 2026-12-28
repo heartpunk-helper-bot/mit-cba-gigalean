@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8c3dbad7456fba8bfda6c954aade2d6c5a1752a4`
 - **Formal Proof Files:** `19` (out of `1,013` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/petersm3__roae.jsonl.gz` (463 B)
-- **Upstream Git Size:** `95.31 MB` | **Stars:** `3` | **License:** `Unlicense`
+- **Upstream Git Size:** `98.70 MB` | **Stars:** `3` | **License:** `Unlicense`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:17:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

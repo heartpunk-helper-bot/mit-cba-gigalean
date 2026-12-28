@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `90e1bdab8196b7df1c9598f6f2c0ef0706e57e23`
 - **Formal Proof Files:** `25` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SamuelSchlesinger__zug-consensus-formalization.jsonl.gz` (521 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `213.0 KB` | **Stars:** `6` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-08-16T12:23:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

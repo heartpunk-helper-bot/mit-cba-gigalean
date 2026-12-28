@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `978925a838ded6e79312825c908782a34ebdfddb`
 - **Formal Proof Files:** `2` (out of `6` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/verse-lab__veil-usage-example.jsonl.gz` (196 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `15.0 KB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-02-12T05:30:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

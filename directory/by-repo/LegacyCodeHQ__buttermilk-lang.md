@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `372886c71a6d4c2e72ad57ed39a8de0a0890f5bc`
 - **Formal Proof Files:** `287` (out of `657` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LegacyCodeHQ__buttermilk-lang.jsonl.gz` (3.0 KB)
-- **Upstream Git Size:** `8.29 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `8.29 MB` | **Stars:** `7` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T03:15:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

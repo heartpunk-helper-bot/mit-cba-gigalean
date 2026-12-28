@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `29768f8beeaf17295cdf3853d37da35d7e2b0a5f`
 - **Formal Proof Files:** `5` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hojonathanho__isoperimetric.jsonl.gz` (240 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `22.0 KB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `2025-11-26T21:06:13Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1` (out of `534` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BaDaaS__baldssl.jsonl.gz` (150 B)
 - **Upstream Git Size:** `3.46 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T13:00:06Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:15:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

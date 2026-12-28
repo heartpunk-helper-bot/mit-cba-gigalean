@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3ee6c0354aab553192b6c8dc3b3be1b82d5415f5`
 - **Formal Proof Files:** `7` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DawidLipin__Project_Tate_Thesis.jsonl.gz` (263 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `61.0 KB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-01-15T10:50:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c83ee0f08e13fcfa634769a6af6cbaa9d8e70c00`
 - **Formal Proof Files:** `42` (out of `371` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dominicmkennedy__synth-xfer.jsonl.gz` (584 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `37.89 MB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-05T23:59:02Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

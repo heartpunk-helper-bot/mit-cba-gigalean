@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a6fb49ee85fd05bb8ce9fc66e1c66797b5a0592d`
 - **Formal Proof Files:** `102` (out of `112` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/frenzymath__FATE-X.jsonl.gz` (711 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.38 MB` | **Stars:** `6` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-02-23T11:50:28Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

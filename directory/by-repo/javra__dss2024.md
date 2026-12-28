@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `05ac6c17f362f42aea274dba399f1df9090c4a13`
 - **Formal Proof Files:** `8` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/javra__dss2024.jsonl.gz` (262 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.11.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.0 KB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.11.0` | **Last Pushed:** `2024-11-06T05:10:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

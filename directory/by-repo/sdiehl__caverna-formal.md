@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ad92e0db81ad0b4b3d67d154bd0457b6541618d3`
 - **Formal Proof Files:** `25` (out of `63` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sdiehl__caverna-formal.jsonl.gz` (434 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `222.0 KB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-04-27T17:09:25Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

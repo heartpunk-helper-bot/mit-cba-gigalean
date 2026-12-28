@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sebastienrousseau/sebastienrousseau.github.io
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f917461f06dd60a8518e06338b451a6698c17145`
-- **Formal Proof Files:** `1` (out of `6,667` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `aa42277477b60a88b184d0a1b8508223aa6f02df`
+- **Formal Proof Files:** `1` (out of `6,677` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sebastienrousseau__sebastienrousseau.github.io.jsonl.gz` (181 B)
 - **Upstream Git Size:** `1.13 GB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T23:50:43Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T11:40:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch sebastienrousseau/sebastienrousseau.github.io 
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`.github/ci-tools/lean/DesignSystemProofs.lean`](https://github.com/sebastienrousseau/sebastienrousseau.github.io/blob/f917461f06dd60a8518e06338b451a6698c17145/.github/ci-tools/lean/DesignSystemProofs.lean)
+- `tactics-meta-infrastructure`: [`.github/ci-tools/lean/DesignSystemProofs.lean`](https://github.com/sebastienrousseau/sebastienrousseau.github.io/blob/aa42277477b60a88b184d0a1b8508223aa6f02df/.github/ci-tools/lean/DesignSystemProofs.lean)

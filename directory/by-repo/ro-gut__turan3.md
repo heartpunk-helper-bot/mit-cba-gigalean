@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `29646e666661f034b6eaad668da06b61964ad74b`
 - **Formal Proof Files:** `3` (out of `53` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ro-gut__turan3.jsonl.gz` (178 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `17.09 MB` | **Stars:** `6` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `2026-05-22T12:24:05Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

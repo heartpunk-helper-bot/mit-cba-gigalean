@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `20afb2b3e34eecd7c64807a7e2f64e0057a36e35`
 - **Formal Proof Files:** `6` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ebarschkis__ErdosProblem.jsonl.gz` (219 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.26 MB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-04-15T23:45:46Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

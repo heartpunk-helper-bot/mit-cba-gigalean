@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `68c7fe9a5c3843ee5dfbd6712d1189553aa4cff6`
 - **Formal Proof Files:** `17` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VCA-EPFL__lean-star.jsonl.gz` (412 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.83 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-12-18T10:58:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

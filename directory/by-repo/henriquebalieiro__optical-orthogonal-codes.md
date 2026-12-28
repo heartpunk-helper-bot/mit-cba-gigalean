@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/henriquebalieiro/optical-orthogonal-codes
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `411f2561b58bd1c6292701dfcba5fa50e1772b13`
-- **Formal Proof Files:** `32` (out of `74` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c736ff8cb91644b28e53edcaa06c1cf89910968c`
+- **Formal Proof Files:** `32` (out of `105` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/henriquebalieiro__optical-orthogonal-codes.jsonl.gz` (401 B)
-- **Upstream Git Size:** `952.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T04:25:13Z`
+- **Upstream Git Size:** `1.40 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T11:22:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch henriquebalieiro/optical-orthogonal-codes --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Ooc.lean`](https://github.com/henriquebalieiro/optical-orthogonal-codes/blob/411f2561b58bd1c6292701dfcba5fa50e1772b13/lean/Ooc.lean)
-- `tactics-meta-infrastructure`: [`lean/Ooc/Bound.lean`](https://github.com/henriquebalieiro/optical-orthogonal-codes/blob/411f2561b58bd1c6292701dfcba5fa50e1772b13/lean/Ooc/Bound.lean)
-- `tactics-meta-infrastructure`: [`lean/Ooc/Check.lean`](https://github.com/henriquebalieiro/optical-orthogonal-codes/blob/411f2561b58bd1c6292701dfcba5fa50e1772b13/lean/Ooc/Check.lean)
+- `tactics-meta-infrastructure`: [`lean/Ooc.lean`](https://github.com/henriquebalieiro/optical-orthogonal-codes/blob/c736ff8cb91644b28e53edcaa06c1cf89910968c/lean/Ooc.lean)
+- `tactics-meta-infrastructure`: [`lean/Ooc/Bound.lean`](https://github.com/henriquebalieiro/optical-orthogonal-codes/blob/c736ff8cb91644b28e53edcaa06c1cf89910968c/lean/Ooc/Bound.lean)
+- `tactics-meta-infrastructure`: [`lean/Ooc/Check.lean`](https://github.com/henriquebalieiro/optical-orthogonal-codes/blob/c736ff8cb91644b28e53edcaa06c1cf89910968c/lean/Ooc/Check.lean)

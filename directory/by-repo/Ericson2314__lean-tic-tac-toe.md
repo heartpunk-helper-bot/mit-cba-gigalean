@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fe33a8290351097e49332cdecd0c8c98fb0ffa00`
 - **Formal Proof Files:** `7` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Ericson2314__lean-tic-tac-toe.jsonl.gz` (237 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:4.10.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `11.0 KB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:4.10.0` | **Last Pushed:** `2024-09-02T14:39:48Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

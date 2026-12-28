@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3a4ed8e4479db14841878c22db47dd68d6be3bf2`
 - **Formal Proof Files:** `4` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FormalizedFormalLogic__GodExistence.jsonl.gz` (201 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `19.0 KB` | **Stars:** `6` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-01-20T04:36:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

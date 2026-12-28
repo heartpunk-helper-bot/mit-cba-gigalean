@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c838bd9f8a45ae1879dfe1609063ec4190c8edbe`
 - **Formal Proof Files:** `4` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FormalizedFormalLogic__awesome-logic-formalization.jsonl.gz` (213 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `91.0 KB` | **Stars:** `6` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-06-20T06:47:58Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

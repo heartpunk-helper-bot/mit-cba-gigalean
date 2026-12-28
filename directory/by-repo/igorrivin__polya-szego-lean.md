@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5cac4f71df47699ff6c90d354447f5f3a6b699cc`
 - **Formal Proof Files:** `398` (out of `401` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/igorrivin__polya-szego-lean.jsonl.gz` (4.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `816.0 KB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-12T15:34:57Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

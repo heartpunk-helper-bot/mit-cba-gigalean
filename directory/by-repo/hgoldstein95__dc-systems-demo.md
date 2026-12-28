@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `afce7500fc63483ea04d2f79930d82e930efd6fd`
 - **Formal Proof Files:** `12` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hgoldstein95__dc-systems-demo.jsonl.gz` (271 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.18.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `10.0 KB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.18.0` | **Last Pushed:** `2025-07-11T19:17:06Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

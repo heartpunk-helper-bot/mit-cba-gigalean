@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f25f452e82836368359f736337f8a3d592e03a33`
 - **Formal Proof Files:** `6` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rkthomps__weekly-lean.jsonl.gz` (238 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.11.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `25.0 KB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.11.0-rc2` | **Last Pushed:** `2024-09-18T22:30:59Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

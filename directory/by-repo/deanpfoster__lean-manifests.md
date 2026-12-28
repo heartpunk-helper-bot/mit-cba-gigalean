@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4974a99b3ab376f310be70024a89b4f55bda3289`
 - **Formal Proof Files:** `32` (out of `45` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/deanpfoster__lean-manifests.jsonl.gz` (596 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.16.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.07 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.16.0` | **Last Pushed:** `2026-06-06T20:48:08Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

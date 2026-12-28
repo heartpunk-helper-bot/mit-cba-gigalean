@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/lazebnik-ustimenko
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7ca0b1e321edcacee79fe78a2fe35612124cafb5`
+- **Pinned Commit (`main`):** `678f7541f9b16a903cb2ea1a925b467dfa040fc0`
 - **Formal Proof Files:** `11` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__lazebnik-ustimenko.jsonl.gz` (306 B)
-- **Upstream Git Size:** `377.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T06:24:49Z`
+- **Upstream Git Size:** `426.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T11:15:07Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exact Girths of Lazebnik-Ustimenko Graphs D(k, q): Girth 14 for All |F| >= 4, Independent Proof of the Binary Girth Law,.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/lazebnik-ustimenko --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/lazebnik-ustimenko/blob/7ca0b1e321edcacee79fe78a2fe35612124cafb5/Challenge.lean)
-- `combinatorics`: [`LazebnikUstimenko.lean`](https://github.com/mathdiscoveries/lazebnik-ustimenko/blob/7ca0b1e321edcacee79fe78a2fe35612124cafb5/LazebnikUstimenko.lean)
-- `combinatorics`: [`LazebnikUstimenko/CascadeAndDk3.lean`](https://github.com/mathdiscoveries/lazebnik-ustimenko/blob/7ca0b1e321edcacee79fe78a2fe35612124cafb5/LazebnikUstimenko/CascadeAndDk3.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/lazebnik-ustimenko/blob/678f7541f9b16a903cb2ea1a925b467dfa040fc0/Challenge.lean)
+- `combinatorics`: [`LazebnikUstimenko.lean`](https://github.com/mathdiscoveries/lazebnik-ustimenko/blob/678f7541f9b16a903cb2ea1a925b467dfa040fc0/LazebnikUstimenko.lean)
+- `combinatorics`: [`LazebnikUstimenko/CascadeAndDk3.lean`](https://github.com/mathdiscoveries/lazebnik-ustimenko/blob/678f7541f9b16a903cb2ea1a925b467dfa040fc0/LazebnikUstimenko/CascadeAndDk3.lean)

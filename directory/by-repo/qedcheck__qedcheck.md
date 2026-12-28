@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5c90f4719e424b468855593c1d5ad5d2a8aaef73`
 - **Formal Proof Files:** `1` (out of `75` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/qedcheck__qedcheck.jsonl.gz` (159 B)
-- **Upstream Git Size:** `272.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `272.0 KB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T02:43:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

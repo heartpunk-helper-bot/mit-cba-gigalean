@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3f160fd642b37971fa1143cf2a6516aaf854bece`
 - **Formal Proof Files:** `12` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/septract__denyguarantee-v3.jsonl.gz` (305 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.21.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `932.0 KB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.21.0` | **Last Pushed:** `2026-07-29T22:18:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

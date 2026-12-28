@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bf2dab83b2ba965c01316a725941c42f25536185`
 - **Formal Proof Files:** `27` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/boogie-org__lean-embedding.jsonl.gz` (568 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `80.0 KB` | **Stars:** `5` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-05-06T22:18:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

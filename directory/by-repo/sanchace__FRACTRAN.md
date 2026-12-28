@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `94ea493ca133f5f629d78df5475847c304d61690`
 - **Formal Proof Files:** `4` (out of `8` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sanchace__FRACTRAN.jsonl.gz` (239 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.6.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `79.0 KB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.6.0-rc1` | **Last Pushed:** `2024-05-22T22:12:43Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `162915d418576ea3f36cc0da7740d7101751faa4`
 - **Formal Proof Files:** `57` (out of `60` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/imbrem__freyd-ssa.jsonl.gz` (708 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.10.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `271.0 KB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.10.0-rc2` | **Last Pushed:** `2024-07-15T16:09:57Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6fba957eeb0d809440adb28e9639e1c8d3dae52e`
 - **Formal Proof Files:** `8` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gleachkr__TermRewriting.jsonl.gz` (301 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `48.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `2024-08-31T20:49:28Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

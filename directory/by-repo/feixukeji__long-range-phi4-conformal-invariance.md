@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `70817de26b82a074037854a8e6bbd08f353a53cc`
 - **Formal Proof Files:** `1,747` (out of `1,778` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/feixukeji__long-range-phi4-conformal-invariance.jsonl.gz` (15.5 KB)
-- **Upstream Git Size:** `1.92 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `5.56 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T05:34:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

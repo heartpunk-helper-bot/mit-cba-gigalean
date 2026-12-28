@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3ea394edc29c508b48965d4f332850d90f9abd9a`
 - **Formal Proof Files:** `44` (out of `54` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/krukah__zk-snark.jsonl.gz` (631 B)
-- **Upstream Git Size:** `110.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `113.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:17:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

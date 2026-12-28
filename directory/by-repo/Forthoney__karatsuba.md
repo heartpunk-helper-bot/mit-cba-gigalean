@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0b1c0721a2381d4f999a71cdc29687f4edb22428`
 - **Formal Proof Files:** `3` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Forthoney__karatsuba.jsonl.gz` (184 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `9.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-02-17T20:02:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

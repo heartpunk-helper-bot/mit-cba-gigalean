@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `66ccc9493c9251f740a1a25085b5b104385f265c`
 - **Formal Proof Files:** `314` (out of `1,342` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pragyaangaur__discrete-geometry.jsonl.gz` (3.4 KB)
-- **Upstream Git Size:** `73.76 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `73.76 MB` | **Stars:** `3` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T01:37:45Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

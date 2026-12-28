@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `308159945529358227b74de10791005655d9f5f6`
 - **Formal Proof Files:** `4` (out of `8` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jtriley2p__naturals-lean.jsonl.gz` (195 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:stable` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.0 KB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:stable` | **Last Pushed:** `2024-09-02T02:53:26Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

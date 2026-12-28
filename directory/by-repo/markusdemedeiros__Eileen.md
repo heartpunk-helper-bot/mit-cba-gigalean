@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8e788e8a1c8567495206b03ccbc508a6490edb6e`
 - **Formal Proof Files:** `9` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/markusdemedeiros__Eileen.jsonl.gz` (267 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.17.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `285.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.17.0-rc1` | **Last Pushed:** `2025-02-18T14:05:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

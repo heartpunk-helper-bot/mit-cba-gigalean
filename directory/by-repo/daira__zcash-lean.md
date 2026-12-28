@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `95d0c8990cc8cd99004f70a713db44ed4efe70fc`
 - **Formal Proof Files:** `6` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/daira__zcash-lean.jsonl.gz` (249 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `41.0 KB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-06-13T15:37:31Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

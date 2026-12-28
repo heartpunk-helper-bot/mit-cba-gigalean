@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/oamd-org/research
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `efc49ac8f240196c09de8e083cba586abcc92b70`
+- **Pinned Commit (`main`):** `d8b0602db342101a8b6ef7e5104e5db90eab196f`
 - **Formal Proof Files:** `166` (out of `2,553` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/oamd-org__research.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `39.29 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:20:49Z`
+- **Upstream Git Size:** `39.41 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T07:05:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch oamd-org/research --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`research/OAMD-2026-0001/lean/Audit.lean`](https://github.com/oamd-org/research/blob/efc49ac8f240196c09de8e083cba586abcc92b70/research/OAMD-2026-0001/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`research/OAMD-2026-0001/lean/Main.lean`](https://github.com/oamd-org/research/blob/efc49ac8f240196c09de8e083cba586abcc92b70/research/OAMD-2026-0001/lean/Main.lean)
-- `tactics-meta-infrastructure`: [`research/OAMD-2026-0002/lean/Audit.lean`](https://github.com/oamd-org/research/blob/efc49ac8f240196c09de8e083cba586abcc92b70/research/OAMD-2026-0002/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`research/OAMD-2026-0001/lean/Audit.lean`](https://github.com/oamd-org/research/blob/d8b0602db342101a8b6ef7e5104e5db90eab196f/research/OAMD-2026-0001/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`research/OAMD-2026-0001/lean/Main.lean`](https://github.com/oamd-org/research/blob/d8b0602db342101a8b6ef7e5104e5db90eab196f/research/OAMD-2026-0001/lean/Main.lean)
+- `tactics-meta-infrastructure`: [`research/OAMD-2026-0002/lean/Audit.lean`](https://github.com/oamd-org/research/blob/d8b0602db342101a8b6ef7e5104e5db90eab196f/research/OAMD-2026-0002/lean/Audit.lean)

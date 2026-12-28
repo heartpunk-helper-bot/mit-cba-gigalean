@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `25fbf051419951eb9580ae986a627de1fdd8e814`
 - **Formal Proof Files:** `9` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/WuProver__lean_characteristic_set.jsonl.gz` (280 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `385.0 KB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-06T03:55:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

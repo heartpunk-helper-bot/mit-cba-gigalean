@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `49c99636c512b0a814611719756af11f3ac8dd8c`
 - **Formal Proof Files:** `6` (out of `304` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mischa-thisness__physproof-forge.jsonl.gz` (242 B)
-- **Upstream Git Size:** `11.07 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `11.25 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:23:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

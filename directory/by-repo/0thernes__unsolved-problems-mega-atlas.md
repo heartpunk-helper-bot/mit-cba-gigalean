@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f119ad96577c8b31632762630b52c8a355365748`
 - **Formal Proof Files:** `14` (out of `337` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/0thernes__unsolved-problems-mega-atlas.jsonl.gz` (372 B)
-- **Upstream Git Size:** `214.22 MB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `216.62 MB` | **Stars:** `3` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:31:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4a8898e6f3e865f4aa36b455d4c40a9f67efc385`
 - **Formal Proof Files:** `4` (out of `7` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/harnesslabs__lean-curves.jsonl.gz` (210 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `6.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `2024-05-02T05:43:11Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

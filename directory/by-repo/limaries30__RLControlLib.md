@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/limaries30/RLControlLib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7aeb65e0c6ff91d8ed4e4a3fc0ff0902e06fe037`
+- **Pinned Commit (`main`):** `6a3963f6989f44a20f14ad76072b9b36905412c6`
 - **Formal Proof Files:** `3` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/limaries30__RLControlLib.jsonl.gz` (199 B)
-- **Upstream Git Size:** `13.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-28T04:40:03Z`
+- **Upstream Git Size:** `17.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-28T07:32:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch limaries30/RLControlLib --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`RLControlLib.lean`](https://github.com/limaries30/RLControlLib/blob/7aeb65e0c6ff91d8ed4e4a3fc0ff0902e06fe037/RLControlLib.lean)
-- `formalized-papers-general`: [`RLControlLib/AbstractDP/Basic.lean`](https://github.com/limaries30/RLControlLib/blob/7aeb65e0c6ff91d8ed4e4a3fc0ff0902e06fe037/RLControlLib/AbstractDP/Basic.lean)
-- `formalized-papers-general`: [`RLControlLib/AbstractDP/Bellman.lean`](https://github.com/limaries30/RLControlLib/blob/7aeb65e0c6ff91d8ed4e4a3fc0ff0902e06fe037/RLControlLib/AbstractDP/Bellman.lean)
+- `formalized-papers-general`: [`RLControlLib.lean`](https://github.com/limaries30/RLControlLib/blob/6a3963f6989f44a20f14ad76072b9b36905412c6/RLControlLib.lean)
+- `formalized-papers-general`: [`RLControlLib/AbstractDP/Basic.lean`](https://github.com/limaries30/RLControlLib/blob/6a3963f6989f44a20f14ad76072b9b36905412c6/RLControlLib/AbstractDP/Basic.lean)
+- `formalized-papers-general`: [`RLControlLib/AbstractDP/Bellman.lean`](https://github.com/limaries30/RLControlLib/blob/6a3963f6989f44a20f14ad76072b9b36905412c6/RLControlLib/AbstractDP/Bellman.lean)

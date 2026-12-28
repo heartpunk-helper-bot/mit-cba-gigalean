@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0bc170d833826eaabd5c06909b640278dbb0bd6c`
 - **Formal Proof Files:** `11` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/maksym-radziwill__TT.jsonl.gz` (253 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.90 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-05-06T04:12:12Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

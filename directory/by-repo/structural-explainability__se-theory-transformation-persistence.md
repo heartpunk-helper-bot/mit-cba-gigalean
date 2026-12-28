@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/structural-explainability/se-theory-transformation-persistence
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a8a6b90ebcdcab758a316a0a763fb776e9d3ef6d`
+- **Pinned Commit (`main`):** `a8fea2696795e29dc85e5a2d0f0f467a21664af8`
 - **Formal Proof Files:** `15` (out of `80` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/structural-explainability__se-theory-transformation-persistence.jsonl.gz` (368 B)
 - **Upstream Git Size:** `382.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -30,6 +30,6 @@ python3 scripts/gigalean.py fetch structural-explainability/se-theory-transforma
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`SE.lean`](https://github.com/structural-explainability/se-theory-transformation-persistence/blob/a8a6b90ebcdcab758a316a0a763fb776e9d3ef6d/SE.lean)
-- `formalized-papers-general`: [`SE/TransformationPersistence.lean`](https://github.com/structural-explainability/se-theory-transformation-persistence/blob/a8a6b90ebcdcab758a316a0a763fb776e9d3ef6d/SE/TransformationPersistence.lean)
-- `formalized-papers-general`: [`SE/TransformationPersistence/Audit.lean`](https://github.com/structural-explainability/se-theory-transformation-persistence/blob/a8a6b90ebcdcab758a316a0a763fb776e9d3ef6d/SE/TransformationPersistence/Audit.lean)
+- `formalized-papers-general`: [`SE.lean`](https://github.com/structural-explainability/se-theory-transformation-persistence/blob/a8fea2696795e29dc85e5a2d0f0f467a21664af8/SE.lean)
+- `formalized-papers-general`: [`SE/TransformationPersistence.lean`](https://github.com/structural-explainability/se-theory-transformation-persistence/blob/a8fea2696795e29dc85e5a2d0f0f467a21664af8/SE/TransformationPersistence.lean)
+- `formalized-papers-general`: [`SE/TransformationPersistence/Audit.lean`](https://github.com/structural-explainability/se-theory-transformation-persistence/blob/a8fea2696795e29dc85e5a2d0f0f467a21664af8/SE/TransformationPersistence/Audit.lean)

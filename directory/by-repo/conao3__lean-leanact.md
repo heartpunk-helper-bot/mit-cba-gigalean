@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/conao3/lean-leanact
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `7c737fa0869d6dc5bbb44dd940ee856880782d01`
+- **Pinned Commit (`master`):** `ffae01a8ffd302e002dacecadd6159ca698d4f54`
 - **Formal Proof Files:** `10` (out of `50` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/conao3__lean-leanact.jsonl.gz` (276 B)
-- **Upstream Git Size:** `464.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T22:17:45Z`
+- **Upstream Git Size:** `482.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T10:45:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,6 +30,6 @@ python3 scripts/gigalean.py fetch conao3/lean-leanact --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Leanact.lean`](https://github.com/conao3/lean-leanact/blob/7c737fa0869d6dc5bbb44dd940ee856880782d01/Leanact.lean)
-- `formalized-papers-general`: [`Leanact/Hiccup.lean`](https://github.com/conao3/lean-leanact/blob/7c737fa0869d6dc5bbb44dd940ee856880782d01/Leanact/Hiccup.lean)
-- `formalized-papers-general`: [`Leanact/Html.lean`](https://github.com/conao3/lean-leanact/blob/7c737fa0869d6dc5bbb44dd940ee856880782d01/Leanact/Html.lean)
+- `formalized-papers-general`: [`Leanact.lean`](https://github.com/conao3/lean-leanact/blob/ffae01a8ffd302e002dacecadd6159ca698d4f54/Leanact.lean)
+- `formalized-papers-general`: [`Leanact/Hiccup.lean`](https://github.com/conao3/lean-leanact/blob/ffae01a8ffd302e002dacecadd6159ca698d4f54/Leanact/Hiccup.lean)
+- `formalized-papers-general`: [`Leanact/Html.lean`](https://github.com/conao3/lean-leanact/blob/ffae01a8ffd302e002dacecadd6159ca698d4f54/Leanact/Html.lean)

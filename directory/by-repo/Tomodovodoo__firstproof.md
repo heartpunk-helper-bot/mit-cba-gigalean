@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `47f53927512e3c1998ea30f5d96e829910769705`
 - **Formal Proof Files:** `5` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Tomodovodoo__firstproof.jsonl.gz` (212 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.73 MB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2026-02-16T20:59:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

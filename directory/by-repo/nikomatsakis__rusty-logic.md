@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `53ed36b1f19c61a970e8101c94dc7af14aa0f3bd`
 - **Formal Proof Files:** `8` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nikomatsakis__rusty-logic.jsonl.gz` (233 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.61 MB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-03-17T14:39:43Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

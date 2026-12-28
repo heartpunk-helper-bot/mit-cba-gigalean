@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sdiehl/prism
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`polyglot_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `289a88db8da173a0a8f8c116e1a770d2a1f6c592`
-- **Formal Proof Files:** `14` (out of `3,856` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `50535dd43646167b4ecafcf7a8cca1c0cc62613c`
+- **Formal Proof Files:** `14` (out of `4,004` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sdiehl__prism.jsonl.gz` (300 B)
-- **Upstream Git Size:** `35.17 MB` | **Stars:** `180` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T05:24:21Z`
+- **Upstream Git Size:** `35.18 MB` | **Stars:** `180` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:10:12Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lean-toolchain leanprover/lean4).
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch sdiehl/prism --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`models/CEK.lean`](https://github.com/sdiehl/prism/blob/289a88db8da173a0a8f8c116e1a770d2a1f6c592/models/CEK.lean)
-- `formalized-papers-general`: [`models/Certificates.lean`](https://github.com/sdiehl/prism/blob/289a88db8da173a0a8f8c116e1a770d2a1f6c592/models/Certificates.lean)
-- `formalized-papers-general`: [`models/Dynamics.lean`](https://github.com/sdiehl/prism/blob/289a88db8da173a0a8f8c116e1a770d2a1f6c592/models/Dynamics.lean)
+- `formalized-papers-general`: [`models/CEK.lean`](https://github.com/sdiehl/prism/blob/50535dd43646167b4ecafcf7a8cca1c0cc62613c/models/CEK.lean)
+- `formalized-papers-general`: [`models/Certificates.lean`](https://github.com/sdiehl/prism/blob/50535dd43646167b4ecafcf7a8cca1c0cc62613c/models/Certificates.lean)
+- `formalized-papers-general`: [`models/Dynamics.lean`](https://github.com/sdiehl/prism/blob/50535dd43646167b4ecafcf7a8cca1c0cc62613c/models/Dynamics.lean)
