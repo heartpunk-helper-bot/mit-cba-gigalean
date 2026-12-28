@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/braiddynamics/qbd-portal
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `20af2b95839676abde560e9258f70e0624083160`
-- **Formal Proof Files:** `1,363` (out of `3,481` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `10aadbf0b56dc4a5ba11d6e26a436fde5796d3a9`
+- **Formal Proof Files:** `1,363` (out of `3,496` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/braiddynamics__qbd-portal.jsonl.gz` (25.5 KB)
-- **Upstream Git Size:** `473.28 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T07:13:28Z`
+- **Upstream Git Size:** `473.33 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:12:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -62,21 +62,21 @@ python3 scripts/gigalean.py fetch braiddynamics/qbd-portal --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`code/lean-mathlib/QBDMathlib/Ch08/L8_4_4_WeakAlgebraEmergence.lean`](https://github.com/braiddynamics/qbd-portal/blob/20af2b95839676abde560e9258f70e0624083160/code/lean-mathlib/QBDMathlib/Ch08/L8_4_4_WeakAlgebraEmergence.lean)
-- `algebra`: [`code/lean-mathlib/QBDMathlib/Ch10/T10_9_1_GroupClosure.lean`](https://github.com/braiddynamics/qbd-portal/blob/20af2b95839676abde560e9258f70e0624083160/code/lean-mathlib/QBDMathlib/Ch10/T10_9_1_GroupClosure.lean)
-- `algebra`: [`code/lean-mathlib/QBDMathlib/Ch13/T13_2_2_EmergentFieldEquations.lean`](https://github.com/braiddynamics/qbd-portal/blob/20af2b95839676abde560e9258f70e0624083160/code/lean-mathlib/QBDMathlib/Ch13/T13_2_2_EmergentFieldEquations.lean)
-- `analysis`: [`code/lean-mathlib/QBDMathlib/Ch03/L3_5_HilbertExtension.lean`](https://github.com/braiddynamics/qbd-portal/blob/20af2b95839676abde560e9258f70e0624083160/code/lean-mathlib/QBDMathlib/Ch03/L3_5_HilbertExtension.lean)
-- `analysis`: [`code/lean-mathlib/QBDMathlib/Ch04/L4_7_4_ConditionalSpectralConvergence.lean`](https://github.com/braiddynamics/qbd-portal/blob/20af2b95839676abde560e9258f70e0624083160/code/lean-mathlib/QBDMathlib/Ch04/L4_7_4_ConditionalSpectralConvergence.lean)
-- `analysis`: [`code/lean-mathlib/QBDMathlib/Ch04/PrimitiveSpectralGap.lean`](https://github.com/braiddynamics/qbd-portal/blob/20af2b95839676abde560e9258f70e0624083160/code/lean-mathlib/QBDMathlib/Ch04/PrimitiveSpectralGap.lean)
-- `category-theory`: [`static/downloads/code/lean/QBD/Ch10/L10_8_3_RibbonCategory.lean`](https://github.com/braiddynamics/qbd-portal/blob/20af2b95839676abde560e9258f70e0624083160/static/downloads/code/lean/QBD/Ch10/L10_8_3_RibbonCategory.lean)
-- `category-theory`: [`static/downloads/code/lean/QBD/Ch10/L10_8_4_MonoidalStructure.lean`](https://github.com/braiddynamics/qbd-portal/blob/20af2b95839676abde560e9258f70e0624083160/static/downloads/code/lean/QBD/Ch10/L10_8_4_MonoidalStructure.lean)
-- `combinatorics`: [`code/lean-mathlib/QBDMathlib/Ch07/L7_3_6_PermutationFixedWrithe.lean`](https://github.com/braiddynamics/qbd-portal/blob/20af2b95839676abde560e9258f70e0624083160/code/lean-mathlib/QBDMathlib/Ch07/L7_3_6_PermutationFixedWrithe.lean)
-- `combinatorics`: [`code/lean-mathlib/QBDMathlib/Ch11/L11_2_8_CombinatorialReifenbergFlatness.lean`](https://github.com/braiddynamics/qbd-portal/blob/20af2b95839676abde560e9258f70e0624083160/code/lean-mathlib/QBDMathlib/Ch11/L11_2_8_CombinatorialReifenbergFlatness.lean)
-- `combinatorics`: [`code/lean-mathlib/QBDMathlib/Ch16/L16_1_7_PlanarDualCut.lean`](https://github.com/braiddynamics/qbd-portal/blob/20af2b95839676abde560e9258f70e0624083160/code/lean-mathlib/QBDMathlib/Ch16/L16_1_7_PlanarDualCut.lean)
-- `computer-science-verification`: [`code/lean-mathlib/QBDMathlib/Ch15/L15_5_5_SubEnsembleCorrelationSorting.lean`](https://github.com/braiddynamics/qbd-portal/blob/20af2b95839676abde560e9258f70e0624083160/code/lean-mathlib/QBDMathlib/Ch15/L15_5_5_SubEnsembleCorrelationSorting.lean)
-- `computer-science-verification`: [`code/lean-mathlib/QBDMathlib/Ch16/L16_8_3_Compression.lean`](https://github.com/braiddynamics/qbd-portal/blob/20af2b95839676abde560e9258f70e0624083160/code/lean-mathlib/QBDMathlib/Ch16/L16_8_3_Compression.lean)
-- `computer-science-verification`: [`code/lean-mathlib/QBDMathlib/Ch17/L17_8_3_Compression.lean`](https://github.com/braiddynamics/qbd-portal/blob/20af2b95839676abde560e9258f70e0624083160/code/lean-mathlib/QBDMathlib/Ch17/L17_8_3_Compression.lean)
-- `formalized-papers-general`: [`code/lean-mathlib/QBDMathlib.lean`](https://github.com/braiddynamics/qbd-portal/blob/20af2b95839676abde560e9258f70e0624083160/code/lean-mathlib/QBDMathlib.lean)
-- `formalized-papers-general`: [`code/lean-mathlib/QBDMathlib/Ch01.lean`](https://github.com/braiddynamics/qbd-portal/blob/20af2b95839676abde560e9258f70e0624083160/code/lean-mathlib/QBDMathlib/Ch01.lean)
-- `formalized-papers-general`: [`code/lean-mathlib/QBDMathlib/Ch01/L1_3_10_DepartureAfterInfiniteHold.lean`](https://github.com/braiddynamics/qbd-portal/blob/20af2b95839676abde560e9258f70e0624083160/code/lean-mathlib/QBDMathlib/Ch01/L1_3_10_DepartureAfterInfiniteHold.lean)
-- `geometry-topology`: [`code/lean-mathlib/QBDMathlib/Ch03/L3_2_10_StructuralOptimalityMetric.lean`](https://github.com/braiddynamics/qbd-portal/blob/20af2b95839676abde560e9258f70e0624083160/code/lean-mathlib/QBDMathlib/Ch03/L3_2_10_StructuralOptimalityMetric.lean)
+- `algebra`: [`code/lean-mathlib/QBDMathlib/Ch08/L8_4_4_WeakAlgebraEmergence.lean`](https://github.com/braiddynamics/qbd-portal/blob/10aadbf0b56dc4a5ba11d6e26a436fde5796d3a9/code/lean-mathlib/QBDMathlib/Ch08/L8_4_4_WeakAlgebraEmergence.lean)
+- `algebra`: [`code/lean-mathlib/QBDMathlib/Ch10/T10_9_1_GroupClosure.lean`](https://github.com/braiddynamics/qbd-portal/blob/10aadbf0b56dc4a5ba11d6e26a436fde5796d3a9/code/lean-mathlib/QBDMathlib/Ch10/T10_9_1_GroupClosure.lean)
+- `algebra`: [`code/lean-mathlib/QBDMathlib/Ch13/T13_2_2_EmergentFieldEquations.lean`](https://github.com/braiddynamics/qbd-portal/blob/10aadbf0b56dc4a5ba11d6e26a436fde5796d3a9/code/lean-mathlib/QBDMathlib/Ch13/T13_2_2_EmergentFieldEquations.lean)
+- `analysis`: [`code/lean-mathlib/QBDMathlib/Ch03/L3_5_HilbertExtension.lean`](https://github.com/braiddynamics/qbd-portal/blob/10aadbf0b56dc4a5ba11d6e26a436fde5796d3a9/code/lean-mathlib/QBDMathlib/Ch03/L3_5_HilbertExtension.lean)
+- `analysis`: [`code/lean-mathlib/QBDMathlib/Ch04/L4_7_4_ConditionalSpectralConvergence.lean`](https://github.com/braiddynamics/qbd-portal/blob/10aadbf0b56dc4a5ba11d6e26a436fde5796d3a9/code/lean-mathlib/QBDMathlib/Ch04/L4_7_4_ConditionalSpectralConvergence.lean)
+- `analysis`: [`code/lean-mathlib/QBDMathlib/Ch04/PrimitiveSpectralGap.lean`](https://github.com/braiddynamics/qbd-portal/blob/10aadbf0b56dc4a5ba11d6e26a436fde5796d3a9/code/lean-mathlib/QBDMathlib/Ch04/PrimitiveSpectralGap.lean)
+- `category-theory`: [`static/downloads/code/lean/QBD/Ch10/L10_8_3_RibbonCategory.lean`](https://github.com/braiddynamics/qbd-portal/blob/10aadbf0b56dc4a5ba11d6e26a436fde5796d3a9/static/downloads/code/lean/QBD/Ch10/L10_8_3_RibbonCategory.lean)
+- `category-theory`: [`static/downloads/code/lean/QBD/Ch10/L10_8_4_MonoidalStructure.lean`](https://github.com/braiddynamics/qbd-portal/blob/10aadbf0b56dc4a5ba11d6e26a436fde5796d3a9/static/downloads/code/lean/QBD/Ch10/L10_8_4_MonoidalStructure.lean)
+- `combinatorics`: [`code/lean-mathlib/QBDMathlib/Ch07/L7_3_6_PermutationFixedWrithe.lean`](https://github.com/braiddynamics/qbd-portal/blob/10aadbf0b56dc4a5ba11d6e26a436fde5796d3a9/code/lean-mathlib/QBDMathlib/Ch07/L7_3_6_PermutationFixedWrithe.lean)
+- `combinatorics`: [`code/lean-mathlib/QBDMathlib/Ch11/L11_2_8_CombinatorialReifenbergFlatness.lean`](https://github.com/braiddynamics/qbd-portal/blob/10aadbf0b56dc4a5ba11d6e26a436fde5796d3a9/code/lean-mathlib/QBDMathlib/Ch11/L11_2_8_CombinatorialReifenbergFlatness.lean)
+- `combinatorics`: [`code/lean-mathlib/QBDMathlib/Ch16/L16_1_7_PlanarDualCut.lean`](https://github.com/braiddynamics/qbd-portal/blob/10aadbf0b56dc4a5ba11d6e26a436fde5796d3a9/code/lean-mathlib/QBDMathlib/Ch16/L16_1_7_PlanarDualCut.lean)
+- `computer-science-verification`: [`code/lean-mathlib/QBDMathlib/Ch15/L15_5_5_SubEnsembleCorrelationSorting.lean`](https://github.com/braiddynamics/qbd-portal/blob/10aadbf0b56dc4a5ba11d6e26a436fde5796d3a9/code/lean-mathlib/QBDMathlib/Ch15/L15_5_5_SubEnsembleCorrelationSorting.lean)
+- `computer-science-verification`: [`code/lean-mathlib/QBDMathlib/Ch16/L16_8_3_Compression.lean`](https://github.com/braiddynamics/qbd-portal/blob/10aadbf0b56dc4a5ba11d6e26a436fde5796d3a9/code/lean-mathlib/QBDMathlib/Ch16/L16_8_3_Compression.lean)
+- `computer-science-verification`: [`code/lean-mathlib/QBDMathlib/Ch17/L17_8_3_Compression.lean`](https://github.com/braiddynamics/qbd-portal/blob/10aadbf0b56dc4a5ba11d6e26a436fde5796d3a9/code/lean-mathlib/QBDMathlib/Ch17/L17_8_3_Compression.lean)
+- `formalized-papers-general`: [`code/lean-mathlib/QBDMathlib.lean`](https://github.com/braiddynamics/qbd-portal/blob/10aadbf0b56dc4a5ba11d6e26a436fde5796d3a9/code/lean-mathlib/QBDMathlib.lean)
+- `formalized-papers-general`: [`code/lean-mathlib/QBDMathlib/Ch01.lean`](https://github.com/braiddynamics/qbd-portal/blob/10aadbf0b56dc4a5ba11d6e26a436fde5796d3a9/code/lean-mathlib/QBDMathlib/Ch01.lean)
+- `formalized-papers-general`: [`code/lean-mathlib/QBDMathlib/Ch01/L1_3_10_DepartureAfterInfiniteHold.lean`](https://github.com/braiddynamics/qbd-portal/blob/10aadbf0b56dc4a5ba11d6e26a436fde5796d3a9/code/lean-mathlib/QBDMathlib/Ch01/L1_3_10_DepartureAfterInfiniteHold.lean)
+- `geometry-topology`: [`code/lean-mathlib/QBDMathlib/Ch03/L3_2_10_StructuralOptimalityMetric.lean`](https://github.com/braiddynamics/qbd-portal/blob/10aadbf0b56dc4a5ba11d6e26a436fde5796d3a9/code/lean-mathlib/QBDMathlib/Ch03/L3_2_10_StructuralOptimalityMetric.lean)

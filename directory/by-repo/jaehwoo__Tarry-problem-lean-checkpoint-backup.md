@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `98a0351b21643d1599abf58ddf17a461b0cf9271`
 - **Formal Proof Files:** `4,464` (out of `6,405` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jaehwoo__Tarry-problem-lean-checkpoint-backup.jsonl.gz` (59.5 KB)
-- **Upstream Git Size:** `447.01 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `455.61 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T23:49:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sebthedoc/the-price-of-being-right
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8eac1bdb0ff3711d53b6452cee50c7235464d893`
-- **Formal Proof Files:** `613` (out of `4,123` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/sebthedoc__the-price-of-being-right.jsonl.gz` (11.2 KB)
-- **Upstream Git Size:** `258.39 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:31:00Z`
+- **Pinned Commit (`main`):** `30080a436c5b7c87331a928fbc2f8afd781de20e`
+- **Formal Proof Files:** `650` (out of `4,252` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/sebthedoc__the-price-of-being-right.jsonl.gz` (11.9 KB)
+- **Upstream Git Size:** `250.68 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:28:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,14 +18,14 @@ python3 scripts/gigalean.py fetch sebthedoc/the-price-of-being-right --dest .cac
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 385 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 418 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 162 |
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 27 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 28 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 12 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 11 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 10 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 8 |
 | [`algebra`](../by-domain/algebra.md) | 3 |
-| [`number-theory`](../by-domain/number-theory.md) | 2 |
+| [`number-theory`](../by-domain/number-theory.md) | 3 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 1 |
 | [`analysis`](../by-domain/analysis.md) | 1 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 1 |
@@ -35,14 +35,14 @@ python3 scripts/gigalean.py fetch sebthedoc/the-price-of-being-right --dest .cac
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `proofs` | 385 |
+| `formalized-papers-general` | `proofs` | 418 |
 | `tactics-meta-infrastructure` | `proofs` | 162 |
-| `probability-statistics` | `proofs` | 27 |
+| `probability-statistics` | `proofs` | 28 |
+| `optimization-numerical` | `proofs` | 12 |
 | `information-game-theory` | `proofs` | 11 |
-| `optimization-numerical` | `proofs` | 10 |
 | `theoretical-physics-quantum-gravity` | `proofs` | 8 |
 | `algebra` | `proofs` | 3 |
-| `number-theory` | `proofs` | 2 |
+| `number-theory` | `proofs` | 3 |
 | `combinatorics` | `proofs` | 1 |
 | `analysis` | `proofs` | 1 |
 | `computer-science-verification` | `proofs` | 1 |
@@ -51,21 +51,21 @@ python3 scripts/gigalean.py fetch sebthedoc/the-price-of-being-right --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proofs/lean-from-the-works/Fama/Algebra.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/8eac1bdb0ff3711d53b6452cee50c7235464d893/proofs/lean-from-the-works/Fama/Algebra.lean)
-- `algebra`: [`proofs/open-problems-solved/ring-multicast-popoa-two/Main.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/8eac1bdb0ff3711d53b6452cee50c7235464d893/proofs/open-problems-solved/ring-multicast-popoa-two/Main.lean)
-- `algebra`: [`proofs/open-problems-solved/tanaka-conjecture/TSU/Algebra.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/8eac1bdb0ff3711d53b6452cee50c7235464d893/proofs/open-problems-solved/tanaka-conjecture/TSU/Algebra.lean)
-- `algebraic-geometry`: [`proofs/open-problems-solved/tanaka-conjecture/TSU/Scheme.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/8eac1bdb0ff3711d53b6452cee50c7235464d893/proofs/open-problems-solved/tanaka-conjecture/TSU/Scheme.lean)
-- `analysis`: [`proofs/open-problems-solved/kelly-yudovina-2018-lob-height-analytic/Main.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/8eac1bdb0ff3711d53b6452cee50c7235464d893/proofs/open-problems-solved/kelly-yudovina-2018-lob-height-analytic/Main.lean)
-- `combinatorics`: [`proofs/open-problems-solved/abmf-degroot-prob-matching/Main.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/8eac1bdb0ff3711d53b6452cee50c7235464d893/proofs/open-problems-solved/abmf-degroot-prob-matching/Main.lean)
-- `computer-science-verification`: [`proofs/open-problems-solved/lehrer-shaiderman-2026-consensus-prefactor/Whole.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/8eac1bdb0ff3711d53b6452cee50c7235464d893/proofs/open-problems-solved/lehrer-shaiderman-2026-consensus-prefactor/Whole.lean)
-- `formalized-papers-general`: [`proofs/disagreements/fardeau-2024-fixed-margin-nonexistence/Fixed.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/8eac1bdb0ff3711d53b6452cee50c7235464d893/proofs/disagreements/fardeau-2024-fixed-margin-nonexistence/Fixed.lean)
-- `formalized-papers-general`: [`proofs/disagreements/kadan-manela-2026-value-info/Main.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/8eac1bdb0ff3711d53b6452cee50c7235464d893/proofs/disagreements/kadan-manela-2026-value-info/Main.lean)
-- `formalized-papers-general`: [`proofs/disagreements/kyle-meets-friedman-2025/Main.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/8eac1bdb0ff3711d53b6452cee50c7235464d893/proofs/disagreements/kyle-meets-friedman-2025/Main.lean)
-- `information-game-theory`: [`proofs/open-problems-solved/bastankhah-etal-one-channel-ratio/Main.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/8eac1bdb0ff3711d53b6452cee50c7235464d893/proofs/open-problems-solved/bastankhah-etal-one-channel-ratio/Main.lean)
-- `information-game-theory`: [`proofs/open-problems-solved/challe-chretien-2018-kyle-global-game-uniqueness/Main.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/8eac1bdb0ff3711d53b6452cee50c7235464d893/proofs/open-problems-solved/challe-chretien-2018-kyle-global-game-uniqueness/Main.lean)
-- `information-game-theory`: [`proofs/open-problems-solved/che-kim-mierendorff-equilibrium-payoffs/Main.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/8eac1bdb0ff3711d53b6452cee50c7235464d893/proofs/open-problems-solved/che-kim-mierendorff-equilibrium-payoffs/Main.lean)
-- `linear-representation`: [`proofs/open-problems-solved/tanaka-conjecture/TSUM/Gram.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/8eac1bdb0ff3711d53b6452cee50c7235464d893/proofs/open-problems-solved/tanaka-conjecture/TSUM/Gram.lean)
-- `number-theory`: [`proofs/open-problems-solved/abhishek-hajek-quadratic-core/Main.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/8eac1bdb0ff3711d53b6452cee50c7235464d893/proofs/open-problems-solved/abhishek-hajek-quadratic-core/Main.lean)
-- `number-theory`: [`proofs/open-problems-solved/abhishek-hajek-quadratic-core/Second.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/8eac1bdb0ff3711d53b6452cee50c7235464d893/proofs/open-problems-solved/abhishek-hajek-quadratic-core/Second.lean)
-- `optimization-numerical`: [`proofs/open-problems-solved/anthropelos-kardaras-vichos-nash-elasticity/AKV/Best.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/8eac1bdb0ff3711d53b6452cee50c7235464d893/proofs/open-problems-solved/anthropelos-kardaras-vichos-nash-elasticity/AKV/Best.lean)
-- `optimization-numerical`: [`proofs/open-problems-solved/anthropelos-kardaras-vichos-nash-elasticity/AKV/Example.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/8eac1bdb0ff3711d53b6452cee50c7235464d893/proofs/open-problems-solved/anthropelos-kardaras-vichos-nash-elasticity/AKV/Example.lean)
+- `algebra`: [`proofs/lean-from-the-works/Fama/Algebra.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/30080a436c5b7c87331a928fbc2f8afd781de20e/proofs/lean-from-the-works/Fama/Algebra.lean)
+- `algebra`: [`proofs/open-problems-solved/ring-multicast-popoa-two/Main.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/30080a436c5b7c87331a928fbc2f8afd781de20e/proofs/open-problems-solved/ring-multicast-popoa-two/Main.lean)
+- `algebra`: [`proofs/open-problems-solved/tanaka-conjecture/TSU/Algebra.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/30080a436c5b7c87331a928fbc2f8afd781de20e/proofs/open-problems-solved/tanaka-conjecture/TSU/Algebra.lean)
+- `algebraic-geometry`: [`proofs/open-problems-solved/tanaka-conjecture/TSU/Scheme.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/30080a436c5b7c87331a928fbc2f8afd781de20e/proofs/open-problems-solved/tanaka-conjecture/TSU/Scheme.lean)
+- `analysis`: [`proofs/open-problems-solved/kelly-yudovina-2018-lob-height-analytic/Main.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/30080a436c5b7c87331a928fbc2f8afd781de20e/proofs/open-problems-solved/kelly-yudovina-2018-lob-height-analytic/Main.lean)
+- `combinatorics`: [`proofs/open-problems-solved/abmf-degroot-prob-matching/Main.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/30080a436c5b7c87331a928fbc2f8afd781de20e/proofs/open-problems-solved/abmf-degroot-prob-matching/Main.lean)
+- `computer-science-verification`: [`proofs/open-problems-solved/lehrer-shaiderman-2026-consensus-prefactor/Whole.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/30080a436c5b7c87331a928fbc2f8afd781de20e/proofs/open-problems-solved/lehrer-shaiderman-2026-consensus-prefactor/Whole.lean)
+- `formalized-papers-general`: [`proofs/disagreements/fardeau-2024-fixed-margin-nonexistence/Fixed.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/30080a436c5b7c87331a928fbc2f8afd781de20e/proofs/disagreements/fardeau-2024-fixed-margin-nonexistence/Fixed.lean)
+- `formalized-papers-general`: [`proofs/disagreements/kadan-manela-2026-value-info/Main.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/30080a436c5b7c87331a928fbc2f8afd781de20e/proofs/disagreements/kadan-manela-2026-value-info/Main.lean)
+- `formalized-papers-general`: [`proofs/disagreements/kyle-meets-friedman-2025/Main.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/30080a436c5b7c87331a928fbc2f8afd781de20e/proofs/disagreements/kyle-meets-friedman-2025/Main.lean)
+- `information-game-theory`: [`proofs/open-problems-solved/bastankhah-etal-one-channel-ratio/Main.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/30080a436c5b7c87331a928fbc2f8afd781de20e/proofs/open-problems-solved/bastankhah-etal-one-channel-ratio/Main.lean)
+- `information-game-theory`: [`proofs/open-problems-solved/challe-chretien-2018-kyle-global-game-uniqueness/Main.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/30080a436c5b7c87331a928fbc2f8afd781de20e/proofs/open-problems-solved/challe-chretien-2018-kyle-global-game-uniqueness/Main.lean)
+- `information-game-theory`: [`proofs/open-problems-solved/che-kim-mierendorff-equilibrium-payoffs/Main.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/30080a436c5b7c87331a928fbc2f8afd781de20e/proofs/open-problems-solved/che-kim-mierendorff-equilibrium-payoffs/Main.lean)
+- `linear-representation`: [`proofs/open-problems-solved/tanaka-conjecture/TSUM/Gram.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/30080a436c5b7c87331a928fbc2f8afd781de20e/proofs/open-problems-solved/tanaka-conjecture/TSUM/Gram.lean)
+- `number-theory`: [`proofs/open-problems-solved/abhishek-hajek-quadratic-core/Main.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/30080a436c5b7c87331a928fbc2f8afd781de20e/proofs/open-problems-solved/abhishek-hajek-quadratic-core/Main.lean)
+- `number-theory`: [`proofs/open-problems-solved/abhishek-hajek-quadratic-core/Second.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/30080a436c5b7c87331a928fbc2f8afd781de20e/proofs/open-problems-solved/abhishek-hajek-quadratic-core/Second.lean)
+- `number-theory`: [`proofs/open-problems-solved/devanur-dudik-huang-pennock-acute-angles-necessary/LogPartition.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/30080a436c5b7c87331a928fbc2f8afd781de20e/proofs/open-problems-solved/devanur-dudik-huang-pennock-acute-angles-necessary/LogPartition.lean)
+- `optimization-numerical`: [`proofs/new-results/first-price-no-regret/FpaNoRegret.lean`](https://github.com/sebthedoc/the-price-of-being-right/blob/30080a436c5b7c87331a928fbc2f8afd781de20e/proofs/new-results/first-price-no-regret/FpaNoRegret.lean)

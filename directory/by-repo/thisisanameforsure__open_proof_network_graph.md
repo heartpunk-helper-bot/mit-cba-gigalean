@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/thisisanameforsure/open_proof_network_graph
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `95fbd22fd0cc4f3109b797d1687ce3573c1d741b`
-- **Formal Proof Files:** `8,279` (out of `30,468` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/thisisanameforsure__open_proof_network_graph.jsonl.gz` (93.0 KB)
-- **Upstream Git Size:** `425.08 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T20:26:11Z`
+- **Pinned Commit (`main`):** `00b27560136e621b0384096d34db967ffcb9a058`
+- **Formal Proof Files:** `8,295` (out of `30,522` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/thisisanameforsure__open_proof_network_graph.jsonl.gz` (93.2 KB)
+- **Upstream Git Size:** `430.29 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T02:52:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch thisisanameforsure/open_proof_network_graph --
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`combinatorics`](../by-domain/combinatorics.md) | 6,844 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 6,860 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 498 |
 | [`algebra`](../by-domain/algebra.md) | 429 |
 | [`number-theory`](../by-domain/number-theory.md) | 413 |
@@ -34,7 +34,7 @@ python3 scripts/gigalean.py fetch thisisanameforsure/open_proof_network_graph --
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `combinatorics` | `targets` | 6,837 |
+| `combinatorics` | `targets` | 6,853 |
 | `linear-representation` | `targets` | 498 |
 | `algebra` | `targets` | 427 |
 | `number-theory` | `targets` | 409 |
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch thisisanameforsure/open_proof_network_graph --
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`targets/abc/defs/FieldTheoryMilnorKTheory.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/95fbd22fd0cc4f3109b797d1687ce3573c1d741b/targets/abc/defs/FieldTheoryMilnorKTheory.lean)
-- `algebra`: [`targets/abc/defs/GroupTheoryRationalClasses.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/95fbd22fd0cc4f3109b797d1687ce3573c1d741b/targets/abc/defs/GroupTheoryRationalClasses.lean)
-- `algebra`: [`targets/agoh-giuga/defs/FieldTheoryMilnorKTheory.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/95fbd22fd0cc4f3109b797d1687ce3573c1d741b/targets/agoh-giuga/defs/FieldTheoryMilnorKTheory.lean)
-- `analysis`: [`targets/exists-nowhere-dense-spectral-set/defs/AnalysisFourierSpectralSets.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/95fbd22fd0cc4f3109b797d1687ce3573c1d741b/targets/exists-nowhere-dense-spectral-set/defs/AnalysisFourierSpectralSets.lean)
-- `analysis`: [`targets/exists-nowhere-dense-spectral-set/defs/AnalysisSpecialFunctionsAdditiveCharacter.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/95fbd22fd0cc4f3109b797d1687ce3573c1d741b/targets/exists-nowhere-dense-spectral-set/defs/AnalysisSpecialFunctionsAdditiveCharacter.lean)
-- `analysis`: [`targets/exists-nowhere-dense-spectral-set/nodes/exists-nowhere-dense-spectral-set/Context.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/95fbd22fd0cc4f3109b797d1687ce3573c1d741b/targets/exists-nowhere-dense-spectral-set/nodes/exists-nowhere-dense-spectral-set/Context.lean)
-- `combinatorics`: [`targets/a-is-big-o/defs/Local.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/95fbd22fd0cc4f3109b797d1687ce3573c1d741b/targets/a-is-big-o/defs/Local.lean)
-- `combinatorics`: [`targets/a-is-big-o/nodes/a-is-big-o/Context.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/95fbd22fd0cc4f3109b797d1687ce3573c1d741b/targets/a-is-big-o/nodes/a-is-big-o/Context.lean)
-- `combinatorics`: [`targets/a-is-big-o/nodes/a-is-big-o/Statement.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/95fbd22fd0cc4f3109b797d1687ce3573c1d741b/targets/a-is-big-o/nodes/a-is-big-o/Statement.lean)
-- `computer-science-verification`: [`targets/bunyakovsky-conjecture/defs/ComputabilityTuringMachineBusyBeavers.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/95fbd22fd0cc4f3109b797d1687ce3573c1d741b/targets/bunyakovsky-conjecture/defs/ComputabilityTuringMachineBusyBeavers.lean)
-- `computer-science-verification`: [`targets/bunyakovsky-conjecture/defs/ComputabilityTuringMachinePostTuringMachine.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/95fbd22fd0cc4f3109b797d1687ce3573c1d741b/targets/bunyakovsky-conjecture/defs/ComputabilityTuringMachinePostTuringMachine.lean)
-- `computer-science-verification`: [`targets/butson-hadamard-fourth-roots-conjecture/defs/ComputabilityTuringMachineBusyBeavers.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/95fbd22fd0cc4f3109b797d1687ce3573c1d741b/targets/butson-hadamard-fourth-roots-conjecture/defs/ComputabilityTuringMachineBusyBeavers.lean)
-- `geometry-topology`: [`targets/error-is-big-o/defs/GeometryMetric.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/95fbd22fd0cc4f3109b797d1687ce3573c1d741b/targets/error-is-big-o/defs/GeometryMetric.lean)
-- `geometry-topology`: [`targets/four/defs/GeometryEuclidean.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/95fbd22fd0cc4f3109b797d1687ce3573c1d741b/targets/four/defs/GeometryEuclidean.lean)
-- `geometry-topology`: [`targets/inscribed-rectangle-problem/defs/GeometryMetric.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/95fbd22fd0cc4f3109b797d1687ce3573c1d741b/targets/inscribed-rectangle-problem/defs/GeometryMetric.lean)
-- `information-game-theory`: [`targets/reed-omega-delta-chi-conjecture/defs/Clique.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/95fbd22fd0cc4f3109b797d1687ce3573c1d741b/targets/reed-omega-delta-chi-conjecture/defs/Clique.lean)
-- `information-game-theory`: [`targets/reed-omega-delta-chi-conjecture/defs/Degrees.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/95fbd22fd0cc4f3109b797d1687ce3573c1d741b/targets/reed-omega-delta-chi-conjecture/defs/Degrees.lean)
-- `information-game-theory`: [`targets/reed-omega-delta-chi-conjecture/nodes/reed-omega-delta-chi-conjecture/Context.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/95fbd22fd0cc4f3109b797d1687ce3573c1d741b/targets/reed-omega-delta-chi-conjecture/nodes/reed-omega-delta-chi-conjecture/Context.lean)
+- `algebra`: [`targets/abc/defs/FieldTheoryMilnorKTheory.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/00b27560136e621b0384096d34db967ffcb9a058/targets/abc/defs/FieldTheoryMilnorKTheory.lean)
+- `algebra`: [`targets/abc/defs/GroupTheoryRationalClasses.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/00b27560136e621b0384096d34db967ffcb9a058/targets/abc/defs/GroupTheoryRationalClasses.lean)
+- `algebra`: [`targets/agoh-giuga/defs/FieldTheoryMilnorKTheory.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/00b27560136e621b0384096d34db967ffcb9a058/targets/agoh-giuga/defs/FieldTheoryMilnorKTheory.lean)
+- `analysis`: [`targets/exists-nowhere-dense-spectral-set/defs/AnalysisFourierSpectralSets.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/00b27560136e621b0384096d34db967ffcb9a058/targets/exists-nowhere-dense-spectral-set/defs/AnalysisFourierSpectralSets.lean)
+- `analysis`: [`targets/exists-nowhere-dense-spectral-set/defs/AnalysisSpecialFunctionsAdditiveCharacter.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/00b27560136e621b0384096d34db967ffcb9a058/targets/exists-nowhere-dense-spectral-set/defs/AnalysisSpecialFunctionsAdditiveCharacter.lean)
+- `analysis`: [`targets/exists-nowhere-dense-spectral-set/nodes/exists-nowhere-dense-spectral-set/Context.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/00b27560136e621b0384096d34db967ffcb9a058/targets/exists-nowhere-dense-spectral-set/nodes/exists-nowhere-dense-spectral-set/Context.lean)
+- `combinatorics`: [`targets/a-is-big-o/defs/Local.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/00b27560136e621b0384096d34db967ffcb9a058/targets/a-is-big-o/defs/Local.lean)
+- `combinatorics`: [`targets/a-is-big-o/nodes/a-is-big-o/Context.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/00b27560136e621b0384096d34db967ffcb9a058/targets/a-is-big-o/nodes/a-is-big-o/Context.lean)
+- `combinatorics`: [`targets/a-is-big-o/nodes/a-is-big-o/Statement.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/00b27560136e621b0384096d34db967ffcb9a058/targets/a-is-big-o/nodes/a-is-big-o/Statement.lean)
+- `computer-science-verification`: [`targets/bunyakovsky-conjecture/defs/ComputabilityTuringMachineBusyBeavers.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/00b27560136e621b0384096d34db967ffcb9a058/targets/bunyakovsky-conjecture/defs/ComputabilityTuringMachineBusyBeavers.lean)
+- `computer-science-verification`: [`targets/bunyakovsky-conjecture/defs/ComputabilityTuringMachinePostTuringMachine.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/00b27560136e621b0384096d34db967ffcb9a058/targets/bunyakovsky-conjecture/defs/ComputabilityTuringMachinePostTuringMachine.lean)
+- `computer-science-verification`: [`targets/butson-hadamard-fourth-roots-conjecture/defs/ComputabilityTuringMachineBusyBeavers.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/00b27560136e621b0384096d34db967ffcb9a058/targets/butson-hadamard-fourth-roots-conjecture/defs/ComputabilityTuringMachineBusyBeavers.lean)
+- `geometry-topology`: [`targets/error-is-big-o/defs/GeometryMetric.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/00b27560136e621b0384096d34db967ffcb9a058/targets/error-is-big-o/defs/GeometryMetric.lean)
+- `geometry-topology`: [`targets/four/defs/GeometryEuclidean.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/00b27560136e621b0384096d34db967ffcb9a058/targets/four/defs/GeometryEuclidean.lean)
+- `geometry-topology`: [`targets/inscribed-rectangle-problem/defs/GeometryMetric.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/00b27560136e621b0384096d34db967ffcb9a058/targets/inscribed-rectangle-problem/defs/GeometryMetric.lean)
+- `information-game-theory`: [`targets/reed-omega-delta-chi-conjecture/defs/Clique.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/00b27560136e621b0384096d34db967ffcb9a058/targets/reed-omega-delta-chi-conjecture/defs/Clique.lean)
+- `information-game-theory`: [`targets/reed-omega-delta-chi-conjecture/defs/Degrees.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/00b27560136e621b0384096d34db967ffcb9a058/targets/reed-omega-delta-chi-conjecture/defs/Degrees.lean)
+- `information-game-theory`: [`targets/reed-omega-delta-chi-conjecture/nodes/reed-omega-delta-chi-conjecture/Context.lean`](https://github.com/thisisanameforsure/open_proof_network_graph/blob/00b27560136e621b0384096d34db967ffcb9a058/targets/reed-omega-delta-chi-conjecture/nodes/reed-omega-delta-chi-conjecture/Context.lean)
