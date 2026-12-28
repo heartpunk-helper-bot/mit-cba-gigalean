@@ -1,0 +1,64 @@
+# DavidFox998/p-vs-np
+
+- **Upstream URL:** https://github.com/DavidFox998/p-vs-np
+- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Pinned Commit (`main`):** `0af496067c69612652bfbf2347549d8348193185`
+- **Formal Proof Files:** `340` (out of `818` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/DavidFox998__p-vs-np.jsonl.gz` (3.7 KB)
+- **Upstream Git Size:** `21.04 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `2026-12-28T15:10:04Z`
+- **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
+
+## Agent Commands
+```bash
+python3 scripts/gigalean.py search "<query>" --repo DavidFox998/p-vs-np
+python3 scripts/gigalean.py fetch DavidFox998/p-vs-np --dest .cache/checkouts
+```
+
+## Auto-Classified Domains
+| Domain | Files |
+|---|---:|
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 326 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 7 |
+| [`logic-foundations`](../by-domain/logic-foundations.md) | 3 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 2 |
+| [`algebra`](../by-domain/algebra.md) | 1 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 1 |
+
+## Top Subareas
+| Domain | Subarea | Files |
+|---|---|---:|
+| `tactics-meta-infrastructure` | `Steward counting` | 245 |
+| `tactics-meta-infrastructure` | `Towers` | 33 |
+| `tactics-meta-infrastructure` | `lindemann` | 14 |
+| `tactics-meta-infrastructure` | `Quarantine` | 13 |
+| `tactics-meta-infrastructure` | `bricks` | 6 |
+| `tactics-meta-infrastructure` | `worlds` | 6 |
+| `computer-science-verification` | `Towers` | 5 |
+| `logic-foundations` | `Towers` | 3 |
+| `tactics-meta-infrastructure` | `niven` | 3 |
+| `tactics-meta-infrastructure` | `scripts` | 3 |
+| `tactics-meta-infrastructure` | `disj` | 2 |
+| `hardware-circuits-zk` | `Quarantine` | 1 |
+| `computer-science-verification` | `Quarantine` | 1 |
+| `probability-statistics` | `Towers` | 1 |
+| `hardware-circuits-zk` | `Towers` | 1 |
+| `algebra` | `Towers` | 1 |
+| `tactics-meta-infrastructure` | `Root` | 1 |
+| `computer-science-verification` | `scripts` | 1 |
+
+## Sample Module Links (Pinned SHA)
+
+- `algebra`: [`Towers/PvsNP/PolynomialHierarchy.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Towers/PvsNP/PolynomialHierarchy.lean)
+- `computer-science-verification`: [`Quarantine/ConductorHash.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Quarantine/ConductorHash.lean)
+- `computer-science-verification`: [`Towers/Computability/ArithmeticalHierarchy.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Towers/Computability/ArithmeticalHierarchy.lean)
+- `computer-science-verification`: [`Towers/Computability/Computability.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Towers/Computability/Computability.lean)
+- `hardware-circuits-zk`: [`Quarantine/CircuitComplexity.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Quarantine/CircuitComplexity.lean)
+- `hardware-circuits-zk`: [`Towers/PvsNP/CircuitComplexity.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Towers/PvsNP/CircuitComplexity.lean)
+- `logic-foundations`: [`Towers/Continuum/CardinalBounds.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Towers/Continuum/CardinalBounds.lean)
+- `logic-foundations`: [`Towers/ZFC/IndependenceFramework.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Towers/ZFC/IndependenceFramework.lean)
+- `logic-foundations`: [`Towers/ZFC/ZFCCollection.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Towers/ZFC/ZFCCollection.lean)
+- `probability-statistics`: [`Towers/Probabilistic/ProbabilisticComplexity.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Towers/Probabilistic/ProbabilisticComplexity.lean)
+- `tactics-meta-infrastructure`: [`Quarantine/ApproximationComplexity.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Quarantine/ApproximationComplexity.lean)
+- `tactics-meta-infrastructure`: [`Quarantine/ArithmeticalHierarchy.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Quarantine/ArithmeticalHierarchy.lean)
+- `tactics-meta-infrastructure`: [`Quarantine/Barriers.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Quarantine/Barriers.lean)

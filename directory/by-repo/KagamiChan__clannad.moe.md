@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/KagamiChan/clannad.moe
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `fe3b1f853b253f87a49e2e3a688d035351cd7887`
-- **Formal Proof Files:** `252` (out of `1,141` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `b8d00a3fb82d318e0a6769d9198a33611aeeef22`
+- **Formal Proof Files:** `260` (out of `1,151` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/KagamiChan__clannad.moe.jsonl.gz` (2.9 KB)
-- **Upstream Git Size:** `27.65 MB` | **Stars:** `4` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T08:50:12Z`
+- **Upstream Git Size:** `27.92 MB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:08:08Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch KagamiChan/clannad.moe --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`information-game-theory`](../by-domain/information-game-theory.md) | 230 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 238 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 8 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 7 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 4 |
@@ -28,7 +28,7 @@ python3 scripts/gigalean.py fetch KagamiChan/clannad.moe --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `information-game-theory` | `formal` | 230 |
+| `information-game-theory` | `formal` | 238 |
 | `computer-science-verification` | `formal` | 8 |
 | `hardware-circuits-zk` | `formal` | 7 |
 | `measure-dynamics` | `formal` | 4 |
@@ -37,18 +37,18 @@ python3 scripts/gigalean.py fetch KagamiChan/clannad.moe --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`formal/Checks/GraphEvidence.lean`](https://github.com/KagamiChan/clannad.moe/blob/fe3b1f853b253f87a49e2e3a688d035351cd7887/formal/Checks/GraphEvidence.lean)
-- `combinatorics`: [`formal/Clannad/Verify/Graph.lean`](https://github.com/KagamiChan/clannad.moe/blob/fe3b1f853b253f87a49e2e3a688d035351cd7887/formal/Clannad/Verify/Graph.lean)
-- `computer-science-verification`: [`formal/Checks/Compiler.lean`](https://github.com/KagamiChan/clannad.moe/blob/fe3b1f853b253f87a49e2e3a688d035351cd7887/formal/Checks/Compiler.lean)
-- `computer-science-verification`: [`formal/Compiler/Asset.lean`](https://github.com/KagamiChan/clannad.moe/blob/fe3b1f853b253f87a49e2e3a688d035351cd7887/formal/Compiler/Asset.lean)
-- `computer-science-verification`: [`formal/Compiler/Audit.lean`](https://github.com/KagamiChan/clannad.moe/blob/fe3b1f853b253f87a49e2e3a688d035351cd7887/formal/Compiler/Audit.lean)
-- `hardware-circuits-zk`: [`formal/Air/Carry.lean`](https://github.com/KagamiChan/clannad.moe/blob/fe3b1f853b253f87a49e2e3a688d035351cd7887/formal/Air/Carry.lean)
-- `hardware-circuits-zk`: [`formal/Air/Catalog.lean`](https://github.com/KagamiChan/clannad.moe/blob/fe3b1f853b253f87a49e2e3a688d035351cd7887/formal/Air/Catalog.lean)
-- `hardware-circuits-zk`: [`formal/Air/Evidence.lean`](https://github.com/KagamiChan/clannad.moe/blob/fe3b1f853b253f87a49e2e3a688d035351cd7887/formal/Air/Evidence.lean)
-- `information-game-theory`: [`formal/Axioms.lean`](https://github.com/KagamiChan/clannad.moe/blob/fe3b1f853b253f87a49e2e3a688d035351cd7887/formal/Axioms.lean)
-- `information-game-theory`: [`formal/Checks/AprilHistory.lean`](https://github.com/KagamiChan/clannad.moe/blob/fe3b1f853b253f87a49e2e3a688d035351cd7887/formal/Checks/AprilHistory.lean)
-- `information-game-theory`: [`formal/Checks/Audit.lean`](https://github.com/KagamiChan/clannad.moe/blob/fe3b1f853b253f87a49e2e3a688d035351cd7887/formal/Checks/Audit.lean)
-- `measure-dynamics`: [`formal/Checks/ControlFlow.lean`](https://github.com/KagamiChan/clannad.moe/blob/fe3b1f853b253f87a49e2e3a688d035351cd7887/formal/Checks/ControlFlow.lean)
-- `measure-dynamics`: [`formal/Clannad/EdgeFlow.lean`](https://github.com/KagamiChan/clannad.moe/blob/fe3b1f853b253f87a49e2e3a688d035351cd7887/formal/Clannad/EdgeFlow.lean)
-- `measure-dynamics`: [`formal/Clannad/EndingFlow.lean`](https://github.com/KagamiChan/clannad.moe/blob/fe3b1f853b253f87a49e2e3a688d035351cd7887/formal/Clannad/EndingFlow.lean)
-- `number-theory`: [`formal/Clannad/MenuPartition.lean`](https://github.com/KagamiChan/clannad.moe/blob/fe3b1f853b253f87a49e2e3a688d035351cd7887/formal/Clannad/MenuPartition.lean)
+- `combinatorics`: [`formal/Checks/GraphEvidence.lean`](https://github.com/KagamiChan/clannad.moe/blob/b8d00a3fb82d318e0a6769d9198a33611aeeef22/formal/Checks/GraphEvidence.lean)
+- `combinatorics`: [`formal/Clannad/Verify/Graph.lean`](https://github.com/KagamiChan/clannad.moe/blob/b8d00a3fb82d318e0a6769d9198a33611aeeef22/formal/Clannad/Verify/Graph.lean)
+- `computer-science-verification`: [`formal/Checks/Compiler.lean`](https://github.com/KagamiChan/clannad.moe/blob/b8d00a3fb82d318e0a6769d9198a33611aeeef22/formal/Checks/Compiler.lean)
+- `computer-science-verification`: [`formal/Compiler/Asset.lean`](https://github.com/KagamiChan/clannad.moe/blob/b8d00a3fb82d318e0a6769d9198a33611aeeef22/formal/Compiler/Asset.lean)
+- `computer-science-verification`: [`formal/Compiler/Audit.lean`](https://github.com/KagamiChan/clannad.moe/blob/b8d00a3fb82d318e0a6769d9198a33611aeeef22/formal/Compiler/Audit.lean)
+- `hardware-circuits-zk`: [`formal/Air/Carry.lean`](https://github.com/KagamiChan/clannad.moe/blob/b8d00a3fb82d318e0a6769d9198a33611aeeef22/formal/Air/Carry.lean)
+- `hardware-circuits-zk`: [`formal/Air/Catalog.lean`](https://github.com/KagamiChan/clannad.moe/blob/b8d00a3fb82d318e0a6769d9198a33611aeeef22/formal/Air/Catalog.lean)
+- `hardware-circuits-zk`: [`formal/Air/Evidence.lean`](https://github.com/KagamiChan/clannad.moe/blob/b8d00a3fb82d318e0a6769d9198a33611aeeef22/formal/Air/Evidence.lean)
+- `information-game-theory`: [`formal/Axioms.lean`](https://github.com/KagamiChan/clannad.moe/blob/b8d00a3fb82d318e0a6769d9198a33611aeeef22/formal/Axioms.lean)
+- `information-game-theory`: [`formal/Checks/AprilHistory.lean`](https://github.com/KagamiChan/clannad.moe/blob/b8d00a3fb82d318e0a6769d9198a33611aeeef22/formal/Checks/AprilHistory.lean)
+- `information-game-theory`: [`formal/Checks/Audit.lean`](https://github.com/KagamiChan/clannad.moe/blob/b8d00a3fb82d318e0a6769d9198a33611aeeef22/formal/Checks/Audit.lean)
+- `measure-dynamics`: [`formal/Checks/ControlFlow.lean`](https://github.com/KagamiChan/clannad.moe/blob/b8d00a3fb82d318e0a6769d9198a33611aeeef22/formal/Checks/ControlFlow.lean)
+- `measure-dynamics`: [`formal/Clannad/EdgeFlow.lean`](https://github.com/KagamiChan/clannad.moe/blob/b8d00a3fb82d318e0a6769d9198a33611aeeef22/formal/Clannad/EdgeFlow.lean)
+- `measure-dynamics`: [`formal/Clannad/EndingFlow.lean`](https://github.com/KagamiChan/clannad.moe/blob/b8d00a3fb82d318e0a6769d9198a33611aeeef22/formal/Clannad/EndingFlow.lean)
+- `number-theory`: [`formal/Clannad/MenuPartition.lean`](https://github.com/KagamiChan/clannad.moe/blob/b8d00a3fb82d318e0a6769d9198a33611aeeef22/formal/Clannad/MenuPartition.lean)

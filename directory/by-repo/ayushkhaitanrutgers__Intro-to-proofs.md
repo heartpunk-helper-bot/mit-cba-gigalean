@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b190ae909ca38e45c36970e45e8e04ee89105f47`
 - **Formal Proof Files:** `3,202` (out of `3,322` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ayushkhaitanrutgers__Intro-to-proofs.jsonl.gz` (25.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.3.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `6.43 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.3.0` | **Last Pushed:** `2025-10-07T00:51:29Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

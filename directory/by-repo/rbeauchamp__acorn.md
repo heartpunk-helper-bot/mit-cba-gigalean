@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/rbeauchamp/acorn
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `dbe3ce4c55d83b0716adcfb688b0c02ae4046f75`
+- **Pinned Commit (`main`):** `94b55fbabd0893fe4b796b640942b5df8d2f7e96`
 - **Formal Proof Files:** `689` (out of `1,051` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rbeauchamp__acorn.jsonl.gz` (7.6 KB)
-- **Upstream Git Size:** `19.75 MB` | **Stars:** `4` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T04:09:19Z`
+- **Upstream Git Size:** `19.76 MB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T16:26:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -38,16 +38,16 @@ python3 scripts/gigalean.py fetch rbeauchamp/acorn --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`packages/acorn-contracts-exec/AcornContracts/Wire/Protocol.lean`](https://github.com/rbeauchamp/acorn/blob/dbe3ce4c55d83b0716adcfb688b0c02ae4046f75/packages/acorn-contracts-exec/AcornContracts/Wire/Protocol.lean)
-- `formalized-papers-general`: [`packages/acorn-agent-v2/AcornAgentV2/Backward.lean`](https://github.com/rbeauchamp/acorn/blob/dbe3ce4c55d83b0716adcfb688b0c02ae4046f75/packages/acorn-agent-v2/AcornAgentV2/Backward.lean)
-- `formalized-papers-general`: [`packages/acorn-agent-v2/AcornAgentV2/Config.lean`](https://github.com/rbeauchamp/acorn/blob/dbe3ce4c55d83b0716adcfb688b0c02ae4046f75/packages/acorn-agent-v2/AcornAgentV2/Config.lean)
-- `formalized-papers-general`: [`packages/acorn-agent-v2/AcornAgentV2/Encoder.lean`](https://github.com/rbeauchamp/acorn/blob/dbe3ce4c55d83b0716adcfb688b0c02ae4046f75/packages/acorn-agent-v2/AcornAgentV2/Encoder.lean)
-- `information-game-theory`: [`packages/acorn-contracts-verif/AcornContractsVerif/Capacity.lean`](https://github.com/rbeauchamp/acorn/blob/dbe3ce4c55d83b0716adcfb688b0c02ae4046f75/packages/acorn-contracts-verif/AcornContractsVerif/Capacity.lean)
-- `number-theory`: [`packages/acorn-contracts-exec/AcornContracts/Arithmetic.lean`](https://github.com/rbeauchamp/acorn/blob/dbe3ce4c55d83b0716adcfb688b0c02ae4046f75/packages/acorn-contracts-exec/AcornContracts/Arithmetic.lean)
-- `number-theory`: [`packages/acorn-contracts-verif/AcornContractsVerif/CurrentArithmetic.lean`](https://github.com/rbeauchamp/acorn/blob/dbe3ce4c55d83b0716adcfb688b0c02ae4046f75/packages/acorn-contracts-verif/AcornContractsVerif/CurrentArithmetic.lean)
-- `tactics-meta-infrastructure`: [`lean/Acorn.lean`](https://github.com/rbeauchamp/acorn/blob/dbe3ce4c55d83b0716adcfb688b0c02ae4046f75/lean/Acorn.lean)
-- `tactics-meta-infrastructure`: [`lean/Acorn/AgentDriver.lean`](https://github.com/rbeauchamp/acorn/blob/dbe3ce4c55d83b0716adcfb688b0c02ae4046f75/lean/Acorn/AgentDriver.lean)
-- `tactics-meta-infrastructure`: [`lean/Acorn/ControlDriver.lean`](https://github.com/rbeauchamp/acorn/blob/dbe3ce4c55d83b0716adcfb688b0c02ae4046f75/lean/Acorn/ControlDriver.lean)
-- `tensors-ml-gpu`: [`packages/acorn-contracts-verif/AcornContractsVerif/Kernel.lean`](https://github.com/rbeauchamp/acorn/blob/dbe3ce4c55d83b0716adcfb688b0c02ae4046f75/packages/acorn-contracts-verif/AcornContractsVerif/Kernel.lean)
-- `tensors-ml-gpu`: [`packages/acorn-contracts-verif/AcornContractsVerif/KernelPersistence.lean`](https://github.com/rbeauchamp/acorn/blob/dbe3ce4c55d83b0716adcfb688b0c02ae4046f75/packages/acorn-contracts-verif/AcornContractsVerif/KernelPersistence.lean)
-- `tensors-ml-gpu`: [`packages/acorn-contracts-verif/AcornContractsVerif/PolyKernel.lean`](https://github.com/rbeauchamp/acorn/blob/dbe3ce4c55d83b0716adcfb688b0c02ae4046f75/packages/acorn-contracts-verif/AcornContractsVerif/PolyKernel.lean)
+- `computer-science-verification`: [`packages/acorn-contracts-exec/AcornContracts/Wire/Protocol.lean`](https://github.com/rbeauchamp/acorn/blob/94b55fbabd0893fe4b796b640942b5df8d2f7e96/packages/acorn-contracts-exec/AcornContracts/Wire/Protocol.lean)
+- `formalized-papers-general`: [`packages/acorn-agent-v2/AcornAgentV2/Backward.lean`](https://github.com/rbeauchamp/acorn/blob/94b55fbabd0893fe4b796b640942b5df8d2f7e96/packages/acorn-agent-v2/AcornAgentV2/Backward.lean)
+- `formalized-papers-general`: [`packages/acorn-agent-v2/AcornAgentV2/Config.lean`](https://github.com/rbeauchamp/acorn/blob/94b55fbabd0893fe4b796b640942b5df8d2f7e96/packages/acorn-agent-v2/AcornAgentV2/Config.lean)
+- `formalized-papers-general`: [`packages/acorn-agent-v2/AcornAgentV2/Encoder.lean`](https://github.com/rbeauchamp/acorn/blob/94b55fbabd0893fe4b796b640942b5df8d2f7e96/packages/acorn-agent-v2/AcornAgentV2/Encoder.lean)
+- `information-game-theory`: [`packages/acorn-contracts-verif/AcornContractsVerif/Capacity.lean`](https://github.com/rbeauchamp/acorn/blob/94b55fbabd0893fe4b796b640942b5df8d2f7e96/packages/acorn-contracts-verif/AcornContractsVerif/Capacity.lean)
+- `number-theory`: [`packages/acorn-contracts-exec/AcornContracts/Arithmetic.lean`](https://github.com/rbeauchamp/acorn/blob/94b55fbabd0893fe4b796b640942b5df8d2f7e96/packages/acorn-contracts-exec/AcornContracts/Arithmetic.lean)
+- `number-theory`: [`packages/acorn-contracts-verif/AcornContractsVerif/CurrentArithmetic.lean`](https://github.com/rbeauchamp/acorn/blob/94b55fbabd0893fe4b796b640942b5df8d2f7e96/packages/acorn-contracts-verif/AcornContractsVerif/CurrentArithmetic.lean)
+- `tactics-meta-infrastructure`: [`lean/Acorn.lean`](https://github.com/rbeauchamp/acorn/blob/94b55fbabd0893fe4b796b640942b5df8d2f7e96/lean/Acorn.lean)
+- `tactics-meta-infrastructure`: [`lean/Acorn/AgentDriver.lean`](https://github.com/rbeauchamp/acorn/blob/94b55fbabd0893fe4b796b640942b5df8d2f7e96/lean/Acorn/AgentDriver.lean)
+- `tactics-meta-infrastructure`: [`lean/Acorn/ControlDriver.lean`](https://github.com/rbeauchamp/acorn/blob/94b55fbabd0893fe4b796b640942b5df8d2f7e96/lean/Acorn/ControlDriver.lean)
+- `tensors-ml-gpu`: [`packages/acorn-contracts-verif/AcornContractsVerif/Kernel.lean`](https://github.com/rbeauchamp/acorn/blob/94b55fbabd0893fe4b796b640942b5df8d2f7e96/packages/acorn-contracts-verif/AcornContractsVerif/Kernel.lean)
+- `tensors-ml-gpu`: [`packages/acorn-contracts-verif/AcornContractsVerif/KernelPersistence.lean`](https://github.com/rbeauchamp/acorn/blob/94b55fbabd0893fe4b796b640942b5df8d2f7e96/packages/acorn-contracts-verif/AcornContractsVerif/KernelPersistence.lean)
+- `tensors-ml-gpu`: [`packages/acorn-contracts-verif/AcornContractsVerif/PolyKernel.lean`](https://github.com/rbeauchamp/acorn/blob/94b55fbabd0893fe4b796b640942b5df8d2f7e96/packages/acorn-contracts-verif/AcornContractsVerif/PolyKernel.lean)

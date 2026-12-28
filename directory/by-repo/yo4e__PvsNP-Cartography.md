@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/yo4e/PvsNP-Cartography
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `dd89d7d79fbf950e2de096d330193eb0325e25c5`
-- **Formal Proof Files:** `81` (out of `1,335` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `2cdcf13eedb1065ffc9a93645aa27c46724d959d`
+- **Formal Proof Files:** `81` (out of `1,363` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yo4e__PvsNP-Cartography.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `4.15 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T13:52:57Z`
+- **Upstream Git Size:** `4.25 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T15:20:45Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -41,20 +41,20 @@ python3 scripts/gigalean.py fetch yo4e/PvsNP-Cartography --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/PvsNPCartography/BooleanIntegerReduction.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/dd89d7d79fbf950e2de096d330193eb0325e25c5/formal/PvsNPCartography/BooleanIntegerReduction.lean)
-- `algebra`: [`formal/PvsNPCartography/IntegerPolynomialLift.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/dd89d7d79fbf950e2de096d330193eb0325e25c5/formal/PvsNPCartography/IntegerPolynomialLift.lean)
-- `combinatorics`: [`formal/PvsNPCartography/PermutationTransport.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/dd89d7d79fbf950e2de096d330193eb0325e25c5/formal/PvsNPCartography/PermutationTransport.lean)
-- `computer-science-verification`: [`formal/PvsNPCartography/CompressionAxiomAudit.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/dd89d7d79fbf950e2de096d330193eb0325e25c5/formal/PvsNPCartography/CompressionAxiomAudit.lean)
-- `computer-science-verification`: [`formal/PvsNPCartography/TwoPointCompression.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/dd89d7d79fbf950e2de096d330193eb0325e25c5/formal/PvsNPCartography/TwoPointCompression.lean)
-- `geometry-topology`: [`formal/PvsNPCartography/BalancedAffineBinomial.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/dd89d7d79fbf950e2de096d330193eb0325e25c5/formal/PvsNPCartography/BalancedAffineBinomial.lean)
-- `geometry-topology`: [`formal/PvsNPCartography/BalancedAffineCounting.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/dd89d7d79fbf950e2de096d330193eb0325e25c5/formal/PvsNPCartography/BalancedAffineCounting.lean)
-- `geometry-topology`: [`formal/PvsNPCartography/BalancedAffineDualAlgebra.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/dd89d7d79fbf950e2de096d330193eb0325e25c5/formal/PvsNPCartography/BalancedAffineDualAlgebra.lean)
-- `hardware-circuits-zk`: [`formal/DAGAudit.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/dd89d7d79fbf950e2de096d330193eb0325e25c5/formal/DAGAudit.lean)
-- `hardware-circuits-zk`: [`formal/GatesAudit.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/dd89d7d79fbf950e2de096d330193eb0325e25c5/formal/GatesAudit.lean)
-- `hardware-circuits-zk`: [`formal/GrowingDegreeAudit.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/dd89d7d79fbf950e2de096d330193eb0325e25c5/formal/GrowingDegreeAudit.lean)
-- `information-game-theory`: [`formal/PvsNPCartography/HammingIntersections.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/dd89d7d79fbf950e2de096d330193eb0325e25c5/formal/PvsNPCartography/HammingIntersections.lean)
-- `information-game-theory`: [`formal/PvsNPCartography/HammingLayers.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/dd89d7d79fbf950e2de096d330193eb0325e25c5/formal/PvsNPCartography/HammingLayers.lean)
-- `information-game-theory`: [`formal/PvsNPCartography/HammingProfiles.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/dd89d7d79fbf950e2de096d330193eb0325e25c5/formal/PvsNPCartography/HammingProfiles.lean)
-- `number-theory`: [`formal/PvsNPCartography/Mod3QuadraticObstruction.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/dd89d7d79fbf950e2de096d330193eb0325e25c5/formal/PvsNPCartography/Mod3QuadraticObstruction.lean)
-- `number-theory`: [`formal/PvsNPCartography/SubsetZeta.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/dd89d7d79fbf950e2de096d330193eb0325e25c5/formal/PvsNPCartography/SubsetZeta.lean)
-- `probability-statistics`: [`formal/PvsNPCartography/ProbabilisticDegree.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/dd89d7d79fbf950e2de096d330193eb0325e25c5/formal/PvsNPCartography/ProbabilisticDegree.lean)
+- `algebra`: [`formal/PvsNPCartography/BooleanIntegerReduction.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/2cdcf13eedb1065ffc9a93645aa27c46724d959d/formal/PvsNPCartography/BooleanIntegerReduction.lean)
+- `algebra`: [`formal/PvsNPCartography/IntegerPolynomialLift.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/2cdcf13eedb1065ffc9a93645aa27c46724d959d/formal/PvsNPCartography/IntegerPolynomialLift.lean)
+- `combinatorics`: [`formal/PvsNPCartography/PermutationTransport.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/2cdcf13eedb1065ffc9a93645aa27c46724d959d/formal/PvsNPCartography/PermutationTransport.lean)
+- `computer-science-verification`: [`formal/PvsNPCartography/CompressionAxiomAudit.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/2cdcf13eedb1065ffc9a93645aa27c46724d959d/formal/PvsNPCartography/CompressionAxiomAudit.lean)
+- `computer-science-verification`: [`formal/PvsNPCartography/TwoPointCompression.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/2cdcf13eedb1065ffc9a93645aa27c46724d959d/formal/PvsNPCartography/TwoPointCompression.lean)
+- `geometry-topology`: [`formal/PvsNPCartography/BalancedAffineBinomial.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/2cdcf13eedb1065ffc9a93645aa27c46724d959d/formal/PvsNPCartography/BalancedAffineBinomial.lean)
+- `geometry-topology`: [`formal/PvsNPCartography/BalancedAffineCounting.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/2cdcf13eedb1065ffc9a93645aa27c46724d959d/formal/PvsNPCartography/BalancedAffineCounting.lean)
+- `geometry-topology`: [`formal/PvsNPCartography/BalancedAffineDualAlgebra.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/2cdcf13eedb1065ffc9a93645aa27c46724d959d/formal/PvsNPCartography/BalancedAffineDualAlgebra.lean)
+- `hardware-circuits-zk`: [`formal/DAGAudit.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/2cdcf13eedb1065ffc9a93645aa27c46724d959d/formal/DAGAudit.lean)
+- `hardware-circuits-zk`: [`formal/GatesAudit.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/2cdcf13eedb1065ffc9a93645aa27c46724d959d/formal/GatesAudit.lean)
+- `hardware-circuits-zk`: [`formal/GrowingDegreeAudit.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/2cdcf13eedb1065ffc9a93645aa27c46724d959d/formal/GrowingDegreeAudit.lean)
+- `information-game-theory`: [`formal/PvsNPCartography/HammingIntersections.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/2cdcf13eedb1065ffc9a93645aa27c46724d959d/formal/PvsNPCartography/HammingIntersections.lean)
+- `information-game-theory`: [`formal/PvsNPCartography/HammingLayers.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/2cdcf13eedb1065ffc9a93645aa27c46724d959d/formal/PvsNPCartography/HammingLayers.lean)
+- `information-game-theory`: [`formal/PvsNPCartography/HammingProfiles.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/2cdcf13eedb1065ffc9a93645aa27c46724d959d/formal/PvsNPCartography/HammingProfiles.lean)
+- `number-theory`: [`formal/PvsNPCartography/Mod3QuadraticObstruction.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/2cdcf13eedb1065ffc9a93645aa27c46724d959d/formal/PvsNPCartography/Mod3QuadraticObstruction.lean)
+- `number-theory`: [`formal/PvsNPCartography/SubsetZeta.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/2cdcf13eedb1065ffc9a93645aa27c46724d959d/formal/PvsNPCartography/SubsetZeta.lean)
+- `probability-statistics`: [`formal/PvsNPCartography/ProbabilisticDegree.lean`](https://github.com/yo4e/PvsNP-Cartography/blob/2cdcf13eedb1065ffc9a93645aa27c46724d959d/formal/PvsNPCartography/ProbabilisticDegree.lean)

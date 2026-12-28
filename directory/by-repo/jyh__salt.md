@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,565` (out of `1,923` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jyh__salt.jsonl.gz` (16.2 KB)
 - **Upstream Git Size:** `62.22 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-12-27T18:59:10Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-12-28T17:41:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

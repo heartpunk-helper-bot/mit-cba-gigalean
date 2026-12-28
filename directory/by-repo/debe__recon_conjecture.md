@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `642ca2ce4c0de9b4e994ee2ce675821e8fdc0777`
 - **Formal Proof Files:** `247` (out of `1,985` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/debe__recon_conjecture.jsonl.gz` (3.4 KB)
-- **Upstream Git Size:** `5.54 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `5.67 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:08:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

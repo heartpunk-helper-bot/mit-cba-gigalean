@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sthubbar/lean-lab-preprints
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4725e52e3f0680a1a6ef31f4d53eb9771cbe1f88`
+- **Pinned Commit (`main`):** `6f0dec3b8915d6679b4201d3e74e4fa6408465d6`
 - **Formal Proof Files:** `543` (out of `569` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sthubbar__lean-lab-preprints.jsonl.gz` (7.1 KB)
-- **Upstream Git Size:** `2.61 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T02:03:02Z`
+- **Upstream Git Size:** `2.62 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T16:11:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -39,15 +39,15 @@ python3 scripts/gigalean.py fetch sthubbar/lean-lab-preprints --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`HelfgottMajorArcs/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/4725e52e3f0680a1a6ef31f4d53eb9771cbe1f88/HelfgottMajorArcs/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean)
-- `algebra`: [`LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/4725e52e3f0680a1a6ef31f4d53eb9771cbe1f88/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean)
-- `analysis`: [`HelfgottMajorArcs/LeanLab/HardyLittlewood1923/APPow.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/4725e52e3f0680a1a6ef31f4d53eb9771cbe1f88/HelfgottMajorArcs/LeanLab/HardyLittlewood1923/APPow.lean)
-- `analysis`: [`HelfgottMajorArcs/LeanLab/HardyLittlewood1923/APSums.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/4725e52e3f0680a1a6ef31f4d53eb9771cbe1f88/HelfgottMajorArcs/LeanLab/HardyLittlewood1923/APSums.lean)
-- `analysis`: [`HelfgottMajorArcs/LeanLab/HardyLittlewood1923/ComplexGammaIdentity.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/4725e52e3f0680a1a6ef31f4d53eb9771cbe1f88/HelfgottMajorArcs/LeanLab/HardyLittlewood1923/ComplexGammaIdentity.lean)
-- `number-theory`: [`HelfgottMajorArcs/LeanLab/ChebyshevExplicit/Psi30.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/4725e52e3f0680a1a6ef31f4d53eb9771cbe1f88/HelfgottMajorArcs/LeanLab/ChebyshevExplicit/Psi30.lean)
-- `number-theory`: [`HelfgottMajorArcs/LeanLab/ChenExplicit/GammaBounds.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/4725e52e3f0680a1a6ef31f4d53eb9771cbe1f88/HelfgottMajorArcs/LeanLab/ChenExplicit/GammaBounds.lean)
-- `number-theory`: [`HelfgottMajorArcs/LeanLab/ChenExplicit/Statements.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/4725e52e3f0680a1a6ef31f4d53eb9771cbe1f88/HelfgottMajorArcs/LeanLab/ChenExplicit/Statements.lean)
-- `probability-statistics`: [`HelfgottMajorArcs/LeanLab/HelfgottMajor/FALSE_Gaussian123Base_lemma_4_1_gaussian.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/4725e52e3f0680a1a6ef31f4d53eb9771cbe1f88/HelfgottMajorArcs/LeanLab/HelfgottMajor/FALSE_Gaussian123Base_lemma_4_1_gaussian.lean)
-- `probability-statistics`: [`HelfgottMajorArcs/LeanLab/HelfgottMajor/GaussianError681.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/4725e52e3f0680a1a6ef31f4d53eb9771cbe1f88/HelfgottMajorArcs/LeanLab/HelfgottMajor/GaussianError681.lean)
-- `probability-statistics`: [`HelfgottMajorArcs/LeanLab/Routes/R0001Markov.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/4725e52e3f0680a1a6ef31f4d53eb9771cbe1f88/HelfgottMajorArcs/LeanLab/Routes/R0001Markov.lean)
-- `tensors-ml-gpu`: [`LeanLab/ChirreHagen2025/SmoothKernel.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/4725e52e3f0680a1a6ef31f4d53eb9771cbe1f88/LeanLab/ChirreHagen2025/SmoothKernel.lean)
+- `algebra`: [`HelfgottMajorArcs/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/6f0dec3b8915d6679b4201d3e74e4fa6408465d6/HelfgottMajorArcs/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean)
+- `algebra`: [`LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/6f0dec3b8915d6679b4201d3e74e4fa6408465d6/LeanLab/PNTPort/StrongPNT/Mathlib/Algebra/Notation/Support.lean)
+- `analysis`: [`HelfgottMajorArcs/LeanLab/HardyLittlewood1923/APPow.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/6f0dec3b8915d6679b4201d3e74e4fa6408465d6/HelfgottMajorArcs/LeanLab/HardyLittlewood1923/APPow.lean)
+- `analysis`: [`HelfgottMajorArcs/LeanLab/HardyLittlewood1923/APSums.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/6f0dec3b8915d6679b4201d3e74e4fa6408465d6/HelfgottMajorArcs/LeanLab/HardyLittlewood1923/APSums.lean)
+- `analysis`: [`HelfgottMajorArcs/LeanLab/HardyLittlewood1923/ComplexGammaIdentity.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/6f0dec3b8915d6679b4201d3e74e4fa6408465d6/HelfgottMajorArcs/LeanLab/HardyLittlewood1923/ComplexGammaIdentity.lean)
+- `number-theory`: [`HelfgottMajorArcs/LeanLab/ChebyshevExplicit/Psi30.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/6f0dec3b8915d6679b4201d3e74e4fa6408465d6/HelfgottMajorArcs/LeanLab/ChebyshevExplicit/Psi30.lean)
+- `number-theory`: [`HelfgottMajorArcs/LeanLab/ChenExplicit/GammaBounds.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/6f0dec3b8915d6679b4201d3e74e4fa6408465d6/HelfgottMajorArcs/LeanLab/ChenExplicit/GammaBounds.lean)
+- `number-theory`: [`HelfgottMajorArcs/LeanLab/ChenExplicit/Statements.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/6f0dec3b8915d6679b4201d3e74e4fa6408465d6/HelfgottMajorArcs/LeanLab/ChenExplicit/Statements.lean)
+- `probability-statistics`: [`HelfgottMajorArcs/LeanLab/HelfgottMajor/FALSE_Gaussian123Base_lemma_4_1_gaussian.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/6f0dec3b8915d6679b4201d3e74e4fa6408465d6/HelfgottMajorArcs/LeanLab/HelfgottMajor/FALSE_Gaussian123Base_lemma_4_1_gaussian.lean)
+- `probability-statistics`: [`HelfgottMajorArcs/LeanLab/HelfgottMajor/GaussianError681.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/6f0dec3b8915d6679b4201d3e74e4fa6408465d6/HelfgottMajorArcs/LeanLab/HelfgottMajor/GaussianError681.lean)
+- `probability-statistics`: [`HelfgottMajorArcs/LeanLab/Routes/R0001Markov.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/6f0dec3b8915d6679b4201d3e74e4fa6408465d6/HelfgottMajorArcs/LeanLab/Routes/R0001Markov.lean)
+- `tensors-ml-gpu`: [`LeanLab/ChirreHagen2025/SmoothKernel.lean`](https://github.com/sthubbar/lean-lab-preprints/blob/6f0dec3b8915d6679b4201d3e74e4fa6408465d6/LeanLab/ChirreHagen2025/SmoothKernel.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4a4f7b0d70d01289613561fd583b1bc620bc2455`
 - **Formal Proof Files:** `46` (out of `213` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OpenPhysicsForum__null-cone-QG.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `9.82 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T12:10:52Z`
+- **Upstream Git Size:** `62.02 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T12:19:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

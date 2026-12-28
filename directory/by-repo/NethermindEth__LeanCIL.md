@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/NethermindEth/LeanCIL
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1487379d3ad24f015ae3fc5e291a93d2a55981a9`
-- **Formal Proof Files:** `897` (out of `1,587` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `a2efc221f63869711cdcf68323256d72a48a4de0`
+- **Formal Proof Files:** `897` (out of `1,605` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NethermindEth__LeanCIL.jsonl.gz` (9.8 KB)
-- **Upstream Git Size:** `23.92 MB` | **Stars:** `147` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T12:13:23Z`
+- **Upstream Git Size:** `23.65 MB` | **Stars:** `147` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T18:14:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -52,21 +52,21 @@ python3 scripts/gigalean.py fetch NethermindEth/LeanCIL --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`CIL/Safety/AggregateFields.lean`](https://github.com/NethermindEth/LeanCIL/blob/1487379d3ad24f015ae3fc5e291a93d2a55981a9/CIL/Safety/AggregateFields.lean)
-- `algebra`: [`CIL/Safety/CallingFields.lean`](https://github.com/NethermindEth/LeanCIL/blob/1487379d3ad24f015ae3fc5e291a93d2a55981a9/CIL/Safety/CallingFields.lean)
-- `algebra`: [`CIL/Safety/FieldValues.lean`](https://github.com/NethermindEth/LeanCIL/blob/1487379d3ad24f015ae3fc5e291a93d2a55981a9/CIL/Safety/FieldValues.lean)
-- `computer-science-verification`: [`CIL/Crypto/Sha1.lean`](https://github.com/NethermindEth/LeanCIL/blob/1487379d3ad24f015ae3fc5e291a93d2a55981a9/CIL/Crypto/Sha1.lean)
-- `computer-science-verification`: [`CIL/Crypto/Words.lean`](https://github.com/NethermindEth/LeanCIL/blob/1487379d3ad24f015ae3fc5e291a93d2a55981a9/CIL/Crypto/Words.lean)
-- `computer-science-verification`: [`CIL/SIMD/AES.lean`](https://github.com/NethermindEth/LeanCIL/blob/1487379d3ad24f015ae3fc5e291a93d2a55981a9/CIL/SIMD/AES.lean)
-- `formalized-papers-general`: [`CIL.lean`](https://github.com/NethermindEth/LeanCIL/blob/1487379d3ad24f015ae3fc5e291a93d2a55981a9/CIL.lean)
-- `formalized-papers-general`: [`CIL/ArgumentGuards.lean`](https://github.com/NethermindEth/LeanCIL/blob/1487379d3ad24f015ae3fc5e291a93d2a55981a9/CIL/ArgumentGuards.lean)
-- `formalized-papers-general`: [`CIL/ArrayTypes.lean`](https://github.com/NethermindEth/LeanCIL/blob/1487379d3ad24f015ae3fc5e291a93d2a55981a9/CIL/ArrayTypes.lean)
-- `hardware-circuits-zk`: [`CIL/Extraction/HardwareModels.lean`](https://github.com/NethermindEth/LeanCIL/blob/1487379d3ad24f015ae3fc5e291a93d2a55981a9/CIL/Extraction/HardwareModels.lean)
-- `hardware-circuits-zk`: [`Tests/LookupWork.lean`](https://github.com/NethermindEth/LeanCIL/blob/1487379d3ad24f015ae3fc5e291a93d2a55981a9/Tests/LookupWork.lean)
-- `measure-dynamics`: [`CIL/Extraction/FlowIndex.lean`](https://github.com/NethermindEth/LeanCIL/blob/1487379d3ad24f015ae3fc5e291a93d2a55981a9/CIL/Extraction/FlowIndex.lean)
-- `measure-dynamics`: [`CIL/Safety/StepFlow.lean`](https://github.com/NethermindEth/LeanCIL/blob/1487379d3ad24f015ae3fc5e291a93d2a55981a9/CIL/Safety/StepFlow.lean)
-- `measure-dynamics`: [`Tests/CertificateFlow.lean`](https://github.com/NethermindEth/LeanCIL/blob/1487379d3ad24f015ae3fc5e291a93d2a55981a9/Tests/CertificateFlow.lean)
-- `number-theory`: [`CIL/Extraction/WideArithmetic.lean`](https://github.com/NethermindEth/LeanCIL/blob/1487379d3ad24f015ae3fc5e291a93d2a55981a9/CIL/Extraction/WideArithmetic.lean)
-- `number-theory`: [`CIL/IntegerArithmetic.lean`](https://github.com/NethermindEth/LeanCIL/blob/1487379d3ad24f015ae3fc5e291a93d2a55981a9/CIL/IntegerArithmetic.lean)
-- `number-theory`: [`Tests/ModularStatics.lean`](https://github.com/NethermindEth/LeanCIL/blob/1487379d3ad24f015ae3fc5e291a93d2a55981a9/Tests/ModularStatics.lean)
-- `tensors-ml-gpu`: [`CIL/Extraction/KernelEquation.lean`](https://github.com/NethermindEth/LeanCIL/blob/1487379d3ad24f015ae3fc5e291a93d2a55981a9/CIL/Extraction/KernelEquation.lean)
+- `algebra`: [`CIL/Safety/AggregateFields.lean`](https://github.com/NethermindEth/LeanCIL/blob/a2efc221f63869711cdcf68323256d72a48a4de0/CIL/Safety/AggregateFields.lean)
+- `algebra`: [`CIL/Safety/CallingFields.lean`](https://github.com/NethermindEth/LeanCIL/blob/a2efc221f63869711cdcf68323256d72a48a4de0/CIL/Safety/CallingFields.lean)
+- `algebra`: [`CIL/Safety/FieldValues.lean`](https://github.com/NethermindEth/LeanCIL/blob/a2efc221f63869711cdcf68323256d72a48a4de0/CIL/Safety/FieldValues.lean)
+- `computer-science-verification`: [`CIL/Crypto/Sha1.lean`](https://github.com/NethermindEth/LeanCIL/blob/a2efc221f63869711cdcf68323256d72a48a4de0/CIL/Crypto/Sha1.lean)
+- `computer-science-verification`: [`CIL/Crypto/Words.lean`](https://github.com/NethermindEth/LeanCIL/blob/a2efc221f63869711cdcf68323256d72a48a4de0/CIL/Crypto/Words.lean)
+- `computer-science-verification`: [`CIL/SIMD/AES.lean`](https://github.com/NethermindEth/LeanCIL/blob/a2efc221f63869711cdcf68323256d72a48a4de0/CIL/SIMD/AES.lean)
+- `formalized-papers-general`: [`CIL.lean`](https://github.com/NethermindEth/LeanCIL/blob/a2efc221f63869711cdcf68323256d72a48a4de0/CIL.lean)
+- `formalized-papers-general`: [`CIL/ArgumentGuards.lean`](https://github.com/NethermindEth/LeanCIL/blob/a2efc221f63869711cdcf68323256d72a48a4de0/CIL/ArgumentGuards.lean)
+- `formalized-papers-general`: [`CIL/ArrayTypes.lean`](https://github.com/NethermindEth/LeanCIL/blob/a2efc221f63869711cdcf68323256d72a48a4de0/CIL/ArrayTypes.lean)
+- `hardware-circuits-zk`: [`CIL/Extraction/HardwareModels.lean`](https://github.com/NethermindEth/LeanCIL/blob/a2efc221f63869711cdcf68323256d72a48a4de0/CIL/Extraction/HardwareModels.lean)
+- `hardware-circuits-zk`: [`Tests/LookupWork.lean`](https://github.com/NethermindEth/LeanCIL/blob/a2efc221f63869711cdcf68323256d72a48a4de0/Tests/LookupWork.lean)
+- `measure-dynamics`: [`CIL/Extraction/FlowIndex.lean`](https://github.com/NethermindEth/LeanCIL/blob/a2efc221f63869711cdcf68323256d72a48a4de0/CIL/Extraction/FlowIndex.lean)
+- `measure-dynamics`: [`CIL/Safety/StepFlow.lean`](https://github.com/NethermindEth/LeanCIL/blob/a2efc221f63869711cdcf68323256d72a48a4de0/CIL/Safety/StepFlow.lean)
+- `measure-dynamics`: [`Tests/CertificateFlow.lean`](https://github.com/NethermindEth/LeanCIL/blob/a2efc221f63869711cdcf68323256d72a48a4de0/Tests/CertificateFlow.lean)
+- `number-theory`: [`CIL/Extraction/WideArithmetic.lean`](https://github.com/NethermindEth/LeanCIL/blob/a2efc221f63869711cdcf68323256d72a48a4de0/CIL/Extraction/WideArithmetic.lean)
+- `number-theory`: [`CIL/IntegerArithmetic.lean`](https://github.com/NethermindEth/LeanCIL/blob/a2efc221f63869711cdcf68323256d72a48a4de0/CIL/IntegerArithmetic.lean)
+- `number-theory`: [`Tests/ModularStatics.lean`](https://github.com/NethermindEth/LeanCIL/blob/a2efc221f63869711cdcf68323256d72a48a4de0/Tests/ModularStatics.lean)
+- `tensors-ml-gpu`: [`CIL/Extraction/KernelEquation.lean`](https://github.com/NethermindEth/LeanCIL/blob/a2efc221f63869711cdcf68323256d72a48a4de0/CIL/Extraction/KernelEquation.lean)

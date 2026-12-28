@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ProgramComputer/open-math-research
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5df4b47701ee60c99e45cb43409a0e64ce250216`
-- **Formal Proof Files:** `790` (out of `2,680` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ddcaeea0830dee65ba471953f7ae2a91324d42ba`
+- **Formal Proof Files:** `796` (out of `2,702` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ProgramComputer__open-math-research.jsonl.gz` (9.9 KB)
-- **Upstream Git Size:** `221.07 MB` | **Stars:** `2` | **License:** `ISC`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T15:35:28Z`
+- **Upstream Git Size:** `221.20 MB` | **Stars:** `2` | **License:** `ISC`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T15:20:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch ProgramComputer/open-math-research --dest .cac
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 592 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 598 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 137 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 42 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 15 |
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch ProgramComputer/open-math-research --dest .cac
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `topics` | 570 |
+| `tactics-meta-infrastructure` | `topics` | 576 |
 | `formalized-papers-general` | `topics` | 137 |
 | `combinatorics` | `topics` | 42 |
 | `tactics-meta-infrastructure` | `shared` | 22 |
@@ -40,19 +40,19 @@ python3 scripts/gigalean.py fetch ProgramComputer/open-math-research --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`topics/ladder-caps/large-lean/CapPolynomialTail.lean`](https://github.com/ProgramComputer/open-math-research/blob/5df4b47701ee60c99e45cb43409a0e64ce250216/topics/ladder-caps/large-lean/CapPolynomialTail.lean)
-- `combinatorics`: [`topics/ladder-caps/graph/CapCorrection.lean`](https://github.com/ProgramComputer/open-math-research/blob/5df4b47701ee60c99e45cb43409a0e64ce250216/topics/ladder-caps/graph/CapCorrection.lean)
-- `combinatorics`: [`topics/ladder-caps/graph/CapMarkedPolynomial.lean`](https://github.com/ProgramComputer/open-math-research/blob/5df4b47701ee60c99e45cb43409a0e64ce250216/topics/ladder-caps/graph/CapMarkedPolynomial.lean)
-- `combinatorics`: [`topics/ladder-caps/graph/FreeJets.lean`](https://github.com/ProgramComputer/open-math-research/blob/5df4b47701ee60c99e45cb43409a0e64ce250216/topics/ladder-caps/graph/FreeJets.lean)
-- `formalized-papers-general`: [`topics/balanced-arrays/block-dichotomy/lean/BlockClaim.lean`](https://github.com/ProgramComputer/open-math-research/blob/5df4b47701ee60c99e45cb43409a0e64ce250216/topics/balanced-arrays/block-dichotomy/lean/BlockClaim.lean)
-- `formalized-papers-general`: [`topics/balanced-arrays/block-dichotomy/lean/BlockCount.lean`](https://github.com/ProgramComputer/open-math-research/blob/5df4b47701ee60c99e45cb43409a0e64ce250216/topics/balanced-arrays/block-dichotomy/lean/BlockCount.lean)
-- `formalized-papers-general`: [`topics/balanced-arrays/block-dichotomy/lean/BlockGrowth.lean`](https://github.com/ProgramComputer/open-math-research/blob/5df4b47701ee60c99e45cb43409a0e64ce250216/topics/balanced-arrays/block-dichotomy/lean/BlockGrowth.lean)
-- `number-theory`: [`topics/balanced-arrays/block-dichotomy/lean/BlockArithmetic.lean`](https://github.com/ProgramComputer/open-math-research/blob/5df4b47701ee60c99e45cb43409a0e64ce250216/topics/balanced-arrays/block-dichotomy/lean/BlockArithmetic.lean)
-- `number-theory`: [`topics/ladder-caps/graph/GapArithmetic.lean`](https://github.com/ProgramComputer/open-math-research/blob/5df4b47701ee60c99e45cb43409a0e64ce250216/topics/ladder-caps/graph/GapArithmetic.lean)
-- `optimization-numerical`: [`topics/gradient-averaging/norm/lean/NCore.lean`](https://github.com/ProgramComputer/open-math-research/blob/5df4b47701ee60c99e45cb43409a0e64ce250216/topics/gradient-averaging/norm/lean/NCore.lean)
-- `optimization-numerical`: [`topics/gradient-averaging/norm/lean/NData.lean`](https://github.com/ProgramComputer/open-math-research/blob/5df4b47701ee60c99e45cb43409a0e64ce250216/topics/gradient-averaging/norm/lean/NData.lean)
-- `optimization-numerical`: [`topics/gradient-averaging/norm/lean/NFar.lean`](https://github.com/ProgramComputer/open-math-research/blob/5df4b47701ee60c99e45cb43409a0e64ce250216/topics/gradient-averaging/norm/lean/NFar.lean)
-- `probability-statistics`: [`topics/ecdlp-plain-box/vertical-coverage/lean/VerticalVariance.lean`](https://github.com/ProgramComputer/open-math-research/blob/5df4b47701ee60c99e45cb43409a0e64ce250216/topics/ecdlp-plain-box/vertical-coverage/lean/VerticalVariance.lean)
-- `tactics-meta-infrastructure`: [`shared/lean/Endpoint.lean`](https://github.com/ProgramComputer/open-math-research/blob/5df4b47701ee60c99e45cb43409a0e64ce250216/shared/lean/Endpoint.lean)
-- `tactics-meta-infrastructure`: [`shared/lean/OpenMathResearch/AlternatingSignRoots.lean`](https://github.com/ProgramComputer/open-math-research/blob/5df4b47701ee60c99e45cb43409a0e64ce250216/shared/lean/OpenMathResearch/AlternatingSignRoots.lean)
-- `tactics-meta-infrastructure`: [`shared/lean/OpenMathResearch/DiskUniqueness.lean`](https://github.com/ProgramComputer/open-math-research/blob/5df4b47701ee60c99e45cb43409a0e64ce250216/shared/lean/OpenMathResearch/DiskUniqueness.lean)
+- `algebra`: [`topics/ladder-caps/large-lean/CapPolynomialTail.lean`](https://github.com/ProgramComputer/open-math-research/blob/ddcaeea0830dee65ba471953f7ae2a91324d42ba/topics/ladder-caps/large-lean/CapPolynomialTail.lean)
+- `combinatorics`: [`topics/ladder-caps/graph/CapCorrection.lean`](https://github.com/ProgramComputer/open-math-research/blob/ddcaeea0830dee65ba471953f7ae2a91324d42ba/topics/ladder-caps/graph/CapCorrection.lean)
+- `combinatorics`: [`topics/ladder-caps/graph/CapMarkedPolynomial.lean`](https://github.com/ProgramComputer/open-math-research/blob/ddcaeea0830dee65ba471953f7ae2a91324d42ba/topics/ladder-caps/graph/CapMarkedPolynomial.lean)
+- `combinatorics`: [`topics/ladder-caps/graph/FreeJets.lean`](https://github.com/ProgramComputer/open-math-research/blob/ddcaeea0830dee65ba471953f7ae2a91324d42ba/topics/ladder-caps/graph/FreeJets.lean)
+- `formalized-papers-general`: [`topics/balanced-arrays/block-dichotomy/lean/BlockClaim.lean`](https://github.com/ProgramComputer/open-math-research/blob/ddcaeea0830dee65ba471953f7ae2a91324d42ba/topics/balanced-arrays/block-dichotomy/lean/BlockClaim.lean)
+- `formalized-papers-general`: [`topics/balanced-arrays/block-dichotomy/lean/BlockCount.lean`](https://github.com/ProgramComputer/open-math-research/blob/ddcaeea0830dee65ba471953f7ae2a91324d42ba/topics/balanced-arrays/block-dichotomy/lean/BlockCount.lean)
+- `formalized-papers-general`: [`topics/balanced-arrays/block-dichotomy/lean/BlockGrowth.lean`](https://github.com/ProgramComputer/open-math-research/blob/ddcaeea0830dee65ba471953f7ae2a91324d42ba/topics/balanced-arrays/block-dichotomy/lean/BlockGrowth.lean)
+- `number-theory`: [`topics/balanced-arrays/block-dichotomy/lean/BlockArithmetic.lean`](https://github.com/ProgramComputer/open-math-research/blob/ddcaeea0830dee65ba471953f7ae2a91324d42ba/topics/balanced-arrays/block-dichotomy/lean/BlockArithmetic.lean)
+- `number-theory`: [`topics/ladder-caps/graph/GapArithmetic.lean`](https://github.com/ProgramComputer/open-math-research/blob/ddcaeea0830dee65ba471953f7ae2a91324d42ba/topics/ladder-caps/graph/GapArithmetic.lean)
+- `optimization-numerical`: [`topics/gradient-averaging/norm/lean/NCore.lean`](https://github.com/ProgramComputer/open-math-research/blob/ddcaeea0830dee65ba471953f7ae2a91324d42ba/topics/gradient-averaging/norm/lean/NCore.lean)
+- `optimization-numerical`: [`topics/gradient-averaging/norm/lean/NData.lean`](https://github.com/ProgramComputer/open-math-research/blob/ddcaeea0830dee65ba471953f7ae2a91324d42ba/topics/gradient-averaging/norm/lean/NData.lean)
+- `optimization-numerical`: [`topics/gradient-averaging/norm/lean/NFar.lean`](https://github.com/ProgramComputer/open-math-research/blob/ddcaeea0830dee65ba471953f7ae2a91324d42ba/topics/gradient-averaging/norm/lean/NFar.lean)
+- `probability-statistics`: [`topics/ecdlp-plain-box/vertical-coverage/lean/VerticalVariance.lean`](https://github.com/ProgramComputer/open-math-research/blob/ddcaeea0830dee65ba471953f7ae2a91324d42ba/topics/ecdlp-plain-box/vertical-coverage/lean/VerticalVariance.lean)
+- `tactics-meta-infrastructure`: [`shared/lean/Endpoint.lean`](https://github.com/ProgramComputer/open-math-research/blob/ddcaeea0830dee65ba471953f7ae2a91324d42ba/shared/lean/Endpoint.lean)
+- `tactics-meta-infrastructure`: [`shared/lean/OpenMathResearch/AlternatingSignRoots.lean`](https://github.com/ProgramComputer/open-math-research/blob/ddcaeea0830dee65ba471953f7ae2a91324d42ba/shared/lean/OpenMathResearch/AlternatingSignRoots.lean)
+- `tactics-meta-infrastructure`: [`shared/lean/OpenMathResearch/DiskUniqueness.lean`](https://github.com/ProgramComputer/open-math-research/blob/ddcaeea0830dee65ba471953f7ae2a91324d42ba/shared/lean/OpenMathResearch/DiskUniqueness.lean)

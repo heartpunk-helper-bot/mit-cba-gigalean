@@ -5,8 +5,8 @@
 - **Pinned Commit (`develop`):** `65183e8fc0c50a589c1c25d2d1984ffd80135b6c`
 - **Formal Proof Files:** `210` (out of `1,155` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jamiebullock__LibXtract.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `31.07 MB` | **Stars:** `234` | **License:** `Zlib`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:05:50Z`
+- **Upstream Git Size:** `31.38 MB` | **Stars:** `234` | **License:** `Zlib`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:44:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

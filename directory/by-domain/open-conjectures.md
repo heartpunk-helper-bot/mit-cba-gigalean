@@ -2,8 +2,8 @@
 
 Open conjecture statements across Erdos problems, OEIS, and benchmark challenge suites.
 
-- **Total Formal Files:** `184,391`
-- **Contributing Repositories:** `277`
+- **Total Formal Files:** `184,440`
+- **Contributing Repositories:** `278`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain open-conjectures`
 
 ## Contributing Repositories
@@ -12,9 +12,9 @@ Open conjecture statements across Erdos problems, OEIS, and benchmark challenge 
 | [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | 155,324 | 223,130 | `c3afe27d` |
 | [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | 11,774 | 18,761 | `16957683` |
 | [`brianrabern/bkdb`](../by-repo/brianrabern__bkdb.md) | 1,330 | 1,714 | `769f1683` |
-| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 1,118 | 2,860 | `017f9f77` |
+| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | 1,123 | 2,900 | `056f89f5` |
 | [`Thormatt/generalized-fermat-twenty-one`](../by-repo/Thormatt__generalized-fermat-twenty-one.md) | 1,108 | 1,312 | `b3c495b8` |
-| [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 1,039 | 12,382 | `70d8d2b0` |
+| [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | 1,057 | 12,698 | `7494ef48` |
 | [`realyoumingliu/formal-conjectures`](../by-repo/realyoumingliu__formal-conjectures.md) | 803 | 2,371 | `fcc65ae9` |
 | [`Svyable/formal-conjectures`](../by-repo/Svyable__formal-conjectures.md) | 757 | 2,230 | `2e7c6cc0` |
 | [`frido22/formal-conjectures`](../by-repo/frido22__formal-conjectures.md) | 735 | 2,200 | `f606af16` |
@@ -26,7 +26,7 @@ Open conjecture statements across Erdos problems, OEIS, and benchmark challenge 
 | [`VictorLiwentao/fc-palomar-proofs`](../by-repo/VictorLiwentao__fc-palomar-proofs.md) | 345 | 550 | `abdf6f9f` |
 | [`RoaminS/oqp15-separability-spectrum-lean4`](../by-repo/RoaminS__oqp15-separability-spectrum-lean4.md) | 326 | 362 | `adb9eb35` |
 | [`Hertaspace/sic-povm-lean`](../by-repo/Hertaspace__sic-povm-lean.md) | 293 | 467 | `e7457135` |
-| [`EvanDashRust/Conjecture-Killers`](../by-repo/EvanDashRust__Conjecture-Killers.md) | 292 | 486 | `8769bd51` |
+| [`EvanDashRust/Conjecture-Killers`](../by-repo/EvanDashRust__Conjecture-Killers.md) | 292 | 486 | `5b1b44be` |
 | [`ChironTheCentaur/rh-lab-rh-criteria`](../by-repo/ChironTheCentaur__rh-lab-rh-criteria.md) | 286 | 355 | `37fb82b9` |
 | [`MrMineev/erdos725`](../by-repo/MrMineev__erdos725.md) | 276 | 300 | `0f1d00c1` |
 
@@ -39,7 +39,7 @@ Open conjecture statements across Erdos problems, OEIS, and benchmark challenge 
 | `receipts` | 11,751 |
 | `FormalConjectures` | 2,612 |
 | `Proofs` | 1,210 |
-| `integrations` | 1,030 |
+| `integrations` | 1,048 |
 | `Root` | 954 |
 | `Zeta23` | 713 |
 | `Erdos1066` | 645 |

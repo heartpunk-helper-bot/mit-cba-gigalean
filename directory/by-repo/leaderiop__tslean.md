@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `50c91cb32251b1ed99b930a89d310ef502144400`
 - **Formal Proof Files:** `300` (out of `7,458` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leaderiop__tslean.jsonl.gz` (3.5 KB)
-- **Upstream Git Size:** `90.98 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:4.34.0` | **Last Pushed:** `2026-12-28T11:57:46Z`
+- **Upstream Git Size:** `92.12 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:4.34.0` | **Last Pushed:** `2026-12-28T14:44:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `39` (out of `69` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/grenadeComing__formal-conjectures-proofs.jsonl.gz` (790 B)
 - **Upstream Git Size:** `270.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T08:46:23Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T13:02:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

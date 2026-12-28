@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e667a9d4f062e01169a5c638d9f172d5988eff83`
 - **Formal Proof Files:** `30` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ENS-formal-math__lean_course.jsonl.gz` (629 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.12.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `79.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.12.0-rc1` | **Last Pushed:** `2024-12-07T10:09:24Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

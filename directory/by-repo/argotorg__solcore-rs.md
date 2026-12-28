@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4b50995f5a2af401f30f009630737dc1f77b0e76`
 - **Formal Proof Files:** `1,830` (out of `6,300` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/argotorg__solcore-rs.jsonl.gz` (21.8 KB)
-- **Upstream Git Size:** `88.99 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T12:26:05Z`
+- **Upstream Git Size:** `89.00 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:22:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

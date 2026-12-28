@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d9ca3f74ca7ebcae8a31059c90131e31a79a6107`
 - **Formal Proof Files:** `1,446` (out of `33,148` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bio-ontology-research-group__kobayashi-marust.jsonl.gz` (15.2 KB)
-- **Upstream Git Size:** `167.00 MB` | **Stars:** `20` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T08:53:48Z`
+- **Upstream Git Size:** `168.18 MB` | **Stars:** `20` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T16:32:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Beneficial-AI-Foundation/spqr-sm-bridge
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2de5fca1f7d1d607d50602ca70fbf4a8f700bdc2`
+- **Pinned Commit (`main`):** `2a007a8699dba105c2e36c2c68a942b46e8756c5`
 - **Formal Proof Files:** `57` (out of `104` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Beneficial-AI-Foundation__spqr-sm-bridge.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `4.82 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T10:46:23Z`
+- **Upstream Git Size:** `4.90 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T17:51:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -40,12 +40,12 @@ python3 scripts/gigalean.py fetch Beneficial-AI-Foundation/spqr-sm-bridge --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`SpqrBridge/Rng/IdealRng.lean`](https://github.com/Beneficial-AI-Foundation/spqr-sm-bridge/blob/2de5fca1f7d1d607d50602ca70fbf4a8f700bdc2/SpqrBridge/Rng/IdealRng.lean)
-- `algebraic-geometry`: [`SpqrBridge/Rng/RngScheme.lean`](https://github.com/Beneficial-AI-Foundation/spqr-sm-bridge/blob/2de5fca1f7d1d607d50602ca70fbf4a8f700bdc2/SpqrBridge/Rng/RngScheme.lean)
-- `algebraic-geometry`: [`docs/SpqrBridgeDocs/Chapters/CodeScheme.lean`](https://github.com/Beneficial-AI-Foundation/spqr-sm-bridge/blob/2de5fca1f7d1d607d50602ca70fbf4a8f700bdc2/docs/SpqrBridgeDocs/Chapters/CodeScheme.lean)
-- `algebraic-geometry`: [`docs/SpqrBridgeDocs/Chapters/RngScheme.lean`](https://github.com/Beneficial-AI-Foundation/spqr-sm-bridge/blob/2de5fca1f7d1d607d50602ca70fbf4a8f700bdc2/docs/SpqrBridgeDocs/Chapters/RngScheme.lean)
-- `information-game-theory`: [`SpqrBridge/Code/GameInvSteps.lean`](https://github.com/Beneficial-AI-Foundation/spqr-sm-bridge/blob/2de5fca1f7d1d607d50602ca70fbf4a8f700bdc2/SpqrBridge/Code/GameInvSteps.lean)
-- `optimization-numerical`: [`SpqrBridge/ErasureCode/Interpolation.lean`](https://github.com/Beneficial-AI-Foundation/spqr-sm-bridge/blob/2de5fca1f7d1d607d50602ca70fbf4a8f700bdc2/SpqrBridge/ErasureCode/Interpolation.lean)
-- `theoretical-physics-quantum-gravity`: [`SpqrBridge.lean`](https://github.com/Beneficial-AI-Foundation/spqr-sm-bridge/blob/2de5fca1f7d1d607d50602ca70fbf4a8f700bdc2/SpqrBridge.lean)
-- `theoretical-physics-quantum-gravity`: [`SpqrBridge/Code/Adapter.lean`](https://github.com/Beneficial-AI-Foundation/spqr-sm-bridge/blob/2de5fca1f7d1d607d50602ca70fbf4a8f700bdc2/SpqrBridge/Code/Adapter.lean)
-- `theoretical-physics-quantum-gravity`: [`SpqrBridge/Code/CodeParams.lean`](https://github.com/Beneficial-AI-Foundation/spqr-sm-bridge/blob/2de5fca1f7d1d607d50602ca70fbf4a8f700bdc2/SpqrBridge/Code/CodeParams.lean)
+- `algebra`: [`SpqrBridge/Rng/IdealRng.lean`](https://github.com/Beneficial-AI-Foundation/spqr-sm-bridge/blob/2a007a8699dba105c2e36c2c68a942b46e8756c5/SpqrBridge/Rng/IdealRng.lean)
+- `algebraic-geometry`: [`SpqrBridge/Rng/RngScheme.lean`](https://github.com/Beneficial-AI-Foundation/spqr-sm-bridge/blob/2a007a8699dba105c2e36c2c68a942b46e8756c5/SpqrBridge/Rng/RngScheme.lean)
+- `algebraic-geometry`: [`docs/SpqrBridgeDocs/Chapters/CodeScheme.lean`](https://github.com/Beneficial-AI-Foundation/spqr-sm-bridge/blob/2a007a8699dba105c2e36c2c68a942b46e8756c5/docs/SpqrBridgeDocs/Chapters/CodeScheme.lean)
+- `algebraic-geometry`: [`docs/SpqrBridgeDocs/Chapters/RngScheme.lean`](https://github.com/Beneficial-AI-Foundation/spqr-sm-bridge/blob/2a007a8699dba105c2e36c2c68a942b46e8756c5/docs/SpqrBridgeDocs/Chapters/RngScheme.lean)
+- `information-game-theory`: [`SpqrBridge/Code/GameInvSteps.lean`](https://github.com/Beneficial-AI-Foundation/spqr-sm-bridge/blob/2a007a8699dba105c2e36c2c68a942b46e8756c5/SpqrBridge/Code/GameInvSteps.lean)
+- `optimization-numerical`: [`SpqrBridge/ErasureCode/Interpolation.lean`](https://github.com/Beneficial-AI-Foundation/spqr-sm-bridge/blob/2a007a8699dba105c2e36c2c68a942b46e8756c5/SpqrBridge/ErasureCode/Interpolation.lean)
+- `theoretical-physics-quantum-gravity`: [`SpqrBridge.lean`](https://github.com/Beneficial-AI-Foundation/spqr-sm-bridge/blob/2a007a8699dba105c2e36c2c68a942b46e8756c5/SpqrBridge.lean)
+- `theoretical-physics-quantum-gravity`: [`SpqrBridge/Code/Adapter.lean`](https://github.com/Beneficial-AI-Foundation/spqr-sm-bridge/blob/2a007a8699dba105c2e36c2c68a942b46e8756c5/SpqrBridge/Code/Adapter.lean)
+- `theoretical-physics-quantum-gravity`: [`SpqrBridge/Code/CodeParams.lean`](https://github.com/Beneficial-AI-Foundation/spqr-sm-bridge/blob/2a007a8699dba105c2e36c2c68a942b46e8756c5/SpqrBridge/Code/CodeParams.lean)

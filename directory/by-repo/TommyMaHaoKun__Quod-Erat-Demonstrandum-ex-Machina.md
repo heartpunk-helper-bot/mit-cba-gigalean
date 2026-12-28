@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/TommyMaHaoKun/Quod-Erat-Demonstrandum-ex-Machina
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3758afe98360d1f5b48bb1f5e9a3b358fd41787a`
+- **Pinned Commit (`main`):** `597d63a90e29fe38d48de143716d8ac13e5a43e8`
 - **Formal Proof Files:** `113` (out of `832` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TommyMaHaoKun__Quod-Erat-Demonstrandum-ex-Machina.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `35.02 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T14:51:50Z`
+- **Upstream Git Size:** `35.19 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T15:53:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -48,8 +48,8 @@ python3 scripts/gigalean.py fetch TommyMaHaoKun/Quod-Erat-Demonstrandum-ex-Machi
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`majorization-bounds-for-monotone-count-vectors/binary-lift/Parity.lean`](https://github.com/TommyMaHaoKun/Quod-Erat-Demonstrandum-ex-Machina/blob/3758afe98360d1f5b48bb1f5e9a3b358fd41787a/majorization-bounds-for-monotone-count-vectors/binary-lift/Parity.lean)
-- `optimization-numerical`: [`indifference-test-for-berrys-bandit-conjecture/crossing/HighMean.lean`](https://github.com/TommyMaHaoKun/Quod-Erat-Demonstrandum-ex-Machina/blob/3758afe98360d1f5b48bb1f5e9a3b358fd41787a/indifference-test-for-berrys-bandit-conjecture/crossing/HighMean.lean)
-- `tactics-meta-infrastructure`: [`a-fourier-algebra-without-a-weak-approximate-identity/lean/Separation.lean`](https://github.com/TommyMaHaoKun/Quod-Erat-Demonstrandum-ex-Machina/blob/3758afe98360d1f5b48bb1f5e9a3b358fd41787a/a-fourier-algebra-without-a-weak-approximate-identity/lean/Separation.lean)
-- `tactics-meta-infrastructure`: [`a-fourier-algebra-without-a-weak-approximate-identity/lean/WeylProduct.lean`](https://github.com/TommyMaHaoKun/Quod-Erat-Demonstrandum-ex-Machina/blob/3758afe98360d1f5b48bb1f5e9a3b358fd41787a/a-fourier-algebra-without-a-weak-approximate-identity/lean/WeylProduct.lean)
-- `tactics-meta-infrastructure`: [`a-parity-obstruction-on-consecutive-integers/lean/ConsecutiveSupport.lean`](https://github.com/TommyMaHaoKun/Quod-Erat-Demonstrandum-ex-Machina/blob/3758afe98360d1f5b48bb1f5e9a3b358fd41787a/a-parity-obstruction-on-consecutive-integers/lean/ConsecutiveSupport.lean)
+- `formalized-papers-general`: [`majorization-bounds-for-monotone-count-vectors/binary-lift/Parity.lean`](https://github.com/TommyMaHaoKun/Quod-Erat-Demonstrandum-ex-Machina/blob/597d63a90e29fe38d48de143716d8ac13e5a43e8/majorization-bounds-for-monotone-count-vectors/binary-lift/Parity.lean)
+- `optimization-numerical`: [`indifference-test-for-berrys-bandit-conjecture/crossing/HighMean.lean`](https://github.com/TommyMaHaoKun/Quod-Erat-Demonstrandum-ex-Machina/blob/597d63a90e29fe38d48de143716d8ac13e5a43e8/indifference-test-for-berrys-bandit-conjecture/crossing/HighMean.lean)
+- `tactics-meta-infrastructure`: [`a-fourier-algebra-without-a-weak-approximate-identity/lean/Separation.lean`](https://github.com/TommyMaHaoKun/Quod-Erat-Demonstrandum-ex-Machina/blob/597d63a90e29fe38d48de143716d8ac13e5a43e8/a-fourier-algebra-without-a-weak-approximate-identity/lean/Separation.lean)
+- `tactics-meta-infrastructure`: [`a-fourier-algebra-without-a-weak-approximate-identity/lean/WeylProduct.lean`](https://github.com/TommyMaHaoKun/Quod-Erat-Demonstrandum-ex-Machina/blob/597d63a90e29fe38d48de143716d8ac13e5a43e8/a-fourier-algebra-without-a-weak-approximate-identity/lean/WeylProduct.lean)
+- `tactics-meta-infrastructure`: [`a-parity-obstruction-on-consecutive-integers/lean/ConsecutiveSupport.lean`](https://github.com/TommyMaHaoKun/Quod-Erat-Demonstrandum-ex-Machina/blob/597d63a90e29fe38d48de143716d8ac13e5a43e8/a-parity-obstruction-on-consecutive-integers/lean/ConsecutiveSupport.lean)

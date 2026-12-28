@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a458ae67e9a10e91355afaebfdd55ecbceebc4bc`
 - **Formal Proof Files:** `182` (out of `209` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/WangFrankie__QuadraticNumberFields.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.98 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-10-30T16:14:50Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

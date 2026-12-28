@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/tom7/noperts
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6`
-- **Formal Proof Files:** `2,213` (out of `2,519` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/tom7__noperts.jsonl.gz` (20.1 KB)
-- **Upstream Git Size:** `101.05 MB` | **Stars:** `22` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T03:40:35Z`
+- **Pinned Commit (`main`):** `a7801f8ee3a8bed69641e7d1b0f9cb54d99b7b07`
+- **Formal Proof Files:** `2,241` (out of `2,547` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/tom7__noperts.jsonl.gz` (20.4 KB)
+- **Upstream Git Size:** `102.48 MB` | **Stars:** `22` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T15:33:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch tom7/noperts --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 2,091 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 2,119 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 74 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 17 |
 | [`algebra`](../by-domain/algebra.md) | 13 |
@@ -31,7 +31,7 @@ python3 scripts/gigalean.py fetch tom7/noperts --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `proof` | 2,091 |
+| `formalized-papers-general` | `proof` | 2,119 |
 | `computer-science-verification` | `proof` | 74 |
 | `geometry-topology` | `proof` | 17 |
 | `algebra` | `proof` | 13 |
@@ -43,21 +43,21 @@ python3 scripts/gigalean.py fetch tom7/noperts --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proof/Compact/FieldCheck.lean`](https://github.com/tom7/noperts/blob/df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6/proof/Compact/FieldCheck.lean)
-- `algebra`: [`proof/Compact/FieldForm.lean`](https://github.com/tom7/noperts/blob/df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6/proof/Compact/FieldForm.lean)
-- `algebra`: [`proof/Compact/FieldHull.lean`](https://github.com/tom7/noperts/blob/df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6/proof/Compact/FieldHull.lean)
-- `combinatorics`: [`proof/Minimality/Planar.lean`](https://github.com/tom7/noperts/blob/df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6/proof/Minimality/Planar.lean)
-- `combinatorics`: [`proof/MinimalityExtra/CombinatorialCube.lean`](https://github.com/tom7/noperts/blob/df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6/proof/MinimalityExtra/CombinatorialCube.lean)
-- `combinatorics`: [`proof/Nopert231/Planar.lean`](https://github.com/tom7/noperts/blob/df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6/proof/Nopert231/Planar.lean)
-- `computer-science-verification`: [`proof/Duopyramid/DuopyramidSorting.lean`](https://github.com/tom7/noperts/blob/df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6/proof/Duopyramid/DuopyramidSorting.lean)
-- `computer-science-verification`: [`proof/Minimality/SAT/Checker.lean`](https://github.com/tom7/noperts/blob/df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6/proof/Minimality/SAT/Checker.lean)
-- `computer-science-verification`: [`proof/Minimality/SAT/Data.lean`](https://github.com/tom7/noperts/blob/df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6/proof/Minimality/SAT/Data.lean)
-- `formalized-papers-general`: [`proof/BalancedSupport/Rodrigues.lean`](https://github.com/tom7/noperts/blob/df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6/proof/BalancedSupport/Rodrigues.lean)
-- `formalized-papers-general`: [`proof/Basic.lean`](https://github.com/tom7/noperts/blob/df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6/proof/Basic.lean)
-- `formalized-papers-general`: [`proof/Bounding/BoundingUtil.lean`](https://github.com/tom7/noperts/blob/df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6/proof/Bounding/BoundingUtil.lean)
-- `geometry-topology`: [`proof/EuclideanSpaceNotation.lean`](https://github.com/tom7/noperts/blob/df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6/proof/EuclideanSpaceNotation.lean)
-- `geometry-topology`: [`proof/Minimality/GenericAffineFeas.lean`](https://github.com/tom7/noperts/blob/df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6/proof/Minimality/GenericAffineFeas.lean)
-- `geometry-topology`: [`proof/MinimalityExtra/AffineFamily.lean`](https://github.com/tom7/noperts/blob/df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6/proof/MinimalityExtra/AffineFamily.lean)
-- `linear-representation`: [`proof/Duopyramid/DuopyramidMatrix.lean`](https://github.com/tom7/noperts/blob/df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6/proof/Duopyramid/DuopyramidMatrix.lean)
-- `linear-representation`: [`proof/Minimality/PivotSpinOB1.lean`](https://github.com/tom7/noperts/blob/df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6/proof/Minimality/PivotSpinOB1.lean)
-- `linear-representation`: [`proof/MinimalityExtra/GramExtension.lean`](https://github.com/tom7/noperts/blob/df575cc1ba80616d9adc09bfce7f7c2aaedfc0c6/proof/MinimalityExtra/GramExtension.lean)
+- `algebra`: [`proof/Compact/FieldCheck.lean`](https://github.com/tom7/noperts/blob/a7801f8ee3a8bed69641e7d1b0f9cb54d99b7b07/proof/Compact/FieldCheck.lean)
+- `algebra`: [`proof/Compact/FieldForm.lean`](https://github.com/tom7/noperts/blob/a7801f8ee3a8bed69641e7d1b0f9cb54d99b7b07/proof/Compact/FieldForm.lean)
+- `algebra`: [`proof/Compact/FieldHull.lean`](https://github.com/tom7/noperts/blob/a7801f8ee3a8bed69641e7d1b0f9cb54d99b7b07/proof/Compact/FieldHull.lean)
+- `combinatorics`: [`proof/Minimality/Planar.lean`](https://github.com/tom7/noperts/blob/a7801f8ee3a8bed69641e7d1b0f9cb54d99b7b07/proof/Minimality/Planar.lean)
+- `combinatorics`: [`proof/MinimalityExtra/CombinatorialCube.lean`](https://github.com/tom7/noperts/blob/a7801f8ee3a8bed69641e7d1b0f9cb54d99b7b07/proof/MinimalityExtra/CombinatorialCube.lean)
+- `combinatorics`: [`proof/Nopert231/Planar.lean`](https://github.com/tom7/noperts/blob/a7801f8ee3a8bed69641e7d1b0f9cb54d99b7b07/proof/Nopert231/Planar.lean)
+- `computer-science-verification`: [`proof/Duopyramid/DuopyramidSorting.lean`](https://github.com/tom7/noperts/blob/a7801f8ee3a8bed69641e7d1b0f9cb54d99b7b07/proof/Duopyramid/DuopyramidSorting.lean)
+- `computer-science-verification`: [`proof/Minimality/SAT/Checker.lean`](https://github.com/tom7/noperts/blob/a7801f8ee3a8bed69641e7d1b0f9cb54d99b7b07/proof/Minimality/SAT/Checker.lean)
+- `computer-science-verification`: [`proof/Minimality/SAT/Data.lean`](https://github.com/tom7/noperts/blob/a7801f8ee3a8bed69641e7d1b0f9cb54d99b7b07/proof/Minimality/SAT/Data.lean)
+- `formalized-papers-general`: [`proof/BalancedSupport/Rodrigues.lean`](https://github.com/tom7/noperts/blob/a7801f8ee3a8bed69641e7d1b0f9cb54d99b7b07/proof/BalancedSupport/Rodrigues.lean)
+- `formalized-papers-general`: [`proof/Basic.lean`](https://github.com/tom7/noperts/blob/a7801f8ee3a8bed69641e7d1b0f9cb54d99b7b07/proof/Basic.lean)
+- `formalized-papers-general`: [`proof/Bounding/BoundingUtil.lean`](https://github.com/tom7/noperts/blob/a7801f8ee3a8bed69641e7d1b0f9cb54d99b7b07/proof/Bounding/BoundingUtil.lean)
+- `geometry-topology`: [`proof/EuclideanSpaceNotation.lean`](https://github.com/tom7/noperts/blob/a7801f8ee3a8bed69641e7d1b0f9cb54d99b7b07/proof/EuclideanSpaceNotation.lean)
+- `geometry-topology`: [`proof/Minimality/GenericAffineFeas.lean`](https://github.com/tom7/noperts/blob/a7801f8ee3a8bed69641e7d1b0f9cb54d99b7b07/proof/Minimality/GenericAffineFeas.lean)
+- `geometry-topology`: [`proof/MinimalityExtra/AffineFamily.lean`](https://github.com/tom7/noperts/blob/a7801f8ee3a8bed69641e7d1b0f9cb54d99b7b07/proof/MinimalityExtra/AffineFamily.lean)
+- `linear-representation`: [`proof/Duopyramid/DuopyramidMatrix.lean`](https://github.com/tom7/noperts/blob/a7801f8ee3a8bed69641e7d1b0f9cb54d99b7b07/proof/Duopyramid/DuopyramidMatrix.lean)
+- `linear-representation`: [`proof/Minimality/PivotSpinOB1.lean`](https://github.com/tom7/noperts/blob/a7801f8ee3a8bed69641e7d1b0f9cb54d99b7b07/proof/Minimality/PivotSpinOB1.lean)
+- `linear-representation`: [`proof/MinimalityExtra/GramExtension.lean`](https://github.com/tom7/noperts/blob/a7801f8ee3a8bed69641e7d1b0f9cb54d99b7b07/proof/MinimalityExtra/GramExtension.lean)

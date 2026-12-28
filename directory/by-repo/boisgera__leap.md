@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `be1a8e03b6f0a5475d47d5e1af7818eec9ca7622`
 - **Formal Proof Files:** `150` (out of `245` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/boisgera__leap.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `1.43 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `1.46 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T11:44:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

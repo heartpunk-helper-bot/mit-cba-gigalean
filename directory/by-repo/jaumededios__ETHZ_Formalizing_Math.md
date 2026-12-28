@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a82c3c91a56c6f14c3b6771ac15a7c9ae065cd54`
 - **Formal Proof Files:** `40` (out of `49` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jaumededios__ETHZ_Formalizing_Math.jsonl.gz` (803 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `95.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `2025-12-10T11:08:19Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

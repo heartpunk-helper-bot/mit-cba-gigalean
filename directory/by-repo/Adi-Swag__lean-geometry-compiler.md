@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `784bacc4a8ad3dbad2bd8bf11591a26dce9cf4ff`
 - **Formal Proof Files:** `499` (out of `1,294` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Adi-Swag__lean-geometry-compiler.jsonl.gz` (4.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `173.65 MB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `2026-10-04T11:37:06Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

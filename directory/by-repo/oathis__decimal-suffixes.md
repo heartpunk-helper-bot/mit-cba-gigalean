@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/oathis/decimal-suffixes
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `45cc0f3b1a515525c1e9dc5a9bfd08e0b6cadc67`
+- **Pinned Commit (`main`):** `b490ef4e66e3ab0873a3e92fbd3bc4758eafa983`
 - **Formal Proof Files:** `244` (out of `282` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/oathis__decimal-suffixes.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `1.08 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T09:48:37Z`
+- **Upstream Git Size:** `1.37 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T14:00:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -36,18 +36,18 @@ python3 scripts/gigalean.py fetch oathis/decimal-suffixes --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`papers/checks/FourierBlocks.lean`](https://github.com/oathis/decimal-suffixes/blob/45cc0f3b1a515525c1e9dc5a9bfd08e0b6cadc67/papers/checks/FourierBlocks.lean)
-- `analysis`: [`papers/checks/FourierData.lean`](https://github.com/oathis/decimal-suffixes/blob/45cc0f3b1a515525c1e9dc5a9bfd08e0b6cadc67/papers/checks/FourierData.lean)
-- `analysis`: [`papers/checks/FourierHit.lean`](https://github.com/oathis/decimal-suffixes/blob/45cc0f3b1a515525c1e9dc5a9bfd08e0b6cadc67/papers/checks/FourierHit.lean)
-- `information-game-theory`: [`papers/checks/AveragedEntropy.lean`](https://github.com/oathis/decimal-suffixes/blob/45cc0f3b1a515525c1e9dc5a9bfd08e0b6cadc67/papers/checks/AveragedEntropy.lean)
-- `information-game-theory`: [`papers/checks/ConditionalEntropy.lean`](https://github.com/oathis/decimal-suffixes/blob/45cc0f3b1a515525c1e9dc5a9bfd08e0b6cadc67/papers/checks/ConditionalEntropy.lean)
-- `information-game-theory`: [`papers/checks/DigitEntropy.lean`](https://github.com/oathis/decimal-suffixes/blob/45cc0f3b1a515525c1e9dc5a9bfd08e0b6cadc67/papers/checks/DigitEntropy.lean)
-- `measure-dynamics`: [`papers/checks/CircleErgodic.lean`](https://github.com/oathis/decimal-suffixes/blob/45cc0f3b1a515525c1e9dc5a9bfd08e0b6cadc67/papers/checks/CircleErgodic.lean)
-- `measure-dynamics`: [`papers/checks/ExtensionErgodic.lean`](https://github.com/oathis/decimal-suffixes/blob/45cc0f3b1a515525c1e9dc5a9bfd08e0b6cadc67/papers/checks/ExtensionErgodic.lean)
-- `measure-dynamics`: [`papers/checks/MeasureLimit.lean`](https://github.com/oathis/decimal-suffixes/blob/45cc0f3b1a515525c1e9dc5a9bfd08e0b6cadc67/papers/checks/MeasureLimit.lean)
-- `number-theory`: [`Barrier.lean`](https://github.com/oathis/decimal-suffixes/blob/45cc0f3b1a515525c1e9dc5a9bfd08e0b6cadc67/Barrier.lean)
-- `number-theory`: [`Checker.lean`](https://github.com/oathis/decimal-suffixes/blob/45cc0f3b1a515525c1e9dc5a9bfd08e0b6cadc67/Checker.lean)
-- `number-theory`: [`Counting.lean`](https://github.com/oathis/decimal-suffixes/blob/45cc0f3b1a515525c1e9dc5a9bfd08e0b6cadc67/Counting.lean)
-- `probability-statistics`: [`papers/checks/IncrementHoeffding.lean`](https://github.com/oathis/decimal-suffixes/blob/45cc0f3b1a515525c1e9dc5a9bfd08e0b6cadc67/papers/checks/IncrementHoeffding.lean)
-- `probability-statistics`: [`papers/checks/PrefixVariance.lean`](https://github.com/oathis/decimal-suffixes/blob/45cc0f3b1a515525c1e9dc5a9bfd08e0b6cadc67/papers/checks/PrefixVariance.lean)
-- `probability-statistics`: [`papers/checks/VarianceError.lean`](https://github.com/oathis/decimal-suffixes/blob/45cc0f3b1a515525c1e9dc5a9bfd08e0b6cadc67/papers/checks/VarianceError.lean)
+- `analysis`: [`papers/checks/FourierBlocks.lean`](https://github.com/oathis/decimal-suffixes/blob/b490ef4e66e3ab0873a3e92fbd3bc4758eafa983/papers/checks/FourierBlocks.lean)
+- `analysis`: [`papers/checks/FourierData.lean`](https://github.com/oathis/decimal-suffixes/blob/b490ef4e66e3ab0873a3e92fbd3bc4758eafa983/papers/checks/FourierData.lean)
+- `analysis`: [`papers/checks/FourierHit.lean`](https://github.com/oathis/decimal-suffixes/blob/b490ef4e66e3ab0873a3e92fbd3bc4758eafa983/papers/checks/FourierHit.lean)
+- `information-game-theory`: [`papers/checks/AveragedEntropy.lean`](https://github.com/oathis/decimal-suffixes/blob/b490ef4e66e3ab0873a3e92fbd3bc4758eafa983/papers/checks/AveragedEntropy.lean)
+- `information-game-theory`: [`papers/checks/ConditionalEntropy.lean`](https://github.com/oathis/decimal-suffixes/blob/b490ef4e66e3ab0873a3e92fbd3bc4758eafa983/papers/checks/ConditionalEntropy.lean)
+- `information-game-theory`: [`papers/checks/DigitEntropy.lean`](https://github.com/oathis/decimal-suffixes/blob/b490ef4e66e3ab0873a3e92fbd3bc4758eafa983/papers/checks/DigitEntropy.lean)
+- `measure-dynamics`: [`papers/checks/CircleErgodic.lean`](https://github.com/oathis/decimal-suffixes/blob/b490ef4e66e3ab0873a3e92fbd3bc4758eafa983/papers/checks/CircleErgodic.lean)
+- `measure-dynamics`: [`papers/checks/ExtensionErgodic.lean`](https://github.com/oathis/decimal-suffixes/blob/b490ef4e66e3ab0873a3e92fbd3bc4758eafa983/papers/checks/ExtensionErgodic.lean)
+- `measure-dynamics`: [`papers/checks/MeasureLimit.lean`](https://github.com/oathis/decimal-suffixes/blob/b490ef4e66e3ab0873a3e92fbd3bc4758eafa983/papers/checks/MeasureLimit.lean)
+- `number-theory`: [`Barrier.lean`](https://github.com/oathis/decimal-suffixes/blob/b490ef4e66e3ab0873a3e92fbd3bc4758eafa983/Barrier.lean)
+- `number-theory`: [`Checker.lean`](https://github.com/oathis/decimal-suffixes/blob/b490ef4e66e3ab0873a3e92fbd3bc4758eafa983/Checker.lean)
+- `number-theory`: [`Counting.lean`](https://github.com/oathis/decimal-suffixes/blob/b490ef4e66e3ab0873a3e92fbd3bc4758eafa983/Counting.lean)
+- `probability-statistics`: [`papers/checks/IncrementHoeffding.lean`](https://github.com/oathis/decimal-suffixes/blob/b490ef4e66e3ab0873a3e92fbd3bc4758eafa983/papers/checks/IncrementHoeffding.lean)
+- `probability-statistics`: [`papers/checks/PrefixVariance.lean`](https://github.com/oathis/decimal-suffixes/blob/b490ef4e66e3ab0873a3e92fbd3bc4758eafa983/papers/checks/PrefixVariance.lean)
+- `probability-statistics`: [`papers/checks/VarianceError.lean`](https://github.com/oathis/decimal-suffixes/blob/b490ef4e66e3ab0873a3e92fbd3bc4758eafa983/papers/checks/VarianceError.lean)

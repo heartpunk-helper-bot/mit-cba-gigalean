@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ce10bc83ffba741d748979d95b3b9c8b81c69f2f`
 - **Formal Proof Files:** `180` (out of `190` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/markusdemedeiros__Metrology.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `82.22 MB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-10-13T16:29:46Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

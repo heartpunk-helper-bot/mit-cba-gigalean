@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d5b049cb0cb6c80094be6c4bd6fd63bdb7fb195a`
 - **Formal Proof Files:** `641` (out of `678` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/attila-ac__hyperlocal.jsonl.gz` (8.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `13.02 MB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0-rc2` | **Last Pushed:** `2026-03-17T19:18:56Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
