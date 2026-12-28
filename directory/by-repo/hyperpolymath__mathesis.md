@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/hyperpolymath/mathesis
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `928c6408fe084296a389a37065bda67de71d9dc9`
-- **Formal Proof Files:** `12` (out of `662` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `7f1ff7bde896325757261f077ef3f00bed814bd8`
+- **Formal Proof Files:** `12` (out of `681` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hyperpolymath__mathesis.jsonl.gz` (370 B)
-- **Upstream Git Size:** `2.96 MB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:02:55Z`
+- **Upstream Git Size:** `2.93 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T16:10:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,9 +29,9 @@ python3 scripts/gigalean.py fetch hyperpolymath/mathesis --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`verification/proofs/lean4/Cohort.lean`](https://github.com/hyperpolymath/mathesis/blob/928c6408fe084296a389a37065bda67de71d9dc9/verification/proofs/lean4/Cohort.lean)
-- `computer-science-verification`: [`verification/proofs/lean4/FeatureReachability.lean`](https://github.com/hyperpolymath/mathesis/blob/928c6408fe084296a389a37065bda67de71d9dc9/verification/proofs/lean4/FeatureReachability.lean)
-- `computer-science-verification`: [`verification/proofs/lean4/TokenAlgebra.lean`](https://github.com/hyperpolymath/mathesis/blob/928c6408fe084296a389a37065bda67de71d9dc9/verification/proofs/lean4/TokenAlgebra.lean)
-- `hardware-circuits-zk`: [`docs/proposals/same-world-ladder/SameWorld.lean`](https://github.com/hyperpolymath/mathesis/blob/928c6408fe084296a389a37065bda67de71d9dc9/docs/proposals/same-world-ladder/SameWorld.lean)
-- `hardware-circuits-zk`: [`docs/proposals/same-world-ladder/SameWorldBlind.lean`](https://github.com/hyperpolymath/mathesis/blob/928c6408fe084296a389a37065bda67de71d9dc9/docs/proposals/same-world-ladder/SameWorldBlind.lean)
-- `hardware-circuits-zk`: [`docs/proposals/same-world-ladder/SameWorldCommon.lean`](https://github.com/hyperpolymath/mathesis/blob/928c6408fe084296a389a37065bda67de71d9dc9/docs/proposals/same-world-ladder/SameWorldCommon.lean)
+- `computer-science-verification`: [`verification/proofs/lean4/Cohort.lean`](https://github.com/hyperpolymath/mathesis/blob/7f1ff7bde896325757261f077ef3f00bed814bd8/verification/proofs/lean4/Cohort.lean)
+- `computer-science-verification`: [`verification/proofs/lean4/FeatureReachability.lean`](https://github.com/hyperpolymath/mathesis/blob/7f1ff7bde896325757261f077ef3f00bed814bd8/verification/proofs/lean4/FeatureReachability.lean)
+- `computer-science-verification`: [`verification/proofs/lean4/TokenAlgebra.lean`](https://github.com/hyperpolymath/mathesis/blob/7f1ff7bde896325757261f077ef3f00bed814bd8/verification/proofs/lean4/TokenAlgebra.lean)
+- `hardware-circuits-zk`: [`docs/proposals/same-world-ladder/SameWorld.lean`](https://github.com/hyperpolymath/mathesis/blob/7f1ff7bde896325757261f077ef3f00bed814bd8/docs/proposals/same-world-ladder/SameWorld.lean)
+- `hardware-circuits-zk`: [`docs/proposals/same-world-ladder/SameWorldBlind.lean`](https://github.com/hyperpolymath/mathesis/blob/7f1ff7bde896325757261f077ef3f00bed814bd8/docs/proposals/same-world-ladder/SameWorldBlind.lean)
+- `hardware-circuits-zk`: [`docs/proposals/same-world-ladder/SameWorldCommon.lean`](https://github.com/hyperpolymath/mathesis/blob/7f1ff7bde896325757261f077ef3f00bed814bd8/docs/proposals/same-world-ladder/SameWorldCommon.lean)

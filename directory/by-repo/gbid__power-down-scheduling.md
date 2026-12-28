@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3cc46666789eed394218464208778732d62ef70f`
 - **Formal Proof Files:** `79` (out of `97` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gbid__power-down-scheduling.jsonl.gz` (994 B)
-- **Upstream Git Size:** `1.01 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `1.28 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-28T12:09:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

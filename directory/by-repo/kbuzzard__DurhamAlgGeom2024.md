@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5ee987c3201b98cdb349f6e6de8d6666f0e5ba61`
 - **Formal Proof Files:** `14` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kbuzzard__DurhamAlgGeom2024.jsonl.gz` (380 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.14.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `95.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.14.0-rc2` | **Last Pushed:** `2024-11-22T02:40:08Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

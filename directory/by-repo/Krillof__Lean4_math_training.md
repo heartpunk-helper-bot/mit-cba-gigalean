@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1f1f7d499a535f7075ec859454bcfad37ceab10b`
 - **Formal Proof Files:** `9` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Krillof__Lean4_math_training.jsonl.gz` (329 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `26.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-04-04T13:02:16Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

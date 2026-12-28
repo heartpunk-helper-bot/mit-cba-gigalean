@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ee1d4a5c332e6b95853bfa0719efd9f435317307`
 - **Formal Proof Files:** `32` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jzxia__WhiteheadTheorem.jsonl.gz` (616 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.21.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `34.83 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.21.0-rc3` | **Last Pushed:** `2026-05-23T01:52:50Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

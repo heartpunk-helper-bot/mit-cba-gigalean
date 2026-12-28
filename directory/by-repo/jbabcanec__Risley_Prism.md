@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a8340d0ff9351d5ed908748cf687562cf108a768`
 - **Formal Proof Files:** `1,068` (out of `17,968` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jbabcanec__Risley_Prism.jsonl.gz` (7.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `987.77 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-03T16:41:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fc06fd74a5d8953d062e724608c19aa28d7d4534`
 - **Formal Proof Files:** `123` (out of `200` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Beneficial-AI-Foundation__probe-lean.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.44 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2026-12-18T10:26:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

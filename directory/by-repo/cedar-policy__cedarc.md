@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `484de2992268879ac04e9e65c27c4c4a1fee4163`
 - **Formal Proof Files:** `612` (out of `1,236` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cedar-policy__cedarc.jsonl.gz` (6.1 KB)
-- **Upstream Git Size:** `26.13 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `26.13 MB` | **Stars:** `4` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:10:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a1e680b01ecdafb5e9f892f5704d47697efcfc0e`
 - **Formal Proof Files:** `8` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yannickseurin__CryptoSecProofs.jsonl.gz` (310 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `191.0 KB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-02T15:36:04Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

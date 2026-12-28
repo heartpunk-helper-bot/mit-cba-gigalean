@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1d8119704838948670f71d5d8ce5d371fe8a9eec`
 - **Formal Proof Files:** `319` (out of `656` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/atvrager__Shoumei-RTL.jsonl.gz` (3.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.46 MB` | **Stars:** `3` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-10-08T20:47:24Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

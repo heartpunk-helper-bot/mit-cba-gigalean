@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `6d4a9286c5654efc96dae335b502561681cbed73`
 - **Formal Proof Files:** `77` (out of `98` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Cyphrme__factoring-trust.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `9.85 MB` | **Stars:** `54` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `9.85 MB` | **Stars:** `64` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T21:22:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/HemangKumawat/statera
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `aef46c40c9b47fff29cf5f47aff4c4f3e049f373`
-- **Formal Proof Files:** `60` (out of `1,111` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `0afe6aa2558b3bcebcf29068933f498c9c59afbb`
+- **Formal Proof Files:** `60` (out of `1,140` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HemangKumawat__statera.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `7.40 MB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T11:45:05Z`
+- **Upstream Git Size:** `7.04 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T16:05:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,9 +29,9 @@ python3 scripts/gigalean.py fetch HemangKumawat/statera --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`proof/BankingAndSecurity.lean`](https://github.com/HemangKumawat/statera/blob/aef46c40c9b47fff29cf5f47aff4c4f3e049f373/proof/BankingAndSecurity.lean)
-- `computer-science-verification`: [`proof/SecurityPqc.lean`](https://github.com/HemangKumawat/statera/blob/aef46c40c9b47fff29cf5f47aff4c4f3e049f373/proof/SecurityPqc.lean)
-- `computer-science-verification`: [`proof/WasmCapabilityConfinement.lean`](https://github.com/HemangKumawat/statera/blob/aef46c40c9b47fff29cf5f47aff4c4f3e049f373/proof/WasmCapabilityConfinement.lean)
-- `theoretical-physics-quantum-gravity`: [`proof/AgentGate.lean`](https://github.com/HemangKumawat/statera/blob/aef46c40c9b47fff29cf5f47aff4c4f3e049f373/proof/AgentGate.lean)
-- `theoretical-physics-quantum-gravity`: [`proof/ApprovalAndUstva.lean`](https://github.com/HemangKumawat/statera/blob/aef46c40c9b47fff29cf5f47aff4c4f3e049f373/proof/ApprovalAndUstva.lean)
-- `theoretical-physics-quantum-gravity`: [`proof/ArbzgMilogCompliance.lean`](https://github.com/HemangKumawat/statera/blob/aef46c40c9b47fff29cf5f47aff4c4f3e049f373/proof/ArbzgMilogCompliance.lean)
+- `computer-science-verification`: [`proof/BankingAndSecurity.lean`](https://github.com/HemangKumawat/statera/blob/0afe6aa2558b3bcebcf29068933f498c9c59afbb/proof/BankingAndSecurity.lean)
+- `computer-science-verification`: [`proof/SecurityPqc.lean`](https://github.com/HemangKumawat/statera/blob/0afe6aa2558b3bcebcf29068933f498c9c59afbb/proof/SecurityPqc.lean)
+- `computer-science-verification`: [`proof/WasmCapabilityConfinement.lean`](https://github.com/HemangKumawat/statera/blob/0afe6aa2558b3bcebcf29068933f498c9c59afbb/proof/WasmCapabilityConfinement.lean)
+- `theoretical-physics-quantum-gravity`: [`proof/AgentGate.lean`](https://github.com/HemangKumawat/statera/blob/0afe6aa2558b3bcebcf29068933f498c9c59afbb/proof/AgentGate.lean)
+- `theoretical-physics-quantum-gravity`: [`proof/ApprovalAndUstva.lean`](https://github.com/HemangKumawat/statera/blob/0afe6aa2558b3bcebcf29068933f498c9c59afbb/proof/ApprovalAndUstva.lean)
+- `theoretical-physics-quantum-gravity`: [`proof/ArbzgMilogCompliance.lean`](https://github.com/HemangKumawat/statera/blob/0afe6aa2558b3bcebcf29068933f498c9c59afbb/proof/ArbzgMilogCompliance.lean)

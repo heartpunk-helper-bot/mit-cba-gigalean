@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ee4642af52753457e963bcfb069463098146d2d0`
 - **Formal Proof Files:** `12` (out of `106` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Andrewp2__lean-experiment.jsonl.gz` (384 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `6.15 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-01-11T12:12:46Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

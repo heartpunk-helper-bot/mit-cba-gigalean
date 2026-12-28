@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `877bfdd15c602ff41b93ea23cba89b89deb0f0b0`
 - **Formal Proof Files:** `245` (out of `266` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anzenlang__cvc.lean.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `18.38 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-19T22:52:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

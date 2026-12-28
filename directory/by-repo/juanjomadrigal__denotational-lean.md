@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `260ebe9ad2fdb13462a6f4bad87d73999d57bdc4`
 - **Formal Proof Files:** `10` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/juanjomadrigal__denotational-lean.jsonl.gz` (287 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `47.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2025-11-27T16:50:17Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

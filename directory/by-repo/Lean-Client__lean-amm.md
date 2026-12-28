@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `404885fb87c8d478d9f63cdc3acc03bb87bcdc68`
 - **Formal Proof Files:** `128` (out of `415` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Lean-Client__lean-amm.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `20.49 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `20.59 MB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T11:48:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

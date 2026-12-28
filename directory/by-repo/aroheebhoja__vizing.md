@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c4fc77be6af1a48a44351234120898ad3cf6b545`
 - **Formal Proof Files:** `27` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aroheebhoja__vizing.jsonl.gz` (480 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.21.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `266.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.21.0-rc3` | **Last Pushed:** `2025-12-16T01:13:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

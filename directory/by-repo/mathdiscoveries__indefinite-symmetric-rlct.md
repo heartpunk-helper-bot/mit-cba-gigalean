@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/indefinite-symmetric-rlct
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cdf15cbcc7c24d467aa052fe30c599a9fb4a8a75`
+- **Pinned Commit (`main`):** `1b5150fadb54f9ded30ac372d145ec651006f250`
 - **Formal Proof Files:** `14` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__indefinite-symmetric-rlct.jsonl.gz` (372 B)
-- **Upstream Git Size:** `346.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T16:33:06Z`
+- **Upstream Git Size:** `351.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T13:14:26Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exact RLCT, Rank-Stratum Multiplicity, and Signature Transitions in Indefinite Symmetric Matrix Factorization.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch mathdiscoveries/indefinite-symmetric-rlct --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`IndefiniteSymmetricRlct/LinearAlgebra.lean`](https://github.com/mathdiscoveries/indefinite-symmetric-rlct/blob/cdf15cbcc7c24d467aa052fe30c599a9fb4a8a75/IndefiniteSymmetricRlct/LinearAlgebra.lean)
-- `linear-representation`: [`Challenge.lean`](https://github.com/mathdiscoveries/indefinite-symmetric-rlct/blob/cdf15cbcc7c24d467aa052fe30c599a9fb4a8a75/Challenge.lean)
-- `linear-representation`: [`IndefiniteSymmetricRlct.lean`](https://github.com/mathdiscoveries/indefinite-symmetric-rlct/blob/cdf15cbcc7c24d467aa052fe30c599a9fb4a8a75/IndefiniteSymmetricRlct.lean)
-- `linear-representation`: [`IndefiniteSymmetricRlct/Corollaries.lean`](https://github.com/mathdiscoveries/indefinite-symmetric-rlct/blob/cdf15cbcc7c24d467aa052fe30c599a9fb4a8a75/IndefiniteSymmetricRlct/Corollaries.lean)
+- `algebra`: [`IndefiniteSymmetricRlct/LinearAlgebra.lean`](https://github.com/mathdiscoveries/indefinite-symmetric-rlct/blob/1b5150fadb54f9ded30ac372d145ec651006f250/IndefiniteSymmetricRlct/LinearAlgebra.lean)
+- `linear-representation`: [`Challenge.lean`](https://github.com/mathdiscoveries/indefinite-symmetric-rlct/blob/1b5150fadb54f9ded30ac372d145ec651006f250/Challenge.lean)
+- `linear-representation`: [`IndefiniteSymmetricRlct.lean`](https://github.com/mathdiscoveries/indefinite-symmetric-rlct/blob/1b5150fadb54f9ded30ac372d145ec651006f250/IndefiniteSymmetricRlct.lean)
+- `linear-representation`: [`IndefiniteSymmetricRlct/Corollaries.lean`](https://github.com/mathdiscoveries/indefinite-symmetric-rlct/blob/1b5150fadb54f9ded30ac372d145ec651006f250/IndefiniteSymmetricRlct/Corollaries.lean)

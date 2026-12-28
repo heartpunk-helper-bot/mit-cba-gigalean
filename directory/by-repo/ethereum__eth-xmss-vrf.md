@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `26b64d1d7ca52ff4bb47c5c3f730883c9b9f37b2`
 - **Formal Proof Files:** `255` (out of `418` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ethereum__eth-xmss-vrf.jsonl.gz` (2.9 KB)
-- **Upstream Git Size:** `2.79 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.79 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T22:45:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

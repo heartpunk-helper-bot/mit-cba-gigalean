@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/finite-dim-spaces-with-index-zero-and-second-index-one
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a46be2aa8bfa5c04ef29867d6eda8dcb00407906`
+- **Pinned Commit (`main`):** `d44078a9b28b8d1c1ebc60789df7519ab60c7c85`
 - **Formal Proof Files:** `29` (out of `50` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__finite-dim-spaces-with-index-zero-and-second-index-one.jsonl.gz` (615 B)
-- **Upstream Git Size:** `269.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T03:52:00Z`
+- **Upstream Git Size:** `270.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T16:38:01Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Finite-dimensional real Banach spaces with numerical index zero and second numerical index one are Euclidean.
 
 ## Agent Commands
@@ -32,8 +32,8 @@ python3 scripts/gigalean.py fetch mathdiscoveries/finite-dim-spaces-with-index-z
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`Challenge.lean`](https://github.com/mathdiscoveries/finite-dim-spaces-with-index-zero-and-second-index-one/blob/a46be2aa8bfa5c04ef29867d6eda8dcb00407906/Challenge.lean)
-- `analysis`: [`FiniteDimSpacesWithIndexZeroAndSecondIndexOne.lean`](https://github.com/mathdiscoveries/finite-dim-spaces-with-index-zero-and-second-index-one/blob/a46be2aa8bfa5c04ef29867d6eda8dcb00407906/FiniteDimSpacesWithIndexZeroAndSecondIndexOne.lean)
-- `analysis`: [`FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Assembly.lean`](https://github.com/mathdiscoveries/finite-dim-spaces-with-index-zero-and-second-index-one/blob/a46be2aa8bfa5c04ef29867d6eda8dcb00407906/FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Assembly.lean)
-- `geometry-topology`: [`FiniteDimSpacesWithIndexZeroAndSecondIndexOne/EuclideanBall.lean`](https://github.com/mathdiscoveries/finite-dim-spaces-with-index-zero-and-second-index-one/blob/a46be2aa8bfa5c04ef29867d6eda8dcb00407906/FiniteDimSpacesWithIndexZeroAndSecondIndexOne/EuclideanBall.lean)
-- `optimization-numerical`: [`FiniteDimSpacesWithIndexZeroAndSecondIndexOne/ConvexCompact.lean`](https://github.com/mathdiscoveries/finite-dim-spaces-with-index-zero-and-second-index-one/blob/a46be2aa8bfa5c04ef29867d6eda8dcb00407906/FiniteDimSpacesWithIndexZeroAndSecondIndexOne/ConvexCompact.lean)
+- `analysis`: [`Challenge.lean`](https://github.com/mathdiscoveries/finite-dim-spaces-with-index-zero-and-second-index-one/blob/d44078a9b28b8d1c1ebc60789df7519ab60c7c85/Challenge.lean)
+- `analysis`: [`FiniteDimSpacesWithIndexZeroAndSecondIndexOne.lean`](https://github.com/mathdiscoveries/finite-dim-spaces-with-index-zero-and-second-index-one/blob/d44078a9b28b8d1c1ebc60789df7519ab60c7c85/FiniteDimSpacesWithIndexZeroAndSecondIndexOne.lean)
+- `analysis`: [`FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Assembly.lean`](https://github.com/mathdiscoveries/finite-dim-spaces-with-index-zero-and-second-index-one/blob/d44078a9b28b8d1c1ebc60789df7519ab60c7c85/FiniteDimSpacesWithIndexZeroAndSecondIndexOne/Assembly.lean)
+- `geometry-topology`: [`FiniteDimSpacesWithIndexZeroAndSecondIndexOne/EuclideanBall.lean`](https://github.com/mathdiscoveries/finite-dim-spaces-with-index-zero-and-second-index-one/blob/d44078a9b28b8d1c1ebc60789df7519ab60c7c85/FiniteDimSpacesWithIndexZeroAndSecondIndexOne/EuclideanBall.lean)
+- `optimization-numerical`: [`FiniteDimSpacesWithIndexZeroAndSecondIndexOne/ConvexCompact.lean`](https://github.com/mathdiscoveries/finite-dim-spaces-with-index-zero-and-second-index-one/blob/d44078a9b28b8d1c1ebc60789df7519ab60c7c85/FiniteDimSpacesWithIndexZeroAndSecondIndexOne/ConvexCompact.lean)

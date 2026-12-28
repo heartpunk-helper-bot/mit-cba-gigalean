@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/chow-robbins-coin-game
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `88a49ebf0bfa996fddd448fd4150537b8bf2ff85`
+- **Pinned Commit (`main`):** `cc584cf7dd02a6f1f9dc9e89994c0a1ef4c3d37f`
 - **Formal Proof Files:** `19` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__chow-robbins-coin-game.jsonl.gz` (431 B)
-- **Upstream Git Size:** `1019.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T09:11:17Z`
+- **Upstream Git Size:** `1.01 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T16:07:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Chow-Robbins Coin Game: Polynomial SOS Supermartingales, Unconditional V(5, 3) = 5/8, Catalan-Wallis TOSS Family, Crossi.
 
 ## Agent Commands
@@ -33,10 +33,10 @@ python3 scripts/gigalean.py fetch mathdiscoveries/chow-robbins-coin-game --dest 
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`ChowRobbins.lean`](https://github.com/mathdiscoveries/chow-robbins-coin-game/blob/88a49ebf0bfa996fddd448fd4150537b8bf2ff85/ChowRobbins.lean)
-- `algebraic-geometry`: [`ChowRobbins/CrossingBarrierAndElton.lean`](https://github.com/mathdiscoveries/chow-robbins-coin-game/blob/88a49ebf0bfa996fddd448fd4150537b8bf2ff85/ChowRobbins/CrossingBarrierAndElton.lean)
-- `algebraic-geometry`: [`ChowRobbins/Defs.lean`](https://github.com/mathdiscoveries/chow-robbins-coin-game/blob/88a49ebf0bfa996fddd448fd4150537b8bf2ff85/ChowRobbins/Defs.lean)
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/chow-robbins-coin-game/blob/88a49ebf0bfa996fddd448fd4150537b8bf2ff85/Challenge.lean)
-- `combinatorics`: [`ChowRobbins/CatalanAndWallisToss.lean`](https://github.com/mathdiscoveries/chow-robbins-coin-game/blob/88a49ebf0bfa996fddd448fd4150537b8bf2ff85/ChowRobbins/CatalanAndWallisToss.lean)
-- `combinatorics`: [`Solution.lean`](https://github.com/mathdiscoveries/chow-robbins-coin-game/blob/88a49ebf0bfa996fddd448fd4150537b8bf2ff85/Solution.lean)
-- `number-theory`: [`ChowRobbins/E3ZetaUnconditional.lean`](https://github.com/mathdiscoveries/chow-robbins-coin-game/blob/88a49ebf0bfa996fddd448fd4150537b8bf2ff85/ChowRobbins/E3ZetaUnconditional.lean)
+- `algebraic-geometry`: [`ChowRobbins.lean`](https://github.com/mathdiscoveries/chow-robbins-coin-game/blob/cc584cf7dd02a6f1f9dc9e89994c0a1ef4c3d37f/ChowRobbins.lean)
+- `algebraic-geometry`: [`ChowRobbins/CrossingBarrierAndElton.lean`](https://github.com/mathdiscoveries/chow-robbins-coin-game/blob/cc584cf7dd02a6f1f9dc9e89994c0a1ef4c3d37f/ChowRobbins/CrossingBarrierAndElton.lean)
+- `algebraic-geometry`: [`ChowRobbins/Defs.lean`](https://github.com/mathdiscoveries/chow-robbins-coin-game/blob/cc584cf7dd02a6f1f9dc9e89994c0a1ef4c3d37f/ChowRobbins/Defs.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/chow-robbins-coin-game/blob/cc584cf7dd02a6f1f9dc9e89994c0a1ef4c3d37f/Challenge.lean)
+- `combinatorics`: [`ChowRobbins/CatalanAndWallisToss.lean`](https://github.com/mathdiscoveries/chow-robbins-coin-game/blob/cc584cf7dd02a6f1f9dc9e89994c0a1ef4c3d37f/ChowRobbins/CatalanAndWallisToss.lean)
+- `combinatorics`: [`Solution.lean`](https://github.com/mathdiscoveries/chow-robbins-coin-game/blob/cc584cf7dd02a6f1f9dc9e89994c0a1ef4c3d37f/Solution.lean)
+- `number-theory`: [`ChowRobbins/E3ZetaUnconditional.lean`](https://github.com/mathdiscoveries/chow-robbins-coin-game/blob/cc584cf7dd02a6f1f9dc9e89994c0a1ef4c3d37f/ChowRobbins/E3ZetaUnconditional.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0730c89b974716b158d95e7c4cf422b044456033`
 - **Formal Proof Files:** `16` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/palladin__lean-snippets.jsonl.gz` (404 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `94.0 KB` | **Stars:** `5` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-07-17T18:04:24Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

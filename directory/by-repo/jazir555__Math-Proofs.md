@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b5312744fcae37b7c57e6e40da61a07cee140b25`
 - **Formal Proof Files:** `8` (out of `8` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jazir555__Math-Proofs.jsonl.gz` (305 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.51 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-08-13T01:13:00Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

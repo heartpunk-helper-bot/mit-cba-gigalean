@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d2cad8a7aa1b2724012ba27d86418cf7b7eaf2a8`
 - **Formal Proof Files:** `19` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Blackfeather007__Filtered_Ring.jsonl.gz` (427 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.18.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `302.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.18.0-rc1` | **Last Pushed:** `2025-03-15T04:45:00Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

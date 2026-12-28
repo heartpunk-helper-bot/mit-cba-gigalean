@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `88` (out of `94` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shivam88-lean__MPCClean.jsonl.gz` (1.1 KB)
 - **Upstream Git Size:** `1.41 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T10:20:48Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T18:07:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

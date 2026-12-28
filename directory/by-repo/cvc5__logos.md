@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0f9411822731b9e258bee7462826597af6ec798d`
 - **Formal Proof Files:** `1,023` (out of `1,116` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cvc5__logos.jsonl.gz` (10.2 KB)
-- **Upstream Git Size:** `28.13 MB` | **Stars:** `6` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-26T18:25:00Z`
+- **Upstream Git Size:** `28.15 MB` | **Stars:** `6` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T15:36:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

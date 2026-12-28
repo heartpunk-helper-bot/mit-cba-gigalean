@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `83616b2439386a967d9a8e2268c0cea858eaf94a`
 - **Formal Proof Files:** `24` (out of `65` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SentinelOps-CI__lean-toolchain.jsonl.gz` (502 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.21.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `85.22 MB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.21.0` | **Last Pushed:** `2026-07-18T06:06:37Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

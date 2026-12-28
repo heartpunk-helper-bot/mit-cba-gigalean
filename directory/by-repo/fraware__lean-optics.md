@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bd3252ae562333b6f592b8f79dde3c91324aeb68`
 - **Formal Proof Files:** `45` (out of `76` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fraware__lean-optics.jsonl.gz` (799 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `256.0 KB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-10-12T21:12:03Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

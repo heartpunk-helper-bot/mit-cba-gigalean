@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fe605cf9a0772e91229d35e1f16e686799a5f3a3`
 - **Formal Proof Files:** `10` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/guest2180__lean4-quantum.jsonl.gz` (307 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.16.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `35.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.16.0` | **Last Pushed:** `2025-07-08T14:33:55Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

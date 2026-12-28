@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/cluesurf/fate
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`make`):** `43e76934a5b9d4230c326b9146f21b4754af227a`
-- **Formal Proof Files:** `15` (out of `25,440` total files; `truncated: false`)
+- **Pinned Commit (`make`):** `2b60ff4f43b729f67c8750ee281a399ed7dc4aff`
+- **Formal Proof Files:** `15` (out of `25,442` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cluesurf__fate.jsonl.gz` (430 B)
 - **Upstream Git Size:** `369.76 MB` | **Stars:** `10` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:28:57Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:29:40Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,8 +29,8 @@ python3 scripts/gigalean.py fetch cluesurf/fate --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`deck/compiler/rule/lean/CertificateReplay.lean`](https://github.com/cluesurf/fate/blob/43e76934a5b9d4230c326b9146f21b4754af227a/deck/compiler/rule/lean/CertificateReplay.lean)
-- `computer-science-verification`: [`deck/security/code/verified/sha256/source.lean`](https://github.com/cluesurf/fate/blob/43e76934a5b9d4230c326b9146f21b4754af227a/deck/security/code/verified/sha256/source.lean)
-- `tensors-ml-gpu`: [`test/formal/micro-kernel/MicroKernel.lean`](https://github.com/cluesurf/fate/blob/43e76934a5b9d4230c326b9146f21b4754af227a/test/formal/micro-kernel/MicroKernel.lean)
-- `tensors-ml-gpu`: [`test/formal/micro-kernel/MicroKernel/AxiomAudit.lean`](https://github.com/cluesurf/fate/blob/43e76934a5b9d4230c326b9146f21b4754af227a/test/formal/micro-kernel/MicroKernel/AxiomAudit.lean)
-- `tensors-ml-gpu`: [`test/formal/micro-kernel/MicroKernel/Checker.lean`](https://github.com/cluesurf/fate/blob/43e76934a5b9d4230c326b9146f21b4754af227a/test/formal/micro-kernel/MicroKernel/Checker.lean)
+- `computer-science-verification`: [`deck/compiler/rule/lean/CertificateReplay.lean`](https://github.com/cluesurf/fate/blob/2b60ff4f43b729f67c8750ee281a399ed7dc4aff/deck/compiler/rule/lean/CertificateReplay.lean)
+- `computer-science-verification`: [`deck/security/code/verified/sha256/source.lean`](https://github.com/cluesurf/fate/blob/2b60ff4f43b729f67c8750ee281a399ed7dc4aff/deck/security/code/verified/sha256/source.lean)
+- `tensors-ml-gpu`: [`test/formal/micro-kernel/MicroKernel.lean`](https://github.com/cluesurf/fate/blob/2b60ff4f43b729f67c8750ee281a399ed7dc4aff/test/formal/micro-kernel/MicroKernel.lean)
+- `tensors-ml-gpu`: [`test/formal/micro-kernel/MicroKernel/AxiomAudit.lean`](https://github.com/cluesurf/fate/blob/2b60ff4f43b729f67c8750ee281a399ed7dc4aff/test/formal/micro-kernel/MicroKernel/AxiomAudit.lean)
+- `tensors-ml-gpu`: [`test/formal/micro-kernel/MicroKernel/Checker.lean`](https://github.com/cluesurf/fate/blob/2b60ff4f43b729f67c8750ee281a399ed7dc4aff/test/formal/micro-kernel/MicroKernel/Checker.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `355be35ab526c2428730ab5b34dea07388cb53e3`
 - **Formal Proof Files:** `40` (out of `48` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Aksenov239__lean-fun.jsonl.gz` (856 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `800.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-03-17T14:11:10Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

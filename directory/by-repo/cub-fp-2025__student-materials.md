@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `042ef960ed127a78591d46ccc8428dbbca1cb752`
 - **Formal Proof Files:** `26` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cub-fp-2025__student-materials.jsonl.gz` (423 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `237.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2025-12-05T10:25:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

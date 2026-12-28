@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9869c317f5bd1ab3a1e7c48dce41397911fb8b18`
 - **Formal Proof Files:** `19` (out of `55` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lememta__sage-lang.jsonl.gz` (392 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `158.0 KB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-03-02T19:44:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

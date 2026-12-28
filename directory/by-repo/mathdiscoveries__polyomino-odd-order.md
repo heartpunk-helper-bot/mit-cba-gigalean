@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/polyomino-odd-order
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `66ac11feefbdb9ecf5729f2d721464ec069f2fda`
+- **Pinned Commit (`main`):** `86d492e84d3b069369a99fdddc65058492d6074e`
 - **Formal Proof Files:** `48` (out of `102` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__polyomino-odd-order.jsonl.gz` (666 B)
-- **Upstream Git Size:** `885.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T06:25:55Z`
+- **Upstream Git Size:** `899.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T16:11:44Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Five congruent copies of a non-rectangular polyomino do not tile a rectangle, with the three-copy theorem.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch mathdiscoveries/polyomino-odd-order --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`PolyominoOddOrder/Tiling.lean`](https://github.com/mathdiscoveries/polyomino-odd-order/blob/66ac11feefbdb9ecf5729f2d721464ec069f2fda/PolyominoOddOrder/Tiling.lean)
-- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/mathdiscoveries/polyomino-odd-order/blob/66ac11feefbdb9ecf5729f2d721464ec069f2fda/Challenge.lean)
-- `tactics-meta-infrastructure`: [`PolyominoOddOrder.lean`](https://github.com/mathdiscoveries/polyomino-odd-order/blob/66ac11feefbdb9ecf5729f2d721464ec069f2fda/PolyominoOddOrder.lean)
-- `tactics-meta-infrastructure`: [`PolyominoOddOrder/AdjacentN.lean`](https://github.com/mathdiscoveries/polyomino-odd-order/blob/66ac11feefbdb9ecf5729f2d721464ec069f2fda/PolyominoOddOrder/AdjacentN.lean)
+- `combinatorics`: [`PolyominoOddOrder/Tiling.lean`](https://github.com/mathdiscoveries/polyomino-odd-order/blob/86d492e84d3b069369a99fdddc65058492d6074e/PolyominoOddOrder/Tiling.lean)
+- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/mathdiscoveries/polyomino-odd-order/blob/86d492e84d3b069369a99fdddc65058492d6074e/Challenge.lean)
+- `tactics-meta-infrastructure`: [`PolyominoOddOrder.lean`](https://github.com/mathdiscoveries/polyomino-odd-order/blob/86d492e84d3b069369a99fdddc65058492d6074e/PolyominoOddOrder.lean)
+- `tactics-meta-infrastructure`: [`PolyominoOddOrder/AdjacentN.lean`](https://github.com/mathdiscoveries/polyomino-odd-order/blob/86d492e84d3b069369a99fdddc65058492d6074e/PolyominoOddOrder/AdjacentN.lean)

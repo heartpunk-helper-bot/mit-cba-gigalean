@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `223c94828e6733ec57e2e738e1fba9e0d8508d06`
 - **Formal Proof Files:** `10` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aniervs__micrograd-lean.jsonl.gz` (338 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `101.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-03-07T05:55:39Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

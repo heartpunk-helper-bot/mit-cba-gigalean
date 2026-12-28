@@ -1,12 +1,12 @@
 # verse-lab/bobbin
 
-- **Upstream URL:** https://github.com/verse-lab/bobbin
+- **Upstream URL:** https://github.com/verse-lab/lace
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d8f0b2b18f78f730d47a5146d622c159885a38e4`
+- **Pinned Commit (`main`):** `02ee9dee853eeebfc961c42d59e2084d147497d7`
 - **Formal Proof Files:** `36` (out of `44` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/verse-lab__bobbin.jsonl.gz` (659 B)
-- **Upstream Git Size:** `92.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T10:12:47Z`
+- **Compressed Shard(s):** `index/repos/verse-lab__bobbin.jsonl.gz` (654 B)
+- **Upstream Git Size:** `89.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T15:16:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -24,16 +24,16 @@ python3 scripts/gigalean.py fetch verse-lab/bobbin --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `Bobbin` | 16 |
-| `tactics-meta-infrastructure` | `Bobbin` | 14 |
-| `formalized-papers-general` | `BobbinTest` | 5 |
+| `formalized-papers-general` | `Lace` | 16 |
+| `tactics-meta-infrastructure` | `Lace` | 14 |
+| `formalized-papers-general` | `LaceTest` | 5 |
 | `formalized-papers-general` | `Root` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Bobbin.lean`](https://github.com/verse-lab/bobbin/blob/d8f0b2b18f78f730d47a5146d622c159885a38e4/Bobbin.lean)
-- `formalized-papers-general`: [`Bobbin/Checker.lean`](https://github.com/verse-lab/bobbin/blob/d8f0b2b18f78f730d47a5146d622c159885a38e4/Bobbin/Checker.lean)
-- `formalized-papers-general`: [`Bobbin/Core/Basic.lean`](https://github.com/verse-lab/bobbin/blob/d8f0b2b18f78f730d47a5146d622c159885a38e4/Bobbin/Core/Basic.lean)
-- `tactics-meta-infrastructure`: [`Bobbin/Util/DedupFold.lean`](https://github.com/verse-lab/bobbin/blob/d8f0b2b18f78f730d47a5146d622c159885a38e4/Bobbin/Util/DedupFold.lean)
-- `tactics-meta-infrastructure`: [`Bobbin/Util/Function.lean`](https://github.com/verse-lab/bobbin/blob/d8f0b2b18f78f730d47a5146d622c159885a38e4/Bobbin/Util/Function.lean)
-- `tactics-meta-infrastructure`: [`Bobbin/Util/HAMTShard.lean`](https://github.com/verse-lab/bobbin/blob/d8f0b2b18f78f730d47a5146d622c159885a38e4/Bobbin/Util/HAMTShard.lean)
+- `formalized-papers-general`: [`Lace.lean`](https://github.com/verse-lab/bobbin/blob/02ee9dee853eeebfc961c42d59e2084d147497d7/Lace.lean)
+- `formalized-papers-general`: [`Lace/Checker.lean`](https://github.com/verse-lab/bobbin/blob/02ee9dee853eeebfc961c42d59e2084d147497d7/Lace/Checker.lean)
+- `formalized-papers-general`: [`Lace/Core/Basic.lean`](https://github.com/verse-lab/bobbin/blob/02ee9dee853eeebfc961c42d59e2084d147497d7/Lace/Core/Basic.lean)
+- `tactics-meta-infrastructure`: [`Lace/Util/DedupFold.lean`](https://github.com/verse-lab/bobbin/blob/02ee9dee853eeebfc961c42d59e2084d147497d7/Lace/Util/DedupFold.lean)
+- `tactics-meta-infrastructure`: [`Lace/Util/Function.lean`](https://github.com/verse-lab/bobbin/blob/02ee9dee853eeebfc961c42d59e2084d147497d7/Lace/Util/Function.lean)
+- `tactics-meta-infrastructure`: [`Lace/Util/HAMTShard.lean`](https://github.com/verse-lab/bobbin/blob/02ee9dee853eeebfc961c42d59e2084d147497d7/Lace/Util/HAMTShard.lean)

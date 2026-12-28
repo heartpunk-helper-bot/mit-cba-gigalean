@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7da3cd5c3c406af7ad339f3796627c93fb2c196d`
 - **Formal Proof Files:** `32` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gaxiiiiiiiiiiii__Bourbaki.jsonl.gz` (574 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `165.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-03-15T22:23:56Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

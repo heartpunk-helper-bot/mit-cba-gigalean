@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `382982fc5fec34366a0addc3122fcd4755c77ab5`
 - **Formal Proof Files:** `40` (out of `52` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/WenrongZou__FormalGroupLaws.jsonl.gz` (714 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `767.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-08-23T15:13:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

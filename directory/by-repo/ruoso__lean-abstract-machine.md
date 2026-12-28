@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ruoso/lean-abstract-machine
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3999e196670f4ec520044ca296808d794b2a2ee5`
+- **Pinned Commit (`main`):** `38b5375874b7f248b1a643afb8cfeca50a1ffd55`
 - **Formal Proof Files:** `71` (out of `120` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ruoso__lean-abstract-machine.jsonl.gz` (960 B)
-- **Upstream Git Size:** `818.0 KB` | **Stars:** `1` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-28T03:57:24Z`
+- **Upstream Git Size:** `894.0 KB` | **Stars:** `1` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-28T16:15:08Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,9 +34,9 @@ python3 scripts/gigalean.py fetch ruoso/lean-abstract-machine --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`LeanMachine/Concurrent.lean`](https://github.com/ruoso/lean-abstract-machine/blob/3999e196670f4ec520044ca296808d794b2a2ee5/LeanMachine/Concurrent.lean)
-- `formalized-papers-general`: [`CheckMain.lean`](https://github.com/ruoso/lean-abstract-machine/blob/3999e196670f4ec520044ca296808d794b2a2ee5/CheckMain.lean)
-- `formalized-papers-general`: [`HostMain.lean`](https://github.com/ruoso/lean-abstract-machine/blob/3999e196670f4ec520044ca296808d794b2a2ee5/HostMain.lean)
-- `formalized-papers-general`: [`Lean4Lean/Declaration.lean`](https://github.com/ruoso/lean-abstract-machine/blob/3999e196670f4ec520044ca296808d794b2a2ee5/Lean4Lean/Declaration.lean)
-- `tensors-ml-gpu`: [`LeanMachine/Kernel.lean`](https://github.com/ruoso/lean-abstract-machine/blob/3999e196670f4ec520044ca296808d794b2a2ee5/LeanMachine/Kernel.lean)
-- `tensors-ml-gpu`: [`LeanMachine/KernelTest.lean`](https://github.com/ruoso/lean-abstract-machine/blob/3999e196670f4ec520044ca296808d794b2a2ee5/LeanMachine/KernelTest.lean)
+- `computer-science-verification`: [`LeanMachine/Concurrent.lean`](https://github.com/ruoso/lean-abstract-machine/blob/38b5375874b7f248b1a643afb8cfeca50a1ffd55/LeanMachine/Concurrent.lean)
+- `formalized-papers-general`: [`CheckMain.lean`](https://github.com/ruoso/lean-abstract-machine/blob/38b5375874b7f248b1a643afb8cfeca50a1ffd55/CheckMain.lean)
+- `formalized-papers-general`: [`HostMain.lean`](https://github.com/ruoso/lean-abstract-machine/blob/38b5375874b7f248b1a643afb8cfeca50a1ffd55/HostMain.lean)
+- `formalized-papers-general`: [`Lean4Lean/Declaration.lean`](https://github.com/ruoso/lean-abstract-machine/blob/38b5375874b7f248b1a643afb8cfeca50a1ffd55/Lean4Lean/Declaration.lean)
+- `tensors-ml-gpu`: [`LeanMachine/Kernel.lean`](https://github.com/ruoso/lean-abstract-machine/blob/38b5375874b7f248b1a643afb8cfeca50a1ffd55/LeanMachine/Kernel.lean)
+- `tensors-ml-gpu`: [`LeanMachine/KernelTest.lean`](https://github.com/ruoso/lean-abstract-machine/blob/38b5375874b7f248b1a643afb8cfeca50a1ffd55/LeanMachine/KernelTest.lean)

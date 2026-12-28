@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fce105059e8059dcb4b3ff7a40d271360bfc1cee`
 - **Formal Proof Files:** `6` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/foocker__AI4Math.jsonl.gz` (378 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.12 MB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-03-27T10:39:32Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

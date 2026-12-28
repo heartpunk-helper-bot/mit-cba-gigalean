@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e2e1a2acf4f1673d529ae4c2d7fc7a8ee975b405`
 - **Formal Proof Files:** `97` (out of `154` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gijzelaerr__s7commplus-lean.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `3.10 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-28T09:06:39Z`
+- **Upstream Git Size:** `3.32 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-28T17:06:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

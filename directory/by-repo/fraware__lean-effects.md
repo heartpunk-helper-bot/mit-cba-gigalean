@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `543595bc7e3d3faee74082455ca4ce232f149e1e`
 - **Formal Proof Files:** `49` (out of `90` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fraware__lean-effects.jsonl.gz` (844 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `942.0 KB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-10-12T21:26:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

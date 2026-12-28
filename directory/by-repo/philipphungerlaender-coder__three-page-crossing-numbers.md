@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/philipphungerlaender-coder/three-page-crossing-numbers
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a0cf29b874e8c86dd2e63080d18765a7a6ba7d92`
+- **Pinned Commit (`main`):** `a680089da89749a05bab7d8dbd8f35cbfd74089f`
 - **Formal Proof Files:** `1,830` (out of `2,041` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/philipphungerlaender-coder__three-page-crossing-numbers.jsonl.gz` (14.1 KB)
 - **Upstream Git Size:** `59.00 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T06:36:49Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T18:05:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,10 +32,10 @@ python3 scripts/gigalean.py fetch philipphungerlaender-coder/three-page-crossing
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`BookCrossing/Order/AltDrawing.lean`](https://github.com/philipphungerlaender-coder/three-page-crossing-numbers/blob/a0cf29b874e8c86dd2e63080d18765a7a6ba7d92/BookCrossing/Order/AltDrawing.lean)
-- `algebra`: [`BookCrossing/Order/Alternating.lean`](https://github.com/philipphungerlaender-coder/three-page-crossing-numbers/blob/a0cf29b874e8c86dd2e63080d18765a7a6ba7d92/BookCrossing/Order/Alternating.lean)
-- `algebra`: [`BookCrossing/Order/Alternations.lean`](https://github.com/philipphungerlaender-coder/three-page-crossing-numbers/blob/a0cf29b874e8c86dd2e63080d18765a7a6ba7d92/BookCrossing/Order/Alternations.lean)
-- `combinatorics`: [`BookCrossing.lean`](https://github.com/philipphungerlaender-coder/three-page-crossing-numbers/blob/a0cf29b874e8c86dd2e63080d18765a7a6ba7d92/BookCrossing.lean)
-- `combinatorics`: [`BookCrossing/Averaging.lean`](https://github.com/philipphungerlaender-coder/three-page-crossing-numbers/blob/a0cf29b874e8c86dd2e63080d18765a7a6ba7d92/BookCrossing/Averaging.lean)
-- `combinatorics`: [`BookCrossing/Beyond/Average.lean`](https://github.com/philipphungerlaender-coder/three-page-crossing-numbers/blob/a0cf29b874e8c86dd2e63080d18765a7a6ba7d92/BookCrossing/Beyond/Average.lean)
-- `tensors-ml-gpu`: [`BookCrossing/Every/Kernel.lean`](https://github.com/philipphungerlaender-coder/three-page-crossing-numbers/blob/a0cf29b874e8c86dd2e63080d18765a7a6ba7d92/BookCrossing/Every/Kernel.lean)
+- `algebra`: [`BookCrossing/Order/AltDrawing.lean`](https://github.com/philipphungerlaender-coder/three-page-crossing-numbers/blob/a680089da89749a05bab7d8dbd8f35cbfd74089f/BookCrossing/Order/AltDrawing.lean)
+- `algebra`: [`BookCrossing/Order/Alternating.lean`](https://github.com/philipphungerlaender-coder/three-page-crossing-numbers/blob/a680089da89749a05bab7d8dbd8f35cbfd74089f/BookCrossing/Order/Alternating.lean)
+- `algebra`: [`BookCrossing/Order/Alternations.lean`](https://github.com/philipphungerlaender-coder/three-page-crossing-numbers/blob/a680089da89749a05bab7d8dbd8f35cbfd74089f/BookCrossing/Order/Alternations.lean)
+- `combinatorics`: [`BookCrossing.lean`](https://github.com/philipphungerlaender-coder/three-page-crossing-numbers/blob/a680089da89749a05bab7d8dbd8f35cbfd74089f/BookCrossing.lean)
+- `combinatorics`: [`BookCrossing/Averaging.lean`](https://github.com/philipphungerlaender-coder/three-page-crossing-numbers/blob/a680089da89749a05bab7d8dbd8f35cbfd74089f/BookCrossing/Averaging.lean)
+- `combinatorics`: [`BookCrossing/Beyond/Average.lean`](https://github.com/philipphungerlaender-coder/three-page-crossing-numbers/blob/a680089da89749a05bab7d8dbd8f35cbfd74089f/BookCrossing/Beyond/Average.lean)
+- `tensors-ml-gpu`: [`BookCrossing/Every/Kernel.lean`](https://github.com/philipphungerlaender-coder/three-page-crossing-numbers/blob/a680089da89749a05bab7d8dbd8f35cbfd74089f/BookCrossing/Every/Kernel.lean)

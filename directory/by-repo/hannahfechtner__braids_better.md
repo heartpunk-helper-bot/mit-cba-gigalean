@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ea7068a85cd4736efb7f458ca2e5c43e3b1d1728`
 - **Formal Proof Files:** `116` (out of `4,360` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hannahfechtner__braids_better.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `27.08 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc3` | **Last Pushed:** `2026-12-04T20:13:55Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

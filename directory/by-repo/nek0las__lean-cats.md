@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `15670e58cffbf001fccb243ce07b4a3d30ca610a`
 - **Formal Proof Files:** `23` (out of `74` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nek0las__lean-cats.jsonl.gz` (510 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `529.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-10T15:18:03Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

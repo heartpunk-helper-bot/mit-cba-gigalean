@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b117395728b8c2943701b3c05b46251113d8659b`
 - **Formal Proof Files:** `4` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DanielHL__autoformalization_pilot.jsonl.gz` (270 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `176.0 KB` | **Stars:** `3` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-06-12T15:13:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

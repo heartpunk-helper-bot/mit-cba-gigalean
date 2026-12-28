@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d2f402944052f7d93d2f600ab1131c13d92d4351`
 - **Formal Proof Files:** `49` (out of `55` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jacobneu__GeneralizedAlgebra.jsonl.gz` (652 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.13.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `306.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.13.0` | **Last Pushed:** `2026-05-07T15:40:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

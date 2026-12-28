@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/BIOSxDELIRIUM/records-and-proofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1ef1a47180224f74d60de6fff64f0a4f846e0630`
-- **Formal Proof Files:** `247` (out of `2,210` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `d572c56eb38b601abc2a7b3cebc0f34712a39d78`
+- **Formal Proof Files:** `247` (out of `2,228` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BIOSxDELIRIUM__records-and-proofs.jsonl.gz` (2.4 KB)
-- **Upstream Git Size:** `105.22 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T11:26:20Z`
+- **Upstream Git Size:** `106.16 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:09:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,7 +34,7 @@ python3 scripts/gigalean.py fetch BIOSxDELIRIUM/records-and-proofs --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`closed-cycles/lean/Challenge.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/1ef1a47180224f74d60de6fff64f0a4f846e0630/closed-cycles/lean/Challenge.lean)
-- `tactics-meta-infrastructure`: [`closed-cycles/lean/ClosedCycles.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/1ef1a47180224f74d60de6fff64f0a4f846e0630/closed-cycles/lean/ClosedCycles.lean)
-- `tactics-meta-infrastructure`: [`closed-cycles/lean/ClosedCycles/All.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/1ef1a47180224f74d60de6fff64f0a4f846e0630/closed-cycles/lean/ClosedCycles/All.lean)
-- `theoretical-physics-quantum-gravity`: [`hendry/HamiltonianPathGraphs.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/1ef1a47180224f74d60de6fff64f0a4f846e0630/hendry/HamiltonianPathGraphs.lean)
+- `tactics-meta-infrastructure`: [`closed-cycles/lean/Challenge.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/d572c56eb38b601abc2a7b3cebc0f34712a39d78/closed-cycles/lean/Challenge.lean)
+- `tactics-meta-infrastructure`: [`closed-cycles/lean/ClosedCycles.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/d572c56eb38b601abc2a7b3cebc0f34712a39d78/closed-cycles/lean/ClosedCycles.lean)
+- `tactics-meta-infrastructure`: [`closed-cycles/lean/ClosedCycles/All.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/d572c56eb38b601abc2a7b3cebc0f34712a39d78/closed-cycles/lean/ClosedCycles/All.lean)
+- `theoretical-physics-quantum-gravity`: [`hendry/HamiltonianPathGraphs.lean`](https://github.com/BIOSxDELIRIUM/records-and-proofs/blob/d572c56eb38b601abc2a7b3cebc0f34712a39d78/hendry/HamiltonianPathGraphs.lean)

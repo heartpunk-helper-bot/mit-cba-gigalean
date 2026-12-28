@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7fc114a91aa4d7db46fce830cd049bde7d7f18fb`
 - **Formal Proof Files:** `410` (out of `763` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/levantlabs__analoglean.jsonl.gz` (3.9 KB)
-- **Upstream Git Size:** `40.52 MB` | **Stars:** `13` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `40.52 MB` | **Stars:** `14` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-16T04:41:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

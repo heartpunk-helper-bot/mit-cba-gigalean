@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `29` (out of `1,266` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ProjectZKM__Ziren.jsonl.gz` (565 B)
 - **Upstream Git Size:** `551.58 MB` | **Stars:** `120` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T02:21:18Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T13:55:20Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via flamingoponderado/flapjack.
 
 ## Agent Commands

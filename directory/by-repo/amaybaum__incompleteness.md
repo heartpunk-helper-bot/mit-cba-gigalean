@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/amaybaum/incompleteness
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6c1db969117e52828f24c9e17218ec6cfcd1cf40`
+- **Pinned Commit (`main`):** `f6541a73076f614eb961ff7fe64ded64bddf98e0`
 - **Formal Proof Files:** `800` (out of `7,722` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/amaybaum__incompleteness.jsonl.gz` (11.5 KB)
 - **Upstream Git Size:** `1.01 GB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:18:10Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T15:33:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,9 +29,9 @@ python3 scripts/gigalean.py fetch amaybaum/incompleteness --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`verification/audits/foundations/bounds-20261225/lean/L2_Main46.lean`](https://github.com/amaybaum/incompleteness/blob/6c1db969117e52828f24c9e17218ec6cfcd1cf40/verification/audits/foundations/bounds-20261225/lean/L2_Main46.lean)
-- `computer-science-verification`: [`verification/audits/foundations/bounds-20261225/lean/L3A_HypercubicTensors.lean`](https://github.com/amaybaum/incompleteness/blob/6c1db969117e52828f24c9e17218ec6cfcd1cf40/verification/audits/foundations/bounds-20261225/lean/L3A_HypercubicTensors.lean)
-- `computer-science-verification`: [`verification/audits/foundations/bounds-20261225/lean/L3B_SpinorSpeed.lean`](https://github.com/amaybaum/incompleteness/blob/6c1db969117e52828f24c9e17218ec6cfcd1cf40/verification/audits/foundations/bounds-20261225/lean/L3B_SpinorSpeed.lean)
-- `tactics-meta-infrastructure`: [`verification/lean/OI_Gauge_Certificates.lean`](https://github.com/amaybaum/incompleteness/blob/6c1db969117e52828f24c9e17218ec6cfcd1cf40/verification/lean/OI_Gauge_Certificates.lean)
-- `tactics-meta-infrastructure`: [`verification/lean/OI_Regulator_Symmetry.lean`](https://github.com/amaybaum/incompleteness/blob/6c1db969117e52828f24c9e17218ec6cfcd1cf40/verification/lean/OI_Regulator_Symmetry.lean)
-- `tactics-meta-infrastructure`: [`verification/lean/OI_Staggered_Relations.lean`](https://github.com/amaybaum/incompleteness/blob/6c1db969117e52828f24c9e17218ec6cfcd1cf40/verification/lean/OI_Staggered_Relations.lean)
+- `computer-science-verification`: [`verification/audits/foundations/bounds-20261225/lean/L2_Main46.lean`](https://github.com/amaybaum/incompleteness/blob/f6541a73076f614eb961ff7fe64ded64bddf98e0/verification/audits/foundations/bounds-20261225/lean/L2_Main46.lean)
+- `computer-science-verification`: [`verification/audits/foundations/bounds-20261225/lean/L3A_HypercubicTensors.lean`](https://github.com/amaybaum/incompleteness/blob/f6541a73076f614eb961ff7fe64ded64bddf98e0/verification/audits/foundations/bounds-20261225/lean/L3A_HypercubicTensors.lean)
+- `computer-science-verification`: [`verification/audits/foundations/bounds-20261225/lean/L3B_SpinorSpeed.lean`](https://github.com/amaybaum/incompleteness/blob/f6541a73076f614eb961ff7fe64ded64bddf98e0/verification/audits/foundations/bounds-20261225/lean/L3B_SpinorSpeed.lean)
+- `tactics-meta-infrastructure`: [`verification/lean/OI_Gauge_Certificates.lean`](https://github.com/amaybaum/incompleteness/blob/f6541a73076f614eb961ff7fe64ded64bddf98e0/verification/lean/OI_Gauge_Certificates.lean)
+- `tactics-meta-infrastructure`: [`verification/lean/OI_Regulator_Symmetry.lean`](https://github.com/amaybaum/incompleteness/blob/f6541a73076f614eb961ff7fe64ded64bddf98e0/verification/lean/OI_Regulator_Symmetry.lean)
+- `tactics-meta-infrastructure`: [`verification/lean/OI_Staggered_Relations.lean`](https://github.com/amaybaum/incompleteness/blob/f6541a73076f614eb961ff7fe64ded64bddf98e0/verification/lean/OI_Staggered_Relations.lean)

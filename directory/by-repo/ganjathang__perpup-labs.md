@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ganjathang/perpup-labs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `25b9c6478b09d03c8ed79c24c133d23242151a60`
-- **Formal Proof Files:** `45` (out of `295` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `377a1fd9acf871d442b82315e300b71b735a0066`
+- **Formal Proof Files:** `45` (out of `296` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ganjathang__perpup-labs.jsonl.gz` (780 B)
-- **Upstream Git Size:** `1.32 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T14:45:19Z`
+- **Upstream Git Size:** `1.33 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T15:35:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,8 +31,8 @@ python3 scripts/gigalean.py fetch ganjathang/perpup-labs --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`experiments/percolator-r17/interface/Decode.lean`](https://github.com/ganjathang/perpup-labs/blob/25b9c6478b09d03c8ed79c24c133d23242151a60/experiments/percolator-r17/interface/Decode.lean)
-- `formalized-papers-general`: [`experiments/percolator-r17/interface/Emit.lean`](https://github.com/ganjathang/perpup-labs/blob/25b9c6478b09d03c8ed79c24c133d23242151a60/experiments/percolator-r17/interface/Emit.lean)
-- `formalized-papers-general`: [`experiments/percolator-r17/interface/PerpUpG0004/Bytes.lean`](https://github.com/ganjathang/perpup-labs/blob/25b9c6478b09d03c8ed79c24c133d23242151a60/experiments/percolator-r17/interface/PerpUpG0004/Bytes.lean)
-- `information-game-theory`: [`proofs/devnet/capacity/Bounty.lean`](https://github.com/ganjathang/perpup-labs/blob/25b9c6478b09d03c8ed79c24c133d23242151a60/proofs/devnet/capacity/Bounty.lean)
-- `information-game-theory`: [`proofs/devnet/capacity/Solution.lean`](https://github.com/ganjathang/perpup-labs/blob/25b9c6478b09d03c8ed79c24c133d23242151a60/proofs/devnet/capacity/Solution.lean)
+- `formalized-papers-general`: [`experiments/percolator-r17/interface/Decode.lean`](https://github.com/ganjathang/perpup-labs/blob/377a1fd9acf871d442b82315e300b71b735a0066/experiments/percolator-r17/interface/Decode.lean)
+- `formalized-papers-general`: [`experiments/percolator-r17/interface/Emit.lean`](https://github.com/ganjathang/perpup-labs/blob/377a1fd9acf871d442b82315e300b71b735a0066/experiments/percolator-r17/interface/Emit.lean)
+- `formalized-papers-general`: [`experiments/percolator-r17/interface/PerpUpG0004/Bytes.lean`](https://github.com/ganjathang/perpup-labs/blob/377a1fd9acf871d442b82315e300b71b735a0066/experiments/percolator-r17/interface/PerpUpG0004/Bytes.lean)
+- `information-game-theory`: [`proofs/devnet/capacity/Bounty.lean`](https://github.com/ganjathang/perpup-labs/blob/377a1fd9acf871d442b82315e300b71b735a0066/proofs/devnet/capacity/Bounty.lean)
+- `information-game-theory`: [`proofs/devnet/capacity/Solution.lean`](https://github.com/ganjathang/perpup-labs/blob/377a1fd9acf871d442b82315e300b71b735a0066/proofs/devnet/capacity/Solution.lean)

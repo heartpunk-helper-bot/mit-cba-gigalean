@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f0f3383da8af888d6841bfc0456c156e61e21386`
 - **Formal Proof Files:** `28` (out of `71` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__Dot4.jsonl.gz` (517 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `885.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-01-02T00:03:54Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

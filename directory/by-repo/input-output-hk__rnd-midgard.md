@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `98151eb90e113e7cab6870bd6379d2044f7e50cb`
 - **Formal Proof Files:** `139` (out of `182` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/input-output-hk__rnd-midgard.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `13.83 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-06-05T08:43:02Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

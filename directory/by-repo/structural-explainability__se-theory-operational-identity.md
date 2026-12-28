@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fae59ae3433ed36a6cbe0c68b95d4b009f97e98c`
 - **Formal Proof Files:** `21` (out of `94` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/structural-explainability__se-theory-operational-identity.jsonl.gz` (468 B)
-- **Upstream Git Size:** `381.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T19:05:28Z`
+- **Upstream Git Size:** `416.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T12:31:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

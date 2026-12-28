@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `842f6717dab26033c1fbed3eb46ce7307825f05a`
 - **Formal Proof Files:** `179` (out of `336` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/heartpunk__learnability.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `20.12 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-03-25T01:34:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

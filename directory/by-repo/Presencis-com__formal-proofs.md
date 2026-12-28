@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7937cb93bda13458e098842c5d641f6c923de9ae`
 - **Formal Proof Files:** `70` (out of `108` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Presencis-com__formal-proofs.jsonl.gz` (1003 B)
-- **Upstream Git Size:** `485.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-26T08:23:22Z`
+- **Upstream Git Size:** `575.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T12:24:52Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — No finite non-complete chordal graph is minimally t-tough for any t > 1.
 
 ## Agent Commands

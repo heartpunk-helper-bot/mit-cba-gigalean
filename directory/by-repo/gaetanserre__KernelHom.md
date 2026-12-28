@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `37dce0d3af739a177be750470e51fdb263d6bacb`
 - **Formal Proof Files:** `37` (out of `69` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gaetanserre__KernelHom.jsonl.gz` (682 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `279.04 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-19T16:43:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

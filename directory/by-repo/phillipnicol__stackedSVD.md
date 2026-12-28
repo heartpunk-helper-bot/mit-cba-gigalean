@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `212978d9689462d9f34505751d8233850e1ee587`
 - **Formal Proof Files:** `237` (out of `423` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/phillipnicol__stackedSVD.jsonl.gz` (2.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `9.02 MB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-09-22T20:28:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

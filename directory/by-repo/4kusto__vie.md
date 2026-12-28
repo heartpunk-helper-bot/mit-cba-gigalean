@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f7dd127996bf4dc670f4bdca0f75edabf602151a`
 - **Formal Proof Files:** `85` (out of `114` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/4kusto__vie.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc4` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `723.0 KB` | **Stars:** `3` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc4` | **Last Pushed:** `2026-05-25T07:35:39Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

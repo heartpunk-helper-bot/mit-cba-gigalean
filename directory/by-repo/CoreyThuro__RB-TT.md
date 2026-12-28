@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a27ea85d2d41f4b085920a235b37eaf190189852`
 - **Formal Proof Files:** `32` (out of `57` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CoreyThuro__RB-TT.jsonl.gz` (703 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.30 MB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-05-18T01:54:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

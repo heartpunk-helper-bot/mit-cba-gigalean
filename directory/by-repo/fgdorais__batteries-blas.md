@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9875717c490391a6d684081fc927072bef3dc8a2`
 - **Formal Proof Files:** `160` (out of `184` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__batteries-blas.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `21.28 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-28T12:09:00Z`
+- **Upstream Git Size:** `21.29 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-28T12:24:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
