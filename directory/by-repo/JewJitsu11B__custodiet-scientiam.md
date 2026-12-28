@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/JewJitsu11B/custodiet-scientiam
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1146c8d8bfaff98517aafa328e5285265f97723b`
-- **Formal Proof Files:** `335` (out of `3,965` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `bdd6f90addd0e23049660244e7c7ec5d627e4647`
+- **Formal Proof Files:** `335` (out of `3,975` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JewJitsu11B__custodiet-scientiam.jsonl.gz` (4.5 KB)
-- **Upstream Git Size:** `225.47 MB` | **Stars:** `3` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T07:05:53Z`
+- **Upstream Git Size:** `225.50 MB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T22:08:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -49,21 +49,21 @@ python3 scripts/gigalean.py fetch JewJitsu11B/custodiet-scientiam --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`challenges/custodes/Custodes_Algebra_Gluing.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/1146c8d8bfaff98517aafa328e5285265f97723b/challenges/custodes/Custodes_Algebra_Gluing.lean)
-- `algebra`: [`challenges/custodes/Custodes_Algebra_GluingExamples.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/1146c8d8bfaff98517aafa328e5285265f97723b/challenges/custodes/Custodes_Algebra_GluingExamples.lean)
-- `algebra`: [`challenges/custodes/Custodes_Algebra_Hurwitz.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/1146c8d8bfaff98517aafa328e5285265f97723b/challenges/custodes/Custodes_Algebra_Hurwitz.lean)
-- `category-theory`: [`challenges/custodes/Custodes_Algebra_NonAbelian.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/1146c8d8bfaff98517aafa328e5285265f97723b/challenges/custodes/Custodes_Algebra_NonAbelian.lean)
-- `category-theory`: [`challenges/custodes/Custodes_Algebra_NonAbelianExamples.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/1146c8d8bfaff98517aafa328e5285265f97723b/challenges/custodes/Custodes_Algebra_NonAbelianExamples.lean)
-- `category-theory`: [`challenges/custodes/Custodes_Algebra_NonAbelianSphere.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/1146c8d8bfaff98517aafa328e5285265f97723b/challenges/custodes/Custodes_Algebra_NonAbelianSphere.lean)
-- `computer-science-verification`: [`gates/fixtures/famcheck/fail_sat_checker_hint_later/checker.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/1146c8d8bfaff98517aafa328e5285265f97723b/gates/fixtures/famcheck/fail_sat_checker_hint_later/checker.lean)
-- `computer-science-verification`: [`gates/fixtures/famcheck/fail_sat_checker_no_empty/checker.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/1146c8d8bfaff98517aafa328e5285265f97723b/gates/fixtures/famcheck/fail_sat_checker_no_empty/checker.lean)
-- `geometry-topology`: [`challenges/custodes/Custodes_Matrix_RP2Simplicial.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/1146c8d8bfaff98517aafa328e5285265f97723b/challenges/custodes/Custodes_Matrix_RP2Simplicial.lean)
-- `information-game-theory`: [`gates/fixtures/famcheck/fail_arrow_generator_iia_tautology/checker.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/1146c8d8bfaff98517aafa328e5285265f97723b/gates/fixtures/famcheck/fail_arrow_generator_iia_tautology/checker.lean)
-- `information-game-theory`: [`gates/fixtures/famcheck/fail_arrow_generator_one_cycle/checker.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/1146c8d8bfaff98517aafa328e5285265f97723b/gates/fixtures/famcheck/fail_arrow_generator_one_cycle/checker.lean)
-- `information-game-theory`: [`gates/fixtures/famcheck/fail_voting_checker_tie_wins/checker.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/1146c8d8bfaff98517aafa328e5285265f97723b/gates/fixtures/famcheck/fail_voting_checker_tie_wins/checker.lean)
-- `linear-representation`: [`challenges/custodes/Custodes_Algebra_NonAbelianLie.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/1146c8d8bfaff98517aafa328e5285265f97723b/challenges/custodes/Custodes_Algebra_NonAbelianLie.lean)
-- `linear-representation`: [`challenges/custodes/Custodes_Algebra_NonAbelianLieExamples.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/1146c8d8bfaff98517aafa328e5285265f97723b/challenges/custodes/Custodes_Algebra_NonAbelianLieExamples.lean)
-- `linear-representation`: [`challenges/custodes/Custodes_Matrix_Basic.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/1146c8d8bfaff98517aafa328e5285265f97723b/challenges/custodes/Custodes_Matrix_Basic.lean)
-- `optimization-numerical`: [`challenges/custodes/Custodes_Scalar_QI.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/1146c8d8bfaff98517aafa328e5285265f97723b/challenges/custodes/Custodes_Scalar_QI.lean)
-- `optimization-numerical`: [`challenges/custodes/Custodes_Topology_CP2.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/1146c8d8bfaff98517aafa328e5285265f97723b/challenges/custodes/Custodes_Topology_CP2.lean)
-- `optimization-numerical`: [`challenges/custodes/Custodes_Topology_CP2_Data.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/1146c8d8bfaff98517aafa328e5285265f97723b/challenges/custodes/Custodes_Topology_CP2_Data.lean)
+- `algebra`: [`challenges/custodes/Custodes_Algebra_Gluing.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/bdd6f90addd0e23049660244e7c7ec5d627e4647/challenges/custodes/Custodes_Algebra_Gluing.lean)
+- `algebra`: [`challenges/custodes/Custodes_Algebra_GluingExamples.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/bdd6f90addd0e23049660244e7c7ec5d627e4647/challenges/custodes/Custodes_Algebra_GluingExamples.lean)
+- `algebra`: [`challenges/custodes/Custodes_Algebra_Hurwitz.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/bdd6f90addd0e23049660244e7c7ec5d627e4647/challenges/custodes/Custodes_Algebra_Hurwitz.lean)
+- `category-theory`: [`challenges/custodes/Custodes_Algebra_NonAbelian.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/bdd6f90addd0e23049660244e7c7ec5d627e4647/challenges/custodes/Custodes_Algebra_NonAbelian.lean)
+- `category-theory`: [`challenges/custodes/Custodes_Algebra_NonAbelianExamples.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/bdd6f90addd0e23049660244e7c7ec5d627e4647/challenges/custodes/Custodes_Algebra_NonAbelianExamples.lean)
+- `category-theory`: [`challenges/custodes/Custodes_Algebra_NonAbelianSphere.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/bdd6f90addd0e23049660244e7c7ec5d627e4647/challenges/custodes/Custodes_Algebra_NonAbelianSphere.lean)
+- `computer-science-verification`: [`gates/fixtures/famcheck/fail_sat_checker_hint_later/checker.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/bdd6f90addd0e23049660244e7c7ec5d627e4647/gates/fixtures/famcheck/fail_sat_checker_hint_later/checker.lean)
+- `computer-science-verification`: [`gates/fixtures/famcheck/fail_sat_checker_no_empty/checker.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/bdd6f90addd0e23049660244e7c7ec5d627e4647/gates/fixtures/famcheck/fail_sat_checker_no_empty/checker.lean)
+- `geometry-topology`: [`challenges/custodes/Custodes_Matrix_RP2Simplicial.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/bdd6f90addd0e23049660244e7c7ec5d627e4647/challenges/custodes/Custodes_Matrix_RP2Simplicial.lean)
+- `information-game-theory`: [`gates/fixtures/famcheck/fail_arrow_generator_iia_tautology/checker.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/bdd6f90addd0e23049660244e7c7ec5d627e4647/gates/fixtures/famcheck/fail_arrow_generator_iia_tautology/checker.lean)
+- `information-game-theory`: [`gates/fixtures/famcheck/fail_arrow_generator_one_cycle/checker.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/bdd6f90addd0e23049660244e7c7ec5d627e4647/gates/fixtures/famcheck/fail_arrow_generator_one_cycle/checker.lean)
+- `information-game-theory`: [`gates/fixtures/famcheck/fail_voting_checker_tie_wins/checker.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/bdd6f90addd0e23049660244e7c7ec5d627e4647/gates/fixtures/famcheck/fail_voting_checker_tie_wins/checker.lean)
+- `linear-representation`: [`challenges/custodes/Custodes_Algebra_NonAbelianLie.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/bdd6f90addd0e23049660244e7c7ec5d627e4647/challenges/custodes/Custodes_Algebra_NonAbelianLie.lean)
+- `linear-representation`: [`challenges/custodes/Custodes_Algebra_NonAbelianLieExamples.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/bdd6f90addd0e23049660244e7c7ec5d627e4647/challenges/custodes/Custodes_Algebra_NonAbelianLieExamples.lean)
+- `linear-representation`: [`challenges/custodes/Custodes_Matrix_Basic.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/bdd6f90addd0e23049660244e7c7ec5d627e4647/challenges/custodes/Custodes_Matrix_Basic.lean)
+- `optimization-numerical`: [`challenges/custodes/Custodes_Scalar_QI.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/bdd6f90addd0e23049660244e7c7ec5d627e4647/challenges/custodes/Custodes_Scalar_QI.lean)
+- `optimization-numerical`: [`challenges/custodes/Custodes_Topology_CP2.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/bdd6f90addd0e23049660244e7c7ec5d627e4647/challenges/custodes/Custodes_Topology_CP2.lean)
+- `optimization-numerical`: [`challenges/custodes/Custodes_Topology_CP2_Data.lean`](https://github.com/JewJitsu11B/custodiet-scientiam/blob/bdd6f90addd0e23049660244e7c7ec5d627e4647/challenges/custodes/Custodes_Topology_CP2_Data.lean)

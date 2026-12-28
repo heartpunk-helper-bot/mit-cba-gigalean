@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7200d4a8e63e62fb9536a98850521fbffcd50bf4`
 - **Formal Proof Files:** `5,779` (out of `35,604` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mxym__math.jsonl.gz` (77.3 KB)
-- **Upstream Git Size:** `598.21 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Upstream Git Size:** `598.38 MB` | **Stars:** `3` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:57:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

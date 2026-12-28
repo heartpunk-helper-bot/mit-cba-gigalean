@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/error-wtf/beweise
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1b0bd144de45efa8c18fe7ce197d083f594026b4`
+- **Pinned Commit (`main`):** `c28525d6978f57cb1849688e8c33d683d9242eeb`
 - **Formal Proof Files:** `2,575` (out of `11,537` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/error-wtf__beweise.jsonl.gz` (43.6 KB)
-- **Upstream Git Size:** `74.83 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:06:21Z`
+- **Upstream Git Size:** `75.63 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:31:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch error-wtf/beweise --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`docs/ssz-v31/V31Field.lean`](https://github.com/error-wtf/beweise/blob/1b0bd144de45efa8c18fe7ce197d083f594026b4/docs/ssz-v31/V31Field.lean)
-- `algebra`: [`docs/ssz-v35/V35Polynomial.lean`](https://github.com/error-wtf/beweise/blob/1b0bd144de45efa8c18fe7ce197d083f594026b4/docs/ssz-v35/V35Polynomial.lean)
-- `algebra`: [`eigen/ssz/ergaenzungen/operatoren/2832fca2757d/CheckMultiField.lean`](https://github.com/error-wtf/beweise/blob/1b0bd144de45efa8c18fe7ce197d083f594026b4/eigen/ssz/ergaenzungen/operatoren/2832fca2757d/CheckMultiField.lean)
-- `algebraic-geometry`: [`docs/rh-green-v7/TruncatedMoebiusDivisorSeam.lean`](https://github.com/error-wtf/beweise/blob/1b0bd144de45efa8c18fe7ce197d083f594026b4/docs/rh-green-v7/TruncatedMoebiusDivisorSeam.lean)
-- `algebraic-geometry`: [`docs/rh-green-v8/LargeDivisorNoGoAndBridge.lean`](https://github.com/error-wtf/beweise/blob/1b0bd144de45efa8c18fe7ce197d083f594026b4/docs/rh-green-v8/LargeDivisorNoGoAndBridge.lean)
-- `algebraic-geometry`: [`docs/rh-green-v8/SmallDivisorPowerClosure.lean`](https://github.com/error-wtf/beweise/blob/1b0bd144de45efa8c18fe7ce197d083f594026b4/docs/rh-green-v8/SmallDivisorPowerClosure.lean)
-- `analysis`: [`docs/rh-green-v11-b3/LocalAskTorusFourier.lean`](https://github.com/error-wtf/beweise/blob/1b0bd144de45efa8c18fe7ce197d083f594026b4/docs/rh-green-v11-b3/LocalAskTorusFourier.lean)
-- `analysis`: [`docs/rh-green-v11-b5/FrobDiffOperator.lean`](https://github.com/error-wtf/beweise/blob/1b0bd144de45efa8c18fe7ce197d083f594026b4/docs/rh-green-v11-b5/FrobDiffOperator.lean)
-- `analysis`: [`docs/rh-green-v5/FourierPerturbationStability.lean`](https://github.com/error-wtf/beweise/blob/1b0bd144de45efa8c18fe7ce197d083f594026b4/docs/rh-green-v5/FourierPerturbationStability.lean)
-- `combinatorics`: [`docs/rh-green-v11-b1/RationalTwistedLattice.lean`](https://github.com/error-wtf/beweise/blob/1b0bd144de45efa8c18fe7ce197d083f594026b4/docs/rh-green-v11-b1/RationalTwistedLattice.lean)
-- `combinatorics`: [`docs/rh-green-v11-b2/GraphLiftPrimitive.lean`](https://github.com/error-wtf/beweise/blob/1b0bd144de45efa8c18fe7ce197d083f594026b4/docs/rh-green-v11-b2/GraphLiftPrimitive.lean)
-- `combinatorics`: [`eigen/ssz-verwandt/abschluss-und-kondition/7c97ccf12681/GraphParity.lean`](https://github.com/error-wtf/beweise/blob/1b0bd144de45efa8c18fe7ce197d083f594026b4/eigen/ssz-verwandt/abschluss-und-kondition/7c97ccf12681/GraphParity.lean)
-- `formalized-papers-general`: [`docs/rh-green-v11-b1/CheckB1.lean`](https://github.com/error-wtf/beweise/blob/1b0bd144de45efa8c18fe7ce197d083f594026b4/docs/rh-green-v11-b1/CheckB1.lean)
-- `formalized-papers-general`: [`docs/rh-green-v11-b1/RationalFamilyHeight.lean`](https://github.com/error-wtf/beweise/blob/1b0bd144de45efa8c18fe7ce197d083f594026b4/docs/rh-green-v11-b1/RationalFamilyHeight.lean)
-- `formalized-papers-general`: [`docs/rh-green-v11-b1/RationalProductFormula.lean`](https://github.com/error-wtf/beweise/blob/1b0bd144de45efa8c18fe7ce197d083f594026b4/docs/rh-green-v11-b1/RationalProductFormula.lean)
-- `geometry-topology`: [`docs/ssz-v27/V27Metric.lean`](https://github.com/error-wtf/beweise/blob/1b0bd144de45efa8c18fe7ce197d083f594026b4/docs/ssz-v27/V27Metric.lean)
-- `geometry-topology`: [`docs/ssz-v32/V32Metric.lean`](https://github.com/error-wtf/beweise/blob/1b0bd144de45efa8c18fe7ce197d083f594026b4/docs/ssz-v32/V32Metric.lean)
-- `geometry-topology`: [`forschung/fassungen-korrigiert/2026-12-11/SSZ-GM-Korrektur/korrektur/M1CubicFieldCompactness.lean`](https://github.com/error-wtf/beweise/blob/1b0bd144de45efa8c18fe7ce197d083f594026b4/forschung/fassungen-korrigiert/2026-12-11/SSZ-GM-Korrektur/korrektur/M1CubicFieldCompactness.lean)
+- `algebra`: [`docs/ssz-v31/V31Field.lean`](https://github.com/error-wtf/beweise/blob/c28525d6978f57cb1849688e8c33d683d9242eeb/docs/ssz-v31/V31Field.lean)
+- `algebra`: [`docs/ssz-v35/V35Polynomial.lean`](https://github.com/error-wtf/beweise/blob/c28525d6978f57cb1849688e8c33d683d9242eeb/docs/ssz-v35/V35Polynomial.lean)
+- `algebra`: [`eigen/ssz/ergaenzungen/operatoren/2832fca2757d/CheckMultiField.lean`](https://github.com/error-wtf/beweise/blob/c28525d6978f57cb1849688e8c33d683d9242eeb/eigen/ssz/ergaenzungen/operatoren/2832fca2757d/CheckMultiField.lean)
+- `algebraic-geometry`: [`docs/rh-green-v7/TruncatedMoebiusDivisorSeam.lean`](https://github.com/error-wtf/beweise/blob/c28525d6978f57cb1849688e8c33d683d9242eeb/docs/rh-green-v7/TruncatedMoebiusDivisorSeam.lean)
+- `algebraic-geometry`: [`docs/rh-green-v8/LargeDivisorNoGoAndBridge.lean`](https://github.com/error-wtf/beweise/blob/c28525d6978f57cb1849688e8c33d683d9242eeb/docs/rh-green-v8/LargeDivisorNoGoAndBridge.lean)
+- `algebraic-geometry`: [`docs/rh-green-v8/SmallDivisorPowerClosure.lean`](https://github.com/error-wtf/beweise/blob/c28525d6978f57cb1849688e8c33d683d9242eeb/docs/rh-green-v8/SmallDivisorPowerClosure.lean)
+- `analysis`: [`docs/rh-green-v11-b3/LocalAskTorusFourier.lean`](https://github.com/error-wtf/beweise/blob/c28525d6978f57cb1849688e8c33d683d9242eeb/docs/rh-green-v11-b3/LocalAskTorusFourier.lean)
+- `analysis`: [`docs/rh-green-v11-b5/FrobDiffOperator.lean`](https://github.com/error-wtf/beweise/blob/c28525d6978f57cb1849688e8c33d683d9242eeb/docs/rh-green-v11-b5/FrobDiffOperator.lean)
+- `analysis`: [`docs/rh-green-v5/FourierPerturbationStability.lean`](https://github.com/error-wtf/beweise/blob/c28525d6978f57cb1849688e8c33d683d9242eeb/docs/rh-green-v5/FourierPerturbationStability.lean)
+- `combinatorics`: [`docs/rh-green-v11-b1/RationalTwistedLattice.lean`](https://github.com/error-wtf/beweise/blob/c28525d6978f57cb1849688e8c33d683d9242eeb/docs/rh-green-v11-b1/RationalTwistedLattice.lean)
+- `combinatorics`: [`docs/rh-green-v11-b2/GraphLiftPrimitive.lean`](https://github.com/error-wtf/beweise/blob/c28525d6978f57cb1849688e8c33d683d9242eeb/docs/rh-green-v11-b2/GraphLiftPrimitive.lean)
+- `combinatorics`: [`eigen/ssz-verwandt/abschluss-und-kondition/7c97ccf12681/GraphParity.lean`](https://github.com/error-wtf/beweise/blob/c28525d6978f57cb1849688e8c33d683d9242eeb/eigen/ssz-verwandt/abschluss-und-kondition/7c97ccf12681/GraphParity.lean)
+- `formalized-papers-general`: [`docs/rh-green-v11-b1/CheckB1.lean`](https://github.com/error-wtf/beweise/blob/c28525d6978f57cb1849688e8c33d683d9242eeb/docs/rh-green-v11-b1/CheckB1.lean)
+- `formalized-papers-general`: [`docs/rh-green-v11-b1/RationalFamilyHeight.lean`](https://github.com/error-wtf/beweise/blob/c28525d6978f57cb1849688e8c33d683d9242eeb/docs/rh-green-v11-b1/RationalFamilyHeight.lean)
+- `formalized-papers-general`: [`docs/rh-green-v11-b1/RationalProductFormula.lean`](https://github.com/error-wtf/beweise/blob/c28525d6978f57cb1849688e8c33d683d9242eeb/docs/rh-green-v11-b1/RationalProductFormula.lean)
+- `geometry-topology`: [`docs/ssz-v27/V27Metric.lean`](https://github.com/error-wtf/beweise/blob/c28525d6978f57cb1849688e8c33d683d9242eeb/docs/ssz-v27/V27Metric.lean)
+- `geometry-topology`: [`docs/ssz-v32/V32Metric.lean`](https://github.com/error-wtf/beweise/blob/c28525d6978f57cb1849688e8c33d683d9242eeb/docs/ssz-v32/V32Metric.lean)
+- `geometry-topology`: [`forschung/fassungen-korrigiert/2026-12-11/SSZ-GM-Korrektur/korrektur/M1CubicFieldCompactness.lean`](https://github.com/error-wtf/beweise/blob/c28525d6978f57cb1849688e8c33d683d9242eeb/forschung/fassungen-korrigiert/2026-12-11/SSZ-GM-Korrektur/korrektur/M1CubicFieldCompactness.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/a16z/binary-jolt
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d73ff08bfa547510ab75260f16bacc932f763b8e`
-- **Formal Proof Files:** `3,069` (out of `6,656` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `954a7430ce4de9aeb60768abb5051112b05cad77`
+- **Formal Proof Files:** `3,069` (out of `6,588` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/a16z__binary-jolt.jsonl.gz` (35.5 KB)
-- **Upstream Git Size:** `56.03 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:00:43Z`
+- **Upstream Git Size:** `57.43 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:31:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch a16z/binary-jolt --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`BinaryJoltQed/BinaryJoltQed/Piop/Binary/Proofs/BooleanIncrement.lean`](https://github.com/a16z/binary-jolt/blob/d73ff08bfa547510ab75260f16bacc932f763b8e/BinaryJoltQed/BinaryJoltQed/Piop/Binary/Proofs/BooleanIncrement.lean)
-- `algebra`: [`BinaryJoltQed/BinaryJoltQed/Piop/Binary/Proofs/Field.lean`](https://github.com/a16z/binary-jolt/blob/d73ff08bfa547510ab75260f16bacc932f763b8e/BinaryJoltQed/BinaryJoltQed/Piop/Binary/Proofs/Field.lean)
-- `algebra`: [`BinaryJoltQed/BinaryJoltQed/Piop/Binary/Proofs/HighBoolean.lean`](https://github.com/a16z/binary-jolt/blob/d73ff08bfa547510ab75260f16bacc932f763b8e/BinaryJoltQed/BinaryJoltQed/Piop/Binary/Proofs/HighBoolean.lean)
-- `algebraic-geometry`: [`BinaryJoltQed/BinaryJoltQed/Verifier/Commitment/Scheme.lean`](https://github.com/a16z/binary-jolt/blob/d73ff08bfa547510ab75260f16bacc932f763b8e/BinaryJoltQed/BinaryJoltQed/Verifier/Commitment/Scheme.lean)
-- `combinatorics`: [`BinaryJoltQed/BinaryJoltQed/Ext/Keccak/Proofs/Permutation.lean`](https://github.com/a16z/binary-jolt/blob/d73ff08bfa547510ab75260f16bacc932f763b8e/BinaryJoltQed/BinaryJoltQed/Ext/Keccak/Proofs/Permutation.lean)
-- `combinatorics`: [`BinaryJoltQed/BinaryJoltQed/Piop/Composition/Proofs/Reduction/CoreMatching.lean`](https://github.com/a16z/binary-jolt/blob/d73ff08bfa547510ab75260f16bacc932f763b8e/BinaryJoltQed/BinaryJoltQed/Piop/Composition/Proofs/Reduction/CoreMatching.lean)
-- `combinatorics`: [`BinaryJoltQed/BinaryJoltQed/Piop/Composition/Proofs/Reduction/MatchingLoss.lean`](https://github.com/a16z/binary-jolt/blob/d73ff08bfa547510ab75260f16bacc932f763b8e/BinaryJoltQed/BinaryJoltQed/Piop/Composition/Proofs/Reduction/MatchingLoss.lean)
-- `computer-science-verification`: [`BinaryJoltQed/BinaryJoltQed/Bytecode/Eval.lean`](https://github.com/a16z/binary-jolt/blob/d73ff08bfa547510ab75260f16bacc932f763b8e/BinaryJoltQed/BinaryJoltQed/Bytecode/Eval.lean)
-- `computer-science-verification`: [`BinaryJoltQed/BinaryJoltQed/Bytecode/Flags.lean`](https://github.com/a16z/binary-jolt/blob/d73ff08bfa547510ab75260f16bacc932f763b8e/BinaryJoltQed/BinaryJoltQed/Bytecode/Flags.lean)
-- `computer-science-verification`: [`BinaryJoltQed/BinaryJoltQed/Bytecode/Row.lean`](https://github.com/a16z/binary-jolt/blob/d73ff08bfa547510ab75260f16bacc932f763b8e/BinaryJoltQed/BinaryJoltQed/Bytecode/Row.lean)
-- `formalized-papers-general`: [`BinaryJoltQed/BinaryJoltQed.lean`](https://github.com/a16z/binary-jolt/blob/d73ff08bfa547510ab75260f16bacc932f763b8e/BinaryJoltQed/BinaryJoltQed.lean)
-- `formalized-papers-general`: [`BinaryJoltQed/BinaryJoltQed/Constraints/Run/Defs/Equations.lean`](https://github.com/a16z/binary-jolt/blob/d73ff08bfa547510ab75260f16bacc932f763b8e/BinaryJoltQed/BinaryJoltQed/Constraints/Run/Defs/Equations.lean)
-- `formalized-papers-general`: [`BinaryJoltQed/BinaryJoltQed/Constraints/Run/Defs/Extract.lean`](https://github.com/a16z/binary-jolt/blob/d73ff08bfa547510ab75260f16bacc932f763b8e/BinaryJoltQed/BinaryJoltQed/Constraints/Run/Defs/Extract.lean)
-- `geometry-topology`: [`BinaryJoltQed/BinaryJoltQed/Piop/Composition/Full/Interface/Host/Peel/Affine.lean`](https://github.com/a16z/binary-jolt/blob/d73ff08bfa547510ab75260f16bacc932f763b8e/BinaryJoltQed/BinaryJoltQed/Piop/Composition/Full/Interface/Host/Peel/Affine.lean)
-- `geometry-topology`: [`BinaryJoltQed/BinaryJoltQed/Piop/Keccak/Link/Proofs/BoundaryAffine.lean`](https://github.com/a16z/binary-jolt/blob/d73ff08bfa547510ab75260f16bacc932f763b8e/BinaryJoltQed/BinaryJoltQed/Piop/Keccak/Link/Proofs/BoundaryAffine.lean)
-- `geometry-topology`: [`BinaryJoltQed/BinaryJoltQed/Piop/Reduce/Ports/Defs/Ported/Link/AffineChunks.lean`](https://github.com/a16z/binary-jolt/blob/d73ff08bfa547510ab75260f16bacc932f763b8e/BinaryJoltQed/BinaryJoltQed/Piop/Reduce/Ports/Defs/Ported/Link/AffineChunks.lean)
-- `hardware-circuits-zk`: [`BinaryJoltQed/BinaryJoltQed/Lane/Adder.lean`](https://github.com/a16z/binary-jolt/blob/d73ff08bfa547510ab75260f16bacc932f763b8e/BinaryJoltQed/BinaryJoltQed/Lane/Adder.lean)
-- `hardware-circuits-zk`: [`BinaryJoltQed/BinaryJoltQed/Piop/Composition/Configured/Proofs/Zicclsm/Link/Pipeline.lean`](https://github.com/a16z/binary-jolt/blob/d73ff08bfa547510ab75260f16bacc932f763b8e/BinaryJoltQed/BinaryJoltQed/Piop/Composition/Configured/Proofs/Zicclsm/Link/Pipeline.lean)
+- `algebra`: [`BinaryJoltQed/BinaryJoltQed/Piop/Binary/Proofs/BooleanIncrement.lean`](https://github.com/a16z/binary-jolt/blob/954a7430ce4de9aeb60768abb5051112b05cad77/BinaryJoltQed/BinaryJoltQed/Piop/Binary/Proofs/BooleanIncrement.lean)
+- `algebra`: [`BinaryJoltQed/BinaryJoltQed/Piop/Binary/Proofs/Field.lean`](https://github.com/a16z/binary-jolt/blob/954a7430ce4de9aeb60768abb5051112b05cad77/BinaryJoltQed/BinaryJoltQed/Piop/Binary/Proofs/Field.lean)
+- `algebra`: [`BinaryJoltQed/BinaryJoltQed/Piop/Binary/Proofs/HighBoolean.lean`](https://github.com/a16z/binary-jolt/blob/954a7430ce4de9aeb60768abb5051112b05cad77/BinaryJoltQed/BinaryJoltQed/Piop/Binary/Proofs/HighBoolean.lean)
+- `algebraic-geometry`: [`BinaryJoltQed/BinaryJoltQed/Verifier/Commitment/Scheme.lean`](https://github.com/a16z/binary-jolt/blob/954a7430ce4de9aeb60768abb5051112b05cad77/BinaryJoltQed/BinaryJoltQed/Verifier/Commitment/Scheme.lean)
+- `combinatorics`: [`BinaryJoltQed/BinaryJoltQed/Ext/Keccak/Proofs/Permutation.lean`](https://github.com/a16z/binary-jolt/blob/954a7430ce4de9aeb60768abb5051112b05cad77/BinaryJoltQed/BinaryJoltQed/Ext/Keccak/Proofs/Permutation.lean)
+- `combinatorics`: [`BinaryJoltQed/BinaryJoltQed/Piop/Composition/Proofs/Reduction/CoreMatching.lean`](https://github.com/a16z/binary-jolt/blob/954a7430ce4de9aeb60768abb5051112b05cad77/BinaryJoltQed/BinaryJoltQed/Piop/Composition/Proofs/Reduction/CoreMatching.lean)
+- `combinatorics`: [`BinaryJoltQed/BinaryJoltQed/Piop/Composition/Proofs/Reduction/MatchingLoss.lean`](https://github.com/a16z/binary-jolt/blob/954a7430ce4de9aeb60768abb5051112b05cad77/BinaryJoltQed/BinaryJoltQed/Piop/Composition/Proofs/Reduction/MatchingLoss.lean)
+- `computer-science-verification`: [`BinaryJoltQed/BinaryJoltQed/Bytecode/Eval.lean`](https://github.com/a16z/binary-jolt/blob/954a7430ce4de9aeb60768abb5051112b05cad77/BinaryJoltQed/BinaryJoltQed/Bytecode/Eval.lean)
+- `computer-science-verification`: [`BinaryJoltQed/BinaryJoltQed/Bytecode/Flags.lean`](https://github.com/a16z/binary-jolt/blob/954a7430ce4de9aeb60768abb5051112b05cad77/BinaryJoltQed/BinaryJoltQed/Bytecode/Flags.lean)
+- `computer-science-verification`: [`BinaryJoltQed/BinaryJoltQed/Bytecode/Row.lean`](https://github.com/a16z/binary-jolt/blob/954a7430ce4de9aeb60768abb5051112b05cad77/BinaryJoltQed/BinaryJoltQed/Bytecode/Row.lean)
+- `formalized-papers-general`: [`BinaryJoltQed/BinaryJoltQed.lean`](https://github.com/a16z/binary-jolt/blob/954a7430ce4de9aeb60768abb5051112b05cad77/BinaryJoltQed/BinaryJoltQed.lean)
+- `formalized-papers-general`: [`BinaryJoltQed/BinaryJoltQed/Constraints/Run/Defs/Equations.lean`](https://github.com/a16z/binary-jolt/blob/954a7430ce4de9aeb60768abb5051112b05cad77/BinaryJoltQed/BinaryJoltQed/Constraints/Run/Defs/Equations.lean)
+- `formalized-papers-general`: [`BinaryJoltQed/BinaryJoltQed/Constraints/Run/Defs/Extract.lean`](https://github.com/a16z/binary-jolt/blob/954a7430ce4de9aeb60768abb5051112b05cad77/BinaryJoltQed/BinaryJoltQed/Constraints/Run/Defs/Extract.lean)
+- `geometry-topology`: [`BinaryJoltQed/BinaryJoltQed/Piop/Composition/Full/Interface/Host/Peel/Affine.lean`](https://github.com/a16z/binary-jolt/blob/954a7430ce4de9aeb60768abb5051112b05cad77/BinaryJoltQed/BinaryJoltQed/Piop/Composition/Full/Interface/Host/Peel/Affine.lean)
+- `geometry-topology`: [`BinaryJoltQed/BinaryJoltQed/Piop/Keccak/Link/Proofs/BoundaryAffine.lean`](https://github.com/a16z/binary-jolt/blob/954a7430ce4de9aeb60768abb5051112b05cad77/BinaryJoltQed/BinaryJoltQed/Piop/Keccak/Link/Proofs/BoundaryAffine.lean)
+- `geometry-topology`: [`BinaryJoltQed/BinaryJoltQed/Piop/Reduce/Ports/Defs/Ported/Link/AffineChunks.lean`](https://github.com/a16z/binary-jolt/blob/954a7430ce4de9aeb60768abb5051112b05cad77/BinaryJoltQed/BinaryJoltQed/Piop/Reduce/Ports/Defs/Ported/Link/AffineChunks.lean)
+- `hardware-circuits-zk`: [`BinaryJoltQed/BinaryJoltQed/Lane/Adder.lean`](https://github.com/a16z/binary-jolt/blob/954a7430ce4de9aeb60768abb5051112b05cad77/BinaryJoltQed/BinaryJoltQed/Lane/Adder.lean)
+- `hardware-circuits-zk`: [`BinaryJoltQed/BinaryJoltQed/Piop/Composition/Configured/Proofs/Zicclsm/Link/Pipeline.lean`](https://github.com/a16z/binary-jolt/blob/954a7430ce4de9aeb60768abb5051112b05cad77/BinaryJoltQed/BinaryJoltQed/Piop/Composition/Configured/Proofs/Zicclsm/Link/Pipeline.lean)

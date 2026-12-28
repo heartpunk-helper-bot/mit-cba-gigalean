@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8e44ade45a042a6d99c11d91a994e4d4cc78de59`
 - **Formal Proof Files:** `469` (out of `2,042` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dovvnloading__loops-research-archive.jsonl.gz` (6.1 KB)
-- **Upstream Git Size:** `68.78 MB` | **Stars:** `1` | **License:** `CC0-1.0`
+- **Upstream Git Size:** `68.92 MB` | **Stars:** `1` | **License:** `CC0-1.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-27T18:13:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
