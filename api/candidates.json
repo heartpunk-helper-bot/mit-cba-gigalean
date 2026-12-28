@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-28T04:12:39Z",
+  "checked_at_utc": "2026-12-28T06:54:28Z",
   "lookback_days": 14,
-  "candidate_count": 60,
+  "candidate_count": 54,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -52,17 +52,6 @@
         "estimated_jaccard": 0.90625
       },
       "head_sha": "30008a56323ef7cd138ce4d291ec86d2920cfc46"
-    },
-    {
-      "full_name": "formal-applied-math/mathfinlib",
-      "html_url": "https://github.com/formal-applied-math/mathfinlib",
-      "stars": 71,
-      "default_branch": "main",
-      "pushed_at": "2026-12-27T11:04:57Z",
-      "description": "The Lean Financial Mathematics Library",
-      "suggested_domain": "probability-statistics",
-      "discovery_source": "reservoir_index",
-      "head_sha": "ded741cd67446124f1656762a7bd61e89f4ae514"
     },
     {
       "full_name": "agenticsnz/unsorry",
@@ -278,17 +267,6 @@
       "head_sha": "cfc2b190e9c4f176cedb7d1971f518cff6da97b7"
     },
     {
-      "full_name": "eunomia-bpf/rupti",
-      "html_url": "https://github.com/eunomia-bpf/rupti",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-28T00:27:52Z",
-      "description": "Drop in CUPTI replacement in rust, Formally verified, and much faster",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "47f0d88dedbb9d55ea7cc9b02b85ff28e5d48932"
-    },
-    {
       "full_name": "anotb/collatz-density-87",
       "html_url": "https://github.com/anotb/collatz-density-87",
       "default_branch": "main",
@@ -445,36 +423,11 @@
       "html_url": "https://github.com/asterinas/vostd-machcsl",
       "stars": 2,
       "default_branch": "main",
-      "pushed_at": "2026-12-28T03:47:40Z",
+      "pushed_at": "2026-12-28T05:47:05Z",
       "description": "Hardware-level verification for Asterinas OSTD with concurrent separation logic",
       "suggested_domain": "hardware-circuits-zk",
       "discovery_source": "github_search",
       "head_sha": "65abf942a09bfe44136f6986a880da72c85a5a07"
-    },
-    {
-      "full_name": "emap-fm/FAA",
-      "html_url": "https://github.com/emap-fm/FAA",
-      "default_branch": "main",
-      "stars": 1,
-      "pushed_at": "2026-10-29T02:10:51Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "emap-fm/FAA",
-        "head_sha": "9d48a99285488c91bcf5112f41a417660a0d3a38",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-10-29T02:10:51Z",
-        "formal_files": 68,
-        "distinct_files": 68,
-        "source_files": 68,
-        "overlaps": "sorrachai/FAA2025",
-        "reference_sha": "4b51be32d9122003635045c599a4c49e56d44099",
-        "estimated_jaccard": 0.890625
-      },
-      "head_sha": "9d48a99285488c91bcf5112f41a417660a0d3a38"
     },
     {
       "full_name": "LucDuponcheelAtGitHub/formal-conjectures",
@@ -1127,71 +1080,29 @@
       "head_sha": "cc4c08cf352415665141ad4763d84bc5c533d69e"
     },
     {
-      "full_name": "idrees2516/binary-jolt",
-      "html_url": "https://github.com/idrees2516/binary-jolt",
-      "default_branch": "main",
+      "full_name": "Layr-Labs/ecdsafail-lean",
+      "html_url": "https://github.com/Layr-Labs/ecdsafail-lean",
+      "default_branch": "master",
       "stars": 1,
-      "pushed_at": "2026-12-27T22:18:48Z",
+      "pushed_at": "2026-12-28T06:23:45Z",
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
       "content_screen": {
-        "full_name": "idrees2516/binary-jolt",
-        "head_sha": "d25ceea3719051252680c41330c21a87160d08fd",
+        "full_name": "Layr-Labs/ecdsafail-lean",
+        "head_sha": "ba9c0d1dd08534da005fbebc176b3a16422be994",
         "status": "review_overlap",
-        "default_branch": "main",
+        "default_branch": "master",
         "stars": 1,
-        "pushed_at": "2026-12-27T22:18:48Z",
-        "formal_files": 3087,
-        "distinct_files": 3087,
-        "source_files": 2972,
-        "overlaps": "a16z/binary-jolt",
-        "reference_sha": "954a7430ce4de9aeb60768abb5051112b05cad77",
-        "estimated_jaccard": 0.984375
+        "pushed_at": "2026-12-28T06:23:45Z",
+        "formal_files": 1589,
+        "distinct_files": 1589,
+        "source_files": 1589,
+        "overlaps": "VerifiedQC/ECDSAAdd",
+        "reference_sha": "bea18783e4274c82631606edcaac969477907715",
+        "estimated_jaccard": 1.0
       },
-      "head_sha": "d25ceea3719051252680c41330c21a87160d08fd"
-    },
-    {
-      "full_name": "schlafly1/mathsearch",
-      "html_url": "https://github.com/schlafly1/mathsearch",
-      "stars": 0,
-      "default_branch": "master",
-      "pushed_at": "2026-12-12T07:23:39Z",
-      "description": "verdict: is this theorem proved in Lean? Searches PaperLib, Mathlib and formal-papers; reports PROVED / CONDITIONAL / FALSE / UNKNOWN with axiom checks",
-      "suggested_domain": "tactics-meta-infrastructure",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Machine Learning for Theorem Proving",
-      "zulip_topic": "tool for searching lean theorems",
-      "zulip_mentions": 1,
-      "head_sha": "436279cad03bbe999408beae88e777c136195779"
-    },
-    {
-      "full_name": "MichaelDevine/mathematics",
-      "html_url": "https://github.com/MichaelDevine/mathematics",
-      "stars": 0,
-      "default_branch": "main",
-      "pushed_at": "2026-12-25T18:34:27Z",
-      "description": "Papers and formally verified proofs by Michael Devine, one directory per paper. Every push requires Michael Devine's explicit permission.",
-      "suggested_domain": "tactics-meta-infrastructure",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Machine Learning for Theorem Proving",
-      "zulip_topic": "Erdős–Gyárfás conjecture (Erdős problem #64)",
-      "zulip_mentions": 1,
-      "head_sha": "b239c400a5b0587b2a935d8c8d8b86235512c0ed"
-    },
-    {
-      "full_name": "physlib-community/physlib-website",
-      "html_url": "https://github.com/physlib-community/physlib-website",
-      "stars": 0,
-      "default_branch": "main",
-      "pushed_at": "2026-12-27T11:03:58Z",
-      "description": "A prototype of a new website for Physlib, the library of formalized physics in Lean 4",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Physlib",
-      "zulip_topic": "Trying to get money for Physlib",
-      "zulip_mentions": 1,
-      "head_sha": "f201c0605af80a114f48c608749aa443f228338f"
+      "head_sha": "ba9c0d1dd08534da005fbebc176b3a16422be994"
     },
     {
       "full_name": "mizar/lean-fmt",
