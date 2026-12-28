@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/glebourh-bzh/Morita-Equivalence
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `afbb9b62203d5b395dbedb064364eb9044c773e2`
+- **Pinned Commit (`master`):** `62c2cea51af5738de1ad7d856cfa0a64a44a40da`
 - **Formal Proof Files:** `26` (out of `52` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/glebourh-bzh__Morita-Equivalence.jsonl.gz` (561 B)
-- **Upstream Git Size:** `1.94 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-27T17:57:28Z`
+- **Upstream Git Size:** `1.96 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-27T18:54:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -36,13 +36,13 @@ python3 scripts/gigalean.py fetch glebourh-bzh/Morita-Equivalence --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Moritaéquivalence/MoritaAlgebra.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/afbb9b62203d5b395dbedb064364eb9044c773e2/Moritaéquivalence/MoritaAlgebra.lean)
-- `category-theory`: [`Moritaéquivalence/Category.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/afbb9b62203d5b395dbedb064364eb9044c773e2/Moritaéquivalence/Category.lean)
-- `formalized-papers-general`: [`Moritaéquivalence.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/afbb9b62203d5b395dbedb064364eb9044c773e2/Moritaéquivalence.lean)
-- `formalized-papers-general`: [`Moritaéquivalence/ABRbimodule.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/afbb9b62203d5b395dbedb064364eb9044c773e2/Moritaéquivalence/ABRbimodule.lean)
-- `formalized-papers-general`: [`Moritaéquivalence/Basic.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/afbb9b62203d5b395dbedb064364eb9044c773e2/Moritaéquivalence/Basic.lean)
-- `geometry-topology`: [`Moritaéquivalence/ProjectiveModule.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/afbb9b62203d5b395dbedb064364eb9044c773e2/Moritaéquivalence/ProjectiveModule.lean)
-- `geometry-topology`: [`Moritaéquivalence/ProjectiveSeparableAlgebra.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/afbb9b62203d5b395dbedb064364eb9044c773e2/Moritaéquivalence/ProjectiveSeparableAlgebra.lean)
-- `linear-representation`: [`Moritaéquivalence/BalancedTensorProduct.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/afbb9b62203d5b395dbedb064364eb9044c773e2/Moritaéquivalence/BalancedTensorProduct.lean)
-- `linear-representation`: [`Moritaéquivalence/RectTensorProduct.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/afbb9b62203d5b395dbedb064364eb9044c773e2/Moritaéquivalence/RectTensorProduct.lean)
-- `linear-representation`: [`Moritaéquivalence/TensorAssociativity.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/afbb9b62203d5b395dbedb064364eb9044c773e2/Moritaéquivalence/TensorAssociativity.lean)
+- `algebra`: [`Moritaéquivalence/MoritaAlgebra.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/62c2cea51af5738de1ad7d856cfa0a64a44a40da/Moritaéquivalence/MoritaAlgebra.lean)
+- `category-theory`: [`Moritaéquivalence/Category.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/62c2cea51af5738de1ad7d856cfa0a64a44a40da/Moritaéquivalence/Category.lean)
+- `formalized-papers-general`: [`Moritaéquivalence.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/62c2cea51af5738de1ad7d856cfa0a64a44a40da/Moritaéquivalence.lean)
+- `formalized-papers-general`: [`Moritaéquivalence/ABRbimodule.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/62c2cea51af5738de1ad7d856cfa0a64a44a40da/Moritaéquivalence/ABRbimodule.lean)
+- `formalized-papers-general`: [`Moritaéquivalence/Basic.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/62c2cea51af5738de1ad7d856cfa0a64a44a40da/Moritaéquivalence/Basic.lean)
+- `geometry-topology`: [`Moritaéquivalence/ProjectiveModule.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/62c2cea51af5738de1ad7d856cfa0a64a44a40da/Moritaéquivalence/ProjectiveModule.lean)
+- `geometry-topology`: [`Moritaéquivalence/ProjectiveSeparableAlgebra.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/62c2cea51af5738de1ad7d856cfa0a64a44a40da/Moritaéquivalence/ProjectiveSeparableAlgebra.lean)
+- `linear-representation`: [`Moritaéquivalence/BalancedTensorProduct.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/62c2cea51af5738de1ad7d856cfa0a64a44a40da/Moritaéquivalence/BalancedTensorProduct.lean)
+- `linear-representation`: [`Moritaéquivalence/RectTensorProduct.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/62c2cea51af5738de1ad7d856cfa0a64a44a40da/Moritaéquivalence/RectTensorProduct.lean)
+- `linear-representation`: [`Moritaéquivalence/TensorAssociativity.lean`](https://github.com/glebourh-bzh/Morita-Equivalence/blob/62c2cea51af5738de1ad7d856cfa0a64a44a40da/Moritaéquivalence/TensorAssociativity.lean)

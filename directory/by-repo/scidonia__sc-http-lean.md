@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/scidonia/sc-http-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cff057467fd38cd71c49d1e35ba64775f06e69f1`
+- **Pinned Commit (`main`):** `705c54b8b8ded60cf364067d30e15096d7cffcb0`
 - **Formal Proof Files:** `442` (out of `683` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/scidonia__sc-http-lean.jsonl.gz` (5.6 KB)
-- **Upstream Git Size:** `60.05 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T15:45:31Z`
+- **Upstream Git Size:** `90.39 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T20:23:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -41,14 +41,14 @@ python3 scripts/gigalean.py fetch scidonia/sc-http-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Http/H3/Field.lean`](https://github.com/scidonia/sc-http-lean/blob/cff057467fd38cd71c49d1e35ba64775f06e69f1/Http/H3/Field.lean)
-- `algebra`: [`packages/http-server-leanin/check/H1PinnedBufferedGroupContract.lean`](https://github.com/scidonia/sc-http-lean/blob/cff057467fd38cd71c49d1e35ba64775f06e69f1/packages/http-server-leanin/check/H1PinnedBufferedGroupContract.lean)
-- `algebra`: [`packages/http-server-leanin/check/H1SharedGroupContract.lean`](https://github.com/scidonia/sc-http-lean/blob/cff057467fd38cd71c49d1e35ba64775f06e69f1/packages/http-server-leanin/check/H1SharedGroupContract.lean)
-- `computer-science-verification`: [`Http/H2/Codec/Hpack/Huffman.lean`](https://github.com/scidonia/sc-http-lean/blob/cff057467fd38cd71c49d1e35ba64775f06e69f1/Http/H2/Codec/Hpack/Huffman.lean)
-- `computer-science-verification`: [`Http/H3/Qpack/Huffman.lean`](https://github.com/scidonia/sc-http-lean/blob/cff057467fd38cd71c49d1e35ba64775f06e69f1/Http/H3/Qpack/Huffman.lean)
-- `computer-science-verification`: [`Http/Protocol.lean`](https://github.com/scidonia/sc-http-lean/blob/cff057467fd38cd71c49d1e35ba64775f06e69f1/Http/Protocol.lean)
-- `formalized-papers-general`: [`Http.lean`](https://github.com/scidonia/sc-http-lean/blob/cff057467fd38cd71c49d1e35ba64775f06e69f1/Http.lean)
-- `formalized-papers-general`: [`Http/Client.lean`](https://github.com/scidonia/sc-http-lean/blob/cff057467fd38cd71c49d1e35ba64775f06e69f1/Http/Client.lean)
-- `formalized-papers-general`: [`Http/Client/Config.lean`](https://github.com/scidonia/sc-http-lean/blob/cff057467fd38cd71c49d1e35ba64775f06e69f1/Http/Client/Config.lean)
-- `linear-representation`: [`packages/http-server-leanin/check/contracts/RouteMatrixApiContract.lean`](https://github.com/scidonia/sc-http-lean/blob/cff057467fd38cd71c49d1e35ba64775f06e69f1/packages/http-server-leanin/check/contracts/RouteMatrixApiContract.lean)
-- `linear-representation`: [`tests/h2/HpackFieldRepresentationContract.lean`](https://github.com/scidonia/sc-http-lean/blob/cff057467fd38cd71c49d1e35ba64775f06e69f1/tests/h2/HpackFieldRepresentationContract.lean)
+- `algebra`: [`Http/H3/Field.lean`](https://github.com/scidonia/sc-http-lean/blob/705c54b8b8ded60cf364067d30e15096d7cffcb0/Http/H3/Field.lean)
+- `algebra`: [`packages/http-server-leanin/check/H1PinnedBufferedGroupContract.lean`](https://github.com/scidonia/sc-http-lean/blob/705c54b8b8ded60cf364067d30e15096d7cffcb0/packages/http-server-leanin/check/H1PinnedBufferedGroupContract.lean)
+- `algebra`: [`packages/http-server-leanin/check/H1SharedGroupContract.lean`](https://github.com/scidonia/sc-http-lean/blob/705c54b8b8ded60cf364067d30e15096d7cffcb0/packages/http-server-leanin/check/H1SharedGroupContract.lean)
+- `computer-science-verification`: [`Http/H2/Codec/Hpack/Huffman.lean`](https://github.com/scidonia/sc-http-lean/blob/705c54b8b8ded60cf364067d30e15096d7cffcb0/Http/H2/Codec/Hpack/Huffman.lean)
+- `computer-science-verification`: [`Http/H3/Qpack/Huffman.lean`](https://github.com/scidonia/sc-http-lean/blob/705c54b8b8ded60cf364067d30e15096d7cffcb0/Http/H3/Qpack/Huffman.lean)
+- `computer-science-verification`: [`Http/Protocol.lean`](https://github.com/scidonia/sc-http-lean/blob/705c54b8b8ded60cf364067d30e15096d7cffcb0/Http/Protocol.lean)
+- `formalized-papers-general`: [`Http.lean`](https://github.com/scidonia/sc-http-lean/blob/705c54b8b8ded60cf364067d30e15096d7cffcb0/Http.lean)
+- `formalized-papers-general`: [`Http/Client.lean`](https://github.com/scidonia/sc-http-lean/blob/705c54b8b8ded60cf364067d30e15096d7cffcb0/Http/Client.lean)
+- `formalized-papers-general`: [`Http/Client/Config.lean`](https://github.com/scidonia/sc-http-lean/blob/705c54b8b8ded60cf364067d30e15096d7cffcb0/Http/Client/Config.lean)
+- `linear-representation`: [`packages/http-server-leanin/check/contracts/RouteMatrixApiContract.lean`](https://github.com/scidonia/sc-http-lean/blob/705c54b8b8ded60cf364067d30e15096d7cffcb0/packages/http-server-leanin/check/contracts/RouteMatrixApiContract.lean)
+- `linear-representation`: [`tests/h2/HpackFieldRepresentationContract.lean`](https://github.com/scidonia/sc-http-lean/blob/705c54b8b8ded60cf364067d30e15096d7cffcb0/tests/h2/HpackFieldRepresentationContract.lean)

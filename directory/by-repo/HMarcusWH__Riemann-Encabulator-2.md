@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/HMarcusWH/Riemann-Encabulator-2
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `46720e925a2a6409241f421b3e2d4d3d325e1765`
+- **Pinned Commit (`main`):** `d8aec001050055fcd77eca3ce668f6d3580a2c91`
 - **Formal Proof Files:** `83` (out of `3,198` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HMarcusWH__Riemann-Encabulator-2.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `21.31 MB` | **Stars:** `18` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T16:11:30Z`
+- **Upstream Git Size:** `21.34 MB` | **Stars:** `19` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T21:20:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -39,16 +39,16 @@ python3 scripts/gigalean.py fetch HMarcusWH/Riemann-Encabulator-2 --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`research/theorems/scale/Ring.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/46720e925a2a6409241f421b3e2d4d3d325e1765/research/theorems/scale/Ring.lean)
-- `analysis`: [`companions/discovery/analysis/composition-lean/Targets.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/46720e925a2a6409241f421b3e2d4d3d325e1765/companions/discovery/analysis/composition-lean/Targets.lean)
-- `analysis`: [`companions/discovery/analysis/composition-lean/source-transfer/Targets.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/46720e925a2a6409241f421b3e2d4d3d325e1765/companions/discovery/analysis/composition-lean/source-transfer/Targets.lean)
-- `analysis`: [`companions/discovery/analysis/composition-lean/source-transfer/verified/Proof.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/46720e925a2a6409241f421b3e2d4d3d325e1765/companions/discovery/analysis/composition-lean/source-transfer/verified/Proof.lean)
-- `computer-science-verification`: [`verification/formal/PortableAffineCheck.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/46720e925a2a6409241f421b3e2d4d3d325e1765/verification/formal/PortableAffineCheck.lean)
-- `computer-science-verification`: [`verification/formal/PortableAffineControls.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/46720e925a2a6409241f421b3e2d4d3d325e1765/verification/formal/PortableAffineControls.lean)
-- `computer-science-verification`: [`verification/formal/PortableBernsteinCheck.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/46720e925a2a6409241f421b3e2d4d3d325e1765/verification/formal/PortableBernsteinCheck.lean)
-- `linear-representation`: [`companions/discovery/formal/Targets.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/46720e925a2a6409241f421b3e2d4d3d325e1765/companions/discovery/formal/Targets.lean)
-- `linear-representation`: [`companions/discovery/formal/attempt01/Proof.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/46720e925a2a6409241f421b3e2d4d3d325e1765/companions/discovery/formal/attempt01/Proof.lean)
-- `linear-representation`: [`companions/discovery/gain-lean/Targets.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/46720e925a2a6409241f421b3e2d4d3d325e1765/companions/discovery/gain-lean/Targets.lean)
-- `tactics-meta-infrastructure`: [`companions/proof-runtime/lean/EncabulatorAffineQuadratic.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/46720e925a2a6409241f421b3e2d4d3d325e1765/companions/proof-runtime/lean/EncabulatorAffineQuadratic.lean)
-- `tactics-meta-infrastructure`: [`companions/proof-runtime/lean/EncabulatorLinearProgram.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/46720e925a2a6409241f421b3e2d4d3d325e1765/companions/proof-runtime/lean/EncabulatorLinearProgram.lean)
-- `tactics-meta-infrastructure`: [`companions/proof-runtime/lean/EncabulatorLinearProgramBounds.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/46720e925a2a6409241f421b3e2d4d3d325e1765/companions/proof-runtime/lean/EncabulatorLinearProgramBounds.lean)
+- `algebra`: [`research/theorems/scale/Ring.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/d8aec001050055fcd77eca3ce668f6d3580a2c91/research/theorems/scale/Ring.lean)
+- `analysis`: [`companions/discovery/analysis/composition-lean/Targets.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/d8aec001050055fcd77eca3ce668f6d3580a2c91/companions/discovery/analysis/composition-lean/Targets.lean)
+- `analysis`: [`companions/discovery/analysis/composition-lean/source-transfer/Targets.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/d8aec001050055fcd77eca3ce668f6d3580a2c91/companions/discovery/analysis/composition-lean/source-transfer/Targets.lean)
+- `analysis`: [`companions/discovery/analysis/composition-lean/source-transfer/verified/Proof.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/d8aec001050055fcd77eca3ce668f6d3580a2c91/companions/discovery/analysis/composition-lean/source-transfer/verified/Proof.lean)
+- `computer-science-verification`: [`verification/formal/PortableAffineCheck.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/d8aec001050055fcd77eca3ce668f6d3580a2c91/verification/formal/PortableAffineCheck.lean)
+- `computer-science-verification`: [`verification/formal/PortableAffineControls.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/d8aec001050055fcd77eca3ce668f6d3580a2c91/verification/formal/PortableAffineControls.lean)
+- `computer-science-verification`: [`verification/formal/PortableBernsteinCheck.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/d8aec001050055fcd77eca3ce668f6d3580a2c91/verification/formal/PortableBernsteinCheck.lean)
+- `linear-representation`: [`companions/discovery/formal/Targets.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/d8aec001050055fcd77eca3ce668f6d3580a2c91/companions/discovery/formal/Targets.lean)
+- `linear-representation`: [`companions/discovery/formal/attempt01/Proof.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/d8aec001050055fcd77eca3ce668f6d3580a2c91/companions/discovery/formal/attempt01/Proof.lean)
+- `linear-representation`: [`companions/discovery/gain-lean/Targets.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/d8aec001050055fcd77eca3ce668f6d3580a2c91/companions/discovery/gain-lean/Targets.lean)
+- `tactics-meta-infrastructure`: [`companions/proof-runtime/lean/EncabulatorAffineQuadratic.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/d8aec001050055fcd77eca3ce668f6d3580a2c91/companions/proof-runtime/lean/EncabulatorAffineQuadratic.lean)
+- `tactics-meta-infrastructure`: [`companions/proof-runtime/lean/EncabulatorLinearProgram.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/d8aec001050055fcd77eca3ce668f6d3580a2c91/companions/proof-runtime/lean/EncabulatorLinearProgram.lean)
+- `tactics-meta-infrastructure`: [`companions/proof-runtime/lean/EncabulatorLinearProgramBounds.lean`](https://github.com/HMarcusWH/Riemann-Encabulator-2/blob/d8aec001050055fcd77eca3ce668f6d3580a2c91/companions/proof-runtime/lean/EncabulatorLinearProgramBounds.lean)

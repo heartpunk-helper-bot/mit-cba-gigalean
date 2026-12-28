@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `164` (out of `188` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/atodorov284__carlitz-ax-schanuel.jsonl.gz` (2.3 KB)
 - **Upstream Git Size:** `1.37 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T11:14:55Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T20:32:55Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Ax–Schanuel for the Carlitz Exponential.
 
 ## Agent Commands

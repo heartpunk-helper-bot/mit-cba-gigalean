@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `07f5d3c9b6a13ef50f8909d20ffa34b7a13f5e09`
 - **Formal Proof Files:** `386` (out of `426` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/haskallcurry__UTMs.jsonl.gz` (3.9 KB)
-- **Upstream Git Size:** `951.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `1.01 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-27T17:50:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

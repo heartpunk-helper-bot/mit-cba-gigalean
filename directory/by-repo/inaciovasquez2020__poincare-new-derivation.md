@@ -1,0 +1,68 @@
+# inaciovasquez2020/poincare-new-derivation
+
+- **Upstream URL:** https://github.com/inaciovasquez2020/poincare-new-derivation
+- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Pinned Commit (`main`):** `b3797595ef519f587f730c62f302d7a23ca26581`
+- **Formal Proof Files:** `527` (out of `911` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/inaciovasquez2020__poincare-new-derivation.jsonl.gz` (7.6 KB)
+- **Upstream Git Size:** `3.55 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T21:04:44Z`
+- **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
+
+## Agent Commands
+```bash
+python3 scripts/gigalean.py search "<query>" --repo inaciovasquez2020/poincare-new-derivation
+python3 scripts/gigalean.py fetch inaciovasquez2020/poincare-new-derivation --dest .cache/checkouts
+```
+
+## Auto-Classified Domains
+| Domain | Files |
+|---|---:|
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 460 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 48 |
+| [`analysis`](../by-domain/analysis.md) | 12 |
+| [`number-theory`](../by-domain/number-theory.md) | 2 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 2 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 1 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 1 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 1 |
+
+## Top Subareas
+| Domain | Subarea | Files |
+|---|---|---:|
+| `tactics-meta-infrastructure` | `lean` | 460 |
+| `geometry-topology` | `research` | 30 |
+| `geometry-topology` | `docs` | 8 |
+| `analysis` | `Poincare` | 7 |
+| `geometry-topology` | `twolift` | 6 |
+| `geometry-topology` | `Root` | 3 |
+| `analysis` | `Root` | 2 |
+| `number-theory` | `docs` | 2 |
+| `optimization-numerical` | `Poincare` | 1 |
+| `tensors-ml-gpu` | `Poincare` | 1 |
+| `theoretical-physics-quantum-gravity` | `Poincare` | 1 |
+| `analysis` | `PoincareNewDerivation` | 1 |
+| `geometry-topology` | `Twolift` | 1 |
+| `analysis` | `docs` | 1 |
+| `analysis` | `research` | 1 |
+| `tensors-ml-gpu` | `research` | 1 |
+| `hardware-circuits-zk` | `twolift` | 1 |
+
+## Sample Module Links (Pinned SHA)
+
+- `analysis`: [`Poincare.lean`](https://github.com/inaciovasquez2020/poincare-new-derivation/blob/b3797595ef519f587f730c62f302d7a23ca26581/Poincare.lean)
+- `analysis`: [`Poincare/CertificateCorrectness.lean`](https://github.com/inaciovasquez2020/poincare-new-derivation/blob/b3797595ef519f587f730c62f302d7a23ca26581/Poincare/CertificateCorrectness.lean)
+- `analysis`: [`Poincare/DecisionProcedure.lean`](https://github.com/inaciovasquez2020/poincare-new-derivation/blob/b3797595ef519f587f730c62f302d7a23ca26581/Poincare/DecisionProcedure.lean)
+- `geometry-topology`: [`Main.lean`](https://github.com/inaciovasquez2020/poincare-new-derivation/blob/b3797595ef519f587f730c62f302d7a23ca26581/Main.lean)
+- `geometry-topology`: [`Twolift.lean`](https://github.com/inaciovasquez2020/poincare-new-derivation/blob/b3797595ef519f587f730c62f302d7a23ca26581/Twolift.lean)
+- `geometry-topology`: [`Twolift/Basic.lean`](https://github.com/inaciovasquez2020/poincare-new-derivation/blob/b3797595ef519f587f730c62f302d7a23ca26581/Twolift/Basic.lean)
+- `hardware-circuits-zk`: [`src/twolift/full_pipeline.lean`](https://github.com/inaciovasquez2020/poincare-new-derivation/blob/b3797595ef519f587f730c62f302d7a23ca26581/src/twolift/full_pipeline.lean)
+- `number-theory`: [`docs/certificates/descent-arithmetic-20261129/DescentArithmetic.lean`](https://github.com/inaciovasquez2020/poincare-new-derivation/blob/b3797595ef519f587f730c62f302d7a23ca26581/docs/certificates/descent-arithmetic-20261129/DescentArithmetic.lean)
+- `number-theory`: [`docs/certificates/g2_parity_bridge_20261127/G2SegmentPartitionBridge.lean`](https://github.com/inaciovasquez2020/poincare-new-derivation/blob/b3797595ef519f587f730c62f302d7a23ca26581/docs/certificates/g2_parity_bridge_20261127/G2SegmentPartitionBridge.lean)
+- `optimization-numerical`: [`Poincare/GreedyDescent.lean`](https://github.com/inaciovasquez2020/poincare-new-derivation/blob/b3797595ef519f587f730c62f302d7a23ca26581/Poincare/GreedyDescent.lean)
+- `tactics-meta-infrastructure`: [`lean/Cyclone/CycleBasisLift.lean`](https://github.com/inaciovasquez2020/poincare-new-derivation/blob/b3797595ef519f587f730c62f302d7a23ca26581/lean/Cyclone/CycleBasisLift.lean)
+- `tactics-meta-infrastructure`: [`lean/Oblivion.lean`](https://github.com/inaciovasquez2020/poincare-new-derivation/blob/b3797595ef519f587f730c62f302d7a23ca26581/lean/Oblivion.lean)
+- `tactics-meta-infrastructure`: [`lean/Oblivion/CanonicalCodes.lean`](https://github.com/inaciovasquez2020/poincare-new-derivation/blob/b3797595ef519f587f730c62f302d7a23ca26581/lean/Oblivion/CanonicalCodes.lean)
+- `tensors-ml-gpu`: [`Poincare/KernelStructure.lean`](https://github.com/inaciovasquez2020/poincare-new-derivation/blob/b3797595ef519f587f730c62f302d7a23ca26581/Poincare/KernelStructure.lean)
+- `tensors-ml-gpu`: [`research/certificates/convergence-pl-kernel-20261207/PLKernel.lean`](https://github.com/inaciovasquez2020/poincare-new-derivation/blob/b3797595ef519f587f730c62f302d7a23ca26581/research/certificates/convergence-pl-kernel-20261207/PLKernel.lean)
+- `theoretical-physics-quantum-gravity`: [`Poincare/Minkowski.lean`](https://github.com/inaciovasquez2020/poincare-new-derivation/blob/b3797595ef519f587f730c62f302d7a23ca26581/Poincare/Minkowski.lean)

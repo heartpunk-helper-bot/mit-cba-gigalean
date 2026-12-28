@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `70efc9716d52fe0ec9a3a21666c71477ba25bcec`
 - **Formal Proof Files:** `244` (out of `282` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/oathis__decimal-suffixes.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `284.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `1.06 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-27T17:54:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

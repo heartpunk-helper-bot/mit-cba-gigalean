@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6158c0ad1dcd5f876d0d312959af0b9a8f98f2f6`
 - **Formal Proof Files:** `2,175` (out of `2,341` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ethlabs-org__verified-consensus.jsonl.gz` (25.6 KB)
-- **Upstream Git Size:** `65.79 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T17:19:56Z`
+- **Upstream Git Size:** `65.85 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T20:40:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/BrennanRPope/reality-check
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `30153482b3af53bae1255134dedab9f5d4b58aa8`
-- **Formal Proof Files:** `77` (out of `280` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/BrennanRPope__reality-check.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `2.08 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T16:35:20Z`
+- **Pinned Commit (`main`):** `8e475e90ad78d509f363ff26c6f9a59b9e31968e`
+- **Formal Proof Files:** `84` (out of `287` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/BrennanRPope__reality-check.jsonl.gz` (1.3 KB)
+- **Upstream Git Size:** `2.77 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T23:55:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,10 +18,10 @@ python3 scripts/gigalean.py fetch BrennanRPope/reality-check --dest .cache/check
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 65 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 71 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 6 |
+| [`analysis`](../by-domain/analysis.md) | 2 |
 | [`algebra`](../by-domain/algebra.md) | 1 |
-| [`analysis`](../by-domain/analysis.md) | 1 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 1 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 1 |
@@ -30,13 +30,13 @@ python3 scripts/gigalean.py fetch BrennanRPope/reality-check --dest .cache/check
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `RealityCheck` | 37 |
+| `formalized-papers-general` | `RealityCheck` | 44 |
 | `formalized-papers-general` | `examples` | 10 |
-| `formalized-papers-general` | `RealityCheckCalculus` | 9 |
+| `formalized-papers-general` | `RealityCheckCalculus` | 8 |
 | `formalized-papers-general` | `Root` | 4 |
+| `analysis` | `RealityCheck` | 2 |
 | `theoretical-physics-quantum-gravity` | `RealityCheck` | 1 |
 | `algebra` | `RealityCheck` | 1 |
-| `analysis` | `RealityCheck` | 1 |
 | `linear-representation` | `RealityCheckCalculus` | 1 |
 | `probability-statistics` | `RealityCheckCalculus` | 1 |
 | `formalized-papers-general` | `Blank.lean` | 1 |
@@ -53,15 +53,16 @@ python3 scripts/gigalean.py fetch BrennanRPope/reality-check --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`RealityCheck/OrderedField.lean`](https://github.com/BrennanRPope/reality-check/blob/30153482b3af53bae1255134dedab9f5d4b58aa8/RealityCheck/OrderedField.lean)
-- `analysis`: [`RealityCheck/WaveEquation.lean`](https://github.com/BrennanRPope/reality-check/blob/30153482b3af53bae1255134dedab9f5d4b58aa8/RealityCheck/WaveEquation.lean)
-- `computer-science-verification`: [`Theories/LambdaCDM.lean`](https://github.com/BrennanRPope/reality-check/blob/30153482b3af53bae1255134dedab9f5d4b58aa8/Theories/LambdaCDM.lean)
-- `formalized-papers-general`: [`Main.lean`](https://github.com/BrennanRPope/reality-check/blob/30153482b3af53bae1255134dedab9f5d4b58aa8/Main.lean)
-- `formalized-papers-general`: [`RealityCheck.lean`](https://github.com/BrennanRPope/reality-check/blob/30153482b3af53bae1255134dedab9f5d4b58aa8/RealityCheck.lean)
-- `formalized-papers-general`: [`RealityCheck/Agreement.lean`](https://github.com/BrennanRPope/reality-check/blob/30153482b3af53bae1255134dedab9f5d4b58aa8/RealityCheck/Agreement.lean)
-- `linear-representation`: [`RealityCheckCalculus/FiniteWeyl.lean`](https://github.com/BrennanRPope/reality-check/blob/30153482b3af53bae1255134dedab9f5d4b58aa8/RealityCheckCalculus/FiniteWeyl.lean)
-- `optimization-numerical`: [`Theories/Newton.lean`](https://github.com/BrennanRPope/reality-check/blob/30153482b3af53bae1255134dedab9f5d4b58aa8/Theories/Newton.lean)
-- `probability-statistics`: [`RealityCheckCalculus/Planck.lean`](https://github.com/BrennanRPope/reality-check/blob/30153482b3af53bae1255134dedab9f5d4b58aa8/RealityCheckCalculus/Planck.lean)
-- `theoretical-physics-quantum-gravity`: [`RealityCheck/Lorentz.lean`](https://github.com/BrennanRPope/reality-check/blob/30153482b3af53bae1255134dedab9f5d4b58aa8/RealityCheck/Lorentz.lean)
-- `theoretical-physics-quantum-gravity`: [`Theories/GeneralRelativity.lean`](https://github.com/BrennanRPope/reality-check/blob/30153482b3af53bae1255134dedab9f5d4b58aa8/Theories/GeneralRelativity.lean)
-- `theoretical-physics-quantum-gravity`: [`Theories/LoopQuantumGravity.lean`](https://github.com/BrennanRPope/reality-check/blob/30153482b3af53bae1255134dedab9f5d4b58aa8/Theories/LoopQuantumGravity.lean)
+- `algebra`: [`RealityCheck/OrderedField.lean`](https://github.com/BrennanRPope/reality-check/blob/8e475e90ad78d509f363ff26c6f9a59b9e31968e/RealityCheck/OrderedField.lean)
+- `analysis`: [`RealityCheck/HeatRadiation.lean`](https://github.com/BrennanRPope/reality-check/blob/8e475e90ad78d509f363ff26c6f9a59b9e31968e/RealityCheck/HeatRadiation.lean)
+- `analysis`: [`RealityCheck/WaveEquation.lean`](https://github.com/BrennanRPope/reality-check/blob/8e475e90ad78d509f363ff26c6f9a59b9e31968e/RealityCheck/WaveEquation.lean)
+- `computer-science-verification`: [`Theories/LambdaCDM.lean`](https://github.com/BrennanRPope/reality-check/blob/8e475e90ad78d509f363ff26c6f9a59b9e31968e/Theories/LambdaCDM.lean)
+- `formalized-papers-general`: [`Main.lean`](https://github.com/BrennanRPope/reality-check/blob/8e475e90ad78d509f363ff26c6f9a59b9e31968e/Main.lean)
+- `formalized-papers-general`: [`RealityCheck.lean`](https://github.com/BrennanRPope/reality-check/blob/8e475e90ad78d509f363ff26c6f9a59b9e31968e/RealityCheck.lean)
+- `formalized-papers-general`: [`RealityCheck/Agreement.lean`](https://github.com/BrennanRPope/reality-check/blob/8e475e90ad78d509f363ff26c6f9a59b9e31968e/RealityCheck/Agreement.lean)
+- `linear-representation`: [`RealityCheckCalculus/FiniteWeyl.lean`](https://github.com/BrennanRPope/reality-check/blob/8e475e90ad78d509f363ff26c6f9a59b9e31968e/RealityCheckCalculus/FiniteWeyl.lean)
+- `optimization-numerical`: [`Theories/Newton.lean`](https://github.com/BrennanRPope/reality-check/blob/8e475e90ad78d509f363ff26c6f9a59b9e31968e/Theories/Newton.lean)
+- `probability-statistics`: [`RealityCheckCalculus/Planck.lean`](https://github.com/BrennanRPope/reality-check/blob/8e475e90ad78d509f363ff26c6f9a59b9e31968e/RealityCheckCalculus/Planck.lean)
+- `theoretical-physics-quantum-gravity`: [`RealityCheck/Lorentz.lean`](https://github.com/BrennanRPope/reality-check/blob/8e475e90ad78d509f363ff26c6f9a59b9e31968e/RealityCheck/Lorentz.lean)
+- `theoretical-physics-quantum-gravity`: [`Theories/GeneralRelativity.lean`](https://github.com/BrennanRPope/reality-check/blob/8e475e90ad78d509f363ff26c6f9a59b9e31968e/Theories/GeneralRelativity.lean)
+- `theoretical-physics-quantum-gravity`: [`Theories/LoopQuantumGravity.lean`](https://github.com/BrennanRPope/reality-check/blob/8e475e90ad78d509f363ff26c6f9a59b9e31968e/Theories/LoopQuantumGravity.lean)

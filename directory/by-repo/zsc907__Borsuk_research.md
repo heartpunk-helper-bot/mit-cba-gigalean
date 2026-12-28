@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `36782b8c68778ffdbe6dad73181aa03ed8619045`
 - **Formal Proof Files:** `95` (out of `115` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zsc907__Borsuk_research.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `884.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `1.95 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T17:20:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

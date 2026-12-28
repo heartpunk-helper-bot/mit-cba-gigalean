@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `112d3ecc89f88bc586ffc09609fdf22b7566983b`
 - **Formal Proof Files:** `1,685` (out of `1,958` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__con-agua.jsonl.gz` (15.4 KB)
-- **Upstream Git Size:** `77.57 MB` | **Stars:** `15` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `77.82 MB` | **Stars:** `15` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-27T17:26:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
