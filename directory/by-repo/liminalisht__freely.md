@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cc380c0906e67abec8bd9e0e61c049ba252f9568`
 - **Formal Proof Files:** `104` (out of `139` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/liminalisht__freely.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `72.0 KB` | **Stars:** `5` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-10-15T18:15:18Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
