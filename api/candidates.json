@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-27T18:34:21Z",
+  "checked_at_utc": "2026-12-28T00:54:05Z",
   "lookback_days": 14,
-  "candidate_count": 57,
+  "candidate_count": 56,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -58,7 +58,7 @@
       "html_url": "https://github.com/agenticsnz/unsorry",
       "stars": 52,
       "default_branch": "main",
-      "pushed_at": "2026-12-25T14:01:40Z",
+      "pushed_at": "2026-12-27T15:26:54Z",
       "description": "Autonomous agents proving theorems in Lean 4 - SETI@Home but for maths proofs using LLMs. Git is the queue, the kernel is the gate, no sorry survives.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "reservoir_index",
@@ -256,26 +256,26 @@
       "head_sha": "cfc2b190e9c4f176cedb7d1971f518cff6da97b7"
     },
     {
+      "full_name": "jeffgurd888/thet-logos",
+      "html_url": "https://github.com/jeffgurd888/thet-logos",
+      "stars": 3,
+      "default_branch": "master",
+      "pushed_at": "2026-12-26T23:45:00Z",
+      "description": "𐤈 Tet — thet-logos: Active Cartesian Modular Dynamics (ACMD). Machine-verified Lean 4 foundations for quantum field theory; the Universal Understandings corpus. Free for everyone, forever.",
+      "suggested_domain": "category-theory",
+      "discovery_source": "github_search",
+      "head_sha": "0556df260bd5858159ac40f6f51205fef11fd8e1"
+    },
+    {
       "full_name": "eunomia-bpf/rupti",
       "html_url": "https://github.com/eunomia-bpf/rupti",
       "stars": 3,
       "default_branch": "main",
-      "pushed_at": "2026-12-25T15:13:13Z",
+      "pushed_at": "2026-12-28T00:27:52Z",
       "description": "Drop in CUPTI replacement in rust, Formally verified, and much faster",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "github_search",
-      "head_sha": "6910048061b87a7e5b8bdfbd924239854425dc71"
-    },
-    {
-      "full_name": "LionSR/FTQCLean",
-      "html_url": "https://github.com/LionSR/FTQCLean",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-26T23:35:01Z",
-      "description": "Quantum error correction and fault-tolerant quantum computation, formalized in Lean 4 on top of QICLean and TNLean.",
-      "suggested_domain": "quantum-computation-info",
-      "discovery_source": "github_search",
-      "head_sha": "7015f22261a12118c0302a3e50b8ac0e80fb9ee7"
+      "head_sha": "47f0d88dedbb9d55ea7cc9b02b85ff28e5d48932"
     },
     {
       "full_name": "anotb/collatz-density-87",
@@ -323,31 +323,6 @@
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "bb4fccf1f437fb58e18ce046f32007a5ce1e4e01"
-    },
-    {
-      "full_name": "Siddhartha-Mahajan/suranyi-lean",
-      "html_url": "https://github.com/Siddhartha-Mahajan/suranyi-lean",
-      "default_branch": "main",
-      "stars": 2,
-      "pushed_at": "2026-12-16T22:27:52Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "Siddhartha-Mahajan/suranyi-lean",
-        "head_sha": "4bed305bd6c6483ccb9302893305b21e50e759c0",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 2,
-        "pushed_at": "2026-12-16T22:27:52Z",
-        "formal_files": 840,
-        "distinct_files": 840,
-        "source_files": 840,
-        "overlaps": "alex-berish/maths",
-        "reference_sha": "0e0f23c6a772f68363a1fffc1942779c53d31ef4",
-        "estimated_jaccard": 0.90625
-      },
-      "head_sha": "4bed305bd6c6483ccb9302893305b21e50e759c0"
     },
     {
       "full_name": "formalized-si/redstone-verify",
@@ -408,17 +383,6 @@
       "head_sha": "2d00d8aa83821fcf94eec3d35f0a96bf6e33b595"
     },
     {
-      "full_name": "DRAGGON-Lab/MicroSimulator",
-      "html_url": "https://github.com/DRAGGON-Lab/MicroSimulator",
-      "stars": 2,
-      "default_branch": "master",
-      "pushed_at": "2026-12-26T23:51:45Z",
-      "description": "MicroSimulator is a multiphysics simulation engine for simulating microbial colonies in microfluidic devices on multi-threaded CPU, Apple Metal, and NVIDIA CUDA.",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "d441fa87765581640cd09e6244f493d31d8933a4"
-    },
-    {
       "full_name": "14c4/rattle-gpu",
       "html_url": "https://github.com/14c4/rattle-gpu",
       "stars": 2,
@@ -477,15 +441,54 @@
       "head_sha": "9e547bf38b6d9bc983cf9afde51b6927f2e76054"
     },
     {
-      "full_name": "taut-lang/kova",
-      "html_url": "https://github.com/taut-lang/kova",
-      "stars": 2,
+      "full_name": "emap-fm/FAA",
+      "html_url": "https://github.com/emap-fm/FAA",
       "default_branch": "main",
-      "pushed_at": "2026-12-27T17:57:14Z",
-      "description": "A fast, modular, formally verified compiler backend & zero-cc/ld native linker targeting AArch64, x86_64, RISC-V, Xtensa, Wasm32 & GPU",
-      "suggested_domain": "computer-science-verification",
-      "discovery_source": "github_search",
-      "head_sha": "cdf88ba14e6c45c5451900bf497a88feeb2f077e"
+      "stars": 1,
+      "pushed_at": "2026-10-29T02:10:51Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "emap-fm/FAA",
+        "head_sha": "9d48a99285488c91bcf5112f41a417660a0d3a38",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-10-29T02:10:51Z",
+        "formal_files": 68,
+        "distinct_files": 68,
+        "source_files": 68,
+        "overlaps": "sorrachai/FAA2025",
+        "reference_sha": "4b51be32d9122003635045c599a4c49e56d44099",
+        "estimated_jaccard": 0.890625
+      },
+      "head_sha": "9d48a99285488c91bcf5112f41a417660a0d3a38"
+    },
+    {
+      "full_name": "LucDuponcheelAtGitHub/formal-conjectures",
+      "html_url": "https://github.com/LucDuponcheelAtGitHub/formal-conjectures",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-11-11T18:52:38Z",
+      "description": "",
+      "suggested_domain": "open-conjectures",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "LucDuponcheelAtGitHub/formal-conjectures",
+        "head_sha": "fed3ae33aa2f5ccadfc7b4a6d3ed135bf408ca92",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-11-11T18:52:38Z",
+        "formal_files": 2134,
+        "distinct_files": 2134,
+        "source_files": 2134,
+        "overlaps": "frido22/formal-conjectures",
+        "reference_sha": "f606af160664c5a10952e9a957b100a1cd45bbeb",
+        "estimated_jaccard": 0.90625
+      },
+      "head_sha": "fed3ae33aa2f5ccadfc7b4a6d3ed135bf408ca92"
     },
     {
       "full_name": "RBarish-UTokyo/PlanarMaxFlow-WordRAM-Lean4",
@@ -1088,31 +1091,6 @@
       "head_sha": "aaeb5249852f182a131920b19d3b046982870a63"
     },
     {
-      "full_name": "xiaocf0610/hickerson-lean",
-      "html_url": "https://github.com/xiaocf0610/hickerson-lean",
-      "default_branch": "main",
-      "stars": 1,
-      "pushed_at": "2026-12-26T10:06:41Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "xiaocf0610/hickerson-lean",
-        "head_sha": "1706f9418a71f2ae0ec91c3a9c42cd7d6eb3d66f",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-12-26T10:06:41Z",
-        "formal_files": 921,
-        "distinct_files": 921,
-        "source_files": 122,
-        "overlaps": "alex-berish/maths",
-        "reference_sha": "0e0f23c6a772f68363a1fffc1942779c53d31ef4",
-        "estimated_jaccard": 0.859375
-      },
-      "head_sha": "1706f9418a71f2ae0ec91c3a9c42cd7d6eb3d66f"
-    },
-    {
       "full_name": "aaddbda/collatz-explicit-density-e146",
       "html_url": "https://github.com/aaddbda/collatz-explicit-density-e146",
       "default_branch": "main",
@@ -1136,6 +1114,31 @@
         "estimated_jaccard": 0.875
       },
       "head_sha": "cc4c08cf352415665141ad4763d84bc5c533d69e"
+    },
+    {
+      "full_name": "idrees2516/binary-jolt",
+      "html_url": "https://github.com/idrees2516/binary-jolt",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-27T22:18:48Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "idrees2516/binary-jolt",
+        "head_sha": "d25ceea3719051252680c41330c21a87160d08fd",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 1,
+        "pushed_at": "2026-12-27T22:18:48Z",
+        "formal_files": 3087,
+        "distinct_files": 3087,
+        "source_files": 2972,
+        "overlaps": "a16z/binary-jolt",
+        "reference_sha": "954a7430ce4de9aeb60768abb5051112b05cad77",
+        "estimated_jaccard": 0.984375
+      },
+      "head_sha": "d25ceea3719051252680c41330c21a87160d08fd"
     },
     {
       "full_name": "mizar/lean-fmt",
