@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1f43f2f56d7e04782698f1c5e02177b4b6489d57`
 - **Formal Proof Files:** `1,642` (out of `13,720` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Toolbloxindex__solved-problems.jsonl.gz` (22.6 KB)
-- **Upstream Git Size:** `485.55 MB` | **Stars:** `4` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-27T18:09:47Z`
+- **Upstream Git Size:** `486.56 MB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-27T22:46:49Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Every Tannakian category embeds in a hereditary Tannakian category.
 
 ## Agent Commands

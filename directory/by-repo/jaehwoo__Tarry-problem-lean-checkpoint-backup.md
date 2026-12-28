@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `54fcd83bcccfe601ec30c1de6fbd4fa5a05d10fb`
-- **Formal Proof Files:** `4,325` (out of `6,235` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/jaehwoo__Tarry-problem-lean-checkpoint-backup.jsonl.gz` (58.2 KB)
+- **Pinned Commit (`main`):** `98a0351b21643d1599abf58ddf17a461b0cf9271`
+- **Formal Proof Files:** `4,464` (out of `6,405` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/jaehwoo__Tarry-problem-lean-checkpoint-backup.jsonl.gz` (59.5 KB)
 - **Upstream Git Size:** `447.01 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T15:19:02Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T23:49:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch jaehwoo/Tarry-problem-lean-checkpoint-backup -
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 3,514 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 3,653 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 269 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 141 |
 | [`algebra`](../by-domain/algebra.md) | 109 |
@@ -42,6 +42,7 @@ python3 scripts/gigalean.py fetch jaehwoo/Tarry-problem-lean-checkpoint-backup -
 | `formalized-papers-general` | `verification-20261227-sextic-regular` | 174 |
 | `formalized-papers-general` | `verification-20261227-regular-78` | 164 |
 | `formalized-papers-general` | `verification-20261227-regular-count-78` | 151 |
+| `formalized-papers-general` | `verification-20261228-degree-9` | 139 |
 | `theoretical-physics-quantum-gravity` | `verification-20261213` | 133 |
 | `formalized-papers-general` | `verification-20261227-central-sampling` | 121 |
 | `formalized-papers-general` | `verification-20261227-quintic-residual` | 119 |
@@ -55,25 +56,24 @@ python3 scripts/gigalean.py fetch jaehwoo/Tarry-problem-lean-checkpoint-backup -
 | `algebra` | `formalization` | 46 |
 | `linear-representation` | `formalization` | 44 |
 | `algebra` | `reproducibility` | 43 |
-| `formalized-papers-general` | `verification-20261227-long-tz` | 41 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formalization/current/PaperILean/AffineFieldPolynomial.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/54fcd83bcccfe601ec30c1de6fbd4fa5a05d10fb/formalization/current/PaperILean/AffineFieldPolynomial.lean)
-- `algebra`: [`formalization/current/PaperILean/AffineVectorFieldPolynomial.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/54fcd83bcccfe601ec30c1de6fbd4fa5a05d10fb/formalization/current/PaperILean/AffineVectorFieldPolynomial.lean)
-- `algebra`: [`formalization/current/PaperILean/AllDimPolynomialQuotient.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/54fcd83bcccfe601ec30c1de6fbd4fa5a05d10fb/formalization/current/PaperILean/AllDimPolynomialQuotient.lean)
-- `analysis`: [`formalization-archive-20261105/portfolio/PaperILean/PortfolioHolder.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/54fcd83bcccfe601ec30c1de6fbd4fa5a05d10fb/formalization-archive-20261105/portfolio/PaperILean/PortfolioHolder.lean)
-- `analysis`: [`formalization-archive-20261105/portfolio/PaperILean/PortfolioHolderEnvelope.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/54fcd83bcccfe601ec30c1de6fbd4fa5a05d10fb/formalization-archive-20261105/portfolio/PaperILean/PortfolioHolderEnvelope.lean)
-- `analysis`: [`formalization-archive-20261105/portfolio/other-saved-sources/PortfolioHolder_811ff01574af52cc.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/54fcd83bcccfe601ec30c1de6fbd4fa5a05d10fb/formalization-archive-20261105/portfolio/other-saved-sources/PortfolioHolder_811ff01574af52cc.lean)
-- `combinatorics`: [`formalization/current/PaperILean/AnalyticGraphPieces.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/54fcd83bcccfe601ec30c1de6fbd4fa5a05d10fb/formalization/current/PaperILean/AnalyticGraphPieces.lean)
-- `combinatorics`: [`formalization/current/PaperILean/BoundedCenterLattice.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/54fcd83bcccfe601ec30c1de6fbd4fa5a05d10fb/formalization/current/PaperILean/BoundedCenterLattice.lean)
-- `combinatorics`: [`formalization/current/PaperILean/CellChartPathGraph.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/54fcd83bcccfe601ec30c1de6fbd4fa5a05d10fb/formalization/current/PaperILean/CellChartPathGraph.lean)
-- `computer-science-verification`: [`original-checkpoint-sources-20261105/sources/016_ring_compiler_audit_0_dc5269aaeb5e4b0f.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/54fcd83bcccfe601ec30c1de6fbd4fa5a05d10fb/original-checkpoint-sources-20261105/sources/016_ring_compiler_audit_0_dc5269aaeb5e4b0f.lean)
-- `formalized-papers-general`: [`checkpoint-import/updates/2026-10-25-checkpoint211/final/review/PaperILean.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/54fcd83bcccfe601ec30c1de6fbd4fa5a05d10fb/checkpoint-import/updates/2026-10-25-checkpoint211/final/review/PaperILean.lean)
-- `formalized-papers-general`: [`checkpoint-import/updates/2026-10-25-checkpoint211/final/review/PaperILean/Batch211AxiomAudit.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/54fcd83bcccfe601ec30c1de6fbd4fa5a05d10fb/checkpoint-import/updates/2026-10-25-checkpoint211/final/review/PaperILean/Batch211AxiomAudit.lean)
-- `formalized-papers-general`: [`checkpoint-import/updates/2026-10-25-checkpoint211/final/review/PaperILean/OriginalCubicQuinticBoundary.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/54fcd83bcccfe601ec30c1de6fbd4fa5a05d10fb/checkpoint-import/updates/2026-10-25-checkpoint211/final/review/PaperILean/OriginalCubicQuinticBoundary.lean)
-- `geometry-topology`: [`formalization/current/PaperILean/AffineCharacterTargets.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/54fcd83bcccfe601ec30c1de6fbd4fa5a05d10fb/formalization/current/PaperILean/AffineCharacterTargets.lean)
-- `geometry-topology`: [`formalization/current/PaperILean/AffineConditioningCompact.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/54fcd83bcccfe601ec30c1de6fbd4fa5a05d10fb/formalization/current/PaperILean/AffineConditioningCompact.lean)
-- `geometry-topology`: [`formalization/current/PaperILean/AffineConditioningDefinable.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/54fcd83bcccfe601ec30c1de6fbd4fa5a05d10fb/formalization/current/PaperILean/AffineConditioningDefinable.lean)
-- `linear-representation`: [`formalization/current/PaperILean/AllDimDiagonalCharacter.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/54fcd83bcccfe601ec30c1de6fbd4fa5a05d10fb/formalization/current/PaperILean/AllDimDiagonalCharacter.lean)
-- `linear-representation`: [`formalization/current/PaperILean/DiagonalCharacter.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/54fcd83bcccfe601ec30c1de6fbd4fa5a05d10fb/formalization/current/PaperILean/DiagonalCharacter.lean)
+- `algebra`: [`formalization/current/PaperILean/AffineFieldPolynomial.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/98a0351b21643d1599abf58ddf17a461b0cf9271/formalization/current/PaperILean/AffineFieldPolynomial.lean)
+- `algebra`: [`formalization/current/PaperILean/AffineVectorFieldPolynomial.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/98a0351b21643d1599abf58ddf17a461b0cf9271/formalization/current/PaperILean/AffineVectorFieldPolynomial.lean)
+- `algebra`: [`formalization/current/PaperILean/AllDimPolynomialQuotient.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/98a0351b21643d1599abf58ddf17a461b0cf9271/formalization/current/PaperILean/AllDimPolynomialQuotient.lean)
+- `analysis`: [`formalization-archive-20261105/portfolio/PaperILean/PortfolioHolder.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/98a0351b21643d1599abf58ddf17a461b0cf9271/formalization-archive-20261105/portfolio/PaperILean/PortfolioHolder.lean)
+- `analysis`: [`formalization-archive-20261105/portfolio/PaperILean/PortfolioHolderEnvelope.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/98a0351b21643d1599abf58ddf17a461b0cf9271/formalization-archive-20261105/portfolio/PaperILean/PortfolioHolderEnvelope.lean)
+- `analysis`: [`formalization-archive-20261105/portfolio/other-saved-sources/PortfolioHolder_811ff01574af52cc.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/98a0351b21643d1599abf58ddf17a461b0cf9271/formalization-archive-20261105/portfolio/other-saved-sources/PortfolioHolder_811ff01574af52cc.lean)
+- `combinatorics`: [`formalization/current/PaperILean/AnalyticGraphPieces.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/98a0351b21643d1599abf58ddf17a461b0cf9271/formalization/current/PaperILean/AnalyticGraphPieces.lean)
+- `combinatorics`: [`formalization/current/PaperILean/BoundedCenterLattice.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/98a0351b21643d1599abf58ddf17a461b0cf9271/formalization/current/PaperILean/BoundedCenterLattice.lean)
+- `combinatorics`: [`formalization/current/PaperILean/CellChartPathGraph.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/98a0351b21643d1599abf58ddf17a461b0cf9271/formalization/current/PaperILean/CellChartPathGraph.lean)
+- `computer-science-verification`: [`original-checkpoint-sources-20261105/sources/016_ring_compiler_audit_0_dc5269aaeb5e4b0f.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/98a0351b21643d1599abf58ddf17a461b0cf9271/original-checkpoint-sources-20261105/sources/016_ring_compiler_audit_0_dc5269aaeb5e4b0f.lean)
+- `formalized-papers-general`: [`checkpoint-import/updates/2026-10-25-checkpoint211/final/review/PaperILean.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/98a0351b21643d1599abf58ddf17a461b0cf9271/checkpoint-import/updates/2026-10-25-checkpoint211/final/review/PaperILean.lean)
+- `formalized-papers-general`: [`checkpoint-import/updates/2026-10-25-checkpoint211/final/review/PaperILean/Batch211AxiomAudit.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/98a0351b21643d1599abf58ddf17a461b0cf9271/checkpoint-import/updates/2026-10-25-checkpoint211/final/review/PaperILean/Batch211AxiomAudit.lean)
+- `formalized-papers-general`: [`checkpoint-import/updates/2026-10-25-checkpoint211/final/review/PaperILean/OriginalCubicQuinticBoundary.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/98a0351b21643d1599abf58ddf17a461b0cf9271/checkpoint-import/updates/2026-10-25-checkpoint211/final/review/PaperILean/OriginalCubicQuinticBoundary.lean)
+- `geometry-topology`: [`formalization/current/PaperILean/AffineCharacterTargets.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/98a0351b21643d1599abf58ddf17a461b0cf9271/formalization/current/PaperILean/AffineCharacterTargets.lean)
+- `geometry-topology`: [`formalization/current/PaperILean/AffineConditioningCompact.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/98a0351b21643d1599abf58ddf17a461b0cf9271/formalization/current/PaperILean/AffineConditioningCompact.lean)
+- `geometry-topology`: [`formalization/current/PaperILean/AffineConditioningDefinable.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/98a0351b21643d1599abf58ddf17a461b0cf9271/formalization/current/PaperILean/AffineConditioningDefinable.lean)
+- `linear-representation`: [`formalization/current/PaperILean/AllDimDiagonalCharacter.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/98a0351b21643d1599abf58ddf17a461b0cf9271/formalization/current/PaperILean/AllDimDiagonalCharacter.lean)
+- `linear-representation`: [`formalization/current/PaperILean/DiagonalCharacter.lean`](https://github.com/jaehwoo/Tarry-problem-lean-checkpoint-backup/blob/98a0351b21643d1599abf58ddf17a461b0cf9271/formalization/current/PaperILean/DiagonalCharacter.lean)

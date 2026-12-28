@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9ab22e772912eff79f82b05f282871f7579d52d0`
 - **Formal Proof Files:** `2,329` (out of `6,525` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/supermaxlol__Lean-verified-equilibrium-existence-for-interest-free-ownership-economies.jsonl.gz` (33.5 KB)
-- **Upstream Git Size:** `41.91 MB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T16:59:46Z`
+- **Upstream Git Size:** `42.51 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T19:33:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

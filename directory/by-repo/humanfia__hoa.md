@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `656bcc41242d2048f7427cefd064db1476a81485`
 - **Formal Proof Files:** `1,772` (out of `5,145` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/humanfia__hoa.jsonl.gz` (19.2 KB)
-- **Upstream Git Size:** `36.48 MB` | **Stars:** `21` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `36.48 MB` | **Stars:** `22` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-23T20:15:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
