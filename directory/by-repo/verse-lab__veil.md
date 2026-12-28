@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/verse-lab/veil
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d87bcf2889fa7c8403d312058ae96986d5a52bc9`
+- **Pinned Commit (`main`):** `c9e0439e03bba55397980be338b44bcf860fc591`
 - **Formal Proof Files:** `523` (out of `759` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/verse-lab__veil.jsonl.gz` (7.3 KB)
-- **Upstream Git Size:** `57.98 MB` | **Stars:** `522` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T06:02:52Z`
+- **Upstream Git Size:** `58.01 MB` | **Stars:** `522` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T09:59:43Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch verse-lab/veil --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Benchmarks/FieldRepresentationPerf/Ring-Array.lean`](https://github.com/verse-lab/veil/blob/d87bcf2889fa7c8403d312058ae96986d5a52bc9/Benchmarks/FieldRepresentationPerf/Ring-Array.lean)
-- `algebra`: [`Benchmarks/FieldRepresentationPerf/Ring-Canonical.lean`](https://github.com/verse-lab/veil/blob/d87bcf2889fa7c8403d312058ae96986d5a52bc9/Benchmarks/FieldRepresentationPerf/Ring-Canonical.lean)
-- `algebra`: [`Veil/Frontend/DSL/Module/AssertionInfo.lean`](https://github.com/verse-lab/veil/blob/d87bcf2889fa7c8403d312058ae96986d5a52bc9/Veil/Frontend/DSL/Module/AssertionInfo.lean)
-- `computer-science-verification`: [`Veil/Backend/SMT/Model.lean`](https://github.com/verse-lab/veil/blob/d87bcf2889fa7c8403d312058ae96986d5a52bc9/Veil/Backend/SMT/Model.lean)
-- `computer-science-verification`: [`Veil/Backend/SMT/Result.lean`](https://github.com/verse-lab/veil/blob/d87bcf2889fa7c8403d312058ae96986d5a52bc9/Veil/Backend/SMT/Result.lean)
-- `computer-science-verification`: [`Veil/Frontend/DSL/Infra/SmtSimp.lean`](https://github.com/verse-lab/veil/blob/d87bcf2889fa7c8403d312058ae96986d5a52bc9/Veil/Frontend/DSL/Infra/SmtSimp.lean)
-- `formalized-papers-general`: [`Examples/AWS/AWSBuggy.lean`](https://github.com/verse-lab/veil/blob/d87bcf2889fa7c8403d312058ae96986d5a52bc9/Examples/AWS/AWSBuggy.lean)
-- `formalized-papers-general`: [`Examples/AWS/AWSFixed.lean`](https://github.com/verse-lab/veil/blob/d87bcf2889fa7c8403d312058ae96986d5a52bc9/Examples/AWS/AWSFixed.lean)
-- `formalized-papers-general`: [`Examples/Demo/FloodSet/FloodSet.lean`](https://github.com/verse-lab/veil/blob/d87bcf2889fa7c8403d312058ae96986d5a52bc9/Examples/Demo/FloodSet/FloodSet.lean)
-- `linear-representation`: [`Benchmarks/FieldRepresentationPerf/FloodSet-Array.lean`](https://github.com/verse-lab/veil/blob/d87bcf2889fa7c8403d312058ae96986d5a52bc9/Benchmarks/FieldRepresentationPerf/FloodSet-Array.lean)
-- `linear-representation`: [`Benchmarks/FieldRepresentationPerf/FloodSet-Canonical.lean`](https://github.com/verse-lab/veil/blob/d87bcf2889fa7c8403d312058ae96986d5a52bc9/Benchmarks/FieldRepresentationPerf/FloodSet-Canonical.lean)
-- `linear-representation`: [`Benchmarks/FieldRepresentationPerf/MultiSigAll-Array.lean`](https://github.com/verse-lab/veil/blob/d87bcf2889fa7c8403d312058ae96986d5a52bc9/Benchmarks/FieldRepresentationPerf/MultiSigAll-Array.lean)
-- `measure-dynamics`: [`VeilTest/ActionExecution/ControlFlow.lean`](https://github.com/verse-lab/veil/blob/d87bcf2889fa7c8403d312058ae96986d5a52bc9/VeilTest/ActionExecution/ControlFlow.lean)
-- `optimization-numerical`: [`VeilTest/LocalOptimization/AssembledLocalRProp.lean`](https://github.com/verse-lab/veil/blob/d87bcf2889fa7c8403d312058ae96986d5a52bc9/VeilTest/LocalOptimization/AssembledLocalRProp.lean)
-- `optimization-numerical`: [`VeilTest/LocalOptimization/BasicCheck.lean`](https://github.com/verse-lab/veil/blob/d87bcf2889fa7c8403d312058ae96986d5a52bc9/VeilTest/LocalOptimization/BasicCheck.lean)
-- `optimization-numerical`: [`VeilTest/LocalOptimization/GhostFunctions.lean`](https://github.com/verse-lab/veil/blob/d87bcf2889fa7c8403d312058ae96986d5a52bc9/VeilTest/LocalOptimization/GhostFunctions.lean)
-- `probability-statistics`: [`VeilTest/ActionExecution/RegressionCoverage.lean`](https://github.com/verse-lab/veil/blob/d87bcf2889fa7c8403d312058ae96986d5a52bc9/VeilTest/ActionExecution/RegressionCoverage.lean)
-- `probability-statistics`: [`VeilTest/Regression/ActionCoverageSorting.lean`](https://github.com/verse-lab/veil/blob/d87bcf2889fa7c8403d312058ae96986d5a52bc9/VeilTest/Regression/ActionCoverageSorting.lean)
+- `algebra`: [`Benchmarks/FieldRepresentationPerf/Ring-Array.lean`](https://github.com/verse-lab/veil/blob/c9e0439e03bba55397980be338b44bcf860fc591/Benchmarks/FieldRepresentationPerf/Ring-Array.lean)
+- `algebra`: [`Benchmarks/FieldRepresentationPerf/Ring-Canonical.lean`](https://github.com/verse-lab/veil/blob/c9e0439e03bba55397980be338b44bcf860fc591/Benchmarks/FieldRepresentationPerf/Ring-Canonical.lean)
+- `algebra`: [`Veil/Frontend/DSL/Module/AssertionInfo.lean`](https://github.com/verse-lab/veil/blob/c9e0439e03bba55397980be338b44bcf860fc591/Veil/Frontend/DSL/Module/AssertionInfo.lean)
+- `computer-science-verification`: [`Veil/Backend/SMT/Model.lean`](https://github.com/verse-lab/veil/blob/c9e0439e03bba55397980be338b44bcf860fc591/Veil/Backend/SMT/Model.lean)
+- `computer-science-verification`: [`Veil/Backend/SMT/Result.lean`](https://github.com/verse-lab/veil/blob/c9e0439e03bba55397980be338b44bcf860fc591/Veil/Backend/SMT/Result.lean)
+- `computer-science-verification`: [`Veil/Frontend/DSL/Infra/SmtSimp.lean`](https://github.com/verse-lab/veil/blob/c9e0439e03bba55397980be338b44bcf860fc591/Veil/Frontend/DSL/Infra/SmtSimp.lean)
+- `formalized-papers-general`: [`Examples/AWS/AWSBuggy.lean`](https://github.com/verse-lab/veil/blob/c9e0439e03bba55397980be338b44bcf860fc591/Examples/AWS/AWSBuggy.lean)
+- `formalized-papers-general`: [`Examples/AWS/AWSFixed.lean`](https://github.com/verse-lab/veil/blob/c9e0439e03bba55397980be338b44bcf860fc591/Examples/AWS/AWSFixed.lean)
+- `formalized-papers-general`: [`Examples/Demo/FloodSet/FloodSet.lean`](https://github.com/verse-lab/veil/blob/c9e0439e03bba55397980be338b44bcf860fc591/Examples/Demo/FloodSet/FloodSet.lean)
+- `linear-representation`: [`Benchmarks/FieldRepresentationPerf/FloodSet-Array.lean`](https://github.com/verse-lab/veil/blob/c9e0439e03bba55397980be338b44bcf860fc591/Benchmarks/FieldRepresentationPerf/FloodSet-Array.lean)
+- `linear-representation`: [`Benchmarks/FieldRepresentationPerf/FloodSet-Canonical.lean`](https://github.com/verse-lab/veil/blob/c9e0439e03bba55397980be338b44bcf860fc591/Benchmarks/FieldRepresentationPerf/FloodSet-Canonical.lean)
+- `linear-representation`: [`Benchmarks/FieldRepresentationPerf/MultiSigAll-Array.lean`](https://github.com/verse-lab/veil/blob/c9e0439e03bba55397980be338b44bcf860fc591/Benchmarks/FieldRepresentationPerf/MultiSigAll-Array.lean)
+- `measure-dynamics`: [`VeilTest/ActionExecution/ControlFlow.lean`](https://github.com/verse-lab/veil/blob/c9e0439e03bba55397980be338b44bcf860fc591/VeilTest/ActionExecution/ControlFlow.lean)
+- `optimization-numerical`: [`VeilTest/LocalOptimization/AssembledLocalRProp.lean`](https://github.com/verse-lab/veil/blob/c9e0439e03bba55397980be338b44bcf860fc591/VeilTest/LocalOptimization/AssembledLocalRProp.lean)
+- `optimization-numerical`: [`VeilTest/LocalOptimization/BasicCheck.lean`](https://github.com/verse-lab/veil/blob/c9e0439e03bba55397980be338b44bcf860fc591/VeilTest/LocalOptimization/BasicCheck.lean)
+- `optimization-numerical`: [`VeilTest/LocalOptimization/GhostFunctions.lean`](https://github.com/verse-lab/veil/blob/c9e0439e03bba55397980be338b44bcf860fc591/VeilTest/LocalOptimization/GhostFunctions.lean)
+- `probability-statistics`: [`VeilTest/ActionExecution/RegressionCoverage.lean`](https://github.com/verse-lab/veil/blob/c9e0439e03bba55397980be338b44bcf860fc591/VeilTest/ActionExecution/RegressionCoverage.lean)
+- `probability-statistics`: [`VeilTest/Regression/ActionCoverageSorting.lean`](https://github.com/verse-lab/veil/blob/c9e0439e03bba55397980be338b44bcf860fc591/VeilTest/Regression/ActionCoverageSorting.lean)
