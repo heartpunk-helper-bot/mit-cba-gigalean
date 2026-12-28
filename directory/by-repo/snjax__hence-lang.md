@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ace21f9cfa208bae6b9ff7e166a21a38f6c93726`
 - **Formal Proof Files:** `717` (out of `5,739` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/snjax__hence-lang.jsonl.gz` (7.5 KB)
-- **Upstream Git Size:** `30.08 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `30.12 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T17:34:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
