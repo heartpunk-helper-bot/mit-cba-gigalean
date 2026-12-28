@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `e350bcd7ea37f3bf9222353f202c09901e185787`
 - **Formal Proof Files:** `2,056` (out of `2,084` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/skimmilk__everything-is-a-lie.jsonl.gz` (26.9 KB)
-- **Upstream Git Size:** `29.93 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `32.00 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:30:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

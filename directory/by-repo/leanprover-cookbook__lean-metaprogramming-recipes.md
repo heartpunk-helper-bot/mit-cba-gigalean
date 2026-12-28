@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover-cookbook/lean-metaprogramming-recipes
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d46e2bbac04d819d71e921f59c99394e6cc94e77`
+- **Pinned Commit (`main`):** `b6c52a6047aad03207a8faab3e28414dfb5a97ee`
 - **Formal Proof Files:** `74` (out of `88` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-cookbook__lean-metaprogramming-recipes.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `241.0 KB` | **Stars:** `19` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:4.28.0` | **Last Pushed:** `2026-12-27T18:32:11Z`
+- **Upstream Git Size:** `244.0 KB` | **Stars:** `19` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:4.28.0` | **Last Pushed:** `2026-12-28T03:35:24Z`
 - **Notes:** A cookbook for Metaprogramming in Lean4 containing code snippets to help you code!
 
 ## Agent Commands
@@ -38,14 +38,14 @@ python3 scripts/gigalean.py fetch leanprover-cookbook/lean-metaprogramming-recip
 
 ## Sample Module Links (Pinned SHA)
 
-- `category-theory`: [`Cookbook/Syntax/AddingSyntaxAndSyntaxCategories.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/d46e2bbac04d819d71e921f59c99394e6cc94e77/Cookbook/Syntax/AddingSyntaxAndSyntaxCategories.lean)
-- `combinatorics`: [`Cookbook/Expressions/MatchingExpressionsDirectly.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/d46e2bbac04d819d71e921f59c99394e6cc94e77/Cookbook/Expressions/MatchingExpressionsDirectly.lean)
-- `combinatorics`: [`Cookbook/Expressions/MatchingExpressionsWithSolving.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/d46e2bbac04d819d71e921f59c99394e6cc94e77/Cookbook/Expressions/MatchingExpressionsWithSolving.lean)
-- `computer-science-verification`: [`Cookbook/DataStructures/HashMap.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/d46e2bbac04d819d71e921f59c99394e6cc94e77/Cookbook/DataStructures/HashMap.lean)
-- `formalized-papers-general`: [`Cookbook.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/d46e2bbac04d819d71e921f59c99394e6cc94e77/Cookbook.lean)
-- `formalized-papers-general`: [`Cookbook/BuildingRecipe.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/d46e2bbac04d819d71e921f59c99394e6cc94e77/Cookbook/BuildingRecipe.lean)
-- `formalized-papers-general`: [`Cookbook/CookbookContributors.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/d46e2bbac04d819d71e921f59c99394e6cc94e77/Cookbook/CookbookContributors.lean)
-- `measure-dynamics`: [`Cookbook/IO/TimePerformanceMeasure.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/d46e2bbac04d819d71e921f59c99394e6cc94e77/Cookbook/IO/TimePerformanceMeasure.lean)
-- `tactics-meta-infrastructure`: [`Cookbook/Tactics/CheckingTactics.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/d46e2bbac04d819d71e921f59c99394e6cc94e77/Cookbook/Tactics/CheckingTactics.lean)
-- `tactics-meta-infrastructure`: [`Cookbook/Tactics/HelloWorldTactics.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/d46e2bbac04d819d71e921f59c99394e6cc94e77/Cookbook/Tactics/HelloWorldTactics.lean)
-- `tactics-meta-infrastructure`: [`Cookbook/Tactics/ModifyingGoals.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/d46e2bbac04d819d71e921f59c99394e6cc94e77/Cookbook/Tactics/ModifyingGoals.lean)
+- `category-theory`: [`Cookbook/Syntax/AddingSyntaxAndSyntaxCategories.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/b6c52a6047aad03207a8faab3e28414dfb5a97ee/Cookbook/Syntax/AddingSyntaxAndSyntaxCategories.lean)
+- `combinatorics`: [`Cookbook/Expressions/MatchingExpressionsDirectly.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/b6c52a6047aad03207a8faab3e28414dfb5a97ee/Cookbook/Expressions/MatchingExpressionsDirectly.lean)
+- `combinatorics`: [`Cookbook/Expressions/MatchingExpressionsWithSolving.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/b6c52a6047aad03207a8faab3e28414dfb5a97ee/Cookbook/Expressions/MatchingExpressionsWithSolving.lean)
+- `computer-science-verification`: [`Cookbook/DataStructures/HashMap.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/b6c52a6047aad03207a8faab3e28414dfb5a97ee/Cookbook/DataStructures/HashMap.lean)
+- `formalized-papers-general`: [`Cookbook.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/b6c52a6047aad03207a8faab3e28414dfb5a97ee/Cookbook.lean)
+- `formalized-papers-general`: [`Cookbook/BuildingRecipe.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/b6c52a6047aad03207a8faab3e28414dfb5a97ee/Cookbook/BuildingRecipe.lean)
+- `formalized-papers-general`: [`Cookbook/CookbookContributors.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/b6c52a6047aad03207a8faab3e28414dfb5a97ee/Cookbook/CookbookContributors.lean)
+- `measure-dynamics`: [`Cookbook/IO/TimePerformanceMeasure.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/b6c52a6047aad03207a8faab3e28414dfb5a97ee/Cookbook/IO/TimePerformanceMeasure.lean)
+- `tactics-meta-infrastructure`: [`Cookbook/Tactics/CheckingTactics.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/b6c52a6047aad03207a8faab3e28414dfb5a97ee/Cookbook/Tactics/CheckingTactics.lean)
+- `tactics-meta-infrastructure`: [`Cookbook/Tactics/HelloWorldTactics.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/b6c52a6047aad03207a8faab3e28414dfb5a97ee/Cookbook/Tactics/HelloWorldTactics.lean)
+- `tactics-meta-infrastructure`: [`Cookbook/Tactics/ModifyingGoals.lean`](https://github.com/leanprover-cookbook/lean-metaprogramming-recipes/blob/b6c52a6047aad03207a8faab3e28414dfb5a97ee/Cookbook/Tactics/ModifyingGoals.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_cohomological-k-consistency-group-csps
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `618810681bbff3bd687b5cc19e0e7c20f6edec8d`
-- **Formal Proof Files:** `127` (out of `207` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `40f9344691c25e8861a0009623a76bd08f3548f9`
+- **Formal Proof Files:** `127` (out of `214` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_cohomological-k-consistency-group-csps.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `11.56 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T23:58:15Z`
+- **Upstream Git Size:** `12.35 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T04:23:03Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Cohomological k-Consistency Decides Coset CSPs over All Finite Solvable Groups.
 
 ## Agent Commands
@@ -29,9 +29,9 @@ python3 scripts/gigalean.py fetch david44hello/paper_cohomological-k-consistency
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/blob/618810681bbff3bd687b5cc19e0e7c20f6edec8d/comparator/Challenge.lean)
-- `algebra`: [`comparator/Challenge/Engines.lean`](https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/blob/618810681bbff3bd687b5cc19e0e7c20f6edec8d/comparator/Challenge/Engines.lean)
-- `algebra`: [`comparator/Challenge/Statements.lean`](https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/blob/618810681bbff3bd687b5cc19e0e7c20f6edec8d/comparator/Challenge/Statements.lean)
-- `tactics-meta-infrastructure`: [`lean/CosetCSP.lean`](https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/blob/618810681bbff3bd687b5cc19e0e7c20f6edec8d/lean/CosetCSP.lean)
-- `tactics-meta-infrastructure`: [`lean/CosetCSP/Cited/PublishedTheorems.lean`](https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/blob/618810681bbff3bd687b5cc19e0e7c20f6edec8d/lean/CosetCSP/Cited/PublishedTheorems.lean)
-- `tactics-meta-infrastructure`: [`lean/CosetCSP/Defs/Basic.lean`](https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/blob/618810681bbff3bd687b5cc19e0e7c20f6edec8d/lean/CosetCSP/Defs/Basic.lean)
+- `algebra`: [`comparator/Challenge.lean`](https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/blob/40f9344691c25e8861a0009623a76bd08f3548f9/comparator/Challenge.lean)
+- `algebra`: [`comparator/Challenge/Engines.lean`](https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/blob/40f9344691c25e8861a0009623a76bd08f3548f9/comparator/Challenge/Engines.lean)
+- `algebra`: [`comparator/Challenge/Statements.lean`](https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/blob/40f9344691c25e8861a0009623a76bd08f3548f9/comparator/Challenge/Statements.lean)
+- `tactics-meta-infrastructure`: [`lean/CosetCSP.lean`](https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/blob/40f9344691c25e8861a0009623a76bd08f3548f9/lean/CosetCSP.lean)
+- `tactics-meta-infrastructure`: [`lean/CosetCSP/Cited/PublishedTheorems.lean`](https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/blob/40f9344691c25e8861a0009623a76bd08f3548f9/lean/CosetCSP/Cited/PublishedTheorems.lean)
+- `tactics-meta-infrastructure`: [`lean/CosetCSP/Defs/Basic.lean`](https://github.com/david44hello/paper_cohomological-k-consistency-group-csps/blob/40f9344691c25e8861a0009623a76bd08f3548f9/lean/CosetCSP/Defs/Basic.lean)

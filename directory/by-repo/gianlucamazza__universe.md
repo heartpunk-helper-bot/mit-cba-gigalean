@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d6848841dd577c8c81bddba8a0e93bb85055e024`
 - **Formal Proof Files:** `112` (out of `409` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gianlucamazza__universe.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `2.25 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-28T00:08:21Z`
+- **Upstream Git Size:** `2.48 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-28T00:47:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

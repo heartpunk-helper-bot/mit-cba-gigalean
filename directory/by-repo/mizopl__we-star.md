@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mizopl/we-star
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c9727fbc5e8d349a479410dfc2fd578c8addadf6`
-- **Formal Proof Files:** `200` (out of `2,454` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `96f2dcb1d0416dc6878708a1ff0ec676bcb8f62f`
+- **Formal Proof Files:** `200` (out of `2,259` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mizopl__we-star.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `89.38 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T16:57:51Z`
+- **Upstream Git Size:** `89.66 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T01:16:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,11 +34,11 @@ python3 scripts/gigalean.py fetch mizopl/we-star --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`solutions/binary-multiple-deletion-codes/lean4_certs/DeletionCode/DualLP.lean`](https://github.com/mizopl/we-star/blob/c9727fbc5e8d349a479410dfc2fd578c8addadf6/solutions/binary-multiple-deletion-codes/lean4_certs/DeletionCode/DualLP.lean)
-- `logic-foundations`: [`solutions/q8-c4-extremal-forcing/Q8EmptySquareForcing.lean`](https://github.com/mizopl/we-star/blob/c9727fbc5e8d349a479410dfc2fd578c8addadf6/solutions/q8-c4-extremal-forcing/Q8EmptySquareForcing.lean)
-- `quantum-computation-info`: [`solutions/binary-multiple-deletion-codes/lean4_certs/AuditAxioms.lean`](https://github.com/mizopl/we-star/blob/c9727fbc5e8d349a479410dfc2fd578c8addadf6/solutions/binary-multiple-deletion-codes/lean4_certs/AuditAxioms.lean)
-- `quantum-computation-info`: [`solutions/binary-multiple-deletion-codes/lean4_certs/Challenge.lean`](https://github.com/mizopl/we-star/blob/c9727fbc5e8d349a479410dfc2fd578c8addadf6/solutions/binary-multiple-deletion-codes/lean4_certs/Challenge.lean)
-- `quantum-computation-info`: [`solutions/binary-multiple-deletion-codes/lean4_certs/DeletionCode.lean`](https://github.com/mizopl/we-star/blob/c9727fbc5e8d349a479410dfc2fd578c8addadf6/solutions/binary-multiple-deletion-codes/lean4_certs/DeletionCode.lean)
-- `theoretical-physics-quantum-gravity`: [`solutions/deepmind-thc-factorization/lean_src/QuantumComputationDiscoveries/Primitives/THCFactorization.lean`](https://github.com/mizopl/we-star/blob/c9727fbc5e8d349a479410dfc2fd578c8addadf6/solutions/deepmind-thc-factorization/lean_src/QuantumComputationDiscoveries/Primitives/THCFactorization.lean)
-- `theoretical-physics-quantum-gravity`: [`solutions/deepmind-thc-factorization/lean_src/QuantumComputationDiscoveries/Primitives/THCFactorization/Solution/AncillaUtils.lean`](https://github.com/mizopl/we-star/blob/c9727fbc5e8d349a479410dfc2fd578c8addadf6/solutions/deepmind-thc-factorization/lean_src/QuantumComputationDiscoveries/Primitives/THCFactorization/Solution/AncillaUtils.lean)
-- `theoretical-physics-quantum-gravity`: [`solutions/deepmind-thc-factorization/lean_src/QuantumComputationDiscoveries/Primitives/THCFactorization/Solution/Arithmetic.lean`](https://github.com/mizopl/we-star/blob/c9727fbc5e8d349a479410dfc2fd578c8addadf6/solutions/deepmind-thc-factorization/lean_src/QuantumComputationDiscoveries/Primitives/THCFactorization/Solution/Arithmetic.lean)
+- `analysis`: [`solutions/binary-multiple-deletion-codes/lean4_certs/DeletionCode/DualLP.lean`](https://github.com/mizopl/we-star/blob/96f2dcb1d0416dc6878708a1ff0ec676bcb8f62f/solutions/binary-multiple-deletion-codes/lean4_certs/DeletionCode/DualLP.lean)
+- `logic-foundations`: [`solutions/q8-c4-extremal-forcing/Q8EmptySquareForcing.lean`](https://github.com/mizopl/we-star/blob/96f2dcb1d0416dc6878708a1ff0ec676bcb8f62f/solutions/q8-c4-extremal-forcing/Q8EmptySquareForcing.lean)
+- `quantum-computation-info`: [`solutions/binary-multiple-deletion-codes/lean4_certs/AuditAxioms.lean`](https://github.com/mizopl/we-star/blob/96f2dcb1d0416dc6878708a1ff0ec676bcb8f62f/solutions/binary-multiple-deletion-codes/lean4_certs/AuditAxioms.lean)
+- `quantum-computation-info`: [`solutions/binary-multiple-deletion-codes/lean4_certs/Challenge.lean`](https://github.com/mizopl/we-star/blob/96f2dcb1d0416dc6878708a1ff0ec676bcb8f62f/solutions/binary-multiple-deletion-codes/lean4_certs/Challenge.lean)
+- `quantum-computation-info`: [`solutions/binary-multiple-deletion-codes/lean4_certs/DeletionCode.lean`](https://github.com/mizopl/we-star/blob/96f2dcb1d0416dc6878708a1ff0ec676bcb8f62f/solutions/binary-multiple-deletion-codes/lean4_certs/DeletionCode.lean)
+- `theoretical-physics-quantum-gravity`: [`solutions/deepmind-thc-factorization/lean_src/QuantumComputationDiscoveries/Primitives/THCFactorization.lean`](https://github.com/mizopl/we-star/blob/96f2dcb1d0416dc6878708a1ff0ec676bcb8f62f/solutions/deepmind-thc-factorization/lean_src/QuantumComputationDiscoveries/Primitives/THCFactorization.lean)
+- `theoretical-physics-quantum-gravity`: [`solutions/deepmind-thc-factorization/lean_src/QuantumComputationDiscoveries/Primitives/THCFactorization/Solution/AncillaUtils.lean`](https://github.com/mizopl/we-star/blob/96f2dcb1d0416dc6878708a1ff0ec676bcb8f62f/solutions/deepmind-thc-factorization/lean_src/QuantumComputationDiscoveries/Primitives/THCFactorization/Solution/AncillaUtils.lean)
+- `theoretical-physics-quantum-gravity`: [`solutions/deepmind-thc-factorization/lean_src/QuantumComputationDiscoveries/Primitives/THCFactorization/Solution/Arithmetic.lean`](https://github.com/mizopl/we-star/blob/96f2dcb1d0416dc6878708a1ff0ec676bcb8f62f/solutions/deepmind-thc-factorization/lean_src/QuantumComputationDiscoveries/Primitives/THCFactorization/Solution/Arithmetic.lean)

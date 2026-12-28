@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/aiharry31/NTIL-CQBS
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9e504e942d99ec297f23d217ea53d416c220ddb7`
+- **Pinned Commit (`main`):** `f3e219d1f19529b9c4652d5138ac3fa8a1748958`
 - **Formal Proof Files:** `53` (out of `2,055` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aiharry31__NTIL-CQBS.jsonl.gz` (874 B)
-- **Upstream Git Size:** `23.95 MB` | **Stars:** `5` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:24:18Z`
+- **Upstream Git Size:** `24.06 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T01:25:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,12 +34,12 @@ python3 scripts/gigalean.py fetch aiharry31/NTIL-CQBS --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`diagonals/checks/LeanCost/BoardPrice.lean`](https://github.com/aiharry31/NTIL-CQBS/blob/9e504e942d99ec297f23d217ea53d416c220ddb7/diagonals/checks/LeanCost/BoardPrice.lean)
-- `formalized-papers-general`: [`diagonals/checks/LeanCost/FourLines.lean`](https://github.com/aiharry31/NTIL-CQBS/blob/9e504e942d99ec297f23d217ea53d416c220ddb7/diagonals/checks/LeanCost/FourLines.lean)
-- `formalized-papers-general`: [`diagonals/checks/LeanCost/Mass.lean`](https://github.com/aiharry31/NTIL-CQBS/blob/9e504e942d99ec297f23d217ea53d416c220ddb7/diagonals/checks/LeanCost/Mass.lean)
-- `geometry-topology`: [`walk/geometry/Line.lean`](https://github.com/aiharry31/NTIL-CQBS/blob/9e504e942d99ec297f23d217ea53d416c220ddb7/walk/geometry/Line.lean)
-- `geometry-topology`: [`walk/geometry/PairOnce.lean`](https://github.com/aiharry31/NTIL-CQBS/blob/9e504e942d99ec297f23d217ea53d416c220ddb7/walk/geometry/PairOnce.lean)
-- `geometry-topology`: [`walk/geometry/SquareStep.lean`](https://github.com/aiharry31/NTIL-CQBS/blob/9e504e942d99ec297f23d217ea53d416c220ddb7/walk/geometry/SquareStep.lean)
-- `tactics-meta-infrastructure`: [`fixed/E/lean/Blockage.lean`](https://github.com/aiharry31/NTIL-CQBS/blob/9e504e942d99ec297f23d217ea53d416c220ddb7/fixed/E/lean/Blockage.lean)
-- `tactics-meta-infrastructure`: [`fixed/E/lean/Bound.lean`](https://github.com/aiharry31/NTIL-CQBS/blob/9e504e942d99ec297f23d217ea53d416c220ddb7/fixed/E/lean/Bound.lean)
-- `tactics-meta-infrastructure`: [`fixed/E/lean/Core188.lean`](https://github.com/aiharry31/NTIL-CQBS/blob/9e504e942d99ec297f23d217ea53d416c220ddb7/fixed/E/lean/Core188.lean)
+- `formalized-papers-general`: [`diagonals/checks/LeanCost/BoardPrice.lean`](https://github.com/aiharry31/NTIL-CQBS/blob/f3e219d1f19529b9c4652d5138ac3fa8a1748958/diagonals/checks/LeanCost/BoardPrice.lean)
+- `formalized-papers-general`: [`diagonals/checks/LeanCost/FourLines.lean`](https://github.com/aiharry31/NTIL-CQBS/blob/f3e219d1f19529b9c4652d5138ac3fa8a1748958/diagonals/checks/LeanCost/FourLines.lean)
+- `formalized-papers-general`: [`diagonals/checks/LeanCost/Mass.lean`](https://github.com/aiharry31/NTIL-CQBS/blob/f3e219d1f19529b9c4652d5138ac3fa8a1748958/diagonals/checks/LeanCost/Mass.lean)
+- `geometry-topology`: [`walk/geometry/Line.lean`](https://github.com/aiharry31/NTIL-CQBS/blob/f3e219d1f19529b9c4652d5138ac3fa8a1748958/walk/geometry/Line.lean)
+- `geometry-topology`: [`walk/geometry/PairOnce.lean`](https://github.com/aiharry31/NTIL-CQBS/blob/f3e219d1f19529b9c4652d5138ac3fa8a1748958/walk/geometry/PairOnce.lean)
+- `geometry-topology`: [`walk/geometry/SquareStep.lean`](https://github.com/aiharry31/NTIL-CQBS/blob/f3e219d1f19529b9c4652d5138ac3fa8a1748958/walk/geometry/SquareStep.lean)
+- `tactics-meta-infrastructure`: [`fixed/E/lean/Blockage.lean`](https://github.com/aiharry31/NTIL-CQBS/blob/f3e219d1f19529b9c4652d5138ac3fa8a1748958/fixed/E/lean/Blockage.lean)
+- `tactics-meta-infrastructure`: [`fixed/E/lean/Bound.lean`](https://github.com/aiharry31/NTIL-CQBS/blob/f3e219d1f19529b9c4652d5138ac3fa8a1748958/fixed/E/lean/Bound.lean)
+- `tactics-meta-infrastructure`: [`fixed/E/lean/Core188.lean`](https://github.com/aiharry31/NTIL-CQBS/blob/f3e219d1f19529b9c4652d5138ac3fa8a1748958/fixed/E/lean/Core188.lean)

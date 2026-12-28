@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `656dc9ec0960ae6191958d0afe3b3efbec47e551`
 - **Formal Proof Files:** `17` (out of `274` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nagisanzenin__nagi-quant.jsonl.gz` (689 B)
-- **Upstream Git Size:** `10.12 MB` | **Stars:** `8` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `10.12 MB` | **Stars:** `13` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T13:23:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

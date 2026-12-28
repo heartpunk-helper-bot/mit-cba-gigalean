@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `aba36221510b54bd0ad713dee381fc66eb9c6bad`
 - **Formal Proof Files:** `300` (out of `23,669` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CIRISAI__CIRISHolon.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `299.52 MB` | **Stars:** `1` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:31:47Z`
+- **Upstream Git Size:** `309.08 MB` | **Stars:** `1` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:29:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

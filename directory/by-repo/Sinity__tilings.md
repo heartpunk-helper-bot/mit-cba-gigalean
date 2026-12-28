@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2545f7df7aa587c1226ec4dc777cc93547d1da49`
 - **Formal Proof Files:** `188` (out of `842` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Sinity__tilings.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `13.39 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T00:04:08Z`
+- **Upstream Git Size:** `14.38 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T00:36:16Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (3 entries) — One square of each size.
 
 ## Agent Commands

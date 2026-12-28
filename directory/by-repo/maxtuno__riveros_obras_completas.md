@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/maxtuno/riveros_obras_completas
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6a76fec92e7e28a01091650d84af5a0e08d75248`
+- **Pinned Commit (`main`):** `25f8df44187bd4b33b3d5732992148251bc9f5db`
 - **Formal Proof Files:** `37` (out of `1,138` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/maxtuno__riveros_obras_completas.jsonl.gz` (658 B)
-- **Upstream Git Size:** `46.81 MB` | **Stars:** `8` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:25:22Z`
+- **Upstream Git Size:** `46.96 MB` | **Stars:** `8` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:47:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -37,13 +37,13 @@ python3 scripts/gigalean.py fetch maxtuno/riveros_obras_completas --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`riveros-lean/Riveros/MaskAlgebra.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/6a76fec92e7e28a01091650d84af5a0e08d75248/riveros-lean/Riveros/MaskAlgebra.lean)
-- `analysis`: [`riveros-lean/Riveros/FourierSparsity.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/6a76fec92e7e28a01091650d84af5a0e08d75248/riveros-lean/Riveros/FourierSparsity.lean)
-- `computer-science-verification`: [`riveros-lean/Riveros/SatVerifier.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/6a76fec92e7e28a01091650d84af5a0e08d75248/riveros-lean/Riveros/SatVerifier.lean)
-- `geometry-topology`: [`riveros-lean/Riveros/Affine.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/6a76fec92e7e28a01091650d84af5a0e08d75248/riveros-lean/Riveros/Affine.lean)
-- `geometry-topology`: [`riveros-lean/Riveros/AffineGen.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/6a76fec92e7e28a01091650d84af5a0e08d75248/riveros-lean/Riveros/AffineGen.lean)
-- `hardware-circuits-zk`: [`riveros-lean/Riveros/Circuit.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/6a76fec92e7e28a01091650d84af5a0e08d75248/riveros-lean/Riveros/Circuit.lean)
-- `hardware-circuits-zk`: [`riveros-lean/Riveros/Mux.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/6a76fec92e7e28a01091650d84af5a0e08d75248/riveros-lean/Riveros/Mux.lean)
-- `theoretical-physics-quantum-gravity`: [`riveros-lean/Riveros.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/6a76fec92e7e28a01091650d84af5a0e08d75248/riveros-lean/Riveros.lean)
-- `theoretical-physics-quantum-gravity`: [`riveros-lean/Riveros/AddCube.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/6a76fec92e7e28a01091650d84af5a0e08d75248/riveros-lean/Riveros/AddCube.lean)
-- `theoretical-physics-quantum-gravity`: [`riveros-lean/Riveros/Builder.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/6a76fec92e7e28a01091650d84af5a0e08d75248/riveros-lean/Riveros/Builder.lean)
+- `algebra`: [`riveros-lean/Riveros/MaskAlgebra.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/25f8df44187bd4b33b3d5732992148251bc9f5db/riveros-lean/Riveros/MaskAlgebra.lean)
+- `analysis`: [`riveros-lean/Riveros/FourierSparsity.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/25f8df44187bd4b33b3d5732992148251bc9f5db/riveros-lean/Riveros/FourierSparsity.lean)
+- `computer-science-verification`: [`riveros-lean/Riveros/SatVerifier.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/25f8df44187bd4b33b3d5732992148251bc9f5db/riveros-lean/Riveros/SatVerifier.lean)
+- `geometry-topology`: [`riveros-lean/Riveros/Affine.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/25f8df44187bd4b33b3d5732992148251bc9f5db/riveros-lean/Riveros/Affine.lean)
+- `geometry-topology`: [`riveros-lean/Riveros/AffineGen.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/25f8df44187bd4b33b3d5732992148251bc9f5db/riveros-lean/Riveros/AffineGen.lean)
+- `hardware-circuits-zk`: [`riveros-lean/Riveros/Circuit.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/25f8df44187bd4b33b3d5732992148251bc9f5db/riveros-lean/Riveros/Circuit.lean)
+- `hardware-circuits-zk`: [`riveros-lean/Riveros/Mux.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/25f8df44187bd4b33b3d5732992148251bc9f5db/riveros-lean/Riveros/Mux.lean)
+- `theoretical-physics-quantum-gravity`: [`riveros-lean/Riveros.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/25f8df44187bd4b33b3d5732992148251bc9f5db/riveros-lean/Riveros.lean)
+- `theoretical-physics-quantum-gravity`: [`riveros-lean/Riveros/AddCube.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/25f8df44187bd4b33b3d5732992148251bc9f5db/riveros-lean/Riveros/AddCube.lean)
+- `theoretical-physics-quantum-gravity`: [`riveros-lean/Riveros/Builder.lean`](https://github.com/maxtuno/riveros_obras_completas/blob/25f8df44187bd4b33b3d5732992148251bc9f5db/riveros-lean/Riveros/Builder.lean)

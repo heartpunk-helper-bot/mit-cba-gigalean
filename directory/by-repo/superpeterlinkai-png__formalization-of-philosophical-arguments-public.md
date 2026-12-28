@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/superpeterlinkai-png/formalization-of-philosophical-arguments-public
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fe4eab8ad37ed8cdd8cdfedf016bc38769083f90`
-- **Formal Proof Files:** `131` (out of `472` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `1a627c8c59e1670fc314af226bd74a3facc50e2f`
+- **Formal Proof Files:** `131` (out of `476` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/superpeterlinkai-png__formalization-of-philosophical-arguments-public.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `280.16 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T08:38:15Z`
+- **Upstream Git Size:** `319.67 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T05:49:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,10 +32,10 @@ python3 scripts/gigalean.py fetch superpeterlinkai-png/formalization-of-philosop
 
 ## Sample Module Links (Pinned SHA)
 
-- `logic-foundations`: [`corpus/Audit.lean`](https://github.com/superpeterlinkai-png/formalization-of-philosophical-arguments-public/blob/fe4eab8ad37ed8cdd8cdfedf016bc38769083f90/corpus/Audit.lean)
-- `logic-foundations`: [`corpus/Dependencies.lean`](https://github.com/superpeterlinkai-png/formalization-of-philosophical-arguments-public/blob/fe4eab8ad37ed8cdd8cdfedf016bc38769083f90/corpus/Dependencies.lean)
-- `logic-foundations`: [`corpus/Passages.lean`](https://github.com/superpeterlinkai-png/formalization-of-philosophical-arguments-public/blob/fe4eab8ad37ed8cdd8cdfedf016bc38769083f90/corpus/Passages.lean)
-- `tactics-meta-infrastructure`: [`studies/kant/lean/Alternatives.lean`](https://github.com/superpeterlinkai-png/formalization-of-philosophical-arguments-public/blob/fe4eab8ad37ed8cdd8cdfedf016bc38769083f90/studies/kant/lean/Alternatives.lean)
-- `tactics-meta-infrastructure`: [`studies/kant/lean/Article.lean`](https://github.com/superpeterlinkai-png/formalization-of-philosophical-arguments-public/blob/fe4eab8ad37ed8cdd8cdfedf016bc38769083f90/studies/kant/lean/Article.lean)
-- `tactics-meta-infrastructure`: [`studies/kant/lean/Audit.lean`](https://github.com/superpeterlinkai-png/formalization-of-philosophical-arguments-public/blob/fe4eab8ad37ed8cdd8cdfedf016bc38769083f90/studies/kant/lean/Audit.lean)
-- `theoretical-physics-quantum-gravity`: [`corpus/PhilosophyLean/RelativityBooks.lean`](https://github.com/superpeterlinkai-png/formalization-of-philosophical-arguments-public/blob/fe4eab8ad37ed8cdd8cdfedf016bc38769083f90/corpus/PhilosophyLean/RelativityBooks.lean)
+- `logic-foundations`: [`corpus/Audit.lean`](https://github.com/superpeterlinkai-png/formalization-of-philosophical-arguments-public/blob/1a627c8c59e1670fc314af226bd74a3facc50e2f/corpus/Audit.lean)
+- `logic-foundations`: [`corpus/Dependencies.lean`](https://github.com/superpeterlinkai-png/formalization-of-philosophical-arguments-public/blob/1a627c8c59e1670fc314af226bd74a3facc50e2f/corpus/Dependencies.lean)
+- `logic-foundations`: [`corpus/Passages.lean`](https://github.com/superpeterlinkai-png/formalization-of-philosophical-arguments-public/blob/1a627c8c59e1670fc314af226bd74a3facc50e2f/corpus/Passages.lean)
+- `tactics-meta-infrastructure`: [`studies/kant/lean/Alternatives.lean`](https://github.com/superpeterlinkai-png/formalization-of-philosophical-arguments-public/blob/1a627c8c59e1670fc314af226bd74a3facc50e2f/studies/kant/lean/Alternatives.lean)
+- `tactics-meta-infrastructure`: [`studies/kant/lean/Article.lean`](https://github.com/superpeterlinkai-png/formalization-of-philosophical-arguments-public/blob/1a627c8c59e1670fc314af226bd74a3facc50e2f/studies/kant/lean/Article.lean)
+- `tactics-meta-infrastructure`: [`studies/kant/lean/Audit.lean`](https://github.com/superpeterlinkai-png/formalization-of-philosophical-arguments-public/blob/1a627c8c59e1670fc314af226bd74a3facc50e2f/studies/kant/lean/Audit.lean)
+- `theoretical-physics-quantum-gravity`: [`corpus/PhilosophyLean/RelativityBooks.lean`](https://github.com/superpeterlinkai-png/formalization-of-philosophical-arguments-public/blob/1a627c8c59e1670fc314af226bd74a3facc50e2f/corpus/PhilosophyLean/RelativityBooks.lean)

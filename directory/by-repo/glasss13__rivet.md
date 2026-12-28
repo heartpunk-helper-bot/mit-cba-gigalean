@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `34` (out of `53` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/glasss13__rivet.jsonl.gz` (597 B)
 - **Upstream Git Size:** `3.54 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-27T15:37:39Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-28T03:57:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

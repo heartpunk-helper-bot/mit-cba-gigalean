@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `b464067eb419de7eab68ef232c6911c2e09383b1`
 - **Formal Proof Files:** `14` (out of `145` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/conao3__rust-elsmith.jsonl.gz` (463 B)
-- **Upstream Git Size:** `3.42 MB` | **Stars:** `4` | **License:** `GPL-3.0`
+- **Upstream Git Size:** `3.53 MB` | **Stars:** `4` | **License:** `GPL-3.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:28:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

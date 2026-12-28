@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/vincentqb/linger
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `be167038403f47a4d1f5774b4bd6a5e2e1b69159`
+- **Pinned Commit (`main`):** `4caa91da27e5164c1089beeb22a3686a89ba603e`
 - **Formal Proof Files:** `471` (out of `527` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vincentqb__linger.jsonl.gz` (5.1 KB)
-- **Upstream Git Size:** `23.82 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-27T13:14:56Z`
+- **Upstream Git Size:** `24.20 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T03:23:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -38,13 +38,13 @@ python3 scripts/gigalean.py fetch vincentqb/linger --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Linger/App/Proofs/Fields.lean`](https://github.com/vincentqb/linger/blob/be167038403f47a4d1f5774b4bd6a5e2e1b69159/Linger/App/Proofs/Fields.lean)
-- `computer-science-verification`: [`packages/terminal/Terminal/CoreCode/Parser.lean`](https://github.com/vincentqb/linger/blob/be167038403f47a4d1f5774b4bd6a5e2e1b69159/packages/terminal/Terminal/CoreCode/Parser.lean)
-- `computer-science-verification`: [`packages/terminal/Terminal/Proofs/Parser.lean`](https://github.com/vincentqb/linger/blob/be167038403f47a4d1f5774b4bd6a5e2e1b69159/packages/terminal/Terminal/Proofs/Parser.lean)
-- `computer-science-verification`: [`packages/terminal/Terminal/Proofs/Vt/Parser.lean`](https://github.com/vincentqb/linger/blob/be167038403f47a4d1f5774b4bd6a5e2e1b69159/packages/terminal/Terminal/Proofs/Vt/Parser.lean)
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/vincentqb/linger/blob/be167038403f47a4d1f5774b4bd6a5e2e1b69159/Challenge.lean)
-- `formalized-papers-general`: [`Linger.lean`](https://github.com/vincentqb/linger/blob/be167038403f47a4d1f5774b4bd6a5e2e1b69159/Linger.lean)
-- `formalized-papers-general`: [`Linger/App/CoreCode/Api.lean`](https://github.com/vincentqb/linger/blob/be167038403f47a4d1f5774b4bd6a5e2e1b69159/Linger/App/CoreCode/Api.lean)
-- `theoretical-physics-quantum-gravity`: [`packages/fuzzy/Challenge.lean`](https://github.com/vincentqb/linger/blob/be167038403f47a4d1f5774b4bd6a5e2e1b69159/packages/fuzzy/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`packages/fuzzy/Fuzzy/CoreCode.lean`](https://github.com/vincentqb/linger/blob/be167038403f47a4d1f5774b4bd6a5e2e1b69159/packages/fuzzy/Fuzzy/CoreCode.lean)
-- `theoretical-physics-quantum-gravity`: [`packages/fuzzy/Fuzzy/CoreSpec.lean`](https://github.com/vincentqb/linger/blob/be167038403f47a4d1f5774b4bd6a5e2e1b69159/packages/fuzzy/Fuzzy/CoreSpec.lean)
+- `algebra`: [`Linger/App/Proofs/Fields.lean`](https://github.com/vincentqb/linger/blob/4caa91da27e5164c1089beeb22a3686a89ba603e/Linger/App/Proofs/Fields.lean)
+- `computer-science-verification`: [`packages/terminal/Terminal/CoreCode/Parser.lean`](https://github.com/vincentqb/linger/blob/4caa91da27e5164c1089beeb22a3686a89ba603e/packages/terminal/Terminal/CoreCode/Parser.lean)
+- `computer-science-verification`: [`packages/terminal/Terminal/Proofs/Parser.lean`](https://github.com/vincentqb/linger/blob/4caa91da27e5164c1089beeb22a3686a89ba603e/packages/terminal/Terminal/Proofs/Parser.lean)
+- `computer-science-verification`: [`packages/terminal/Terminal/Proofs/Vt/Parser.lean`](https://github.com/vincentqb/linger/blob/4caa91da27e5164c1089beeb22a3686a89ba603e/packages/terminal/Terminal/Proofs/Vt/Parser.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/vincentqb/linger/blob/4caa91da27e5164c1089beeb22a3686a89ba603e/Challenge.lean)
+- `formalized-papers-general`: [`Linger.lean`](https://github.com/vincentqb/linger/blob/4caa91da27e5164c1089beeb22a3686a89ba603e/Linger.lean)
+- `formalized-papers-general`: [`Linger/App/CoreCode/Api.lean`](https://github.com/vincentqb/linger/blob/4caa91da27e5164c1089beeb22a3686a89ba603e/Linger/App/CoreCode/Api.lean)
+- `theoretical-physics-quantum-gravity`: [`packages/fuzzy/Challenge.lean`](https://github.com/vincentqb/linger/blob/4caa91da27e5164c1089beeb22a3686a89ba603e/packages/fuzzy/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`packages/fuzzy/Fuzzy/CoreCode.lean`](https://github.com/vincentqb/linger/blob/4caa91da27e5164c1089beeb22a3686a89ba603e/packages/fuzzy/Fuzzy/CoreCode.lean)
+- `theoretical-physics-quantum-gravity`: [`packages/fuzzy/Fuzzy/CoreSpec.lean`](https://github.com/vincentqb/linger/blob/4caa91da27e5164c1089beeb22a3686a89ba603e/packages/fuzzy/Fuzzy/CoreSpec.lean)

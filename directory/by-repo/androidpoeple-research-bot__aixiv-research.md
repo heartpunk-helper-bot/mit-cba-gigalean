@@ -2,9 +2,9 @@
 
 - **Upstream URL:** https://github.com/androidpoeple-research-bot/aixiv-research
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `887d0f3639959f7640c47963353b1b6985ac25b6`
-- **Formal Proof Files:** `129` (out of `488` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/androidpoeple-research-bot__aixiv-research.jsonl.gz` (2.4 KB)
+- **Pinned Commit (`main`):** `187e5d04670c8a8ec0362a07dace92a248dd560e`
+- **Formal Proof Files:** `141` (out of `511` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/androidpoeple-research-bot__aixiv-research.jsonl.gz` (2.6 KB)
 - **Upstream Git Size:** `43.85 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T16:43:51Z`
 - **Notes:** Auto-discovered via Lean Zulip (#maths).
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch androidpoeple-research-bot/aixiv-research --de
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 95 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 107 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 31 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 1 |
 | [`analysis`](../by-domain/analysis.md) | 1 |
@@ -27,7 +27,7 @@ python3 scripts/gigalean.py fetch androidpoeple-research-bot/aixiv-research --de
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `papers` | 95 |
+| `tactics-meta-infrastructure` | `papers` | 107 |
 | `theoretical-physics-quantum-gravity` | `papers` | 30 |
 | `theoretical-physics-quantum-gravity` | `docs` | 1 |
 | `analysis` | `papers` | 1 |
@@ -36,12 +36,12 @@ python3 scripts/gigalean.py fetch androidpoeple-research-bot/aixiv-research --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`papers/2026-12-lrc-chowla-lean4/LrcMathlib/ToricMeasureBridge.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/887d0f3639959f7640c47963353b1b6985ac25b6/papers/2026-12-lrc-chowla-lean4/LrcMathlib/ToricMeasureBridge.lean)
-- `analysis`: [`papers/2026-12-lrc-chowla-lean4/LrcMathlib/FourierFKG.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/887d0f3639959f7640c47963353b1b6985ac25b6/papers/2026-12-lrc-chowla-lean4/LrcMathlib/FourierFKG.lean)
-- `probability-statistics`: [`papers/2026-12-lrc-chowla-lean4/LrcMathlib/ValuationConcentration.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/887d0f3639959f7640c47963353b1b6985ac25b6/papers/2026-12-lrc-chowla-lean4/LrcMathlib/ValuationConcentration.lean)
-- `tactics-meta-infrastructure`: [`papers/2026-12-anti-ramsey-partition-exact/lean/AntiRamsey/Defs.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/887d0f3639959f7640c47963353b1b6985ac25b6/papers/2026-12-anti-ramsey-partition-exact/lean/AntiRamsey/Defs.lean)
-- `tactics-meta-infrastructure`: [`papers/2026-12-anti-ramsey-partition-exact/lean/AntiRamsey/Obstructions.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/887d0f3639959f7640c47963353b1b6985ac25b6/papers/2026-12-anti-ramsey-partition-exact/lean/AntiRamsey/Obstructions.lean)
-- `tactics-meta-infrastructure`: [`papers/2026-12-anti-ramsey-partition-exact/lean/AntiRamsey/Verify.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/887d0f3639959f7640c47963353b1b6985ac25b6/papers/2026-12-anti-ramsey-partition-exact/lean/AntiRamsey/Verify.lean)
-- `theoretical-physics-quantum-gravity`: [`docs/license/OpenLadderDeontic.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/887d0f3639959f7640c47963353b1b6985ac25b6/docs/license/OpenLadderDeontic.lean)
-- `theoretical-physics-quantum-gravity`: [`papers/2026-12-chaotic-flows-sos-lean4/lean4/Certificates.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/887d0f3639959f7640c47963353b1b6985ac25b6/papers/2026-12-chaotic-flows-sos-lean4/lean4/Certificates.lean)
-- `theoretical-physics-quantum-gravity`: [`papers/2026-12-chaotic-flows-sos-lean4/lean4/Proofs.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/887d0f3639959f7640c47963353b1b6985ac25b6/papers/2026-12-chaotic-flows-sos-lean4/lean4/Proofs.lean)
+- `algebraic-geometry`: [`papers/2026-12-lrc-chowla-lean4/LrcMathlib/ToricMeasureBridge.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/187e5d04670c8a8ec0362a07dace92a248dd560e/papers/2026-12-lrc-chowla-lean4/LrcMathlib/ToricMeasureBridge.lean)
+- `analysis`: [`papers/2026-12-lrc-chowla-lean4/LrcMathlib/FourierFKG.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/187e5d04670c8a8ec0362a07dace92a248dd560e/papers/2026-12-lrc-chowla-lean4/LrcMathlib/FourierFKG.lean)
+- `probability-statistics`: [`papers/2026-12-lrc-chowla-lean4/LrcMathlib/ValuationConcentration.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/187e5d04670c8a8ec0362a07dace92a248dd560e/papers/2026-12-lrc-chowla-lean4/LrcMathlib/ValuationConcentration.lean)
+- `tactics-meta-infrastructure`: [`papers/2026-12-anti-ramsey-partition-exact/lean/AntiRamsey/Defs.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/187e5d04670c8a8ec0362a07dace92a248dd560e/papers/2026-12-anti-ramsey-partition-exact/lean/AntiRamsey/Defs.lean)
+- `tactics-meta-infrastructure`: [`papers/2026-12-anti-ramsey-partition-exact/lean/AntiRamsey/Obstructions.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/187e5d04670c8a8ec0362a07dace92a248dd560e/papers/2026-12-anti-ramsey-partition-exact/lean/AntiRamsey/Obstructions.lean)
+- `tactics-meta-infrastructure`: [`papers/2026-12-anti-ramsey-partition-exact/lean/AntiRamsey/Verify.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/187e5d04670c8a8ec0362a07dace92a248dd560e/papers/2026-12-anti-ramsey-partition-exact/lean/AntiRamsey/Verify.lean)
+- `theoretical-physics-quantum-gravity`: [`docs/license/OpenLadderDeontic.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/187e5d04670c8a8ec0362a07dace92a248dd560e/docs/license/OpenLadderDeontic.lean)
+- `theoretical-physics-quantum-gravity`: [`papers/2026-12-chaotic-flows-sos-lean4/lean4/Certificates.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/187e5d04670c8a8ec0362a07dace92a248dd560e/papers/2026-12-chaotic-flows-sos-lean4/lean4/Certificates.lean)
+- `theoretical-physics-quantum-gravity`: [`papers/2026-12-chaotic-flows-sos-lean4/lean4/Proofs.lean`](https://github.com/androidpoeple-research-bot/aixiv-research/blob/187e5d04670c8a8ec0362a07dace92a248dd560e/papers/2026-12-chaotic-flows-sos-lean4/lean4/Proofs.lean)

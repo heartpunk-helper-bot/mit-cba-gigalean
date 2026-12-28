@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ebd85677f2cb997f12c9ba948b7a64b1b637853e`
 - **Formal Proof Files:** `2,150` (out of `2,809` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/twinheterodox__lambert-series-and-recurrences.jsonl.gz` (23.2 KB)
-- **Upstream Git Size:** `14.63 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `14.82 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:18:13Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (6 entries) — Linear independence of two odd-index Lambert sums.
 

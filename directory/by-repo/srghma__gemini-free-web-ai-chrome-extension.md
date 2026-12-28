@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/srghma/gemini-free-web-ai-chrome-extension
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1f21f2491dff231d9986926dce43841b481ea38f`
-- **Formal Proof Files:** `185` (out of `655` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ca72907fc8d8664cf42035de5664a041862b8a41`
+- **Formal Proof Files:** `185` (out of `660` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/srghma__gemini-free-web-ai-chrome-extension.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `1.54 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T06:29:14Z`
+- **Upstream Git Size:** `1.56 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T04:40:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch srghma/gemini-free-web-ai-chrome-extension --d
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`backend/AiResponseParser.lean`](https://github.com/srghma/gemini-free-web-ai-chrome-extension/blob/1f21f2491dff231d9986926dce43841b481ea38f/backend/AiResponseParser.lean)
-- `computer-science-verification`: [`backend/AiResponseParser/AilibCommand.lean`](https://github.com/srghma/gemini-free-web-ai-chrome-extension/blob/1f21f2491dff231d9986926dce43841b481ea38f/backend/AiResponseParser/AilibCommand.lean)
-- `computer-science-verification`: [`backend/AiResponseParser/AilibCommand/JsonCodec.lean`](https://github.com/srghma/gemini-free-web-ai-chrome-extension/blob/1f21f2491dff231d9986926dce43841b481ea38f/backend/AiResponseParser/AilibCommand/JsonCodec.lean)
-- `formalized-papers-general`: [`Main.lean`](https://github.com/srghma/gemini-free-web-ai-chrome-extension/blob/1f21f2491dff231d9986926dce43841b481ea38f/Main.lean)
-- `formalized-papers-general`: [`backend/ApiTypes.lean`](https://github.com/srghma/gemini-free-web-ai-chrome-extension/blob/1f21f2491dff231d9986926dce43841b481ea38f/backend/ApiTypes.lean)
-- `formalized-papers-general`: [`backend/ApiTypes/Common/PreferenceVote/Types.lean`](https://github.com/srghma/gemini-free-web-ai-chrome-extension/blob/1f21f2491dff231d9986926dce43841b481ea38f/backend/ApiTypes/Common/PreferenceVote/Types.lean)
+- `computer-science-verification`: [`backend/AiResponseParser.lean`](https://github.com/srghma/gemini-free-web-ai-chrome-extension/blob/ca72907fc8d8664cf42035de5664a041862b8a41/backend/AiResponseParser.lean)
+- `computer-science-verification`: [`backend/AiResponseParser/AilibCommand.lean`](https://github.com/srghma/gemini-free-web-ai-chrome-extension/blob/ca72907fc8d8664cf42035de5664a041862b8a41/backend/AiResponseParser/AilibCommand.lean)
+- `computer-science-verification`: [`backend/AiResponseParser/AilibCommand/JsonCodec.lean`](https://github.com/srghma/gemini-free-web-ai-chrome-extension/blob/ca72907fc8d8664cf42035de5664a041862b8a41/backend/AiResponseParser/AilibCommand/JsonCodec.lean)
+- `formalized-papers-general`: [`Main.lean`](https://github.com/srghma/gemini-free-web-ai-chrome-extension/blob/ca72907fc8d8664cf42035de5664a041862b8a41/Main.lean)
+- `formalized-papers-general`: [`backend/ApiTypes.lean`](https://github.com/srghma/gemini-free-web-ai-chrome-extension/blob/ca72907fc8d8664cf42035de5664a041862b8a41/backend/ApiTypes.lean)
+- `formalized-papers-general`: [`backend/ApiTypes/Common/PreferenceVote/Types.lean`](https://github.com/srghma/gemini-free-web-ai-chrome-extension/blob/ca72907fc8d8664cf42035de5664a041862b8a41/backend/ApiTypes/Common/PreferenceVote/Types.lean)

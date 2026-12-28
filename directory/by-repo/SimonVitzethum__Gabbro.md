@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `bf6b4abd405581ffb5bb341f1171dc4bed9727d6`
 - **Formal Proof Files:** `1,582` (out of `3,590` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SimonVitzethum__Gabbro.jsonl.gz` (17.6 KB)
-- **Upstream Git Size:** `166.04 MB` | **Stars:** `3` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T23:58:15Z`
+- **Upstream Git Size:** `166.58 MB` | **Stars:** `3` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T03:19:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

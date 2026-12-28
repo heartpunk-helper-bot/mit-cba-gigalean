@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `57` (out of `125` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fermix-lang__fermix-formal.jsonl.gz` (987 B)
 - **Upstream Git Size:** `1.41 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T20:55:46Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:13:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
