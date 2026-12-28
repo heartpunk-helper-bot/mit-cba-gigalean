@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9e504e942d99ec297f23d217ea53d416c220ddb7`
 - **Formal Proof Files:** `53` (out of `2,055` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aiharry31__NTIL-CQBS.jsonl.gz` (874 B)
-- **Upstream Git Size:** `21.27 MB` | **Stars:** `5` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T18:20:25Z`
+- **Upstream Git Size:** `23.95 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:24:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

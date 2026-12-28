@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `817a4653bf762584931d49c6714c9fcfab7df66a`
 - **Formal Proof Files:** `5` (out of `205` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SAIRcompetition__equational-theories-lean-stage2.jsonl.gz` (254 B)
-- **Upstream Git Size:** `575.0 KB` | **Stars:** `29` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `575.0 KB` | **Stars:** `30` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-08-27T18:30:50Z`
 - **Notes:** This repository hosts the SAIR Mathematics Distillation Challenge: Equational Theories Stage 2, providing Lean 4 problem sets, judging tools, and submission harnesses for generating machine-checkable proof certificates.
 

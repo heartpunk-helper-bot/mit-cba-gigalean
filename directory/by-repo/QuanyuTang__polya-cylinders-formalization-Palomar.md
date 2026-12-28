@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/QuanyuTang/polya-cylinders-formalization-Palomar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fa448a5672ce13565eccb7d3eccff57ba6c0b0dd`
+- **Pinned Commit (`main`):** `22c366eba8d923f61be7967a2bf1438e19897907`
 - **Formal Proof Files:** `78` (out of `89` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/QuanyuTang__polya-cylinders-formalization-Palomar.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `977.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T14:02:38Z`
+- **Upstream Git Size:** `978.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T19:27:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,8 +34,8 @@ python3 scripts/gigalean.py fetch QuanyuTang/polya-cylinders-formalization-Palom
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`NeumannHalfOrder/Spectral.lean`](https://github.com/QuanyuTang/polya-cylinders-formalization-Palomar/blob/fa448a5672ce13565eccb7d3eccff57ba6c0b0dd/NeumannHalfOrder/Spectral.lean)
-- `computer-science-verification`: [`verification/Audit.lean`](https://github.com/QuanyuTang/polya-cylinders-formalization-Palomar/blob/fa448a5672ce13565eccb7d3eccff57ba6c0b0dd/verification/Audit.lean)
-- `number-theory`: [`Challenge.lean`](https://github.com/QuanyuTang/polya-cylinders-formalization-Palomar/blob/fa448a5672ce13565eccb7d3eccff57ba6c0b0dd/Challenge.lean)
-- `number-theory`: [`DirichletHalfOrder.lean`](https://github.com/QuanyuTang/polya-cylinders-formalization-Palomar/blob/fa448a5672ce13565eccb7d3eccff57ba6c0b0dd/DirichletHalfOrder.lean)
-- `number-theory`: [`DirichletHalfOrder/Approx.lean`](https://github.com/QuanyuTang/polya-cylinders-formalization-Palomar/blob/fa448a5672ce13565eccb7d3eccff57ba6c0b0dd/DirichletHalfOrder/Approx.lean)
+- `analysis`: [`NeumannHalfOrder/Spectral.lean`](https://github.com/QuanyuTang/polya-cylinders-formalization-Palomar/blob/22c366eba8d923f61be7967a2bf1438e19897907/NeumannHalfOrder/Spectral.lean)
+- `computer-science-verification`: [`verification/Audit.lean`](https://github.com/QuanyuTang/polya-cylinders-formalization-Palomar/blob/22c366eba8d923f61be7967a2bf1438e19897907/verification/Audit.lean)
+- `number-theory`: [`Challenge.lean`](https://github.com/QuanyuTang/polya-cylinders-formalization-Palomar/blob/22c366eba8d923f61be7967a2bf1438e19897907/Challenge.lean)
+- `number-theory`: [`DirichletHalfOrder.lean`](https://github.com/QuanyuTang/polya-cylinders-formalization-Palomar/blob/22c366eba8d923f61be7967a2bf1438e19897907/DirichletHalfOrder.lean)
+- `number-theory`: [`DirichletHalfOrder/Approx.lean`](https://github.com/QuanyuTang/polya-cylinders-formalization-Palomar/blob/22c366eba8d923f61be7967a2bf1438e19897907/DirichletHalfOrder/Approx.lean)

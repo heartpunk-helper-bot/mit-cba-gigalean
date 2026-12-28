@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Isaac-Kwon/lawlean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `24bc9cbc2ca0d3d3d58b0a13ca88c064b2c0154b`
-- **Formal Proof Files:** `169` (out of `1,941` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `0b58e77f61d186375afe769c5992a7b7cbb3e95b`
+- **Formal Proof Files:** `169` (out of `1,952` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Isaac-Kwon__lawlean.jsonl.gz` (2.9 KB)
-- **Upstream Git Size:** `15.05 MB` | **Stars:** `16` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:40:25Z`
+- **Upstream Git Size:** `15.33 MB` | **Stars:** `16` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T21:14:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,8 +30,8 @@ python3 scripts/gigalean.py fetch Isaac-Kwon/lawlean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`schemas/examples/export/laws/L011357/lean/human.lean`](https://github.com/Isaac-Kwon/lawlean/blob/24bc9cbc2ca0d3d3d58b0a13ca88c064b2c0154b/schemas/examples/export/laws/L011357/lean/human.lean)
-- `formalized-papers-general`: [`schemas/examples/export/laws/L011357/lean/pure.lean`](https://github.com/Isaac-Kwon/lawlean/blob/24bc9cbc2ca0d3d3d58b0a13ca88c064b2c0154b/schemas/examples/export/laws/L011357/lean/pure.lean)
-- `tactics-meta-infrastructure`: [`app/data/fixtures/export/laws/L011357/lean/human.lean`](https://github.com/Isaac-Kwon/lawlean/blob/24bc9cbc2ca0d3d3d58b0a13ca88c064b2c0154b/app/data/fixtures/export/laws/L011357/lean/human.lean)
-- `tactics-meta-infrastructure`: [`app/data/fixtures/export/laws/L011357/lean/pure.lean`](https://github.com/Isaac-Kwon/lawlean/blob/24bc9cbc2ca0d3d3d58b0a13ca88c064b2c0154b/app/data/fixtures/export/laws/L011357/lean/pure.lean)
-- `tactics-meta-infrastructure`: [`lean/Lawlean.lean`](https://github.com/Isaac-Kwon/lawlean/blob/24bc9cbc2ca0d3d3d58b0a13ca88c064b2c0154b/lean/Lawlean.lean)
+- `formalized-papers-general`: [`schemas/examples/export/laws/L011357/lean/human.lean`](https://github.com/Isaac-Kwon/lawlean/blob/0b58e77f61d186375afe769c5992a7b7cbb3e95b/schemas/examples/export/laws/L011357/lean/human.lean)
+- `formalized-papers-general`: [`schemas/examples/export/laws/L011357/lean/pure.lean`](https://github.com/Isaac-Kwon/lawlean/blob/0b58e77f61d186375afe769c5992a7b7cbb3e95b/schemas/examples/export/laws/L011357/lean/pure.lean)
+- `tactics-meta-infrastructure`: [`app/data/fixtures/export/laws/L011357/lean/human.lean`](https://github.com/Isaac-Kwon/lawlean/blob/0b58e77f61d186375afe769c5992a7b7cbb3e95b/app/data/fixtures/export/laws/L011357/lean/human.lean)
+- `tactics-meta-infrastructure`: [`app/data/fixtures/export/laws/L011357/lean/pure.lean`](https://github.com/Isaac-Kwon/lawlean/blob/0b58e77f61d186375afe769c5992a7b7cbb3e95b/app/data/fixtures/export/laws/L011357/lean/pure.lean)
+- `tactics-meta-infrastructure`: [`lean/Lawlean.lean`](https://github.com/Isaac-Kwon/lawlean/blob/0b58e77f61d186375afe769c5992a7b7cbb3e95b/lean/Lawlean.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sam-lippert/arest
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `09e9840102e4c3dabd092ce4ab9e894a1aed356b`
+- **Pinned Commit (`main`):** `c30b2a5092984f8665bf4b2c0039aa3b204f7501`
 - **Formal Proof Files:** `342` (out of `677` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sam-lippert__arest.jsonl.gz` (3.5 KB)
-- **Upstream Git Size:** `276.92 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:22:44Z`
+- **Upstream Git Size:** `277.07 MB` | **Stars:** `0` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:35:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,13 +34,13 @@ python3 scripts/gigalean.py fetch sam-lippert/arest --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`tools/lean-host/LambdaHost.lean`](https://github.com/sam-lippert/arest/blob/09e9840102e4c3dabd092ce4ab9e894a1aed356b/tools/lean-host/LambdaHost.lean)
-- `computer-science-verification`: [`tools/lean-host/LambdaHost/Admissibility.lean`](https://github.com/sam-lippert/arest/blob/09e9840102e4c3dabd092ce4ab9e894a1aed356b/tools/lean-host/LambdaHost/Admissibility.lean)
-- `computer-science-verification`: [`tools/lean-host/LambdaHost/Algebra.lean`](https://github.com/sam-lippert/arest/blob/09e9840102e4c3dabd092ce4ab9e894a1aed356b/tools/lean-host/LambdaHost/Algebra.lean)
-- `formalized-papers-general`: [`core/Arest.lean`](https://github.com/sam-lippert/arest/blob/09e9840102e4c3dabd092ce4ab9e894a1aed356b/core/Arest.lean)
-- `formalized-papers-general`: [`core/Arest/Base.lean`](https://github.com/sam-lippert/arest/blob/09e9840102e4c3dabd092ce4ab9e894a1aed356b/core/Arest/Base.lean)
-- `formalized-papers-general`: [`core/Arest/Clauses.lean`](https://github.com/sam-lippert/arest/blob/09e9840102e4c3dabd092ce4ab9e894a1aed356b/core/Arest/Clauses.lean)
-- `hardware-circuits-zk`: [`tools/lean-host/LambdaHost/Core/GuardLookup.lean`](https://github.com/sam-lippert/arest/blob/09e9840102e4c3dabd092ce4ab9e894a1aed356b/tools/lean-host/LambdaHost/Core/GuardLookup.lean)
-- `tensors-ml-gpu`: [`tools/lean-host/Kernel.lean`](https://github.com/sam-lippert/arest/blob/09e9840102e4c3dabd092ce4ab9e894a1aed356b/tools/lean-host/Kernel.lean)
-- `tensors-ml-gpu`: [`tools/lean-host/KernelQuery.lean`](https://github.com/sam-lippert/arest/blob/09e9840102e4c3dabd092ce4ab9e894a1aed356b/tools/lean-host/KernelQuery.lean)
-- `tensors-ml-gpu`: [`tools/lean-host/KernelTable.lean`](https://github.com/sam-lippert/arest/blob/09e9840102e4c3dabd092ce4ab9e894a1aed356b/tools/lean-host/KernelTable.lean)
+- `computer-science-verification`: [`tools/lean-host/LambdaHost.lean`](https://github.com/sam-lippert/arest/blob/c30b2a5092984f8665bf4b2c0039aa3b204f7501/tools/lean-host/LambdaHost.lean)
+- `computer-science-verification`: [`tools/lean-host/LambdaHost/Admissibility.lean`](https://github.com/sam-lippert/arest/blob/c30b2a5092984f8665bf4b2c0039aa3b204f7501/tools/lean-host/LambdaHost/Admissibility.lean)
+- `computer-science-verification`: [`tools/lean-host/LambdaHost/Algebra.lean`](https://github.com/sam-lippert/arest/blob/c30b2a5092984f8665bf4b2c0039aa3b204f7501/tools/lean-host/LambdaHost/Algebra.lean)
+- `formalized-papers-general`: [`core/Arest.lean`](https://github.com/sam-lippert/arest/blob/c30b2a5092984f8665bf4b2c0039aa3b204f7501/core/Arest.lean)
+- `formalized-papers-general`: [`core/Arest/Base.lean`](https://github.com/sam-lippert/arest/blob/c30b2a5092984f8665bf4b2c0039aa3b204f7501/core/Arest/Base.lean)
+- `formalized-papers-general`: [`core/Arest/Clauses.lean`](https://github.com/sam-lippert/arest/blob/c30b2a5092984f8665bf4b2c0039aa3b204f7501/core/Arest/Clauses.lean)
+- `hardware-circuits-zk`: [`tools/lean-host/LambdaHost/Core/GuardLookup.lean`](https://github.com/sam-lippert/arest/blob/c30b2a5092984f8665bf4b2c0039aa3b204f7501/tools/lean-host/LambdaHost/Core/GuardLookup.lean)
+- `tensors-ml-gpu`: [`tools/lean-host/Kernel.lean`](https://github.com/sam-lippert/arest/blob/c30b2a5092984f8665bf4b2c0039aa3b204f7501/tools/lean-host/Kernel.lean)
+- `tensors-ml-gpu`: [`tools/lean-host/KernelQuery.lean`](https://github.com/sam-lippert/arest/blob/c30b2a5092984f8665bf4b2c0039aa3b204f7501/tools/lean-host/KernelQuery.lean)
+- `tensors-ml-gpu`: [`tools/lean-host/KernelTable.lean`](https://github.com/sam-lippert/arest/blob/c30b2a5092984f8665bf4b2c0039aa3b204f7501/tools/lean-host/KernelTable.lean)

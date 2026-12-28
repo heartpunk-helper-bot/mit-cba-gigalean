@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4c4c97c223aa8e518a47161f5e5409a48c6e4e3e`
 - **Formal Proof Files:** `3,545` (out of `8,206` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ssenge__LAIF.jsonl.gz` (39.6 KB)
-- **Upstream Git Size:** `54.28 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Upstream Git Size:** `54.33 MB` | **Stars:** `5` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:14:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

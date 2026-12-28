@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/structural-explainability/se-theory-operational-identity
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `dd2d655f3b0b46592bcd43eb0fefdc016cb8b1ad`
+- **Pinned Commit (`main`):** `6a502d96369e7633b78a9855488b2051b66706eb`
 - **Formal Proof Files:** `21` (out of `94` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/structural-explainability__se-theory-operational-identity.jsonl.gz` (468 B)
-- **Upstream Git Size:** `380.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T11:42:28Z`
+- **Upstream Git Size:** `381.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T19:05:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -33,8 +33,8 @@ python3 scripts/gigalean.py fetch structural-explainability/se-theory-operationa
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`SE/OperationalIdentity/Matching.lean`](https://github.com/structural-explainability/se-theory-operational-identity/blob/dd2d655f3b0b46592bcd43eb0fefdc016cb8b1ad/SE/OperationalIdentity/Matching.lean)
-- `combinatorics`: [`SETest/OperationalIdentity/Matching.lean`](https://github.com/structural-explainability/se-theory-operational-identity/blob/dd2d655f3b0b46592bcd43eb0fefdc016cb8b1ad/SETest/OperationalIdentity/Matching.lean)
-- `formalized-papers-general`: [`SE.lean`](https://github.com/structural-explainability/se-theory-operational-identity/blob/dd2d655f3b0b46592bcd43eb0fefdc016cb8b1ad/SE.lean)
-- `formalized-papers-general`: [`SE/OperationalIdentity.lean`](https://github.com/structural-explainability/se-theory-operational-identity/blob/dd2d655f3b0b46592bcd43eb0fefdc016cb8b1ad/SE/OperationalIdentity.lean)
-- `formalized-papers-general`: [`SE/OperationalIdentity/Composition.lean`](https://github.com/structural-explainability/se-theory-operational-identity/blob/dd2d655f3b0b46592bcd43eb0fefdc016cb8b1ad/SE/OperationalIdentity/Composition.lean)
+- `combinatorics`: [`SE/OperationalIdentity/Matching.lean`](https://github.com/structural-explainability/se-theory-operational-identity/blob/6a502d96369e7633b78a9855488b2051b66706eb/SE/OperationalIdentity/Matching.lean)
+- `combinatorics`: [`SETest/OperationalIdentity/Matching.lean`](https://github.com/structural-explainability/se-theory-operational-identity/blob/6a502d96369e7633b78a9855488b2051b66706eb/SETest/OperationalIdentity/Matching.lean)
+- `formalized-papers-general`: [`SE.lean`](https://github.com/structural-explainability/se-theory-operational-identity/blob/6a502d96369e7633b78a9855488b2051b66706eb/SE.lean)
+- `formalized-papers-general`: [`SE/OperationalIdentity.lean`](https://github.com/structural-explainability/se-theory-operational-identity/blob/6a502d96369e7633b78a9855488b2051b66706eb/SE/OperationalIdentity.lean)
+- `formalized-papers-general`: [`SE/OperationalIdentity/Composition.lean`](https://github.com/structural-explainability/se-theory-operational-identity/blob/6a502d96369e7633b78a9855488b2051b66706eb/SE/OperationalIdentity/Composition.lean)

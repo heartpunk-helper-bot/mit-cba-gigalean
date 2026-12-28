@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `710` (out of `7,185` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/amaybaum__incompleteness.jsonl.gz` (10.6 KB)
 - **Upstream Git Size:** `1.01 GB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:05:04Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T23:31:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e986f0bee1d3b723360493a8d288c7b941e3b402`
 - **Formal Proof Files:** `13,349` (out of `14,198` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/1337isnot1337__bsd-further.jsonl.gz` (135.2 KB)
-- **Upstream Git Size:** `67.76 MB` | **Stars:** `11` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-27T18:14:23Z`
+- **Upstream Git Size:** `67.83 MB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-27T18:15:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

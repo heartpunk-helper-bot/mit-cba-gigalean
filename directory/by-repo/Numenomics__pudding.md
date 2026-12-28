@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Numenomics/pudding
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `61cf2f92cc7dac79e5eeefdadcc798182b0dabc9`
-- **Formal Proof Files:** `304` (out of `628` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/Numenomics__pudding.jsonl.gz` (4.2 KB)
-- **Upstream Git Size:** `9.18 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:05:01Z`
+- **Pinned Commit (`main`):** `c7c9978dfbb5308fbe57f1250fe419d33338e9c6`
+- **Formal Proof Files:** `312` (out of `636` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/Numenomics__pudding.jsonl.gz` (4.3 KB)
+- **Upstream Git Size:** `9.38 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:29:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,22 +18,22 @@ python3 scripts/gigalean.py fetch Numenomics/pudding --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 302 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 310 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 1 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `lean` | 292 |
+| `tactics-meta-infrastructure` | `lean` | 300 |
 | `tactics-meta-infrastructure` | `overlap` | 10 |
 | `probability-statistics` | `overlap` | 1 |
 | `combinatorics` | `overlap` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`overlap/EventGraph.lean`](https://github.com/Numenomics/pudding/blob/61cf2f92cc7dac79e5eeefdadcc798182b0dabc9/overlap/EventGraph.lean)
-- `probability-statistics`: [`overlap/EventConcentration.lean`](https://github.com/Numenomics/pudding/blob/61cf2f92cc7dac79e5eeefdadcc798182b0dabc9/overlap/EventConcentration.lean)
-- `tactics-meta-infrastructure`: [`lean/challenges/ComparatorChallenges/AdaptiveWalnutsV06.lean`](https://github.com/Numenomics/pudding/blob/61cf2f92cc7dac79e5eeefdadcc798182b0dabc9/lean/challenges/ComparatorChallenges/AdaptiveWalnutsV06.lean)
-- `tactics-meta-infrastructure`: [`lean/challenges/ComparatorChallenges/AntitheticDefensiveV06.lean`](https://github.com/Numenomics/pudding/blob/61cf2f92cc7dac79e5eeefdadcc798182b0dabc9/lean/challenges/ComparatorChallenges/AntitheticDefensiveV06.lean)
-- `tactics-meta-infrastructure`: [`lean/challenges/ComparatorChallenges/BasinEvidence.lean`](https://github.com/Numenomics/pudding/blob/61cf2f92cc7dac79e5eeefdadcc798182b0dabc9/lean/challenges/ComparatorChallenges/BasinEvidence.lean)
+- `combinatorics`: [`overlap/EventGraph.lean`](https://github.com/Numenomics/pudding/blob/c7c9978dfbb5308fbe57f1250fe419d33338e9c6/overlap/EventGraph.lean)
+- `probability-statistics`: [`overlap/EventConcentration.lean`](https://github.com/Numenomics/pudding/blob/c7c9978dfbb5308fbe57f1250fe419d33338e9c6/overlap/EventConcentration.lean)
+- `tactics-meta-infrastructure`: [`lean/challenges/ComparatorChallenges/AdaptiveWalnutsV06.lean`](https://github.com/Numenomics/pudding/blob/c7c9978dfbb5308fbe57f1250fe419d33338e9c6/lean/challenges/ComparatorChallenges/AdaptiveWalnutsV06.lean)
+- `tactics-meta-infrastructure`: [`lean/challenges/ComparatorChallenges/AntitheticDefensiveV06.lean`](https://github.com/Numenomics/pudding/blob/c7c9978dfbb5308fbe57f1250fe419d33338e9c6/lean/challenges/ComparatorChallenges/AntitheticDefensiveV06.lean)
+- `tactics-meta-infrastructure`: [`lean/challenges/ComparatorChallenges/BasinEvidence.lean`](https://github.com/Numenomics/pudding/blob/c7c9978dfbb5308fbe57f1250fe419d33338e9c6/lean/challenges/ComparatorChallenges/BasinEvidence.lean)

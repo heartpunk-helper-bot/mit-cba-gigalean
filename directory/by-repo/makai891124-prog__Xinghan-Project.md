@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `33d4d9c708faa62e73be112ba81bdf9b98f7f43b`
 - **Formal Proof Files:** `1,956` (out of `2,746` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/makai891124-prog__Xinghan-Project.jsonl.gz` (17.7 KB)
-- **Upstream Git Size:** `67.11 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:41:50Z`
+- **Upstream Git Size:** `67.43 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:18:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

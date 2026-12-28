@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/atsukisato/algorithm-proofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c434f209bde916ddbbd147cd5c4433bf26e3c9fe`
-- **Formal Proof Files:** `156` (out of `190` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/atsukisato__algorithm-proofs.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `1.99 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T18:54:54Z`
+- **Pinned Commit (`main`):** `c7fea53a35e7baf597f701ac7f3d6cf5029ddec8`
+- **Formal Proof Files:** `215` (out of `265` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/atsukisato__algorithm-proofs.jsonl.gz` (2.8 KB)
+- **Upstream Git Size:** `2.55 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T22:45:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Counting optimal solutions to the Tower of Hanoi.
 
 ## Agent Commands
@@ -18,15 +18,16 @@ python3 scripts/gigalean.py fetch atsukisato/algorithm-proofs --dest .cache/chec
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 156 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 215 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
 | `tactics-meta-infrastructure` | `01-Counting-optimal-solutions-to-the-Tower-of-Hanoi` | 156 |
+| `tactics-meta-infrastructure` | `02-Approximate-membership-with-bounded-deletions` | 59 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`01-Counting-optimal-solutions-to-the-Tower-of-Hanoi/lean/Challenge.lean`](https://github.com/atsukisato/algorithm-proofs/blob/c434f209bde916ddbbd147cd5c4433bf26e3c9fe/01-Counting-optimal-solutions-to-the-Tower-of-Hanoi/lean/Challenge.lean)
-- `tactics-meta-infrastructure`: [`01-Counting-optimal-solutions-to-the-Tower-of-Hanoi/lean/CheckMain.lean`](https://github.com/atsukisato/algorithm-proofs/blob/c434f209bde916ddbbd147cd5c4433bf26e3c9fe/01-Counting-optimal-solutions-to-the-Tower-of-Hanoi/lean/CheckMain.lean)
-- `tactics-meta-infrastructure`: [`01-Counting-optimal-solutions-to-the-Tower-of-Hanoi/lean/CheckStatements.lean`](https://github.com/atsukisato/algorithm-proofs/blob/c434f209bde916ddbbd147cd5c4433bf26e3c9fe/01-Counting-optimal-solutions-to-the-Tower-of-Hanoi/lean/CheckStatements.lean)
+- `tactics-meta-infrastructure`: [`01-Counting-optimal-solutions-to-the-Tower-of-Hanoi/lean/Challenge.lean`](https://github.com/atsukisato/algorithm-proofs/blob/c7fea53a35e7baf597f701ac7f3d6cf5029ddec8/01-Counting-optimal-solutions-to-the-Tower-of-Hanoi/lean/Challenge.lean)
+- `tactics-meta-infrastructure`: [`01-Counting-optimal-solutions-to-the-Tower-of-Hanoi/lean/CheckMain.lean`](https://github.com/atsukisato/algorithm-proofs/blob/c7fea53a35e7baf597f701ac7f3d6cf5029ddec8/01-Counting-optimal-solutions-to-the-Tower-of-Hanoi/lean/CheckMain.lean)
+- `tactics-meta-infrastructure`: [`01-Counting-optimal-solutions-to-the-Tower-of-Hanoi/lean/CheckStatements.lean`](https://github.com/atsukisato/algorithm-proofs/blob/c7fea53a35e7baf597f701ac7f3d6cf5029ddec8/01-Counting-optimal-solutions-to-the-Tower-of-Hanoi/lean/CheckStatements.lean)

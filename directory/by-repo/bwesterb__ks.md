@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/bwesterb/ks
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `60cc8d6393646716220bd9919ce91ca987484f5b`
-- **Formal Proof Files:** `100` (out of `20,382` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `94fe44e2ff626cc9d9aad1231629376b4892a0a3`
+- **Formal Proof Files:** `100` (out of `20,391` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bwesterb__ks.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `9.66 MB` | **Stars:** `3` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T16:27:55Z`
+- **Upstream Git Size:** `9.74 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T22:27:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,11 +31,11 @@ python3 scripts/gigalean.py fetch bwesterb/ks --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`robot-research/lean-rules/Ring/Example.lean`](https://github.com/bwesterb/ks/blob/60cc8d6393646716220bd9919ce91ca987484f5b/robot-research/lean-rules/Ring/Example.lean)
-- `algebra`: [`robot-research/lean-rules/Ring/Fans.lean`](https://github.com/bwesterb/ks/blob/60cc8d6393646716220bd9919ce91ca987484f5b/robot-research/lean-rules/Ring/Fans.lean)
-- `algebra`: [`robot-research/lean-rules/Ring/Main.lean`](https://github.com/bwesterb/ks/blob/60cc8d6393646716220bd9919ce91ca987484f5b/robot-research/lean-rules/Ring/Main.lean)
-- `combinatorics`: [`robot-research/lean-rules/Bridge/Graph.lean`](https://github.com/bwesterb/ks/blob/60cc8d6393646716220bd9919ce91ca987484f5b/robot-research/lean-rules/Bridge/Graph.lean)
-- `combinatorics`: [`robot-research/lean-rules/TriangleRules/FrameGraph.lean`](https://github.com/bwesterb/ks/blob/60cc8d6393646716220bd9919ce91ca987484f5b/robot-research/lean-rules/TriangleRules/FrameGraph.lean)
-- `formalized-papers-general`: [`robot-research/lean-rules/Bridge/Rules.lean`](https://github.com/bwesterb/ks/blob/60cc8d6393646716220bd9919ce91ca987484f5b/robot-research/lean-rules/Bridge/Rules.lean)
-- `formalized-papers-general`: [`robot-research/lean-rules/Bridge/Sets.lean`](https://github.com/bwesterb/ks/blob/60cc8d6393646716220bd9919ce91ca987484f5b/robot-research/lean-rules/Bridge/Sets.lean)
-- `formalized-papers-general`: [`robot-research/lean-rules/Examples.lean`](https://github.com/bwesterb/ks/blob/60cc8d6393646716220bd9919ce91ca987484f5b/robot-research/lean-rules/Examples.lean)
+- `algebra`: [`robot-research/lean-rules/Ring/Example.lean`](https://github.com/bwesterb/ks/blob/94fe44e2ff626cc9d9aad1231629376b4892a0a3/robot-research/lean-rules/Ring/Example.lean)
+- `algebra`: [`robot-research/lean-rules/Ring/Fans.lean`](https://github.com/bwesterb/ks/blob/94fe44e2ff626cc9d9aad1231629376b4892a0a3/robot-research/lean-rules/Ring/Fans.lean)
+- `algebra`: [`robot-research/lean-rules/Ring/Main.lean`](https://github.com/bwesterb/ks/blob/94fe44e2ff626cc9d9aad1231629376b4892a0a3/robot-research/lean-rules/Ring/Main.lean)
+- `combinatorics`: [`robot-research/lean-rules/Bridge/Graph.lean`](https://github.com/bwesterb/ks/blob/94fe44e2ff626cc9d9aad1231629376b4892a0a3/robot-research/lean-rules/Bridge/Graph.lean)
+- `combinatorics`: [`robot-research/lean-rules/TriangleRules/FrameGraph.lean`](https://github.com/bwesterb/ks/blob/94fe44e2ff626cc9d9aad1231629376b4892a0a3/robot-research/lean-rules/TriangleRules/FrameGraph.lean)
+- `formalized-papers-general`: [`robot-research/lean-rules/Bridge/Rules.lean`](https://github.com/bwesterb/ks/blob/94fe44e2ff626cc9d9aad1231629376b4892a0a3/robot-research/lean-rules/Bridge/Rules.lean)
+- `formalized-papers-general`: [`robot-research/lean-rules/Bridge/Sets.lean`](https://github.com/bwesterb/ks/blob/94fe44e2ff626cc9d9aad1231629376b4892a0a3/robot-research/lean-rules/Bridge/Sets.lean)
+- `formalized-papers-general`: [`robot-research/lean-rules/Examples.lean`](https://github.com/bwesterb/ks/blob/94fe44e2ff626cc9d9aad1231629376b4892a0a3/robot-research/lean-rules/Examples.lean)

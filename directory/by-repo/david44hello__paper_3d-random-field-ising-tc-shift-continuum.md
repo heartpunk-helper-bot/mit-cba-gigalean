@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fa7655975a17d366f3d8aa7a5690460455e18b38`
-- **Formal Proof Files:** `181` (out of `217` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `185bfef7fee3f7cafd06826f559ef5432878993d`
+- **Formal Proof Files:** `181` (out of `227` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_3d-random-field-ising-tc-shift-continuum.jsonl.gz` (2.2 KB)
 - **Upstream Git Size:** `2.75 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:56:04Z`
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_3d-random-field-ising-tc-sh
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/PrintAxioms.lean`](https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum/blob/fa7655975a17d366f3d8aa7a5690460455e18b38/lean/PrintAxioms.lean)
-- `tactics-meta-infrastructure`: [`lean/RandomFieldIsing.lean`](https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum/blob/fa7655975a17d366f3d8aa7a5690460455e18b38/lean/RandomFieldIsing.lean)
-- `tactics-meta-infrastructure`: [`lean/RandomFieldIsing/Amplitude/CellSums.lean`](https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum/blob/fa7655975a17d366f3d8aa7a5690460455e18b38/lean/RandomFieldIsing/Amplitude/CellSums.lean)
+- `tactics-meta-infrastructure`: [`lean/PrintAxioms.lean`](https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum/blob/185bfef7fee3f7cafd06826f559ef5432878993d/lean/PrintAxioms.lean)
+- `tactics-meta-infrastructure`: [`lean/RandomFieldIsing.lean`](https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum/blob/185bfef7fee3f7cafd06826f559ef5432878993d/lean/RandomFieldIsing.lean)
+- `tactics-meta-infrastructure`: [`lean/RandomFieldIsing/Amplitude/CellSums.lean`](https://github.com/david44hello/paper_3d-random-field-ising-tc-shift-continuum/blob/185bfef7fee3f7cafd06826f559ef5432878993d/lean/RandomFieldIsing/Amplitude/CellSums.lean)

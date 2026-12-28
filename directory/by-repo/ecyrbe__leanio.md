@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0bb212d57f3dba2d76cf601f76a7c431a51c902e`
 - **Formal Proof Files:** `53` (out of `66` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ecyrbe__leanio.jsonl.gz` (855 B)
-- **Upstream Git Size:** `354.0 KB` | **Stars:** `16` | **License:** `MIT`
+- **Upstream Git Size:** `354.0 KB` | **Stars:** `17` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-08-27T16:45:17Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

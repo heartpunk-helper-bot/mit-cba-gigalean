@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/carlok/openai-math-v436-four-exp
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `28eda9f82fa95bdad04e706ff96472ca5d738e08`
-- **Formal Proof Files:** `5,988` (out of `6,012` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3bb0872f83a7bba389ef0c916a871212cde12fdd`
+- **Formal Proof Files:** `5,988` (out of `6,013` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/carlok__openai-math-v436-four-exp.jsonl.gz` (62.3 KB)
-- **Upstream Git Size:** `17.84 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T17:08:14Z`
+- **Upstream Git Size:** `17.85 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T19:39:30Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Machine Learning for Theorem Proving).
 
 ## Agent Commands
@@ -34,11 +34,11 @@ python3 scripts/gigalean.py fetch carlok/openai-math-v436-four-exp --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`OAI/Algebra/PowerSeries/Derivation.lean`](https://github.com/carlok/openai-math-v436-four-exp/blob/28eda9f82fa95bdad04e706ff96472ca5d738e08/OAI/Algebra/PowerSeries/Derivation.lean)
-- `analysis`: [`OAI/Analysis/BlockShear.lean`](https://github.com/carlok/openai-math-v436-four-exp/blob/28eda9f82fa95bdad04e706ff96472ca5d738e08/OAI/Analysis/BlockShear.lean)
-- `analysis`: [`OAI/Analysis/DirectedMetric.lean`](https://github.com/carlok/openai-math-v436-four-exp/blob/28eda9f82fa95bdad04e706ff96472ca5d738e08/OAI/Analysis/DirectedMetric.lean)
-- `analysis`: [`OAI/Analysis/FiniteMean.lean`](https://github.com/carlok/openai-math-v436-four-exp/blob/28eda9f82fa95bdad04e706ff96472ca5d738e08/OAI/Analysis/FiniteMean.lean)
-- `combinatorics`: [`OAI/Combinatorics/DirectedWalk.lean`](https://github.com/carlok/openai-math-v436-four-exp/blob/28eda9f82fa95bdad04e706ff96472ca5d738e08/OAI/Combinatorics/DirectedWalk.lean)
-- `number-theory`: [`OAI/NumberTheory/Approximation/Weak.lean`](https://github.com/carlok/openai-math-v436-four-exp/blob/28eda9f82fa95bdad04e706ff96472ca5d738e08/OAI/NumberTheory/Approximation/Weak.lean)
-- `number-theory`: [`OAI/NumberTheory/Transcendence/AffineSol.lean`](https://github.com/carlok/openai-math-v436-four-exp/blob/28eda9f82fa95bdad04e706ff96472ca5d738e08/OAI/NumberTheory/Transcendence/AffineSol.lean)
-- `number-theory`: [`OAI/NumberTheory/Transcendence/Arc/Arithmetic.lean`](https://github.com/carlok/openai-math-v436-four-exp/blob/28eda9f82fa95bdad04e706ff96472ca5d738e08/OAI/NumberTheory/Transcendence/Arc/Arithmetic.lean)
+- `algebra`: [`OAI/Algebra/PowerSeries/Derivation.lean`](https://github.com/carlok/openai-math-v436-four-exp/blob/3bb0872f83a7bba389ef0c916a871212cde12fdd/OAI/Algebra/PowerSeries/Derivation.lean)
+- `analysis`: [`OAI/Analysis/BlockShear.lean`](https://github.com/carlok/openai-math-v436-four-exp/blob/3bb0872f83a7bba389ef0c916a871212cde12fdd/OAI/Analysis/BlockShear.lean)
+- `analysis`: [`OAI/Analysis/DirectedMetric.lean`](https://github.com/carlok/openai-math-v436-four-exp/blob/3bb0872f83a7bba389ef0c916a871212cde12fdd/OAI/Analysis/DirectedMetric.lean)
+- `analysis`: [`OAI/Analysis/FiniteMean.lean`](https://github.com/carlok/openai-math-v436-four-exp/blob/3bb0872f83a7bba389ef0c916a871212cde12fdd/OAI/Analysis/FiniteMean.lean)
+- `combinatorics`: [`OAI/Combinatorics/DirectedWalk.lean`](https://github.com/carlok/openai-math-v436-four-exp/blob/3bb0872f83a7bba389ef0c916a871212cde12fdd/OAI/Combinatorics/DirectedWalk.lean)
+- `number-theory`: [`OAI/NumberTheory/Approximation/Weak.lean`](https://github.com/carlok/openai-math-v436-four-exp/blob/3bb0872f83a7bba389ef0c916a871212cde12fdd/OAI/NumberTheory/Approximation/Weak.lean)
+- `number-theory`: [`OAI/NumberTheory/Transcendence/AffineSol.lean`](https://github.com/carlok/openai-math-v436-four-exp/blob/3bb0872f83a7bba389ef0c916a871212cde12fdd/OAI/NumberTheory/Transcendence/AffineSol.lean)
+- `number-theory`: [`OAI/NumberTheory/Transcendence/Arc/Arithmetic.lean`](https://github.com/carlok/openai-math-v436-four-exp/blob/3bb0872f83a7bba389ef0c916a871212cde12fdd/OAI/NumberTheory/Transcendence/Arc/Arithmetic.lean)

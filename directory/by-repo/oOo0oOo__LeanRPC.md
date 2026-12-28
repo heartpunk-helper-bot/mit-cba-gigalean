@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `062cb7f2fa55b0bd4d476f05e28de2fb3756cbce`
 - **Formal Proof Files:** `16` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/oOo0oOo__LeanRPC.jsonl.gz` (375 B)
-- **Upstream Git Size:** `156.0 KB` | **Stars:** `6` | **License:** `MIT`
+- **Upstream Git Size:** `156.0 KB` | **Stars:** `7` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-10-09T10:37:34Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

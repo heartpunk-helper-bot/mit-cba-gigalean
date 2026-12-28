@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6f9cae6ae7efb6589b97d77c1321a08fa5eee971`
 - **Formal Proof Files:** `59` (out of `404` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/paulbutcher__lean-json.jsonl.gz` (873 B)
-- **Upstream Git Size:** `501.0 KB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `501.0 KB` | **Stars:** `6` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-21T14:39:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

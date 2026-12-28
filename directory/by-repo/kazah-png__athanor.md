@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `18473217d9781793920329b4ccd099784091c41b`
 - **Formal Proof Files:** `9` (out of `63` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kazah-png__athanor.jsonl.gz` (367 B)
-- **Upstream Git Size:** `696.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `735.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T18:13:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

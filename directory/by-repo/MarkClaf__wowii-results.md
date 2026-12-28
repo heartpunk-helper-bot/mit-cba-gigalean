@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d68274d6f8b63afb7d835f8485c00162c951503a`
 - **Formal Proof Files:** `79` (out of `363` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MarkClaf__wowii-results.jsonl.gz` (1012 B)
-- **Upstream Git Size:** `839.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `915.0 KB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:55:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

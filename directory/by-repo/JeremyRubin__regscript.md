@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/JeremyRubin/regscript
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `765d5504ba32c3352396f2c34f3c3fd95165b2c7`
+- **Pinned Commit (`main`):** `c0f65ae311642f89da8da385e557a76e29dacbae`
 - **Formal Proof Files:** `4,525` (out of `5,235` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JeremyRubin__regscript.jsonl.gz` (39.8 KB)
-- **Upstream Git Size:** `31.76 MB` | **Stars:** `2` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:45:20Z`
+- **Upstream Git Size:** `31.92 MB` | **Stars:** `2` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T23:33:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch JeremyRubin/regscript --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`interpreter/generated/LICENSE.lean`](https://github.com/JeremyRubin/regscript/blob/765d5504ba32c3352396f2c34f3c3fd95165b2c7/interpreter/generated/LICENSE.lean)
-- `formalized-papers-general`: [`studies/rv64-proof-work/Checked.lean`](https://github.com/JeremyRubin/regscript/blob/765d5504ba32c3352396f2c34f3c3fd95165b2c7/studies/rv64-proof-work/Checked.lean)
-- `formalized-papers-general`: [`studies/rv64-proof-work/SailCall.lean`](https://github.com/JeremyRubin/regscript/blob/765d5504ba32c3352396f2c34f3c3fd95165b2c7/studies/rv64-proof-work/SailCall.lean)
-- `tactics-meta-infrastructure`: [`lean/BaseRunner.lean`](https://github.com/JeremyRubin/regscript/blob/765d5504ba32c3352396f2c34f3c3fd95165b2c7/lean/BaseRunner.lean)
-- `tactics-meta-infrastructure`: [`lean/Benchmark.lean`](https://github.com/JeremyRubin/regscript/blob/765d5504ba32c3352396f2c34f3c3fd95165b2c7/lean/Benchmark.lean)
-- `tactics-meta-infrastructure`: [`lean/CheckNanoDirectory.lean`](https://github.com/JeremyRubin/regscript/blob/765d5504ba32c3352396f2c34f3c3fd95165b2c7/lean/CheckNanoDirectory.lean)
+- `formalized-papers-general`: [`interpreter/generated/LICENSE.lean`](https://github.com/JeremyRubin/regscript/blob/c0f65ae311642f89da8da385e557a76e29dacbae/interpreter/generated/LICENSE.lean)
+- `formalized-papers-general`: [`studies/rv64-proof-work/Checked.lean`](https://github.com/JeremyRubin/regscript/blob/c0f65ae311642f89da8da385e557a76e29dacbae/studies/rv64-proof-work/Checked.lean)
+- `formalized-papers-general`: [`studies/rv64-proof-work/SailCall.lean`](https://github.com/JeremyRubin/regscript/blob/c0f65ae311642f89da8da385e557a76e29dacbae/studies/rv64-proof-work/SailCall.lean)
+- `tactics-meta-infrastructure`: [`lean/BaseRunner.lean`](https://github.com/JeremyRubin/regscript/blob/c0f65ae311642f89da8da385e557a76e29dacbae/lean/BaseRunner.lean)
+- `tactics-meta-infrastructure`: [`lean/Benchmark.lean`](https://github.com/JeremyRubin/regscript/blob/c0f65ae311642f89da8da385e557a76e29dacbae/lean/Benchmark.lean)
+- `tactics-meta-infrastructure`: [`lean/CheckNanoDirectory.lean`](https://github.com/JeremyRubin/regscript/blob/c0f65ae311642f89da8da385e557a76e29dacbae/lean/CheckNanoDirectory.lean)

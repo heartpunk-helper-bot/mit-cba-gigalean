@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `84` (out of `171` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/libtmux__libtmux-lean.jsonl.gz` (1.1 KB)
 - **Upstream Git Size:** `1.33 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-27T17:12:33Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T00:32:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

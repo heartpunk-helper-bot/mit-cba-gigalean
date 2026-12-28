@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/rpinho/math
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4f9875cd469ef5b811202f956757a28af19dfaaa`
-- **Formal Proof Files:** `54` (out of `18,282` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `fd2c80963c375f62e75b1566af9ad69df0dbf655`
+- **Formal Proof Files:** `54` (out of `18,498` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rpinho__math-certificates.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `383.16 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:11:45Z`
+- **Upstream Git Size:** `384.17 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:36:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (6 entries) — Monotonicity and derivative signs of normalized dichromatic polynomials.
 
 ## Agent Commands
@@ -35,12 +35,12 @@ python3 scripts/gigalean.py fetch rpinho/math-certificates --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`erdos/1183/producer/three-block/src/CheckLRAT.lean`](https://github.com/rpinho/math-certificates/blob/4f9875cd469ef5b811202f956757a28af19dfaaa/erdos/1183/producer/three-block/src/CheckLRAT.lean)
-- `combinatorics`: [`erdos/1183/producer/two-block/src/CheckLRAT.lean`](https://github.com/rpinho/math-certificates/blob/4f9875cd469ef5b811202f956757a28af19dfaaa/erdos/1183/producer/two-block/src/CheckLRAT.lean)
-- `number-theory`: [`c30/lean-m1/Audit.lean`](https://github.com/rpinho/math-certificates/blob/4f9875cd469ef5b811202f956757a28af19dfaaa/c30/lean-m1/Audit.lean)
-- `number-theory`: [`c30/lean-m1/C30Lean.lean`](https://github.com/rpinho/math-certificates/blob/4f9875cd469ef5b811202f956757a28af19dfaaa/c30/lean-m1/C30Lean.lean)
-- `number-theory`: [`c30/lean-m1/C30Lean/Application.lean`](https://github.com/rpinho/math-certificates/blob/4f9875cd469ef5b811202f956757a28af19dfaaa/c30/lean-m1/C30Lean/Application.lean)
-- `probability-statistics`: [`c30/lean-m1/C30Lean/Markov.lean`](https://github.com/rpinho/math-certificates/blob/4f9875cd469ef5b811202f956757a28af19dfaaa/c30/lean-m1/C30Lean/Markov.lean)
-- `tactics-meta-infrastructure`: [`conjectures/2609-03081-conj314/lean/CheckAxioms.lean`](https://github.com/rpinho/math-certificates/blob/4f9875cd469ef5b811202f956757a28af19dfaaa/conjectures/2609-03081-conj314/lean/CheckAxioms.lean)
-- `tactics-meta-infrastructure`: [`conjectures/2609-03081-conj314/lean/RookConj314.lean`](https://github.com/rpinho/math-certificates/blob/4f9875cd469ef5b811202f956757a28af19dfaaa/conjectures/2609-03081-conj314/lean/RookConj314.lean)
-- `tactics-meta-infrastructure`: [`conjectures/2609-16843-conj4/lean/CheckAxioms.lean`](https://github.com/rpinho/math-certificates/blob/4f9875cd469ef5b811202f956757a28af19dfaaa/conjectures/2609-16843-conj4/lean/CheckAxioms.lean)
+- `combinatorics`: [`erdos/1183/producer/three-block/src/CheckLRAT.lean`](https://github.com/rpinho/math-certificates/blob/fd2c80963c375f62e75b1566af9ad69df0dbf655/erdos/1183/producer/three-block/src/CheckLRAT.lean)
+- `combinatorics`: [`erdos/1183/producer/two-block/src/CheckLRAT.lean`](https://github.com/rpinho/math-certificates/blob/fd2c80963c375f62e75b1566af9ad69df0dbf655/erdos/1183/producer/two-block/src/CheckLRAT.lean)
+- `number-theory`: [`c30/lean-m1/Audit.lean`](https://github.com/rpinho/math-certificates/blob/fd2c80963c375f62e75b1566af9ad69df0dbf655/c30/lean-m1/Audit.lean)
+- `number-theory`: [`c30/lean-m1/C30Lean.lean`](https://github.com/rpinho/math-certificates/blob/fd2c80963c375f62e75b1566af9ad69df0dbf655/c30/lean-m1/C30Lean.lean)
+- `number-theory`: [`c30/lean-m1/C30Lean/Application.lean`](https://github.com/rpinho/math-certificates/blob/fd2c80963c375f62e75b1566af9ad69df0dbf655/c30/lean-m1/C30Lean/Application.lean)
+- `probability-statistics`: [`c30/lean-m1/C30Lean/Markov.lean`](https://github.com/rpinho/math-certificates/blob/fd2c80963c375f62e75b1566af9ad69df0dbf655/c30/lean-m1/C30Lean/Markov.lean)
+- `tactics-meta-infrastructure`: [`conjectures/2609-03081-conj314/lean/CheckAxioms.lean`](https://github.com/rpinho/math-certificates/blob/fd2c80963c375f62e75b1566af9ad69df0dbf655/conjectures/2609-03081-conj314/lean/CheckAxioms.lean)
+- `tactics-meta-infrastructure`: [`conjectures/2609-03081-conj314/lean/RookConj314.lean`](https://github.com/rpinho/math-certificates/blob/fd2c80963c375f62e75b1566af9ad69df0dbf655/conjectures/2609-03081-conj314/lean/RookConj314.lean)
+- `tactics-meta-infrastructure`: [`conjectures/2609-16843-conj4/lean/CheckAxioms.lean`](https://github.com/rpinho/math-certificates/blob/fd2c80963c375f62e75b1566af9ad69df0dbf655/conjectures/2609-16843-conj4/lean/CheckAxioms.lean)

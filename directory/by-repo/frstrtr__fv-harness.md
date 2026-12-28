@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `988eebea7ebcfb9f1c25f01cbbef3d39269f9292`
 - **Formal Proof Files:** `73` (out of `648` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/frstrtr__fv-harness.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `2.28 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.42 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:23:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

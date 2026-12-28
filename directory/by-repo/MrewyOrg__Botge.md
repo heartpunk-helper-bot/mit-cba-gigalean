@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cdd188b497cf5006bb52bf485f1451d659c5585a`
 - **Formal Proof Files:** `316` (out of `2,242` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MrewyOrg__Botge.jsonl.gz` (4.2 KB)
-- **Upstream Git Size:** `89.01 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T16:21:25Z`
+- **Upstream Git Size:** `125.77 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T19:45:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

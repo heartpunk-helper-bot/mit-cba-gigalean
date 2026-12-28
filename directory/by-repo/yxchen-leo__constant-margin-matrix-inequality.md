@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `236b3531a4f0ab61c671c681ef1fe0ce85e42ba5`
 - **Formal Proof Files:** `40` (out of `106` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yxchen-leo__constant-margin-matrix-inequality.jsonl.gz` (633 B)
-- **Upstream Git Size:** `789.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:18:00Z`
+- **Upstream Git Size:** `801.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:25:26Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A coefficient inequality for finite-cover Bethe permanents.
 
 ## Agent Commands

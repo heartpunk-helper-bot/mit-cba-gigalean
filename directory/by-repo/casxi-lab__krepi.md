@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fcc3f0eaf6fedb249bc7fdd8589c1e51ce9c6718`
 - **Formal Proof Files:** `836` (out of `1,603` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/casxi-lab__krepi.jsonl.gz` (8.9 KB)
-- **Upstream Git Size:** `17.42 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T15:18:00Z`
+- **Upstream Git Size:** `16.77 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T22:34:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

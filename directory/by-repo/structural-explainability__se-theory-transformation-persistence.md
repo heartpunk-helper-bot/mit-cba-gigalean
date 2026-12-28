@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/structural-explainability/se-theory-transformation-persistence
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8828d4d46b4a9fb58dad54a36a945ed516ac4810`
+- **Pinned Commit (`main`):** `a8a6b90ebcdcab758a316a0a763fb776e9d3ef6d`
 - **Formal Proof Files:** `15` (out of `80` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/structural-explainability__se-theory-transformation-persistence.jsonl.gz` (368 B)
-- **Upstream Git Size:** `381.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T11:42:28Z`
+- **Upstream Git Size:** `382.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T19:05:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,6 +30,6 @@ python3 scripts/gigalean.py fetch structural-explainability/se-theory-transforma
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`SE.lean`](https://github.com/structural-explainability/se-theory-transformation-persistence/blob/8828d4d46b4a9fb58dad54a36a945ed516ac4810/SE.lean)
-- `formalized-papers-general`: [`SE/TransformationPersistence.lean`](https://github.com/structural-explainability/se-theory-transformation-persistence/blob/8828d4d46b4a9fb58dad54a36a945ed516ac4810/SE/TransformationPersistence.lean)
-- `formalized-papers-general`: [`SE/TransformationPersistence/Audit.lean`](https://github.com/structural-explainability/se-theory-transformation-persistence/blob/8828d4d46b4a9fb58dad54a36a945ed516ac4810/SE/TransformationPersistence/Audit.lean)
+- `formalized-papers-general`: [`SE.lean`](https://github.com/structural-explainability/se-theory-transformation-persistence/blob/a8a6b90ebcdcab758a316a0a763fb776e9d3ef6d/SE.lean)
+- `formalized-papers-general`: [`SE/TransformationPersistence.lean`](https://github.com/structural-explainability/se-theory-transformation-persistence/blob/a8a6b90ebcdcab758a316a0a763fb776e9d3ef6d/SE/TransformationPersistence.lean)
+- `formalized-papers-general`: [`SE/TransformationPersistence/Audit.lean`](https://github.com/structural-explainability/se-theory-transformation-persistence/blob/a8a6b90ebcdcab758a316a0a763fb776e9d3ef6d/SE/TransformationPersistence/Audit.lean)

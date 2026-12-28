@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b971cf53f38173ad0b037a3fc9acb80f7d636e51`
 - **Formal Proof Files:** `10` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/stalex444__pdt-common-ruler-gauge-inverse.jsonl.gz` (324 B)
-- **Upstream Git Size:** `46.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-21T17:18:01Z`
+- **Upstream Git Size:** `86.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-27T22:53:30Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Rational Recovery on a Common Ruler.
 
 ## Agent Commands

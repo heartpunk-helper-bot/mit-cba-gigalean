@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `18a291bfac49d5a692527f5149f12fcfe969ed21`
 - **Formal Proof Files:** `33` (out of `50` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gpartin__C19FieldSectors.jsonl.gz` (641 B)
-- **Upstream Git Size:** `253.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Upstream Git Size:** `262.0 KB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T18:03:29Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
