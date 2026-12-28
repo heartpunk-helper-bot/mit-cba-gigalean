@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `acc509702046aaae6a3c9be4546d5735ad7450cf`
 - **Formal Proof Files:** `6` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hrmacbeth__symplectic.jsonl.gz` (239 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `11.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0-rc3` | **Last Pushed:** `2025-04-29T03:34:52Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

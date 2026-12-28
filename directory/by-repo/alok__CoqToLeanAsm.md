@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cbe82b528d798647e366887c10bcefc02d208f56`
 - **Formal Proof Files:** `15` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__CoqToLeanAsm.jsonl.gz` (328 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `129.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.0` | **Last Pushed:** `2026-01-02T00:04:09Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c3547c8f87c81e7060069d846e79ae2fca358129`
 - **Formal Proof Files:** `26` (out of `93` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ucsd-cse230__wi25.jsonl.gz` (445 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.63 MB` | **Stars:** `5` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-03-04T20:28:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

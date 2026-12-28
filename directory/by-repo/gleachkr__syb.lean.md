@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a5a8a28fc25b9cf254001b537dd984ed40eb8000`
 - **Formal Proof Files:** `6` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gleachkr__syb.lean.jsonl.gz` (208 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `13.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-02-24T02:55:39Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

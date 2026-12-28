@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `23bdb517a58064f419bf441d978a9a20c5dba589`
 - **Formal Proof Files:** `4` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjakpor__binary-search.jsonl.gz` (200 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.8.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `14.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.8.0-rc1` | **Last Pushed:** `2024-06-06T08:12:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

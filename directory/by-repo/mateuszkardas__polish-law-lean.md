@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8a146d9dd4d6875eb4b238f703b2f270fb344c18`
 - **Formal Proof Files:** `42` (out of `375` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mateuszkardas__polish-law-lean.jsonl.gz` (442 B)
-- **Upstream Git Size:** `16.23 MB` | **Stars:** `42` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `16.23 MB` | **Stars:** `43` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T15:19:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

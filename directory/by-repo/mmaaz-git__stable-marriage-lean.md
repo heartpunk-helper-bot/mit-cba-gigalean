@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `111e42c5ea8192247c70470a2e65cdf2c1ef2cba`
 - **Formal Proof Files:** `7` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mmaaz-git__stable-marriage-lean.jsonl.gz` (259 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `18.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.0` | **Last Pushed:** `2026-01-13T06:03:50Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

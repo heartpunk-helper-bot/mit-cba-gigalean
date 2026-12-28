@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `aee567edc8ec128a1bda0f46ed5de93c28bb94d1`
 - **Formal Proof Files:** `21` (out of `45` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Solizardking__crust-svm.jsonl.gz` (420 B)
-- **Upstream Git Size:** `168.0 KB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T17:18:54Z`
+- **Upstream Git Size:** `175.0 KB` | **Stars:** `17` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T14:38:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

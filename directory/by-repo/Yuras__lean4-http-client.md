@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ea48f9ee3af6451cf7950572458c063e42ed161f`
 - **Formal Proof Files:** `9` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Yuras__lean4-http-client.jsonl.gz` (262 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.6.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `44.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.6.0` | **Last Pushed:** `2024-03-23T09:57:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

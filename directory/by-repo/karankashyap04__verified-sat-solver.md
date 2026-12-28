@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4b5ee959b6abd85ebc7850ee58e56e7c753986ab`
 - **Formal Proof Files:** `8` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/karankashyap04__verified-sat-solver.jsonl.gz` (269 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.10.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `44.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.10.0` | **Last Pushed:** `2024-12-14T11:19:50Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

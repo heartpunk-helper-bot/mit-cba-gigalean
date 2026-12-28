@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a4ec04556e09a27e37bee1bbfe1aad4b1a770526`
 - **Formal Proof Files:** `76` (out of `330` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/long-mathematics__poisson-binomial-comparison.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `5.67 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `5.85 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-28T12:07:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

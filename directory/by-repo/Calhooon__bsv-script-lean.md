@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Calhooon/bsv-script-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9c3e94ee0905a2ea6a11062659511d0ade3849d2`
-- **Formal Proof Files:** `148` (out of `2,105` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c349e9d9bd2319fc37cfd80bcb99da42731bc8e4`
+- **Formal Proof Files:** `148` (out of `2,113` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Calhooon__bsv-script-lean.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `69.65 MB` | **Stars:** `8` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T07:20:01Z`
+- **Upstream Git Size:** `90.71 MB` | **Stars:** `8` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:42:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch Calhooon/bsv-script-lean --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/AxiomCheck.lean`](https://github.com/Calhooon/bsv-script-lean/blob/9c3e94ee0905a2ea6a11062659511d0ade3849d2/lean/AxiomCheck.lean)
-- `tactics-meta-infrastructure`: [`lean/BsvChain.lean`](https://github.com/Calhooon/bsv-script-lean/blob/9c3e94ee0905a2ea6a11062659511d0ade3849d2/lean/BsvChain.lean)
-- `tactics-meta-infrastructure`: [`lean/BsvChain/Block.lean`](https://github.com/Calhooon/bsv-script-lean/blob/9c3e94ee0905a2ea6a11062659511d0ade3849d2/lean/BsvChain/Block.lean)
+- `tactics-meta-infrastructure`: [`lean/AxiomCheck.lean`](https://github.com/Calhooon/bsv-script-lean/blob/c349e9d9bd2319fc37cfd80bcb99da42731bc8e4/lean/AxiomCheck.lean)
+- `tactics-meta-infrastructure`: [`lean/BsvChain.lean`](https://github.com/Calhooon/bsv-script-lean/blob/c349e9d9bd2319fc37cfd80bcb99da42731bc8e4/lean/BsvChain.lean)
+- `tactics-meta-infrastructure`: [`lean/BsvChain/Block.lean`](https://github.com/Calhooon/bsv-script-lean/blob/c349e9d9bd2319fc37cfd80bcb99da42731bc8e4/lean/BsvChain/Block.lean)

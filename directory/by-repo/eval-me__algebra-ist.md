@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `75cc9331a03e46b6dab7d3030f8064a60d1c9369`
 - **Formal Proof Files:** `4` (out of `8` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/eval-me__algebra-ist.jsonl.gz` (199 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:4.20.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `6.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:4.20.0` | **Last Pushed:** `2026-03-05T17:43:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

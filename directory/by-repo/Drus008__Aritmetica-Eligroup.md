@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `70eda601728fb1fe40427d200f287a7a114cbf70`
 - **Formal Proof Files:** `13` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Drus008__Aritmetica-Eligroup.jsonl.gz` (271 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `64.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-06-01T20:12:00Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

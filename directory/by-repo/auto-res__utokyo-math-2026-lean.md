@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `52e2e3ee11d330808c28414c3267bcdca26d75cb`
 - **Formal Proof Files:** `6` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/auto-res__utokyo-math-2026-lean.jsonl.gz` (198 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `245.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-06-20T08:39:26Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

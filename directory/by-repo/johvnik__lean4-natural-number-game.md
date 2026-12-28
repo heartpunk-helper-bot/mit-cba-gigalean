@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `71a9dfa7fd0e4e9b4d08321ef949d5ec6788fa23`
 - **Formal Proof Files:** `21` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/johvnik__lean4-natural-number-game.jsonl.gz` (398 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `34.0 KB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-06-07T13:08:07Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

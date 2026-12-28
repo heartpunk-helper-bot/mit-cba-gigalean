@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6c4efc97172d9967452f0394f28266eaf99dadc9`
 - **Formal Proof Files:** `7` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alerad__iching_.jsonl.gz` (229 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `870.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-01-16T12:12:31Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

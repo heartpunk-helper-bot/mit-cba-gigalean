@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `60d33c8ba19af905bd731e938ebde1c5b8c76519`
 - **Formal Proof Files:** `13` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/project-numina__Numina-Putnam2025.jsonl.gz` (273 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `283.0 KB` | **Stars:** `5` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-01-20T09:48:17Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

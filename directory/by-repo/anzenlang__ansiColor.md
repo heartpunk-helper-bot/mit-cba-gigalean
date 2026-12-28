@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5aa91f89b8a3841dbadae3ebe73a4a26f779b8df`
 - **Formal Proof Files:** `4` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anzenlang__ansiColor.jsonl.gz` (201 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `40.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc2` | **Last Pushed:** `2026-06-11T09:50:25Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

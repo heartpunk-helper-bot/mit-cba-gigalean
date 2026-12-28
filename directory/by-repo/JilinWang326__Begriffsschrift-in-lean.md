@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f6c5926acbfc31366ee133ba56f2e4b57819f3e8`
 - **Formal Proof Files:** `5` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JilinWang326__Begriffsschrift-in-lean.jsonl.gz` (226 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.0.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `20.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.0.0` | **Last Pushed:** `2024-05-26T07:02:12Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

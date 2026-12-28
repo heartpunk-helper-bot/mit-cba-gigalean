@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `32` (out of `50` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tamnd__biology-lean.jsonl.gz` (625 B)
 - **Upstream Git Size:** `95.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T09:26:26Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T17:33:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

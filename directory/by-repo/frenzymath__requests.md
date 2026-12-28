@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2210a8f8ed0bd1c3d92ba08594ec2a010831b714`
 - **Formal Proof Files:** `9` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/frenzymath__requests.jsonl.gz` (245 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `22.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2026-11-14T15:34:10Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

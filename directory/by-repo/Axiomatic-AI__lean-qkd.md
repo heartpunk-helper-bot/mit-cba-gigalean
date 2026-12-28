@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7eabf73b9c9b71c7a94af8ad1059f124de9ed197`
 - **Formal Proof Files:** `2` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Axiomatic-AI__lean-qkd.jsonl.gz` (177 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `48.0 KB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0-rc2` | **Last Pushed:** `2026-06-04T11:09:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

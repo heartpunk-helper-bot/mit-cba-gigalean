@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `79ea57c0e9f630e06e9ec3a6d1d61fa9ed50e55d`
 - **Formal Proof Files:** `5` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AeneasVerif__jxl-proofs.jsonl.gz` (203 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `58.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-08-20T15:57:13Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

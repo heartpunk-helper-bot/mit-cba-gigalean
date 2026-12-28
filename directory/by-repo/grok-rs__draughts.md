@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/grok-rs/draughts
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0df19a7046fee93bf6f1ea666e07032d3774eae8`
-- **Formal Proof Files:** `23` (out of `334` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `65e90f5473dca3b1f11ba6b848051d9b534ec439`
+- **Formal Proof Files:** `23` (out of `343` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/grok-rs__draughts.jsonl.gz` (404 B)
-- **Upstream Git Size:** `2.46 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:12:55Z`
+- **Upstream Git Size:** `2.72 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:09:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch grok-rs/draughts --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `information-game-theory`: [`proofs/Axioms.lean`](https://github.com/grok-rs/draughts/blob/0df19a7046fee93bf6f1ea666e07032d3774eae8/proofs/Axioms.lean)
-- `information-game-theory`: [`proofs/Cert.lean`](https://github.com/grok-rs/draughts/blob/0df19a7046fee93bf6f1ea666e07032d3774eae8/proofs/Cert.lean)
-- `information-game-theory`: [`proofs/Compare.lean`](https://github.com/grok-rs/draughts/blob/0df19a7046fee93bf6f1ea666e07032d3774eae8/proofs/Compare.lean)
-- `number-theory`: [`proofs/Shashki/Arithmetic.lean`](https://github.com/grok-rs/draughts/blob/0df19a7046fee93bf6f1ea666e07032d3774eae8/proofs/Shashki/Arithmetic.lean)
+- `information-game-theory`: [`proofs/Axioms.lean`](https://github.com/grok-rs/draughts/blob/65e90f5473dca3b1f11ba6b848051d9b534ec439/proofs/Axioms.lean)
+- `information-game-theory`: [`proofs/Cert.lean`](https://github.com/grok-rs/draughts/blob/65e90f5473dca3b1f11ba6b848051d9b534ec439/proofs/Cert.lean)
+- `information-game-theory`: [`proofs/Compare.lean`](https://github.com/grok-rs/draughts/blob/65e90f5473dca3b1f11ba6b848051d9b534ec439/proofs/Compare.lean)
+- `number-theory`: [`proofs/Shashki/Arithmetic.lean`](https://github.com/grok-rs/draughts/blob/65e90f5473dca3b1f11ba6b848051d9b534ec439/proofs/Shashki/Arithmetic.lean)

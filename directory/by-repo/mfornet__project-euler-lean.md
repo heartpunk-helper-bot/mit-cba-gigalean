@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `edd0537c589bd6314fe23e5677f5da1fd749a784`
 - **Formal Proof Files:** `3` (out of `7` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mfornet__project-euler-lean.jsonl.gz` (188 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.2.0-rc4` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `6.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.2.0-rc4` | **Last Pushed:** `2024-01-29T23:44:08Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

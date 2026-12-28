@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9b6a74018362065058fe6ed248ede74d8f53ad8b`
 - **Formal Proof Files:** `4` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hhboorstein__ClueLean.jsonl.gz` (192 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `270.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-01-24T19:39:21Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6656aaea69f4b11248328df970c197e68f09fa63`
 - **Formal Proof Files:** `10` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FernandoChu__LeanMinicurso2025.jsonl.gz` (306 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `418.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `2025-12-23T17:32:43Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

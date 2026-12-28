@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `532b17a316dc2e61e6e8dbd793a7e9ae97de63ac`
 - **Formal Proof Files:** `4` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/frenzymath__TreeSearch.jsonl.gz` (195 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `33.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2026-05-10T11:41:25Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

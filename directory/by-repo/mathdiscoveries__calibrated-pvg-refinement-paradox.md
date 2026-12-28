@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c297604e745e88619d4a2d1107c7b55d6654b58c`
 - **Formal Proof Files:** `10` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__calibrated-pvg-refinement-paradox.jsonl.gz` (298 B)
-- **Upstream Git Size:** `153.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T08:58:21Z`
+- **Upstream Git Size:** `154.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T12:27:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Calibrated Verifier Refinement Paradox, Sharp Two-Action Constants, Cascade Amplification, and Commitment Resolution in .
 
 ## Agent Commands

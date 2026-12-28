@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c4c42f7ec210275bb4e9309f338e4ad79dd49217`
 - **Formal Proof Files:** `7` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Linyxus__met-lean4.jsonl.gz` (223 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `724.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2025-11-24T21:05:06Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

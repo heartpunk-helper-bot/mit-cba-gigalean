@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c4926fd9f75148e76b89c5ecdfdac4ab47bb03ee`
 - **Formal Proof Files:** `7` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/janmasrovira__mlda.jsonl.gz` (209 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.06 MB` | **Stars:** `3` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-05-15T12:04:19Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

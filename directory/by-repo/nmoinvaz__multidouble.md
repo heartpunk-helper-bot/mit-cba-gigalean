@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ef1f4714f246d19f40eed1e93a13a5b9b3245e51`
 - **Formal Proof Files:** `388` (out of `691` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nmoinvaz__multidouble.jsonl.gz` (3.2 KB)
-- **Upstream Git Size:** `16.09 MB` | **Stars:** `2` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:44:57Z`
+- **Upstream Git Size:** `16.02 MB` | **Stars:** `2` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T16:11:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

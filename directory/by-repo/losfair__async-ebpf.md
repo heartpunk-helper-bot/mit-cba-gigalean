@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7e8a7cbce195d68a1d579608b7a28b55f6fce7fd`
 - **Formal Proof Files:** `40` (out of `377` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/losfair__async-ebpf.jsonl.gz` (589 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.55 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-09-16T14:11:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

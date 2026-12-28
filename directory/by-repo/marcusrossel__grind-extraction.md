@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9539703e4270373dad55c495398e0c902ef01e7b`
 - **Formal Proof Files:** `14` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/marcusrossel__grind-extraction.jsonl.gz` (328 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `131.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc1` | **Last Pushed:** `2026-07-02T07:17:17Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `267d8dbef7fa1d51f289bf8d46631d16c6c8fcda`
 - **Formal Proof Files:** `4` (out of `42` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ikelax__algebraic-complexity.jsonl.gz` (205 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `191.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-07-01T18:45:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

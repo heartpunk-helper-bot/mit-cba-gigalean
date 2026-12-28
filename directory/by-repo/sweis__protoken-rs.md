@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f4ccaf882e55403be438791e8dd1884f67395edc`
 - **Formal Proof Files:** `19` (out of `82` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sweis__protoken-rs.jsonl.gz` (351 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.11 MB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-03T19:38:25Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

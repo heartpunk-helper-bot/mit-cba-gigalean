@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b9e5fc11e4e32b8a902414afecf37d8c605bd00c`
 - **Formal Proof Files:** `2` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Ru645__Russel-complete-in-lean4.jsonl.gz` (180 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `29.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.0-rc2` | **Last Pushed:** `2026-01-06T13:39:06Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

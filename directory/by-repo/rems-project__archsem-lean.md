@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `318583a5f2052c039c25dfd69a3beec0b0a27090`
 - **Formal Proof Files:** `23` (out of `54` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rems-project__archsem-lean.jsonl.gz` (466 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2026-02-17` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `287.0 KB` | **Stars:** `5` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2026-02-17` | **Last Pushed:** `2026-11-01T16:43:43Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

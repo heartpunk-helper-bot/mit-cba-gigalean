@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d8d776f6df2dc919e0e9068bb3086d8c22ddc401`
 - **Formal Proof Files:** `46` (out of `137` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DjangoPeeters__transfinite-nim-calculator.jsonl.gz` (699 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `19.38 MB` | **Stars:** `3` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T14:01:24Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

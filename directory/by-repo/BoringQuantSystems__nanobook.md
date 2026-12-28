@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/BoringQuantSystems/nanobook
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c55d07de83e424b24f27eea6ee661e5da4ec5f2e`
-- **Formal Proof Files:** `17` (out of `505` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `1c7d7d882d146e11a4eb30afb59dad8d8210fb78`
+- **Formal Proof Files:** `17` (out of `509` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BoringQuantSystems__nanobook.jsonl.gz` (383 B)
-- **Upstream Git Size:** `11.43 MB` | **Stars:** `12` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:06:49Z`
+- **Upstream Git Size:** `11.55 MB` | **Stars:** `12` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T13:35:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch BoringQuantSystems/nanobook --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`verification/lean/Main.lean`](https://github.com/BoringQuantSystems/nanobook/blob/c55d07de83e424b24f27eea6ee661e5da4ec5f2e/verification/lean/Main.lean)
-- `tactics-meta-infrastructure`: [`verification/lean/Nanobook.lean`](https://github.com/BoringQuantSystems/nanobook/blob/c55d07de83e424b24f27eea6ee661e5da4ec5f2e/verification/lean/Nanobook.lean)
-- `tactics-meta-infrastructure`: [`verification/lean/Nanobook/Laws.lean`](https://github.com/BoringQuantSystems/nanobook/blob/c55d07de83e424b24f27eea6ee661e5da4ec5f2e/verification/lean/Nanobook/Laws.lean)
+- `tactics-meta-infrastructure`: [`verification/lean/Main.lean`](https://github.com/BoringQuantSystems/nanobook/blob/1c7d7d882d146e11a4eb30afb59dad8d8210fb78/verification/lean/Main.lean)
+- `tactics-meta-infrastructure`: [`verification/lean/Nanobook.lean`](https://github.com/BoringQuantSystems/nanobook/blob/1c7d7d882d146e11a4eb30afb59dad8d8210fb78/verification/lean/Nanobook.lean)
+- `tactics-meta-infrastructure`: [`verification/lean/Nanobook/Laws.lean`](https://github.com/BoringQuantSystems/nanobook/blob/1c7d7d882d146e11a4eb30afb59dad8d8210fb78/verification/lean/Nanobook/Laws.lean)

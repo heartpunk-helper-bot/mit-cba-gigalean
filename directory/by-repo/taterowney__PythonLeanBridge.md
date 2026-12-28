@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d0c0a8f540b96230e51f3545bde590353304d2bf`
 - **Formal Proof Files:** `12` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/taterowney__PythonLeanBridge.jsonl.gz` (304 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.17.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `36.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.17.0` | **Last Pushed:** `2025-08-24T19:22:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6832ac2e4548da1a939bab912550d97cc02f184c`
 - **Formal Proof Files:** `79` (out of `186` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anthonyGosme__ontodynamiqueTheory.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `45.73 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-07-11T08:45:52Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

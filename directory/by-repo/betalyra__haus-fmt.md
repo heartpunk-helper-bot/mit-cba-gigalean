@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/betalyra/haus-fmt
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d0dee3517b0270efc25a1b5cda31e98c10c660cd`
-- **Formal Proof Files:** `265` (out of `3,248` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `611357b33474af1337a027f9c368f2434d7ceab0`
+- **Formal Proof Files:** `266` (out of `3,399` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/betalyra__haus-fmt.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `20.72 MB` | **Stars:** `5` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:11:03Z`
+- **Upstream Git Size:** `22.71 MB` | **Stars:** `5` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:09:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,15 +18,15 @@ python3 scripts/gigalean.py fetch betalyra/haus-fmt --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 265 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 266 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `spec` | 265 |
+| `tactics-meta-infrastructure` | `spec` | 266 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`spec/lean/Axioms.lean`](https://github.com/betalyra/haus-fmt/blob/d0dee3517b0270efc25a1b5cda31e98c10c660cd/spec/lean/Axioms.lean)
-- `tactics-meta-infrastructure`: [`spec/lean/Haus.lean`](https://github.com/betalyra/haus-fmt/blob/d0dee3517b0270efc25a1b5cda31e98c10c660cd/spec/lean/Haus.lean)
-- `tactics-meta-infrastructure`: [`spec/lean/Haus/Built.lean`](https://github.com/betalyra/haus-fmt/blob/d0dee3517b0270efc25a1b5cda31e98c10c660cd/spec/lean/Haus/Built.lean)
+- `tactics-meta-infrastructure`: [`spec/lean/Axioms.lean`](https://github.com/betalyra/haus-fmt/blob/611357b33474af1337a027f9c368f2434d7ceab0/spec/lean/Axioms.lean)
+- `tactics-meta-infrastructure`: [`spec/lean/Haus.lean`](https://github.com/betalyra/haus-fmt/blob/611357b33474af1337a027f9c368f2434d7ceab0/spec/lean/Haus.lean)
+- `tactics-meta-infrastructure`: [`spec/lean/Haus/Built.lean`](https://github.com/betalyra/haus-fmt/blob/611357b33474af1337a027f9c368f2434d7ceab0/spec/lean/Haus/Built.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bb8843ad81f35fbd6eaef1d2c1eff95db1b14e3c`
 - **Formal Proof Files:** `3` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/celsobonutti__desafio.jsonl.gz` (184 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `v4.25.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `32.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `v4.25.1` | **Last Pushed:** `2025-11-19T16:34:46Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

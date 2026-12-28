@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c4848f0d71758846e9b029e6157a47280720efa4`
 - **Formal Proof Files:** `94` (out of `98` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ahornyai__mathcontest-lean.jsonl.gz` (932 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `266.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-08-07T21:13:00Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

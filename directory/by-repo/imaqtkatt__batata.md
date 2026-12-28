@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `38b8b7b0f07670bdf35b9cd707ab10c0605282f0`
 - **Formal Proof Files:** `7` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/imaqtkatt__batata.jsonl.gz` (254 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `4.10.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `7.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `4.10.0` | **Last Pushed:** `2024-09-06T21:58:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

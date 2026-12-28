@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `02a0bc7168e2c9a3c248996497fe8a9149961ade`
 - **Formal Proof Files:** `13` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/brando90__learning_lean.jsonl.gz` (391 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `50.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-04-22T04:07:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

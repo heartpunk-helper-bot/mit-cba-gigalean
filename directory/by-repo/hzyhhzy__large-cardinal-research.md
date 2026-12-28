@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/hzyhhzy/large-cardinal-research
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b4c6050aba1519eddfade8d33d7ed37d01168889`
-- **Formal Proof Files:** `39` (out of `556` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `0906c34a60117e56654210317da0b651b1c41416`
+- **Formal Proof Files:** `39` (out of `557` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hzyhhzy__large-cardinal-research.jsonl.gz` (554 B)
-- **Upstream Git Size:** `1.53 MB` | **Stars:** `23` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:22:41Z`
+- **Upstream Git Size:** `1.53 MB` | **Stars:** `23` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T16:56:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch hzyhhzy/large-cardinal-research --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`berkeley/lean/Action.lean`](https://github.com/hzyhhzy/large-cardinal-research/blob/b4c6050aba1519eddfade8d33d7ed37d01168889/berkeley/lean/Action.lean)
-- `tactics-meta-infrastructure`: [`berkeley/lean/Agenda.lean`](https://github.com/hzyhhzy/large-cardinal-research/blob/b4c6050aba1519eddfade8d33d7ed37d01168889/berkeley/lean/Agenda.lean)
-- `tactics-meta-infrastructure`: [`berkeley/lean/Arena.lean`](https://github.com/hzyhhzy/large-cardinal-research/blob/b4c6050aba1519eddfade8d33d7ed37d01168889/berkeley/lean/Arena.lean)
+- `tactics-meta-infrastructure`: [`berkeley/lean/Action.lean`](https://github.com/hzyhhzy/large-cardinal-research/blob/0906c34a60117e56654210317da0b651b1c41416/berkeley/lean/Action.lean)
+- `tactics-meta-infrastructure`: [`berkeley/lean/Agenda.lean`](https://github.com/hzyhhzy/large-cardinal-research/blob/0906c34a60117e56654210317da0b651b1c41416/berkeley/lean/Agenda.lean)
+- `tactics-meta-infrastructure`: [`berkeley/lean/Arena.lean`](https://github.com/hzyhhzy/large-cardinal-research/blob/0906c34a60117e56654210317da0b651b1c41416/berkeley/lean/Arena.lean)

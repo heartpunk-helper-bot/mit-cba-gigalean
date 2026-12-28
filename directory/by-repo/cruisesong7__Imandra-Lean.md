@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5df09cb201d4b2a9c62e5551fa7b33c2f090ea97`
 - **Formal Proof Files:** `14` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cruisesong7__Imandra-Lean.jsonl.gz` (290 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `73.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-07-29T20:17:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

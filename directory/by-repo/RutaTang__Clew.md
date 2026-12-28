@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `21` (out of `1,104` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RutaTang__Clew.jsonl.gz` (437 B)
 - **Upstream Git Size:** `64.15 MB` | **Stars:** `4` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:00:22Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T13:15:44Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.lean mathlib).
 
 ## Agent Commands

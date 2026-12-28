@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `eb0e50d614dbd8d2972611d0cee39e84217b0a90`
 - **Formal Proof Files:** `139` (out of `696` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/komplexkonjugat__blood-oath.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `5.62 MB` | **Stars:** `16` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T11:45:09Z`
+- **Upstream Git Size:** `4.36 MB` | **Stars:** `17` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:51:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

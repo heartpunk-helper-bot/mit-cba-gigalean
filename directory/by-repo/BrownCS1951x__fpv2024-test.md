@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a41c30637539e3e01ac89dc404e8231115f794c4`
 - **Formal Proof Files:** `46` (out of `53` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BrownCS1951x__fpv2024-test.jsonl.gz` (726 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.10.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `194.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.10.0` | **Last Pushed:** `2024-08-29T00:00:43Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

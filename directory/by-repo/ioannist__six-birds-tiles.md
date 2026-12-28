@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d53d2245bc91c01cf81b6490a1cd6732e7f73bd3`
 - **Formal Proof Files:** `87` (out of `475` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ioannist__six-birds-tiles.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `20.63 MB` | **Stars:** `4` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-02T10:58:31Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

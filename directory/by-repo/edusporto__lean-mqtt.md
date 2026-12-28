@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `af23e7bea58dace8e361f6d77d69ce6d7254105c`
 - **Formal Proof Files:** `42` (out of `55` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/edusporto__lean-mqtt.jsonl.gz` (643 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `871.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-09-21T19:51:48Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

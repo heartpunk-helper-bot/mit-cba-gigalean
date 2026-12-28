@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `70f275234e8592100b4c26515f9cfe3dce804312`
 - **Formal Proof Files:** `15` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lambdaclass__lambda_compiler_kit.jsonl.gz` (342 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.02 MB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-06-09T19:24:46Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

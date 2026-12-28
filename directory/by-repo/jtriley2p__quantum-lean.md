@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6ee143dfdfc1b6da151a2ade227b806e2db40b48`
 - **Formal Proof Files:** `6` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jtriley2p__quantum-lean.jsonl.gz` (232 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.12.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.12.0-rc1` | **Last Pushed:** `2024-09-06T00:11:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

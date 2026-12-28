@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/gcd-omega-graph-nested-colourings-threshold
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `61fbf75ee1b6dc936a9223e6c28265c5e72814b0`
+- **Pinned Commit (`main`):** `2d0fb1292602e1d082e918dcb9e3a82284466b20`
 - **Formal Proof Files:** `11` (out of `42` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__gcd-omega-graph-nested-colourings-threshold.jsonl.gz` (325 B)
-- **Upstream Git Size:** `146.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T10:49:40Z`
+- **Upstream Git Size:** `155.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T16:09:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — For k >= 1, a deadline-bounded prefix-nested colouring of the gcd-Omega graph exists exactly for N < 35 * 2^k.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/gcd-omega-graph-nested-colouri
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/gcd-omega-graph-nested-colourings-threshold/blob/61fbf75ee1b6dc936a9223e6c28265c5e72814b0/Challenge.lean)
-- `combinatorics`: [`GcdOmegaGraphNestedColouringsThreshold.lean`](https://github.com/mathdiscoveries/gcd-omega-graph-nested-colourings-threshold/blob/61fbf75ee1b6dc936a9223e6c28265c5e72814b0/GcdOmegaGraphNestedColouringsThreshold.lean)
-- `combinatorics`: [`GcdOmegaGraphNestedColouringsThreshold/Basic.lean`](https://github.com/mathdiscoveries/gcd-omega-graph-nested-colourings-threshold/blob/61fbf75ee1b6dc936a9223e6c28265c5e72814b0/GcdOmegaGraphNestedColouringsThreshold/Basic.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/gcd-omega-graph-nested-colourings-threshold/blob/2d0fb1292602e1d082e918dcb9e3a82284466b20/Challenge.lean)
+- `combinatorics`: [`GcdOmegaGraphNestedColouringsThreshold.lean`](https://github.com/mathdiscoveries/gcd-omega-graph-nested-colourings-threshold/blob/2d0fb1292602e1d082e918dcb9e3a82284466b20/GcdOmegaGraphNestedColouringsThreshold.lean)
+- `combinatorics`: [`GcdOmegaGraphNestedColouringsThreshold/Basic.lean`](https://github.com/mathdiscoveries/gcd-omega-graph-nested-colourings-threshold/blob/2d0fb1292602e1d082e918dcb9e3a82284466b20/GcdOmegaGraphNestedColouringsThreshold/Basic.lean)

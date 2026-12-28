@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/cayley-graphs-second-eigenvalue
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cf77671ecaafb5d72074051fa1d470148e9c24cd`
+- **Pinned Commit (`main`):** `22fae43af3832ab45d4a1f39ec27a16c78a95f1c`
 - **Formal Proof Files:** `15` (out of `42` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__cayley-graphs-second-eigenvalue.jsonl.gz` (373 B)
-- **Upstream Git Size:** `404.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T18:15:20Z`
+- **Upstream Git Size:** `457.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T16:06:55Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Closed-Form Character-Sum Theorems for Li-Xia-Zhou (JCTA 2024) Conjectures 4.1 and 6.1 and Direct Adjacency Spectrum of .
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/cayley-graphs-second-eigenvalu
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`CayleyGraphsSecondEigenvalue.lean`](https://github.com/mathdiscoveries/cayley-graphs-second-eigenvalue/blob/cf77671ecaafb5d72074051fa1d470148e9c24cd/CayleyGraphsSecondEigenvalue.lean)
-- `combinatorics`: [`CayleyGraphsSecondEigenvalue/Basic.lean`](https://github.com/mathdiscoveries/cayley-graphs-second-eigenvalue/blob/cf77671ecaafb5d72074051fa1d470148e9c24cd/CayleyGraphsSecondEigenvalue/Basic.lean)
-- `combinatorics`: [`CayleyGraphsSecondEigenvalue/CauchyFrobenius.lean`](https://github.com/mathdiscoveries/cayley-graphs-second-eigenvalue/blob/cf77671ecaafb5d72074051fa1d470148e9c24cd/CayleyGraphsSecondEigenvalue/CauchyFrobenius.lean)
+- `combinatorics`: [`CayleyGraphsSecondEigenvalue.lean`](https://github.com/mathdiscoveries/cayley-graphs-second-eigenvalue/blob/22fae43af3832ab45d4a1f39ec27a16c78a95f1c/CayleyGraphsSecondEigenvalue.lean)
+- `combinatorics`: [`CayleyGraphsSecondEigenvalue/Basic.lean`](https://github.com/mathdiscoveries/cayley-graphs-second-eigenvalue/blob/22fae43af3832ab45d4a1f39ec27a16c78a95f1c/CayleyGraphsSecondEigenvalue/Basic.lean)
+- `combinatorics`: [`CayleyGraphsSecondEigenvalue/CauchyFrobenius.lean`](https://github.com/mathdiscoveries/cayley-graphs-second-eigenvalue/blob/22fae43af3832ab45d4a1f39ec27a16c78a95f1c/CayleyGraphsSecondEigenvalue/CauchyFrobenius.lean)

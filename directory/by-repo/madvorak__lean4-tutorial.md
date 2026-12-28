@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `afbd119cf422c2a47960c9803a3ea122b28f8693`
 - **Formal Proof Files:** `4` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/madvorak__lean4-tutorial.jsonl.gz` (195 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.6.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `12.0 KB` | **Stars:** `4` | **License:** `Unlicense`
+- **Lean Toolchain:** `leanprover/lean4:v4.6.0-rc1` | **Last Pushed:** `2024-02-13T14:06:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `aa9f50f3e292c837f571f099d35b9ec253224efd`
 - **Formal Proof Files:** `3` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/holo-q__foom.jsonl.gz` (163 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `47.0 KB` | **Stars:** `4` | **License:** `Unlicense`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2024-07-17T20:45:00Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

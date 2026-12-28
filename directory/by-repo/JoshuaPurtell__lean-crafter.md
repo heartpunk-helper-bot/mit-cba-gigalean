@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d3315493e2121183fa3a96137e1db785acd38a46`
 - **Formal Proof Files:** `30` (out of `52` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JoshuaPurtell__lean-crafter.jsonl.gz` (578 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `95.0 KB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-01-30T19:58:59Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

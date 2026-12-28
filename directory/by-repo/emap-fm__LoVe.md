@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `03f2fce3ffcee10e58df9acff986c09535b37532`
 - **Formal Proof Files:** `17` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/emap-fm__LoVe.jsonl.gz` (463 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `68.0 KB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2026-02-11T10:09:59Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

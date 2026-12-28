@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5724f8c0d914d0418658bdda19f76fe732e8e2b0`
 - **Formal Proof Files:** `58` (out of `151` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/e8latticesingularity__E8-IVM-7.5-Verification.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `16.79 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `17.00 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:09:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bb6d023c11eb42b76cf6cf2801bdea22bd7592f0`
 - **Formal Proof Files:** `4` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sterraf__ChainBounding.jsonl.gz` (202 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.8.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `33.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.8.0-rc1` | **Last Pushed:** `2026-09-03T12:22:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

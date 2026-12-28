@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/shkvik/typezero
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cdbe497566f1ca23bac1fc477b84fbae225e9a83`
-- **Formal Proof Files:** `54` (out of `7,154` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `5779164c948c48a79796481820eacf79f1416934`
+- **Formal Proof Files:** `54` (out of `7,223` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shkvik__typezero.jsonl.gz` (674 B)
-- **Upstream Git Size:** `23.02 MB` | **Stars:** `9` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T02:14:27Z`
+- **Upstream Git Size:** `23.40 MB` | **Stars:** `9` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T16:37:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch shkvik/typezero --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`evidence/model/Tz/Ledger/Graph.lean`](https://github.com/shkvik/typezero/blob/cdbe497566f1ca23bac1fc477b84fbae225e9a83/evidence/model/Tz/Ledger/Graph.lean)
-- `formalized-papers-general`: [`evidence/model/Tz/Answers.lean`](https://github.com/shkvik/typezero/blob/cdbe497566f1ca23bac1fc477b84fbae225e9a83/evidence/model/Tz/Answers.lean)
-- `formalized-papers-general`: [`evidence/model/Tz/Calls.lean`](https://github.com/shkvik/typezero/blob/cdbe497566f1ca23bac1fc477b84fbae225e9a83/evidence/model/Tz/Calls.lean)
-- `formalized-papers-general`: [`evidence/model/Tz/Check.lean`](https://github.com/shkvik/typezero/blob/cdbe497566f1ca23bac1fc477b84fbae225e9a83/evidence/model/Tz/Check.lean)
+- `combinatorics`: [`evidence/model/Tz/Ledger/Graph.lean`](https://github.com/shkvik/typezero/blob/5779164c948c48a79796481820eacf79f1416934/evidence/model/Tz/Ledger/Graph.lean)
+- `formalized-papers-general`: [`evidence/model/Tz/Answers.lean`](https://github.com/shkvik/typezero/blob/5779164c948c48a79796481820eacf79f1416934/evidence/model/Tz/Answers.lean)
+- `formalized-papers-general`: [`evidence/model/Tz/Calls.lean`](https://github.com/shkvik/typezero/blob/5779164c948c48a79796481820eacf79f1416934/evidence/model/Tz/Calls.lean)
+- `formalized-papers-general`: [`evidence/model/Tz/Check.lean`](https://github.com/shkvik/typezero/blob/5779164c948c48a79796481820eacf79f1416934/evidence/model/Tz/Check.lean)

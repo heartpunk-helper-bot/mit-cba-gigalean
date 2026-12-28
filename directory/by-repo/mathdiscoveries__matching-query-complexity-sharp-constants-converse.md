@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/matching-query-complexity-sharp-constants-converse
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1364d1a9f74fec5d3b5e3b1cabda91b695446584`
+- **Pinned Commit (`main`):** `26c6429b226698eb64d2eafb00df04bab8616dde`
 - **Formal Proof Files:** `11` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__matching-query-complexity-sharp-constants-converse.jsonl.gz` (323 B)
 - **Upstream Git Size:** `133.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T16:05:41Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T18:12:07Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp Leading Constants, O(n^{3/2}) Transition Window, and Exponential Strong Converse for Randomized Matching Reconstru.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/matching-query-complexity-shar
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/matching-query-complexity-sharp-constants-converse/blob/1364d1a9f74fec5d3b5e3b1cabda91b695446584/Challenge.lean)
-- `combinatorics`: [`MatchingQueryComplexity.lean`](https://github.com/mathdiscoveries/matching-query-complexity-sharp-constants-converse/blob/1364d1a9f74fec5d3b5e3b1cabda91b695446584/MatchingQueryComplexity.lean)
-- `combinatorics`: [`MatchingQueryComplexity/Analytics.lean`](https://github.com/mathdiscoveries/matching-query-complexity-sharp-constants-converse/blob/1364d1a9f74fec5d3b5e3b1cabda91b695446584/MatchingQueryComplexity/Analytics.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/matching-query-complexity-sharp-constants-converse/blob/26c6429b226698eb64d2eafb00df04bab8616dde/Challenge.lean)
+- `combinatorics`: [`MatchingQueryComplexity.lean`](https://github.com/mathdiscoveries/matching-query-complexity-sharp-constants-converse/blob/26c6429b226698eb64d2eafb00df04bab8616dde/MatchingQueryComplexity.lean)
+- `combinatorics`: [`MatchingQueryComplexity/Analytics.lean`](https://github.com/mathdiscoveries/matching-query-complexity-sharp-constants-converse/blob/26c6429b226698eb64d2eafb00df04bab8616dde/MatchingQueryComplexity/Analytics.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `61aecdb8243f85020bc8e513dcd3f20f26e2bafd`
 - **Formal Proof Files:** `18` (out of `42` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__LeanHypothesis.jsonl.gz` (406 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4-nightly:nightly-2025-06-09` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `97.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4-nightly:nightly-2025-06-09` | **Last Pushed:** `2026-01-02T00:04:18Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

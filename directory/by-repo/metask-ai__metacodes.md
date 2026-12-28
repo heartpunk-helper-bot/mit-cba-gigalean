@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0061292d888a237826516005a13121b83b5dd8e4`
 - **Formal Proof Files:** `34` (out of `3,268` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/metask-ai__metacodes.jsonl.gz` (653 B)
-- **Upstream Git Size:** `132.57 MB` | **Stars:** `17` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:16:32Z`
+- **Upstream Git Size:** `132.90 MB` | **Stars:** `17` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:44:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `37349100ce3528601b53d0776990cf69ae18d512`
 - **Formal Proof Files:** `4` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ahb-sjsu__counter-apologetics.jsonl.gz` (221 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `657.0 KB` | **Stars:** `4` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-07T07:04:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

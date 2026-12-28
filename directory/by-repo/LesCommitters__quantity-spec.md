@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fe59e0331a7b2f37ad8ec0cca83e15622ac84b6b`
 - **Formal Proof Files:** `11` (out of `118` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LesCommitters__quantity-spec.jsonl.gz` (274 B)
-- **Upstream Git Size:** `2.57 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.58 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T12:11:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

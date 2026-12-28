@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `497fc9b0a5382824ae50cd23377c6db5ee162e46`
 - **Formal Proof Files:** `19` (out of `97` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dcgrosi__GroTeckMathe.jsonl.gz` (415 B)
-- **Upstream Git Size:** `537.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T12:03:15Z`
+- **Upstream Git Size:** `692.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T12:34:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

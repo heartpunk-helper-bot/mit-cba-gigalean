@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e85e6328692bd81ec4456d7f3fd4703a2bac2ebc`
 - **Formal Proof Files:** `25` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/atlas-ignota__verified-fips-in-rust.jsonl.gz` (494 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `473.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-04-08T18:18:07Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

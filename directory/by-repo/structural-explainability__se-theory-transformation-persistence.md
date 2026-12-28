@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a8fea2696795e29dc85e5a2d0f0f467a21664af8`
 - **Formal Proof Files:** `15` (out of `80` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/structural-explainability__se-theory-transformation-persistence.jsonl.gz` (368 B)
-- **Upstream Git Size:** `382.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T19:05:32Z`
+- **Upstream Git Size:** `415.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T12:31:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

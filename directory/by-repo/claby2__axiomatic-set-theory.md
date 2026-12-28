@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c1e4e54e501789ec6b4f8d2fa9eeb730dbd48bbb`
 - **Formal Proof Files:** `9` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/claby2__axiomatic-set-theory.jsonl.gz` (271 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.10.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `75.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.10.0` | **Last Pushed:** `2024-12-14T21:55:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

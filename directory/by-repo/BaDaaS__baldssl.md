@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/BaDaaS/baldssl
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e3b2c16b4aece9f741651af5418bcf0ba0b9b581`
-- **Formal Proof Files:** `1` (out of `534` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `5c2448a55800aaff83bc81d2c292ecf362c92b4b`
+- **Formal Proof Files:** `1` (out of `547` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BaDaaS__baldssl.jsonl.gz` (150 B)
-- **Upstream Git Size:** `3.46 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:15:05Z`
+- **Upstream Git Size:** `3.62 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:04:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch BaDaaS/baldssl --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`proofs/Baldssl.lean`](https://github.com/BaDaaS/baldssl/blob/e3b2c16b4aece9f741651af5418bcf0ba0b9b581/proofs/Baldssl.lean)
+- `formalized-papers-general`: [`proofs/Baldssl.lean`](https://github.com/BaDaaS/baldssl/blob/5c2448a55800aaff83bc81d2c292ecf362c92b4b/proofs/Baldssl.lean)

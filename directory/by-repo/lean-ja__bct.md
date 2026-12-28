@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d7ab2ff7cd190014d430257ab6a1b6f582a9f71d`
 - **Formal Proof Files:** `5` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-ja__bct.jsonl.gz` (237 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.6.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `14.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.6.0` | **Last Pushed:** `2024-04-19T13:51:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

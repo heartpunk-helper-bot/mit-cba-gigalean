@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e46a97a02997848c68a9bc62a36ecd62edef3c3a`
 - **Formal Proof Files:** `5` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/enricozb__buffon-lean.jsonl.gz` (201 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.4.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `33.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.4.0` | **Last Pushed:** `2024-02-06T11:11:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `077d0678bead21f4fe32423f1edb236e2bbf3c2f`
 - **Formal Proof Files:** `16` (out of `2,597` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bobikenobi12__koigonapisa.jsonl.gz` (342 B)
-- **Upstream Git Size:** `305.55 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:00:42Z`
+- **Upstream Git Size:** `305.58 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T15:54:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

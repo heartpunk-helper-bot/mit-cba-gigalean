@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/pragyaangaur/bns-lean-check
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `af198b3578a4ca40517844c9e0ceff881dee7b09`
-- **Formal Proof Files:** `8` (out of `69` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3fb10d6a6f2ee44c9fda630d5ca7ad92860c853d`
+- **Formal Proof Files:** `8` (out of `70` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pragyaangaur__bns-lean-check.jsonl.gz` (242 B)
-- **Upstream Git Size:** `496.0 KB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T20:19:27Z`
+- **Upstream Git Size:** `498.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T13:08:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch pragyaangaur/bns-lean-check --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/IndiaCode.lean`](https://github.com/pragyaangaur/bns-lean-check/blob/af198b3578a4ca40517844c9e0ceff881dee7b09/lean/IndiaCode.lean)
-- `tactics-meta-infrastructure`: [`lean/IndiaCode/Basic.lean`](https://github.com/pragyaangaur/bns-lean-check/blob/af198b3578a4ca40517844c9e0ceff881dee7b09/lean/IndiaCode/Basic.lean)
-- `tactics-meta-infrastructure`: [`lean/IndiaCode/Bns/Checks.lean`](https://github.com/pragyaangaur/bns-lean-check/blob/af198b3578a4ca40517844c9e0ceff881dee7b09/lean/IndiaCode/Bns/Checks.lean)
+- `tactics-meta-infrastructure`: [`lean/IndiaCode.lean`](https://github.com/pragyaangaur/bns-lean-check/blob/3fb10d6a6f2ee44c9fda630d5ca7ad92860c853d/lean/IndiaCode.lean)
+- `tactics-meta-infrastructure`: [`lean/IndiaCode/Basic.lean`](https://github.com/pragyaangaur/bns-lean-check/blob/3fb10d6a6f2ee44c9fda630d5ca7ad92860c853d/lean/IndiaCode/Basic.lean)
+- `tactics-meta-infrastructure`: [`lean/IndiaCode/Bns/Checks.lean`](https://github.com/pragyaangaur/bns-lean-check/blob/3fb10d6a6f2ee44c9fda630d5ca7ad92860c853d/lean/IndiaCode/Bns/Checks.lean)

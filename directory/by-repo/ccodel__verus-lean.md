@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `476ed61768a4de4b58a4b9bf6718f663ab189de1`
 - **Formal Proof Files:** `13` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ccodel__verus-lean.jsonl.gz` (329 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.9.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `416.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.9.0-rc2` | **Last Pushed:** `2026-04-20T18:57:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

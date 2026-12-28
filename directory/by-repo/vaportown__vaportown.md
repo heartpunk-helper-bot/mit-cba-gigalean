@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e4c59644b5f1c987ce1b01a5a519bc98d88ebb0a`
 - **Formal Proof Files:** `3` (out of `907` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vaportown__vaportown.jsonl.gz` (181 B)
-- **Upstream Git Size:** `300.09 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:15:42Z`
+- **Upstream Git Size:** `300.19 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T16:25:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

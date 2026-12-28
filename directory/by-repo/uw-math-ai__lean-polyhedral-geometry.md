@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1e159e427a50fe04e20815286bac664616280054`
 - **Formal Proof Files:** `7` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/uw-math-ai__lean-polyhedral-geometry.jsonl.gz` (247 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.20.0-rc5` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `167.0 KB` | **Stars:** `4` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.20.0-rc5` | **Last Pushed:** `2025-06-12T09:20:09Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

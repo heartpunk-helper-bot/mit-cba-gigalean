@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/dobbins-lee-order-type-three-interior
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `964a3b3db8733b4fca82dc426785c86ba03b61d6`
+- **Pinned Commit (`main`):** `8187323fc03f2a059590dbfe27dcc6f8fb6ff5bd`
 - **Formal Proof Files:** `10` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__dobbins-lee-order-type-three-interior.jsonl.gz` (306 B)
-- **Upstream Git Size:** `118.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:34:47Z`
+- **Upstream Git Size:** `119.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T16:08:17Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Negative Resolution of Dobbins-Lee Question 4.5: A 12-Point Non-Realizable Simple Abstract Order Type with Exactly 3 Int.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/dobbins-lee-order-type-three-i
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/dobbins-lee-order-type-three-interior/blob/964a3b3db8733b4fca82dc426785c86ba03b61d6/Challenge.lean)
-- `combinatorics`: [`DobbinsLeeOrderTypeThreeInterior.lean`](https://github.com/mathdiscoveries/dobbins-lee-order-type-three-interior/blob/964a3b3db8733b4fca82dc426785c86ba03b61d6/DobbinsLeeOrderTypeThreeInterior.lean)
-- `combinatorics`: [`DobbinsLeeOrderTypeThreeInterior/Certificate.lean`](https://github.com/mathdiscoveries/dobbins-lee-order-type-three-interior/blob/964a3b3db8733b4fca82dc426785c86ba03b61d6/DobbinsLeeOrderTypeThreeInterior/Certificate.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/dobbins-lee-order-type-three-interior/blob/8187323fc03f2a059590dbfe27dcc6f8fb6ff5bd/Challenge.lean)
+- `combinatorics`: [`DobbinsLeeOrderTypeThreeInterior.lean`](https://github.com/mathdiscoveries/dobbins-lee-order-type-three-interior/blob/8187323fc03f2a059590dbfe27dcc6f8fb6ff5bd/DobbinsLeeOrderTypeThreeInterior.lean)
+- `combinatorics`: [`DobbinsLeeOrderTypeThreeInterior/Certificate.lean`](https://github.com/mathdiscoveries/dobbins-lee-order-type-three-interior/blob/8187323fc03f2a059590dbfe27dcc6f8fb6ff5bd/DobbinsLeeOrderTypeThreeInterior/Certificate.lean)

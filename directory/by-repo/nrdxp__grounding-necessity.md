@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/nrdxp/grounding-necessity
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `30fc90ba4432b22736fe7784e8ca45d2b988922f`
+- **Pinned Commit (`main`):** `503e3287bd729c62a99938c5068fab5156b51f1a`
 - **Formal Proof Files:** `10` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nrdxp__grounding-necessity.jsonl.gz` (262 B)
 - **Upstream Git Size:** `1.61 MB` | **Stars:** `73` | **License:** `NOASSERTION`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch nrdxp/grounding-necessity --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `information-game-theory`: [`Audit.lean`](https://github.com/nrdxp/grounding-necessity/blob/30fc90ba4432b22736fe7784e8ca45d2b988922f/Audit.lean)
-- `information-game-theory`: [`Grounding.lean`](https://github.com/nrdxp/grounding-necessity/blob/30fc90ba4432b22736fe7784e8ca45d2b988922f/Grounding.lean)
-- `information-game-theory`: [`Grounding/Boundaries.lean`](https://github.com/nrdxp/grounding-necessity/blob/30fc90ba4432b22736fe7784e8ca45d2b988922f/Grounding/Boundaries.lean)
+- `information-game-theory`: [`Audit.lean`](https://github.com/nrdxp/grounding-necessity/blob/503e3287bd729c62a99938c5068fab5156b51f1a/Audit.lean)
+- `information-game-theory`: [`Grounding.lean`](https://github.com/nrdxp/grounding-necessity/blob/503e3287bd729c62a99938c5068fab5156b51f1a/Grounding.lean)
+- `information-game-theory`: [`Grounding/Boundaries.lean`](https://github.com/nrdxp/grounding-necessity/blob/503e3287bd729c62a99938c5068fab5156b51f1a/Grounding/Boundaries.lean)

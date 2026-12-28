@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3287a880f11fad06b657e022f8fd3288e300e627`
 - **Formal Proof Files:** `38` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hyeoniuwu__CiL.jsonl.gz` (585 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.39 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2026-10-27T03:07:59Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0289282f1bdfdae47268d7850e0aa7ffede8d168`
 - **Formal Proof Files:** `118` (out of `143` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bjornarhem__topology_lean_game.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `373.0 KB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-09-22T12:40:16Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
