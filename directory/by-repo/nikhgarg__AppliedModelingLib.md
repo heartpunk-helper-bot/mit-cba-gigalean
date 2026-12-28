@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nikhgarg/AppliedModelingLib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `de99346a1983d50aa5f727601d35e72256f42fd1`
-- **Formal Proof Files:** `2,410` (out of `3,711` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c09152e50cf3fe4478d10b18144df1004d65f587`
+- **Formal Proof Files:** `2,411` (out of `3,715` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nikhgarg__AppliedModelingLib.jsonl.gz` (33.1 KB)
-- **Upstream Git Size:** `32.50 MB` | **Stars:** `40` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-12-28T04:42:13Z`
+- **Upstream Git Size:** `32.74 MB` | **Stars:** `40` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-12-28T17:43:26Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -28,8 +28,8 @@ python3 scripts/gigalean.py fetch nikhgarg/AppliedModelingLib --dest .cache/chec
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 14 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 13 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 12 |
+| [`algebra`](../by-domain/algebra.md) | 11 |
 | [`analysis`](../by-domain/analysis.md) | 11 |
-| [`algebra`](../by-domain/algebra.md) | 10 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 9 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 8 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 3 |
@@ -62,21 +62,21 @@ python3 scripts/gigalean.py fetch nikhgarg/AppliedModelingLib --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`papers/LBG22StrategicRanking/GroupBaselineComparativeStatics.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/de99346a1983d50aa5f727601d35e72256f42fd1/papers/LBG22StrategicRanking/GroupBaselineComparativeStatics.lean)
-- `algebra`: [`papers/LBG22StrategicRanking/GroupBaselineExamples.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/de99346a1983d50aa5f727601d35e72256f42fd1/papers/LBG22StrategicRanking/GroupBaselineExamples.lean)
-- `algebra`: [`papers/LBG22StrategicRanking/GroupBoundaryPrimitiveRepairs.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/de99346a1983d50aa5f727601d35e72256f42fd1/papers/LBG22StrategicRanking/GroupBoundaryPrimitiveRepairs.lean)
-- `analysis`: [`AppliedModelingLib/Queueing/MM1/AnalyticTail.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/de99346a1983d50aa5f727601d35e72256f42fd1/AppliedModelingLib/Queueing/MM1/AnalyticTail.lean)
-- `analysis`: [`AppliedModelingLib/Queueing/ManyServerServiceSemigroup.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/de99346a1983d50aa5f727601d35e72256f42fd1/AppliedModelingLib/Queueing/ManyServerServiceSemigroup.lean)
-- `analysis`: [`AppliedModelingLib/Queueing/NonpreemptivePriorityAdvanceSemigroup.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/de99346a1983d50aa5f727601d35e72256f42fd1/AppliedModelingLib/Queueing/NonpreemptivePriorityAdvanceSemigroup.lean)
-- `category-theory`: [`papers/LG24ServiceLevelAgreements/ProposedCategoryPooling.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/de99346a1983d50aa5f727601d35e72256f42fd1/papers/LG24ServiceLevelAgreements/ProposedCategoryPooling.lean)
-- `combinatorics`: [`AppliedModelingLib/Audit/DeclarationGraph.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/de99346a1983d50aa5f727601d35e72256f42fd1/AppliedModelingLib/Audit/DeclarationGraph.lean)
-- `combinatorics`: [`AppliedModelingLib/Audit/DeclarationGraphFixture.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/de99346a1983d50aa5f727601d35e72256f42fd1/AppliedModelingLib/Audit/DeclarationGraphFixture.lean)
-- `combinatorics`: [`AppliedModelingLib/Audit/DeclarationGraphFixtureLibrary.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/de99346a1983d50aa5f727601d35e72256f42fd1/AppliedModelingLib/Audit/DeclarationGraphFixtureLibrary.lean)
-- `computer-science-verification`: [`AppliedModelingLib/Algorithms/Complexity.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/de99346a1983d50aa5f727601d35e72256f42fd1/AppliedModelingLib/Algorithms/Complexity.lean)
-- `computer-science-verification`: [`AppliedModelingLib/Algorithms/Complexity/Classes.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/de99346a1983d50aa5f727601d35e72256f42fd1/AppliedModelingLib/Algorithms/Complexity/Classes.lean)
-- `computer-science-verification`: [`AppliedModelingLib/Algorithms/Complexity/Encoding.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/de99346a1983d50aa5f727601d35e72256f42fd1/AppliedModelingLib/Algorithms/Complexity/Encoding.lean)
-- `formalized-papers-general`: [`AppliedModelingLib.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/de99346a1983d50aa5f727601d35e72256f42fd1/AppliedModelingLib.lean)
-- `formalized-papers-general`: [`AppliedModelingLib/Algorithms.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/de99346a1983d50aa5f727601d35e72256f42fd1/AppliedModelingLib/Algorithms.lean)
-- `formalized-papers-general`: [`AppliedModelingLib/Alignment.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/de99346a1983d50aa5f727601d35e72256f42fd1/AppliedModelingLib/Alignment.lean)
-- `geometry-topology`: [`AppliedModelingLib/Foundations/Math/AffineThreshold.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/de99346a1983d50aa5f727601d35e72256f42fd1/AppliedModelingLib/Foundations/Math/AffineThreshold.lean)
-- `geometry-topology`: [`AppliedModelingLib/Foundations/Math/EuclideanNets.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/de99346a1983d50aa5f727601d35e72256f42fd1/AppliedModelingLib/Foundations/Math/EuclideanNets.lean)
+- `algebra`: [`papers/LBG22StrategicRanking/GroupBaselineComparativeStatics.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/c09152e50cf3fe4478d10b18144df1004d65f587/papers/LBG22StrategicRanking/GroupBaselineComparativeStatics.lean)
+- `algebra`: [`papers/LBG22StrategicRanking/GroupBaselineExamples.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/c09152e50cf3fe4478d10b18144df1004d65f587/papers/LBG22StrategicRanking/GroupBaselineExamples.lean)
+- `algebra`: [`papers/LBG22StrategicRanking/GroupBoundaryPrimitiveRepairs.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/c09152e50cf3fe4478d10b18144df1004d65f587/papers/LBG22StrategicRanking/GroupBoundaryPrimitiveRepairs.lean)
+- `analysis`: [`AppliedModelingLib/Queueing/MM1/AnalyticTail.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/c09152e50cf3fe4478d10b18144df1004d65f587/AppliedModelingLib/Queueing/MM1/AnalyticTail.lean)
+- `analysis`: [`AppliedModelingLib/Queueing/ManyServerServiceSemigroup.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/c09152e50cf3fe4478d10b18144df1004d65f587/AppliedModelingLib/Queueing/ManyServerServiceSemigroup.lean)
+- `analysis`: [`AppliedModelingLib/Queueing/NonpreemptivePriorityAdvanceSemigroup.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/c09152e50cf3fe4478d10b18144df1004d65f587/AppliedModelingLib/Queueing/NonpreemptivePriorityAdvanceSemigroup.lean)
+- `category-theory`: [`papers/LG24ServiceLevelAgreements/ProposedCategoryPooling.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/c09152e50cf3fe4478d10b18144df1004d65f587/papers/LG24ServiceLevelAgreements/ProposedCategoryPooling.lean)
+- `combinatorics`: [`AppliedModelingLib/Audit/DeclarationGraph.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/c09152e50cf3fe4478d10b18144df1004d65f587/AppliedModelingLib/Audit/DeclarationGraph.lean)
+- `combinatorics`: [`AppliedModelingLib/Audit/DeclarationGraphFixture.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/c09152e50cf3fe4478d10b18144df1004d65f587/AppliedModelingLib/Audit/DeclarationGraphFixture.lean)
+- `combinatorics`: [`AppliedModelingLib/Audit/DeclarationGraphFixtureLibrary.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/c09152e50cf3fe4478d10b18144df1004d65f587/AppliedModelingLib/Audit/DeclarationGraphFixtureLibrary.lean)
+- `computer-science-verification`: [`AppliedModelingLib/Algorithms/Complexity.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/c09152e50cf3fe4478d10b18144df1004d65f587/AppliedModelingLib/Algorithms/Complexity.lean)
+- `computer-science-verification`: [`AppliedModelingLib/Algorithms/Complexity/Classes.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/c09152e50cf3fe4478d10b18144df1004d65f587/AppliedModelingLib/Algorithms/Complexity/Classes.lean)
+- `computer-science-verification`: [`AppliedModelingLib/Algorithms/Complexity/Encoding.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/c09152e50cf3fe4478d10b18144df1004d65f587/AppliedModelingLib/Algorithms/Complexity/Encoding.lean)
+- `formalized-papers-general`: [`AppliedModelingLib.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/c09152e50cf3fe4478d10b18144df1004d65f587/AppliedModelingLib.lean)
+- `formalized-papers-general`: [`AppliedModelingLib/Algorithms.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/c09152e50cf3fe4478d10b18144df1004d65f587/AppliedModelingLib/Algorithms.lean)
+- `formalized-papers-general`: [`AppliedModelingLib/Alignment.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/c09152e50cf3fe4478d10b18144df1004d65f587/AppliedModelingLib/Alignment.lean)
+- `geometry-topology`: [`AppliedModelingLib/Foundations/Math/AffineThreshold.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/c09152e50cf3fe4478d10b18144df1004d65f587/AppliedModelingLib/Foundations/Math/AffineThreshold.lean)
+- `geometry-topology`: [`AppliedModelingLib/Foundations/Math/EuclideanNets.lean`](https://github.com/nikhgarg/AppliedModelingLib/blob/c09152e50cf3fe4478d10b18144df1004d65f587/AppliedModelingLib/Foundations/Math/EuclideanNets.lean)

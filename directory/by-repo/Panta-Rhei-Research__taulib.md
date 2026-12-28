@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `675de544c86e02e143bd1697c6f9b55e4e76c46e`
 - **Formal Proof Files:** `807` (out of `970` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Panta-Rhei-Research__taulib.jsonl.gz` (12.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `6.77 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2026-07-30T12:34:06Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

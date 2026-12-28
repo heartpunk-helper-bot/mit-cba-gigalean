@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sthubbar/lean-lab-ci
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9c9d748e60a322bf7f1f8de90b88ccaec577272c`
-- **Formal Proof Files:** `14,718` (out of `16,663` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/sthubbar__lean-lab-ci.jsonl.gz` (155.0 KB)
-- **Upstream Git Size:** `126.31 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T11:42:05Z`
+- **Pinned Commit (`main`):** `a2e2b85006f3e47f5a4405311cc721c1b022fedb`
+- **Formal Proof Files:** `14,736` (out of `16,681` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/sthubbar__lean-lab-ci.jsonl.gz` (155.2 KB)
+- **Upstream Git Size:** `126.88 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:23:30Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,8 +18,8 @@ python3 scripts/gigalean.py fetch sthubbar/lean-lab-ci --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 12,457 |
-| [`number-theory`](../by-domain/number-theory.md) | 1,626 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 12,467 |
+| [`number-theory`](../by-domain/number-theory.md) | 1,634 |
 | [`analysis`](../by-domain/analysis.md) | 214 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 106 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 102 |
@@ -37,8 +37,8 @@ python3 scripts/gigalean.py fetch sthubbar/lean-lab-ci --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `LeanLab` | 12,457 |
-| `number-theory` | `LeanLab` | 1,626 |
+| `formalized-papers-general` | `LeanLab` | 12,467 |
+| `number-theory` | `LeanLab` | 1,634 |
 | `analysis` | `LeanLab` | 214 |
 | `linear-representation` | `LeanLab` | 106 |
 | `probability-statistics` | `LeanLab` | 102 |
@@ -55,21 +55,21 @@ python3 scripts/gigalean.py fetch sthubbar/lean-lab-ci --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LeanLab/LeanLab/BHP1997/StripPolynomialGrowthFalse.lean`](https://github.com/sthubbar/lean-lab-ci/blob/9c9d748e60a322bf7f1f8de90b88ccaec577272c/LeanLab/LeanLab/BHP1997/StripPolynomialGrowthFalse.lean)
-- `algebra`: [`LeanLab/LeanLab/BakerHarmanPintz1997/SequenceAlgebra.lean`](https://github.com/sthubbar/lean-lab-ci/blob/9c9d748e60a322bf7f1f8de90b88ccaec577272c/LeanLab/LeanLab/BakerHarmanPintz1997/SequenceAlgebra.lean)
-- `algebra`: [`LeanLab/LeanLab/Cai2002/FALSE_leaf_wu_R2_case1_general_error_algebra.lean`](https://github.com/sthubbar/lean-lab-ci/blob/9c9d748e60a322bf7f1f8de90b88ccaec577272c/LeanLab/LeanLab/Cai2002/FALSE_leaf_wu_R2_case1_general_error_algebra.lean)
-- `algebraic-geometry`: [`LeanLab/LeanLab/BHP1997/DivisorInitialSumFalse561.lean`](https://github.com/sthubbar/lean-lab-ci/blob/9c9d748e60a322bf7f1f8de90b88ccaec577272c/LeanLab/LeanLab/BHP1997/DivisorInitialSumFalse561.lean)
-- `algebraic-geometry`: [`LeanLab/LeanLab/BHP1997/Refute_leaf_divisor_window_sum561.lean`](https://github.com/sthubbar/lean-lab-ci/blob/9c9d748e60a322bf7f1f8de90b88ccaec577272c/LeanLab/LeanLab/BHP1997/Refute_leaf_divisor_window_sum561.lean)
-- `algebraic-geometry`: [`LeanLab/LeanLab/BHP1997/SPLIT_B1_leaf_divisor_window_sum561.lean`](https://github.com/sthubbar/lean-lab-ci/blob/9c9d748e60a322bf7f1f8de90b88ccaec577272c/LeanLab/LeanLab/BHP1997/SPLIT_B1_leaf_divisor_window_sum561.lean)
-- `analysis`: [`LeanLab/LeanLab/BHP1997/CauchySchwarzAudit561.lean`](https://github.com/sthubbar/lean-lab-ci/blob/9c9d748e60a322bf7f1f8de90b88ccaec577272c/LeanLab/LeanLab/BHP1997/CauchySchwarzAudit561.lean)
-- `analysis`: [`LeanLab/LeanLab/BHP1997/CauchySchwarzFalse712.lean`](https://github.com/sthubbar/lean-lab-ci/blob/9c9d748e60a322bf7f1f8de90b88ccaec577272c/LeanLab/LeanLab/BHP1997/CauchySchwarzFalse712.lean)
-- `analysis`: [`LeanLab/LeanLab/BHP1997/Fable1129M1CauchyStep.lean`](https://github.com/sthubbar/lean-lab-ci/blob/9c9d748e60a322bf7f1f8de90b88ccaec577272c/LeanLab/LeanLab/BHP1997/Fable1129M1CauchyStep.lean)
-- `combinatorics`: [`LeanLab/LeanLab/ExceptionalSet/ErdosTuranProof.lean`](https://github.com/sthubbar/lean-lab-ci/blob/9c9d748e60a322bf7f1f8de90b88ccaec577272c/LeanLab/LeanLab/ExceptionalSet/ErdosTuranProof.lean)
-- `combinatorics`: [`LeanLab/LeanLab/ExceptionalSet/FALSE_leaf_low_j0_off_lattice_block_small.lean`](https://github.com/sthubbar/lean-lab-ci/blob/9c9d748e60a322bf7f1f8de90b88ccaec577272c/LeanLab/LeanLab/ExceptionalSet/FALSE_leaf_low_j0_off_lattice_block_small.lean)
-- `combinatorics`: [`LeanLab/LeanLab/ExceptionalSet/FALSE_leaf_low_j1_off_lattice_block_small.lean`](https://github.com/sthubbar/lean-lab-ci/blob/9c9d748e60a322bf7f1f8de90b88ccaec577272c/LeanLab/LeanLab/ExceptionalSet/FALSE_leaf_low_j1_off_lattice_block_small.lean)
-- `computer-science-verification`: [`LeanLab/LeanLab/ExceptionalSet/GrimmeltTeravainen2025Sorting.lean`](https://github.com/sthubbar/lean-lab-ci/blob/9c9d748e60a322bf7f1f8de90b88ccaec577272c/LeanLab/LeanLab/ExceptionalSet/GrimmeltTeravainen2025Sorting.lean)
-- `computer-science-verification`: [`LeanLab/LeanLab/PlattTrudgian2014/Lambda.lean`](https://github.com/sthubbar/lean-lab-ci/blob/9c9d748e60a322bf7f1f8de90b88ccaec577272c/LeanLab/LeanLab/PlattTrudgian2014/Lambda.lean)
-- `computer-science-verification`: [`LeanLab/LeanLab/PlattTrudgian2014/LambdaBlocks.lean`](https://github.com/sthubbar/lean-lab-ci/blob/9c9d748e60a322bf7f1f8de90b88ccaec577272c/LeanLab/LeanLab/PlattTrudgian2014/LambdaBlocks.lean)
-- `formalized-papers-general`: [`LeanLab/LeanLab/Akeno2026/AppendixStatements.lean`](https://github.com/sthubbar/lean-lab-ci/blob/9c9d748e60a322bf7f1f8de90b88ccaec577272c/LeanLab/LeanLab/Akeno2026/AppendixStatements.lean)
-- `formalized-papers-general`: [`LeanLab/LeanLab/Akeno2026/AxiomsU1321.lean`](https://github.com/sthubbar/lean-lab-ci/blob/9c9d748e60a322bf7f1f8de90b88ccaec577272c/LeanLab/LeanLab/Akeno2026/AxiomsU1321.lean)
-- `formalized-papers-general`: [`LeanLab/LeanLab/Akeno2026/Balance86.lean`](https://github.com/sthubbar/lean-lab-ci/blob/9c9d748e60a322bf7f1f8de90b88ccaec577272c/LeanLab/LeanLab/Akeno2026/Balance86.lean)
+- `algebra`: [`LeanLab/LeanLab/BHP1997/StripPolynomialGrowthFalse.lean`](https://github.com/sthubbar/lean-lab-ci/blob/a2e2b85006f3e47f5a4405311cc721c1b022fedb/LeanLab/LeanLab/BHP1997/StripPolynomialGrowthFalse.lean)
+- `algebra`: [`LeanLab/LeanLab/BakerHarmanPintz1997/SequenceAlgebra.lean`](https://github.com/sthubbar/lean-lab-ci/blob/a2e2b85006f3e47f5a4405311cc721c1b022fedb/LeanLab/LeanLab/BakerHarmanPintz1997/SequenceAlgebra.lean)
+- `algebra`: [`LeanLab/LeanLab/Cai2002/FALSE_leaf_wu_R2_case1_general_error_algebra.lean`](https://github.com/sthubbar/lean-lab-ci/blob/a2e2b85006f3e47f5a4405311cc721c1b022fedb/LeanLab/LeanLab/Cai2002/FALSE_leaf_wu_R2_case1_general_error_algebra.lean)
+- `algebraic-geometry`: [`LeanLab/LeanLab/BHP1997/DivisorInitialSumFalse561.lean`](https://github.com/sthubbar/lean-lab-ci/blob/a2e2b85006f3e47f5a4405311cc721c1b022fedb/LeanLab/LeanLab/BHP1997/DivisorInitialSumFalse561.lean)
+- `algebraic-geometry`: [`LeanLab/LeanLab/BHP1997/Refute_leaf_divisor_window_sum561.lean`](https://github.com/sthubbar/lean-lab-ci/blob/a2e2b85006f3e47f5a4405311cc721c1b022fedb/LeanLab/LeanLab/BHP1997/Refute_leaf_divisor_window_sum561.lean)
+- `algebraic-geometry`: [`LeanLab/LeanLab/BHP1997/SPLIT_B1_leaf_divisor_window_sum561.lean`](https://github.com/sthubbar/lean-lab-ci/blob/a2e2b85006f3e47f5a4405311cc721c1b022fedb/LeanLab/LeanLab/BHP1997/SPLIT_B1_leaf_divisor_window_sum561.lean)
+- `analysis`: [`LeanLab/LeanLab/BHP1997/CauchySchwarzAudit561.lean`](https://github.com/sthubbar/lean-lab-ci/blob/a2e2b85006f3e47f5a4405311cc721c1b022fedb/LeanLab/LeanLab/BHP1997/CauchySchwarzAudit561.lean)
+- `analysis`: [`LeanLab/LeanLab/BHP1997/CauchySchwarzFalse712.lean`](https://github.com/sthubbar/lean-lab-ci/blob/a2e2b85006f3e47f5a4405311cc721c1b022fedb/LeanLab/LeanLab/BHP1997/CauchySchwarzFalse712.lean)
+- `analysis`: [`LeanLab/LeanLab/BHP1997/Fable1129M1CauchyStep.lean`](https://github.com/sthubbar/lean-lab-ci/blob/a2e2b85006f3e47f5a4405311cc721c1b022fedb/LeanLab/LeanLab/BHP1997/Fable1129M1CauchyStep.lean)
+- `combinatorics`: [`LeanLab/LeanLab/ExceptionalSet/ErdosTuranProof.lean`](https://github.com/sthubbar/lean-lab-ci/blob/a2e2b85006f3e47f5a4405311cc721c1b022fedb/LeanLab/LeanLab/ExceptionalSet/ErdosTuranProof.lean)
+- `combinatorics`: [`LeanLab/LeanLab/ExceptionalSet/FALSE_leaf_low_j0_off_lattice_block_small.lean`](https://github.com/sthubbar/lean-lab-ci/blob/a2e2b85006f3e47f5a4405311cc721c1b022fedb/LeanLab/LeanLab/ExceptionalSet/FALSE_leaf_low_j0_off_lattice_block_small.lean)
+- `combinatorics`: [`LeanLab/LeanLab/ExceptionalSet/FALSE_leaf_low_j1_off_lattice_block_small.lean`](https://github.com/sthubbar/lean-lab-ci/blob/a2e2b85006f3e47f5a4405311cc721c1b022fedb/LeanLab/LeanLab/ExceptionalSet/FALSE_leaf_low_j1_off_lattice_block_small.lean)
+- `computer-science-verification`: [`LeanLab/LeanLab/ExceptionalSet/GrimmeltTeravainen2025Sorting.lean`](https://github.com/sthubbar/lean-lab-ci/blob/a2e2b85006f3e47f5a4405311cc721c1b022fedb/LeanLab/LeanLab/ExceptionalSet/GrimmeltTeravainen2025Sorting.lean)
+- `computer-science-verification`: [`LeanLab/LeanLab/PlattTrudgian2014/Lambda.lean`](https://github.com/sthubbar/lean-lab-ci/blob/a2e2b85006f3e47f5a4405311cc721c1b022fedb/LeanLab/LeanLab/PlattTrudgian2014/Lambda.lean)
+- `computer-science-verification`: [`LeanLab/LeanLab/PlattTrudgian2014/LambdaBlocks.lean`](https://github.com/sthubbar/lean-lab-ci/blob/a2e2b85006f3e47f5a4405311cc721c1b022fedb/LeanLab/LeanLab/PlattTrudgian2014/LambdaBlocks.lean)
+- `formalized-papers-general`: [`LeanLab/LeanLab/Akeno2026/AppendixStatements.lean`](https://github.com/sthubbar/lean-lab-ci/blob/a2e2b85006f3e47f5a4405311cc721c1b022fedb/LeanLab/LeanLab/Akeno2026/AppendixStatements.lean)
+- `formalized-papers-general`: [`LeanLab/LeanLab/Akeno2026/AxiomsU1321.lean`](https://github.com/sthubbar/lean-lab-ci/blob/a2e2b85006f3e47f5a4405311cc721c1b022fedb/LeanLab/LeanLab/Akeno2026/AxiomsU1321.lean)
+- `formalized-papers-general`: [`LeanLab/LeanLab/Akeno2026/Balance86.lean`](https://github.com/sthubbar/lean-lab-ci/blob/a2e2b85006f3e47f5a4405311cc721c1b022fedb/LeanLab/LeanLab/Akeno2026/Balance86.lean)

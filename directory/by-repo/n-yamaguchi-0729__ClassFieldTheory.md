@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `dd6dad148c10d51f94b4d1972d89a4fcaff89314`
 - **Formal Proof Files:** `4,331` (out of `4,434` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/n-yamaguchi-0729__ClassFieldTheory.jsonl.gz` (61.6 KB)
-- **Upstream Git Size:** `29.75 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `29.76 MB` | **Stars:** `4` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T11:44:51Z`
 - **Notes:** Auto-discovered via Lean Zulip (#maths).
 

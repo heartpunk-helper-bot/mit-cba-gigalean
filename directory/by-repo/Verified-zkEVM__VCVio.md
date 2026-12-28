@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f245a817ec6f5b1ad38ac024786bdaedcb8cdfac`
 - **Formal Proof Files:** `2,572` (out of `2,876` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verified-zkEVM__VCVio.jsonl.gz` (33.2 KB)
-- **Upstream Git Size:** `86.26 MB` | **Stars:** `201` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `86.26 MB` | **Stars:** `202` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-25T21:55:08Z`
 - **Notes:** Machine-checked cryptographic proofs and oracle computation library in Lean 4.
 

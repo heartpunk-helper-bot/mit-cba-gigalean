@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nuodeng33/open-math-lean-studies
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3f64333b89b684544f574144e7d41503013deb8b`
+- **Pinned Commit (`main`):** `d1de4277a0b98154074ee9061b2faa85cd8fd859`
 - **Formal Proof Files:** `1,792` (out of `2,057` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nuodeng33__open-math-lean-studies.jsonl.gz` (20.2 KB)
-- **Upstream Git Size:** `834.59 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:17:28Z`
+- **Upstream Git Size:** `837.73 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:13:21Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Clipped projections in bottleneck ReLU reconstruction.
 
 ## Agent Commands
@@ -55,21 +55,21 @@ python3 scripts/gigalean.py fetch nuodeng33/open-math-lean-studies --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`IE28/release/lean-2026-12-16/ie28/lean/SplitPolynomialChart.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/3f64333b89b684544f574144e7d41503013deb8b/IE28/release/lean-2026-12-16/ie28/lean/SplitPolynomialChart.lean)
-- `algebra`: [`IE28/release/lean-2026-12-16/ie28/lean/TaylorPolynomial.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/3f64333b89b684544f574144e7d41503013deb8b/IE28/release/lean-2026-12-16/ie28/lean/TaylorPolynomial.lean)
-- `analysis`: [`IE28/release/lean-2026-12-16/ie28/lean/AnalyticCoefficient.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/3f64333b89b684544f574144e7d41503013deb8b/IE28/release/lean-2026-12-16/ie28/lean/AnalyticCoefficient.lean)
-- `analysis`: [`IE28/release/lean-2026-12-16/ie28/lean/SpectralGap.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/3f64333b89b684544f574144e7d41503013deb8b/IE28/release/lean-2026-12-16/ie28/lean/SpectralGap.lean)
-- `combinatorics`: [`IE28/release/lean-2026-12-16/ie28/lean/RegularGraph.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/3f64333b89b684544f574144e7d41503013deb8b/IE28/release/lean-2026-12-16/ie28/lean/RegularGraph.lean)
-- `computer-science-verification`: [`IE28/release/lean-2026-12-16/ie28/lean/CompressionChart.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/3f64333b89b684544f574144e7d41503013deb8b/IE28/release/lean-2026-12-16/ie28/lean/CompressionChart.lean)
-- `computer-science-verification`: [`IE28/release/lean-2026-12-16/ie28/lean/CompressionImplicit.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/3f64333b89b684544f574144e7d41503013deb8b/IE28/release/lean-2026-12-16/ie28/lean/CompressionImplicit.lean)
-- `computer-science-verification`: [`IE28/release/lean-2026-12-16/ie28/lean/CompressionLimits.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/3f64333b89b684544f574144e7d41503013deb8b/IE28/release/lean-2026-12-16/ie28/lean/CompressionLimits.lean)
-- `geometry-topology`: [`IE28/release/lean-2026-12-16/ie28/lean/BorderCompactness.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/3f64333b89b684544f574144e7d41503013deb8b/IE28/release/lean-2026-12-16/ie28/lean/BorderCompactness.lean)
-- `geometry-topology`: [`IE28/release/lean-2026-12-16/ie28/lean/ConfluentAffine.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/3f64333b89b684544f574144e7d41503013deb8b/IE28/release/lean-2026-12-16/ie28/lean/ConfluentAffine.lean)
-- `geometry-topology`: [`IE28/release/lean-2026-12-16/ie28/lean/LimitCompactness.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/3f64333b89b684544f574144e7d41503013deb8b/IE28/release/lean-2026-12-16/ie28/lean/LimitCompactness.lean)
-- `hardware-circuits-zk`: [`MatrixFormal/MatrixCertificates/Degree32BLinear/Circuit.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/3f64333b89b684544f574144e7d41503013deb8b/MatrixFormal/MatrixCertificates/Degree32BLinear/Circuit.lean)
-- `linear-representation`: [`IE28/release/lean-2026-12-16/ie28/lean/ConfluentMatrix.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/3f64333b89b684544f574144e7d41503013deb8b/IE28/release/lean-2026-12-16/ie28/lean/ConfluentMatrix.lean)
-- `linear-representation`: [`IE28/release/lean-2026-12-16/ie28/lean/ConfluentPivotMatrix.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/3f64333b89b684544f574144e7d41503013deb8b/IE28/release/lean-2026-12-16/ie28/lean/ConfluentPivotMatrix.lean)
-- `linear-representation`: [`IE28/release/lean-2026-12-16/ie28/lean/RhoMatrices.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/3f64333b89b684544f574144e7d41503013deb8b/IE28/release/lean-2026-12-16/ie28/lean/RhoMatrices.lean)
-- `number-theory`: [`IE28/release/lean-2026-12-16/ie28/lean/RhoArithmetic.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/3f64333b89b684544f574144e7d41503013deb8b/IE28/release/lean-2026-12-16/ie28/lean/RhoArithmetic.lean)
-- `number-theory`: [`MatrixFormal/MatrixCertificates/Degree32BBranchArithmetic.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/3f64333b89b684544f574144e7d41503013deb8b/MatrixFormal/MatrixCertificates/Degree32BBranchArithmetic.lean)
-- `optimization-numerical`: [`IE28/release/lean-2026-12-16/ie28/lean/AnchorData10.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/3f64333b89b684544f574144e7d41503013deb8b/IE28/release/lean-2026-12-16/ie28/lean/AnchorData10.lean)
+- `algebra`: [`IE28/release/lean-2026-12-16/ie28/lean/SplitPolynomialChart.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/d1de4277a0b98154074ee9061b2faa85cd8fd859/IE28/release/lean-2026-12-16/ie28/lean/SplitPolynomialChart.lean)
+- `algebra`: [`IE28/release/lean-2026-12-16/ie28/lean/TaylorPolynomial.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/d1de4277a0b98154074ee9061b2faa85cd8fd859/IE28/release/lean-2026-12-16/ie28/lean/TaylorPolynomial.lean)
+- `analysis`: [`IE28/release/lean-2026-12-16/ie28/lean/AnalyticCoefficient.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/d1de4277a0b98154074ee9061b2faa85cd8fd859/IE28/release/lean-2026-12-16/ie28/lean/AnalyticCoefficient.lean)
+- `analysis`: [`IE28/release/lean-2026-12-16/ie28/lean/SpectralGap.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/d1de4277a0b98154074ee9061b2faa85cd8fd859/IE28/release/lean-2026-12-16/ie28/lean/SpectralGap.lean)
+- `combinatorics`: [`IE28/release/lean-2026-12-16/ie28/lean/RegularGraph.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/d1de4277a0b98154074ee9061b2faa85cd8fd859/IE28/release/lean-2026-12-16/ie28/lean/RegularGraph.lean)
+- `computer-science-verification`: [`IE28/release/lean-2026-12-16/ie28/lean/CompressionChart.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/d1de4277a0b98154074ee9061b2faa85cd8fd859/IE28/release/lean-2026-12-16/ie28/lean/CompressionChart.lean)
+- `computer-science-verification`: [`IE28/release/lean-2026-12-16/ie28/lean/CompressionImplicit.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/d1de4277a0b98154074ee9061b2faa85cd8fd859/IE28/release/lean-2026-12-16/ie28/lean/CompressionImplicit.lean)
+- `computer-science-verification`: [`IE28/release/lean-2026-12-16/ie28/lean/CompressionLimits.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/d1de4277a0b98154074ee9061b2faa85cd8fd859/IE28/release/lean-2026-12-16/ie28/lean/CompressionLimits.lean)
+- `geometry-topology`: [`IE28/release/lean-2026-12-16/ie28/lean/BorderCompactness.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/d1de4277a0b98154074ee9061b2faa85cd8fd859/IE28/release/lean-2026-12-16/ie28/lean/BorderCompactness.lean)
+- `geometry-topology`: [`IE28/release/lean-2026-12-16/ie28/lean/ConfluentAffine.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/d1de4277a0b98154074ee9061b2faa85cd8fd859/IE28/release/lean-2026-12-16/ie28/lean/ConfluentAffine.lean)
+- `geometry-topology`: [`IE28/release/lean-2026-12-16/ie28/lean/LimitCompactness.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/d1de4277a0b98154074ee9061b2faa85cd8fd859/IE28/release/lean-2026-12-16/ie28/lean/LimitCompactness.lean)
+- `hardware-circuits-zk`: [`MatrixFormal/MatrixCertificates/Degree32BLinear/Circuit.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/d1de4277a0b98154074ee9061b2faa85cd8fd859/MatrixFormal/MatrixCertificates/Degree32BLinear/Circuit.lean)
+- `linear-representation`: [`IE28/release/lean-2026-12-16/ie28/lean/ConfluentMatrix.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/d1de4277a0b98154074ee9061b2faa85cd8fd859/IE28/release/lean-2026-12-16/ie28/lean/ConfluentMatrix.lean)
+- `linear-representation`: [`IE28/release/lean-2026-12-16/ie28/lean/ConfluentPivotMatrix.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/d1de4277a0b98154074ee9061b2faa85cd8fd859/IE28/release/lean-2026-12-16/ie28/lean/ConfluentPivotMatrix.lean)
+- `linear-representation`: [`IE28/release/lean-2026-12-16/ie28/lean/RhoMatrices.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/d1de4277a0b98154074ee9061b2faa85cd8fd859/IE28/release/lean-2026-12-16/ie28/lean/RhoMatrices.lean)
+- `number-theory`: [`IE28/release/lean-2026-12-16/ie28/lean/RhoArithmetic.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/d1de4277a0b98154074ee9061b2faa85cd8fd859/IE28/release/lean-2026-12-16/ie28/lean/RhoArithmetic.lean)
+- `number-theory`: [`MatrixFormal/MatrixCertificates/Degree32BBranchArithmetic.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/d1de4277a0b98154074ee9061b2faa85cd8fd859/MatrixFormal/MatrixCertificates/Degree32BBranchArithmetic.lean)
+- `optimization-numerical`: [`IE28/release/lean-2026-12-16/ie28/lean/AnchorData10.lean`](https://github.com/nuodeng33/open-math-lean-studies/blob/d1de4277a0b98154074ee9061b2faa85cd8fd859/IE28/release/lean-2026-12-16/ie28/lean/AnchorData10.lean)

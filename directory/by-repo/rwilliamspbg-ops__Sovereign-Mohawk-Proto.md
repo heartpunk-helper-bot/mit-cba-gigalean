@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fc3d6189641935080684adc96c125ce3ea6087a0`
-- **Formal Proof Files:** `152` (out of `3,046` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `e98487e99e56dcb49dd90d6b211fedf482641d51`
+- **Formal Proof Files:** `152` (out of `3,060` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rwilliamspbg-ops__Sovereign-Mohawk-Proto.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `208.01 MB` | **Stars:** `14` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:18:00Z`
+- **Upstream Git Size:** `208.18 MB` | **Stars:** `14` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T16:12:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -45,21 +45,21 @@ python3 scripts/gigalean.py fetch rwilliamspbg-ops/Sovereign-Mohawk-Proto --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proofs/LeanFormalization/CanonicalGroupLawMigration.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/fc3d6189641935080684adc96c125ce3ea6087a0/proofs/LeanFormalization/CanonicalGroupLawMigration.lean)
-- `algebra`: [`proofs/LeanFormalization/CanonicalGroupLaws.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/fc3d6189641935080684adc96c125ce3ea6087a0/proofs/LeanFormalization/CanonicalGroupLaws.lean)
-- `algebra`: [`proofs/LeanFormalization/Ed25519CurveGroupLaw.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/fc3d6189641935080684adc96c125ce3ea6087a0/proofs/LeanFormalization/Ed25519CurveGroupLaw.lean)
-- `computer-science-verification`: [`docs/archive/root-cleanup-2026-08/LeanFormalization/Theorem1BFT.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/fc3d6189641935080684adc96c125ce3ea6087a0/docs/archive/root-cleanup-2026-08/LeanFormalization/Theorem1BFT.lean)
-- `computer-science-verification`: [`docs/archive/root-cleanup-2026-08/LeanFormalization/Theorem3Communication.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/fc3d6189641935080684adc96c125ce3ea6087a0/docs/archive/root-cleanup-2026-08/LeanFormalization/Theorem3Communication.lean)
-- `computer-science-verification`: [`docs/archive/root-cleanup-2026-08/LeanFormalization/Theorem4Liveness.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/fc3d6189641935080684adc96c125ce3ea6087a0/docs/archive/root-cleanup-2026-08/LeanFormalization/Theorem4Liveness.lean)
-- `geometry-topology`: [`proofs/quarantined/AffinePointGroupLaws.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/fc3d6189641935080684adc96c125ce3ea6087a0/proofs/quarantined/AffinePointGroupLaws.lean)
-- `hardware-circuits-zk`: [`results/refinement/seeded-zk-weight/Lean/Bridge.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/fc3d6189641935080684adc96c125ce3ea6087a0/results/refinement/seeded-zk-weight/Lean/Bridge.lean)
-- `information-game-theory`: [`results/refinement/dp-mechanism/Lean/Bridge.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/fc3d6189641935080684adc96c125ce3ea6087a0/results/refinement/dp-mechanism/Lean/Bridge.lean)
-- `measure-dynamics`: [`proofs/LeanFormalization/RenyiDivergenceMeasure.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/fc3d6189641935080684adc96c125ce3ea6087a0/proofs/LeanFormalization/RenyiDivergenceMeasure.lean)
-- `measure-dynamics`: [`proofs/LeanFormalization/Theorem6MeasureTheoreticConvergence.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/fc3d6189641935080684adc96c125ce3ea6087a0/proofs/LeanFormalization/Theorem6MeasureTheoreticConvergence.lean)
-- `number-theory`: [`proofs/LeanFormalization/Ed25519PrimeCert.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/fc3d6189641935080684adc96c125ce3ea6087a0/proofs/LeanFormalization/Ed25519PrimeCert.lean)
-- `optimization-numerical`: [`proofs/LeanFormalization/ConditionalExpectationGradient.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/fc3d6189641935080684adc96c125ce3ea6087a0/proofs/LeanFormalization/ConditionalExpectationGradient.lean)
-- `optimization-numerical`: [`proofs/LeanFormalization/DescentInequality.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/fc3d6189641935080684adc96c125ce3ea6087a0/proofs/LeanFormalization/DescentInequality.lean)
-- `optimization-numerical`: [`proofs/LeanFormalization/DescentInequalityFull.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/fc3d6189641935080684adc96c125ce3ea6087a0/proofs/LeanFormalization/DescentInequalityFull.lean)
-- `probability-statistics`: [`proofs/LeanFormalization/Anchor/RandomSelection.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/fc3d6189641935080684adc96c125ce3ea6087a0/proofs/LeanFormalization/Anchor/RandomSelection.lean)
-- `probability-statistics`: [`proofs/LeanFormalization/GaussianMechanism.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/fc3d6189641935080684adc96c125ce3ea6087a0/proofs/LeanFormalization/GaussianMechanism.lean)
-- `probability-statistics`: [`proofs/LeanFormalization/L2MartingaleConvergence.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/fc3d6189641935080684adc96c125ce3ea6087a0/proofs/LeanFormalization/L2MartingaleConvergence.lean)
+- `algebra`: [`proofs/LeanFormalization/CanonicalGroupLawMigration.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/e98487e99e56dcb49dd90d6b211fedf482641d51/proofs/LeanFormalization/CanonicalGroupLawMigration.lean)
+- `algebra`: [`proofs/LeanFormalization/CanonicalGroupLaws.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/e98487e99e56dcb49dd90d6b211fedf482641d51/proofs/LeanFormalization/CanonicalGroupLaws.lean)
+- `algebra`: [`proofs/LeanFormalization/Ed25519CurveGroupLaw.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/e98487e99e56dcb49dd90d6b211fedf482641d51/proofs/LeanFormalization/Ed25519CurveGroupLaw.lean)
+- `computer-science-verification`: [`docs/archive/root-cleanup-2026-08/LeanFormalization/Theorem1BFT.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/e98487e99e56dcb49dd90d6b211fedf482641d51/docs/archive/root-cleanup-2026-08/LeanFormalization/Theorem1BFT.lean)
+- `computer-science-verification`: [`docs/archive/root-cleanup-2026-08/LeanFormalization/Theorem3Communication.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/e98487e99e56dcb49dd90d6b211fedf482641d51/docs/archive/root-cleanup-2026-08/LeanFormalization/Theorem3Communication.lean)
+- `computer-science-verification`: [`docs/archive/root-cleanup-2026-08/LeanFormalization/Theorem4Liveness.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/e98487e99e56dcb49dd90d6b211fedf482641d51/docs/archive/root-cleanup-2026-08/LeanFormalization/Theorem4Liveness.lean)
+- `geometry-topology`: [`proofs/quarantined/AffinePointGroupLaws.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/e98487e99e56dcb49dd90d6b211fedf482641d51/proofs/quarantined/AffinePointGroupLaws.lean)
+- `hardware-circuits-zk`: [`results/refinement/seeded-zk-weight/Lean/Bridge.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/e98487e99e56dcb49dd90d6b211fedf482641d51/results/refinement/seeded-zk-weight/Lean/Bridge.lean)
+- `information-game-theory`: [`results/refinement/dp-mechanism/Lean/Bridge.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/e98487e99e56dcb49dd90d6b211fedf482641d51/results/refinement/dp-mechanism/Lean/Bridge.lean)
+- `measure-dynamics`: [`proofs/LeanFormalization/RenyiDivergenceMeasure.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/e98487e99e56dcb49dd90d6b211fedf482641d51/proofs/LeanFormalization/RenyiDivergenceMeasure.lean)
+- `measure-dynamics`: [`proofs/LeanFormalization/Theorem6MeasureTheoreticConvergence.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/e98487e99e56dcb49dd90d6b211fedf482641d51/proofs/LeanFormalization/Theorem6MeasureTheoreticConvergence.lean)
+- `number-theory`: [`proofs/LeanFormalization/Ed25519PrimeCert.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/e98487e99e56dcb49dd90d6b211fedf482641d51/proofs/LeanFormalization/Ed25519PrimeCert.lean)
+- `optimization-numerical`: [`proofs/LeanFormalization/ConditionalExpectationGradient.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/e98487e99e56dcb49dd90d6b211fedf482641d51/proofs/LeanFormalization/ConditionalExpectationGradient.lean)
+- `optimization-numerical`: [`proofs/LeanFormalization/DescentInequality.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/e98487e99e56dcb49dd90d6b211fedf482641d51/proofs/LeanFormalization/DescentInequality.lean)
+- `optimization-numerical`: [`proofs/LeanFormalization/DescentInequalityFull.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/e98487e99e56dcb49dd90d6b211fedf482641d51/proofs/LeanFormalization/DescentInequalityFull.lean)
+- `probability-statistics`: [`proofs/LeanFormalization/Anchor/RandomSelection.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/e98487e99e56dcb49dd90d6b211fedf482641d51/proofs/LeanFormalization/Anchor/RandomSelection.lean)
+- `probability-statistics`: [`proofs/LeanFormalization/GaussianMechanism.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/e98487e99e56dcb49dd90d6b211fedf482641d51/proofs/LeanFormalization/GaussianMechanism.lean)
+- `probability-statistics`: [`proofs/LeanFormalization/L2MartingaleConvergence.lean`](https://github.com/rwilliamspbg-ops/Sovereign-Mohawk-Proto/blob/e98487e99e56dcb49dd90d6b211fedf482641d51/proofs/LeanFormalization/L2MartingaleConvergence.lean)

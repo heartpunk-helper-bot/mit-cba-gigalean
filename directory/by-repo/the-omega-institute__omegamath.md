@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1,299` (out of `1,468` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/the-omega-institute__omegamath.jsonl.gz` (16.7 KB)
 - **Upstream Git Size:** `8.33 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T22:47:40Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T13:36:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

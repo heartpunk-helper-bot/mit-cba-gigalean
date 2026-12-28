@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6,146` (out of `30,571` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rjwalters__lean-genius.jsonl.gz` (52.3 KB)
 - **Upstream Git Size:** `3.61 GB` | **Stars:** `7` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T14:12:23Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T14:12:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

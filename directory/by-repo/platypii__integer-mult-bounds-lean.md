@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `47580a68e414bcbf06f2dbcd87d5ef4a99ee0618`
 - **Formal Proof Files:** `13,585` (out of `13,763` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/platypii__integer-mult-bounds-lean.jsonl.gz` (126.3 KB)
-- **Upstream Git Size:** `60.02 MB` | **Stars:** `29` | **License:** `MIT`
+- **Upstream Git Size:** `60.02 MB` | **Stars:** `30` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-11T22:27:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
