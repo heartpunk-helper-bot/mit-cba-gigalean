@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `52cbe2fba33512b4638e785ace18244c42a114ec`
 - **Formal Proof Files:** `253` (out of `3,210` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/betalyra__haus-fmt.jsonl.gz` (2.6 KB)
-- **Upstream Git Size:** `20.42 MB` | **Stars:** `5` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T16:51:41Z`
+- **Upstream Git Size:** `20.66 MB` | **Stars:** `5` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T22:49:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

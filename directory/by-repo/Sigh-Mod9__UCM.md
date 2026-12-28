@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `331b9bdf3c1a96a8df31933d9f93333d4bd64d61`
 - **Formal Proof Files:** `7` (out of `76` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Sigh-Mod9__UCM.jsonl.gz` (302 B)
-- **Upstream Git Size:** `47.42 MB` | **Stars:** `7` | **License:** `MIT`
+- **Upstream Git Size:** `47.50 MB` | **Stars:** `7` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-27T18:02:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

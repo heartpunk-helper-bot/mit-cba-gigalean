@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b10e7000d23400bca770924163e8c520b443feb7`
 - **Formal Proof Files:** `14` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Drodt__Rust-LAGC.jsonl.gz` (350 B)
-- **Upstream Git Size:** `221.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Upstream Git Size:** `239.0 KB` | **Stars:** `4` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-27T17:37:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

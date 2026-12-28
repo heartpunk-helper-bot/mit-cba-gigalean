@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7c0726b8adb92a072ceff1a818054b1e561969bd`
 - **Formal Proof Files:** `1` (out of `105` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Toolbloxindex__OpenStriker.jsonl.gz` (163 B)
-- **Upstream Git Size:** `19.34 MB` | **Stars:** `42` | **License:** `MIT`
+- **Upstream Git Size:** `19.34 MB` | **Stars:** `53` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T10:44:40Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

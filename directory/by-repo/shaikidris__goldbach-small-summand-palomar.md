@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e23e70de4b02bc0a07f99b17d5d549f49cb35b93`
 - **Formal Proof Files:** `31` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shaikidris__goldbach-small-summand-palomar.jsonl.gz` (636 B)
-- **Upstream Git Size:** `1.95 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-14T18:12:53Z`
+- **Upstream Git Size:** `2.09 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T20:49:36Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Goldbach representations with a small prime summand in prescribed short intervals: power-cutoff Theorem 1, algebraic ope.
 
 ## Agent Commands

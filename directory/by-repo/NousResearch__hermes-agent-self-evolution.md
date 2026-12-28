@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f2f35d5e4248820b092d25c17641792577e57f65`
 - **Formal Proof Files:** `1` (out of `434` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NousResearch__hermes-agent-self-evolution.jsonl.gz` (167 B)
-- **Upstream Git Size:** `2.81 MB` | **Stars:** `6,158` | **License:** `MIT`
+- **Upstream Git Size:** `2.81 MB` | **Stars:** `6,159` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T11:01:31Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via nickgou-nuke/info-geometry-lean.
 

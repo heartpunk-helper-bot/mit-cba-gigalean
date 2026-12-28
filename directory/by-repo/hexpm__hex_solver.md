@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `24` (out of `79` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hexpm__hex_solver.jsonl.gz` (442 B)
 - **Upstream Git Size:** `1.04 MB` | **Stars:** `12` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T21:18:21Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T23:03:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

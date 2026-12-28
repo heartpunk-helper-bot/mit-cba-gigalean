@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fb2ef4726262ff55e91ca4742268e031da12c346`
 - **Formal Proof Files:** `12` (out of `1,703` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gosuda__bamTiScript.jsonl.gz` (309 B)
-- **Upstream Git Size:** `33.39 MB` | **Stars:** `6` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:03:14Z`
+- **Upstream Git Size:** `33.86 MB` | **Stars:** `6` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:07:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

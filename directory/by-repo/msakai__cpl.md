@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/msakai/cpl
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `684558ad7a6325569d2100a0e06486feb8afa03f`
+- **Pinned Commit (`master`):** `3f2a1fabf1beb39cee19870fc89d7f7a26cb3325`
 - **Formal Proof Files:** `93` (out of `192` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/msakai__cpl.jsonl.gz` (1.1 KB)
 - **Upstream Git Size:** `2.16 MB` | **Stars:** `184` | **License:** `NOASSERTION`
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch msakai/cpl --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/CPL.lean`](https://github.com/msakai/cpl/blob/684558ad7a6325569d2100a0e06486feb8afa03f/lean/CPL.lean)
-- `tactics-meta-infrastructure`: [`lean/CPL/CDT/Adjoint.lean`](https://github.com/msakai/cpl/blob/684558ad7a6325569d2100a0e06486feb8afa03f/lean/CPL/CDT/Adjoint.lean)
-- `tactics-meta-infrastructure`: [`lean/CPL/CDT/Conat.lean`](https://github.com/msakai/cpl/blob/684558ad7a6325569d2100a0e06486feb8afa03f/lean/CPL/CDT/Conat.lean)
+- `tactics-meta-infrastructure`: [`lean/CPL.lean`](https://github.com/msakai/cpl/blob/3f2a1fabf1beb39cee19870fc89d7f7a26cb3325/lean/CPL.lean)
+- `tactics-meta-infrastructure`: [`lean/CPL/CDT/Adjoint.lean`](https://github.com/msakai/cpl/blob/3f2a1fabf1beb39cee19870fc89d7f7a26cb3325/lean/CPL/CDT/Adjoint.lean)
+- `tactics-meta-infrastructure`: [`lean/CPL/CDT/Conat.lean`](https://github.com/msakai/cpl/blob/3f2a1fabf1beb39cee19870fc89d7f7a26cb3325/lean/CPL/CDT/Conat.lean)

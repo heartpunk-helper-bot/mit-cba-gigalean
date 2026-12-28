@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0adc6e29beab198ae010e99b7317fcd7625792cc`
 - **Formal Proof Files:** `21` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/theoriclabs__leanhttp.jsonl.gz` (385 B)
-- **Upstream Git Size:** `167.0 KB` | **Stars:** `22` | **License:** `MIT`
+- **Upstream Git Size:** `167.0 KB` | **Stars:** `23` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-24T19:26:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

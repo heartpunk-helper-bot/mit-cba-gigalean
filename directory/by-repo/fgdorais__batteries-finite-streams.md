@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fgdorais/batteries-finite-streams
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `98f757e1565d77c8326276eb68394940719e524c`
+- **Pinned Commit (`main`):** `dc6c7839a3ed67afcf2cb0e70691f701088f6691`
 - **Formal Proof Files:** `10` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__batteries-finite-streams.jsonl.gz` (299 B)
-- **Upstream Git Size:** `159.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-27T16:31:54Z`
+- **Upstream Git Size:** `163.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T22:36:20Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -30,6 +30,6 @@ python3 scripts/gigalean.py fetch fgdorais/batteries-finite-streams --dest .cach
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`.github/cell_info.lean`](https://github.com/fgdorais/batteries-finite-streams/blob/98f757e1565d77c8326276eb68394940719e524c/.github/cell_info.lean)
-- `formalized-papers-general`: [`BatteriesFiniteStreams.lean`](https://github.com/fgdorais/batteries-finite-streams/blob/98f757e1565d77c8326276eb68394940719e524c/BatteriesFiniteStreams.lean)
-- `formalized-papers-general`: [`BatteriesFiniteStreams/Combinators.lean`](https://github.com/fgdorais/batteries-finite-streams/blob/98f757e1565d77c8326276eb68394940719e524c/BatteriesFiniteStreams/Combinators.lean)
+- `formalized-papers-general`: [`.github/cell_info.lean`](https://github.com/fgdorais/batteries-finite-streams/blob/dc6c7839a3ed67afcf2cb0e70691f701088f6691/.github/cell_info.lean)
+- `formalized-papers-general`: [`BatteriesFiniteStreams.lean`](https://github.com/fgdorais/batteries-finite-streams/blob/dc6c7839a3ed67afcf2cb0e70691f701088f6691/BatteriesFiniteStreams.lean)
+- `formalized-papers-general`: [`BatteriesFiniteStreams/Combinators.lean`](https://github.com/fgdorais/batteries-finite-streams/blob/dc6c7839a3ed67afcf2cb0e70691f701088f6691/BatteriesFiniteStreams/Combinators.lean)

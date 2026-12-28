@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9325c5304067d88acfbdc366210862c3a83c1056`
 - **Formal Proof Files:** `25` (out of `130` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cypl0x__vellumory.jsonl.gz` (437 B)
-- **Upstream Git Size:** `18.60 MB` | **Stars:** `29` | **License:** `GPL-3.0`
+- **Upstream Git Size:** `18.60 MB` | **Stars:** `30` | **License:** `GPL-3.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-27T15:24:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

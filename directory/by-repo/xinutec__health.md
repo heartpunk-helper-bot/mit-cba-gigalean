@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/xinutec/health
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fc30b0a6d134e8811d7801822a431de118434874`
-- **Formal Proof Files:** `192` (out of `653` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `8ff556006f63cde63f321e3825f9b70ea726ee93`
+- **Formal Proof Files:** `192` (out of `648` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xinutec__health.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `14.22 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T12:38:16Z`
+- **Upstream Git Size:** `14.29 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T22:30:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch xinutec/health --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/BackendEntry.lean`](https://github.com/xinutec/health/blob/fc30b0a6d134e8811d7801822a431de118434874/lean/BackendEntry.lean)
-- `tactics-meta-infrastructure`: [`lean/DayEntry.lean`](https://github.com/xinutec/health/blob/fc30b0a6d134e8811d7801822a431de118434874/lean/DayEntry.lean)
-- `tactics-meta-infrastructure`: [`lean/DayEntry/Host.lean`](https://github.com/xinutec/health/blob/fc30b0a6d134e8811d7801822a431de118434874/lean/DayEntry/Host.lean)
+- `tactics-meta-infrastructure`: [`lean/BackendEntry.lean`](https://github.com/xinutec/health/blob/8ff556006f63cde63f321e3825f9b70ea726ee93/lean/BackendEntry.lean)
+- `tactics-meta-infrastructure`: [`lean/DayEntry.lean`](https://github.com/xinutec/health/blob/8ff556006f63cde63f321e3825f9b70ea726ee93/lean/DayEntry.lean)
+- `tactics-meta-infrastructure`: [`lean/DayEntry/Host.lean`](https://github.com/xinutec/health/blob/8ff556006f63cde63f321e3825f9b70ea726ee93/lean/DayEntry/Host.lean)

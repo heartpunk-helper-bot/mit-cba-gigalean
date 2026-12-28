@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4d569dd870c7b8fb9d65d3fd867d8dc4a7714814`
 - **Formal Proof Files:** `231` (out of `2,878` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Volland__metastrudel.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `6.77 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T16:48:11Z`
+- **Upstream Git Size:** `6.86 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T20:16:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

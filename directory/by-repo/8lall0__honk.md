@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1d44ad6c02994ccab0e7c20cb7309097cd391f48`
 - **Formal Proof Files:** `33` (out of `2,883` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/8lall0__honk.jsonl.gz` (454 B)
-- **Upstream Git Size:** `194.85 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `194.85 MB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T16:59:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

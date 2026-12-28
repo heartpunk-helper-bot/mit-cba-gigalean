@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0ae6850990d02357db94db86282372b9fbede8d1`
 - **Formal Proof Files:** `7,203` (out of `21,412` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/taco-jpg__p196-algorithm.jsonl.gz` (69.8 KB)
-- **Upstream Git Size:** `25.02 GB` | **Stars:** `4` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:16:55Z`
+- **Upstream Git Size:** `27.39 GB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:34:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

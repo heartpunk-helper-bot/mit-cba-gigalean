@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Mega-Therion/RYTT-Sovereign-Semiotics
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `679a9ee241286478509e9ffa15643b8725955076`
+- **Pinned Commit (`main`):** `bf579964d2ea11a6635448ffcc28632e7f13458a`
 - **Formal Proof Files:** `13` (out of `243` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Mega-Therion__RYTT-Sovereign-Semiotics.jsonl.gz` (326 B)
 - **Upstream Git Size:** `10.63 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T12:54:28Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:20:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch Mega-Therion/RYTT-Sovereign-Semiotics --dest .
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`proofs/Main.lean`](https://github.com/Mega-Therion/RYTT-Sovereign-Semiotics/blob/679a9ee241286478509e9ffa15643b8725955076/proofs/Main.lean)
-- `computer-science-verification`: [`proofs/RYTT.lean`](https://github.com/Mega-Therion/RYTT-Sovereign-Semiotics/blob/679a9ee241286478509e9ffa15643b8725955076/proofs/RYTT.lean)
-- `computer-science-verification`: [`proofs/RYTTProofs/Chords.lean`](https://github.com/Mega-Therion/RYTT-Sovereign-Semiotics/blob/679a9ee241286478509e9ffa15643b8725955076/proofs/RYTTProofs/Chords.lean)
+- `computer-science-verification`: [`proofs/Main.lean`](https://github.com/Mega-Therion/RYTT-Sovereign-Semiotics/blob/bf579964d2ea11a6635448ffcc28632e7f13458a/proofs/Main.lean)
+- `computer-science-verification`: [`proofs/RYTT.lean`](https://github.com/Mega-Therion/RYTT-Sovereign-Semiotics/blob/bf579964d2ea11a6635448ffcc28632e7f13458a/proofs/RYTT.lean)
+- `computer-science-verification`: [`proofs/RYTTProofs/Chords.lean`](https://github.com/Mega-Therion/RYTT-Sovereign-Semiotics/blob/bf579964d2ea11a6635448ffcc28632e7f13458a/proofs/RYTTProofs/Chords.lean)

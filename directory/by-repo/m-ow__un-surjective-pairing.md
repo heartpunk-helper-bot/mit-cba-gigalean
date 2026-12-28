@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `83e5f3039768a13f1585e9da1a746017cad59c77`
 - **Formal Proof Files:** `47` (out of `55` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/m-ow__un-surjective-pairing.jsonl.gz` (806 B)
-- **Upstream Git Size:** `353.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `354.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T17:31:45Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Unique normal forms for the extensional lambda calculus with surjective pairing.
 

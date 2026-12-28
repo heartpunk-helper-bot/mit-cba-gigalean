@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `aff9016ca62f54d0d0dd97e56e5426c8679e5ddf`
 - **Formal Proof Files:** `13` (out of `323` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tangentstorm__b4.jsonl.gz` (285 B)
-- **Upstream Git Size:** `4.84 MB` | **Stars:** `43` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `4.88 MB` | **Stars:** `43` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:50:08Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lean-toolchain leanprover/lean4).
 
