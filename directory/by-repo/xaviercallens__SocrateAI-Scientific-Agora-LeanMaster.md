@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `922` (out of `2,662` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xaviercallens__SocrateAI-Scientific-Agora-LeanMaster.jsonl.gz` (12.5 KB)
 - **Upstream Git Size:** `103.56 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-27T18:26:24Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-28T10:10:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

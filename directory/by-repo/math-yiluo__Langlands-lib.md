@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/math-yiluo/Langlands-lib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `72b6013e1d665d2819aca9c223d73a3101f2dba7`
-- **Formal Proof Files:** `128,145` (out of `229,895` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/math-yiluo__Langlands-lib__part01.jsonl.gz`, `index/repos/math-yiluo__Langlands-lib__part02.jsonl.gz`, `index/repos/math-yiluo__Langlands-lib__part03.jsonl.gz`, `index/repos/math-yiluo__Langlands-lib__part04.jsonl.gz`, `index/repos/math-yiluo__Langlands-lib__part05.jsonl.gz`, `index/repos/math-yiluo__Langlands-lib__part06.jsonl.gz` (1.51 MB)
-- **Upstream Git Size:** `500.18 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T05:09:01Z`
+- **Pinned Commit (`main`):** `0a8e2c3841118b0144e145adb4d1829528a557ac`
+- **Formal Proof Files:** `128,423` (out of `230,451` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/math-yiluo__Langlands-lib__part01.jsonl.gz`, `index/repos/math-yiluo__Langlands-lib__part02.jsonl.gz`, `index/repos/math-yiluo__Langlands-lib__part03.jsonl.gz`, `index/repos/math-yiluo__Langlands-lib__part04.jsonl.gz`, `index/repos/math-yiluo__Langlands-lib__part05.jsonl.gz`, `index/repos/math-yiluo__Langlands-lib__part06.jsonl.gz` (1.52 MB)
+- **Upstream Git Size:** `503.10 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T09:09:17Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,17 +18,17 @@ python3 scripts/gigalean.py fetch math-yiluo/Langlands-lib --dest .cache/checkou
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`number-theory`](../by-domain/number-theory.md) | 80,975 |
+| [`number-theory`](../by-domain/number-theory.md) | 81,231 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 14,701 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 9,284 |
 | [`algebra`](../by-domain/algebra.md) | 7,911 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 4,499 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 4,502 |
 | [`category-theory`](../by-domain/category-theory.md) | 4,442 |
 | [`analysis`](../by-domain/analysis.md) | 3,492 |
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1,450 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1,467 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 469 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 237 |
-| [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 194 |
+| [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 196 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 187 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 151 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 65 |
@@ -41,7 +41,7 @@ python3 scripts/gigalean.py fetch math-yiluo/Langlands-lib --dest .cache/checkou
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `number-theory` | `Langlands` | 71,669 |
+| `number-theory` | `Langlands` | 71,925 |
 | `number-theory` | `external` | 8,569 |
 | `algebraic-geometry` | `external` | 5,753 |
 | `geometry-topology` | `Langlands` | 5,636 |
@@ -50,12 +50,12 @@ python3 scripts/gigalean.py fetch math-yiluo/Langlands-lib --dest .cache/checkou
 | `algebraic-geometry` | `StacksFrontier` | 3,159 |
 | `geometry-topology` | `external` | 3,031 |
 | `analysis` | `Langlands` | 2,868 |
-| `linear-representation` | `Langlands` | 2,852 |
+| `linear-representation` | `Langlands` | 2,855 |
 | `algebra` | `Langlands` | 2,770 |
 | `algebra` | `external` | 2,726 |
 | `algebra` | `StacksFrontier` | 1,639 |
 | `linear-representation` | `external` | 1,610 |
-| `tensors-ml-gpu` | `Langlands` | 1,164 |
+| `tensors-ml-gpu` | `Langlands` | 1,181 |
 | `algebra` | `Nyll` | 590 |
 | `geometry-topology` | `StacksFrontier` | 547 |
 | `analysis` | `external` | 492 |
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch math-yiluo/Langlands-lib --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`FontaineWintenberger/APF/BaseChange/UpperGroups.lean`](https://github.com/math-yiluo/Langlands-lib/blob/72b6013e1d665d2819aca9c223d73a3101f2dba7/FontaineWintenberger/APF/BaseChange/UpperGroups.lean)
-- `algebra`: [`FontaineWintenberger/FieldOfNorms.lean`](https://github.com/math-yiluo/Langlands-lib/blob/72b6013e1d665d2819aca9c223d73a3101f2dba7/FontaineWintenberger/FieldOfNorms.lean)
-- `algebra`: [`FontaineWintenberger/FieldOfNorms/Estimates/FiniteLayer.lean`](https://github.com/math-yiluo/Langlands-lib/blob/72b6013e1d665d2819aca9c223d73a3101f2dba7/FontaineWintenberger/FieldOfNorms/Estimates/FiniteLayer.lean)
-- `algebraic-geometry`: [`Hironaka/Manifold/Germ/StalkNoetherian.lean`](https://github.com/math-yiluo/Langlands-lib/blob/72b6013e1d665d2819aca9c223d73a3101f2dba7/Hironaka/Manifold/Germ/StalkNoetherian.lean)
-- `algebraic-geometry`: [`Hironaka/Manifold/IdealSheaf/Basic.lean`](https://github.com/math-yiluo/Langlands-lib/blob/72b6013e1d665d2819aca9c223d73a3101f2dba7/Hironaka/Manifold/IdealSheaf/Basic.lean)
-- `algebraic-geometry`: [`Hironaka/Manifold/IdealSheaf/Defs.lean`](https://github.com/math-yiluo/Langlands-lib/blob/72b6013e1d665d2819aca9c223d73a3101f2dba7/Hironaka/Manifold/IdealSheaf/Defs.lean)
-- `analysis`: [`FontaineWintenberger/LocalField/Spectral/CompatibleNorm.lean`](https://github.com/math-yiluo/Langlands-lib/blob/72b6013e1d665d2819aca9c223d73a3101f2dba7/FontaineWintenberger/LocalField/Spectral/CompatibleNorm.lean)
-- `analysis`: [`FontaineWintenberger/LocalField/Spectral/FiniteExtension.lean`](https://github.com/math-yiluo/Langlands-lib/blob/72b6013e1d665d2819aca9c223d73a3101f2dba7/FontaineWintenberger/LocalField/Spectral/FiniteExtension.lean)
-- `analysis`: [`FontaineWintenberger/LocalField/Spectral/Henselian.lean`](https://github.com/math-yiluo/Langlands-lib/blob/72b6013e1d665d2819aca9c223d73a3101f2dba7/FontaineWintenberger/LocalField/Spectral/Henselian.lean)
-- `category-theory`: [`FontaineWintenberger/FieldOfNorms/Functor/FullyFaithful.lean`](https://github.com/math-yiluo/Langlands-lib/blob/72b6013e1d665d2819aca9c223d73a3101f2dba7/FontaineWintenberger/FieldOfNorms/Functor/FullyFaithful.lean)
-- `category-theory`: [`FontaineWintenberger/FieldOfNorms/Functor/Map.lean`](https://github.com/math-yiluo/Langlands-lib/blob/72b6013e1d665d2819aca9c223d73a3101f2dba7/FontaineWintenberger/FieldOfNorms/Functor/Map.lean)
-- `category-theory`: [`FontaineWintenberger/FieldOfNorms/Functor/Separable.lean`](https://github.com/math-yiluo/Langlands-lib/blob/72b6013e1d665d2819aca9c223d73a3101f2dba7/FontaineWintenberger/FieldOfNorms/Functor/Separable.lean)
-- `combinatorics`: [`Hironaka/Resolution/Algebraic/MaximalContact/GraphOfAutomorphism.lean`](https://github.com/math-yiluo/Langlands-lib/blob/72b6013e1d665d2819aca9c223d73a3101f2dba7/Hironaka/Resolution/Algebraic/MaximalContact/GraphOfAutomorphism.lean)
-- `combinatorics`: [`Hironaka/Scheme/Smooth/Graph.lean`](https://github.com/math-yiluo/Langlands-lib/blob/72b6013e1d665d2819aca9c223d73a3101f2dba7/Hironaka/Scheme/Smooth/Graph.lean)
-- `combinatorics`: [`Hironaka/Scheme/Smooth/GraphBasic.lean`](https://github.com/math-yiluo/Langlands-lib/blob/72b6013e1d665d2819aca9c223d73a3101f2dba7/Hironaka/Scheme/Smooth/GraphBasic.lean)
-- `computer-science-verification`: [`external/weil-conjectures/WeilConjectures/AlgebraicGeometry/AlternatingCechFirstSortingBoundary.lean`](https://github.com/math-yiluo/Langlands-lib/blob/72b6013e1d665d2819aca9c223d73a3101f2dba7/external/weil-conjectures/WeilConjectures/AlgebraicGeometry/AlternatingCechFirstSortingBoundary.lean)
-- `computer-science-verification`: [`external/weil-conjectures/WeilConjectures/AlgebraicGeometry/AlternatingCechFirstSortingIdentity.lean`](https://github.com/math-yiluo/Langlands-lib/blob/72b6013e1d665d2819aca9c223d73a3101f2dba7/external/weil-conjectures/WeilConjectures/AlgebraicGeometry/AlternatingCechFirstSortingIdentity.lean)
-- `computer-science-verification`: [`external/weil-conjectures/WeilConjectures/AlgebraicGeometry/AlternatingCechFirstSortingJunctionDeletions.lean`](https://github.com/math-yiluo/Langlands-lib/blob/72b6013e1d665d2819aca9c223d73a3101f2dba7/external/weil-conjectures/WeilConjectures/AlgebraicGeometry/AlternatingCechFirstSortingJunctionDeletions.lean)
+- `algebra`: [`FontaineWintenberger/APF/BaseChange/UpperGroups.lean`](https://github.com/math-yiluo/Langlands-lib/blob/0a8e2c3841118b0144e145adb4d1829528a557ac/FontaineWintenberger/APF/BaseChange/UpperGroups.lean)
+- `algebra`: [`FontaineWintenberger/FieldOfNorms.lean`](https://github.com/math-yiluo/Langlands-lib/blob/0a8e2c3841118b0144e145adb4d1829528a557ac/FontaineWintenberger/FieldOfNorms.lean)
+- `algebra`: [`FontaineWintenberger/FieldOfNorms/Estimates/FiniteLayer.lean`](https://github.com/math-yiluo/Langlands-lib/blob/0a8e2c3841118b0144e145adb4d1829528a557ac/FontaineWintenberger/FieldOfNorms/Estimates/FiniteLayer.lean)
+- `algebraic-geometry`: [`Hironaka/Manifold/Germ/StalkNoetherian.lean`](https://github.com/math-yiluo/Langlands-lib/blob/0a8e2c3841118b0144e145adb4d1829528a557ac/Hironaka/Manifold/Germ/StalkNoetherian.lean)
+- `algebraic-geometry`: [`Hironaka/Manifold/IdealSheaf/Basic.lean`](https://github.com/math-yiluo/Langlands-lib/blob/0a8e2c3841118b0144e145adb4d1829528a557ac/Hironaka/Manifold/IdealSheaf/Basic.lean)
+- `algebraic-geometry`: [`Hironaka/Manifold/IdealSheaf/Defs.lean`](https://github.com/math-yiluo/Langlands-lib/blob/0a8e2c3841118b0144e145adb4d1829528a557ac/Hironaka/Manifold/IdealSheaf/Defs.lean)
+- `analysis`: [`FontaineWintenberger/LocalField/Spectral/CompatibleNorm.lean`](https://github.com/math-yiluo/Langlands-lib/blob/0a8e2c3841118b0144e145adb4d1829528a557ac/FontaineWintenberger/LocalField/Spectral/CompatibleNorm.lean)
+- `analysis`: [`FontaineWintenberger/LocalField/Spectral/FiniteExtension.lean`](https://github.com/math-yiluo/Langlands-lib/blob/0a8e2c3841118b0144e145adb4d1829528a557ac/FontaineWintenberger/LocalField/Spectral/FiniteExtension.lean)
+- `analysis`: [`FontaineWintenberger/LocalField/Spectral/Henselian.lean`](https://github.com/math-yiluo/Langlands-lib/blob/0a8e2c3841118b0144e145adb4d1829528a557ac/FontaineWintenberger/LocalField/Spectral/Henselian.lean)
+- `category-theory`: [`FontaineWintenberger/FieldOfNorms/Functor/FullyFaithful.lean`](https://github.com/math-yiluo/Langlands-lib/blob/0a8e2c3841118b0144e145adb4d1829528a557ac/FontaineWintenberger/FieldOfNorms/Functor/FullyFaithful.lean)
+- `category-theory`: [`FontaineWintenberger/FieldOfNorms/Functor/Map.lean`](https://github.com/math-yiluo/Langlands-lib/blob/0a8e2c3841118b0144e145adb4d1829528a557ac/FontaineWintenberger/FieldOfNorms/Functor/Map.lean)
+- `category-theory`: [`FontaineWintenberger/FieldOfNorms/Functor/Separable.lean`](https://github.com/math-yiluo/Langlands-lib/blob/0a8e2c3841118b0144e145adb4d1829528a557ac/FontaineWintenberger/FieldOfNorms/Functor/Separable.lean)
+- `combinatorics`: [`Hironaka/Resolution/Algebraic/MaximalContact/GraphOfAutomorphism.lean`](https://github.com/math-yiluo/Langlands-lib/blob/0a8e2c3841118b0144e145adb4d1829528a557ac/Hironaka/Resolution/Algebraic/MaximalContact/GraphOfAutomorphism.lean)
+- `combinatorics`: [`Hironaka/Scheme/Smooth/Graph.lean`](https://github.com/math-yiluo/Langlands-lib/blob/0a8e2c3841118b0144e145adb4d1829528a557ac/Hironaka/Scheme/Smooth/Graph.lean)
+- `combinatorics`: [`Hironaka/Scheme/Smooth/GraphBasic.lean`](https://github.com/math-yiluo/Langlands-lib/blob/0a8e2c3841118b0144e145adb4d1829528a557ac/Hironaka/Scheme/Smooth/GraphBasic.lean)
+- `computer-science-verification`: [`external/weil-conjectures/WeilConjectures/AlgebraicGeometry/AlternatingCechFirstSortingBoundary.lean`](https://github.com/math-yiluo/Langlands-lib/blob/0a8e2c3841118b0144e145adb4d1829528a557ac/external/weil-conjectures/WeilConjectures/AlgebraicGeometry/AlternatingCechFirstSortingBoundary.lean)
+- `computer-science-verification`: [`external/weil-conjectures/WeilConjectures/AlgebraicGeometry/AlternatingCechFirstSortingIdentity.lean`](https://github.com/math-yiluo/Langlands-lib/blob/0a8e2c3841118b0144e145adb4d1829528a557ac/external/weil-conjectures/WeilConjectures/AlgebraicGeometry/AlternatingCechFirstSortingIdentity.lean)
+- `computer-science-verification`: [`external/weil-conjectures/WeilConjectures/AlgebraicGeometry/AlternatingCechFirstSortingJunctionDeletions.lean`](https://github.com/math-yiluo/Langlands-lib/blob/0a8e2c3841118b0144e145adb4d1829528a557ac/external/weil-conjectures/WeilConjectures/AlgebraicGeometry/AlternatingCechFirstSortingJunctionDeletions.lean)

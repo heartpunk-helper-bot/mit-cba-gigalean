@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/MonodeepMukherjee/gromov_filling_area
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f30794ae7cb0f2e16d521beb41490fb8fdf3054b`
-- **Formal Proof Files:** `1,052` (out of `3,001` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `de9d82a5751a5ef6f83e31bcd8b17a8d98f7c12f`
+- **Formal Proof Files:** `1,052` (out of `3,009` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MonodeepMukherjee__gromov_filling_area.jsonl.gz` (11.4 KB)
-- **Upstream Git Size:** `487.95 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T05:50:39Z`
+- **Upstream Git Size:** `488.53 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T07:28:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch MonodeepMukherjee/gromov_filling_area --dest .
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`GromovFillingArea/JacobiFieldComparisonBounds.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/f30794ae7cb0f2e16d521beb41490fb8fdf3054b/GromovFillingArea/JacobiFieldComparisonBounds.lean)
-- `algebraic-geometry`: [`GromovFillingArea/TeichmullerKuranishi/KuranishiModuli.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/f30794ae7cb0f2e16d521beb41490fb8fdf3054b/GromovFillingArea/TeichmullerKuranishi/KuranishiModuli.lean)
-- `analysis`: [`GromovFillingArea/BanachFillingExtension.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/f30794ae7cb0f2e16d521beb41490fb8fdf3054b/GromovFillingArea/BanachFillingExtension.lean)
-- `analysis`: [`GromovFillingArea/BoxStokes.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/f30794ae7cb0f2e16d521beb41490fb8fdf3054b/GromovFillingArea/BoxStokes.lean)
-- `analysis`: [`GromovFillingArea/CertifiedBoxLP.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/f30794ae7cb0f2e16d521beb41490fb8fdf3054b/GromovFillingArea/CertifiedBoxLP.lean)
-- `combinatorics`: [`GromovFillingArea/Combinatorics/ChernoffGeodesicConcentration.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/f30794ae7cb0f2e16d521beb41490fb8fdf3054b/GromovFillingArea/Combinatorics/ChernoffGeodesicConcentration.lean)
-- `combinatorics`: [`GromovFillingArea/Combinatorics/CrossingGridDoubleCount.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/f30794ae7cb0f2e16d521beb41490fb8fdf3054b/GromovFillingArea/Combinatorics/CrossingGridDoubleCount.lean)
-- `combinatorics`: [`GromovFillingArea/Combinatorics/LovaszLocalTubePacking.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/f30794ae7cb0f2e16d521beb41490fb8fdf3054b/GromovFillingArea/Combinatorics/LovaszLocalTubePacking.lean)
-- `formalized-papers-general`: [`GromovFillingArea.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/f30794ae7cb0f2e16d521beb41490fb8fdf3054b/GromovFillingArea.lean)
-- `formalized-papers-general`: [`GromovFillingArea/AngularCapExcess.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/f30794ae7cb0f2e16d521beb41490fb8fdf3054b/GromovFillingArea/AngularCapExcess.lean)
-- `formalized-papers-general`: [`GromovFillingArea/AntipodalQuotientRP2.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/f30794ae7cb0f2e16d521beb41490fb8fdf3054b/GromovFillingArea/AntipodalQuotientRP2.lean)
-- `geometry-topology`: [`GromovFillingArea/AdversarialMetric/DiscreteTriangleAreaFloor.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/f30794ae7cb0f2e16d521beb41490fb8fdf3054b/GromovFillingArea/AdversarialMetric/DiscreteTriangleAreaFloor.lean)
-- `geometry-topology`: [`GromovFillingArea/Attack2_SymplecticSantalo.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/f30794ae7cb0f2e16d521beb41490fb8fdf3054b/GromovFillingArea/Attack2_SymplecticSantalo.lean)
-- `geometry-topology`: [`GromovFillingArea/BoundedCurvatureCollapse.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/f30794ae7cb0f2e16d521beb41490fb8fdf3054b/GromovFillingArea/BoundedCurvatureCollapse.lean)
-- `information-game-theory`: [`GromovFillingArea/ConformalModulus/SchottkyCapacityDuality.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/f30794ae7cb0f2e16d521beb41490fb8fdf3054b/GromovFillingArea/ConformalModulus/SchottkyCapacityDuality.lean)
-- `linear-representation`: [`GromovFillingArea/Attack1_Rank2Gram.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/f30794ae7cb0f2e16d521beb41490fb8fdf3054b/GromovFillingArea/Attack1_Rank2Gram.lean)
-- `linear-representation`: [`GromovFillingArea/ChiralWeylTensor.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/f30794ae7cb0f2e16d521beb41490fb8fdf3054b/GromovFillingArea/ChiralWeylTensor.lean)
-- `linear-representation`: [`GromovFillingArea/FrobeniusIntegrability.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/f30794ae7cb0f2e16d521beb41490fb8fdf3054b/GromovFillingArea/FrobeniusIntegrability.lean)
+- `algebra`: [`GromovFillingArea/JacobiFieldComparisonBounds.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/de9d82a5751a5ef6f83e31bcd8b17a8d98f7c12f/GromovFillingArea/JacobiFieldComparisonBounds.lean)
+- `algebraic-geometry`: [`GromovFillingArea/TeichmullerKuranishi/KuranishiModuli.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/de9d82a5751a5ef6f83e31bcd8b17a8d98f7c12f/GromovFillingArea/TeichmullerKuranishi/KuranishiModuli.lean)
+- `analysis`: [`GromovFillingArea/BanachFillingExtension.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/de9d82a5751a5ef6f83e31bcd8b17a8d98f7c12f/GromovFillingArea/BanachFillingExtension.lean)
+- `analysis`: [`GromovFillingArea/BoxStokes.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/de9d82a5751a5ef6f83e31bcd8b17a8d98f7c12f/GromovFillingArea/BoxStokes.lean)
+- `analysis`: [`GromovFillingArea/CertifiedBoxLP.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/de9d82a5751a5ef6f83e31bcd8b17a8d98f7c12f/GromovFillingArea/CertifiedBoxLP.lean)
+- `combinatorics`: [`GromovFillingArea/Combinatorics/ChernoffGeodesicConcentration.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/de9d82a5751a5ef6f83e31bcd8b17a8d98f7c12f/GromovFillingArea/Combinatorics/ChernoffGeodesicConcentration.lean)
+- `combinatorics`: [`GromovFillingArea/Combinatorics/CrossingGridDoubleCount.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/de9d82a5751a5ef6f83e31bcd8b17a8d98f7c12f/GromovFillingArea/Combinatorics/CrossingGridDoubleCount.lean)
+- `combinatorics`: [`GromovFillingArea/Combinatorics/LovaszLocalTubePacking.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/de9d82a5751a5ef6f83e31bcd8b17a8d98f7c12f/GromovFillingArea/Combinatorics/LovaszLocalTubePacking.lean)
+- `formalized-papers-general`: [`GromovFillingArea.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/de9d82a5751a5ef6f83e31bcd8b17a8d98f7c12f/GromovFillingArea.lean)
+- `formalized-papers-general`: [`GromovFillingArea/AngularCapExcess.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/de9d82a5751a5ef6f83e31bcd8b17a8d98f7c12f/GromovFillingArea/AngularCapExcess.lean)
+- `formalized-papers-general`: [`GromovFillingArea/AntipodalQuotientRP2.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/de9d82a5751a5ef6f83e31bcd8b17a8d98f7c12f/GromovFillingArea/AntipodalQuotientRP2.lean)
+- `geometry-topology`: [`GromovFillingArea/AdversarialMetric/DiscreteTriangleAreaFloor.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/de9d82a5751a5ef6f83e31bcd8b17a8d98f7c12f/GromovFillingArea/AdversarialMetric/DiscreteTriangleAreaFloor.lean)
+- `geometry-topology`: [`GromovFillingArea/Attack2_SymplecticSantalo.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/de9d82a5751a5ef6f83e31bcd8b17a8d98f7c12f/GromovFillingArea/Attack2_SymplecticSantalo.lean)
+- `geometry-topology`: [`GromovFillingArea/BoundedCurvatureCollapse.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/de9d82a5751a5ef6f83e31bcd8b17a8d98f7c12f/GromovFillingArea/BoundedCurvatureCollapse.lean)
+- `information-game-theory`: [`GromovFillingArea/ConformalModulus/SchottkyCapacityDuality.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/de9d82a5751a5ef6f83e31bcd8b17a8d98f7c12f/GromovFillingArea/ConformalModulus/SchottkyCapacityDuality.lean)
+- `linear-representation`: [`GromovFillingArea/Attack1_Rank2Gram.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/de9d82a5751a5ef6f83e31bcd8b17a8d98f7c12f/GromovFillingArea/Attack1_Rank2Gram.lean)
+- `linear-representation`: [`GromovFillingArea/ChiralWeylTensor.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/de9d82a5751a5ef6f83e31bcd8b17a8d98f7c12f/GromovFillingArea/ChiralWeylTensor.lean)
+- `linear-representation`: [`GromovFillingArea/FrobeniusIntegrability.lean`](https://github.com/MonodeepMukherjee/gromov_filling_area/blob/de9d82a5751a5ef6f83e31bcd8b17a8d98f7c12f/GromovFillingArea/FrobeniusIntegrability.lean)

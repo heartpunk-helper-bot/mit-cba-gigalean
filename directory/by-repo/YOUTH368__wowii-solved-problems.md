@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/YOUTH368/wowii-solved-problems
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f52a44fadd24eec196287b2cbfaf771cd5de3463`
-- **Formal Proof Files:** `1,302` (out of `4,248` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/YOUTH368__wowii-solved-problems.jsonl.gz` (17.9 KB)
-- **Upstream Git Size:** `8.00 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T19:34:55Z`
+- **Pinned Commit (`main`):** `a4fb7366b11619e5995792875570d3be2f15dee6`
+- **Formal Proof Files:** `1,404` (out of `4,674` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/YOUTH368__wowii-solved-problems.jsonl.gz` (19.6 KB)
+- **Upstream Git Size:** `8.28 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:09:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch YOUTH368/wowii-solved-problems --dest .cache/c
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 696 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 798 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 526 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 20 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 20 |
@@ -33,7 +33,7 @@ python3 scripts/gigalean.py fetch YOUTH368/wowii-solved-problems --dest .cache/c
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `extended-petersen-odd-prime` | 466 |
+| `tactics-meta-infrastructure` | `extended-petersen-odd-prime` | 568 |
 | `tactics-meta-infrastructure` | `caro-tuza-parity-orderings` | 230 |
 | `formalized-papers-general` | `manuscripts` | 88 |
 | `formalized-papers-general` | `wowii-384b-order33-odd-high-residual` | 85 |
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch YOUTH368/wowii-solved-problems --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`steinerberger-28-dim10/Dim10Fourier.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/f52a44fadd24eec196287b2cbfaf771cd5de3463/steinerberger-28-dim10/Dim10Fourier.lean)
-- `analysis`: [`steinerberger-28-dim6/Dim6Fourier.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/f52a44fadd24eec196287b2cbfaf771cd5de3463/steinerberger-28-dim6/Dim6Fourier.lean)
-- `analysis`: [`steinerberger-28-dim8/Dim8Fourier.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/f52a44fadd24eec196287b2cbfaf771cd5de3463/steinerberger-28-dim8/Dim8Fourier.lean)
-- `combinatorics`: [`caro-tuza-parity-orderings/neighborhood-diversity/formal/source/ParityGraphQuotient.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/f52a44fadd24eec196287b2cbfaf771cd5de3463/caro-tuza-parity-orderings/neighborhood-diversity/formal/source/ParityGraphQuotient.lean)
-- `combinatorics`: [`caro-tuza-parity-orderings/r88-executable-flow-optimizer/tests/testExecutableGraphWitness.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/f52a44fadd24eec196287b2cbfaf771cd5de3463/caro-tuza-parity-orderings/r88-executable-flow-optimizer/tests/testExecutableGraphWitness.lean)
-- `combinatorics`: [`caro-tuza-parity-orderings/r90-raw-graph-optimizer/tests/testRawActualActive.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/f52a44fadd24eec196287b2cbfaf771cd5de3463/caro-tuza-parity-orderings/r90-raw-graph-optimizer/tests/testRawActualActive.lean)
-- `formalized-papers-general`: [`caro-tuza-parity-orderings/block-structure/source/ActualBlockSequence.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/f52a44fadd24eec196287b2cbfaf771cd5de3463/caro-tuza-parity-orderings/block-structure/source/ActualBlockSequence.lean)
-- `formalized-papers-general`: [`caro-tuza-parity-orderings/block-structure/source/ActualCliqueSlots.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/f52a44fadd24eec196287b2cbfaf771cd5de3463/caro-tuza-parity-orderings/block-structure/source/ActualCliqueSlots.lean)
-- `formalized-papers-general`: [`caro-tuza-parity-orderings/block-structure/source/ActualCycleRanks.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/f52a44fadd24eec196287b2cbfaf771cd5de3463/caro-tuza-parity-orderings/block-structure/source/ActualCycleRanks.lean)
-- `geometry-topology`: [`simplicial-nim-doubling/SimplicialDoubling.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/f52a44fadd24eec196287b2cbfaf771cd5de3463/simplicial-nim-doubling/SimplicialDoubling.lean)
-- `geometry-topology`: [`steinerberger-52/Steinerberger52Affine.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/f52a44fadd24eec196287b2cbfaf771cd5de3463/steinerberger-52/Steinerberger52Affine.lean)
-- `geometry-topology`: [`wowii-384b-order34/AffineMulti35.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/f52a44fadd24eec196287b2cbfaf771cd5de3463/wowii-384b-order34/AffineMulti35.lean)
-- `hardware-circuits-zk`: [`caro-tuza-parity-orderings/r90-raw-graph-optimizer/tests/PipelineSmoke.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/f52a44fadd24eec196287b2cbfaf771cd5de3463/caro-tuza-parity-orderings/r90-raw-graph-optimizer/tests/PipelineSmoke.lean)
-- `measure-dynamics`: [`caro-tuza-parity-orderings/neighborhood-diversity/formal/source/ParityFlowCertificate.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/f52a44fadd24eec196287b2cbfaf771cd5de3463/caro-tuza-parity-orderings/neighborhood-diversity/formal/source/ParityFlowCertificate.lean)
-- `measure-dynamics`: [`caro-tuza-parity-orderings/r88-executable-flow-optimizer/tests/ExtractionTest.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/f52a44fadd24eec196287b2cbfaf771cd5de3463/caro-tuza-parity-orderings/r88-executable-flow-optimizer/tests/ExtractionTest.lean)
-- `measure-dynamics`: [`caro-tuza-parity-orderings/r88-executable-flow-optimizer/tests/TestTypedReference.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/f52a44fadd24eec196287b2cbfaf771cd5de3463/caro-tuza-parity-orderings/r88-executable-flow-optimizer/tests/TestTypedReference.lean)
-- `number-theory`: [`caro-tuza-parity-orderings/r89-quadratic-graph-recognition/tests/fastOracleAudit.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/f52a44fadd24eec196287b2cbfaf771cd5de3463/caro-tuza-parity-orderings/r89-quadratic-graph-recognition/tests/fastOracleAudit.lean)
-- `number-theory`: [`caro-tuza-parity-orderings/r89-quadratic-graph-recognition/tests/testFastCorpus.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/f52a44fadd24eec196287b2cbfaf771cd5de3463/caro-tuza-parity-orderings/r89-quadratic-graph-recognition/tests/testFastCorpus.lean)
+- `analysis`: [`steinerberger-28-dim10/Dim10Fourier.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/a4fb7366b11619e5995792875570d3be2f15dee6/steinerberger-28-dim10/Dim10Fourier.lean)
+- `analysis`: [`steinerberger-28-dim6/Dim6Fourier.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/a4fb7366b11619e5995792875570d3be2f15dee6/steinerberger-28-dim6/Dim6Fourier.lean)
+- `analysis`: [`steinerberger-28-dim8/Dim8Fourier.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/a4fb7366b11619e5995792875570d3be2f15dee6/steinerberger-28-dim8/Dim8Fourier.lean)
+- `combinatorics`: [`caro-tuza-parity-orderings/neighborhood-diversity/formal/source/ParityGraphQuotient.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/a4fb7366b11619e5995792875570d3be2f15dee6/caro-tuza-parity-orderings/neighborhood-diversity/formal/source/ParityGraphQuotient.lean)
+- `combinatorics`: [`caro-tuza-parity-orderings/r88-executable-flow-optimizer/tests/testExecutableGraphWitness.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/a4fb7366b11619e5995792875570d3be2f15dee6/caro-tuza-parity-orderings/r88-executable-flow-optimizer/tests/testExecutableGraphWitness.lean)
+- `combinatorics`: [`caro-tuza-parity-orderings/r90-raw-graph-optimizer/tests/testRawActualActive.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/a4fb7366b11619e5995792875570d3be2f15dee6/caro-tuza-parity-orderings/r90-raw-graph-optimizer/tests/testRawActualActive.lean)
+- `formalized-papers-general`: [`caro-tuza-parity-orderings/block-structure/source/ActualBlockSequence.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/a4fb7366b11619e5995792875570d3be2f15dee6/caro-tuza-parity-orderings/block-structure/source/ActualBlockSequence.lean)
+- `formalized-papers-general`: [`caro-tuza-parity-orderings/block-structure/source/ActualCliqueSlots.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/a4fb7366b11619e5995792875570d3be2f15dee6/caro-tuza-parity-orderings/block-structure/source/ActualCliqueSlots.lean)
+- `formalized-papers-general`: [`caro-tuza-parity-orderings/block-structure/source/ActualCycleRanks.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/a4fb7366b11619e5995792875570d3be2f15dee6/caro-tuza-parity-orderings/block-structure/source/ActualCycleRanks.lean)
+- `geometry-topology`: [`simplicial-nim-doubling/SimplicialDoubling.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/a4fb7366b11619e5995792875570d3be2f15dee6/simplicial-nim-doubling/SimplicialDoubling.lean)
+- `geometry-topology`: [`steinerberger-52/Steinerberger52Affine.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/a4fb7366b11619e5995792875570d3be2f15dee6/steinerberger-52/Steinerberger52Affine.lean)
+- `geometry-topology`: [`wowii-384b-order34/AffineMulti35.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/a4fb7366b11619e5995792875570d3be2f15dee6/wowii-384b-order34/AffineMulti35.lean)
+- `hardware-circuits-zk`: [`caro-tuza-parity-orderings/r90-raw-graph-optimizer/tests/PipelineSmoke.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/a4fb7366b11619e5995792875570d3be2f15dee6/caro-tuza-parity-orderings/r90-raw-graph-optimizer/tests/PipelineSmoke.lean)
+- `measure-dynamics`: [`caro-tuza-parity-orderings/neighborhood-diversity/formal/source/ParityFlowCertificate.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/a4fb7366b11619e5995792875570d3be2f15dee6/caro-tuza-parity-orderings/neighborhood-diversity/formal/source/ParityFlowCertificate.lean)
+- `measure-dynamics`: [`caro-tuza-parity-orderings/r88-executable-flow-optimizer/tests/ExtractionTest.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/a4fb7366b11619e5995792875570d3be2f15dee6/caro-tuza-parity-orderings/r88-executable-flow-optimizer/tests/ExtractionTest.lean)
+- `measure-dynamics`: [`caro-tuza-parity-orderings/r88-executable-flow-optimizer/tests/TestTypedReference.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/a4fb7366b11619e5995792875570d3be2f15dee6/caro-tuza-parity-orderings/r88-executable-flow-optimizer/tests/TestTypedReference.lean)
+- `number-theory`: [`caro-tuza-parity-orderings/r89-quadratic-graph-recognition/tests/fastOracleAudit.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/a4fb7366b11619e5995792875570d3be2f15dee6/caro-tuza-parity-orderings/r89-quadratic-graph-recognition/tests/fastOracleAudit.lean)
+- `number-theory`: [`caro-tuza-parity-orderings/r89-quadratic-graph-recognition/tests/testFastCorpus.lean`](https://github.com/YOUTH368/wowii-solved-problems/blob/a4fb7366b11619e5995792875570d3be2f15dee6/caro-tuza-parity-orderings/r89-quadratic-graph-recognition/tests/testFastCorpus.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `bff9a597cc478e9d46c00308589cad66adbd699d`
 - **Formal Proof Files:** `3,011` (out of `5,430` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/futurepaul__bitcoinmath.jsonl.gz` (36.3 KB)
-- **Upstream Git Size:** `117.72 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `117.72 MB` | **Stars:** `7` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T20:25:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

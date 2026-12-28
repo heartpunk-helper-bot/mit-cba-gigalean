@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8eb35bcf834652cea554276dfb987ec795e423a2`
 - **Formal Proof Files:** `62,257` (out of `62,463` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/willdguo__levine_hat_problem__part01.jsonl.gz`, `index/repos/willdguo__levine_hat_problem__part02.jsonl.gz`, `index/repos/willdguo__levine_hat_problem__part03.jsonl.gz` (472.2 KB)
-- **Upstream Git Size:** `1.28 GB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:28:21Z`
+- **Upstream Git Size:** `1.94 GB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T11:57:16Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

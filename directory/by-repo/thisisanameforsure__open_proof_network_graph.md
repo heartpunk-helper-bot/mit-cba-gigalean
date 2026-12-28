@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8,295` (out of `30,522` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/thisisanameforsure__open_proof_network_graph.jsonl.gz` (93.2 KB)
 - **Upstream Git Size:** `430.29 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T02:52:02Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T11:21:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
