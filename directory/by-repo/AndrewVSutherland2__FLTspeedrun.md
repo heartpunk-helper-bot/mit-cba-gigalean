@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0d4325ca07411c4e86fd5507be8c9c078b3f486b`
 - **Formal Proof Files:** `964` (out of `1,113` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AndrewVSutherland2__FLTspeedrun.jsonl.gz` (12.2 KB)
-- **Upstream Git Size:** `37.67 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:04:30Z`
+- **Upstream Git Size:** `38.12 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:56:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
