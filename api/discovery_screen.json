@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-29T01:04:08Z",
-  "reference_count": 3218,
+  "checked_at_utc": "2026-12-29T12:46:45Z",
+  "reference_count": 3308,
   "repositories": [
     {
       "full_name": "0thernes/erdos-142-atlas",
@@ -77,16 +77,16 @@
     },
     {
       "full_name": "Beneficial-AI-Foundation/grh-compact",
-      "head_sha": "7f576335a91e7cf4c13ed04ef6a928f6ad2a3127",
+      "head_sha": "a2ccdc4b1c672e309aa0e5fd0bd13edaf9631310",
       "status": "review_overlap",
       "default_branch": "master",
       "stars": 1,
-      "pushed_at": "2026-12-28T09:43:05Z",
-      "formal_files": 798,
-      "distinct_files": 798,
-      "source_files": 798,
+      "pushed_at": "2026-12-29T12:17:20Z",
+      "formal_files": 796,
+      "distinct_files": 796,
+      "source_files": 796,
       "overlaps": "gormb/www.aigap.no",
-      "reference_sha": "fc8580a256434db842c47cacb6581a750d228011",
+      "reference_sha": "7bc69943b28e79910ae2c406fa421d7771097390",
       "estimated_jaccard": 1.0
     },
     {
@@ -113,17 +113,6 @@
       "formal_files": 1553,
       "distinct_files": 951,
       "source_files": 951
-    },
-    {
-      "full_name": "CuteSurtr/erdos-szekeres-lean",
-      "head_sha": "29f6b4dd67c60d9ef274e6400a1a8203cc21cb64",
-      "status": "below_threshold",
-      "default_branch": "main",
-      "stars": 1,
-      "pushed_at": "2026-12-16T20:05:43Z",
-      "formal_files": 3313,
-      "distinct_files": 3001,
-      "source_files": 353
     },
     {
       "full_name": "Dicklesworthstone/franken_lean",
@@ -210,16 +199,16 @@
     },
     {
       "full_name": "KiringYJ/fidelitylib",
-      "head_sha": "ec796f77e181611bc4201e422debd25c582301ab",
+      "head_sha": "77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8",
       "status": "duplicate",
       "default_branch": "main",
       "stars": 2,
-      "pushed_at": "2026-12-28T09:06:04Z",
-      "formal_files": 9545,
-      "distinct_files": 9538,
-      "source_files": 772,
+      "pushed_at": "2026-12-29T06:49:33Z",
+      "formal_files": 9546,
+      "distinct_files": 9539,
+      "source_files": 773,
       "duplicate_of": "KiringYJ/mathlib4",
-      "reference_sha": "ec796f77e181611bc4201e422debd25c582301ab"
+      "reference_sha": "77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8"
     },
     {
       "full_name": "Kuprel/kitaev-bound",
@@ -234,17 +223,17 @@
     },
     {
       "full_name": "Layr-Labs/ecdsafail-lean",
-      "head_sha": "716cb14d5afb41d39b8739c2c36689b638cbeb26",
+      "head_sha": "08adfe1bf57318f871cb0b1d0c9108f09ae3840d",
       "status": "review_overlap",
       "default_branch": "master",
       "stars": 1,
-      "pushed_at": "2026-12-28T23:05:30Z",
+      "pushed_at": "2026-12-29T11:57:55Z",
       "formal_files": 1588,
       "distinct_files": 1588,
       "source_files": 1588,
       "overlaps": "VerifiedQC/ECDSAAdd",
       "reference_sha": "bea18783e4274c82631606edcaac969477907715",
-      "estimated_jaccard": 1.0
+      "estimated_jaccard": 0.984375
     },
     {
       "full_name": "LucDuponcheelAtGitHub/formal-conjectures",
@@ -451,16 +440,16 @@
     },
     {
       "full_name": "YIMENGLAOSHI/TOE-SYLVA",
-      "head_sha": "d6a314e475d3cf19d5fc6dfbba788415abc4cacd",
+      "head_sha": "a8d4ae8217c58959137a1245da9a751a60961739",
       "status": "duplicate",
       "default_branch": "main",
-      "stars": 4,
-      "pushed_at": "2026-12-23T10:58:03Z",
+      "stars": 0,
+      "pushed_at": null,
       "formal_files": 22453,
       "distinct_files": 22447,
       "source_files": 22243,
       "duplicate_of": "yimeng2026/TOE-SYLVA",
-      "reference_sha": "d6a314e475d3cf19d5fc6dfbba788415abc4cacd"
+      "reference_sha": "a8d4ae8217c58959137a1245da9a751a60961739"
     },
     {
       "full_name": "aaddbda/collatz-explicit-density-e146",
@@ -744,16 +733,16 @@
     },
     {
       "full_name": "dtq1997/polygon-dissection",
-      "head_sha": "a9b9c12abca36a8688124c58022606ac1e5c1341",
+      "head_sha": "8e810ecad860ca72449ed6d233bb2cb40adda761",
       "status": "duplicate",
       "default_branch": "main",
-      "stars": 15,
-      "pushed_at": "2026-12-28T23:09:34Z",
-      "formal_files": 660,
-      "distinct_files": 660,
-      "source_files": 660,
+      "stars": 37,
+      "pushed_at": "2026-12-29T09:40:55Z",
+      "formal_files": 744,
+      "distinct_files": 744,
+      "source_files": 744,
       "duplicate_of": "dtq1997/regular-polygons-in-four",
-      "reference_sha": "a9b9c12abca36a8688124c58022606ac1e5c1341"
+      "reference_sha": "8e810ecad860ca72449ed6d233bb2cb40adda761"
     },
     {
       "full_name": "edemaine/lean-rubik",
@@ -832,6 +821,19 @@
       "estimated_jaccard": 0.96875
     },
     {
+      "full_name": "fireflySentinel-experiments/wp-open-math-problem-llm-experiment",
+      "head_sha": "fb7e396b3fcfaf05c525caa4134444074d5e1360",
+      "status": "duplicate",
+      "default_branch": "main",
+      "stars": 2,
+      "pushed_at": "2026-12-29T01:07:12Z",
+      "formal_files": 779,
+      "distinct_files": 778,
+      "source_files": 778,
+      "duplicate_of": "FireflySentinel/wp-open-math-problem-llm-experiment",
+      "reference_sha": "fb7e396b3fcfaf05c525caa4134444074d5e1360"
+    },
+    {
       "full_name": "flamingoponderado/init-e",
       "head_sha": "6a33cd05291fad613086df258825496a3ba32660",
       "status": "review_overlap",
@@ -880,8 +882,8 @@
       "distinct_files": 8683,
       "source_files": 8649,
       "overlaps": "leanprover/lean4",
-      "reference_sha": "d3bf6e3a6a61e33e21410842edd62918cc5b4741",
-      "estimated_jaccard": 1.0
+      "reference_sha": "266749700081d2dbdfe4140656e4c027d95ad370",
+      "estimated_jaccard": 0.96875
     },
     {
       "full_name": "gitlab.inria.fr:yisun/lean4",
@@ -894,8 +896,8 @@
       "distinct_files": 8683,
       "source_files": 8649,
       "overlaps": "leanprover/lean4",
-      "reference_sha": "d3bf6e3a6a61e33e21410842edd62918cc5b4741",
-      "estimated_jaccard": 1.0
+      "reference_sha": "266749700081d2dbdfe4140656e4c027d95ad370",
+      "estimated_jaccard": 0.96875
     },
     {
       "full_name": "gmboquet/geolean",
@@ -928,7 +930,7 @@
       "status": "duplicate",
       "default_branch": "main",
       "stars": 5,
-      "pushed_at": "2026-12-28T15:44:11Z",
+      "pushed_at": "2026-12-29T09:05:52Z",
       "formal_files": 203,
       "distinct_files": 203,
       "source_files": 203,
@@ -945,7 +947,7 @@
       "formal_files": 27952,
       "distinct_files": 27025,
       "source_files": 27025,
-      "failed_rechecks": 56
+      "failed_rechecks": 57
     },
     {
       "full_name": "huaxiin/huaxin_math_lab",
@@ -1213,17 +1215,16 @@
     },
     {
       "full_name": "momota1029/yuami",
-      "head_sha": "1bc8a976fdc1a2d93c1b26cc44b4a96f1f55bed5",
-      "status": "review_overlap",
+      "head_sha": "387cc2aa39e981478a600653d98eb1eec28e90f5",
+      "status": "duplicate",
       "default_branch": "main",
       "stars": 7,
-      "pushed_at": "2026-12-29T00:28:23Z",
-      "formal_files": 3378,
-      "distinct_files": 3378,
-      "source_files": 3378,
-      "overlaps": "momota1029/yulang",
-      "reference_sha": "2b6e0a0cfd8c77b6629f68b9ef1cbbccc3c0fdb6",
-      "estimated_jaccard": 1.0
+      "pushed_at": "2026-12-29T12:16:49Z",
+      "formal_files": 3400,
+      "distinct_files": 3400,
+      "source_files": 3400,
+      "duplicate_of": "momota1029/yulang",
+      "reference_sha": "387cc2aa39e981478a600653d98eb1eec28e90f5"
     },
     {
       "full_name": "pawelmalmyga-ai/EndpointCoordinate",
@@ -1336,16 +1337,16 @@
     },
     {
       "full_name": "signal-y-observatory/affinity-affine-mapper",
-      "head_sha": "2a6374f0d2642c43390f43f3ecdcc645470f8b07",
+      "head_sha": "6cbde482d91458d41048bf9eaa407a79b6807b5b",
       "status": "duplicate",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-28T18:41:46Z",
-      "formal_files": 796,
-      "distinct_files": 796,
-      "source_files": 689,
+      "pushed_at": "2026-12-29T07:54:36Z",
+      "formal_files": 802,
+      "distinct_files": 802,
+      "source_files": 695,
       "duplicate_of": "signal-y-observatory/signal-y-observatory",
-      "reference_sha": "2a6374f0d2642c43390f43f3ecdcc645470f8b07"
+      "reference_sha": "6cbde482d91458d41048bf9eaa407a79b6807b5b"
     },
     {
       "full_name": "sortforge/sortforge",
@@ -1468,16 +1469,30 @@
     },
     {
       "full_name": "swva-technologies/seLe4n",
-      "head_sha": "041a16f92017ec703a86d91cf476c454ce8c2f2a",
+      "head_sha": "3ddcaa7ea0b382236da1aff857b5418733beac55",
       "status": "duplicate",
       "default_branch": "main",
       "stars": 26,
-      "pushed_at": "2026-12-29T00:19:26Z",
-      "formal_files": 897,
-      "distinct_files": 897,
-      "source_files": 897,
+      "pushed_at": "2026-12-29T12:11:56Z",
+      "formal_files": 903,
+      "distinct_files": 903,
+      "source_files": 903,
       "duplicate_of": "hatter6822/seLe4n",
-      "reference_sha": "041a16f92017ec703a86d91cf476c454ce8c2f2a"
+      "reference_sha": "3ddcaa7ea0b382236da1aff857b5418733beac55"
+    },
+    {
+      "full_name": "tangentproofs/fourcolor-lean",
+      "head_sha": "bdabd0f6aefc6679f0b84aad8b5576cb8ba5a687",
+      "status": "review_overlap",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "formal_files": 517,
+      "distinct_files": 517,
+      "source_files": 517,
+      "overlaps": "corun1024/4ct",
+      "reference_sha": "3db71e0a786a1f19be04c5266fe3d06fed216885",
+      "estimated_jaccard": 0.953125
     },
     {
       "full_name": "tavisrudd/othello",
@@ -1551,17 +1566,16 @@
     },
     {
       "full_name": "wyve-lang/wyve",
-      "head_sha": "5c66c1e94218112c35e6dd8a770c8a548f04520b",
-      "status": "review_overlap",
+      "head_sha": "703a68d8524c3902f9164f61714f6d676a3b025a",
+      "status": "duplicate",
       "default_branch": "develop",
       "stars": 1,
-      "pushed_at": "2026-12-29T00:33:14Z",
-      "formal_files": 71,
-      "distinct_files": 71,
-      "source_files": 71,
-      "overlaps": "O6lvl4/wyve",
-      "reference_sha": "73f167c64214486c41fccf5c1950cdbcb680ac70",
-      "estimated_jaccard": 0.875
+      "pushed_at": "2026-12-29T12:16:18Z",
+      "formal_files": 77,
+      "distinct_files": 77,
+      "source_files": 77,
+      "duplicate_of": "O6lvl4/wyve",
+      "reference_sha": "703a68d8524c3902f9164f61714f6d676a3b025a"
     },
     {
       "full_name": "yang-mills-group/YM",
