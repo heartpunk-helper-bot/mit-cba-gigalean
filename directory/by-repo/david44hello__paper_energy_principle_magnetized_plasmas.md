@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_energy_principle_magnetized_plasmas
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2d6d82ce85cc71b3eabfa65c178d86631733965c`
-- **Formal Proof Files:** `75` (out of `114` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `47cd6db6d440409d39a079f9fd9b4a5f233e8bde`
+- **Formal Proof Files:** `75` (out of `125` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_energy_principle_magnetized_plasmas.jsonl.gz` (973 B)
-- **Upstream Git Size:** `2.25 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:56:33Z`
+- **Upstream Git Size:** `3.31 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T03:22:49Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — An energy principle for magnetized plasmas at any amplitude.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_energy_principle_magnetized
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/PlasmaEnergy.lean`](https://github.com/david44hello/paper_energy_principle_magnetized_plasmas/blob/2d6d82ce85cc71b3eabfa65c178d86631733965c/lean/PlasmaEnergy.lean)
-- `tactics-meta-infrastructure`: [`lean/PlasmaEnergy/Calibration.lean`](https://github.com/david44hello/paper_energy_principle_magnetized_plasmas/blob/2d6d82ce85cc71b3eabfa65c178d86631733965c/lean/PlasmaEnergy/Calibration.lean)
-- `tactics-meta-infrastructure`: [`lean/PlasmaEnergy/Certificate.lean`](https://github.com/david44hello/paper_energy_principle_magnetized_plasmas/blob/2d6d82ce85cc71b3eabfa65c178d86631733965c/lean/PlasmaEnergy/Certificate.lean)
+- `tactics-meta-infrastructure`: [`lean/PlasmaEnergy.lean`](https://github.com/david44hello/paper_energy_principle_magnetized_plasmas/blob/47cd6db6d440409d39a079f9fd9b4a5f233e8bde/lean/PlasmaEnergy.lean)
+- `tactics-meta-infrastructure`: [`lean/PlasmaEnergy/Calibration.lean`](https://github.com/david44hello/paper_energy_principle_magnetized_plasmas/blob/47cd6db6d440409d39a079f9fd9b4a5f233e8bde/lean/PlasmaEnergy/Calibration.lean)
+- `tactics-meta-infrastructure`: [`lean/PlasmaEnergy/Certificate.lean`](https://github.com/david44hello/paper_energy_principle_magnetized_plasmas/blob/47cd6db6d440409d39a079f9fd9b4a5f233e8bde/lean/PlasmaEnergy/Certificate.lean)

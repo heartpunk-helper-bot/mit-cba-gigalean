@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `69bf12089b7e28ceefda4abbae8b7a684d76b169`
 - **Formal Proof Files:** `42` (out of `67` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wbrassem__standing-wave-spacetime.jsonl.gz` (722 B)
-- **Upstream Git Size:** `24.82 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T19:50:50Z`
+- **Upstream Git Size:** `24.86 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T03:59:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

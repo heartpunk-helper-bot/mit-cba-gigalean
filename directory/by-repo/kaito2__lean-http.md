@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `56b7523bc2e194843a035cbdb99679628523b320`
 - **Formal Proof Files:** `12` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kaito2__lean-http.jsonl.gz` (339 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `26.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-02-15T14:48:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

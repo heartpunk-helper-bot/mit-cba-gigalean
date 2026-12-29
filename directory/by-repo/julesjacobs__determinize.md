@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `98db06116e35e820de39473d420708a388e57ead`
 - **Formal Proof Files:** `187` (out of `732` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/julesjacobs__determinize.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.46 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-15T03:05:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

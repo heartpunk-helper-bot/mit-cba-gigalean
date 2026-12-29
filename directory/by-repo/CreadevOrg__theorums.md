@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/CreadevOrg/theorums
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3f0d98a3097b5fb891bc9ff4737977735480e4dd`
-- **Formal Proof Files:** `78` (out of `853` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `bdd45830f717d195e1007b70057e28a708562813`
+- **Formal Proof Files:** `78` (out of `870` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CreadevOrg__theorums.jsonl.gz` (835 B)
-- **Upstream Git Size:** `1.30 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:06:53Z`
+- **Upstream Git Size:** `1.38 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:03:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch CreadevOrg/theorums --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`threads/packing-arena/cirincir-2-lower-bound/Proof.lean`](https://github.com/CreadevOrg/theorums/blob/3f0d98a3097b5fb891bc9ff4737977735480e4dd/threads/packing-arena/cirincir-2-lower-bound/Proof.lean)
-- `formalized-papers-general`: [`threads/packing-arena/cirincir-2-lower-bound/statement.lean`](https://github.com/CreadevOrg/theorums/blob/3f0d98a3097b5fb891bc9ff4737977735480e4dd/threads/packing-arena/cirincir-2-lower-bound/statement.lean)
-- `formalized-papers-general`: [`threads/packing-arena/cirincir-2-optimal/Proof.lean`](https://github.com/CreadevOrg/theorums/blob/3f0d98a3097b5fb891bc9ff4737977735480e4dd/threads/packing-arena/cirincir-2-optimal/Proof.lean)
+- `formalized-papers-general`: [`threads/packing-arena/cirincir-2-lower-bound/Proof.lean`](https://github.com/CreadevOrg/theorums/blob/bdd45830f717d195e1007b70057e28a708562813/threads/packing-arena/cirincir-2-lower-bound/Proof.lean)
+- `formalized-papers-general`: [`threads/packing-arena/cirincir-2-lower-bound/statement.lean`](https://github.com/CreadevOrg/theorums/blob/bdd45830f717d195e1007b70057e28a708562813/threads/packing-arena/cirincir-2-lower-bound/statement.lean)
+- `formalized-papers-general`: [`threads/packing-arena/cirincir-2-optimal/Proof.lean`](https://github.com/CreadevOrg/theorums/blob/bdd45830f717d195e1007b70057e28a708562813/threads/packing-arena/cirincir-2-optimal/Proof.lean)

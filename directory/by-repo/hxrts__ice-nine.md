@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `11097e0422518981f397c4d1b45001b8bc0062d9`
 - **Formal Proof Files:** `74` (out of `99` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hxrts__ice-nine.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.40 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `2025-12-21T10:35:52Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

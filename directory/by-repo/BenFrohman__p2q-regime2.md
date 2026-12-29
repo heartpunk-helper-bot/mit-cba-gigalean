@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/BenFrohman/p2q-regime2
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2efaae9c867b50553ba600251257bba44eedcb8b`
-- **Formal Proof Files:** `118` (out of `167` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `46e265c2e11dd7799b8b0761032b46e6a75bb50e`
+- **Formal Proof Files:** `118` (out of `170` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__p2q-regime2.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `1.35 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-12-27T12:49:11Z`
+- **Upstream Git Size:** `1.45 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-12-29T08:54:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,6 +34,6 @@ python3 scripts/gigalean.py fetch BenFrohman/p2q-regime2 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`AbundancyCeiling.lean`](https://github.com/BenFrohman/p2q-regime2/blob/2efaae9c867b50553ba600251257bba44eedcb8b/AbundancyCeiling.lean)
-- `formalized-papers-general`: [`AbundancyCeilingAxioms.lean`](https://github.com/BenFrohman/p2q-regime2/blob/2efaae9c867b50553ba600251257bba44eedcb8b/AbundancyCeilingAxioms.lean)
-- `formalized-papers-general`: [`Axioms.lean`](https://github.com/BenFrohman/p2q-regime2/blob/2efaae9c867b50553ba600251257bba44eedcb8b/Axioms.lean)
+- `formalized-papers-general`: [`AbundancyCeiling.lean`](https://github.com/BenFrohman/p2q-regime2/blob/46e265c2e11dd7799b8b0761032b46e6a75bb50e/AbundancyCeiling.lean)
+- `formalized-papers-general`: [`AbundancyCeilingAxioms.lean`](https://github.com/BenFrohman/p2q-regime2/blob/46e265c2e11dd7799b8b0761032b46e6a75bb50e/AbundancyCeilingAxioms.lean)
+- `formalized-papers-general`: [`Axioms.lean`](https://github.com/BenFrohman/p2q-regime2/blob/46e265c2e11dd7799b8b0761032b46e6a75bb50e/Axioms.lean)

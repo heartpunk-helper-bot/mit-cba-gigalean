@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `45` (out of `75` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DICTOR-Master__goldberg-revisited-tetrahedra-lean.jsonl.gz` (693 B)
 - **Upstream Git Size:** `399.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-24T20:47:08Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-29T12:15:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Goldberg Revisited (including Hill); the Tetrahedra.
 
 ## Agent Commands

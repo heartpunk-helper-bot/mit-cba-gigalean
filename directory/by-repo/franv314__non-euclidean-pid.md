@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `087a99dc84ea7f0f70f614556f02111df63dd103`
 - **Formal Proof Files:** `5` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/franv314__non-euclidean-pid.jsonl.gz` (221 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.17.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `225.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.17.0-rc1` | **Last Pushed:** `2026-07-25T15:26:11Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

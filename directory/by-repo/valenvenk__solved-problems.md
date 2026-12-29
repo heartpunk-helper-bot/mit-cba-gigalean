@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `64604fb0c9f8387a80ac2308505d8d4777dcea42`
 - **Formal Proof Files:** `165` (out of `1,989` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/valenvenk__solved-problems.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `43.00 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `43.22 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:09:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

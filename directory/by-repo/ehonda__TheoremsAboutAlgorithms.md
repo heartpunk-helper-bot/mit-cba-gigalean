@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a8d8a946f0e34dd987996f1f7f209bf61a598a72`
 - **Formal Proof Files:** `13` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ehonda__TheoremsAboutAlgorithms.jsonl.gz` (366 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.5.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `152.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.5.0-rc1` | **Last Pushed:** `2024-10-10T23:10:12Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

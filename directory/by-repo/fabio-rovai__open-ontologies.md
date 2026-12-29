@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2a9cc55f34f0f80c442fd33328fdbafca14a3572`
 - **Formal Proof Files:** `86` (out of `3,159` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fabio-rovai__open-ontologies.jsonl.gz` (989 B)
-- **Upstream Git Size:** `242.37 MB` | **Stars:** `3,612` | **License:** `MIT`
+- **Upstream Git Size:** `242.37 MB` | **Stars:** `3,616` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T21:01:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

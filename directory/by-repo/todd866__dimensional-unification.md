@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/todd866__dimensional-unification.jsonl.gz` (227 B)
 - **Upstream Git Size:** `4.71 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T15:02:11Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T17:31:56Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

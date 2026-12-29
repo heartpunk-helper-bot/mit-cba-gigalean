@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e2455cf0536660c64081a55421de9cf27b6bbc1f`
 - **Formal Proof Files:** `22` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Fletterio__C-compiler.jsonl.gz` (525 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `381.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-03-25T00:27:28Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

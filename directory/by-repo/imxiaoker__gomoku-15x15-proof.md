@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e5c1216c559f7db8bcb8df565b829e6a0eec6c0b`
 - **Formal Proof Files:** `140` (out of `1,772` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/imxiaoker__gomoku-15x15-proof.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `38.37 MB` | **Stars:** `5` | **License:** `MIT`
+- **Upstream Git Size:** `38.37 MB` | **Stars:** `6` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-17T04:02:08Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `306` (out of `1,366` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DRAGGON-Lab__MicroSimulator.jsonl.gz` (3.8 KB)
 - **Upstream Git Size:** `23.09 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:31:28Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:20:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

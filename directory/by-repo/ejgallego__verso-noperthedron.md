@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `016d77c4783040567c46c72c9a12443f5dc09510`
 - **Formal Proof Files:** `17` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ejgallego__verso-noperthedron.jsonl.gz` (382 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `397.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T02:59:29Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/fibonacci-sum-permutations
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3513495f1a08291ca813b5a4d570156914cd6d7c`
+- **Pinned Commit (`main`):** `5bca7c65af8d35eb01de19ad25716f8463711ec1`
 - **Formal Proof Files:** `10` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__fibonacci-sum-permutations.jsonl.gz` (283 B)
-- **Upstream Git Size:** `162.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T21:48:24Z`
+- **Upstream Git Size:** `176.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T08:23:21Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Uniqueness Characterization of Fibonacci-Sum Permutations (Layman's Conjecture / Hajnal Conjecture 1).
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/fibonacci-sum-permutations --d
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/fibonacci-sum-permutations/blob/3513495f1a08291ca813b5a4d570156914cd6d7c/Challenge.lean)
-- `combinatorics`: [`FibSumPerm.lean`](https://github.com/mathdiscoveries/fibonacci-sum-permutations/blob/3513495f1a08291ca813b5a4d570156914cd6d7c/FibSumPerm.lean)
-- `combinatorics`: [`FibSumPerm/Defs.lean`](https://github.com/mathdiscoveries/fibonacci-sum-permutations/blob/3513495f1a08291ca813b5a4d570156914cd6d7c/FibSumPerm/Defs.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/fibonacci-sum-permutations/blob/5bca7c65af8d35eb01de19ad25716f8463711ec1/Challenge.lean)
+- `combinatorics`: [`FibSumPerm.lean`](https://github.com/mathdiscoveries/fibonacci-sum-permutations/blob/5bca7c65af8d35eb01de19ad25716f8463711ec1/FibSumPerm.lean)
+- `combinatorics`: [`FibSumPerm/Defs.lean`](https://github.com/mathdiscoveries/fibonacci-sum-permutations/blob/5bca7c65af8d35eb01de19ad25716f8463711ec1/FibSumPerm/Defs.lean)

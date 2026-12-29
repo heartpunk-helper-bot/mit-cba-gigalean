@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `28` (out of `55` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lfglabs-dev__lean-sys.jsonl.gz` (448 B)
 - **Upstream Git Size:** `594.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-21T19:45:10Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T09:36:19Z`
 - **Notes:** Standalone verified systems and wire runtime for Lean 4 (POSIX, WAL/CAS/LSM storage, ShmRing IPC, HTTP/1.1, Landlock).
 
 ## Agent Commands

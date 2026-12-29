@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/GhoulRabbit/computable-mad-tree
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `69022872f0af91fca42a27fece852677aa204795`
-- **Formal Proof Files:** `16` (out of `29` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `f608ad301cd04c499ab628288e3ec574c43f3fc7`
+- **Formal Proof Files:** `16` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GhoulRabbit__computable-mad-tree.jsonl.gz` (328 B)
 - **Upstream Git Size:** `861.0 KB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T03:14:09Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:52:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch GhoulRabbit/computable-mad-tree --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/MadBits.lean`](https://github.com/GhoulRabbit/computable-mad-tree/blob/69022872f0af91fca42a27fece852677aa204795/lean/MadBits.lean)
-- `tactics-meta-infrastructure`: [`lean/MadBlocks.lean`](https://github.com/GhoulRabbit/computable-mad-tree/blob/69022872f0af91fca42a27fece852677aa204795/lean/MadBlocks.lean)
-- `tactics-meta-infrastructure`: [`lean/MadClosed.lean`](https://github.com/GhoulRabbit/computable-mad-tree/blob/69022872f0af91fca42a27fece852677aa204795/lean/MadClosed.lean)
+- `tactics-meta-infrastructure`: [`lean/MadBits.lean`](https://github.com/GhoulRabbit/computable-mad-tree/blob/f608ad301cd04c499ab628288e3ec574c43f3fc7/lean/MadBits.lean)
+- `tactics-meta-infrastructure`: [`lean/MadBlocks.lean`](https://github.com/GhoulRabbit/computable-mad-tree/blob/f608ad301cd04c499ab628288e3ec574c43f3fc7/lean/MadBlocks.lean)
+- `tactics-meta-infrastructure`: [`lean/MadClosed.lean`](https://github.com/GhoulRabbit/computable-mad-tree/blob/f608ad301cd04c499ab628288e3ec574c43f3fc7/lean/MadClosed.lean)

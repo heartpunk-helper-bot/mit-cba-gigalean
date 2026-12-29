@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f0e1dfeb414f436659683721cc48fdef1b0b78c8`
 - **Formal Proof Files:** `18` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GihanMarasinghaOrg__modern-maths-game4.jsonl.gz` (435 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `26.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `2024-07-25T15:47:24Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

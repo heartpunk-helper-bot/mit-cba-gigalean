@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `52ecacb97a98ecb1b05f66d53dc4648fe476b991`
 - **Formal Proof Files:** `152` (out of `224` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SurmountSystems__specs.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `21.57 MB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `22.52 MB` | **Stars:** `3` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:57:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

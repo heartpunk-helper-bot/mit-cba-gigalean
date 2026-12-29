@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `370ad9dc538dfe1b1f493280c0b5e19788f9b5be`
 - **Formal Proof Files:** `33` (out of `61` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kant2002__lean_samples.jsonl.gz` (585 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `47.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-09-23T12:34:39Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

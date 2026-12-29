@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_stiffness_limit_of_matter
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8a22855efbe490f0bcabb733b0aa891586dc5f0c`
-- **Formal Proof Files:** `48` (out of `89` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `5ec9fe74a396476d71a69f47a3bee55b1fa75dba`
+- **Formal Proof Files:** `48` (out of `96` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_stiffness_limit_of_matter.jsonl.gz` (711 B)
-- **Upstream Git Size:** `1.51 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T18:41:24Z`
+- **Upstream Git Size:** `2.31 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T03:22:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — How stiff matter made of electrons and nuclei can be: a concavity law and its limits for bulk, shear and stars.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_stiffness_limit_of_matter -
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/PrintAxioms.lean`](https://github.com/david44hello/paper_stiffness_limit_of_matter/blob/8a22855efbe490f0bcabb733b0aa891586dc5f0c/lean/PrintAxioms.lean)
-- `tactics-meta-infrastructure`: [`lean/RegistryChallenge.lean`](https://github.com/david44hello/paper_stiffness_limit_of_matter/blob/8a22855efbe490f0bcabb733b0aa891586dc5f0c/lean/RegistryChallenge.lean)
-- `tactics-meta-infrastructure`: [`lean/RegistrySolution.lean`](https://github.com/david44hello/paper_stiffness_limit_of_matter/blob/8a22855efbe490f0bcabb733b0aa891586dc5f0c/lean/RegistrySolution.lean)
+- `tactics-meta-infrastructure`: [`lean/PrintAxioms.lean`](https://github.com/david44hello/paper_stiffness_limit_of_matter/blob/5ec9fe74a396476d71a69f47a3bee55b1fa75dba/lean/PrintAxioms.lean)
+- `tactics-meta-infrastructure`: [`lean/RegistryChallenge.lean`](https://github.com/david44hello/paper_stiffness_limit_of_matter/blob/5ec9fe74a396476d71a69f47a3bee55b1fa75dba/lean/RegistryChallenge.lean)
+- `tactics-meta-infrastructure`: [`lean/RegistrySolution.lean`](https://github.com/david44hello/paper_stiffness_limit_of_matter/blob/5ec9fe74a396476d71a69f47a3bee55b1fa75dba/lean/RegistrySolution.lean)

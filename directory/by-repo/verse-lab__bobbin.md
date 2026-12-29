@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `02ee9dee853eeebfc961c42d59e2084d147497d7`
 - **Formal Proof Files:** `36` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/verse-lab__bobbin.jsonl.gz` (654 B)
-- **Upstream Git Size:** `89.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `89.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T15:16:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

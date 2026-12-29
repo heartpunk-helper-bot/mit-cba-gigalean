@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/curling-number-conjecture-partial
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f7cceec0a96f1c9aee5d8eb23b835b5f141ccb2b`
+- **Pinned Commit (`main`):** `681a86b4e4fa15104fa9df74ecf1c10b2e741598`
 - **Formal Proof Files:** `69` (out of `92` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__curling-number-conjecture-partial.jsonl.gz` (931 B)
-- **Upstream Git Size:** `266.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T16:04:35Z`
+- **Upstream Git Size:** `280.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T01:02:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Curling Number Conjecture: Partial Results on Seed Families, Recurrent Words and Power Bounds.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/curling-number-conjecture-part
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/mathdiscoveries/curling-number-conjecture-partial/blob/f7cceec0a96f1c9aee5d8eb23b835b5f141ccb2b/Challenge.lean)
-- `tactics-meta-infrastructure`: [`CurlingNumberPartial.lean`](https://github.com/mathdiscoveries/curling-number-conjecture-partial/blob/f7cceec0a96f1c9aee5d8eb23b835b5f141ccb2b/CurlingNumberPartial.lean)
-- `tactics-meta-infrastructure`: [`CurlingNumberPartial/Bank/BinaryRunHasCrossingCube.lean`](https://github.com/mathdiscoveries/curling-number-conjecture-partial/blob/f7cceec0a96f1c9aee5d8eb23b835b5f141ccb2b/CurlingNumberPartial/Bank/BinaryRunHasCrossingCube.lean)
+- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/mathdiscoveries/curling-number-conjecture-partial/blob/681a86b4e4fa15104fa9df74ecf1c10b2e741598/Challenge.lean)
+- `tactics-meta-infrastructure`: [`CurlingNumberPartial.lean`](https://github.com/mathdiscoveries/curling-number-conjecture-partial/blob/681a86b4e4fa15104fa9df74ecf1c10b2e741598/CurlingNumberPartial.lean)
+- `tactics-meta-infrastructure`: [`CurlingNumberPartial/Bank/BinaryRunHasCrossingCube.lean`](https://github.com/mathdiscoveries/curling-number-conjecture-partial/blob/681a86b4e4fa15104fa9df74ecf1c10b2e741598/CurlingNumberPartial/Bank/BinaryRunHasCrossingCube.lean)

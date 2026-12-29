@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/calibrated-pvg-refinement-paradox
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c297604e745e88619d4a2d1107c7b55d6654b58c`
+- **Pinned Commit (`main`):** `adcf7ea7e7315efc2092f0f52cf60513a54e8d4f`
 - **Formal Proof Files:** `10` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__calibrated-pvg-refinement-paradox.jsonl.gz` (298 B)
 - **Upstream Git Size:** `154.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/calibrated-pvg-refinement-para
 
 ## Sample Module Links (Pinned SHA)
 
-- `information-game-theory`: [`CalibratedPvgRefinementParadox.lean`](https://github.com/mathdiscoveries/calibrated-pvg-refinement-paradox/blob/c297604e745e88619d4a2d1107c7b55d6654b58c/CalibratedPvgRefinementParadox.lean)
-- `information-game-theory`: [`CalibratedPvgRefinementParadox/Commitment.lean`](https://github.com/mathdiscoveries/calibrated-pvg-refinement-paradox/blob/c297604e745e88619d4a2d1107c7b55d6654b58c/CalibratedPvgRefinementParadox/Commitment.lean)
-- `information-game-theory`: [`CalibratedPvgRefinementParadox/Defs.lean`](https://github.com/mathdiscoveries/calibrated-pvg-refinement-paradox/blob/c297604e745e88619d4a2d1107c7b55d6654b58c/CalibratedPvgRefinementParadox/Defs.lean)
+- `information-game-theory`: [`CalibratedPvgRefinementParadox.lean`](https://github.com/mathdiscoveries/calibrated-pvg-refinement-paradox/blob/adcf7ea7e7315efc2092f0f52cf60513a54e8d4f/CalibratedPvgRefinementParadox.lean)
+- `information-game-theory`: [`CalibratedPvgRefinementParadox/Commitment.lean`](https://github.com/mathdiscoveries/calibrated-pvg-refinement-paradox/blob/adcf7ea7e7315efc2092f0f52cf60513a54e8d4f/CalibratedPvgRefinementParadox/Commitment.lean)
+- `information-game-theory`: [`CalibratedPvgRefinementParadox/Defs.lean`](https://github.com/mathdiscoveries/calibrated-pvg-refinement-paradox/blob/adcf7ea7e7315efc2092f0f52cf60513a54e8d4f/CalibratedPvgRefinementParadox/Defs.lean)

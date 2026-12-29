@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Qedium/lean-techcore
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f999e31267514dd3e99be0c0fe40118289630bd8`
+- **Pinned Commit (`main`):** `38572716b17693d837e27736f8e0d67370de0af1`
 - **Formal Proof Files:** `10` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Qedium__lean-techcore.jsonl.gz` (299 B)
-- **Upstream Git Size:** `435.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T11:47:33Z`
+- **Upstream Git Size:** `340.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T03:59:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch Qedium/lean-techcore --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`TechCore/Analysis/Nonstandard.lean`](https://github.com/Qedium/lean-techcore/blob/f999e31267514dd3e99be0c0fe40118289630bd8/TechCore/Analysis/Nonstandard.lean)
-- `analysis`: [`TechCore/Analysis/Nonstandard/Calculus.lean`](https://github.com/Qedium/lean-techcore/blob/f999e31267514dd3e99be0c0fe40118289630bd8/TechCore/Analysis/Nonstandard/Calculus.lean)
-- `analysis`: [`TechCore/Analysis/Nonstandard/Hypernat.lean`](https://github.com/Qedium/lean-techcore/blob/f999e31267514dd3e99be0c0fe40118289630bd8/TechCore/Analysis/Nonstandard/Hypernat.lean)
-- `formalized-papers-general`: [`TechCore.lean`](https://github.com/Qedium/lean-techcore/blob/f999e31267514dd3e99be0c0fe40118289630bd8/TechCore.lean)
-- `formalized-papers-general`: [`TechCore/Audit.lean`](https://github.com/Qedium/lean-techcore/blob/f999e31267514dd3e99be0c0fe40118289630bd8/TechCore/Audit.lean)
-- `formalized-papers-general`: [`TechCore/SpecCheck.lean`](https://github.com/Qedium/lean-techcore/blob/f999e31267514dd3e99be0c0fe40118289630bd8/TechCore/SpecCheck.lean)
+- `analysis`: [`TechCore/Analysis/Nonstandard.lean`](https://github.com/Qedium/lean-techcore/blob/38572716b17693d837e27736f8e0d67370de0af1/TechCore/Analysis/Nonstandard.lean)
+- `analysis`: [`TechCore/Analysis/Nonstandard/Calculus.lean`](https://github.com/Qedium/lean-techcore/blob/38572716b17693d837e27736f8e0d67370de0af1/TechCore/Analysis/Nonstandard/Calculus.lean)
+- `analysis`: [`TechCore/Analysis/Nonstandard/Hypernat.lean`](https://github.com/Qedium/lean-techcore/blob/38572716b17693d837e27736f8e0d67370de0af1/TechCore/Analysis/Nonstandard/Hypernat.lean)
+- `formalized-papers-general`: [`TechCore.lean`](https://github.com/Qedium/lean-techcore/blob/38572716b17693d837e27736f8e0d67370de0af1/TechCore.lean)
+- `formalized-papers-general`: [`TechCore/Audit.lean`](https://github.com/Qedium/lean-techcore/blob/38572716b17693d837e27736f8e0d67370de0af1/TechCore/Audit.lean)
+- `formalized-papers-general`: [`TechCore/SpecCheck.lean`](https://github.com/Qedium/lean-techcore/blob/38572716b17693d837e27736f8e0d67370de0af1/TechCore/SpecCheck.lean)

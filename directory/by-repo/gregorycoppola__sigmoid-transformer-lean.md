@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `28e1918b14d0070f409a796dd36a328e112ed15d`
 - **Formal Proof Files:** `11` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gregorycoppola__sigmoid-transformer-lean.jsonl.gz` (314 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.3.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `122.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.3.0` | **Last Pushed:** `2026-03-16T22:45:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

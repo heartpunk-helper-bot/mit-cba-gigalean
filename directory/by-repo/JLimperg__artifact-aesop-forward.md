@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8d4bf2c30dc0eb35e3dca613a9c0f701ea5ffcff`
 - **Formal Proof Files:** `19` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JLimperg__artifact-aesop-forward.jsonl.gz` (368 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `822.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-01-09T08:05:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ace5e87736f0a9fae990fe749d8a1ae30f1245d0`
 - **Formal Proof Files:** `16` (out of `598` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hyperpolymath__valence-shell.jsonl.gz` (390 B)
-- **Upstream Git Size:** `174.06 MB` | **Stars:** `5` | **License:** `MPL-2.0`
+- **Upstream Git Size:** `174.08 MB` | **Stars:** `5` | **License:** `MPL-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:58:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

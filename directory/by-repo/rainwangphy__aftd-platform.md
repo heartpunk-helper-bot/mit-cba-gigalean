@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/rainwangphy/aftd-platform
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `07fecee2815b21c77d4e4f415d8c8df8bee94964`
-- **Formal Proof Files:** `29,429` (out of `44,884` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/rainwangphy__aftd-platform__part01.jsonl.gz`, `index/repos/rainwangphy__aftd-platform__part02.jsonl.gz` (383.9 KB)
+- **Pinned Commit (`main`):** `a47702aa9e7259856b3cfde9536435be8f0f8d93`
+- **Formal Proof Files:** `29,807` (out of `45,307` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/rainwangphy__aftd-platform__part01.jsonl.gz`, `index/repos/rainwangphy__aftd-platform__part02.jsonl.gz` (388.5 KB)
 - **Upstream Git Size:** `4.15 GB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:30:38Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:20:25Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,15 +18,15 @@ python3 scripts/gigalean.py fetch rainwangphy/aftd-platform --dest .cache/checko
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 29,429 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 29,807 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `lean` | 29,429 |
+| `tactics-meta-infrastructure` | `lean` | 29,807 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/AFTD.lean`](https://github.com/rainwangphy/aftd-platform/blob/07fecee2815b21c77d4e4f415d8c8df8bee94964/lean/AFTD.lean)
-- `tactics-meta-infrastructure`: [`lean/AFTD/Kb/Cube11BoxfreeColoringExists.lean`](https://github.com/rainwangphy/aftd-platform/blob/07fecee2815b21c77d4e4f415d8c8df8bee94964/lean/AFTD/Kb/Cube11BoxfreeColoringExists.lean)
-- `tactics-meta-infrastructure`: [`lean/AFTD/Kb/Cube11CyclicBoxfreeColoring.lean`](https://github.com/rainwangphy/aftd-platform/blob/07fecee2815b21c77d4e4f415d8c8df8bee94964/lean/AFTD/Kb/Cube11CyclicBoxfreeColoring.lean)
+- `tactics-meta-infrastructure`: [`lean/AFTD.lean`](https://github.com/rainwangphy/aftd-platform/blob/a47702aa9e7259856b3cfde9536435be8f0f8d93/lean/AFTD.lean)
+- `tactics-meta-infrastructure`: [`lean/AFTD/Kb/Cube11BoxfreeColoringExists.lean`](https://github.com/rainwangphy/aftd-platform/blob/a47702aa9e7259856b3cfde9536435be8f0f8d93/lean/AFTD/Kb/Cube11BoxfreeColoringExists.lean)
+- `tactics-meta-infrastructure`: [`lean/AFTD/Kb/Cube11CyclicBoxfreeColoring.lean`](https://github.com/rainwangphy/aftd-platform/blob/a47702aa9e7259856b3cfde9536435be8f0f8d93/lean/AFTD/Kb/Cube11CyclicBoxfreeColoring.lean)

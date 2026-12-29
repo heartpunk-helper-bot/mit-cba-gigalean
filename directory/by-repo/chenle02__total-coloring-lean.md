@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `118` (out of `204` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chenle02__total-coloring-lean.jsonl.gz` (1.6 KB)
 - **Upstream Git Size:** `691.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-22T07:13:32Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-29T07:13:12Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9704f18ef1ec80c92d3b7464c4b8b12d650dbc22`
 - **Formal Proof Files:** `6` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bsubercaseaux__lean-proofs.jsonl.gz` (264 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.18.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `12.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.18.0-rc1` | **Last Pushed:** `2025-03-19T02:45:41Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

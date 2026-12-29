@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/gosuda/verificable
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7f7a793e71e43358a3e8b27d0ac3873b5d3edfac`
-- **Formal Proof Files:** `17` (out of `138` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/gosuda__verificable.jsonl.gz` (388 B)
-- **Upstream Git Size:** `3.64 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T22:53:54Z`
+- **Pinned Commit (`main`):** `720e048156f20922ffeca34057e3f7a9b9243ea7`
+- **Formal Proof Files:** `22` (out of `275` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/gosuda__verificable.jsonl.gz` (467 B)
+- **Upstream Git Size:** `5.03 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:47:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,20 +18,21 @@ python3 scripts/gigalean.py fetch gosuda/verificable --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 14 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 3 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 15 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 7 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `lean` | 14 |
+| `tactics-meta-infrastructure` | `lean` | 15 |
+| `formalized-papers-general` | `examples` | 4 |
 | `formalized-papers-general` | `ci` | 3 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`ci/AuditTests.lean`](https://github.com/gosuda/verificable/blob/7f7a793e71e43358a3e8b27d0ac3873b5d3edfac/ci/AuditTests.lean)
-- `formalized-papers-general`: [`ci/HeuristicTests.lean`](https://github.com/gosuda/verificable/blob/7f7a793e71e43358a3e8b27d0ac3873b5d3edfac/ci/HeuristicTests.lean)
-- `formalized-papers-general`: [`ci/Witness.lean`](https://github.com/gosuda/verificable/blob/7f7a793e71e43358a3e8b27d0ac3873b5d3edfac/ci/Witness.lean)
-- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/gosuda/verificable/blob/7f7a793e71e43358a3e8b27d0ac3873b5d3edfac/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`lean/Diagnostics.lean`](https://github.com/gosuda/verificable/blob/7f7a793e71e43358a3e8b27d0ac3873b5d3edfac/lean/Diagnostics.lean)
-- `tactics-meta-infrastructure`: [`lean/Vermilion/Metadata.lean`](https://github.com/gosuda/verificable/blob/7f7a793e71e43358a3e8b27d0ac3873b5d3edfac/lean/Vermilion/Metadata.lean)
+- `formalized-papers-general`: [`ci/AuditTests.lean`](https://github.com/gosuda/verificable/blob/720e048156f20922ffeca34057e3f7a9b9243ea7/ci/AuditTests.lean)
+- `formalized-papers-general`: [`ci/HeuristicTests.lean`](https://github.com/gosuda/verificable/blob/720e048156f20922ffeca34057e3f7a9b9243ea7/ci/HeuristicTests.lean)
+- `formalized-papers-general`: [`ci/Witness.lean`](https://github.com/gosuda/verificable/blob/720e048156f20922ffeca34057e3f7a9b9243ea7/ci/Witness.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit.lean`](https://github.com/gosuda/verificable/blob/720e048156f20922ffeca34057e3f7a9b9243ea7/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`lean/Diagnostics.lean`](https://github.com/gosuda/verificable/blob/720e048156f20922ffeca34057e3f7a9b9243ea7/lean/Diagnostics.lean)
+- `tactics-meta-infrastructure`: [`lean/Schedule.lean`](https://github.com/gosuda/verificable/blob/720e048156f20922ffeca34057e3f7a9b9243ea7/lean/Schedule.lean)

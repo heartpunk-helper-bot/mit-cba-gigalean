@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_electromagnetic_energy_limit
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `68821842cf3a045a93d45a192f910504647f18e0`
-- **Formal Proof Files:** `41` (out of `79` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c9bddd618d80a4478c510331574355229b9fb4db`
+- **Formal Proof Files:** `41` (out of `89` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_electromagnetic_energy_limit.jsonl.gz` (611 B)
-- **Upstream Git Size:** `1.21 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T14:13:00Z`
+- **Upstream Git Size:** `1.99 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T03:22:46Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A limit on the energy that electric and magnetic fields can give to a particle in a region of given size.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_electromagnetic_energy_limi
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/HillasLimit.lean`](https://github.com/david44hello/paper_electromagnetic_energy_limit/blob/68821842cf3a045a93d45a192f910504647f18e0/lean/HillasLimit.lean)
-- `tactics-meta-infrastructure`: [`lean/HillasLimit/Defs/Main.lean`](https://github.com/david44hello/paper_electromagnetic_energy_limit/blob/68821842cf3a045a93d45a192f910504647f18e0/lean/HillasLimit/Defs/Main.lean)
-- `tactics-meta-infrastructure`: [`lean/HillasLimit/Paper/Main.lean`](https://github.com/david44hello/paper_electromagnetic_energy_limit/blob/68821842cf3a045a93d45a192f910504647f18e0/lean/HillasLimit/Paper/Main.lean)
+- `tactics-meta-infrastructure`: [`lean/HillasLimit.lean`](https://github.com/david44hello/paper_electromagnetic_energy_limit/blob/c9bddd618d80a4478c510331574355229b9fb4db/lean/HillasLimit.lean)
+- `tactics-meta-infrastructure`: [`lean/HillasLimit/Defs/Main.lean`](https://github.com/david44hello/paper_electromagnetic_energy_limit/blob/c9bddd618d80a4478c510331574355229b9fb4db/lean/HillasLimit/Defs/Main.lean)
+- `tactics-meta-infrastructure`: [`lean/HillasLimit/Paper/Main.lean`](https://github.com/david44hello/paper_electromagnetic_energy_limit/blob/c9bddd618d80a4478c510331574355229b9fb4db/lean/HillasLimit/Paper/Main.lean)

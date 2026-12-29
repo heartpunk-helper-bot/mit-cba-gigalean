@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4ce4c05129788937c70831cfd2aaf123687fb055`
 - **Formal Proof Files:** `12` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/echoumcp1__verified_compiler.jsonl.gz` (280 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.10.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `15.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.10.0` | **Last Pushed:** `2024-10-07T23:50:07Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

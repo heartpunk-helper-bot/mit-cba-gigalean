@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7183c7a315469a63c11f68ba1554556dc3718adb`
 - **Formal Proof Files:** `10` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jeprinz__LeanLambdaLib.jsonl.gz` (268 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `206.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `2026-08-12T19:28:13Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

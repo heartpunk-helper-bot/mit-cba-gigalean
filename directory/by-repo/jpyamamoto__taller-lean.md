@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `082cade406f6db25054d564f87738171bbd6bc59`
 - **Formal Proof Files:** `5` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jpyamamoto__taller-lean.jsonl.gz` (208 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.12.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `6.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.12.0-rc1` | **Last Pushed:** `2024-11-22T18:37:41Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

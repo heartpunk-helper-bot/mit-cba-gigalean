@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f2b5fa2339da1267f570d2a14bae60f80d8165c0`
 - **Formal Proof Files:** `1,523` (out of `3,403` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/YueNing0327__math-archaeology.jsonl.gz` (12.3 KB)
-- **Upstream Git Size:** `23.18 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `23.32 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:54:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

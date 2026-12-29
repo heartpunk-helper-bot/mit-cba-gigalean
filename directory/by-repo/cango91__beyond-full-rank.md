@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8753c7463599eaf6cd60dfe2627854784cbfed53`
 - **Formal Proof Files:** `7` (out of `124` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cango91__beyond-full-rank.jsonl.gz` (286 B)
-- **Upstream Git Size:** `3.71 MB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `3.71 MB` | **Stars:** `4` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T18:47:35Z`
 - **Notes:** Auto-discovered from arXiv:2612.41268 — Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs
 

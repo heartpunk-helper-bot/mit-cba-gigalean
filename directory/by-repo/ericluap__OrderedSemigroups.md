@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d63c01ebf25eb0918dd2967629eadb49fce17fe8`
 - **Formal Proof Files:** `17` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ericluap__OrderedSemigroups.jsonl.gz` (370 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `919.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2025-12-27T01:23:16Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

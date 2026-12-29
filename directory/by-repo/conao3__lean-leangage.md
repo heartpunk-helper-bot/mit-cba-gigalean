@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/conao3/lean-leangage
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `e9c7b1d33aac1ab1dcdba6f7c946d1829824c58e`
+- **Pinned Commit (`master`):** `af6c3350d67c5f224dd93f7f774068e6fceca115`
 - **Formal Proof Files:** `78` (out of `317` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/conao3__lean-leangage.jsonl.gz` (967 B)
-- **Upstream Git Size:** `4.26 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T08:08:15Z`
+- **Upstream Git Size:** `4.29 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T05:04:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch conao3/lean-leangage --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`langs/lean/JsonOracle.lean`](https://github.com/conao3/lean-leangage/blob/e9c7b1d33aac1ab1dcdba6f7c946d1829824c58e/langs/lean/JsonOracle.lean)
-- `tactics-meta-infrastructure`: [`langs/lean/Leangage.lean`](https://github.com/conao3/lean-leangage/blob/e9c7b1d33aac1ab1dcdba6f7c946d1829824c58e/langs/lean/Leangage.lean)
-- `tactics-meta-infrastructure`: [`langs/lean/Leangage/Authz.lean`](https://github.com/conao3/lean-leangage/blob/e9c7b1d33aac1ab1dcdba6f7c946d1829824c58e/langs/lean/Leangage/Authz.lean)
-- `tensors-ml-gpu`: [`audit/Audit.lean`](https://github.com/conao3/lean-leangage/blob/e9c7b1d33aac1ab1dcdba6f7c946d1829824c58e/audit/Audit.lean)
-- `tensors-ml-gpu`: [`audit/Audit/Authz.lean`](https://github.com/conao3/lean-leangage/blob/e9c7b1d33aac1ab1dcdba6f7c946d1829824c58e/audit/Audit/Authz.lean)
-- `tensors-ml-gpu`: [`audit/Audit/Axioms.lean`](https://github.com/conao3/lean-leangage/blob/e9c7b1d33aac1ab1dcdba6f7c946d1829824c58e/audit/Audit/Axioms.lean)
+- `tactics-meta-infrastructure`: [`langs/lean/JsonOracle.lean`](https://github.com/conao3/lean-leangage/blob/af6c3350d67c5f224dd93f7f774068e6fceca115/langs/lean/JsonOracle.lean)
+- `tactics-meta-infrastructure`: [`langs/lean/Leangage.lean`](https://github.com/conao3/lean-leangage/blob/af6c3350d67c5f224dd93f7f774068e6fceca115/langs/lean/Leangage.lean)
+- `tactics-meta-infrastructure`: [`langs/lean/Leangage/Authz.lean`](https://github.com/conao3/lean-leangage/blob/af6c3350d67c5f224dd93f7f774068e6fceca115/langs/lean/Leangage/Authz.lean)
+- `tensors-ml-gpu`: [`audit/Audit.lean`](https://github.com/conao3/lean-leangage/blob/af6c3350d67c5f224dd93f7f774068e6fceca115/audit/Audit.lean)
+- `tensors-ml-gpu`: [`audit/Audit/Authz.lean`](https://github.com/conao3/lean-leangage/blob/af6c3350d67c5f224dd93f7f774068e6fceca115/audit/Audit/Authz.lean)
+- `tensors-ml-gpu`: [`audit/Audit/Axioms.lean`](https://github.com/conao3/lean-leangage/blob/af6c3350d67c5f224dd93f7f774068e6fceca115/audit/Audit/Axioms.lean)

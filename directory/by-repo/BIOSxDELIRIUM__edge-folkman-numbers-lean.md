@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `749c4ef8000fe91dc6d000e9a8030eb5c6ff7250`
 - **Formal Proof Files:** `28` (out of `54` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BIOSxDELIRIUM__edge-folkman-numbers-lean.jsonl.gz` (435 B)
-- **Upstream Git Size:** `7.06 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `7.07 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T23:57:03Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The edge Folkman numbers F_e(3,5;13) = 18 and F_e(4,4;17) = 22.
 

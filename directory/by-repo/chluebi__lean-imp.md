@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4807709c173e93f7ad92cb9df9d717515ad72072`
 - **Formal Proof Files:** `13` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chluebi__lean-imp.jsonl.gz` (320 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `52.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2025-10-13T10:21:45Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

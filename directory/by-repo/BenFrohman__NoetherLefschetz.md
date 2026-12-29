@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/BenFrohman/NoetherLefschetz
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1bf93cf43920cd1ba28bff51a0b54d1ac62fe4b3`
-- **Formal Proof Files:** `4` (out of `52` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `bb4cb44035401a9ebd571790bb0c9502603710c5`
+- **Formal Proof Files:** `4` (out of `55` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__NoetherLefschetz.jsonl.gz` (208 B)
-- **Upstream Git Size:** `283.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-28T22:09:38Z`
+- **Upstream Git Size:** `293.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-29T05:50:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch BenFrohman/NoetherLefschetz --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`AxiomAudit.lean`](https://github.com/BenFrohman/NoetherLefschetz/blob/1bf93cf43920cd1ba28bff51a0b54d1ac62fe4b3/AxiomAudit.lean)
-- `algebraic-geometry`: [`NoetherLefschetz/Basic.lean`](https://github.com/BenFrohman/NoetherLefschetz/blob/1bf93cf43920cd1ba28bff51a0b54d1ac62fe4b3/NoetherLefschetz/Basic.lean)
-- `algebraic-geometry`: [`NoetherLefschetz/Spec.lean`](https://github.com/BenFrohman/NoetherLefschetz/blob/1bf93cf43920cd1ba28bff51a0b54d1ac62fe4b3/NoetherLefschetz/Spec.lean)
+- `algebraic-geometry`: [`AxiomAudit.lean`](https://github.com/BenFrohman/NoetherLefschetz/blob/bb4cb44035401a9ebd571790bb0c9502603710c5/AxiomAudit.lean)
+- `algebraic-geometry`: [`NoetherLefschetz/Basic.lean`](https://github.com/BenFrohman/NoetherLefschetz/blob/bb4cb44035401a9ebd571790bb0c9502603710c5/NoetherLefschetz/Basic.lean)
+- `algebraic-geometry`: [`NoetherLefschetz/Spec.lean`](https://github.com/BenFrohman/NoetherLefschetz/blob/bb4cb44035401a9ebd571790bb0c9502603710c5/NoetherLefschetz/Spec.lean)

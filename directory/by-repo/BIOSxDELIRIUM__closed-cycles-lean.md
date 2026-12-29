@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8c153e80efaa5fb695dd2fdd1f87ba661359297d`
 - **Formal Proof Files:** `17` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BIOSxDELIRIUM__closed-cycles-lean.jsonl.gz` (323 B)
-- **Upstream Git Size:** `234.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `237.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T23:56:55Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The cycle with 14 vertices has no closed labeling.
 

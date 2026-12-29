@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/cheese-cut
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9a9061dc092afaffdd56fe4c680bd43b062ac3c7`
+- **Pinned Commit (`main`):** `9d2552c83adbc548a42696392176d13b280e4013`
 - **Formal Proof Files:** `23` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__cheese-cut.jsonl.gz` (408 B)
 - **Upstream Git Size:** `319.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch mathdiscoveries/cheese-cut --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`CheeseCutM/MaxLeanAnalytic.lean`](https://github.com/mathdiscoveries/cheese-cut/blob/9a9061dc092afaffdd56fe4c680bd43b062ac3c7/CheeseCutM/MaxLeanAnalytic.lean)
-- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/cheese-cut/blob/9a9061dc092afaffdd56fe4c680bd43b062ac3c7/Challenge.lean)
-- `tensors-ml-gpu`: [`CheeseCutM.lean`](https://github.com/mathdiscoveries/cheese-cut/blob/9a9061dc092afaffdd56fe4c680bd43b062ac3c7/CheeseCutM.lean)
-- `tensors-ml-gpu`: [`CheeseCutM/CoreCount.lean`](https://github.com/mathdiscoveries/cheese-cut/blob/9a9061dc092afaffdd56fe4c680bd43b062ac3c7/CheeseCutM/CoreCount.lean)
+- `analysis`: [`CheeseCutM/MaxLeanAnalytic.lean`](https://github.com/mathdiscoveries/cheese-cut/blob/9d2552c83adbc548a42696392176d13b280e4013/CheeseCutM/MaxLeanAnalytic.lean)
+- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/cheese-cut/blob/9d2552c83adbc548a42696392176d13b280e4013/Challenge.lean)
+- `tensors-ml-gpu`: [`CheeseCutM.lean`](https://github.com/mathdiscoveries/cheese-cut/blob/9d2552c83adbc548a42696392176d13b280e4013/CheeseCutM.lean)
+- `tensors-ml-gpu`: [`CheeseCutM/CoreCount.lean`](https://github.com/mathdiscoveries/cheese-cut/blob/9d2552c83adbc548a42696392176d13b280e4013/CheeseCutM/CoreCount.lean)

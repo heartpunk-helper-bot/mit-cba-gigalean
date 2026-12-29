@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `016cdcaf09c082af5c47c649c226684255a1374d`
 - **Formal Proof Files:** `5` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/a-balitskiy__Bang-s-conjecture-Lean-verification.jsonl.gz` (234 B)
-- **Upstream Git Size:** `285.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `285.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-13T15:46:45Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Bang’s affine plank conjecture by integration.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `812f62e773fac58c4639214f1da0ed94634afa2b`
 - **Formal Proof Files:** `17` (out of `69` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kkytola__Complex-analysis-course.jsonl.gz` (431 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc4` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `79.97 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc4` | **Last Pushed:** `2026-11-23T09:42:54Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

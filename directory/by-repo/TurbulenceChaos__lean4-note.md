@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/TurbulenceChaos/lean4-note
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0dddf978d037b51fa42df475bbec19e179458e99`
+- **Pinned Commit (`main`):** `b13f7f6633e6de9aec20219fd224405b097cdd58`
 - **Formal Proof Files:** `9` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TurbulenceChaos__lean4-note.jsonl.gz` (264 B)
-- **Upstream Git Size:** `132.0 KB` | **Stars:** `1` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-28T09:55:25Z`
+- **Upstream Git Size:** `142.0 KB` | **Stars:** `1` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-29T09:46:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch TurbulenceChaos/lean4-note --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`Lean4/Analysis/Add.lean`](https://github.com/TurbulenceChaos/lean4-note/blob/0dddf978d037b51fa42df475bbec19e179458e99/Lean4/Analysis/Add.lean)
-- `analysis`: [`Lean4/Analysis/Mul.lean`](https://github.com/TurbulenceChaos/lean4-note/blob/0dddf978d037b51fa42df475bbec19e179458e99/Lean4/Analysis/Mul.lean)
-- `analysis`: [`Lean4/Analysis/Peano.lean`](https://github.com/TurbulenceChaos/lean4-note/blob/0dddf978d037b51fa42df475bbec19e179458e99/Lean4/Analysis/Peano.lean)
-- `formalized-papers-general`: [`Lean4.lean`](https://github.com/TurbulenceChaos/lean4-note/blob/0dddf978d037b51fa42df475bbec19e179458e99/Lean4.lean)
-- `formalized-papers-general`: [`Lean4/Analysis.lean`](https://github.com/TurbulenceChaos/lean4-note/blob/0dddf978d037b51fa42df475bbec19e179458e99/Lean4/Analysis.lean)
-- `formalized-papers-general`: [`Lean4/Math.lean`](https://github.com/TurbulenceChaos/lean4-note/blob/0dddf978d037b51fa42df475bbec19e179458e99/Lean4/Math.lean)
+- `analysis`: [`Lean4/Analysis/Add.lean`](https://github.com/TurbulenceChaos/lean4-note/blob/b13f7f6633e6de9aec20219fd224405b097cdd58/Lean4/Analysis/Add.lean)
+- `analysis`: [`Lean4/Analysis/Mul.lean`](https://github.com/TurbulenceChaos/lean4-note/blob/b13f7f6633e6de9aec20219fd224405b097cdd58/Lean4/Analysis/Mul.lean)
+- `analysis`: [`Lean4/Analysis/Peano.lean`](https://github.com/TurbulenceChaos/lean4-note/blob/b13f7f6633e6de9aec20219fd224405b097cdd58/Lean4/Analysis/Peano.lean)
+- `formalized-papers-general`: [`Lean4.lean`](https://github.com/TurbulenceChaos/lean4-note/blob/b13f7f6633e6de9aec20219fd224405b097cdd58/Lean4.lean)
+- `formalized-papers-general`: [`Lean4/Analysis.lean`](https://github.com/TurbulenceChaos/lean4-note/blob/b13f7f6633e6de9aec20219fd224405b097cdd58/Lean4/Analysis.lean)
+- `formalized-papers-general`: [`Lean4/Math.lean`](https://github.com/TurbulenceChaos/lean4-note/blob/b13f7f6633e6de9aec20219fd224405b097cdd58/Lean4/Math.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ac70b5a9434d3b692a3ed2935a09b6c5437f02c8`
 - **Formal Proof Files:** `9` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/joey486__cs-principles-05.jsonl.gz` (273 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.20.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `51.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.20.1` | **Last Pushed:** `2025-06-26T12:48:09Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

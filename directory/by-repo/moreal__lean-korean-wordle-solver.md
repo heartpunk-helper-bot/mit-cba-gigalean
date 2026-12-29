@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/moreal/lean-korean-wordle-solver
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9ec4760e326b297dbdb55c003038c1e0ceaa79a3`
-- **Formal Proof Files:** `21` (out of `80` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `0f8418b4948e260981280b4e628abd38c6404d28`
+- **Formal Proof Files:** `21` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/moreal__lean-korean-wordle-solver.jsonl.gz` (438 B)
-- **Upstream Git Size:** `355.0 KB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-28T16:20:05Z`
+- **Upstream Git Size:** `380.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-29T02:39:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,6 +30,6 @@ python3 scripts/gigalean.py fetch moreal/lean-korean-wordle-solver --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`KoreanJamo.lean`](https://github.com/moreal/lean-korean-wordle-solver/blob/9ec4760e326b297dbdb55c003038c1e0ceaa79a3/KoreanJamo.lean)
-- `formalized-papers-general`: [`KoreanWordle.lean`](https://github.com/moreal/lean-korean-wordle-solver/blob/9ec4760e326b297dbdb55c003038c1e0ceaa79a3/KoreanWordle.lean)
-- `formalized-papers-general`: [`KoreanWordle/Api.lean`](https://github.com/moreal/lean-korean-wordle-solver/blob/9ec4760e326b297dbdb55c003038c1e0ceaa79a3/KoreanWordle/Api.lean)
+- `formalized-papers-general`: [`KoreanJamo.lean`](https://github.com/moreal/lean-korean-wordle-solver/blob/0f8418b4948e260981280b4e628abd38c6404d28/KoreanJamo.lean)
+- `formalized-papers-general`: [`KoreanWordle.lean`](https://github.com/moreal/lean-korean-wordle-solver/blob/0f8418b4948e260981280b4e628abd38c6404d28/KoreanWordle.lean)
+- `formalized-papers-general`: [`KoreanWordle/Api.lean`](https://github.com/moreal/lean-korean-wordle-solver/blob/0f8418b4948e260981280b4e628abd38c6404d28/KoreanWordle/Api.lean)

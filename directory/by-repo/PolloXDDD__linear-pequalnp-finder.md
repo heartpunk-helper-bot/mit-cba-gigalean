@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/PolloXDDD/linear-pequalnp-finder
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1f2b1b9ea086baf5d223d5007a2166b1187a8624`
+- **Pinned Commit (`main`):** `44eeca41790df223d1ef371c15a1389ae5e2fc67`
 - **Formal Proof Files:** `5` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PolloXDDD__linear-pequalnp-finder.jsonl.gz` (227 B)
-- **Upstream Git Size:** `345.78 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-12-29T00:38:52Z`
+- **Upstream Git Size:** `345.86 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-12-29T12:20:40Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch PolloXDDD/linear-pequalnp-finder --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Checker.lean`](https://github.com/PolloXDDD/linear-pequalnp-finder/blob/1f2b1b9ea086baf5d223d5007a2166b1187a8624/Checker.lean)
-- `formalized-papers-general`: [`Explorer.lean`](https://github.com/PolloXDDD/linear-pequalnp-finder/blob/1f2b1b9ea086baf5d223d5007a2166b1187a8624/Explorer.lean)
-- `formalized-papers-general`: [`Model.lean`](https://github.com/PolloXDDD/linear-pequalnp-finder/blob/1f2b1b9ea086baf5d223d5007a2166b1187a8624/Model.lean)
+- `formalized-papers-general`: [`Checker.lean`](https://github.com/PolloXDDD/linear-pequalnp-finder/blob/44eeca41790df223d1ef371c15a1389ae5e2fc67/Checker.lean)
+- `formalized-papers-general`: [`Explorer.lean`](https://github.com/PolloXDDD/linear-pequalnp-finder/blob/44eeca41790df223d1ef371c15a1389ae5e2fc67/Explorer.lean)
+- `formalized-papers-general`: [`Model.lean`](https://github.com/PolloXDDD/linear-pequalnp-finder/blob/44eeca41790df223d1ef371c15a1389ae5e2fc67/Model.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/weir-lang/weir
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `5af470b88524096285d2c96027d3c7fd2a20e305`
-- **Formal Proof Files:** `219` (out of `17,111` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `a0553a766ad738d105b47bfef4bdffce663e4edd`
+- **Formal Proof Files:** `219` (out of `17,155` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/weir-lang__weir.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `35.35 MB` | **Stars:** `13` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T22:20:26Z`
+- **Upstream Git Size:** `38.61 MB` | **Stars:** `13` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T09:00:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,9 +31,9 @@ python3 scripts/gigalean.py fetch weir-lang/weir --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`model/KW/Refine/BTopSelfField.lean`](https://github.com/weir-lang/weir/blob/5af470b88524096285d2c96027d3c7fd2a20e305/model/KW/Refine/BTopSelfField.lean)
-- `algebra`: [`model/KW/Soundness/StepFields.lean`](https://github.com/weir-lang/weir/blob/5af470b88524096285d2c96027d3c7fd2a20e305/model/KW/Soundness/StepFields.lean)
-- `category-theory`: [`model/KW/Refine/Monad.lean`](https://github.com/weir-lang/weir/blob/5af470b88524096285d2c96027d3c7fd2a20e305/model/KW/Refine/Monad.lean)
-- `computer-science-verification`: [`model/KW.lean`](https://github.com/weir-lang/weir/blob/5af470b88524096285d2c96027d3c7fd2a20e305/model/KW.lean)
-- `computer-science-verification`: [`model/KW/Certify.lean`](https://github.com/weir-lang/weir/blob/5af470b88524096285d2c96027d3c7fd2a20e305/model/KW/Certify.lean)
-- `computer-science-verification`: [`model/KW/Check.lean`](https://github.com/weir-lang/weir/blob/5af470b88524096285d2c96027d3c7fd2a20e305/model/KW/Check.lean)
+- `algebra`: [`model/KW/Refine/BTopSelfField.lean`](https://github.com/weir-lang/weir/blob/a0553a766ad738d105b47bfef4bdffce663e4edd/model/KW/Refine/BTopSelfField.lean)
+- `algebra`: [`model/KW/Soundness/StepFields.lean`](https://github.com/weir-lang/weir/blob/a0553a766ad738d105b47bfef4bdffce663e4edd/model/KW/Soundness/StepFields.lean)
+- `category-theory`: [`model/KW/Refine/Monad.lean`](https://github.com/weir-lang/weir/blob/a0553a766ad738d105b47bfef4bdffce663e4edd/model/KW/Refine/Monad.lean)
+- `computer-science-verification`: [`model/KW.lean`](https://github.com/weir-lang/weir/blob/a0553a766ad738d105b47bfef4bdffce663e4edd/model/KW.lean)
+- `computer-science-verification`: [`model/KW/Certify.lean`](https://github.com/weir-lang/weir/blob/a0553a766ad738d105b47bfef4bdffce663e4edd/model/KW/Certify.lean)
+- `computer-science-verification`: [`model/KW/Check.lean`](https://github.com/weir-lang/weir/blob/a0553a766ad738d105b47bfef4bdffce663e4edd/model/KW/Check.lean)

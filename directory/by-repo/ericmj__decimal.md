@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `571a57271d948b36c0172b21c0aa75bd125573c6`
 - **Formal Proof Files:** `155` (out of `206` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ericmj__decimal.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `1.38 MB` | **Stars:** `479` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.38 MB` | **Stars:** `480` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T18:13:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `26a21f5016d8f82448c7da3ced5a9d65a2fca095`
 - **Formal Proof Files:** `7` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/celsobonutti__theorem-proving-in-lean-4.jsonl.gz` (268 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:stable` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:stable` | **Last Pushed:** `2024-05-22T21:37:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/ew-tableaux-zero-columns
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `36fcb76c378d83e2f70d4382493a6867e1653c58`
+- **Pinned Commit (`main`):** `c0a75446362d97ad89d8e81a0b571ff352b75dbe`
 - **Formal Proof Files:** `10` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__ew-tableaux-zero-columns.jsonl.gz` (300 B)
-- **Upstream Git Size:** `357.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T06:24:19Z`
+- **Upstream Git Size:** `360.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T10:09:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Eulerian zero-columns and a set-valued law for EW-tableaux.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/ew-tableaux-zero-columns --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/mathdiscoveries/ew-tableaux-zero-columns/blob/36fcb76c378d83e2f70d4382493a6867e1653c58/Challenge.lean)
-- `tactics-meta-infrastructure`: [`EwTableauxEulerian.lean`](https://github.com/mathdiscoveries/ew-tableaux-zero-columns/blob/36fcb76c378d83e2f70d4382493a6867e1653c58/EwTableauxEulerian.lean)
-- `tactics-meta-infrastructure`: [`EwTableauxEulerian/Conjecture53.lean`](https://github.com/mathdiscoveries/ew-tableaux-zero-columns/blob/36fcb76c378d83e2f70d4382493a6867e1653c58/EwTableauxEulerian/Conjecture53.lean)
+- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/mathdiscoveries/ew-tableaux-zero-columns/blob/c0a75446362d97ad89d8e81a0b571ff352b75dbe/Challenge.lean)
+- `tactics-meta-infrastructure`: [`EwTableauxEulerian.lean`](https://github.com/mathdiscoveries/ew-tableaux-zero-columns/blob/c0a75446362d97ad89d8e81a0b571ff352b75dbe/EwTableauxEulerian.lean)
+- `tactics-meta-infrastructure`: [`EwTableauxEulerian/Conjecture53.lean`](https://github.com/mathdiscoveries/ew-tableaux-zero-columns/blob/c0a75446362d97ad89d8e81a0b571ff352b75dbe/EwTableauxEulerian/Conjecture53.lean)

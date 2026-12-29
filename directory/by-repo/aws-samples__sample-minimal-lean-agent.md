@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `642ebb3282f7edf9b2e52e40a557e1824af61006`
 - **Formal Proof Files:** `42` (out of `56` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aws-samples__sample-minimal-lean-agent.jsonl.gz` (667 B)
-- **Upstream Git Size:** `293.0 KB` | **Stars:** `14` | **License:** `MIT-0`
+- **Upstream Git Size:** `293.0 KB` | **Stars:** `20` | **License:** `MIT-0`
 - **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-21T01:58:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8dd9f417467b1f22b4d3d6c608ded5510ed465b9`
 - **Formal Proof Files:** `8` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kim-em__lean-monadic-list.jsonl.gz` (243 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `13.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2026-12-16T01:40:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
