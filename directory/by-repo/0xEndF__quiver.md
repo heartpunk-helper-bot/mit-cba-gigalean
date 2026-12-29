@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e61ee3060c89aed60ae05bec476a077955fcc87e`
 - **Formal Proof Files:** `43` (out of `64` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/0xEndF__quiver.jsonl.gz` (756 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `76.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-01-08T10:34:04Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
