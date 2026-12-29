@@ -1,8 +1,19 @@
 {
-  "checked_at_utc": "2026-12-29T01:10:11Z",
+  "checked_at_utc": "2026-12-29T04:20:24Z",
   "lookback_days": 14,
-  "candidate_count": 54,
+  "candidate_count": 58,
   "candidates": [
+    {
+      "full_name": "eunomia-bpf/bpftime",
+      "html_url": "https://github.com/eunomia-bpf/bpftime",
+      "stars": 1655,
+      "default_branch": "master",
+      "pushed_at": "2026-12-29T04:12:29Z",
+      "description": "Userspace eBPF runtime for Observability, Network, GPU & General Extensions Framework",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "github_search",
+      "head_sha": "479e718d8e9d6de76a188caa7332c61c2472bfbe"
+    },
     {
       "full_name": "yang-mills-group/YM",
       "html_url": "https://github.com/yang-mills-group/YM",
@@ -198,21 +209,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "momota1029/yuami",
-        "head_sha": "1bc8a976fdc1a2d93c1b26cc44b4a96f1f55bed5",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 7,
-        "pushed_at": "2026-12-29T00:28:23Z",
-        "formal_files": 3378,
-        "distinct_files": 3378,
-        "source_files": 3378,
-        "overlaps": "momota1029/yulang",
-        "reference_sha": "2b6e0a0cfd8c77b6629f68b9ef1cbbccc3c0fdb6",
-        "estimated_jaccard": 1.0
-      },
-      "head_sha": "1bc8a976fdc1a2d93c1b26cc44b4a96f1f55bed5"
+      "head_sha": "1d927917d2fe1ca6fdddb13d2ca6f4791a06c7af"
     },
     {
       "full_name": "leaf-qlang/Alef",
@@ -480,21 +477,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "Layr-Labs/ecdsafail-lean",
-        "head_sha": "716cb14d5afb41d39b8739c2c36689b638cbeb26",
-        "status": "review_overlap",
-        "default_branch": "master",
-        "stars": 1,
-        "pushed_at": "2026-12-28T23:05:30Z",
-        "formal_files": 1588,
-        "distinct_files": 1588,
-        "source_files": 1588,
-        "overlaps": "VerifiedQC/ECDSAAdd",
-        "reference_sha": "bea18783e4274c82631606edcaac969477907715",
-        "estimated_jaccard": 1.0
-      },
-      "head_sha": "716cb14d5afb41d39b8739c2c36689b638cbeb26"
+      "head_sha": "5a1e111db0e6df9728f5581348fedad9ed919c3b"
     },
     {
       "full_name": "wyve-lang/wyve",
@@ -505,7 +488,49 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "head_sha": "d6d48d4ff44e4307b2c44f6cfa641732e5768c3a"
+      "head_sha": "bbf3875f10f9c73ae80005f47791951a2723f6e9"
+    },
+    {
+      "full_name": "schlafly1/mathsearch",
+      "html_url": "https://github.com/schlafly1/mathsearch",
+      "stars": 0,
+      "default_branch": "master",
+      "pushed_at": "2026-12-12T07:23:39Z",
+      "description": "verdict: is this theorem proved in Lean? Searches PaperLib, Mathlib and formal-papers; reports PROVED / CONDITIONAL / FALSE / UNKNOWN with axiom checks",
+      "suggested_domain": "tactics-meta-infrastructure",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Machine Learning for Theorem Proving",
+      "zulip_topic": "tool for searching lean theorems",
+      "zulip_mentions": 1,
+      "head_sha": "436279cad03bbe999408beae88e777c136195779"
+    },
+    {
+      "full_name": "MichaelDevine/mathematics",
+      "html_url": "https://github.com/MichaelDevine/mathematics",
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-25T18:34:27Z",
+      "description": "Papers and formally verified proofs by Michael Devine, one directory per paper. Every push requires Michael Devine's explicit permission.",
+      "suggested_domain": "tactics-meta-infrastructure",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Machine Learning for Theorem Proving",
+      "zulip_topic": "Erdős–Gyárfás conjecture (Erdős problem #64)",
+      "zulip_mentions": 1,
+      "head_sha": "b239c400a5b0587b2a935d8c8d8b86235512c0ed"
+    },
+    {
+      "full_name": "physlib-community/physlib-website",
+      "html_url": "https://github.com/physlib-community/physlib-website",
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-28T12:57:10Z",
+      "description": "A prototype of a new website for Physlib, the library of formalized physics in Lean 4",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Physlib",
+      "zulip_topic": "Trying to get money for Physlib",
+      "zulip_mentions": 1,
+      "head_sha": "f201c0605af80a114f48c608749aa443f228338f"
     },
     {
       "full_name": "RBarish-UTokyo/PlanarMaxFlow-WordRAM-Lean4",
