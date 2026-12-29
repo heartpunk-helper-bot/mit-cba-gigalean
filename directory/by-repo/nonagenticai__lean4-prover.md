@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bff6b9f7e109da0fa9adfa2cc57aedd3c4235cbc`
 - **Formal Proof Files:** `1` (out of `75` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nonagenticai__lean4-prover.jsonl.gz` (148 B)
-- **Upstream Git Size:** `233.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T02:40:33Z`
+- **Upstream Git Size:** `236.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:31:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
