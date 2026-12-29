@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dooven-prime/rime-lite
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `a2c997b8a042d690ea8d1c99393f94405576f9ab`
-- **Formal Proof Files:** `1,489` (out of `5,243` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/dooven-prime__rime-lite.jsonl.gz` (20.0 KB)
-- **Upstream Git Size:** `165.26 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T13:17:21Z`
+- **Pinned Commit (`master`):** `313aa672a2b9ac59b2a12ec527da7fe3514dbbac`
+- **Formal Proof Files:** `1,502` (out of `5,311` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/dooven-prime__rime-lite.jsonl.gz` (20.2 KB)
+- **Upstream Git Size:** `166.88 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:08:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch dooven-prime/rime-lite --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1,339 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1,352 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 72 |
 | [`analysis`](../by-domain/analysis.md) | 53 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 13 |
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch dooven-prime/rime-lite --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `experiments` | 1,339 |
+| `tactics-meta-infrastructure` | `experiments` | 1,352 |
 | `computer-science-verification` | `experiments` | 72 |
 | `analysis` | `experiments` | 53 |
 | `tensors-ml-gpu` | `experiments` | 13 |
@@ -39,21 +39,21 @@ python3 scripts/gigalean.py fetch dooven-prime/rime-lite --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/FibreCostSeparation.lean`](https://github.com/dooven-prime/rime-lite/blob/a2c997b8a042d690ea8d1c99393f94405576f9ab/experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/FibreCostSeparation.lean)
-- `analysis`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/MarkedCoefficientDetection.lean`](https://github.com/dooven-prime/rime-lite/blob/a2c997b8a042d690ea8d1c99393f94405576f9ab/experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/MarkedCoefficientDetection.lean)
-- `analysis`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/MarkedWalkCounts.lean`](https://github.com/dooven-prime/rime-lite/blob/a2c997b8a042d690ea8d1c99393f94405576f9ab/experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/MarkedWalkCounts.lean)
-- `computer-science-verification`: [`experiments/fusion_log_compression/lean_all_r/FusionLogAllR.lean`](https://github.com/dooven-prime/rime-lite/blob/a2c997b8a042d690ea8d1c99393f94405576f9ab/experiments/fusion_log_compression/lean_all_r/FusionLogAllR.lean)
-- `computer-science-verification`: [`experiments/fusion_log_compression/lean_all_r/FusionLogAllR/AllROptimality.lean`](https://github.com/dooven-prime/rime-lite/blob/a2c997b8a042d690ea8d1c99393f94405576f9ab/experiments/fusion_log_compression/lean_all_r/FusionLogAllR/AllROptimality.lean)
-- `computer-science-verification`: [`experiments/fusion_log_compression/lean_all_r/FusionLogAllR/AllRSurplusIdentity.lean`](https://github.com/dooven-prime/rime-lite/blob/a2c997b8a042d690ea8d1c99393f94405576f9ab/experiments/fusion_log_compression/lean_all_r/FusionLogAllR/AllRSurplusIdentity.lean)
-- `geometry-topology`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg2/lean/QMSG/GeodesicDefectDichotomy.lean`](https://github.com/dooven-prime/rime-lite/blob/a2c997b8a042d690ea8d1c99393f94405576f9ab/experiments/quotient_metric_spectral_geometry/companions/qmsg2/lean/QMSG/GeodesicDefectDichotomy.lean)
-- `geometry-topology`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg2/lean/QMSG/GeodesicStratumCoefficients.lean`](https://github.com/dooven-prime/rime-lite/blob/a2c997b8a042d690ea8d1c99393f94405576f9ab/experiments/quotient_metric_spectral_geometry/companions/qmsg2/lean/QMSG/GeodesicStratumCoefficients.lean)
-- `geometry-topology`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg2/lean/QMSG/HeisenbergGeodesicMultiplicity.lean`](https://github.com/dooven-prime/rime-lite/blob/a2c997b8a042d690ea8d1c99393f94405576f9ab/experiments/quotient_metric_spectral_geometry/companions/qmsg2/lean/QMSG/HeisenbergGeodesicMultiplicity.lean)
-- `linear-representation`: [`contracts/formal-cases/fibre-criterion/v1/AxiomAudit.lean`](https://github.com/dooven-prime/rime-lite/blob/a2c997b8a042d690ea8d1c99393f94405576f9ab/contracts/formal-cases/fibre-criterion/v1/AxiomAudit.lean)
-- `linear-representation`: [`contracts/formal-cases/fibre-criterion/v1/FibreCriterion.lean`](https://github.com/dooven-prime/rime-lite/blob/a2c997b8a042d690ea8d1c99393f94405576f9ab/contracts/formal-cases/fibre-criterion/v1/FibreCriterion.lean)
-- `number-theory`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/ArithmeticFibreConsequences.lean`](https://github.com/dooven-prime/rime-lite/blob/a2c997b8a042d690ea8d1c99393f94405576f9ab/experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/ArithmeticFibreConsequences.lean)
-- `number-theory`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/ArithmeticHeightObstruction.lean`](https://github.com/dooven-prime/rime-lite/blob/a2c997b8a042d690ea8d1c99393f94405576f9ab/experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/ArithmeticHeightObstruction.lean)
-- `number-theory`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg2/lean/QMSG/CornerPartitionBijection.lean`](https://github.com/dooven-prime/rime-lite/blob/a2c997b8a042d690ea8d1c99393f94405576f9ab/experiments/quotient_metric_spectral_geometry/companions/qmsg2/lean/QMSG/CornerPartitionBijection.lean)
-- `tactics-meta-infrastructure`: [`experiments/fusion_log_compression/lean/FusionLogCompression.lean`](https://github.com/dooven-prime/rime-lite/blob/a2c997b8a042d690ea8d1c99393f94405576f9ab/experiments/fusion_log_compression/lean/FusionLogCompression.lean)
-- `tactics-meta-infrastructure`: [`experiments/fusion_log_compression/lean/FusionLogCompression/AxiomAudit.lean`](https://github.com/dooven-prime/rime-lite/blob/a2c997b8a042d690ea8d1c99393f94405576f9ab/experiments/fusion_log_compression/lean/FusionLogCompression/AxiomAudit.lean)
-- `tactics-meta-infrastructure`: [`experiments/fusion_log_compression/lean/FusionLogCompression/FullFusionLog.lean`](https://github.com/dooven-prime/rime-lite/blob/a2c997b8a042d690ea8d1c99393f94405576f9ab/experiments/fusion_log_compression/lean/FusionLogCompression/FullFusionLog.lean)
-- `tensors-ml-gpu`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/KernelMomentMatching.lean`](https://github.com/dooven-prime/rime-lite/blob/a2c997b8a042d690ea8d1c99393f94405576f9ab/experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/KernelMomentMatching.lean)
+- `analysis`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/FibreCostSeparation.lean`](https://github.com/dooven-prime/rime-lite/blob/313aa672a2b9ac59b2a12ec527da7fe3514dbbac/experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/FibreCostSeparation.lean)
+- `analysis`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/MarkedCoefficientDetection.lean`](https://github.com/dooven-prime/rime-lite/blob/313aa672a2b9ac59b2a12ec527da7fe3514dbbac/experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/MarkedCoefficientDetection.lean)
+- `analysis`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/MarkedWalkCounts.lean`](https://github.com/dooven-prime/rime-lite/blob/313aa672a2b9ac59b2a12ec527da7fe3514dbbac/experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/MarkedWalkCounts.lean)
+- `computer-science-verification`: [`experiments/fusion_log_compression/lean_all_r/FusionLogAllR.lean`](https://github.com/dooven-prime/rime-lite/blob/313aa672a2b9ac59b2a12ec527da7fe3514dbbac/experiments/fusion_log_compression/lean_all_r/FusionLogAllR.lean)
+- `computer-science-verification`: [`experiments/fusion_log_compression/lean_all_r/FusionLogAllR/AllROptimality.lean`](https://github.com/dooven-prime/rime-lite/blob/313aa672a2b9ac59b2a12ec527da7fe3514dbbac/experiments/fusion_log_compression/lean_all_r/FusionLogAllR/AllROptimality.lean)
+- `computer-science-verification`: [`experiments/fusion_log_compression/lean_all_r/FusionLogAllR/AllRSurplusIdentity.lean`](https://github.com/dooven-prime/rime-lite/blob/313aa672a2b9ac59b2a12ec527da7fe3514dbbac/experiments/fusion_log_compression/lean_all_r/FusionLogAllR/AllRSurplusIdentity.lean)
+- `geometry-topology`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg2/lean/QMSG/GeodesicDefectDichotomy.lean`](https://github.com/dooven-prime/rime-lite/blob/313aa672a2b9ac59b2a12ec527da7fe3514dbbac/experiments/quotient_metric_spectral_geometry/companions/qmsg2/lean/QMSG/GeodesicDefectDichotomy.lean)
+- `geometry-topology`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg2/lean/QMSG/GeodesicStratumCoefficients.lean`](https://github.com/dooven-prime/rime-lite/blob/313aa672a2b9ac59b2a12ec527da7fe3514dbbac/experiments/quotient_metric_spectral_geometry/companions/qmsg2/lean/QMSG/GeodesicStratumCoefficients.lean)
+- `geometry-topology`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg2/lean/QMSG/HeisenbergGeodesicMultiplicity.lean`](https://github.com/dooven-prime/rime-lite/blob/313aa672a2b9ac59b2a12ec527da7fe3514dbbac/experiments/quotient_metric_spectral_geometry/companions/qmsg2/lean/QMSG/HeisenbergGeodesicMultiplicity.lean)
+- `linear-representation`: [`contracts/formal-cases/fibre-criterion/v1/AxiomAudit.lean`](https://github.com/dooven-prime/rime-lite/blob/313aa672a2b9ac59b2a12ec527da7fe3514dbbac/contracts/formal-cases/fibre-criterion/v1/AxiomAudit.lean)
+- `linear-representation`: [`contracts/formal-cases/fibre-criterion/v1/FibreCriterion.lean`](https://github.com/dooven-prime/rime-lite/blob/313aa672a2b9ac59b2a12ec527da7fe3514dbbac/contracts/formal-cases/fibre-criterion/v1/FibreCriterion.lean)
+- `number-theory`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/ArithmeticFibreConsequences.lean`](https://github.com/dooven-prime/rime-lite/blob/313aa672a2b9ac59b2a12ec527da7fe3514dbbac/experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/ArithmeticFibreConsequences.lean)
+- `number-theory`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/ArithmeticHeightObstruction.lean`](https://github.com/dooven-prime/rime-lite/blob/313aa672a2b9ac59b2a12ec527da7fe3514dbbac/experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/ArithmeticHeightObstruction.lean)
+- `number-theory`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg2/lean/QMSG/CornerPartitionBijection.lean`](https://github.com/dooven-prime/rime-lite/blob/313aa672a2b9ac59b2a12ec527da7fe3514dbbac/experiments/quotient_metric_spectral_geometry/companions/qmsg2/lean/QMSG/CornerPartitionBijection.lean)
+- `tactics-meta-infrastructure`: [`experiments/fusion_log_compression/lean/FusionLogCompression.lean`](https://github.com/dooven-prime/rime-lite/blob/313aa672a2b9ac59b2a12ec527da7fe3514dbbac/experiments/fusion_log_compression/lean/FusionLogCompression.lean)
+- `tactics-meta-infrastructure`: [`experiments/fusion_log_compression/lean/FusionLogCompression/AxiomAudit.lean`](https://github.com/dooven-prime/rime-lite/blob/313aa672a2b9ac59b2a12ec527da7fe3514dbbac/experiments/fusion_log_compression/lean/FusionLogCompression/AxiomAudit.lean)
+- `tactics-meta-infrastructure`: [`experiments/fusion_log_compression/lean/FusionLogCompression/FullFusionLog.lean`](https://github.com/dooven-prime/rime-lite/blob/313aa672a2b9ac59b2a12ec527da7fe3514dbbac/experiments/fusion_log_compression/lean/FusionLogCompression/FullFusionLog.lean)
+- `tensors-ml-gpu`: [`experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/KernelMomentMatching.lean`](https://github.com/dooven-prime/rime-lite/blob/313aa672a2b9ac59b2a12ec527da7fe3514dbbac/experiments/quotient_metric_spectral_geometry/companions/qmsg1/lean/QMSG/KernelMomentMatching.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Mega-Therion/Res-Nova
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `73107a85f5c1811b4a78a0474023b94e9cd1ce38`
-- **Formal Proof Files:** `414` (out of `3,300` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `b2286964bced200f0270e2cff6ac550d8080fc71`
+- **Formal Proof Files:** `414` (out of `3,302` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Mega-Therion__Res-Nova.jsonl.gz` (6.7 KB)
-- **Upstream Git Size:** `281.53 MB` | **Stars:** `2` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T08:59:59Z`
+- **Upstream Git Size:** `281.84 MB` | **Stars:** `2` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T03:48:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch Mega-Therion/Res-Nova --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`05_lean_formalization/AeSTHypersurfaceDeformationAlgebra.lean`](https://github.com/Mega-Therion/Res-Nova/blob/73107a85f5c1811b4a78a0474023b94e9cd1ce38/05_lean_formalization/AeSTHypersurfaceDeformationAlgebra.lean)
-- `algebra`: [`05_lean_formalization/AeSTWeakFieldCondensate.lean`](https://github.com/Mega-Therion/Res-Nova/blob/73107a85f5c1811b4a78a0474023b94e9cd1ce38/05_lean_formalization/AeSTWeakFieldCondensate.lean)
-- `algebra`: [`05_lean_formalization/InitialAlgebraExecution.lean`](https://github.com/Mega-Therion/Res-Nova/blob/73107a85f5c1811b4a78a0474023b94e9cd1ce38/05_lean_formalization/InitialAlgebraExecution.lean)
-- `analysis`: [`05_lean_formalization/ChyrenLogic/SpectralGap.lean`](https://github.com/Mega-Therion/Res-Nova/blob/73107a85f5c1811b4a78a0474023b94e9cd1ce38/05_lean_formalization/ChyrenLogic/SpectralGap.lean)
-- `analysis`: [`05_lean_formalization/DynamicalWaveSpeed.lean`](https://github.com/Mega-Therion/Res-Nova/blob/73107a85f5c1811b4a78a0474023b94e9cd1ce38/05_lean_formalization/DynamicalWaveSpeed.lean)
-- `analysis`: [`05_lean_formalization/PoincareAddition.lean`](https://github.com/Mega-Therion/Res-Nova/blob/73107a85f5c1811b4a78a0474023b94e9cd1ce38/05_lean_formalization/PoincareAddition.lean)
-- `category-theory`: [`05_lean_formalization/CategoryChaosCopulaBridge.lean`](https://github.com/Mega-Therion/Res-Nova/blob/73107a85f5c1811b4a78a0474023b94e9cd1ce38/05_lean_formalization/CategoryChaosCopulaBridge.lean)
-- `combinatorics`: [`05_lean_formalization/E8NormalizedLatticeSelfDuality.lean`](https://github.com/Mega-Therion/Res-Nova/blob/73107a85f5c1811b4a78a0474023b94e9cd1ce38/05_lean_formalization/E8NormalizedLatticeSelfDuality.lean)
-- `combinatorics`: [`05_lean_formalization/E8SimpleRootLatticeBasis.lean`](https://github.com/Mega-Therion/Res-Nova/blob/73107a85f5c1811b4a78a0474023b94e9cd1ce38/05_lean_formalization/E8SimpleRootLatticeBasis.lean)
-- `combinatorics`: [`05_lean_formalization/E8SimpleRootLatticeTransport.lean`](https://github.com/Mega-Therion/Res-Nova/blob/73107a85f5c1811b4a78a0474023b94e9cd1ce38/05_lean_formalization/E8SimpleRootLatticeTransport.lean)
-- `computer-science-verification`: [`05_lean_formalization/CellularAutomatonCarrier.lean`](https://github.com/Mega-Therion/Res-Nova/blob/73107a85f5c1811b4a78a0474023b94e9cd1ce38/05_lean_formalization/CellularAutomatonCarrier.lean)
-- `computer-science-verification`: [`05_lean_formalization/LambdaSBound.lean`](https://github.com/Mega-Therion/Res-Nova/blob/73107a85f5c1811b4a78a0474023b94e9cd1ce38/05_lean_formalization/LambdaSBound.lean)
-- `geometry-topology`: [`05_lean_formalization/LensingMetricGeometry.lean`](https://github.com/Mega-Therion/Res-Nova/blob/73107a85f5c1811b4a78a0474023b94e9cd1ce38/05_lean_formalization/LensingMetricGeometry.lean)
-- `geometry-topology`: [`05_lean_formalization/SingleMetricSlipCancellation.lean`](https://github.com/Mega-Therion/Res-Nova/blob/73107a85f5c1811b4a78a0474023b94e9cd1ce38/05_lean_formalization/SingleMetricSlipCancellation.lean)
-- `geometry-topology`: [`05_lean_formalization/SymplecticSpinGlassBridge.lean`](https://github.com/Mega-Therion/Res-Nova/blob/73107a85f5c1811b4a78a0474023b94e9cd1ce38/05_lean_formalization/SymplecticSpinGlassBridge.lean)
-- `information-game-theory`: [`05_lean_formalization/ChyrenLogic/SecondOrderTorsionEntropy.lean`](https://github.com/Mega-Therion/Res-Nova/blob/73107a85f5c1811b4a78a0474023b94e9cd1ce38/05_lean_formalization/ChyrenLogic/SecondOrderTorsionEntropy.lean)
-- `information-game-theory`: [`05_lean_formalization/DualChannelDerivation.lean`](https://github.com/Mega-Therion/Res-Nova/blob/73107a85f5c1811b4a78a0474023b94e9cd1ce38/05_lean_formalization/DualChannelDerivation.lean)
-- `information-game-theory`: [`05_lean_formalization/SecondOrderTorsionEntropy.lean`](https://github.com/Mega-Therion/Res-Nova/blob/73107a85f5c1811b4a78a0474023b94e9cd1ce38/05_lean_formalization/SecondOrderTorsionEntropy.lean)
+- `algebra`: [`05_lean_formalization/AeSTHypersurfaceDeformationAlgebra.lean`](https://github.com/Mega-Therion/Res-Nova/blob/b2286964bced200f0270e2cff6ac550d8080fc71/05_lean_formalization/AeSTHypersurfaceDeformationAlgebra.lean)
+- `algebra`: [`05_lean_formalization/AeSTWeakFieldCondensate.lean`](https://github.com/Mega-Therion/Res-Nova/blob/b2286964bced200f0270e2cff6ac550d8080fc71/05_lean_formalization/AeSTWeakFieldCondensate.lean)
+- `algebra`: [`05_lean_formalization/InitialAlgebraExecution.lean`](https://github.com/Mega-Therion/Res-Nova/blob/b2286964bced200f0270e2cff6ac550d8080fc71/05_lean_formalization/InitialAlgebraExecution.lean)
+- `analysis`: [`05_lean_formalization/ChyrenLogic/SpectralGap.lean`](https://github.com/Mega-Therion/Res-Nova/blob/b2286964bced200f0270e2cff6ac550d8080fc71/05_lean_formalization/ChyrenLogic/SpectralGap.lean)
+- `analysis`: [`05_lean_formalization/DynamicalWaveSpeed.lean`](https://github.com/Mega-Therion/Res-Nova/blob/b2286964bced200f0270e2cff6ac550d8080fc71/05_lean_formalization/DynamicalWaveSpeed.lean)
+- `analysis`: [`05_lean_formalization/PoincareAddition.lean`](https://github.com/Mega-Therion/Res-Nova/blob/b2286964bced200f0270e2cff6ac550d8080fc71/05_lean_formalization/PoincareAddition.lean)
+- `category-theory`: [`05_lean_formalization/CategoryChaosCopulaBridge.lean`](https://github.com/Mega-Therion/Res-Nova/blob/b2286964bced200f0270e2cff6ac550d8080fc71/05_lean_formalization/CategoryChaosCopulaBridge.lean)
+- `combinatorics`: [`05_lean_formalization/E8NormalizedLatticeSelfDuality.lean`](https://github.com/Mega-Therion/Res-Nova/blob/b2286964bced200f0270e2cff6ac550d8080fc71/05_lean_formalization/E8NormalizedLatticeSelfDuality.lean)
+- `combinatorics`: [`05_lean_formalization/E8SimpleRootLatticeBasis.lean`](https://github.com/Mega-Therion/Res-Nova/blob/b2286964bced200f0270e2cff6ac550d8080fc71/05_lean_formalization/E8SimpleRootLatticeBasis.lean)
+- `combinatorics`: [`05_lean_formalization/E8SimpleRootLatticeTransport.lean`](https://github.com/Mega-Therion/Res-Nova/blob/b2286964bced200f0270e2cff6ac550d8080fc71/05_lean_formalization/E8SimpleRootLatticeTransport.lean)
+- `computer-science-verification`: [`05_lean_formalization/CellularAutomatonCarrier.lean`](https://github.com/Mega-Therion/Res-Nova/blob/b2286964bced200f0270e2cff6ac550d8080fc71/05_lean_formalization/CellularAutomatonCarrier.lean)
+- `computer-science-verification`: [`05_lean_formalization/LambdaSBound.lean`](https://github.com/Mega-Therion/Res-Nova/blob/b2286964bced200f0270e2cff6ac550d8080fc71/05_lean_formalization/LambdaSBound.lean)
+- `geometry-topology`: [`05_lean_formalization/LensingMetricGeometry.lean`](https://github.com/Mega-Therion/Res-Nova/blob/b2286964bced200f0270e2cff6ac550d8080fc71/05_lean_formalization/LensingMetricGeometry.lean)
+- `geometry-topology`: [`05_lean_formalization/SingleMetricSlipCancellation.lean`](https://github.com/Mega-Therion/Res-Nova/blob/b2286964bced200f0270e2cff6ac550d8080fc71/05_lean_formalization/SingleMetricSlipCancellation.lean)
+- `geometry-topology`: [`05_lean_formalization/SymplecticSpinGlassBridge.lean`](https://github.com/Mega-Therion/Res-Nova/blob/b2286964bced200f0270e2cff6ac550d8080fc71/05_lean_formalization/SymplecticSpinGlassBridge.lean)
+- `information-game-theory`: [`05_lean_formalization/ChyrenLogic/SecondOrderTorsionEntropy.lean`](https://github.com/Mega-Therion/Res-Nova/blob/b2286964bced200f0270e2cff6ac550d8080fc71/05_lean_formalization/ChyrenLogic/SecondOrderTorsionEntropy.lean)
+- `information-game-theory`: [`05_lean_formalization/DualChannelDerivation.lean`](https://github.com/Mega-Therion/Res-Nova/blob/b2286964bced200f0270e2cff6ac550d8080fc71/05_lean_formalization/DualChannelDerivation.lean)
+- `information-game-theory`: [`05_lean_formalization/SecondOrderTorsionEntropy.lean`](https://github.com/Mega-Therion/Res-Nova/blob/b2286964bced200f0270e2cff6ac550d8080fc71/05_lean_formalization/SecondOrderTorsionEntropy.lean)

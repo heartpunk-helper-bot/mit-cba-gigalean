@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lankp/Formalization-Project
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `be7659e2d46180c09e34ddb507f8c3311ba170f2`
-- **Formal Proof Files:** `66,463` (out of `66,592` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/lankp__Formalization-Project__part01.jsonl.gz`, `index/repos/lankp__Formalization-Project__part02.jsonl.gz`, `index/repos/lankp__Formalization-Project__part03.jsonl.gz` (837.8 KB)
-- **Upstream Git Size:** `268.89 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T07:00:33Z`
+- **Pinned Commit (`main`):** `bcf6618e8f3006882db8ab0125c141c8da9238ea`
+- **Formal Proof Files:** `15,602` (out of `15,719` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/lankp__Formalization-Project.jsonl.gz` (219.5 KB)
+- **Upstream Git Size:** `310.63 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T07:17:11Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,63 +18,64 @@ python3 scripts/gigalean.py fetch lankp/Formalization-Project --dest .cache/chec
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 45,365 |
-| [`algebra`](../by-domain/algebra.md) | 8,491 |
-| [`category-theory`](../by-domain/category-theory.md) | 6,147 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 3,236 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,523 |
-| [`analysis`](../by-domain/analysis.md) | 1,129 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 245 |
-| [`number-theory`](../by-domain/number-theory.md) | 194 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 54 |
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 39 |
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 17 |
-| [`information-game-theory`](../by-domain/information-game-theory.md) | 10 |
-| [`logic-foundations`](../by-domain/logic-foundations.md) | 9 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 3 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 1 |
+| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 8,730 |
+| [`category-theory`](../by-domain/category-theory.md) | 1,704 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 1,359 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,321 |
+| [`algebra`](../by-domain/algebra.md) | 1,205 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 538 |
+| [`analysis`](../by-domain/analysis.md) | 279 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 214 |
+| [`number-theory`](../by-domain/number-theory.md) | 108 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 79 |
+| [`logic-foundations`](../by-domain/logic-foundations.md) | 20 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 14 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 13 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 12 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 4 |
+| [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 2 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `algebraic-geometry` | `StacksProject` | 44,921 |
-| `algebra` | `StacksProject` | 8,128 |
-| `category-theory` | `StacksProject` | 6,004 |
-| `geometry-topology` | `StacksProject` | 3,226 |
-| `formalized-papers-general` | `StacksProject` | 1,422 |
-| `analysis` | `FourierMukai` | 931 |
-| `algebraic-geometry` | `FourierMukai` | 443 |
-| `algebra` | `FourierMukai` | 363 |
-| `linear-representation` | `StacksProject` | 232 |
-| `number-theory` | `StacksProject` | 187 |
-| `category-theory` | `FourierMukai` | 143 |
-| `analysis` | `FourierMukaiExamples` | 96 |
-| `formalized-papers-general` | `FourierMukai` | 84 |
-| `analysis` | `FourierMukaiTest` | 84 |
-| `optimization-numerical` | `StacksProject` | 46 |
-| `tensors-ml-gpu` | `StacksProject` | 21 |
-| `tensors-ml-gpu` | `FourierMukai` | 17 |
+| `algebraic-geometry` | `library` | 8,728 |
+| `category-theory` | `library` | 1,704 |
+| `geometry-topology` | `library` | 1,359 |
+| `formalized-papers-general` | `library` | 1,224 |
+| `algebra` | `library` | 1,203 |
+| `optimization-numerical` | `library` | 538 |
+| `analysis` | `library` | 279 |
+| `linear-representation` | `library` | 214 |
+| `number-theory` | `library` | 107 |
+| `formalized-papers-general` | `test` | 80 |
+| `tensors-ml-gpu` | `library` | 79 |
+| `logic-foundations` | `library` | 20 |
 | `formalized-papers-general` | `Preprints` | 16 |
-| `analysis` | `StacksProject` | 14 |
-| `tactics-meta-infrastructure` | `StacksProject` | 14 |
+| `information-game-theory` | `library` | 14 |
+| `combinatorics` | `library` | 13 |
+| `theoretical-physics-quantum-gravity` | `library` | 12 |
+| `probability-statistics` | `library` | 4 |
+| `quantum-computation-info` | `library` | 2 |
+| `algebraic-geometry` | `test` | 2 |
+| `algebra` | `test` | 2 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`FourierMukai/AlgebraicSpace/FieldSpaceRingHom.lean`](https://github.com/lankp/Formalization-Project/blob/be7659e2d46180c09e34ddb507f8c3311ba170f2/FourierMukai/AlgebraicSpace/FieldSpaceRingHom.lean)
-- `algebra`: [`FourierMukai/AlgebraicSpace/FieldSpaceRingHom/Defs.lean`](https://github.com/lankp/Formalization-Project/blob/be7659e2d46180c09e34ddb507f8c3311ba170f2/FourierMukai/AlgebraicSpace/FieldSpaceRingHom/Defs.lean)
-- `algebra`: [`FourierMukai/DirectImageLocalization/BaseIdeal/AnnihilatedModule.lean`](https://github.com/lankp/Formalization-Project/blob/be7659e2d46180c09e34ddb507f8c3311ba170f2/FourierMukai/DirectImageLocalization/BaseIdeal/AnnihilatedModule.lean)
-- `algebraic-geometry`: [`FourierMukai/ForMathlib/AlgebraicGeometry/AffineLimit.lean`](https://github.com/lankp/Formalization-Project/blob/be7659e2d46180c09e34ddb507f8c3311ba170f2/FourierMukai/ForMathlib/AlgebraicGeometry/AffineLimit.lean)
-- `algebraic-geometry`: [`FourierMukai/ForMathlib/AlgebraicGeometry/Fiber.lean`](https://github.com/lankp/Formalization-Project/blob/be7659e2d46180c09e34ddb507f8c3311ba170f2/FourierMukai/ForMathlib/AlgebraicGeometry/Fiber.lean)
-- `algebraic-geometry`: [`FourierMukai/ForMathlib/AlgebraicGeometry/Modules/ResidueField.lean`](https://github.com/lankp/Formalization-Project/blob/be7659e2d46180c09e34ddb507f8c3311ba170f2/FourierMukai/ForMathlib/AlgebraicGeometry/Modules/ResidueField.lean)
-- `analysis`: [`FourierMukai.lean`](https://github.com/lankp/Formalization-Project/blob/be7659e2d46180c09e34ddb507f8c3311ba170f2/FourierMukai.lean)
-- `analysis`: [`FourierMukai/AlgebraicSpace/Affine/Basic.lean`](https://github.com/lankp/Formalization-Project/blob/be7659e2d46180c09e34ddb507f8c3311ba170f2/FourierMukai/AlgebraicSpace/Affine/Basic.lean)
-- `analysis`: [`FourierMukai/AlgebraicSpace/Affine/Defs.lean`](https://github.com/lankp/Formalization-Project/blob/be7659e2d46180c09e34ddb507f8c3311ba170f2/FourierMukai/AlgebraicSpace/Affine/Defs.lean)
-- `category-theory`: [`FourierMukai/CategoricalPreliminaries/TwoCategory/TriangulatedOfFunctor.lean`](https://github.com/lankp/Formalization-Project/blob/be7659e2d46180c09e34ddb507f8c3311ba170f2/FourierMukai/CategoricalPreliminaries/TwoCategory/TriangulatedOfFunctor.lean)
-- `category-theory`: [`FourierMukai/ForMathlib/CategoryTheory/Abelian/LeftDerived.lean`](https://github.com/lankp/Formalization-Project/blob/be7659e2d46180c09e34ddb507f8c3311ba170f2/FourierMukai/ForMathlib/CategoryTheory/Abelian/LeftDerived.lean)
-- `category-theory`: [`FourierMukai/ForMathlib/CategoryTheory/Abelian/Projective/ExtCocycles.lean`](https://github.com/lankp/Formalization-Project/blob/be7659e2d46180c09e34ddb507f8c3311ba170f2/FourierMukai/ForMathlib/CategoryTheory/Abelian/Projective/ExtCocycles.lean)
-- `combinatorics`: [`FourierMukaiExamples/SphericalTwist/SpanningFamily.lean`](https://github.com/lankp/Formalization-Project/blob/be7659e2d46180c09e34ddb507f8c3311ba170f2/FourierMukaiExamples/SphericalTwist/SpanningFamily.lean)
-- `combinatorics`: [`StacksProject/StacksFrontier/Deformation/Examples/Geometric/Smoothing/SingularIncidenceLocus.lean`](https://github.com/lankp/Formalization-Project/blob/be7659e2d46180c09e34ddb507f8c3311ba170f2/StacksProject/StacksFrontier/Deformation/Examples/Geometric/Smoothing/SingularIncidenceLocus.lean)
-- `combinatorics`: [`StacksProject/StacksFrontier/Homology/KunnethDegreeZeroSpanning.lean`](https://github.com/lankp/Formalization-Project/blob/be7659e2d46180c09e34ddb507f8c3311ba170f2/StacksProject/StacksFrontier/Homology/KunnethDegreeZeroSpanning.lean)
-- `formalized-papers-general`: [`FourierMukai/Examples/ArithmeticConic/Conic.lean`](https://github.com/lankp/Formalization-Project/blob/be7659e2d46180c09e34ddb507f8c3311ba170f2/FourierMukai/Examples/ArithmeticConic/Conic.lean)
-- `formalized-papers-general`: [`FourierMukai/Examples/ArithmeticConic/Defs.lean`](https://github.com/lankp/Formalization-Project/blob/be7659e2d46180c09e34ddb507f8c3311ba170f2/FourierMukai/Examples/ArithmeticConic/Defs.lean)
-- `formalized-papers-general`: [`FourierMukai/Examples/ArithmeticConic/DiagonalKernel.lean`](https://github.com/lankp/Formalization-Project/blob/be7659e2d46180c09e34ddb507f8c3311ba170f2/FourierMukai/Examples/ArithmeticConic/DiagonalKernel.lean)
+- `algebra`: [`library/AlgebraicSpaceTheory/AlgebraicSpaces/Spaces/FieldPointGaloisDescent.lean`](https://github.com/lankp/Formalization-Project/blob/bcf6618e8f3006882db8ab0125c141c8da9238ea/library/AlgebraicSpaceTheory/AlgebraicSpaces/Spaces/FieldPointGaloisDescent.lean)
+- `algebra`: [`library/AlgebraicSpaceTheory/AlgebraicSpaces/Spaces/FlatOverFieldTarget.lean`](https://github.com/lankp/Formalization-Project/blob/bcf6618e8f3006882db8ab0125c141c8da9238ea/library/AlgebraicSpaceTheory/AlgebraicSpaces/Spaces/FlatOverFieldTarget.lean)
+- `algebra`: [`library/AlgebraicSpaceTheory/AlgebraicSpaces/Spaces/Groupoids/GroupActionRelation.lean`](https://github.com/lankp/Formalization-Project/blob/bcf6618e8f3006882db8ab0125c141c8da9238ea/library/AlgebraicSpaceTheory/AlgebraicSpaces/Spaces/Groupoids/GroupActionRelation.lean)
+- `algebraic-geometry`: [`library/AlgebraicSpaceTheory/AlgebraicSpaces/SchemeFibreProduct.lean`](https://github.com/lankp/Formalization-Project/blob/bcf6618e8f3006882db8ab0125c141c8da9238ea/library/AlgebraicSpaceTheory/AlgebraicSpaces/SchemeFibreProduct.lean)
+- `algebraic-geometry`: [`library/AlgebraicSpaceTheory/AlgebraicSpaces/Spaces/AffineEtaleAtlasQuasiSeparated.lean`](https://github.com/lankp/Formalization-Project/blob/bcf6618e8f3006882db8ab0125c141c8da9238ea/library/AlgebraicSpaceTheory/AlgebraicSpaces/Spaces/AffineEtaleAtlasQuasiSeparated.lean)
+- `algebraic-geometry`: [`library/AlgebraicSpaceTheory/AlgebraicSpaces/Spaces/ChangeOfBigSiteSmallEtale.lean`](https://github.com/lankp/Formalization-Project/blob/bcf6618e8f3006882db8ab0125c141c8da9238ea/library/AlgebraicSpaceTheory/AlgebraicSpaces/Spaces/ChangeOfBigSiteSmallEtale.lean)
+- `analysis`: [`library/AlgebraicSpaceTheory/DivisorsOnAlgebraicSpaces/Spaces/MeromorphicAffineOpenSeparated.lean`](https://github.com/lankp/Formalization-Project/blob/bcf6618e8f3006882db8ab0125c141c8da9238ea/library/AlgebraicSpaceTheory/DivisorsOnAlgebraicSpaces/Spaces/MeromorphicAffineOpenSeparated.lean)
+- `analysis`: [`library/AlgebraicSpaceTheory/DivisorsOnAlgebraicSpaces/Spaces/MeromorphicFunctions.lean`](https://github.com/lankp/Formalization-Project/blob/bcf6618e8f3006882db8ab0125c141c8da9238ea/library/AlgebraicSpaceTheory/DivisorsOnAlgebraicSpaces/Spaces/MeromorphicFunctions.lean)
+- `analysis`: [`library/AlgebraicSpaceTheory/DivisorsOnAlgebraicSpaces/Spaces/MeromorphicFunctionsPushforward.lean`](https://github.com/lankp/Formalization-Project/blob/bcf6618e8f3006882db8ab0125c141c8da9238ea/library/AlgebraicSpaceTheory/DivisorsOnAlgebraicSpaces/Spaces/MeromorphicFunctionsPushforward.lean)
+- `category-theory`: [`library/AlgebraicSpaceTheory/AlgebraicSpaces/Spaces/Category.lean`](https://github.com/lankp/Formalization-Project/blob/bcf6618e8f3006882db8ab0125c141c8da9238ea/library/AlgebraicSpaceTheory/AlgebraicSpaces/Spaces/Category.lean)
+- `category-theory`: [`library/AlgebraicSpaceTheory/DivisorsOnAlgebraicSpaces/Spaces/RelativeProjQuadruplesFunctor.lean`](https://github.com/lankp/Formalization-Project/blob/bcf6618e8f3006882db8ab0125c141c8da9238ea/library/AlgebraicSpaceTheory/DivisorsOnAlgebraicSpaces/Spaces/RelativeProjQuadruplesFunctor.lean)
+- `category-theory`: [`library/AlgebraicSpaceTheory/GroupoidsInAlgebraicSpaces/Spaces/Groupoids/QuasicoherentAbelian.lean`](https://github.com/lankp/Formalization-Project/blob/bcf6618e8f3006882db8ab0125c141c8da9238ea/library/AlgebraicSpaceTheory/GroupoidsInAlgebraicSpaces/Spaces/Groupoids/QuasicoherentAbelian.lean)
+- `combinatorics`: [`library/AlgebraicSpaceTheory/PropertiesOfAlgebraicSpaces/Spaces/IntegralSchemeCoverGraphSplitting.lean`](https://github.com/lankp/Formalization-Project/blob/bcf6618e8f3006882db8ab0125c141c8da9238ea/library/AlgebraicSpaceTheory/PropertiesOfAlgebraicSpaces/Spaces/IntegralSchemeCoverGraphSplitting.lean)
+- `combinatorics`: [`library/AlgebraicSpaceTheory/PushoutsOfAlgebraicSpaces/Spaces/Pushouts/FormalGlueingSpacesGraph.lean`](https://github.com/lankp/Formalization-Project/blob/bcf6618e8f3006882db8ab0125c141c8da9238ea/library/AlgebraicSpaceTheory/PushoutsOfAlgebraicSpaces/Spaces/Pushouts/FormalGlueingSpacesGraph.lean)
+- `combinatorics`: [`library/Preliminaries/Combinatorics/AddChoose.lean`](https://github.com/lankp/Formalization-Project/blob/bcf6618e8f3006882db8ab0125c141c8da9238ea/library/Preliminaries/Combinatorics/AddChoose.lean)
+- `formalized-papers-general`: [`Preprints/Full/GL26.lean`](https://github.com/lankp/Formalization-Project/blob/bcf6618e8f3006882db8ab0125c141c8da9238ea/Preprints/Full/GL26.lean)
+- `formalized-papers-general`: [`Preprints/Full/GL26b.lean`](https://github.com/lankp/Formalization-Project/blob/bcf6618e8f3006882db8ab0125c141c8da9238ea/Preprints/Full/GL26b.lean)
+- `formalized-papers-general`: [`Preprints/Full/LP26.lean`](https://github.com/lankp/Formalization-Project/blob/bcf6618e8f3006882db8ab0125c141c8da9238ea/Preprints/Full/LP26.lean)

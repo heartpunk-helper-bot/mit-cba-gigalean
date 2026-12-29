@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9352a92ba9b1d44ad1349f9e57ac31c858ec81b8`
 - **Formal Proof Files:** `3,008` (out of `3,263` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TankTechnology__CLRS-Lean.jsonl.gz` (39.8 KB)
-- **Upstream Git Size:** `17.28 MB` | **Stars:** `41` | **License:** `Unknown`
+- **Upstream Git Size:** `17.28 MB` | **Stars:** `42` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-09-15T12:07:57Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.lean mathlib).
 

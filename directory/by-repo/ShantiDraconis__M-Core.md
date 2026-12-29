@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ShantiDraconis/M-Core
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6b3f4700ae4e7447d0b0d5e27ec677210bd9e407`
-- **Formal Proof Files:** `3,250` (out of `10,225` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/ShantiDraconis__M-Core.jsonl.gz` (49.4 KB)
-- **Upstream Git Size:** `57.53 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-12-28T23:55:55Z`
+- **Pinned Commit (`main`):** `a611c74faac3fa1214c13b1346a0cf23b1586cea`
+- **Formal Proof Files:** `3,256` (out of `10,253` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/ShantiDraconis__M-Core.jsonl.gz` (49.5 KB)
+- **Upstream Git Size:** `59.03 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-12-29T10:13:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch ShantiDraconis/M-Core --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1,310 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1,316 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,213 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 359 |
 | [`number-theory`](../by-domain/number-theory.md) | 129 |
@@ -37,7 +37,7 @@ python3 scripts/gigalean.py fetch ShantiDraconis/M-Core --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tensors-ml-gpu` | `atk-kernel` | 1,106 |
+| `tensors-ml-gpu` | `atk-kernel` | 1,112 |
 | `formalized-papers-general` | `kernelaudit` | 662 |
 | `tactics-meta-infrastructure` | `lean` | 344 |
 | `formalized-papers-general` | `recuperado` | 138 |
@@ -60,21 +60,21 @@ python3 scripts/gigalean.py fetch ShantiDraconis/M-Core --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`.github/lacunas/GrandezasAlgebra.lean`](https://github.com/ShantiDraconis/M-Core/blob/6b3f4700ae4e7447d0b0d5e27ec677210bd9e407/.github/lacunas/GrandezasAlgebra.lean)
-- `algebra`: [`external/harappan/formal/Harappan/Algebra.lean`](https://github.com/ShantiDraconis/M-Core/blob/6b3f4700ae4e7447d0b0d5e27ec677210bd9e407/external/harappan/formal/Harappan/Algebra.lean)
-- `algebra`: [`imports/pnp/f3dc5354/lean/MCore/Real/P02SemanticMismatchAlgebra.lean`](https://github.com/ShantiDraconis/M-Core/blob/6b3f4700ae4e7447d0b0d5e27ec677210bd9e407/imports/pnp/f3dc5354/lean/MCore/Real/P02SemanticMismatchAlgebra.lean)
-- `analysis`: [`Contaminated/NotImported/lean-MCore/Poincare.lean`](https://github.com/ShantiDraconis/M-Core/blob/6b3f4700ae4e7447d0b0d5e27ec677210bd9e407/Contaminated/NotImported/lean-MCore/Poincare.lean)
-- `analysis`: [`atk-batch2/originals/material-math/ATK/ConcreteAnalytic.lean`](https://github.com/ShantiDraconis/M-Core/blob/6b3f4700ae4e7447d0b0d5e27ec677210bd9e407/atk-batch2/originals/material-math/ATK/ConcreteAnalytic.lean)
-- `analysis`: [`atk-batch2/patched/material-math/ATK/ConcreteAnalytic.lean`](https://github.com/ShantiDraconis/M-Core/blob/6b3f4700ae4e7447d0b0d5e27ec677210bd9e407/atk-batch2/patched/material-math/ATK/ConcreteAnalytic.lean)
-- `computer-science-verification`: [`ATK/recovered-sources/20261009/RH_EndpointCompression.lean`](https://github.com/ShantiDraconis/M-Core/blob/6b3f4700ae4e7447d0b0d5e27ec677210bd9e407/ATK/recovered-sources/20261009/RH_EndpointCompression.lean)
-- `computer-science-verification`: [`imports/final-proof/HODGE/f0fffbe0/audit/EndpointCompression.lean`](https://github.com/ShantiDraconis/M-Core/blob/6b3f4700ae4e7447d0b0d5e27ec677210bd9e407/imports/final-proof/HODGE/f0fffbe0/audit/EndpointCompression.lean)
-- `computer-science-verification`: [`imports/pnp/cf885872/lean/MCore/Real/P01GlobalParserBound.lean`](https://github.com/ShantiDraconis/M-Core/blob/6b3f4700ae4e7447d0b0d5e27ec677210bd9e407/imports/pnp/cf885872/lean/MCore/Real/P01GlobalParserBound.lean)
-- `formalized-papers-general`: [`.github/lacunas/DependenciaModelo.lean`](https://github.com/ShantiDraconis/M-Core/blob/6b3f4700ae4e7447d0b0d5e27ec677210bd9e407/.github/lacunas/DependenciaModelo.lean)
-- `formalized-papers-general`: [`.github/lacunas/Grandezas.lean`](https://github.com/ShantiDraconis/M-Core/blob/6b3f4700ae4e7447d0b0d5e27ec677210bd9e407/.github/lacunas/Grandezas.lean)
-- `formalized-papers-general`: [`.github/lacunas/Indeterminados.lean`](https://github.com/ShantiDraconis/M-Core/blob/6b3f4700ae4e7447d0b0d5e27ec677210bd9e407/.github/lacunas/Indeterminados.lean)
-- `geometry-topology`: [`external/pi/formal/AffineTemporalDynamics.lean`](https://github.com/ShantiDraconis/M-Core/blob/6b3f4700ae4e7447d0b0d5e27ec677210bd9e407/external/pi/formal/AffineTemporalDynamics.lean)
-- `geometry-topology`: [`recuperado/externos/0-0-FORMAL-SUITE/atk/fundamental-i-model/src/FormalSuite/I/Universal/ExternalCertificate.lean`](https://github.com/ShantiDraconis/M-Core/blob/6b3f4700ae4e7447d0b0d5e27ec677210bd9e407/recuperado/externos/0-0-FORMAL-SUITE/atk/fundamental-i-model/src/FormalSuite/I/Universal/ExternalCertificate.lean)
-- `geometry-topology`: [`recuperado/externos/federated-trivalent-manifold/agent/gateway-action-model/GatewayModel.lean`](https://github.com/ShantiDraconis/M-Core/blob/6b3f4700ae4e7447d0b0d5e27ec677210bd9e407/recuperado/externos/federated-trivalent-manifold/agent/gateway-action-model/GatewayModel.lean)
-- `hardware-circuits-zk`: [`kernelaudit/outros/horizon/formal/lean/Gaps/PvsNP_CircuitLB.lean`](https://github.com/ShantiDraconis/M-Core/blob/6b3f4700ae4e7447d0b0d5e27ec677210bd9e407/kernelaudit/outros/horizon/formal/lean/Gaps/PvsNP_CircuitLB.lean)
-- `hardware-circuits-zk`: [`kernelaudit/pnp/atk_p01-material-inhabitant-frontier-20260930/lean/MCore/CircuitC2.lean`](https://github.com/ShantiDraconis/M-Core/blob/6b3f4700ae4e7447d0b0d5e27ec677210bd9e407/kernelaudit/pnp/atk_p01-material-inhabitant-frontier-20260930/lean/MCore/CircuitC2.lean)
-- `hardware-circuits-zk`: [`kernelaudit/pnp/atk_p01-material-inhabitant-frontier-20260930/lean/MCore/CircuitC3.lean`](https://github.com/ShantiDraconis/M-Core/blob/6b3f4700ae4e7447d0b0d5e27ec677210bd9e407/kernelaudit/pnp/atk_p01-material-inhabitant-frontier-20260930/lean/MCore/CircuitC3.lean)
+- `algebra`: [`.github/lacunas/GrandezasAlgebra.lean`](https://github.com/ShantiDraconis/M-Core/blob/a611c74faac3fa1214c13b1346a0cf23b1586cea/.github/lacunas/GrandezasAlgebra.lean)
+- `algebra`: [`external/harappan/formal/Harappan/Algebra.lean`](https://github.com/ShantiDraconis/M-Core/blob/a611c74faac3fa1214c13b1346a0cf23b1586cea/external/harappan/formal/Harappan/Algebra.lean)
+- `algebra`: [`imports/pnp/f3dc5354/lean/MCore/Real/P02SemanticMismatchAlgebra.lean`](https://github.com/ShantiDraconis/M-Core/blob/a611c74faac3fa1214c13b1346a0cf23b1586cea/imports/pnp/f3dc5354/lean/MCore/Real/P02SemanticMismatchAlgebra.lean)
+- `analysis`: [`Contaminated/NotImported/lean-MCore/Poincare.lean`](https://github.com/ShantiDraconis/M-Core/blob/a611c74faac3fa1214c13b1346a0cf23b1586cea/Contaminated/NotImported/lean-MCore/Poincare.lean)
+- `analysis`: [`atk-batch2/originals/material-math/ATK/ConcreteAnalytic.lean`](https://github.com/ShantiDraconis/M-Core/blob/a611c74faac3fa1214c13b1346a0cf23b1586cea/atk-batch2/originals/material-math/ATK/ConcreteAnalytic.lean)
+- `analysis`: [`atk-batch2/patched/material-math/ATK/ConcreteAnalytic.lean`](https://github.com/ShantiDraconis/M-Core/blob/a611c74faac3fa1214c13b1346a0cf23b1586cea/atk-batch2/patched/material-math/ATK/ConcreteAnalytic.lean)
+- `computer-science-verification`: [`ATK/recovered-sources/20261009/RH_EndpointCompression.lean`](https://github.com/ShantiDraconis/M-Core/blob/a611c74faac3fa1214c13b1346a0cf23b1586cea/ATK/recovered-sources/20261009/RH_EndpointCompression.lean)
+- `computer-science-verification`: [`imports/final-proof/HODGE/f0fffbe0/audit/EndpointCompression.lean`](https://github.com/ShantiDraconis/M-Core/blob/a611c74faac3fa1214c13b1346a0cf23b1586cea/imports/final-proof/HODGE/f0fffbe0/audit/EndpointCompression.lean)
+- `computer-science-verification`: [`imports/pnp/cf885872/lean/MCore/Real/P01GlobalParserBound.lean`](https://github.com/ShantiDraconis/M-Core/blob/a611c74faac3fa1214c13b1346a0cf23b1586cea/imports/pnp/cf885872/lean/MCore/Real/P01GlobalParserBound.lean)
+- `formalized-papers-general`: [`.github/lacunas/DependenciaModelo.lean`](https://github.com/ShantiDraconis/M-Core/blob/a611c74faac3fa1214c13b1346a0cf23b1586cea/.github/lacunas/DependenciaModelo.lean)
+- `formalized-papers-general`: [`.github/lacunas/Grandezas.lean`](https://github.com/ShantiDraconis/M-Core/blob/a611c74faac3fa1214c13b1346a0cf23b1586cea/.github/lacunas/Grandezas.lean)
+- `formalized-papers-general`: [`.github/lacunas/Indeterminados.lean`](https://github.com/ShantiDraconis/M-Core/blob/a611c74faac3fa1214c13b1346a0cf23b1586cea/.github/lacunas/Indeterminados.lean)
+- `geometry-topology`: [`external/pi/formal/AffineTemporalDynamics.lean`](https://github.com/ShantiDraconis/M-Core/blob/a611c74faac3fa1214c13b1346a0cf23b1586cea/external/pi/formal/AffineTemporalDynamics.lean)
+- `geometry-topology`: [`recuperado/externos/0-0-FORMAL-SUITE/atk/fundamental-i-model/src/FormalSuite/I/Universal/ExternalCertificate.lean`](https://github.com/ShantiDraconis/M-Core/blob/a611c74faac3fa1214c13b1346a0cf23b1586cea/recuperado/externos/0-0-FORMAL-SUITE/atk/fundamental-i-model/src/FormalSuite/I/Universal/ExternalCertificate.lean)
+- `geometry-topology`: [`recuperado/externos/federated-trivalent-manifold/agent/gateway-action-model/GatewayModel.lean`](https://github.com/ShantiDraconis/M-Core/blob/a611c74faac3fa1214c13b1346a0cf23b1586cea/recuperado/externos/federated-trivalent-manifold/agent/gateway-action-model/GatewayModel.lean)
+- `hardware-circuits-zk`: [`kernelaudit/outros/horizon/formal/lean/Gaps/PvsNP_CircuitLB.lean`](https://github.com/ShantiDraconis/M-Core/blob/a611c74faac3fa1214c13b1346a0cf23b1586cea/kernelaudit/outros/horizon/formal/lean/Gaps/PvsNP_CircuitLB.lean)
+- `hardware-circuits-zk`: [`kernelaudit/pnp/atk_p01-material-inhabitant-frontier-20260930/lean/MCore/CircuitC2.lean`](https://github.com/ShantiDraconis/M-Core/blob/a611c74faac3fa1214c13b1346a0cf23b1586cea/kernelaudit/pnp/atk_p01-material-inhabitant-frontier-20260930/lean/MCore/CircuitC2.lean)
+- `hardware-circuits-zk`: [`kernelaudit/pnp/atk_p01-material-inhabitant-frontier-20260930/lean/MCore/CircuitC3.lean`](https://github.com/ShantiDraconis/M-Core/blob/a611c74faac3fa1214c13b1346a0cf23b1586cea/kernelaudit/pnp/atk_p01-material-inhabitant-frontier-20260930/lean/MCore/CircuitC3.lean)

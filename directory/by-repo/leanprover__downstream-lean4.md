@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/downstream-lean4
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `e3862451752595305dc0e711c51af8e49febdbff`
-- **Formal Proof Files:** `12,484` (out of `18,270` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/leanprover__downstream-lean4.jsonl.gz` (149.4 KB)
-- **Upstream Git Size:** `177.34 MB` | **Stars:** `7` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T22:41:57Z`
+- **Pinned Commit (`master`):** `0ecf8718bde34d988230edae2a17928cf464da9f`
+- **Formal Proof Files:** `12,485` (out of `18,271` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/leanprover__downstream-lean4.jsonl.gz` (149.5 KB)
+- **Upstream Git Size:** `177.59 MB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2026-12-29` | **Last Pushed:** `2026-12-29T12:14:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -20,12 +20,12 @@ python3 scripts/gigalean.py fetch leanprover/downstream-lean4 --dest .cache/chec
 |---|---:|
 | [`algebra`](../by-domain/algebra.md) | 2,846 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 2,536 |
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1,762 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1,763 |
 | [`category-theory`](../by-domain/category-theory.md) | 1,195 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 1,063 |
 | [`analysis`](../by-domain/analysis.md) | 843 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 453 |
-| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 384 |
+| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 385 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 309 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 306 |
 | [`number-theory`](../by-domain/number-theory.md) | 268 |
@@ -33,7 +33,7 @@ python3 scripts/gigalean.py fetch leanprover/downstream-lean4 --dest .cache/chec
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 168 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 152 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 13 |
-| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 7 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 6 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 2 |
 
 ## Top Subareas
@@ -46,7 +46,7 @@ python3 scripts/gigalean.py fetch leanprover/downstream-lean4 --dest .cache/chec
 | `analysis` | `mathlib4` | 843 |
 | `formalized-papers-general` | `verso` | 817 |
 | `linear-representation` | `mathlib4` | 450 |
-| `measure-dynamics` | `mathlib4` | 382 |
+| `measure-dynamics` | `mathlib4` | 383 |
 | `formalized-papers-general` | `mathlib4` | 357 |
 | `number-theory` | `mathlib4` | 266 |
 | `formalized-papers-general` | `lean-vir` | 247 |
@@ -62,21 +62,21 @@ python3 scripts/gigalean.py fetch leanprover/downstream-lean4 --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`batteries/BatteriesTest/alias_module.lean`](https://github.com/leanprover/downstream-lean4/blob/e3862451752595305dc0e711c51af8e49febdbff/batteries/BatteriesTest/alias_module.lean)
-- `algebra`: [`batteries/BatteriesTest/lint_privateEqnLemmasModule.lean`](https://github.com/leanprover/downstream-lean4/blob/e3862451752595305dc0e711c51af8e49febdbff/batteries/BatteriesTest/lint_privateEqnLemmasModule.lean)
-- `algebra`: [`cslib/Cslib/Foundations/Data/Nat/PolynomialBound.lean`](https://github.com/leanprover/downstream-lean4/blob/e3862451752595305dc0e711c51af8e49febdbff/cslib/Cslib/Foundations/Data/Nat/PolynomialBound.lean)
-- `algebraic-geometry`: [`mathlib4/Counterexamples/GrothendieckPower.lean`](https://github.com/leanprover/downstream-lean4/blob/e3862451752595305dc0e711c51af8e49febdbff/mathlib4/Counterexamples/GrothendieckPower.lean)
-- `algebraic-geometry`: [`mathlib4/Mathlib/AlgebraicGeometry/AffineScheme.lean`](https://github.com/leanprover/downstream-lean4/blob/e3862451752595305dc0e711c51af8e49febdbff/mathlib4/Mathlib/AlgebraicGeometry/AffineScheme.lean)
-- `algebraic-geometry`: [`mathlib4/Mathlib/AlgebraicGeometry/AffineSpace.lean`](https://github.com/leanprover/downstream-lean4/blob/e3862451752595305dc0e711c51af8e49febdbff/mathlib4/Mathlib/AlgebraicGeometry/AffineSpace.lean)
-- `analysis`: [`mathlib4/Mathlib/Analysis/AbsoluteValue/Equivalence.lean`](https://github.com/leanprover/downstream-lean4/blob/e3862451752595305dc0e711c51af8e49febdbff/mathlib4/Mathlib/Analysis/AbsoluteValue/Equivalence.lean)
-- `analysis`: [`mathlib4/Mathlib/Analysis/Analytic/Basic.lean`](https://github.com/leanprover/downstream-lean4/blob/e3862451752595305dc0e711c51af8e49febdbff/mathlib4/Mathlib/Analysis/Analytic/Basic.lean)
-- `analysis`: [`mathlib4/Mathlib/Analysis/Analytic/Binomial.lean`](https://github.com/leanprover/downstream-lean4/blob/e3862451752595305dc0e711c51af8e49febdbff/mathlib4/Mathlib/Analysis/Analytic/Binomial.lean)
-- `category-theory`: [`batteries/Batteries/Recycling/MonadSatisfying.lean`](https://github.com/leanprover/downstream-lean4/blob/e3862451752595305dc0e711c51af8e49febdbff/batteries/Batteries/Recycling/MonadSatisfying.lean)
-- `category-theory`: [`cslib/Cslib/Foundations/Control/Monad/Free.lean`](https://github.com/leanprover/downstream-lean4/blob/e3862451752595305dc0e711c51af8e49febdbff/cslib/Cslib/Foundations/Control/Monad/Free.lean)
-- `category-theory`: [`cslib/Cslib/Foundations/Control/Monad/Free/Effects.lean`](https://github.com/leanprover/downstream-lean4/blob/e3862451752595305dc0e711c51af8e49febdbff/cslib/Cslib/Foundations/Control/Monad/Free/Effects.lean)
-- `combinatorics`: [`ProofWidgets4/ProofWidgets/Component/ForceGraphDisplay.lean`](https://github.com/leanprover/downstream-lean4/blob/e3862451752595305dc0e711c51af8e49febdbff/ProofWidgets4/ProofWidgets/Component/ForceGraphDisplay.lean)
-- `combinatorics`: [`ProofWidgets4/ProofWidgets/Component/GraphDisplay.lean`](https://github.com/leanprover/downstream-lean4/blob/e3862451752595305dc0e711c51af8e49febdbff/ProofWidgets4/ProofWidgets/Component/GraphDisplay.lean)
-- `combinatorics`: [`ProofWidgets4/ProofWidgets/Demos/Graph/Basic.lean`](https://github.com/leanprover/downstream-lean4/blob/e3862451752595305dc0e711c51af8e49febdbff/ProofWidgets4/ProofWidgets/Demos/Graph/Basic.lean)
-- `computer-science-verification`: [`BibtexQuery/BibtexQuery/Parser.lean`](https://github.com/leanprover/downstream-lean4/blob/e3862451752595305dc0e711c51af8e49febdbff/BibtexQuery/BibtexQuery/Parser.lean)
-- `computer-science-verification`: [`cslib/Cslib/Algorithms/CCS/VendingMachine.lean`](https://github.com/leanprover/downstream-lean4/blob/e3862451752595305dc0e711c51af8e49febdbff/cslib/Cslib/Algorithms/CCS/VendingMachine.lean)
-- `computer-science-verification`: [`cslib/Cslib/Algorithms/Lean/MergeSort/MergeSort.lean`](https://github.com/leanprover/downstream-lean4/blob/e3862451752595305dc0e711c51af8e49febdbff/cslib/Cslib/Algorithms/Lean/MergeSort/MergeSort.lean)
+- `algebra`: [`batteries/BatteriesTest/alias_module.lean`](https://github.com/leanprover/downstream-lean4/blob/0ecf8718bde34d988230edae2a17928cf464da9f/batteries/BatteriesTest/alias_module.lean)
+- `algebra`: [`batteries/BatteriesTest/lint_privateEqnLemmasModule.lean`](https://github.com/leanprover/downstream-lean4/blob/0ecf8718bde34d988230edae2a17928cf464da9f/batteries/BatteriesTest/lint_privateEqnLemmasModule.lean)
+- `algebra`: [`cslib/Cslib/Foundations/Data/Nat/PolynomialBound.lean`](https://github.com/leanprover/downstream-lean4/blob/0ecf8718bde34d988230edae2a17928cf464da9f/cslib/Cslib/Foundations/Data/Nat/PolynomialBound.lean)
+- `algebraic-geometry`: [`mathlib4/Counterexamples/GrothendieckPower.lean`](https://github.com/leanprover/downstream-lean4/blob/0ecf8718bde34d988230edae2a17928cf464da9f/mathlib4/Counterexamples/GrothendieckPower.lean)
+- `algebraic-geometry`: [`mathlib4/Mathlib/AlgebraicGeometry/AffineScheme.lean`](https://github.com/leanprover/downstream-lean4/blob/0ecf8718bde34d988230edae2a17928cf464da9f/mathlib4/Mathlib/AlgebraicGeometry/AffineScheme.lean)
+- `algebraic-geometry`: [`mathlib4/Mathlib/AlgebraicGeometry/AffineSpace.lean`](https://github.com/leanprover/downstream-lean4/blob/0ecf8718bde34d988230edae2a17928cf464da9f/mathlib4/Mathlib/AlgebraicGeometry/AffineSpace.lean)
+- `analysis`: [`mathlib4/Mathlib/Analysis/AbsoluteValue/Equivalence.lean`](https://github.com/leanprover/downstream-lean4/blob/0ecf8718bde34d988230edae2a17928cf464da9f/mathlib4/Mathlib/Analysis/AbsoluteValue/Equivalence.lean)
+- `analysis`: [`mathlib4/Mathlib/Analysis/Analytic/Basic.lean`](https://github.com/leanprover/downstream-lean4/blob/0ecf8718bde34d988230edae2a17928cf464da9f/mathlib4/Mathlib/Analysis/Analytic/Basic.lean)
+- `analysis`: [`mathlib4/Mathlib/Analysis/Analytic/Binomial.lean`](https://github.com/leanprover/downstream-lean4/blob/0ecf8718bde34d988230edae2a17928cf464da9f/mathlib4/Mathlib/Analysis/Analytic/Binomial.lean)
+- `category-theory`: [`batteries/Batteries/Recycling/MonadSatisfying.lean`](https://github.com/leanprover/downstream-lean4/blob/0ecf8718bde34d988230edae2a17928cf464da9f/batteries/Batteries/Recycling/MonadSatisfying.lean)
+- `category-theory`: [`cslib/Cslib/Foundations/Control/Monad/Free.lean`](https://github.com/leanprover/downstream-lean4/blob/0ecf8718bde34d988230edae2a17928cf464da9f/cslib/Cslib/Foundations/Control/Monad/Free.lean)
+- `category-theory`: [`cslib/Cslib/Foundations/Control/Monad/Free/Effects.lean`](https://github.com/leanprover/downstream-lean4/blob/0ecf8718bde34d988230edae2a17928cf464da9f/cslib/Cslib/Foundations/Control/Monad/Free/Effects.lean)
+- `combinatorics`: [`ProofWidgets4/ProofWidgets/Component/ForceGraphDisplay.lean`](https://github.com/leanprover/downstream-lean4/blob/0ecf8718bde34d988230edae2a17928cf464da9f/ProofWidgets4/ProofWidgets/Component/ForceGraphDisplay.lean)
+- `combinatorics`: [`ProofWidgets4/ProofWidgets/Component/GraphDisplay.lean`](https://github.com/leanprover/downstream-lean4/blob/0ecf8718bde34d988230edae2a17928cf464da9f/ProofWidgets4/ProofWidgets/Component/GraphDisplay.lean)
+- `combinatorics`: [`ProofWidgets4/ProofWidgets/Demos/Graph/Basic.lean`](https://github.com/leanprover/downstream-lean4/blob/0ecf8718bde34d988230edae2a17928cf464da9f/ProofWidgets4/ProofWidgets/Demos/Graph/Basic.lean)
+- `computer-science-verification`: [`BibtexQuery/BibtexQuery/Parser.lean`](https://github.com/leanprover/downstream-lean4/blob/0ecf8718bde34d988230edae2a17928cf464da9f/BibtexQuery/BibtexQuery/Parser.lean)
+- `computer-science-verification`: [`cslib/Cslib/Algorithms/CCS/VendingMachine.lean`](https://github.com/leanprover/downstream-lean4/blob/0ecf8718bde34d988230edae2a17928cf464da9f/cslib/Cslib/Algorithms/CCS/VendingMachine.lean)
+- `computer-science-verification`: [`cslib/Cslib/Algorithms/Lean/MergeSort/MergeSort.lean`](https://github.com/leanprover/downstream-lean4/blob/0ecf8718bde34d988230edae2a17928cf464da9f/cslib/Cslib/Algorithms/Lean/MergeSort/MergeSort.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2425339a625bf9e9edef22efee04471db6562bcb`
 - **Formal Proof Files:** `2,414` (out of `7,146` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kavanaghpatrick__aristotle-math-problems.jsonl.gz` (38.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `35.09 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-06-24T16:53:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

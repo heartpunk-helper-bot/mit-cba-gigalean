@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b25be9d5d38b70d7643f71926b286affb53e17a8`
 - **Formal Proof Files:** `8,315` (out of `9,021` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bigospeedrun__verifier.jsonl.gz` (97.2 KB)
-- **Upstream Git Size:** `93.86 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:17:22Z`
+- **Upstream Git Size:** `93.93 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:17:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

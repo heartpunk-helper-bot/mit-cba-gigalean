@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/rtynbirf/lean-canon
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9dd9ef376b7a7edb0e104da867c7f0bcf949fbe8`
+- **Pinned Commit (`main`):** `69407b836b6638d7e82eafa2357d8087b247a257`
 - **Formal Proof Files:** `434` (out of `572` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rtynbirf__lean-canon.jsonl.gz` (5.6 KB)
-- **Upstream Git Size:** `12.07 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T19:24:21Z`
+- **Upstream Git Size:** `11.88 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T09:22:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -51,21 +51,21 @@ python3 scripts/gigalean.py fetch rtynbirf/lean-canon --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/IdealAI.lean`](https://github.com/rtynbirf/lean-canon/blob/9dd9ef376b7a7edb0e104da867c7f0bcf949fbe8/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/IdealAI.lean)
-- `algebra`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/IdealAI_Countermodels.lean`](https://github.com/rtynbirf/lean-canon/blob/9dd9ef376b7a7edb0e104da867c7f0bcf949fbe8/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/IdealAI_Countermodels.lean)
-- `algebra`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/IdealAI_minimal.lean`](https://github.com/rtynbirf/lean-canon/blob/9dd9ef376b7a7edb0e104da867c7f0bcf949fbe8/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/IdealAI_minimal.lean)
-- `analysis`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAMProject/UAM_FiniteSemigroup.lean`](https://github.com/rtynbirf/lean-canon/blob/9dd9ef376b7a7edb0e104da867c7f0bcf949fbe8/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAMProject/UAM_FiniteSemigroup.lean)
-- `analysis`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_FiniteSemigroup.lean`](https://github.com/rtynbirf/lean-canon/blob/9dd9ef376b7a7edb0e104da867c7f0bcf949fbe8/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_FiniteSemigroup.lean)
-- `category-theory`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAMCalc/Category.lean`](https://github.com/rtynbirf/lean-canon/blob/9dd9ef376b7a7edb0e104da867c7f0bcf949fbe8/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAMCalc/Category.lean)
-- `category-theory`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAMTransfer/Category.lean`](https://github.com/rtynbirf/lean-canon/blob/9dd9ef376b7a7edb0e104da867c7f0bcf949fbe8/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAMTransfer/Category.lean)
-- `category-theory`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_Functor.lean`](https://github.com/rtynbirf/lean-canon/blob/9dd9ef376b7a7edb0e104da867c7f0bcf949fbe8/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_Functor.lean)
-- `combinatorics`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_Lattice.lean`](https://github.com/rtynbirf/lean-canon/blob/9dd9ef376b7a7edb0e104da867c7f0bcf949fbe8/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_Lattice.lean)
-- `combinatorics`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/AtlasKO/Graph.lean`](https://github.com/rtynbirf/lean-canon/blob/9dd9ef376b7a7edb0e104da867c7f0bcf949fbe8/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/AtlasKO/Graph.lean)
-- `combinatorics`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/ProofGraph.lean`](https://github.com/rtynbirf/lean-canon/blob/9dd9ef376b7a7edb0e104da867c7f0bcf949fbe8/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/ProofGraph.lean)
-- `computer-science-verification`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_Automaton.lean`](https://github.com/rtynbirf/lean-canon/blob/9dd9ef376b7a7edb0e104da867c7f0bcf949fbe8/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_Automaton.lean)
-- `computer-science-verification`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_AutomatonStops.lean`](https://github.com/rtynbirf/lean-canon/blob/9dd9ef376b7a7edb0e104da867c7f0bcf949fbe8/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_AutomatonStops.lean)
-- `computer-science-verification`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_RSIA_Compression.lean`](https://github.com/rtynbirf/lean-canon/blob/9dd9ef376b7a7edb0e104da867c7f0bcf949fbe8/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_RSIA_Compression.lean)
-- `geometry-topology`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_RSIA_BehavioralMetric.lean`](https://github.com/rtynbirf/lean-canon/blob/9dd9ef376b7a7edb0e104da867c7f0bcf949fbe8/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_RSIA_BehavioralMetric.lean)
-- `geometry-topology`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_RSIA_PairedMetric.lean`](https://github.com/rtynbirf/lean-canon/blob/9dd9ef376b7a7edb0e104da867c7f0bcf949fbe8/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_RSIA_PairedMetric.lean)
-- `hardware-circuits-zk`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/ApostlePipeline.lean`](https://github.com/rtynbirf/lean-canon/blob/9dd9ef376b7a7edb0e104da867c7f0bcf949fbe8/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/ApostlePipeline.lean)
-- `hardware-circuits-zk`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Examples/DataPipeline.lean`](https://github.com/rtynbirf/lean-canon/blob/9dd9ef376b7a7edb0e104da867c7f0bcf949fbe8/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Examples/DataPipeline.lean)
+- `algebra`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/IdealAI.lean`](https://github.com/rtynbirf/lean-canon/blob/69407b836b6638d7e82eafa2357d8087b247a257/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/IdealAI.lean)
+- `algebra`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/IdealAI_Countermodels.lean`](https://github.com/rtynbirf/lean-canon/blob/69407b836b6638d7e82eafa2357d8087b247a257/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/IdealAI_Countermodels.lean)
+- `algebra`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/IdealAI_minimal.lean`](https://github.com/rtynbirf/lean-canon/blob/69407b836b6638d7e82eafa2357d8087b247a257/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/IdealAI_minimal.lean)
+- `analysis`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAMProject/UAM_FiniteSemigroup.lean`](https://github.com/rtynbirf/lean-canon/blob/69407b836b6638d7e82eafa2357d8087b247a257/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAMProject/UAM_FiniteSemigroup.lean)
+- `analysis`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_FiniteSemigroup.lean`](https://github.com/rtynbirf/lean-canon/blob/69407b836b6638d7e82eafa2357d8087b247a257/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_FiniteSemigroup.lean)
+- `category-theory`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAMCalc/Category.lean`](https://github.com/rtynbirf/lean-canon/blob/69407b836b6638d7e82eafa2357d8087b247a257/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAMCalc/Category.lean)
+- `category-theory`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAMTransfer/Category.lean`](https://github.com/rtynbirf/lean-canon/blob/69407b836b6638d7e82eafa2357d8087b247a257/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAMTransfer/Category.lean)
+- `category-theory`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_Functor.lean`](https://github.com/rtynbirf/lean-canon/blob/69407b836b6638d7e82eafa2357d8087b247a257/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_Functor.lean)
+- `combinatorics`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_Lattice.lean`](https://github.com/rtynbirf/lean-canon/blob/69407b836b6638d7e82eafa2357d8087b247a257/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_Lattice.lean)
+- `combinatorics`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/AtlasKO/Graph.lean`](https://github.com/rtynbirf/lean-canon/blob/69407b836b6638d7e82eafa2357d8087b247a257/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/AtlasKO/Graph.lean)
+- `combinatorics`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/ProofGraph.lean`](https://github.com/rtynbirf/lean-canon/blob/69407b836b6638d7e82eafa2357d8087b247a257/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/ProofGraph.lean)
+- `computer-science-verification`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_Automaton.lean`](https://github.com/rtynbirf/lean-canon/blob/69407b836b6638d7e82eafa2357d8087b247a257/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_Automaton.lean)
+- `computer-science-verification`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_AutomatonStops.lean`](https://github.com/rtynbirf/lean-canon/blob/69407b836b6638d7e82eafa2357d8087b247a257/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_AutomatonStops.lean)
+- `computer-science-verification`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_RSIA_Compression.lean`](https://github.com/rtynbirf/lean-canon/blob/69407b836b6638d7e82eafa2357d8087b247a257/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_RSIA_Compression.lean)
+- `geometry-topology`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_RSIA_BehavioralMetric.lean`](https://github.com/rtynbirf/lean-canon/blob/69407b836b6638d7e82eafa2357d8087b247a257/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_RSIA_BehavioralMetric.lean)
+- `geometry-topology`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_RSIA_PairedMetric.lean`](https://github.com/rtynbirf/lean-canon/blob/69407b836b6638d7e82eafa2357d8087b247a257/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/UAM_RSIA_PairedMetric.lean)
+- `hardware-circuits-zk`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/ApostlePipeline.lean`](https://github.com/rtynbirf/lean-canon/blob/69407b836b6638d7e82eafa2357d8087b247a257/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Atlas/ApostlePipeline.lean)
+- `hardware-circuits-zk`: [`glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Examples/DataPipeline.lean`](https://github.com/rtynbirf/lean-canon/blob/69407b836b6638d7e82eafa2357d8087b247a257/glavy/POLYMATH-ATLAS-GESTALT-CANON/RequestProject/Examples/DataPipeline.lean)

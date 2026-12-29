@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/royvanrijn/jacobian-research
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `677e96c0167556e0f25729eeb821ae7882ef0aff`
-- **Formal Proof Files:** `314` (out of `10,790` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/royvanrijn__jacobian-research.jsonl.gz` (4.7 KB)
-- **Upstream Git Size:** `6.40 GB` | **Stars:** `7` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T15:47:31Z`
+- **Pinned Commit (`main`):** `2bd9f774a3561be710348bc96c83af1c5b5c6a74`
+- **Formal Proof Files:** `318` (out of `11,670` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/royvanrijn__jacobian-research.jsonl.gz` (4.8 KB)
+- **Upstream Git Size:** `6.46 GB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T10:13:28Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 943 on sums of two powerful numbers.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch royvanrijn/jacobian-research --dest .cache/che
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`number-theory`](../by-domain/number-theory.md) | 191 |
+| [`number-theory`](../by-domain/number-theory.md) | 194 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 49 |
 | [`open-conjectures`](../by-domain/open-conjectures.md) | 44 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 21 |
@@ -26,12 +26,13 @@ python3 scripts/gigalean.py fetch royvanrijn/jacobian-research --dest .cache/che
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 2 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 2 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `number-theory` | `research` | 191 |
+| `number-theory` | `research` | 194 |
 | `algebraic-geometry` | `research` | 49 |
 | `open-conjectures` | `research` | 39 |
 | `theoretical-physics-quantum-gravity` | `research` | 21 |
@@ -42,24 +43,25 @@ python3 scripts/gigalean.py fetch royvanrijn/jacobian-research --dest .cache/che
 | `open-conjectures` | `unpublished` | 2 |
 | `computer-science-verification` | `research` | 1 |
 | `tensors-ml-gpu` | `research` | 1 |
+| `tactics-meta-infrastructure` | `results` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`research/arithmetic/sources/alpoge-project-11/ClassGroupsAndFieldsProved.lean`](https://github.com/royvanrijn/jacobian-research/blob/677e96c0167556e0f25729eeb821ae7882ef0aff/research/arithmetic/sources/alpoge-project-11/ClassGroupsAndFieldsProved.lean)
-- `algebra`: [`research/arithmetic/sources/alpoge-statements/ClassGroupsAndFields.lean`](https://github.com/royvanrijn/jacobian-research/blob/677e96c0167556e0f25729eeb821ae7882ef0aff/research/arithmetic/sources/alpoge-statements/ClassGroupsAndFields.lean)
-- `algebra`: [`research/foundations/formal/gmc2/GMC2/CoefficientRing.lean`](https://github.com/royvanrijn/jacobian-research/blob/677e96c0167556e0f25729eeb821ae7882ef0aff/research/foundations/formal/gmc2/GMC2/CoefficientRing.lean)
-- `algebraic-geometry`: [`research/foundations/formal/finite-etale-keller/FiniteEtaleKeller.lean`](https://github.com/royvanrijn/jacobian-research/blob/677e96c0167556e0f25729eeb821ae7882ef0aff/research/foundations/formal/finite-etale-keller/FiniteEtaleKeller.lean)
-- `algebraic-geometry`: [`research/foundations/formal/finite-etale-keller/FiniteEtaleKeller/AbstractFiniteEtale.lean`](https://github.com/royvanrijn/jacobian-research/blob/677e96c0167556e0f25729eeb821ae7882ef0aff/research/foundations/formal/finite-etale-keller/FiniteEtaleKeller/AbstractFiniteEtale.lean)
-- `algebraic-geometry`: [`research/foundations/formal/finite-etale-keller/FiniteEtaleKeller/Admissibility.lean`](https://github.com/royvanrijn/jacobian-research/blob/677e96c0167556e0f25729eeb821ae7882ef0aff/research/foundations/formal/finite-etale-keller/FiniteEtaleKeller/Admissibility.lean)
-- `computer-science-verification`: [`research/foundations/formal/finite-etale-keller/FiniteEtaleKeller/UniversalParameterCompiler.lean`](https://github.com/royvanrijn/jacobian-research/blob/677e96c0167556e0f25729eeb821ae7882ef0aff/research/foundations/formal/finite-etale-keller/FiniteEtaleKeller/UniversalParameterCompiler.lean)
-- `geometry-topology`: [`research/foundations/formal/discriminant-pencils/DiscriminantPencils/AffineExhaustion.lean`](https://github.com/royvanrijn/jacobian-research/blob/677e96c0167556e0f25729eeb821ae7882ef0aff/research/foundations/formal/discriminant-pencils/DiscriminantPencils/AffineExhaustion.lean)
-- `geometry-topology`: [`research/foundations/formal/discriminant-pencils/DiscriminantPencils/ProjectiveParametrization.lean`](https://github.com/royvanrijn/jacobian-research/blob/677e96c0167556e0f25729eeb821ae7882ef0aff/research/foundations/formal/discriminant-pencils/DiscriminantPencils/ProjectiveParametrization.lean)
-- `number-theory`: [`research/arithmetic/Erdos939.lean`](https://github.com/royvanrijn/jacobian-research/blob/677e96c0167556e0f25729eeb821ae7882ef0aff/research/arithmetic/Erdos939.lean)
-- `number-theory`: [`research/arithmetic/erdos366/Erdos366AdjacentFull.lean`](https://github.com/royvanrijn/jacobian-research/blob/677e96c0167556e0f25729eeb821ae7882ef0aff/research/arithmetic/erdos366/Erdos366AdjacentFull.lean)
-- `number-theory`: [`research/arithmetic/erdos366/Erdos366SquareBridge.lean`](https://github.com/royvanrijn/jacobian-research/blob/677e96c0167556e0f25729eeb821ae7882ef0aff/research/arithmetic/erdos366/Erdos366SquareBridge.lean)
-- `open-conjectures`: [`research/foundations/formal/discriminant-pencils/DiscriminantPencils.lean`](https://github.com/royvanrijn/jacobian-research/blob/677e96c0167556e0f25729eeb821ae7882ef0aff/research/foundations/formal/discriminant-pencils/DiscriminantPencils.lean)
-- `open-conjectures`: [`research/foundations/formal/discriminant-pencils/DiscriminantPencils/BadContactBridge.lean`](https://github.com/royvanrijn/jacobian-research/blob/677e96c0167556e0f25729eeb821ae7882ef0aff/research/foundations/formal/discriminant-pencils/DiscriminantPencils/BadContactBridge.lean)
-- `open-conjectures`: [`research/foundations/formal/discriminant-pencils/DiscriminantPencils/ContactStrata.lean`](https://github.com/royvanrijn/jacobian-research/blob/677e96c0167556e0f25729eeb821ae7882ef0aff/research/foundations/formal/discriminant-pencils/DiscriminantPencils/ContactStrata.lean)
-- `probability-statistics`: [`research/foundations/formal/gmc2/GMC2/BivariateGaussian.lean`](https://github.com/royvanrijn/jacobian-research/blob/677e96c0167556e0f25729eeb821ae7882ef0aff/research/foundations/formal/gmc2/GMC2/BivariateGaussian.lean)
-- `probability-statistics`: [`research/foundations/formal/gmc2/GMC2/GaussianModel.lean`](https://github.com/royvanrijn/jacobian-research/blob/677e96c0167556e0f25729eeb821ae7882ef0aff/research/foundations/formal/gmc2/GMC2/GaussianModel.lean)
-- `tensors-ml-gpu`: [`research/foundations/formal/gvc/GVC/PhaseKernel.lean`](https://github.com/royvanrijn/jacobian-research/blob/677e96c0167556e0f25729eeb821ae7882ef0aff/research/foundations/formal/gvc/GVC/PhaseKernel.lean)
+- `algebra`: [`research/arithmetic/sources/alpoge-project-11/ClassGroupsAndFieldsProved.lean`](https://github.com/royvanrijn/jacobian-research/blob/2bd9f774a3561be710348bc96c83af1c5b5c6a74/research/arithmetic/sources/alpoge-project-11/ClassGroupsAndFieldsProved.lean)
+- `algebra`: [`research/arithmetic/sources/alpoge-statements/ClassGroupsAndFields.lean`](https://github.com/royvanrijn/jacobian-research/blob/2bd9f774a3561be710348bc96c83af1c5b5c6a74/research/arithmetic/sources/alpoge-statements/ClassGroupsAndFields.lean)
+- `algebra`: [`research/foundations/formal/gmc2/GMC2/CoefficientRing.lean`](https://github.com/royvanrijn/jacobian-research/blob/2bd9f774a3561be710348bc96c83af1c5b5c6a74/research/foundations/formal/gmc2/GMC2/CoefficientRing.lean)
+- `algebraic-geometry`: [`research/foundations/formal/finite-etale-keller/FiniteEtaleKeller.lean`](https://github.com/royvanrijn/jacobian-research/blob/2bd9f774a3561be710348bc96c83af1c5b5c6a74/research/foundations/formal/finite-etale-keller/FiniteEtaleKeller.lean)
+- `algebraic-geometry`: [`research/foundations/formal/finite-etale-keller/FiniteEtaleKeller/AbstractFiniteEtale.lean`](https://github.com/royvanrijn/jacobian-research/blob/2bd9f774a3561be710348bc96c83af1c5b5c6a74/research/foundations/formal/finite-etale-keller/FiniteEtaleKeller/AbstractFiniteEtale.lean)
+- `algebraic-geometry`: [`research/foundations/formal/finite-etale-keller/FiniteEtaleKeller/Admissibility.lean`](https://github.com/royvanrijn/jacobian-research/blob/2bd9f774a3561be710348bc96c83af1c5b5c6a74/research/foundations/formal/finite-etale-keller/FiniteEtaleKeller/Admissibility.lean)
+- `computer-science-verification`: [`research/foundations/formal/finite-etale-keller/FiniteEtaleKeller/UniversalParameterCompiler.lean`](https://github.com/royvanrijn/jacobian-research/blob/2bd9f774a3561be710348bc96c83af1c5b5c6a74/research/foundations/formal/finite-etale-keller/FiniteEtaleKeller/UniversalParameterCompiler.lean)
+- `geometry-topology`: [`research/foundations/formal/discriminant-pencils/DiscriminantPencils/AffineExhaustion.lean`](https://github.com/royvanrijn/jacobian-research/blob/2bd9f774a3561be710348bc96c83af1c5b5c6a74/research/foundations/formal/discriminant-pencils/DiscriminantPencils/AffineExhaustion.lean)
+- `geometry-topology`: [`research/foundations/formal/discriminant-pencils/DiscriminantPencils/ProjectiveParametrization.lean`](https://github.com/royvanrijn/jacobian-research/blob/2bd9f774a3561be710348bc96c83af1c5b5c6a74/research/foundations/formal/discriminant-pencils/DiscriminantPencils/ProjectiveParametrization.lean)
+- `number-theory`: [`research/arithmetic/Erdos939.lean`](https://github.com/royvanrijn/jacobian-research/blob/2bd9f774a3561be710348bc96c83af1c5b5c6a74/research/arithmetic/Erdos939.lean)
+- `number-theory`: [`research/arithmetic/erdos366/Erdos366AdjacentFull.lean`](https://github.com/royvanrijn/jacobian-research/blob/2bd9f774a3561be710348bc96c83af1c5b5c6a74/research/arithmetic/erdos366/Erdos366AdjacentFull.lean)
+- `number-theory`: [`research/arithmetic/erdos366/Erdos366SquareBridge.lean`](https://github.com/royvanrijn/jacobian-research/blob/2bd9f774a3561be710348bc96c83af1c5b5c6a74/research/arithmetic/erdos366/Erdos366SquareBridge.lean)
+- `open-conjectures`: [`research/foundations/formal/discriminant-pencils/DiscriminantPencils.lean`](https://github.com/royvanrijn/jacobian-research/blob/2bd9f774a3561be710348bc96c83af1c5b5c6a74/research/foundations/formal/discriminant-pencils/DiscriminantPencils.lean)
+- `open-conjectures`: [`research/foundations/formal/discriminant-pencils/DiscriminantPencils/BadContactBridge.lean`](https://github.com/royvanrijn/jacobian-research/blob/2bd9f774a3561be710348bc96c83af1c5b5c6a74/research/foundations/formal/discriminant-pencils/DiscriminantPencils/BadContactBridge.lean)
+- `open-conjectures`: [`research/foundations/formal/discriminant-pencils/DiscriminantPencils/ContactStrata.lean`](https://github.com/royvanrijn/jacobian-research/blob/2bd9f774a3561be710348bc96c83af1c5b5c6a74/research/foundations/formal/discriminant-pencils/DiscriminantPencils/ContactStrata.lean)
+- `probability-statistics`: [`research/foundations/formal/gmc2/GMC2/BivariateGaussian.lean`](https://github.com/royvanrijn/jacobian-research/blob/2bd9f774a3561be710348bc96c83af1c5b5c6a74/research/foundations/formal/gmc2/GMC2/BivariateGaussian.lean)
+- `probability-statistics`: [`research/foundations/formal/gmc2/GMC2/GaussianModel.lean`](https://github.com/royvanrijn/jacobian-research/blob/2bd9f774a3561be710348bc96c83af1c5b5c6a74/research/foundations/formal/gmc2/GMC2/GaussianModel.lean)
+- `tactics-meta-infrastructure`: [`results/watkins/lean/Watkins.lean`](https://github.com/royvanrijn/jacobian-research/blob/2bd9f774a3561be710348bc96c83af1c5b5c6a74/results/watkins/lean/Watkins.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/litlfred/qou
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `223b7a7fc05414729a764bc91f67bef9c1328b9f`
-- **Formal Proof Files:** `33,032` (out of `197,286` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/litlfred__qou__part01.jsonl.gz`, `index/repos/litlfred__qou__part02.jsonl.gz` (453.6 KB)
-- **Upstream Git Size:** `44.99 GB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:33:38Z`
+- **Pinned Commit (`main`):** `a431aa7ebf258da878e44378075c3d4a2047dd6e`
+- **Formal Proof Files:** `33,480` (out of `197,834` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/litlfred__qou__part01.jsonl.gz`, `index/repos/litlfred__qou__part02.jsonl.gz` (458.7 KB)
+- **Upstream Git Size:** `45.18 GB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T12:17:11Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,8 +18,8 @@ python3 scripts/gigalean.py fetch litlfred/qou --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 31,807 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 1,096 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 32,250 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 1,101 |
 | [`number-theory`](../by-domain/number-theory.md) | 39 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 26 |
 | [`algebra`](../by-domain/algebra.md) | 25 |
@@ -37,7 +37,7 @@ python3 scripts/gigalean.py fetch litlfred/qou --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `folio` | 31,801 |
+| `tactics-meta-infrastructure` | `folio` | 32,244 |
 | `theoretical-physics-quantum-gravity` | `folio` | 975 |
 | `theoretical-physics-quantum-gravity` | `computations` | 61 |
 | `theoretical-physics-quantum-gravity` | `tools` | 30 |
@@ -48,6 +48,7 @@ python3 scripts/gigalean.py fetch litlfred/qou --dest .cache/checkouts
 | `number-theory` | `folio` | 15 |
 | `linear-representation` | `computations` | 12 |
 | `tactics-meta-infrastructure` | `scripts` | 6 |
+| `theoretical-physics-quantum-gravity` | `blueprint` | 5 |
 | `theoretical-physics-quantum-gravity` | `scripts` | 4 |
 | `category-theory` | `computations` | 2 |
 | `algebra` | `docs` | 2 |
@@ -56,25 +57,24 @@ python3 scripts/gigalean.py fetch litlfred/qou --dest .cache/checkouts
 | `linear-representation` | `folio` | 2 |
 | `analysis` | `folio` | 2 |
 | `geometry-topology` | `fsh-guts` | 2 |
-| `linear-representation` | `tools` | 2 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`docs/audits/2026-08-23-free-prop-field-triviality-probe.lean`](https://github.com/litlfred/qou/blob/223b7a7fc05414729a764bc91f67bef9c1328b9f/docs/audits/2026-08-23-free-prop-field-triviality-probe.lean)
-- `algebra`: [`docs/audits/2026-08-23-free-prop-real-module-probe.lean`](https://github.com/litlfred/qou/blob/223b7a7fc05414729a764bc91f67bef9c1328b9f/docs/audits/2026-08-23-free-prop-real-module-probe.lean)
-- `algebra`: [`folio/leitner2005-formal-groups/commutative-approximation/fg1.lean`](https://github.com/litlfred/qou/blob/223b7a7fc05414729a764bc91f67bef9c1328b9f/folio/leitner2005-formal-groups/commutative-approximation/fg1.lean)
-- `analysis`: [`computations/standard_model/sm_operator_count_eval.lean`](https://github.com/litlfred/qou/blob/223b7a7fc05414729a764bc91f67bef9c1328b9f/computations/standard_model/sm_operator_count_eval.lean)
-- `analysis`: [`folio/quantum-observable-universe/mass-habiro-plancherel/knot-operator-lp-selection.lean`](https://github.com/litlfred/qou/blob/223b7a7fc05414729a764bc91f67bef9c1328b9f/folio/quantum-observable-universe/mass-habiro-plancherel/knot-operator-lp-selection.lean)
-- `analysis`: [`folio/quantum-observable-universe/mechanics-of-the-aether/q-navier-stokes.lean`](https://github.com/litlfred/qou/blob/223b7a7fc05414729a764bc91f67bef9c1328b9f/folio/quantum-observable-universe/mechanics-of-the-aether/q-navier-stokes.lean)
-- `category-theory`: [`computations/probes/mtower/f12n_tl_category.lean`](https://github.com/litlfred/qou/blob/223b7a7fc05414729a764bc91f67bef9c1328b9f/computations/probes/mtower/f12n_tl_category.lean)
-- `category-theory`: [`computations/probes/mtower/peo_fibre_functor_core.lean`](https://github.com/litlfred/qou/blob/223b7a7fc05414729a764bc91f67bef9c1328b9f/computations/probes/mtower/peo_fibre_functor_core.lean)
-- `category-theory`: [`folio/quantum-observable-universe/quantum-universes/rigid-monoidal-category.lean`](https://github.com/litlfred/qou/blob/223b7a7fc05414729a764bc91f67bef9c1328b9f/folio/quantum-observable-universe/quantum-universes/rigid-monoidal-category.lean)
-- `computer-science-verification`: [`computations/probes/mtower/f12j_lambda_ring.lean`](https://github.com/litlfred/qou/blob/223b7a7fc05414729a764bc91f67bef9c1328b9f/computations/probes/mtower/f12j_lambda_ring.lean)
-- `computer-science-verification`: [`scripts/lean-blocks-baseline/lake-text-hash.lean`](https://github.com/litlfred/qou/blob/223b7a7fc05414729a764bc91f67bef9c1328b9f/scripts/lean-blocks-baseline/lake-text-hash.lean)
-- `geometry-topology`: [`computations/probes/mtower/f18b_braid_dilog.lean`](https://github.com/litlfred/qou/blob/223b7a7fc05414729a764bc91f67bef9c1328b9f/computations/probes/mtower/f18b_braid_dilog.lean)
-- `geometry-topology`: [`folio/visualizer/overview/viz-knot-complement.lean`](https://github.com/litlfred/qou/blob/223b7a7fc05414729a764bc91f67bef9c1328b9f/folio/visualizer/overview/viz-knot-complement.lean)
-- `geometry-topology`: [`fsh-guts/deprecated/lean-matrix-eightfold-2026-12-12/UqSl3CasimirFundamental.lean`](https://github.com/litlfred/qou/blob/223b7a7fc05414729a764bc91f67bef9c1328b9f/fsh-guts/deprecated/lean-matrix-eightfold-2026-12-12/UqSl3CasimirFundamental.lean)
-- `hardware-circuits-zk`: [`computations/probes/mtower/rtl_commutant.lean`](https://github.com/litlfred/qou/blob/223b7a7fc05414729a764bc91f67bef9c1328b9f/computations/probes/mtower/rtl_commutant.lean)
-- `information-game-theory`: [`folio/quantum-observable-universe/information-theory/aeon-adjacency.lean`](https://github.com/litlfred/qou/blob/223b7a7fc05414729a764bc91f67bef9c1328b9f/folio/quantum-observable-universe/information-theory/aeon-adjacency.lean)
-- `information-game-theory`: [`folio/quantum-observable-universe/information-theory/aeon-boundary-generates-chart.lean`](https://github.com/litlfred/qou/blob/223b7a7fc05414729a764bc91f67bef9c1328b9f/folio/quantum-observable-universe/information-theory/aeon-boundary-generates-chart.lean)
-- `information-game-theory`: [`folio/quantum-observable-universe/information-theory/aeon-boundary.lean`](https://github.com/litlfred/qou/blob/223b7a7fc05414729a764bc91f67bef9c1328b9f/folio/quantum-observable-universe/information-theory/aeon-boundary.lean)
+- `algebra`: [`docs/audits/2026-08-23-free-prop-field-triviality-probe.lean`](https://github.com/litlfred/qou/blob/a431aa7ebf258da878e44378075c3d4a2047dd6e/docs/audits/2026-08-23-free-prop-field-triviality-probe.lean)
+- `algebra`: [`docs/audits/2026-08-23-free-prop-real-module-probe.lean`](https://github.com/litlfred/qou/blob/a431aa7ebf258da878e44378075c3d4a2047dd6e/docs/audits/2026-08-23-free-prop-real-module-probe.lean)
+- `algebra`: [`folio/leitner2005-formal-groups/commutative-approximation/fg1.lean`](https://github.com/litlfred/qou/blob/a431aa7ebf258da878e44378075c3d4a2047dd6e/folio/leitner2005-formal-groups/commutative-approximation/fg1.lean)
+- `analysis`: [`computations/standard_model/sm_operator_count_eval.lean`](https://github.com/litlfred/qou/blob/a431aa7ebf258da878e44378075c3d4a2047dd6e/computations/standard_model/sm_operator_count_eval.lean)
+- `analysis`: [`folio/quantum-observable-universe/mass-habiro-plancherel/knot-operator-lp-selection.lean`](https://github.com/litlfred/qou/blob/a431aa7ebf258da878e44378075c3d4a2047dd6e/folio/quantum-observable-universe/mass-habiro-plancherel/knot-operator-lp-selection.lean)
+- `analysis`: [`folio/quantum-observable-universe/mechanics-of-the-aether/q-navier-stokes.lean`](https://github.com/litlfred/qou/blob/a431aa7ebf258da878e44378075c3d4a2047dd6e/folio/quantum-observable-universe/mechanics-of-the-aether/q-navier-stokes.lean)
+- `category-theory`: [`computations/probes/mtower/f12n_tl_category.lean`](https://github.com/litlfred/qou/blob/a431aa7ebf258da878e44378075c3d4a2047dd6e/computations/probes/mtower/f12n_tl_category.lean)
+- `category-theory`: [`computations/probes/mtower/peo_fibre_functor_core.lean`](https://github.com/litlfred/qou/blob/a431aa7ebf258da878e44378075c3d4a2047dd6e/computations/probes/mtower/peo_fibre_functor_core.lean)
+- `category-theory`: [`folio/quantum-observable-universe/quantum-universes/rigid-monoidal-category.lean`](https://github.com/litlfred/qou/blob/a431aa7ebf258da878e44378075c3d4a2047dd6e/folio/quantum-observable-universe/quantum-universes/rigid-monoidal-category.lean)
+- `computer-science-verification`: [`computations/probes/mtower/f12j_lambda_ring.lean`](https://github.com/litlfred/qou/blob/a431aa7ebf258da878e44378075c3d4a2047dd6e/computations/probes/mtower/f12j_lambda_ring.lean)
+- `computer-science-verification`: [`scripts/lean-blocks-baseline/lake-text-hash.lean`](https://github.com/litlfred/qou/blob/a431aa7ebf258da878e44378075c3d4a2047dd6e/scripts/lean-blocks-baseline/lake-text-hash.lean)
+- `geometry-topology`: [`computations/probes/mtower/f18b_braid_dilog.lean`](https://github.com/litlfred/qou/blob/a431aa7ebf258da878e44378075c3d4a2047dd6e/computations/probes/mtower/f18b_braid_dilog.lean)
+- `geometry-topology`: [`folio/visualizer/overview/viz-knot-complement.lean`](https://github.com/litlfred/qou/blob/a431aa7ebf258da878e44378075c3d4a2047dd6e/folio/visualizer/overview/viz-knot-complement.lean)
+- `geometry-topology`: [`fsh-guts/deprecated/lean-matrix-eightfold-2026-12-12/UqSl3CasimirFundamental.lean`](https://github.com/litlfred/qou/blob/a431aa7ebf258da878e44378075c3d4a2047dd6e/fsh-guts/deprecated/lean-matrix-eightfold-2026-12-12/UqSl3CasimirFundamental.lean)
+- `hardware-circuits-zk`: [`computations/probes/mtower/rtl_commutant.lean`](https://github.com/litlfred/qou/blob/a431aa7ebf258da878e44378075c3d4a2047dd6e/computations/probes/mtower/rtl_commutant.lean)
+- `information-game-theory`: [`folio/quantum-observable-universe/information-theory/aeon-adjacency.lean`](https://github.com/litlfred/qou/blob/a431aa7ebf258da878e44378075c3d4a2047dd6e/folio/quantum-observable-universe/information-theory/aeon-adjacency.lean)
+- `information-game-theory`: [`folio/quantum-observable-universe/information-theory/aeon-boundary-generates-chart.lean`](https://github.com/litlfred/qou/blob/a431aa7ebf258da878e44378075c3d4a2047dd6e/folio/quantum-observable-universe/information-theory/aeon-boundary-generates-chart.lean)
+- `information-game-theory`: [`folio/quantum-observable-universe/information-theory/aeon-boundary.lean`](https://github.com/litlfred/qou/blob/a431aa7ebf258da878e44378075c3d4a2047dd6e/folio/quantum-observable-universe/information-theory/aeon-boundary.lean)

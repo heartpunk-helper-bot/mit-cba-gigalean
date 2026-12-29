@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/cjanjigi/KPZ
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `493cdd869128c403654ac40c6e6cef086e2ab571`
-- **Formal Proof Files:** `7,409` (out of `7,572` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `dec33c9f0051bf876db122069227f2f5087cd30f`
+- **Formal Proof Files:** `7,409` (out of `7,571` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cjanjigi__KPZ.jsonl.gz` (102.5 KB)
-- **Upstream Git Size:** `15.98 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-29T00:30:09Z`
+- **Upstream Git Size:** `21.09 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-29T03:32:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -60,21 +60,21 @@ python3 scripts/gigalean.py fetch cjanjigi/KPZ --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ExtremeDecomposition/Frozen/Core/Decomposition/TrivialFieldIffConstantConditionalProbabilities.lean`](https://github.com/cjanjigi/KPZ/blob/493cdd869128c403654ac40c6e6cef086e2ab571/ExtremeDecomposition/Frozen/Core/Decomposition/TrivialFieldIffConstantConditionalProbabilities.lean)
-- `algebra`: [`ExtremeDecomposition/Frozen/Core/Sufficiency/AreMEquivalentFields.lean`](https://github.com/cjanjigi/KPZ/blob/493cdd869128c403654ac40c6e6cef086e2ab571/ExtremeDecomposition/Frozen/Core/Sufficiency/AreMEquivalentFields.lean)
-- `algebra`: [`ExtremeDecomposition/Frozen/Core/Sufficiency/IsHSufficientOfEquivalentField.lean`](https://github.com/cjanjigi/KPZ/blob/493cdd869128c403654ac40c6e6cef086e2ab571/ExtremeDecomposition/Frozen/Core/Sufficiency/IsHSufficientOfEquivalentField.lean)
-- `analysis`: [`ErgodicTheory/MaximalLp.lean`](https://github.com/cjanjigi/KPZ/blob/493cdd869128c403654ac40c6e6cef086e2ab571/ErgodicTheory/MaximalLp.lean)
-- `analysis`: [`ExtremeDecomposition/Frozen/Limits/AsymptoticSufficiency/AsymptoticallySufficientOfConditionalLimits.lean`](https://github.com/cjanjigi/KPZ/blob/493cdd869128c403654ac40c6e6cef086e2ab571/ExtremeDecomposition/Frozen/Limits/AsymptoticSufficiency/AsymptoticallySufficientOfConditionalLimits.lean)
-- `analysis`: [`ExtremeDecomposition/Frozen/Limits/AsymptoticSufficiency/ExistsRowLimitOfExtremePoint.lean`](https://github.com/cjanjigi/KPZ/blob/493cdd869128c403654ac40c6e6cef086e2ab571/ExtremeDecomposition/Frozen/Limits/AsymptoticSufficiency/ExistsRowLimitOfExtremePoint.lean)
-- `combinatorics`: [`ErgodicTheory/Shape/UniformLatticeLimit.lean`](https://github.com/cjanjigi/KPZ/blob/493cdd869128c403654ac40c6e6cef086e2ab571/ErgodicTheory/Shape/UniformLatticeLimit.lean)
-- `combinatorics`: [`KPZErgodicity/AppendixB/LatticeReduction.lean`](https://github.com/cjanjigi/KPZ/blob/493cdd869128c403654ac40c6e6cef086e2ab571/KPZErgodicity/AppendixB/LatticeReduction.lean)
-- `combinatorics`: [`KPZErgodicity/AppendixB/LatticeShape.lean`](https://github.com/cjanjigi/KPZ/blob/493cdd869128c403654ac40c6e6cef086e2ab571/KPZErgodicity/AppendixB/LatticeShape.lean)
-- `formalized-papers-general`: [`ExtremeDecomposition.lean`](https://github.com/cjanjigi/KPZ/blob/493cdd869128c403654ac40c6e6cef086e2ab571/ExtremeDecomposition.lean)
-- `formalized-papers-general`: [`ExtremeDecomposition/Basic.lean`](https://github.com/cjanjigi/KPZ/blob/493cdd869128c403654ac40c6e6cef086e2ab571/ExtremeDecomposition/Basic.lean)
-- `formalized-papers-general`: [`ExtremeDecomposition/Companions/GuardedPredicates.lean`](https://github.com/cjanjigi/KPZ/blob/493cdd869128c403654ac40c6e6cef086e2ab571/ExtremeDecomposition/Companions/GuardedPredicates.lean)
-- `geometry-topology`: [`GreensCDRP/Bridge/Provider/AffineBridgeRepresentation.lean`](https://github.com/cjanjigi/KPZ/blob/493cdd869128c403654ac40c6e6cef086e2ab571/GreensCDRP/Bridge/Provider/AffineBridgeRepresentation.lean)
-- `geometry-topology`: [`GreensCDRP/Bridge/Provider/AffineBridgeRepresentationAux.lean`](https://github.com/cjanjigi/KPZ/blob/493cdd869128c403654ac40c6e6cef086e2ab571/GreensCDRP/Bridge/Provider/AffineBridgeRepresentationAux.lean)
-- `geometry-topology`: [`GreensCDRP/External/Provider/KolmogorovChentsovMetric.lean`](https://github.com/cjanjigi/KPZ/blob/493cdd869128c403654ac40c6e6cef086e2ab571/GreensCDRP/External/Provider/KolmogorovChentsovMetric.lean)
-- `information-game-theory`: [`PathLaws/LastPassage/AiryBridgeChannelOrder.lean`](https://github.com/cjanjigi/KPZ/blob/493cdd869128c403654ac40c6e6cef086e2ab571/PathLaws/LastPassage/AiryBridgeChannelOrder.lean)
-- `information-game-theory`: [`PathLaws/LastPassage/DVBridgeChannelClearance.lean`](https://github.com/cjanjigi/KPZ/blob/493cdd869128c403654ac40c6e6cef086e2ab571/PathLaws/LastPassage/DVBridgeChannelClearance.lean)
-- `linear-representation`: [`ExtremeDecomposition/Frozen/Core/Held/ExistsUniqueZeroOneRepresentation.lean`](https://github.com/cjanjigi/KPZ/blob/493cdd869128c403654ac40c6e6cef086e2ab571/ExtremeDecomposition/Frozen/Core/Held/ExistsUniqueZeroOneRepresentation.lean)
+- `algebra`: [`ExtremeDecomposition/Frozen/Core/Decomposition/TrivialFieldIffConstantConditionalProbabilities.lean`](https://github.com/cjanjigi/KPZ/blob/dec33c9f0051bf876db122069227f2f5087cd30f/ExtremeDecomposition/Frozen/Core/Decomposition/TrivialFieldIffConstantConditionalProbabilities.lean)
+- `algebra`: [`ExtremeDecomposition/Frozen/Core/Sufficiency/AreMEquivalentFields.lean`](https://github.com/cjanjigi/KPZ/blob/dec33c9f0051bf876db122069227f2f5087cd30f/ExtremeDecomposition/Frozen/Core/Sufficiency/AreMEquivalentFields.lean)
+- `algebra`: [`ExtremeDecomposition/Frozen/Core/Sufficiency/IsHSufficientOfEquivalentField.lean`](https://github.com/cjanjigi/KPZ/blob/dec33c9f0051bf876db122069227f2f5087cd30f/ExtremeDecomposition/Frozen/Core/Sufficiency/IsHSufficientOfEquivalentField.lean)
+- `analysis`: [`ErgodicTheory/MaximalLp.lean`](https://github.com/cjanjigi/KPZ/blob/dec33c9f0051bf876db122069227f2f5087cd30f/ErgodicTheory/MaximalLp.lean)
+- `analysis`: [`ExtremeDecomposition/Frozen/Limits/AsymptoticSufficiency/AsymptoticallySufficientOfConditionalLimits.lean`](https://github.com/cjanjigi/KPZ/blob/dec33c9f0051bf876db122069227f2f5087cd30f/ExtremeDecomposition/Frozen/Limits/AsymptoticSufficiency/AsymptoticallySufficientOfConditionalLimits.lean)
+- `analysis`: [`ExtremeDecomposition/Frozen/Limits/AsymptoticSufficiency/ExistsRowLimitOfExtremePoint.lean`](https://github.com/cjanjigi/KPZ/blob/dec33c9f0051bf876db122069227f2f5087cd30f/ExtremeDecomposition/Frozen/Limits/AsymptoticSufficiency/ExistsRowLimitOfExtremePoint.lean)
+- `combinatorics`: [`ErgodicTheory/Shape/UniformLatticeLimit.lean`](https://github.com/cjanjigi/KPZ/blob/dec33c9f0051bf876db122069227f2f5087cd30f/ErgodicTheory/Shape/UniformLatticeLimit.lean)
+- `combinatorics`: [`KPZErgodicity/AppendixB/LatticeReduction.lean`](https://github.com/cjanjigi/KPZ/blob/dec33c9f0051bf876db122069227f2f5087cd30f/KPZErgodicity/AppendixB/LatticeReduction.lean)
+- `combinatorics`: [`KPZErgodicity/AppendixB/LatticeShape.lean`](https://github.com/cjanjigi/KPZ/blob/dec33c9f0051bf876db122069227f2f5087cd30f/KPZErgodicity/AppendixB/LatticeShape.lean)
+- `formalized-papers-general`: [`ExtremeDecomposition.lean`](https://github.com/cjanjigi/KPZ/blob/dec33c9f0051bf876db122069227f2f5087cd30f/ExtremeDecomposition.lean)
+- `formalized-papers-general`: [`ExtremeDecomposition/Basic.lean`](https://github.com/cjanjigi/KPZ/blob/dec33c9f0051bf876db122069227f2f5087cd30f/ExtremeDecomposition/Basic.lean)
+- `formalized-papers-general`: [`ExtremeDecomposition/Companions/GuardedPredicates.lean`](https://github.com/cjanjigi/KPZ/blob/dec33c9f0051bf876db122069227f2f5087cd30f/ExtremeDecomposition/Companions/GuardedPredicates.lean)
+- `geometry-topology`: [`GreensCDRP/Bridge/Provider/AffineBridgeRepresentation.lean`](https://github.com/cjanjigi/KPZ/blob/dec33c9f0051bf876db122069227f2f5087cd30f/GreensCDRP/Bridge/Provider/AffineBridgeRepresentation.lean)
+- `geometry-topology`: [`GreensCDRP/Bridge/Provider/AffineBridgeRepresentationAux.lean`](https://github.com/cjanjigi/KPZ/blob/dec33c9f0051bf876db122069227f2f5087cd30f/GreensCDRP/Bridge/Provider/AffineBridgeRepresentationAux.lean)
+- `geometry-topology`: [`GreensCDRP/External/Provider/KolmogorovChentsovMetric.lean`](https://github.com/cjanjigi/KPZ/blob/dec33c9f0051bf876db122069227f2f5087cd30f/GreensCDRP/External/Provider/KolmogorovChentsovMetric.lean)
+- `information-game-theory`: [`PathLaws/LastPassage/AiryBridgeChannelOrder.lean`](https://github.com/cjanjigi/KPZ/blob/dec33c9f0051bf876db122069227f2f5087cd30f/PathLaws/LastPassage/AiryBridgeChannelOrder.lean)
+- `information-game-theory`: [`PathLaws/LastPassage/DVBridgeChannelClearance.lean`](https://github.com/cjanjigi/KPZ/blob/dec33c9f0051bf876db122069227f2f5087cd30f/PathLaws/LastPassage/DVBridgeChannelClearance.lean)
+- `linear-representation`: [`ExtremeDecomposition/Frozen/Core/Held/ExistsUniqueZeroOneRepresentation.lean`](https://github.com/cjanjigi/KPZ/blob/dec33c9f0051bf876db122069227f2f5087cd30f/ExtremeDecomposition/Frozen/Core/Held/ExistsUniqueZeroOneRepresentation.lean)

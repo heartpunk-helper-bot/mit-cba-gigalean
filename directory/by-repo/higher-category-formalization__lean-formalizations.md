@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/higher-category-formalization/lean-formalizations
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `abcb9cb1aa58fcaf9175b618227439f4e797ab49`
+- **Pinned Commit (`main`):** `aa293daf10e3c78de33e52ef00bb732fdbc34631`
 - **Formal Proof Files:** `1,615` (out of `1,636` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/higher-category-formalization__lean-formalizations.jsonl.gz` (19.4 KB)
 - **Upstream Git Size:** `6.50 MB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T22:17:35Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T01:46:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -50,21 +50,21 @@ python3 scripts/gigalean.py fetch higher-category-formalization/lean-formalizati
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`LeanFormalizations/Quasicategories/EnrichedGrothendieck.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/LeanFormalizations/Quasicategories/EnrichedGrothendieck.lean)
-- `algebraic-geometry`: [`LeanFormalizations/Quasicategories/EnrichedGrothendieckProjections.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/LeanFormalizations/Quasicategories/EnrichedGrothendieckProjections.lean)
-- `algebraic-geometry`: [`LeanFormalizations/Quasicategories/EnrichedGrothendieckTests.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/LeanFormalizations/Quasicategories/EnrichedGrothendieckTests.lean)
-- `category-theory`: [`LeanFormalizations.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/LeanFormalizations.lean)
-- `category-theory`: [`LeanFormalizations/CategoryTheory/AbsoluteSplitPullback.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/LeanFormalizations/CategoryTheory/AbsoluteSplitPullback.lean)
-- `category-theory`: [`LeanFormalizations/CategoryTheory/BatchInversion.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/LeanFormalizations/CategoryTheory/BatchInversion.lean)
-- `combinatorics`: [`LeanFormalizations/CompleteSegalSpaces/BoundaryMatchingLower.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/LeanFormalizations/CompleteSegalSpaces/BoundaryMatchingLower.lean)
-- `combinatorics`: [`LeanFormalizations/CompleteSegalSpaces/CoherentNerveMatching.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/LeanFormalizations/CompleteSegalSpaces/CoherentNerveMatching.lean)
-- `combinatorics`: [`LeanFormalizations/CompleteSegalSpaces/CoherentNervePoset.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/LeanFormalizations/CompleteSegalSpaces/CoherentNervePoset.lean)
-- `geometry-topology`: [`LeanFormalizations/CompleteSegalSpaces/CoherentNerveHomotopy.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/LeanFormalizations/CompleteSegalSpaces/CoherentNerveHomotopy.lean)
-- `geometry-topology`: [`LeanFormalizations/CompleteSegalSpaces/CoherentNerveSimplicialAction.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/LeanFormalizations/CompleteSegalSpaces/CoherentNerveSimplicialAction.lean)
-- `geometry-topology`: [`LeanFormalizations/CompleteSegalSpaces/CoherentNerveSimplicialCotensor.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/LeanFormalizations/CompleteSegalSpaces/CoherentNerveSimplicialCotensor.lean)
-- `information-game-theory`: [`LeanFormalizations/CompleteSegalSpaces/YonedaArrowComparison.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/LeanFormalizations/CompleteSegalSpaces/YonedaArrowComparison.lean)
-- `information-game-theory`: [`LeanFormalizations/InfinityCosmos/ArrowClassification.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/LeanFormalizations/InfinityCosmos/ArrowClassification.lean)
-- `information-game-theory`: [`LeanFormalizations/InfinityCosmos/ArrowWeakUniversalProperty.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/LeanFormalizations/InfinityCosmos/ArrowWeakUniversalProperty.lean)
-- `linear-representation`: [`RiehlVerity/InfinityCosmos/CommaRepresentation.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/RiehlVerity/InfinityCosmos/CommaRepresentation.lean)
-- `linear-representation`: [`RiehlVerity/InfinityCosmos/RepresentationMaps.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/RiehlVerity/InfinityCosmos/RepresentationMaps.lean)
-- `linear-representation`: [`RiehlVerity/InfinityCosmos/RepresentationMapsTests.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/abcb9cb1aa58fcaf9175b618227439f4e797ab49/RiehlVerity/InfinityCosmos/RepresentationMapsTests.lean)
+- `algebraic-geometry`: [`LeanFormalizations/Quasicategories/EnrichedGrothendieck.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/aa293daf10e3c78de33e52ef00bb732fdbc34631/LeanFormalizations/Quasicategories/EnrichedGrothendieck.lean)
+- `algebraic-geometry`: [`LeanFormalizations/Quasicategories/EnrichedGrothendieckProjections.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/aa293daf10e3c78de33e52ef00bb732fdbc34631/LeanFormalizations/Quasicategories/EnrichedGrothendieckProjections.lean)
+- `algebraic-geometry`: [`LeanFormalizations/Quasicategories/EnrichedGrothendieckTests.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/aa293daf10e3c78de33e52ef00bb732fdbc34631/LeanFormalizations/Quasicategories/EnrichedGrothendieckTests.lean)
+- `category-theory`: [`LeanFormalizations.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/aa293daf10e3c78de33e52ef00bb732fdbc34631/LeanFormalizations.lean)
+- `category-theory`: [`LeanFormalizations/CategoryTheory/AbsoluteSplitPullback.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/aa293daf10e3c78de33e52ef00bb732fdbc34631/LeanFormalizations/CategoryTheory/AbsoluteSplitPullback.lean)
+- `category-theory`: [`LeanFormalizations/CategoryTheory/BatchInversion.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/aa293daf10e3c78de33e52ef00bb732fdbc34631/LeanFormalizations/CategoryTheory/BatchInversion.lean)
+- `combinatorics`: [`LeanFormalizations/CompleteSegalSpaces/BoundaryMatchingLower.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/aa293daf10e3c78de33e52ef00bb732fdbc34631/LeanFormalizations/CompleteSegalSpaces/BoundaryMatchingLower.lean)
+- `combinatorics`: [`LeanFormalizations/CompleteSegalSpaces/CoherentNerveMatching.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/aa293daf10e3c78de33e52ef00bb732fdbc34631/LeanFormalizations/CompleteSegalSpaces/CoherentNerveMatching.lean)
+- `combinatorics`: [`LeanFormalizations/CompleteSegalSpaces/CoherentNervePoset.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/aa293daf10e3c78de33e52ef00bb732fdbc34631/LeanFormalizations/CompleteSegalSpaces/CoherentNervePoset.lean)
+- `geometry-topology`: [`LeanFormalizations/CompleteSegalSpaces/CoherentNerveHomotopy.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/aa293daf10e3c78de33e52ef00bb732fdbc34631/LeanFormalizations/CompleteSegalSpaces/CoherentNerveHomotopy.lean)
+- `geometry-topology`: [`LeanFormalizations/CompleteSegalSpaces/CoherentNerveSimplicialAction.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/aa293daf10e3c78de33e52ef00bb732fdbc34631/LeanFormalizations/CompleteSegalSpaces/CoherentNerveSimplicialAction.lean)
+- `geometry-topology`: [`LeanFormalizations/CompleteSegalSpaces/CoherentNerveSimplicialCotensor.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/aa293daf10e3c78de33e52ef00bb732fdbc34631/LeanFormalizations/CompleteSegalSpaces/CoherentNerveSimplicialCotensor.lean)
+- `information-game-theory`: [`LeanFormalizations/CompleteSegalSpaces/YonedaArrowComparison.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/aa293daf10e3c78de33e52ef00bb732fdbc34631/LeanFormalizations/CompleteSegalSpaces/YonedaArrowComparison.lean)
+- `information-game-theory`: [`LeanFormalizations/InfinityCosmos/ArrowClassification.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/aa293daf10e3c78de33e52ef00bb732fdbc34631/LeanFormalizations/InfinityCosmos/ArrowClassification.lean)
+- `information-game-theory`: [`LeanFormalizations/InfinityCosmos/ArrowWeakUniversalProperty.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/aa293daf10e3c78de33e52ef00bb732fdbc34631/LeanFormalizations/InfinityCosmos/ArrowWeakUniversalProperty.lean)
+- `linear-representation`: [`RiehlVerity/InfinityCosmos/CommaRepresentation.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/aa293daf10e3c78de33e52ef00bb732fdbc34631/RiehlVerity/InfinityCosmos/CommaRepresentation.lean)
+- `linear-representation`: [`RiehlVerity/InfinityCosmos/RepresentationMaps.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/aa293daf10e3c78de33e52ef00bb732fdbc34631/RiehlVerity/InfinityCosmos/RepresentationMaps.lean)
+- `linear-representation`: [`RiehlVerity/InfinityCosmos/RepresentationMapsTests.lean`](https://github.com/higher-category-formalization/lean-formalizations/blob/aa293daf10e3c78de33e52ef00bb732fdbc34631/RiehlVerity/InfinityCosmos/RepresentationMapsTests.lean)

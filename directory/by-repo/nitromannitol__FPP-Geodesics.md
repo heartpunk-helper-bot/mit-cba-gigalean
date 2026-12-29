@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nitromannitol/FPP-Geodesics
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9e730be7ed4d18f8fbc5b5d78447c65f77e258cd`
+- **Pinned Commit (`main`):** `e1b4f220daaa9cf67076b3b51f465a9dd7a10e48`
 - **Formal Proof Files:** `2,353` (out of `2,409` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nitromannitol__FPP-Geodesics.jsonl.gz` (26.9 KB)
 - **Upstream Git Size:** `10.88 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-03T22:32:11Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-29T11:28:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Geodesics and the limit shape in planar first-passage percolation.
 
 ## Agent Commands
@@ -51,21 +51,21 @@ python3 scripts/gigalean.py fetch nitromannitol/FPP-Geodesics --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`AhlbergHoffman/A2/EndBoundary/Obligations/Count/NoLineBetweenGroups.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd/AhlbergHoffman/A2/EndBoundary/Obligations/Count/NoLineBetweenGroups.lean)
-- `algebra`: [`AhlbergHoffman/A2/EndBoundary/Obligations/Count/NoLineBetweenGroupsAux.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd/AhlbergHoffman/A2/EndBoundary/Obligations/Count/NoLineBetweenGroupsAux.lean)
-- `algebra`: [`AhlbergHoffman/A2/EndBoundary/Obligations/Count/NoLineBetweenGroupsAuxClasses.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd/AhlbergHoffman/A2/EndBoundary/Obligations/Count/NoLineBetweenGroupsAuxClasses.lean)
-- `analysis`: [`AhlbergHoffman/Infra/Analytic.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd/AhlbergHoffman/Infra/Analytic.lean)
-- `combinatorics`: [`AhlbergHoffman/A2/PartA/CyclicOrderAuxPlanar.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd/AhlbergHoffman/A2/PartA/CyclicOrderAuxPlanar.lean)
-- `combinatorics`: [`AhlbergHoffman/A2/PartA/MonotoneLimitAuxGraph.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd/AhlbergHoffman/A2/PartA/MonotoneLimitAuxGraph.lean)
-- `combinatorics`: [`AhlbergHoffman/A2/PartA/NonAlternationAuxPlanar.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd/AhlbergHoffman/A2/PartA/NonAlternationAuxPlanar.lean)
-- `geometry-topology`: [`AhlbergHoffman/A2/Core/Metric.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd/AhlbergHoffman/A2/Core/Metric.lean)
-- `geometry-topology`: [`AhlbergHoffman/A2/Faces/Obligations/Area/PerimeterAffine.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd/AhlbergHoffman/A2/Faces/Obligations/Area/PerimeterAffine.lean)
-- `geometry-topology`: [`AhlbergHoffman/A2/Faces/Obligations/Area/PerimeterAffineAux.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd/AhlbergHoffman/A2/Faces/Obligations/Area/PerimeterAffineAux.lean)
-- `information-game-theory`: [`AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorization.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd/AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorization.lean)
-- `information-game-theory`: [`AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAux.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd/AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAux.lean)
-- `information-game-theory`: [`AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAuxBasic.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd/AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAuxBasic.lean)
-- `measure-dynamics`: [`AhlbergHoffman/A2/EndBoundary/Obligations/Count/ClassSumLawAuxMeasurable.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd/AhlbergHoffman/A2/EndBoundary/Obligations/Count/ClassSumLawAuxMeasurable.lean)
-- `measure-dynamics`: [`AhlbergHoffman/A2/EndBoundary/Obligations/Lines/OccupiedMeasurable.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd/AhlbergHoffman/A2/EndBoundary/Obligations/Lines/OccupiedMeasurable.lean)
-- `measure-dynamics`: [`AhlbergHoffman/A2/EndBoundary/Obligations/Lines/OneblockMeasurable.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd/AhlbergHoffman/A2/EndBoundary/Obligations/Lines/OneblockMeasurable.lean)
-- `number-theory`: [`AhlbergHoffman/Strict/Improvement/Obligations/WindowAuxPrimeMean.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd/AhlbergHoffman/Strict/Improvement/Obligations/WindowAuxPrimeMean.lean)
-- `number-theory`: [`AhlbergHoffman/Strict/Improvement/Obligations/WindowAuxPrimeMeanAux.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/9e730be7ed4d18f8fbc5b5d78447c65f77e258cd/AhlbergHoffman/Strict/Improvement/Obligations/WindowAuxPrimeMeanAux.lean)
+- `algebra`: [`AhlbergHoffman/A2/EndBoundary/Obligations/Count/NoLineBetweenGroups.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/e1b4f220daaa9cf67076b3b51f465a9dd7a10e48/AhlbergHoffman/A2/EndBoundary/Obligations/Count/NoLineBetweenGroups.lean)
+- `algebra`: [`AhlbergHoffman/A2/EndBoundary/Obligations/Count/NoLineBetweenGroupsAux.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/e1b4f220daaa9cf67076b3b51f465a9dd7a10e48/AhlbergHoffman/A2/EndBoundary/Obligations/Count/NoLineBetweenGroupsAux.lean)
+- `algebra`: [`AhlbergHoffman/A2/EndBoundary/Obligations/Count/NoLineBetweenGroupsAuxClasses.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/e1b4f220daaa9cf67076b3b51f465a9dd7a10e48/AhlbergHoffman/A2/EndBoundary/Obligations/Count/NoLineBetweenGroupsAuxClasses.lean)
+- `analysis`: [`AhlbergHoffman/Infra/Analytic.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/e1b4f220daaa9cf67076b3b51f465a9dd7a10e48/AhlbergHoffman/Infra/Analytic.lean)
+- `combinatorics`: [`AhlbergHoffman/A2/PartA/CyclicOrderAuxPlanar.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/e1b4f220daaa9cf67076b3b51f465a9dd7a10e48/AhlbergHoffman/A2/PartA/CyclicOrderAuxPlanar.lean)
+- `combinatorics`: [`AhlbergHoffman/A2/PartA/MonotoneLimitAuxGraph.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/e1b4f220daaa9cf67076b3b51f465a9dd7a10e48/AhlbergHoffman/A2/PartA/MonotoneLimitAuxGraph.lean)
+- `combinatorics`: [`AhlbergHoffman/A2/PartA/NonAlternationAuxPlanar.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/e1b4f220daaa9cf67076b3b51f465a9dd7a10e48/AhlbergHoffman/A2/PartA/NonAlternationAuxPlanar.lean)
+- `geometry-topology`: [`AhlbergHoffman/A2/Core/Metric.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/e1b4f220daaa9cf67076b3b51f465a9dd7a10e48/AhlbergHoffman/A2/Core/Metric.lean)
+- `geometry-topology`: [`AhlbergHoffman/A2/Faces/Obligations/Area/PerimeterAffine.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/e1b4f220daaa9cf67076b3b51f465a9dd7a10e48/AhlbergHoffman/A2/Faces/Obligations/Area/PerimeterAffine.lean)
+- `geometry-topology`: [`AhlbergHoffman/A2/Faces/Obligations/Area/PerimeterAffineAux.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/e1b4f220daaa9cf67076b3b51f465a9dd7a10e48/AhlbergHoffman/A2/Faces/Obligations/Area/PerimeterAffineAux.lean)
+- `information-game-theory`: [`AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorization.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/e1b4f220daaa9cf67076b3b51f465a9dd7a10e48/AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorization.lean)
+- `information-game-theory`: [`AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAux.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/e1b4f220daaa9cf67076b3b51f465a9dd7a10e48/AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAux.lean)
+- `information-game-theory`: [`AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAuxBasic.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/e1b4f220daaa9cf67076b3b51f465a9dd7a10e48/AhlbergHoffman/Strict/Improvement/Obligations/EntropyTensorizationAuxBasic.lean)
+- `measure-dynamics`: [`AhlbergHoffman/A2/EndBoundary/Obligations/Count/ClassSumLawAuxMeasurable.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/e1b4f220daaa9cf67076b3b51f465a9dd7a10e48/AhlbergHoffman/A2/EndBoundary/Obligations/Count/ClassSumLawAuxMeasurable.lean)
+- `measure-dynamics`: [`AhlbergHoffman/A2/EndBoundary/Obligations/Lines/OccupiedMeasurable.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/e1b4f220daaa9cf67076b3b51f465a9dd7a10e48/AhlbergHoffman/A2/EndBoundary/Obligations/Lines/OccupiedMeasurable.lean)
+- `measure-dynamics`: [`AhlbergHoffman/A2/EndBoundary/Obligations/Lines/OneblockMeasurable.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/e1b4f220daaa9cf67076b3b51f465a9dd7a10e48/AhlbergHoffman/A2/EndBoundary/Obligations/Lines/OneblockMeasurable.lean)
+- `number-theory`: [`AhlbergHoffman/Strict/Improvement/Obligations/WindowAuxPrimeMean.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/e1b4f220daaa9cf67076b3b51f465a9dd7a10e48/AhlbergHoffman/Strict/Improvement/Obligations/WindowAuxPrimeMean.lean)
+- `number-theory`: [`AhlbergHoffman/Strict/Improvement/Obligations/WindowAuxPrimeMeanAux.lean`](https://github.com/nitromannitol/FPP-Geodesics/blob/e1b4f220daaa9cf67076b3b51f465a9dd7a10e48/AhlbergHoffman/Strict/Improvement/Obligations/WindowAuxPrimeMeanAux.lean)

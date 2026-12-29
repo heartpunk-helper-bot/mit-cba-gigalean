@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/LucaBlanchi/lean-formalizations
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c48eacade13c3901a1010acc58654679f5a340cb`
-- **Formal Proof Files:** `3,201` (out of `3,308` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/LucaBlanchi__lean-formalizations.jsonl.gz` (36.4 KB)
-- **Upstream Git Size:** `3.66 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T08:35:41Z`
+- **Pinned Commit (`main`):** `02a920312c0a26ad81994ad5186e2fbe1632766e`
+- **Formal Proof Files:** `5,051` (out of `5,528` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/LucaBlanchi__lean-formalizations.jsonl.gz` (57.1 KB)
+- **Upstream Git Size:** `6.96 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:16:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Worst-Case Quantum Query Complexity of Total Boolean Functions at Small Error.
 
 ## Agent Commands
@@ -18,19 +18,21 @@ python3 scripts/gigalean.py fetch LucaBlanchi/lean-formalizations --dest .cache/
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`linear-representation`](../by-domain/linear-representation.md) | 1,876 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 715 |
-| [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 200 |
-| [`number-theory`](../by-domain/number-theory.md) | 117 |
-| [`algebra`](../by-domain/algebra.md) | 95 |
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 83 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 52 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 1,878 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 903 |
+| [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 562 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 470 |
+| [`number-theory`](../by-domain/number-theory.md) | 383 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 262 |
+| [`algebra`](../by-domain/algebra.md) | 234 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 165 |
+| [`analysis`](../by-domain/analysis.md) | 91 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 42 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 26 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 19 |
-| [`analysis`](../by-domain/analysis.md) | 13 |
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 12 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 8 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 6 |
-| [`information-game-theory`](../by-domain/information-game-theory.md) | 4 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 11 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 3 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 1 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 1 |
 
 ## Top Subareas
@@ -40,40 +42,40 @@ python3 scripts/gigalean.py fetch LucaBlanchi/lean-formalizations --dest .cache/
 | `linear-representation` | `prescribed-characteristic-polynomial` | 782 |
 | `theoretical-physics-quantum-gravity` | `quantum-query-bounds` | 706 |
 | `quantum-computation-info` | `littlewood` | 198 |
+| `probability-statistics` | `manova-random-subframes` | 141 |
+| `geometry-topology` | `integral-homology-simplicial-seminorms` | 130 |
+| `number-theory` | `p-adic-betti-numbers` | 102 |
+| `number-theory` | `non-normal-towers-p-adic-approximation` | 98 |
+| `geometry-topology` | `product-inequalities-simplicial-volume` | 95 |
+| `geometry-topology` | `cap-products-simplicial-volume` | 82 |
+| `combinatorics` | `spectral-radii-cayley-graphs-fixed-degree` | 80 |
+| `theoretical-physics-quantum-gravity` | `quantum-direct-product-xor-exponents` | 74 |
+| `algebra` | `comparing-polynomial-values` | 70 |
+| `quantum-computation-info` | `green-tao-relative-removal` | 64 |
 | `algebra` | `littlewood` | 63 |
 | `probability-statistics` | `littlewood` | 62 |
+| `theoretical-physics-quantum-gravity` | `weakly-unbounded-quantum-queries` | 59 |
 | `number-theory` | `littlewood` | 58 |
-| `number-theory` | `reducible-integer-matrices` | 51 |
-| `combinatorics` | `reducible-integer-matrices` | 33 |
-| `algebra` | `prescribed-characteristic-polynomial` | 21 |
-| `algebraic-geometry` | `littlewood` | 17 |
-| `combinatorics` | `prescribed-characteristic-polynomial` | 14 |
-| `algebra` | `quantum-query-bounds` | 11 |
-| `probability-statistics` | `reducible-integer-matrices` | 10 |
-| `number-theory` | `prescribed-characteristic-polynomial` | 8 |
-| `analysis` | `littlewood` | 7 |
-| `probability-statistics` | `prescribed-characteristic-polynomial` | 7 |
-| `optimization-numerical` | `reducible-integer-matrices` | 7 |
-| `tensors-ml-gpu` | `prescribed-characteristic-polynomial` | 6 |
-| `tensors-ml-gpu` | `reducible-integer-matrices` | 6 |
+| `analysis` | `hilbert-fifth-problem` | 57 |
+| `quantum-computation-info` | `squaring-and-subtraction` | 56 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`littlewood/AiMath/LittlewoodPolynomialMagnitudeEncoding.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/c48eacade13c3901a1010acc58654679f5a340cb/littlewood/AiMath/LittlewoodPolynomialMagnitudeEncoding.lean)
-- `algebra`: [`littlewood/AiMath/LittlewoodPolynomialTree.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/c48eacade13c3901a1010acc58654679f5a340cb/littlewood/AiMath/LittlewoodPolynomialTree.lean)
-- `algebra`: [`littlewood/AiMath/LittlewoodReciprocalAlgebra.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/c48eacade13c3901a1010acc58654679f5a340cb/littlewood/AiMath/LittlewoodReciprocalAlgebra.lean)
-- `algebraic-geometry`: [`littlewood/AiMath/LittlewoodBinaryDivisorAsymptotics.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/c48eacade13c3901a1010acc58654679f5a340cb/littlewood/AiMath/LittlewoodBinaryDivisorAsymptotics.lean)
-- `algebraic-geometry`: [`littlewood/AiMath/LittlewoodDivisor.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/c48eacade13c3901a1010acc58654679f5a340cb/littlewood/AiMath/LittlewoodDivisor.lean)
-- `algebraic-geometry`: [`littlewood/AiMath/LittlewoodDivisorBound.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/c48eacade13c3901a1010acc58654679f5a340cb/littlewood/AiMath/LittlewoodDivisorBound.lean)
-- `analysis`: [`littlewood/AiMath/LittlewoodCollisionAsymptotic.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/c48eacade13c3901a1010acc58654679f5a340cb/littlewood/AiMath/LittlewoodCollisionAsymptotic.lean)
-- `analysis`: [`littlewood/AiMath/LittlewoodSparseDensityAsymptotic.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/c48eacade13c3901a1010acc58654679f5a340cb/littlewood/AiMath/LittlewoodSparseDensityAsymptotic.lean)
-- `analysis`: [`littlewood/vendor/odlyzko-poonen-lean/OdlyzkoPoonen/Analysis/AnalyticInverseSquareRoot.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/c48eacade13c3901a1010acc58654679f5a340cb/littlewood/vendor/odlyzko-poonen-lean/OdlyzkoPoonen/Analysis/AnalyticInverseSquareRoot.lean)
-- `combinatorics`: [`littlewood/AiMath/LittlewoodCollisionLattice.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/c48eacade13c3901a1010acc58654679f5a340cb/littlewood/AiMath/LittlewoodCollisionLattice.lean)
-- `combinatorics`: [`littlewood/AiMath/LittlewoodQuantitativeStirling.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/c48eacade13c3901a1010acc58654679f5a340cb/littlewood/AiMath/LittlewoodQuantitativeStirling.lean)
-- `combinatorics`: [`littlewood/vendor/odlyzko-poonen-lean/OdlyzkoPoonen/Analysis/LatticeCosineExpansion.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/c48eacade13c3901a1010acc58654679f5a340cb/littlewood/vendor/odlyzko-poonen-lean/OdlyzkoPoonen/Analysis/LatticeCosineExpansion.lean)
-- `geometry-topology`: [`littlewood/vendor/odlyzko-poonen-lean/OdlyzkoPoonen/Analysis/AffineHalfPowerExpansion.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/c48eacade13c3901a1010acc58654679f5a340cb/littlewood/vendor/odlyzko-poonen-lean/OdlyzkoPoonen/Analysis/AffineHalfPowerExpansion.lean)
-- `geometry-topology`: [`littlewood/vendor/odlyzko-poonen-lean/OdlyzkoPoonen/Analysis/AffinePowerLeadingTerm.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/c48eacade13c3901a1010acc58654679f5a340cb/littlewood/vendor/odlyzko-poonen-lean/OdlyzkoPoonen/Analysis/AffinePowerLeadingTerm.lean)
-- `geometry-topology`: [`prescribed-characteristic-polynomial/Matrices/EuclideanIntegerBasis.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/c48eacade13c3901a1010acc58654679f5a340cb/prescribed-characteristic-polynomial/Matrices/EuclideanIntegerBasis.lean)
-- `information-game-theory`: [`littlewood/AiMath/LittlewoodBinomialEntropyTaylor.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/c48eacade13c3901a1010acc58654679f5a340cb/littlewood/AiMath/LittlewoodBinomialEntropyTaylor.lean)
-- `information-game-theory`: [`littlewood/AiMath/LittlewoodColoredBinomialEntropy.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/c48eacade13c3901a1010acc58654679f5a340cb/littlewood/AiMath/LittlewoodColoredBinomialEntropy.lean)
-- `information-game-theory`: [`littlewood/AiMath/LittlewoodPrescriptionEntropy.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/c48eacade13c3901a1010acc58654679f5a340cb/littlewood/AiMath/LittlewoodPrescriptionEntropy.lean)
+- `algebra`: [`comparing-polynomial-values/Challenge.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/02a920312c0a26ad81994ad5186e2fbe1632766e/comparing-polynomial-values/Challenge.lean)
+- `algebra`: [`comparing-polynomial-values/CheckAxioms.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/02a920312c0a26ad81994ad5186e2fbe1632766e/comparing-polynomial-values/CheckAxioms.lean)
+- `algebra`: [`comparing-polynomial-values/Proofs.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/02a920312c0a26ad81994ad5186e2fbe1632766e/comparing-polynomial-values/Proofs.lean)
+- `algebraic-geometry`: [`littlewood/AiMath/LittlewoodBinaryDivisorAsymptotics.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/02a920312c0a26ad81994ad5186e2fbe1632766e/littlewood/AiMath/LittlewoodBinaryDivisorAsymptotics.lean)
+- `algebraic-geometry`: [`littlewood/AiMath/LittlewoodDivisor.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/02a920312c0a26ad81994ad5186e2fbe1632766e/littlewood/AiMath/LittlewoodDivisor.lean)
+- `algebraic-geometry`: [`littlewood/AiMath/LittlewoodDivisorBound.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/02a920312c0a26ad81994ad5186e2fbe1632766e/littlewood/AiMath/LittlewoodDivisorBound.lean)
+- `analysis`: [`hilbert-fifth-problem/Challenge.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/02a920312c0a26ad81994ad5186e2fbe1632766e/hilbert-fifth-problem/Challenge.lean)
+- `analysis`: [`hilbert-fifth-problem/CheckAxioms.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/02a920312c0a26ad81994ad5186e2fbe1632766e/hilbert-fifth-problem/CheckAxioms.lean)
+- `analysis`: [`hilbert-fifth-problem/Proofs.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/02a920312c0a26ad81994ad5186e2fbe1632766e/hilbert-fifth-problem/Proofs.lean)
+- `combinatorics`: [`comparing-polynomial-values/Proofs/Poset.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/02a920312c0a26ad81994ad5186e2fbe1632766e/comparing-polynomial-values/Proofs/Poset.lean)
+- `combinatorics`: [`finite-residual-spectral-fibres-cayley-graphs/Challenge.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/02a920312c0a26ad81994ad5186e2fbe1632766e/finite-residual-spectral-fibres-cayley-graphs/Challenge.lean)
+- `combinatorics`: [`finite-residual-spectral-fibres-cayley-graphs/CheckAxioms.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/02a920312c0a26ad81994ad5186e2fbe1632766e/finite-residual-spectral-fibres-cayley-graphs/CheckAxioms.lean)
+- `computer-science-verification`: [`comparing-polynomial-values/Proofs/Compression.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/02a920312c0a26ad81994ad5186e2fbe1632766e/comparing-polynomial-values/Proofs/Compression.lean)
+- `computer-science-verification`: [`derived-sets-addition-chain-defects/Proofs/Compression.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/02a920312c0a26ad81994ad5186e2fbe1632766e/derived-sets-addition-chain-defects/Proofs/Compression.lean)
+- `computer-science-verification`: [`squaring-and-subtraction/Proofs/Compression.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/02a920312c0a26ad81994ad5186e2fbe1632766e/squaring-and-subtraction/Proofs/Compression.lean)
+- `geometry-topology`: [`baumslag-solitar-stability/Proofs/Affine.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/02a920312c0a26ad81994ad5186e2fbe1632766e/baumslag-solitar-stability/Proofs/Affine.lean)
+- `geometry-topology`: [`cap-products-simplicial-volume/Challenge.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/02a920312c0a26ad81994ad5186e2fbe1632766e/cap-products-simplicial-volume/Challenge.lean)
+- `geometry-topology`: [`cap-products-simplicial-volume/CheckAxioms.lean`](https://github.com/LucaBlanchi/lean-formalizations/blob/02a920312c0a26ad81994ad5186e2fbe1632766e/cap-products-simplicial-volume/CheckAxioms.lean)
