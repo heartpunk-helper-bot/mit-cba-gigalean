@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b82b09439139155dd031b5b8e0f8fa777b917a52`
 - **Formal Proof Files:** `292` (out of `7,025` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/meta-introspector__monster.jsonl.gz` (4.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `312.37 MB` | **Stars:** `11` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2026-08-12T23:23:45Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.toml mathlib).
 
 ## Agent Commands
