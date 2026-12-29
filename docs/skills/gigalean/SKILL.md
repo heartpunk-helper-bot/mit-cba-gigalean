@@ -81,7 +81,7 @@ Fetch live static snapshots directly from Cloudflare Edge:
 - `GET https://gigalean.org/.well-known/mcp.json` — machine-readable MCP & OpenAPI discovery manifest
 - `GET https://gigalean.org/api/summary.json` — live corpus totals, deltas, and domain counts
 - `GET https://gigalean.org/api/repos.json` — all tracked repositories with exact pinned commit SHAs
-- `GET https://gigalean.org/api/taxonomy.json` — canonical domains (including `materials-science-mechanics`, `law-policy-compliance`, `hardware-circuits-zk`, `tensors-ml-gpu`, `quantum-computation-info`)
+- `GET https://gigalean.org/api/taxonomy.json` — canonical domains (including `langlands-automorphic`, `materials-science-mechanics`, `law-policy-compliance`, `hardware-circuits-zk`, `tensors-ml-gpu`, `quantum-computation-info`)
 - `GET https://gigalean.org/index/papers.jsonl.gz` — formalized papers & Isabelle AFP entries
 
 ## 2. v10 + Chat 1.2 Verify-Mode Proof Loop (`stream_turn` Protocol)

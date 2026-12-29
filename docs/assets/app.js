@@ -116,6 +116,18 @@
       desc: "Google's open-source Lean 4 verifier for Rust programs (anneal.rs): mechanized rustc MIR semantics, kernel-checked lean-miri/MiniRust refinement proofs, sandboxed proof replay, and auditable receipts.",
       snippet: `def SimulationInv (rp : RefProg) (p : Program) (s : State) (rs : RefState) :\n    Prop := ... -- 1,325 Lean 4 modules · rustc MIR ↔ lean-miri refinement`,
     },
+    {
+      id: "langlands-gln",
+      title: "Langlands Program & Automorphic Forms for GL_n in Lean 4",
+      repo: "constantterm/gln",
+      samplePath: "AutomorphicForms/GeneralLinear/NumberFields/AutomorphicForms/LanglandsLemma/LanglandsLemma.lean",
+      tier: "conjectures-blueprints",
+      assistant: "lean4",
+      domain: "langlands-automorphic",
+      paperId: null,
+      desc: "Large-scale Lean 4 formalization (~129,500 files, 1.55M declarations) spanning Langlands reciprocity and functoriality for GL_n over number fields, Ramanujan, Selberg, Artin, ABC, Zilber–Pink, Grand Riemann, and Fontaine–Mazur.",
+      snippet: `-- 129,497 Lean 4 modules · 1,549,073 declarations · Langlands reciprocity, automorphic forms & motives`,
+    },
   ];
 
   const APPLIED_VERTICALS = [

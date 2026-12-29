@@ -352,6 +352,27 @@ def test_new_vertical_classification_and_inference() -> None:
     assert infer_repo_default_domain("QECLean/QECLean", "Quantum error correction stabilizer codes") == "quantum-computation-info"
 
 
+def test_langlands_domain_classification_and_inference() -> None:
+    from gigalean.classifier import LANGLANDS, infer_repo_default_domain
+
+    for repo_name in (
+        "constantterm/gln",
+        "math-yiluo/Langlands-lib",
+        "Deicyde/Langlands",
+        "kdwong/ABPTV",
+        "ANR-FALSE/PadicModForms",
+        "Langlandsproject/Langlands",
+    ):
+        assert infer_repo_default_domain(repo_name) == LANGLANDS
+        assert classify_file({"full_name": repo_name}, "GaussianModel/Measure.lean")[0] == LANGLANDS
+
+    assert classify_file({"full_name": "example/automorphic"}, "AutomorphicForms/LanglandsLemma.lean")[0] == LANGLANDS
+    assert classify_file({"full_name": "example/shimura"}, "Shimura/Functoriality.lean")[0] == LANGLANDS
+    assert infer_repo_default_domain("example/langlands-reciprocity", "Automorphic forms and Shimura varieties") == LANGLANDS
+    # Classical analytic number theory stays in number-theory
+    assert classify_file({"full_name": "example/nt"}, "Primes/RiemannZetaBound.lean")[0] == "number-theory"
+
+
 def test_project_subject_precedes_ambiguous_tokens_only_in_reviewed_contexts() -> None:
     from gigalean.classifier import DOMAIN_BY_SLUG, MATERIALS, REVIEWED_DOMAINS, infer_repo_default_domain
 

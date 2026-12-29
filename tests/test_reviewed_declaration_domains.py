@@ -94,3 +94,24 @@ def test_materials_search_survives_expensive_fts_domain_intersection(tmp_path, m
     search = GigaLeanLoogleEngine(tmp_path, db_path=db).search_local_decls
     for q in ("supersonic", '"supersonic"', "biharmonic_chain_supersonic"):
         assert [h["repo"] for h in search(q, domain=MATERIALS)] == [FRACTURE]
+
+
+def test_langlands_reviewed_repo_relabels_stale_rows(tmp_path):
+    db = tmp_path / "langlands.db"
+    sha = "9" * 40
+    repo = "constantterm/gln"
+    path = "AutomorphicForms/GeneralLinear/NumberFields/AutomorphicForms/LanglandsLemma/LanglandsLemma.lean"
+    name = "AutomorphicForms.langlands_reciprocity_gln"
+    stale = {"n": name, "p": path, "l": 42, "d": "algebra"}
+    (tmp_path / "api").mkdir()
+    (tmp_path / "api/repos.json").write_text(
+        json.dumps({"repositories": [{"full_name": repo, "head_sha": sha}]})
+    )
+    upsert_repo_decls(db, repo, sha, 1, [stale])
+    search = GigaLeanLoogleEngine(tmp_path, db_path=db).search_local_decls
+
+    [hit] = search("langlands_reciprocity_gln", domain="langlands-automorphic", limit=1)
+    assert hit["repo"] == repo
+    assert hit["domain"] == "langlands-automorphic"
+    assert DeclKey.decode(hit["decl_id"]) == DeclKey(repo, sha, path, 42, name)
+    assert not search("langlands_reciprocity_gln", domain="algebra")

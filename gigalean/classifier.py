@@ -22,6 +22,11 @@ CANONICAL_DOMAINS: list[dict[str, str]] = [
         "description": "Analytic and algebraic number theory, primes, zeta functions, and Diophantine geometry.",
     },
     {
+        "slug": "langlands-automorphic",
+        "label": "Langlands Program & Automorphic Forms",
+        "description": "Langlands reciprocity and functoriality, automorphic forms and representations, Shimura varieties, p-adic modular forms, Galois representations, and anabelian geometry.",
+    },
+    {
         "slug": "probability-statistics",
         "label": "Probability & Statistics",
         "description": "Stochastic processes, martingales, Markov diffusions, concentration, and statistical theory.",
@@ -149,7 +154,14 @@ DOMAIN_BY_SLUG: dict[str, dict[str, str]] = {d["slug"]: d for d in CANONICAL_DOM
 # Mixed collections use only named directories, never ambiguous words such as
 # "lattice", "ideal", "transport" or "elasticity" anywhere in a filename.
 MATERIALS = "materials-science-mechanics"
+LANGLANDS = "langlands-automorphic"
 REVIEWED_DOMAINS: dict[str, dict[str, str]] = {
+    "constantterm/gln": {"": LANGLANDS},
+    "math-yiluo/Langlands-lib": {"": LANGLANDS},
+    "Deicyde/Langlands": {"": LANGLANDS},
+    "kdwong/ABPTV": {"": LANGLANDS},
+    "ANR-FALSE/PadicModForms": {"": LANGLANDS},
+    "Langlandsproject/Langlands": {"": LANGLANDS},
     "lamm-mit/multiscale-fracture-lean": {"": MATERIALS},
     "lamm-mit/FormalGen": {"": MATERIALS},
     "lamm-mit/Principia": {"": MATERIALS},
@@ -216,6 +228,14 @@ NAMESPACE_AREA_MAP: dict[str, str] = {
     "numbertheory": "number-theory",
     "flt": "number-theory",
     "primenumbertheoremand": "number-theory",
+    "langlands": LANGLANDS,
+    "automorphicforms": LANGLANDS,
+    "automorphic": LANGLANDS,
+    "padicmodforms": LANGLANDS,
+    "shimura": LANGLANDS,
+    "anabeliangeometry": LANGLANDS,
+    "padichodgetheory": LANGLANDS,
+    "functoriality": LANGLANDS,
     "probability": "probability-statistics",
     "statistics": "probability-statistics",
     "markovdiffusionoperators": "probability-statistics",
@@ -385,11 +405,19 @@ DOMAIN_KEYWORDS: list[tuple[str, tuple[str, ...]]] = [
         ),
     ),
     (
+        "langlands-automorphic",
+        (
+            "langlands", "automorphic", "shimura", "anabelian", "maass",
+            "cuspform", "cuspforms", "satake", "selberg", "functoriality",
+            "padicmodforms", "fontainemazur",
+        ),
+    ),
+    (
         "number-theory",
         (
             "prime", "primes", "goldbach", "zeta", "riemann", "modular", "elliptic",
             "diophantine", "fermat", "galois", "cyclotomic", "dirichlet", "padic", "adic",
-            "collatz", "pell", "partition", "sieve", "ramanujan", "hecke", "langlands",
+            "collatz", "pell", "partition", "sieve", "ramanujan", "hecke",
             "classfield", "arithmetic", "congruence", "quadratic", "reciprocity",
         ),
     ),
@@ -804,8 +832,8 @@ def classify_file(repo_cfg: dict[str, Any], rel_path: str) -> tuple[str, str, st
         method = "repo_prior" if "" in REVIEWED_DOMAINS[full_name] else "namespace"
         return reviewed, subarea, paper_id, method
 
-    # These curated corpora model laws or policies even when paths contain generic logic terms.
-    if default_domain in {"law-policy-compliance", MATERIALS}:
+    # These curated corpora model specialized domains even when paths contain generic terms.
+    if default_domain in {"law-policy-compliance", MATERIALS, LANGLANDS}:
         return default_domain, subarea, paper_id, "repo_prior"
 
     # MIT CBA original repos and AI prover suites preserve curated domain unless narrow sub-domain overrides.

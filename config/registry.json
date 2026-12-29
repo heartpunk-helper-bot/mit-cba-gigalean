@@ -1341,7 +1341,7 @@
       "full_name": "ANR-FALSE/PadicModForms",
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
-      "default_domain": "number-theory",
+      "default_domain": "langlands-automorphic",
       "notes": "Formalization of algebraic and p-adic modular forms in Lean 4."
     },
     {
@@ -1355,8 +1355,36 @@
       "full_name": "constantterm/gln",
       "tier": "conjectures-blueprints",
       "proof_assistant": "lean4",
-      "default_domain": "number-theory",
+      "default_domain": "langlands-automorphic",
       "notes": "Large-scale Lean 4 formalization (~129.5k files, ~1.55M decls) of Langlands reciprocity, Ramanujan, Selberg, Artin, ABC, Zilber-Pink, Grand Riemann, and Fontaine-Mazur for GL_n over number fields."
+    },
+    {
+      "full_name": "math-yiluo/Langlands-lib",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "langlands-automorphic",
+      "notes": "Large-scale evolving Lean 4 library (~130k files) in the Langlands program, Fontaine-Wintenberger, Hironaka, and Stacks."
+    },
+    {
+      "full_name": "kdwong/ABPTV",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "langlands-automorphic",
+      "notes": "Lean 4 formalization blueprint for Adams-Barbasch-Paul-Trapa-Vogan, Unitary Shimura correspondences for split real groups."
+    },
+    {
+      "full_name": "Deicyde/Langlands",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "langlands-automorphic",
+      "notes": "Langlands functoriality over global function fields in Lean 4, after Jihao Liu (liuxiv:2612.0205)."
+    },
+    {
+      "full_name": "Langlandsproject/Langlands",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "langlands-automorphic",
+      "notes": "Collaborative Lean 4 formalization of the Langlands program and automorphic representations."
     },
     {
       "full_name": "gmntl/soma",
