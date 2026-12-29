@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/vltanh/phylogenetics-open-questions
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `78b7b203c7fd1ca17edd25b71b240ae51200a921`
-- **Formal Proof Files:** `18,453` (out of `84,842` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/vltanh__phylogenetics-open-questions.jsonl.gz` (266.5 KB)
-- **Upstream Git Size:** `996.43 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:36:37Z`
+- **Pinned Commit (`main`):** `3d1023b7ce56f69d07be2809c73a3cbecfd2c4d5`
+- **Formal Proof Files:** `18,985` (out of `86,357` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/vltanh__phylogenetics-open-questions.jsonl.gz` (272.7 KB)
+- **Upstream Git Size:** `1009.13 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T08:43:48Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,17 +18,17 @@ python3 scripts/gigalean.py fetch vltanh/phylogenetics-open-questions --dest .ca
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 15,418 |
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 526 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 465 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 15,881 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 528 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 481 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 418 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 308 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 264 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 311 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 305 |
 | [`analysis`](../by-domain/analysis.md) | 166 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 161 |
-| [`algebra`](../by-domain/algebra.md) | 160 |
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 154 |
-| [`number-theory`](../by-domain/number-theory.md) | 152 |
+| [`algebra`](../by-domain/algebra.md) | 162 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 162 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 157 |
+| [`number-theory`](../by-domain/number-theory.md) | 153 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 102 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 50 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 35 |
@@ -42,17 +42,17 @@ python3 scripts/gigalean.py fetch vltanh/phylogenetics-open-questions --dest .ca
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `answers` | 15,418 |
-| `probability-statistics` | `answers` | 526 |
-| `computer-science-verification` | `answers` | 465 |
+| `formalized-papers-general` | `answers` | 15,881 |
+| `probability-statistics` | `answers` | 528 |
+| `computer-science-verification` | `answers` | 481 |
 | `geometry-topology` | `answers` | 418 |
-| `combinatorics` | `answers` | 308 |
-| `optimization-numerical` | `answers` | 264 |
+| `combinatorics` | `answers` | 311 |
+| `optimization-numerical` | `answers` | 305 |
 | `analysis` | `answers` | 166 |
-| `linear-representation` | `answers` | 161 |
-| `algebra` | `answers` | 160 |
-| `tensors-ml-gpu` | `answers` | 154 |
-| `number-theory` | `answers` | 152 |
+| `algebra` | `answers` | 162 |
+| `linear-representation` | `answers` | 162 |
+| `tensors-ml-gpu` | `answers` | 157 |
+| `number-theory` | `answers` | 153 |
 | `information-game-theory` | `answers` | 102 |
 | `measure-dynamics` | `answers` | 50 |
 | `logic-foundations` | `answers` | 35 |
@@ -65,21 +65,21 @@ python3 scripts/gigalean.py fetch vltanh/phylogenetics-open-questions --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`answers/packages/aldous1996.2-group-elimination/lean/GroupElimination/Chart.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/78b7b203c7fd1ca17edd25b71b240ae51200a921/answers/packages/aldous1996.2-group-elimination/lean/GroupElimination/Chart.lean)
-- `algebra`: [`answers/packages/aldous1996.2-group-elimination/lean/GroupElimination/Defs.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/78b7b203c7fd1ca17edd25b71b240ae51200a921/answers/packages/aldous1996.2-group-elimination/lean/GroupElimination/Defs.lean)
-- `algebra`: [`answers/packages/aldous1996.2-group-elimination/lean/GroupElimination/Eliminate.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/78b7b203c7fd1ca17edd25b71b240ae51200a921/answers/packages/aldous1996.2-group-elimination/lean/GroupElimination/Eliminate.lean)
-- `algebraic-geometry`: [`answers/packages/eriksson2004.4-broom-toric-degree/lean/BroomToric/Defs.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/78b7b203c7fd1ca17edd25b71b240ae51200a921/answers/packages/eriksson2004.4-broom-toric-degree/lean/BroomToric/Defs.lean)
-- `algebraic-geometry`: [`answers/packages/eriksson2004.4-broom-toric-degree/lean/BroomToric/FullModel.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/78b7b203c7fd1ca17edd25b71b240ae51200a921/answers/packages/eriksson2004.4-broom-toric-degree/lean/BroomToric/FullModel.lean)
-- `algebraic-geometry`: [`answers/packages/eriksson2004.4-broom-toric-degree/lean/BroomToric/Main.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/78b7b203c7fd1ca17edd25b71b240ae51200a921/answers/packages/eriksson2004.4-broom-toric-degree/lean/BroomToric/Main.lean)
-- `analysis`: [`answers/packages/ahola2006.2-weighted-maxz/lean/WeightedMaxZ/Spectral.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/78b7b203c7fd1ca17edd25b71b240ae51200a921/answers/packages/ahola2006.2-weighted-maxz/lean/WeightedMaxZ/Spectral.lean)
-- `analysis`: [`answers/packages/allman2011-mixtures.1-quartic-fibres/lean/JCFibres/Fourier.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/78b7b203c7fd1ca17edd25b71b240ae51200a921/answers/packages/allman2011-mixtures.1-quartic-fibres/lean/JCFibres/Fourier.lean)
-- `analysis`: [`answers/packages/allman2017-statistically.1-indel-correction/lean/IndelMoments/Fourier.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/78b7b203c7fd1ca17edd25b71b240ae51200a921/answers/packages/allman2017-statistically.1-indel-correction/lean/IndelMoments/Fourier.lean)
-- `category-theory`: [`answers/packages/neyman1971.2-site-rate-categories/lean/NeymanSiteClasses/Defs.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/78b7b203c7fd1ca17edd25b71b240ae51200a921/answers/packages/neyman1971.2-site-rate-categories/lean/NeymanSiteClasses/Defs.lean)
-- `category-theory`: [`answers/packages/neyman1971.2-site-rate-categories/lean/NeymanSiteClasses/Main.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/78b7b203c7fd1ca17edd25b71b240ae51200a921/answers/packages/neyman1971.2-site-rate-categories/lean/NeymanSiteClasses/Main.lean)
-- `category-theory`: [`answers/packages/neyman1971.2-site-rate-categories/lean/palomar/NeymanSiteClasses/Challenge.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/78b7b203c7fd1ca17edd25b71b240ae51200a921/answers/packages/neyman1971.2-site-rate-categories/lean/palomar/NeymanSiteClasses/Challenge.lean)
-- `combinatorics`: [`answers/packages/alanzi2017.1-umdc-all-shapes/lean/UMDCBias/FiveMatching.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/78b7b203c7fd1ca17edd25b71b240ae51200a921/answers/packages/alanzi2017.1-umdc-all-shapes/lean/UMDCBias/FiveMatching.lean)
-- `combinatorics`: [`answers/packages/allman2008-gamma.3-pairwise-rate-calibration/finite-rate-pairwise/Incidence.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/78b7b203c7fd1ca17edd25b71b240ae51200a921/answers/packages/allman2008-gamma.3-pairwise-rate-calibration/finite-rate-pairwise/Incidence.lean)
-- `combinatorics`: [`answers/packages/allman2017.1-split-score-collapse/lean/SplitCollapse/Combinatorics.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/78b7b203c7fd1ca17edd25b71b240ae51200a921/answers/packages/allman2017.1-split-score-collapse/lean/SplitCollapse/Combinatorics.lean)
-- `computer-science-verification`: [`answers/packages/allman2011-clades.1-exchangeable-mergers/lean/ExchangeableClades/LambdaDefs.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/78b7b203c7fd1ca17edd25b71b240ae51200a921/answers/packages/allman2011-clades.1-exchangeable-mergers/lean/ExchangeableClades/LambdaDefs.lean)
-- `computer-science-verification`: [`answers/packages/allman2011-clades.1-exchangeable-mergers/lean/ExchangeableClades/LambdaRates.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/78b7b203c7fd1ca17edd25b71b240ae51200a921/answers/packages/allman2011-clades.1-exchangeable-mergers/lean/ExchangeableClades/LambdaRates.lean)
-- `computer-science-verification`: [`answers/packages/allman2023.2-quartet-blob-recovery/lean/QuartetBlob/Compression.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/78b7b203c7fd1ca17edd25b71b240ae51200a921/answers/packages/allman2023.2-quartet-blob-recovery/lean/QuartetBlob/Compression.lean)
+- `algebra`: [`answers/packages/aldous1996.2-group-elimination/lean/GroupElimination/Chart.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/3d1023b7ce56f69d07be2809c73a3cbecfd2c4d5/answers/packages/aldous1996.2-group-elimination/lean/GroupElimination/Chart.lean)
+- `algebra`: [`answers/packages/aldous1996.2-group-elimination/lean/GroupElimination/Defs.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/3d1023b7ce56f69d07be2809c73a3cbecfd2c4d5/answers/packages/aldous1996.2-group-elimination/lean/GroupElimination/Defs.lean)
+- `algebra`: [`answers/packages/aldous1996.2-group-elimination/lean/GroupElimination/Eliminate.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/3d1023b7ce56f69d07be2809c73a3cbecfd2c4d5/answers/packages/aldous1996.2-group-elimination/lean/GroupElimination/Eliminate.lean)
+- `algebraic-geometry`: [`answers/packages/eriksson2004.4-broom-toric-degree/lean/BroomToric/Defs.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/3d1023b7ce56f69d07be2809c73a3cbecfd2c4d5/answers/packages/eriksson2004.4-broom-toric-degree/lean/BroomToric/Defs.lean)
+- `algebraic-geometry`: [`answers/packages/eriksson2004.4-broom-toric-degree/lean/BroomToric/FullModel.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/3d1023b7ce56f69d07be2809c73a3cbecfd2c4d5/answers/packages/eriksson2004.4-broom-toric-degree/lean/BroomToric/FullModel.lean)
+- `algebraic-geometry`: [`answers/packages/eriksson2004.4-broom-toric-degree/lean/BroomToric/Main.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/3d1023b7ce56f69d07be2809c73a3cbecfd2c4d5/answers/packages/eriksson2004.4-broom-toric-degree/lean/BroomToric/Main.lean)
+- `analysis`: [`answers/packages/ahola2006.2-weighted-maxz/lean/WeightedMaxZ/Spectral.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/3d1023b7ce56f69d07be2809c73a3cbecfd2c4d5/answers/packages/ahola2006.2-weighted-maxz/lean/WeightedMaxZ/Spectral.lean)
+- `analysis`: [`answers/packages/allman2011-mixtures.1-quartic-fibres/lean/JCFibres/Fourier.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/3d1023b7ce56f69d07be2809c73a3cbecfd2c4d5/answers/packages/allman2011-mixtures.1-quartic-fibres/lean/JCFibres/Fourier.lean)
+- `analysis`: [`answers/packages/allman2017-statistically.1-indel-correction/lean/IndelMoments/Fourier.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/3d1023b7ce56f69d07be2809c73a3cbecfd2c4d5/answers/packages/allman2017-statistically.1-indel-correction/lean/IndelMoments/Fourier.lean)
+- `category-theory`: [`answers/packages/neyman1971.2-site-rate-categories/lean/NeymanSiteClasses/Defs.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/3d1023b7ce56f69d07be2809c73a3cbecfd2c4d5/answers/packages/neyman1971.2-site-rate-categories/lean/NeymanSiteClasses/Defs.lean)
+- `category-theory`: [`answers/packages/neyman1971.2-site-rate-categories/lean/NeymanSiteClasses/Main.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/3d1023b7ce56f69d07be2809c73a3cbecfd2c4d5/answers/packages/neyman1971.2-site-rate-categories/lean/NeymanSiteClasses/Main.lean)
+- `category-theory`: [`answers/packages/neyman1971.2-site-rate-categories/lean/palomar/NeymanSiteClasses/Challenge.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/3d1023b7ce56f69d07be2809c73a3cbecfd2c4d5/answers/packages/neyman1971.2-site-rate-categories/lean/palomar/NeymanSiteClasses/Challenge.lean)
+- `combinatorics`: [`answers/packages/alanzi2017.1-umdc-all-shapes/lean/UMDCBias/FiveMatching.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/3d1023b7ce56f69d07be2809c73a3cbecfd2c4d5/answers/packages/alanzi2017.1-umdc-all-shapes/lean/UMDCBias/FiveMatching.lean)
+- `combinatorics`: [`answers/packages/allman2008-gamma.3-pairwise-rate-calibration/finite-rate-pairwise/Incidence.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/3d1023b7ce56f69d07be2809c73a3cbecfd2c4d5/answers/packages/allman2008-gamma.3-pairwise-rate-calibration/finite-rate-pairwise/Incidence.lean)
+- `combinatorics`: [`answers/packages/allman2017.1-split-score-collapse/lean/SplitCollapse/Combinatorics.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/3d1023b7ce56f69d07be2809c73a3cbecfd2c4d5/answers/packages/allman2017.1-split-score-collapse/lean/SplitCollapse/Combinatorics.lean)
+- `computer-science-verification`: [`answers/packages/allman2011-clades.1-exchangeable-mergers/lean/ExchangeableClades/LambdaDefs.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/3d1023b7ce56f69d07be2809c73a3cbecfd2c4d5/answers/packages/allman2011-clades.1-exchangeable-mergers/lean/ExchangeableClades/LambdaDefs.lean)
+- `computer-science-verification`: [`answers/packages/allman2011-clades.1-exchangeable-mergers/lean/ExchangeableClades/LambdaRates.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/3d1023b7ce56f69d07be2809c73a3cbecfd2c4d5/answers/packages/allman2011-clades.1-exchangeable-mergers/lean/ExchangeableClades/LambdaRates.lean)
+- `computer-science-verification`: [`answers/packages/allman2023.2-quartet-blob-recovery/lean/QuartetBlob/Compression.lean`](https://github.com/vltanh/phylogenetics-open-questions/blob/3d1023b7ce56f69d07be2809c73a3cbecfd2c4d5/answers/packages/allman2023.2-quartet-blob-recovery/lean/QuartetBlob/Compression.lean)

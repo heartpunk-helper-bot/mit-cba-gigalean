@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `691198f3e2675ab19db7ef8a81642d7a9a7bd910`
 - **Formal Proof Files:** `982` (out of `6,775` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/d3lefts__d3lefts.jsonl.gz` (15.5 KB)
-- **Upstream Git Size:** `139.24 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-28T23:28:19Z`
+- **Upstream Git Size:** `139.25 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-29T11:54:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
