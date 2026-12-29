@@ -1,19 +1,8 @@
 {
-  "checked_at_utc": "2026-12-29T04:20:24Z",
+  "checked_at_utc": "2026-12-29T12:52:26Z",
   "lookback_days": 14,
-  "candidate_count": 58,
+  "candidate_count": 52,
   "candidates": [
-    {
-      "full_name": "eunomia-bpf/bpftime",
-      "html_url": "https://github.com/eunomia-bpf/bpftime",
-      "stars": 1655,
-      "default_branch": "master",
-      "pushed_at": "2026-12-29T04:12:29Z",
-      "description": "Userspace eBPF runtime for Observability, Network, GPU & General Extensions Framework",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "479e718d8e9d6de76a188caa7332c61c2472bfbe"
-    },
     {
       "full_name": "yang-mills-group/YM",
       "html_url": "https://github.com/yang-mills-group/YM",
@@ -201,17 +190,6 @@
       "head_sha": "77f33c76d9acd8169c3033f65edb323342866af5"
     },
     {
-      "full_name": "momota1029/yuami",
-      "html_url": "https://github.com/momota1029/yuami",
-      "default_branch": "main",
-      "stars": 7,
-      "pushed_at": "2026-12-29T00:28:23Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "head_sha": "1d927917d2fe1ca6fdddb13d2ca6f4791a06c7af"
-    },
-    {
       "full_name": "leaf-qlang/Alef",
       "html_url": "https://github.com/leaf-qlang/Alef",
       "stars": 3,
@@ -221,17 +199,6 @@
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
       "head_sha": "b2c36dad68ffe3f525280b89ad798c16e5b1bde5"
-    },
-    {
-      "full_name": "CaptainSude/physics-drop",
-      "html_url": "https://github.com/CaptainSude/physics-drop",
-      "stars": 3,
-      "default_branch": "main",
-      "pushed_at": "2026-12-17T23:42:22Z",
-      "description": "This drop contains two significant results relating to Physics:",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "9f3d58feb96f34f6a116dd9355ed6a5acd48739b"
     },
     {
       "full_name": "QED-it/zk-sdk-verification",
@@ -444,93 +411,54 @@
       "head_sha": "cc4c08cf352415665141ad4763d84bc5c533d69e"
     },
     {
-      "full_name": "idrees2516/binary-jolt-standalone",
-      "html_url": "https://github.com/idrees2516/binary-jolt-standalone",
-      "default_branch": "main",
-      "stars": 1,
-      "pushed_at": "2026-12-28T22:29:58Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "idrees2516/binary-jolt-standalone",
-        "head_sha": "b8da761088d2f2493abd8a7f072eb4b3ce782178",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 1,
-        "pushed_at": "2026-12-28T22:29:58Z",
-        "formal_files": 3091,
-        "distinct_files": 3091,
-        "source_files": 2976,
-        "overlaps": "a16z/binary-jolt",
-        "reference_sha": "ccbd827b1d53a8a88b830e36886ff0c5baeeaf9d",
-        "estimated_jaccard": 0.953125
-      },
-      "head_sha": "b8da761088d2f2493abd8a7f072eb4b3ce782178"
-    },
-    {
       "full_name": "Layr-Labs/ecdsafail-lean",
       "html_url": "https://github.com/Layr-Labs/ecdsafail-lean",
       "default_branch": "master",
       "stars": 1,
-      "pushed_at": "2026-12-28T23:05:30Z",
+      "pushed_at": "2026-12-29T11:57:55Z",
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "head_sha": "5a1e111db0e6df9728f5581348fedad9ed919c3b"
+      "content_screen": {
+        "full_name": "Layr-Labs/ecdsafail-lean",
+        "head_sha": "08adfe1bf57318f871cb0b1d0c9108f09ae3840d",
+        "status": "review_overlap",
+        "default_branch": "master",
+        "stars": 1,
+        "pushed_at": "2026-12-29T11:57:55Z",
+        "formal_files": 1588,
+        "distinct_files": 1588,
+        "source_files": 1588,
+        "overlaps": "VerifiedQC/ECDSAAdd",
+        "reference_sha": "bea18783e4274c82631606edcaac969477907715",
+        "estimated_jaccard": 0.984375
+      },
+      "head_sha": "08adfe1bf57318f871cb0b1d0c9108f09ae3840d"
     },
     {
-      "full_name": "wyve-lang/wyve",
-      "html_url": "https://github.com/wyve-lang/wyve",
-      "default_branch": "develop",
-      "stars": 1,
-      "pushed_at": "2026-12-29T00:33:14Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "head_sha": "bbf3875f10f9c73ae80005f47791951a2723f6e9"
-    },
-    {
-      "full_name": "schlafly1/mathsearch",
-      "html_url": "https://github.com/schlafly1/mathsearch",
-      "stars": 0,
+      "full_name": "Beneficial-AI-Foundation/grh-compact",
+      "html_url": "https://github.com/Beneficial-AI-Foundation/grh-compact",
       "default_branch": "master",
-      "pushed_at": "2026-12-12T07:23:39Z",
-      "description": "verdict: is this theorem proved in Lean? Searches PaperLib, Mathlib and formal-papers; reports PROVED / CONDITIONAL / FALSE / UNKNOWN with axiom checks",
-      "suggested_domain": "tactics-meta-infrastructure",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Machine Learning for Theorem Proving",
-      "zulip_topic": "tool for searching lean theorems",
-      "zulip_mentions": 1,
-      "head_sha": "436279cad03bbe999408beae88e777c136195779"
-    },
-    {
-      "full_name": "MichaelDevine/mathematics",
-      "html_url": "https://github.com/MichaelDevine/mathematics",
-      "stars": 0,
-      "default_branch": "main",
-      "pushed_at": "2026-12-25T18:34:27Z",
-      "description": "Papers and formally verified proofs by Michael Devine, one directory per paper. Every push requires Michael Devine's explicit permission.",
-      "suggested_domain": "tactics-meta-infrastructure",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Machine Learning for Theorem Proving",
-      "zulip_topic": "Erdős–Gyárfás conjecture (Erdős problem #64)",
-      "zulip_mentions": 1,
-      "head_sha": "b239c400a5b0587b2a935d8c8d8b86235512c0ed"
-    },
-    {
-      "full_name": "physlib-community/physlib-website",
-      "html_url": "https://github.com/physlib-community/physlib-website",
-      "stars": 0,
-      "default_branch": "main",
-      "pushed_at": "2026-12-28T12:57:10Z",
-      "description": "A prototype of a new website for Physlib, the library of formalized physics in Lean 4",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "Physlib",
-      "zulip_topic": "Trying to get money for Physlib",
-      "zulip_mentions": 1,
-      "head_sha": "f201c0605af80a114f48c608749aa443f228338f"
+      "stars": 1,
+      "pushed_at": "2026-12-29T12:17:20Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "Beneficial-AI-Foundation/grh-compact",
+        "head_sha": "a2ccdc4b1c672e309aa0e5fd0bd13edaf9631310",
+        "status": "review_overlap",
+        "default_branch": "master",
+        "stars": 1,
+        "pushed_at": "2026-12-29T12:17:20Z",
+        "formal_files": 796,
+        "distinct_files": 796,
+        "source_files": 796,
+        "overlaps": "gormb/www.aigap.no",
+        "reference_sha": "7bc69943b28e79910ae2c406fa421d7771097390",
+        "estimated_jaccard": 1.0
+      },
+      "head_sha": "a2ccdc4b1c672e309aa0e5fd0bd13edaf9631310"
     },
     {
       "full_name": "RBarish-UTokyo/PlanarMaxFlow-WordRAM-Lean4",
@@ -1131,6 +1059,31 @@
         "estimated_jaccard": 0.953125
       },
       "head_sha": "c6d06e4b743b0fd749d9f983d638c9e78c305331"
+    },
+    {
+      "full_name": "tangentproofs/fourcolor-lean",
+      "html_url": "https://github.com/tangentproofs/fourcolor-lean",
+      "default_branch": "main",
+      "stars": 0,
+      "pushed_at": null,
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "tangentproofs/fourcolor-lean",
+        "head_sha": "bdabd0f6aefc6679f0b84aad8b5576cb8ba5a687",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 0,
+        "pushed_at": null,
+        "formal_files": 517,
+        "distinct_files": 517,
+        "source_files": 517,
+        "overlaps": "corun1024/4ct",
+        "reference_sha": "3db71e0a786a1f19be04c5266fe3d06fed216885",
+        "estimated_jaccard": 0.953125
+      },
+      "head_sha": "bdabd0f6aefc6679f0b84aad8b5576cb8ba5a687"
     },
     {
       "full_name": "znhjsnb/palomar-proofs-8",
