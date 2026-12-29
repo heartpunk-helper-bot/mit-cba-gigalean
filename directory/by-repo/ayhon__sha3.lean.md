@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b01b9cf4d2316b95c308adfe8216fb761b2f8c2e`
 - **Formal Proof Files:** `13` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ayhon__sha3.lean.jsonl.gz` (307 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `581.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-02-07T16:38:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

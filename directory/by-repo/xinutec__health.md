@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fd445f828b08485dca408b5e4046ab291576a08d`
 - **Formal Proof Files:** `195` (out of `658` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xinutec__health.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `14.29 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `14.38 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:17:40Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

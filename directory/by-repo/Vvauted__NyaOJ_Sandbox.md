@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b463ef1e53da5ddc948c7e5f972531555389b2d8`
 - **Formal Proof Files:** `10` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Vvauted__NyaOJ_Sandbox.jsonl.gz` (290 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `25.0 KB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-02-27T07:49:49Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `152` (out of `576` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/himkt__cafleet.jsonl.gz` (1.7 KB)
 - **Upstream Git Size:** `34.24 MB` | **Stars:** `57` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T04:12:38Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T21:08:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `846b1da231263637963cc4956397ff81c9685f19`
 - **Formal Proof Files:** `9` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/maxvonhippel__FMxAI.jsonl.gz` (258 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4-nightly:nightly-2026-09-25` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.46 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4-nightly:nightly-2026-09-25` | **Last Pushed:** `2026-12-02T00:17:52Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

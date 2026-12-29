@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/vaportown/vaportown
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e4c59644b5f1c987ce1b01a5a519bc98d88ebb0a`
+- **Pinned Commit (`main`):** `835c23aae7b8e74d806cf5b7a7ac30cab56a3509`
 - **Formal Proof Files:** `3` (out of `907` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vaportown__vaportown.jsonl.gz` (181 B)
 - **Upstream Git Size:** `300.19 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T16:25:02Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:55:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch vaportown/vaportown --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`specs/lean/Main.lean`](https://github.com/vaportown/vaportown/blob/e4c59644b5f1c987ce1b01a5a519bc98d88ebb0a/specs/lean/Main.lean)
-- `tactics-meta-infrastructure`: [`specs/lean/VaporTown.lean`](https://github.com/vaportown/vaportown/blob/e4c59644b5f1c987ce1b01a5a519bc98d88ebb0a/specs/lean/VaporTown.lean)
-- `tactics-meta-infrastructure`: [`specs/lean/VaporTown/Auth.lean`](https://github.com/vaportown/vaportown/blob/e4c59644b5f1c987ce1b01a5a519bc98d88ebb0a/specs/lean/VaporTown/Auth.lean)
+- `tactics-meta-infrastructure`: [`specs/lean/Main.lean`](https://github.com/vaportown/vaportown/blob/835c23aae7b8e74d806cf5b7a7ac30cab56a3509/specs/lean/Main.lean)
+- `tactics-meta-infrastructure`: [`specs/lean/VaporTown.lean`](https://github.com/vaportown/vaportown/blob/835c23aae7b8e74d806cf5b7a7ac30cab56a3509/specs/lean/VaporTown.lean)
+- `tactics-meta-infrastructure`: [`specs/lean/VaporTown/Auth.lean`](https://github.com/vaportown/vaportown/blob/835c23aae7b8e74d806cf5b7a7ac30cab56a3509/specs/lean/VaporTown/Auth.lean)

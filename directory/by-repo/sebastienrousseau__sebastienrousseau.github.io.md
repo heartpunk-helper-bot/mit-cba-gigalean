@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `1` (out of `6,684` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sebastienrousseau__sebastienrousseau.github.io.jsonl.gz` (181 B)
 - **Upstream Git Size:** `1.13 GB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T16:50:05Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:57:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

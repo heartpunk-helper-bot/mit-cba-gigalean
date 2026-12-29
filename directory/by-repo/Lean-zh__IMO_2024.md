@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f6b98d178ac5ea8c665dc2d6f9ba4b0754fe697e`
 - **Formal Proof Files:** `7` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Lean-zh__IMO_2024.jsonl.gz` (218 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.10.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.09 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.10.0-rc2` | **Last Pushed:** `2024-10-21T11:57:17Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

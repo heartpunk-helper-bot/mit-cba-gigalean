@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `660e6cc85198571540907b796fad5022a93e9c14`
 - **Formal Proof Files:** `11` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/namin__LeanSketcher.jsonl.gz` (263 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.20.0-rc5` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `110.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.20.0-rc5` | **Last Pushed:** `2025-08-25T07:37:22Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

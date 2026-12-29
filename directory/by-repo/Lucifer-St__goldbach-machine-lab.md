@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Lucifer-St/goldbach-machine-lab
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ff0cc004c1a3c33da857ff7d553312faa90d7175`
-- **Formal Proof Files:** `26` (out of `80` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `600cda8a331133737603aea2c946cb6417185eeb`
+- **Formal Proof Files:** `26` (out of `72` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Lucifer-St__goldbach-machine-lab.jsonl.gz` (406 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:26:03Z`
+- **Upstream Git Size:** `1.34 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T21:35:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch Lucifer-St/goldbach-machine-lab --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `open-conjectures`: [`formal/Audit.lean`](https://github.com/Lucifer-St/goldbach-machine-lab/blob/ff0cc004c1a3c33da857ff7d553312faa90d7175/formal/Audit.lean)
-- `open-conjectures`: [`formal/Goldbach19.lean`](https://github.com/Lucifer-St/goldbach-machine-lab/blob/ff0cc004c1a3c33da857ff7d553312faa90d7175/formal/Goldbach19.lean)
-- `open-conjectures`: [`formal/LC18BypassBack.lean`](https://github.com/Lucifer-St/goldbach-machine-lab/blob/ff0cc004c1a3c33da857ff7d553312faa90d7175/formal/LC18BypassBack.lean)
+- `open-conjectures`: [`formal/Audit.lean`](https://github.com/Lucifer-St/goldbach-machine-lab/blob/600cda8a331133737603aea2c946cb6417185eeb/formal/Audit.lean)
+- `open-conjectures`: [`formal/Goldbach19.lean`](https://github.com/Lucifer-St/goldbach-machine-lab/blob/600cda8a331133737603aea2c946cb6417185eeb/formal/Goldbach19.lean)
+- `open-conjectures`: [`formal/LC18BypassBack.lean`](https://github.com/Lucifer-St/goldbach-machine-lab/blob/600cda8a331133737603aea2c946cb6417185eeb/formal/LC18BypassBack.lean)

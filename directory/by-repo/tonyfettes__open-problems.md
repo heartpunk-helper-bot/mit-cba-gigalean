@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9b86292cf64fd86b3e716a715d657f2c4796ba38`
 - **Formal Proof Files:** `56` (out of `804` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tonyfettes__open-problems.jsonl.gz` (842 B)
-- **Upstream Git Size:** `8.72 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `8.74 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:14:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

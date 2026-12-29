@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ec485a09e9267ed0a3d5c613b64dc6ddf3924d07`
 - **Formal Proof Files:** `7` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/michael-koller-91__cme-lean.jsonl.gz` (244 B)
-- **Upstream Git Size:** `1.09 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T10:32:39Z`
+- **Upstream Git Size:** `1.13 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T18:35:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `35d5da104f2b90e930cd762570f4d67e50027674`
 - **Formal Proof Files:** `8` (out of `222,898` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tamnd__math2.jsonl.gz` (241 B)
-- **Upstream Git Size:** `775.73 MB` | **Stars:** `7` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T04:46:43Z`
+- **Upstream Git Size:** `775.74 MB` | **Stars:** `7` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:17:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

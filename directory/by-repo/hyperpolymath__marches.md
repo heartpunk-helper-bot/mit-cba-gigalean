@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e3e70fc18581c67e80ee67e8457054da53d61649`
 - **Formal Proof Files:** `15` (out of `96` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hyperpolymath__marches.jsonl.gz` (323 B)
-- **Upstream Git Size:** `563.0 KB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `572.0 KB` | **Stars:** `2` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T17:56:23Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4f70755c89f8f1e5ee01518fb0a83b2cdb1c6551`
 - **Formal Proof Files:** `44` (out of `773` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Septias__garnix.jsonl.gz` (645 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.36 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T09:08:50Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

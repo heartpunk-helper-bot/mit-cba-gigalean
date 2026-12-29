@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3c42f4a43d4047d7069ba427f0563712ef619c73`
 - **Formal Proof Files:** `4` (out of `8` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__scilean-extra.jsonl.gz` (197 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.7.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `17.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.7.0-rc2` | **Last Pushed:** `2026-01-02T00:04:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

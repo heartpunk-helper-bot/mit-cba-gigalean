@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `386048ac4ebbbe79307768ddc9631ec28399a7c5`
 - **Formal Proof Files:** `6` (out of `73` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ryo33__query-flow.jsonl.gz` (222 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `816.0 KB` | **Stars:** `8` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-09-05T07:55:02Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.toml mathlib).
 
 ## Agent Commands

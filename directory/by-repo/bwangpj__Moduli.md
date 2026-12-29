@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d024c213995706c395568232d8f398cffc5751d7`
 - **Formal Proof Files:** `7` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bwangpj__Moduli.jsonl.gz` (222 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `852.0 KB` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-07-07T15:30:05Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:blueprint.tex leanblueprint).
 
 ## Agent Commands

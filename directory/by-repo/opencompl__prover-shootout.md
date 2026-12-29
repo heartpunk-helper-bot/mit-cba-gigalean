@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7e10460abca1ba18d1cb2a009f71187f82b31869`
 - **Formal Proof Files:** `4` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/opencompl__prover-shootout.jsonl.gz` (202 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2024-09-19T19:56:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

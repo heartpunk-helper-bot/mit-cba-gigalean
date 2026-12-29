@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/MUESdummy/SERI-ENT-Structural-Ethics
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6c91b892237890f3e4345c7dc56c0a802e04c2f8`
-- **Formal Proof Files:** `1` (out of `1,152` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `a47e385ac76615393f63d4f4bf6913a2fe389b30`
+- **Formal Proof Files:** `1` (out of `1,156` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MUESdummy__SERI-ENT-Structural-Ethics.jsonl.gz` (179 B)
 - **Upstream Git Size:** `1.96 GB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:01:37Z`
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch MUESdummy/SERI-ENT-Structural-Ethics --dest .c
 
 ## Sample Module Links (Pinned SHA)
 
-- `information-game-theory`: [`tracking/formal/Boundary.lean`](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/6c91b892237890f3e4345c7dc56c0a802e04c2f8/tracking/formal/Boundary.lean)
+- `information-game-theory`: [`tracking/formal/Boundary.lean`](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a47e385ac76615393f63d4f4bf6913a2fe389b30/tracking/formal/Boundary.lean)

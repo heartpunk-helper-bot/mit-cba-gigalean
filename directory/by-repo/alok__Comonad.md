@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b8dd359cf887352c6e7eea9104ffa5a5b6e375a7`
 - **Formal Proof Files:** `7` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__Comonad.jsonl.gz` (214 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4-nightly:nightly-2025-03-10` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4-nightly:nightly-2025-03-10` | **Last Pushed:** `2026-01-02T00:04:24Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

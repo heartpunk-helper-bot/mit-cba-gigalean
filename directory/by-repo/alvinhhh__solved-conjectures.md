@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/alvinhhh/solved-conjectures
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c162a4f8c8672a31d703ee29653b8dfe72ce4631`
+- **Pinned Commit (`main`):** `d295ae618755ef91c2742f63af6b6c73a13fb0a3`
 - **Formal Proof Files:** `1,751` (out of `2,812` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alvinhhh__solved-conjectures.jsonl.gz` (14.7 KB)
-- **Upstream Git Size:** `6.94 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T09:37:06Z`
+- **Upstream Git Size:** `6.95 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:31:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch alvinhhh/solved-conjectures --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/AEAbs.lean`](https://github.com/alvinhhh/solved-conjectures/blob/c162a4f8c8672a31d703ee29653b8dfe72ce4631/lean/AEAbs.lean)
-- `tactics-meta-infrastructure`: [`lean/AEApprox.lean`](https://github.com/alvinhhh/solved-conjectures/blob/c162a4f8c8672a31d703ee29653b8dfe72ce4631/lean/AEApprox.lean)
-- `tactics-meta-infrastructure`: [`lean/AEDecomp.lean`](https://github.com/alvinhhh/solved-conjectures/blob/c162a4f8c8672a31d703ee29653b8dfe72ce4631/lean/AEDecomp.lean)
+- `tactics-meta-infrastructure`: [`lean/AEAbs.lean`](https://github.com/alvinhhh/solved-conjectures/blob/d295ae618755ef91c2742f63af6b6c73a13fb0a3/lean/AEAbs.lean)
+- `tactics-meta-infrastructure`: [`lean/AEApprox.lean`](https://github.com/alvinhhh/solved-conjectures/blob/d295ae618755ef91c2742f63af6b6c73a13fb0a3/lean/AEApprox.lean)
+- `tactics-meta-infrastructure`: [`lean/AEDecomp.lean`](https://github.com/alvinhhh/solved-conjectures/blob/d295ae618755ef91c2742f63af6b6c73a13fb0a3/lean/AEDecomp.lean)

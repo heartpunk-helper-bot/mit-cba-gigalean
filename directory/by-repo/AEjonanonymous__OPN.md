@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2310241465fb0e4dc68af78a8203342039e3b6bc`
 - **Formal Proof Files:** `3` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AEjonanonymous__OPN.jsonl.gz` (172 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `234.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-10-06T01:42:02Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

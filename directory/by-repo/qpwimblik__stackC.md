@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b0194a3667e978d9fead933493f83ab8c722ee85`
 - **Formal Proof Files:** `2` (out of `1,343` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/qpwimblik__stackC.jsonl.gz` (197 B)
-- **Upstream Git Size:** `59.26 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:13:11Z`
+- **Upstream Git Size:** `59.37 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:24:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

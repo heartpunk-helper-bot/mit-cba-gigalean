@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Qedium/lean-init-ide
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `53f517bf5bbceff008951462740a8a3592352f90`
-- **Formal Proof Files:** `7` (out of `547` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `f87da67708306f23b647c5f1b538d57c6c87f5ab`
+- **Formal Proof Files:** `7` (out of `549` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Qedium__lean-init-ide.jsonl.gz` (228 B)
-- **Upstream Git Size:** `5.87 MB` | **Stars:** `41` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:11:46Z`
+- **Upstream Git Size:** `5.71 MB` | **Stars:** `41` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T19:01:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch Qedium/lean-init-ide --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/InitReal.lean`](https://github.com/Qedium/lean-init-ide/blob/53f517bf5bbceff008951462740a8a3592352f90/lean/InitReal.lean)
-- `tactics-meta-infrastructure`: [`lean/InitRealCheck.lean`](https://github.com/Qedium/lean-init-ide/blob/53f517bf5bbceff008951462740a8a3592352f90/lean/InitRealCheck.lean)
-- `tactics-meta-infrastructure`: [`lean/TeachTactics.lean`](https://github.com/Qedium/lean-init-ide/blob/53f517bf5bbceff008951462740a8a3592352f90/lean/TeachTactics.lean)
+- `tactics-meta-infrastructure`: [`lean/InitReal.lean`](https://github.com/Qedium/lean-init-ide/blob/f87da67708306f23b647c5f1b538d57c6c87f5ab/lean/InitReal.lean)
+- `tactics-meta-infrastructure`: [`lean/InitRealCheck.lean`](https://github.com/Qedium/lean-init-ide/blob/f87da67708306f23b647c5f1b538d57c6c87f5ab/lean/InitRealCheck.lean)
+- `tactics-meta-infrastructure`: [`lean/TeachTactics.lean`](https://github.com/Qedium/lean-init-ide/blob/f87da67708306f23b647c5f1b538d57c6c87f5ab/lean/TeachTactics.lean)

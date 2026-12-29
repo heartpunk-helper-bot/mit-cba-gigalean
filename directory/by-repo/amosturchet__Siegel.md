@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0a8dee5782d19818344b083270c85be09e427b4e`
 - **Formal Proof Files:** `11` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/amosturchet__Siegel.jsonl.gz` (329 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.9.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `788.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.9.0-rc2` | **Last Pushed:** `2024-06-19T15:53:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `44d6e41a05b852bdc295234d29a08feb17cde89d`
 - **Formal Proof Files:** `5` (out of `8` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alissa-tung__lc.jsonl.gz` (195 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.5.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.5.0-rc1` | **Last Pushed:** `2024-01-24T10:36:07Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

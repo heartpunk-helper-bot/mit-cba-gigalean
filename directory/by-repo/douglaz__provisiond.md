@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `38` (out of `1,981` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/douglaz__provisiond.jsonl.gz` (550 B)
 - **Upstream Git Size:** `15.09 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:47:33Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:22:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
