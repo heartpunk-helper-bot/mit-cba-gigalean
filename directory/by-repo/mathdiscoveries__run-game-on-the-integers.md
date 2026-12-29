@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/run-game-on-the-integers
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `989241dbc70e36abc2c4ecc5dbe51213956ba69e`
+- **Pinned Commit (`main`):** `6d3649ee4fe61a2a44beb5b1117068ad11af08b4`
 - **Formal Proof Files:** `735` (out of `791` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__run-game-on-the-integers.jsonl.gz` (5.1 KB)
 - **Upstream Git Size:** `11.16 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T20:46:25Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T11:27:46Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A Card Game That Changes on the Integers: Monotonic Sequence Games on N and Z.
 
 ## Agent Commands
@@ -31,9 +31,9 @@ python3 scripts/gigalean.py fetch mathdiscoveries/run-game-on-the-integers --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `information-game-theory`: [`RunGameZ.lean`](https://github.com/mathdiscoveries/run-game-on-the-integers/blob/989241dbc70e36abc2c4ecc5dbe51213956ba69e/RunGameZ.lean)
-- `information-game-theory`: [`RunGameZ/BlockGame.lean`](https://github.com/mathdiscoveries/run-game-on-the-integers/blob/989241dbc70e36abc2c4ecc5dbe51213956ba69e/RunGameZ/BlockGame.lean)
-- `information-game-theory`: [`RunGameZ/CertFin3Table20.lean`](https://github.com/mathdiscoveries/run-game-on-the-integers/blob/989241dbc70e36abc2c4ecc5dbe51213956ba69e/RunGameZ/CertFin3Table20.lean)
-- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/run-game-on-the-integers/blob/989241dbc70e36abc2c4ecc5dbe51213956ba69e/Challenge.lean)
-- `tensors-ml-gpu`: [`RunGameZ/FastMisereKernel.lean`](https://github.com/mathdiscoveries/run-game-on-the-integers/blob/989241dbc70e36abc2c4ecc5dbe51213956ba69e/RunGameZ/FastMisereKernel.lean)
-- `tensors-ml-gpu`: [`RunGameZ/MaxLeanKernel.lean`](https://github.com/mathdiscoveries/run-game-on-the-integers/blob/989241dbc70e36abc2c4ecc5dbe51213956ba69e/RunGameZ/MaxLeanKernel.lean)
+- `information-game-theory`: [`RunGameZ.lean`](https://github.com/mathdiscoveries/run-game-on-the-integers/blob/6d3649ee4fe61a2a44beb5b1117068ad11af08b4/RunGameZ.lean)
+- `information-game-theory`: [`RunGameZ/BlockGame.lean`](https://github.com/mathdiscoveries/run-game-on-the-integers/blob/6d3649ee4fe61a2a44beb5b1117068ad11af08b4/RunGameZ/BlockGame.lean)
+- `information-game-theory`: [`RunGameZ/CertFin3Table20.lean`](https://github.com/mathdiscoveries/run-game-on-the-integers/blob/6d3649ee4fe61a2a44beb5b1117068ad11af08b4/RunGameZ/CertFin3Table20.lean)
+- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/run-game-on-the-integers/blob/6d3649ee4fe61a2a44beb5b1117068ad11af08b4/Challenge.lean)
+- `tensors-ml-gpu`: [`RunGameZ/FastMisereKernel.lean`](https://github.com/mathdiscoveries/run-game-on-the-integers/blob/6d3649ee4fe61a2a44beb5b1117068ad11af08b4/RunGameZ/FastMisereKernel.lean)
+- `tensors-ml-gpu`: [`RunGameZ/MaxLeanKernel.lean`](https://github.com/mathdiscoveries/run-game-on-the-integers/blob/6d3649ee4fe61a2a44beb5b1117068ad11af08b4/RunGameZ/MaxLeanKernel.lean)
