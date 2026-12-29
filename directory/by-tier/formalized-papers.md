@@ -2,7 +2,7 @@
 
 Standalone machine-checked research papers grouped by period and monograph.
 
-- **Repositories:** `151` | **Total Formal Files:** `554,808`
+- **Repositories:** `163` | **Total Formal Files:** `558,218`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
@@ -35,8 +35,11 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`google-deepmind/formal-papers-2015`](../by-repo/google-deepmind__formal-papers-2015.md) | `lean4` | `community` | 1,106 | `formalized-papers-general` | `eabf051523` |
 | [`google-deepmind/formal-papers-2014`](../by-repo/google-deepmind__formal-papers-2014.md) | `lean4` | `community` | 1,005 | `formalized-papers-general` | `4459a6d58e` |
 | [`google-deepmind/formal-papers-2016`](../by-repo/google-deepmind__formal-papers-2016.md) | `lean4` | `community` | 964 | `formalized-papers-general` | `1a5285d6be` |
+| [`dlear1989/EASLean`](../by-repo/dlear1989__EASLean.md) | `lean4` | `community` | 951 | `tensors-ml-gpu` | `8e9037943a` |
 | [`google-deepmind/formal-papers-2012`](../by-repo/google-deepmind__formal-papers-2012.md) | `lean4` | `community` | 833 | `formalized-papers-general` | `9e6b996403` |
 | [`kutomanovhennadii/transformer-semantic-structure`](../by-repo/kutomanovhennadii__transformer-semantic-structure.md) | `lean4` | `community` | 818 | `theoretical-physics-quantum-gravity` | `0f1b549e73` |
+| [`GiacomOrtali/convexorthogonal`](../by-repo/GiacomOrtali__convexorthogonal.md) | `lean4` | `community` | 783 | `optimization-numerical` | `f1343b6186` |
+| [`hongxiangharry/mertens-lean-rh`](../by-repo/hongxiangharry__mertens-lean-rh.md) | `lean4` | `community` | 730 | `number-theory` | `71e0416635` |
 | [`Apsiape/explicit-game-exponential-entanglement`](../by-repo/Apsiape__explicit-game-exponential-entanglement.md) | `lean4` | `curated` | 727 | `tactics-meta-infrastructure` | `238e4c2a7b` |
 | [`google-deepmind/formal-papers-2013`](../by-repo/google-deepmind__formal-papers-2013.md) | `lean4` | `community` | 726 | `formalized-papers-general` | `6b60e80b29` |
 | [`google-deepmind/formal-papers-2010`](../by-repo/google-deepmind__formal-papers-2010.md) | `lean4` | `community` | 659 | `formalized-papers-general` | `3f3292762b` |
@@ -55,6 +58,8 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`AxiomMath/AreaLaw2D`](../by-repo/AxiomMath__AreaLaw2D.md) | `lean4` | `curated` | 335 | `theoretical-physics-quantum-gravity` | `7768136b2e` |
 | [`google-deepmind/formal-papers-2008`](../by-repo/google-deepmind__formal-papers-2008.md) | `lean4` | `community` | 323 | `formalized-papers-general` | `fccc872ec0` |
 | [`Apsiape/fixed-noise-ergodicity`](../by-repo/Apsiape__fixed-noise-ergodicity.md) | `lean4` | `curated` | 322 | `measure-dynamics` | `7d7eeb1aa7` |
+| [`philipphungerlaender-coder/crossing-lemma`](../by-repo/philipphungerlaender-coder__crossing-lemma.md) | `lean4` | `community` | 313 | `combinatorics` | `523c01d798` |
+| [`Boyuan98/quadratic-bes-even-lean4`](../by-repo/Boyuan98__quadratic-bes-even-lean4.md) | `lean4` | `community` | 271 | `number-theory` | `66cf7f22cc` |
 | [`SmaniaD/EntropyRealPowers`](../by-repo/SmaniaD__EntropyRealPowers.md) | `lean4` | `community` | 244 | `information-game-theory` | `abc204f231` |
 | [`apgoucher/z2_eq_bm4`](../by-repo/apgoucher__z2_eq_bm4.md) | `lean4` | `curated` | 217 | `logic-foundations` | `9bd7bb00bf` |
 | [`Apsiape/kaplansky-conjectures-hyperbolic-groups`](../by-repo/Apsiape__kaplansky-conjectures-hyperbolic-groups.md) | `lean4` | `curated` | 199 | `tactics-meta-infrastructure` | `a3b05d9107` |
@@ -64,12 +69,13 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`holdonyb/fpw-two-walls`](../by-repo/holdonyb__fpw-two-walls.md) | `lean4` | `community` | 170 | `tactics-meta-infrastructure` | `66a568be3c` |
 | [`zzhisthebest/PL-Benchmark`](../by-repo/zzhisthebest__PL-Benchmark.md) | `lean4` | `community` | 161 | `formalized-papers-general` | `e04d4a8b78` |
 | [`daizisheng/erdos-361`](../by-repo/daizisheng__erdos-361.md) | `lean4` | `community` | 138 | `combinatorics` | `dc36695cea` |
+| [`philipphungerlaender-coder/k-page-crossing-number`](../by-repo/philipphungerlaender-coder__k-page-crossing-number.md) | `lean4` | `community` | 135 | `theoretical-physics-quantum-gravity` | `ae20df01d1` |
 | [`Apsiape/configuration-lamps`](../by-repo/Apsiape__configuration-lamps.md) | `lean4` | `curated` | 134 | `tactics-meta-infrastructure` | `f49330463f` |
 | [`Lampese/s-word-problem`](../by-repo/Lampese__s-word-problem.md) | `lean4` | `community` | 123 | `formalized-papers-general` | `4aa10cc30c` |
 | [`singletaps/dmc-feedback-reliability`](../by-repo/singletaps__dmc-feedback-reliability.md) | `lean4` | `community` | 122 | `tactics-meta-infrastructure` | `9b64b7fc6a` |
 | [`sfmqrb/lean-verifications-weighted-k-server`](../by-repo/sfmqrb__lean-verifications-weighted-k-server.md) | `lean4` | `community` | 111 | `formalized-papers-general` | `b09304e28c` |
 | [`leansolving/count-catcher`](../by-repo/leansolving__count-catcher.md) | `lean4` | `curated` | 103 | `tactics-meta-infrastructure` | `d2f6db13e1` |
-| [`Mordecai2001/weakly-modular-guarantees-lean`](../by-repo/Mordecai2001__weakly-modular-guarantees-lean.md) | `lean4` | `community` | 98 | `number-theory` | `5db1a46f5f` |
+| [`Mordecai2001/weakly-modular-guarantees-lean`](../by-repo/Mordecai2001__weakly-modular-guarantees-lean.md) | `lean4` | `community` | 99 | `number-theory` | `88cc9bef7f` |
 | [`OperatorPhoenix/lean4-standalone-proofs`](../by-repo/OperatorPhoenix__lean4-standalone-proofs.md) | `lean4` | `curated` | 95 | `tensors-ml-gpu` | `3944cb26d6` |
 | [`PUITAR/ulam-lsh-distortion`](../by-repo/PUITAR__ulam-lsh-distortion.md) | `lean4` | `community` | 93 | `tactics-meta-infrastructure` | `374d206403` |
 | [`Apsiape/domain-nonembedding`](../by-repo/Apsiape__domain-nonembedding.md) | `lean4` | `curated` | 92 | `tactics-meta-infrastructure` | `ce1b3932d5` |
@@ -77,16 +83,19 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`DerekZeyuZeng/SingFoli_Realization`](../by-repo/DerekZeyuZeng__SingFoli_Realization.md) | `lean4` | `community` | 83 | `linear-representation` | `e6da9f4ed0` |
 | [`mo271/FormalBook`](../by-repo/mo271__FormalBook.md) | `lean4` | `curated` | 82 | `formalized-papers-general` | `4e276c1f93` |
 | [`Apsiape/undecidable-phase-diagram`](../by-repo/Apsiape__undecidable-phase-diagram.md) | `lean4` | `curated` | 80 | `tactics-meta-infrastructure` | `3f11247418` |
+| [`isadofschi/relative-andrews-curtis`](../by-repo/isadofschi__relative-andrews-curtis.md) | `lean4` | `community` | 76 | `geometry-topology` | `18b5d9fef4` |
+| [`nishant7309/rich-lines`](../by-repo/nishant7309__rich-lines.md) | `lean4` | `community` | 75 | `tactics-meta-infrastructure` | `d007bb4a42` |
 | [`CeadeS/perm5`](../by-repo/CeadeS__perm5.md) | `lean4` | `community` | 74 | `linear-representation` | `e407edd6c8` |
 | [`pae-labs/Refuto`](../by-repo/pae-labs__Refuto.md) | `lean4` | `community` | 73 | `tensors-ml-gpu` | `5abbb9936c` |
 | [`Valjakas-Djaljapayan/equiangular-lines-lean`](../by-repo/Valjakas-Djaljapayan__equiangular-lines-lean.md) | `lean4` | `community` | 72 | `formalized-papers-general` | `a676ad39f7` |
-| [`andreibrash/lev-conjecture`](../by-repo/andreibrash__lev-conjecture.md) | `lean4` | `community` | 68 | `algebra` | `152c665c54` |
+| [`andreibrash/lev-conjecture`](../by-repo/andreibrash__lev-conjecture.md) | `lean4` | `community` | 68 | `algebra` | `f72ffeaad2` |
 | [`jaeohwoo/turan-poisson-insertion`](../by-repo/jaeohwoo__turan-poisson-insertion.md) | `lean4` | `community` | 67 | `tactics-meta-infrastructure` | `cf7a5a61bd` |
 | [`Apsiape/hyperbolic-group-not-sofic`](../by-repo/Apsiape__hyperbolic-group-not-sofic.md) | `lean4` | `curated` | 62 | `tactics-meta-infrastructure` | `5424507e4b` |
 | [`linmuidanya/even-forest-lean`](../by-repo/linmuidanya__even-forest-lean.md) | `lean4` | `community` | 50 | `combinatorics` | `f76a59cd86` |
 | [`NPU-HanhanWang/sharp_psd_landscape`](../by-repo/NPU-HanhanWang__sharp_psd_landscape.md) | `lean4` | `community` | 49 | `optimization-numerical` | `e3a8a75836` |
 | [`CAIMEOX/AC0P-Frege`](../by-repo/CAIMEOX__AC0P-Frege.md) | `lean4` | `community` | 48 | `tactics-meta-infrastructure` | `28f4fcd200` |
 | [`sfmqrb/lean-verifications-firstfit-intervals`](../by-repo/sfmqrb__lean-verifications-firstfit-intervals.md) | `lean4` | `community` | 47 | `combinatorics` | `0e80e3e69c` |
+| [`WenkunHe/weak-nets-lean`](../by-repo/WenkunHe__weak-nets-lean.md) | `lean4` | `community` | 35 | `combinatorics` | `e426863070` |
 | [`Apsiape/undecidable-quantum-storage`](../by-repo/Apsiape__undecidable-quantum-storage.md) | `lean4` | `curated` | 33 | `tactics-meta-infrastructure` | `ebad30d0de` |
 | [`Apsiape/thermal-undecidability`](../by-repo/Apsiape__thermal-undecidability.md) | `lean4` | `curated` | 32 | `tactics-meta-infrastructure` | `eeba997850` |
 | [`OIerYangJZ/mub7-uniqueness-lean`](../by-repo/OIerYangJZ__mub7-uniqueness-lean.md) | `lean4` | `community` | 32 | `quantum-computation-info` | `927e6c4dd6` |
@@ -102,22 +111,25 @@ Standalone machine-checked research papers grouped by period and monograph.
 | [`google-deepmind/formal-papers-2007`](../by-repo/google-deepmind__formal-papers-2007.md) | `lean4` | `community` | 20 | `formalized-papers-general` | `d18368a88b` |
 | [`youngkunko/dynamic-range-parity-lean`](../by-repo/youngkunko__dynamic-range-parity-lean.md) | `lean4` | `community` | 19 | `formalized-papers-general` | `c445539337` |
 | [`abderr03/gamma-derivatives`](../by-repo/abderr03__gamma-derivatives.md) | `lean4` | `community` | 18 | `tactics-meta-infrastructure` | `1d5acd2af4` |
-| [`yangleicq/adaptcert`](../by-repo/yangleicq__adaptcert.md) | `lean4` | `community` | 18 | `tactics-meta-infrastructure` | `6e56533988` |
+| [`tjmurff/palette-orders`](../by-repo/tjmurff__palette-orders.md) | `lean4` | `community` | 18 | `combinatorics` | `54a134b557` |
+| [`yangleicq/adaptcert`](../by-repo/yangleicq__adaptcert.md) | `lean4` | `community` | 18 | `tactics-meta-infrastructure` | `54fca46a75` |
 | [`google-deepmind/formal-papers-2001`](../by-repo/google-deepmind__formal-papers-2001.md) | `lean4` | `community` | 17 | `linear-representation` | `35b5a8a219` |
 | [`google-deepmind/formal-papers-2006`](../by-repo/google-deepmind__formal-papers-2006.md) | `lean4` | `community` | 15 | `formalized-papers-general` | `8fada2670e` |
 | [`IliyaJz/B2`](../by-repo/IliyaJz__B2.md) | `lean4` | `community` | 14 | `formalized-papers-general` | `f9af268ef9` |
 | [`aSleepyTree/sequential-calibration-exponent`](../by-repo/aSleepyTree__sequential-calibration-exponent.md) | `lean4` | `community` | 14 | `optimization-numerical` | `f8fe533789` |
 | [`google-deepmind/formal-papers-2005`](../by-repo/google-deepmind__formal-papers-2005.md) | `lean4` | `community` | 13 | `formalized-papers-general` | `f29d6b2cac` |
-| [`rokicki/last11group`](../by-repo/rokicki__last11group.md) | `lean4` | `community` | 13 | `tactics-meta-infrastructure` | `f53c164c65` |
+| [`rokicki/last11group`](../by-repo/rokicki__last11group.md) | `lean4` | `community` | 13 | `tactics-meta-infrastructure` | `2a802f4b70` |
 | [`ObuchiYuki/f2-matmul-and-complexity`](../by-repo/ObuchiYuki__f2-matmul-and-complexity.md) | `lean4` | `curated` | 12 | `tactics-meta-infrastructure` | `120d920b31` |
 | [`google-deepmind/formal-papers-2004`](../by-repo/google-deepmind__formal-papers-2004.md) | `lean4` | `community` | 12 | `formalized-papers-general` | `af8e4afe19` |
 | [`jsm28/AperiodicMonotilesLean`](../by-repo/jsm28__AperiodicMonotilesLean.md) | `lean4` | `curated` | 12 | `combinatorics` | `793b3caf87` |
 | [`perlab-uc3m/binary-context-min-entropy`](../by-repo/perlab-uc3m__binary-context-min-entropy.md) | `lean4` | `community` | 12 | `tactics-meta-infrastructure` | `4d1d1219dd` |
+| [`sebthedoc/risk-sharing-nonuniqueness`](../by-repo/sebthedoc__risk-sharing-nonuniqueness.md) | `lean4` | `community` | 12 | `tactics-meta-infrastructure` | `8acf28fdf4` |
 | [`Apsiape/answering-in-real-time`](../by-repo/Apsiape__answering-in-real-time.md) | `lean4` | `curated` | 11 | `tactics-meta-infrastructure` | `e2c1b204f8` |
 | [`SamuelSchlesinger/shannon-1948-formalization`](../by-repo/SamuelSchlesinger__shannon-1948-formalization.md) | `lean4` | `curated` | 11 | `information-game-theory` | `6886b91996` |
 | [`google-deepmind/formal-papers-2000`](../by-repo/google-deepmind__formal-papers-2000.md) | `lean4` | `community` | 11 | `formalized-papers-general` | `c6f48b9b46` |
 | [`pCwOrM/fractal-neural-synthesis`](../by-repo/pCwOrM__fractal-neural-synthesis.md) | `lean4` | `curated` | 10 | `tensors-ml-gpu` | `5870e4c918` |
 | [`rohanbalani/quantum-walk-mixing`](../by-repo/rohanbalani__quantum-walk-mixing.md) | `lean4` | `community` | 10 | `theoretical-physics-quantum-gravity` | `243a5fc0aa` |
+| [`somesh-jha/universal-tree-hard-instances`](../by-repo/somesh-jha__universal-tree-hard-instances.md) | `lean4` | `community` | 10 | `tactics-meta-infrastructure` | `51a4d56c42` |
 | [`ObuchiYuki/bilinear-mc-gap`](../by-repo/ObuchiYuki__bilinear-mc-gap.md) | `lean4` | `curated` | 9 | `tactics-meta-infrastructure` | `e0ae1a3437` |
 | [`google-deepmind/formal-papers-1990s`](../by-repo/google-deepmind__formal-papers-1990s.md) | `lean4` | `community` | 9 | `formalized-papers-general` | `d3dbe92ab3` |
 | [`google-deepmind/formal-papers-2002`](../by-repo/google-deepmind__formal-papers-2002.md) | `lean4` | `community` | 9 | `formalized-papers-general` | `ba054297fb` |
