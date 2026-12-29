@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/LaifsV1/YUP
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `45bfcc908dbfe6bc3006755a0b5eb9990a283cf4`
-- **Formal Proof Files:** `25` (out of `1,120` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `f04b7db77b08d013008107a95659e78feeb02eb7`
+- **Formal Proof Files:** `25` (out of `1,160` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LaifsV1__YUP.jsonl.gz` (473 B)
-- **Upstream Git Size:** `5.27 MB` | **Stars:** `35` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T01:14:10Z`
+- **Upstream Git Size:** `5.67 MB` | **Stars:** `35` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T22:19:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,9 +31,9 @@ python3 scripts/gigalean.py fetch LaifsV1/YUP --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`correctness/YUP.lean`](https://github.com/LaifsV1/YUP/blob/45bfcc908dbfe6bc3006755a0b5eb9990a283cf4/correctness/YUP.lean)
-- `formalized-papers-general`: [`correctness/YUP/Built.lean`](https://github.com/LaifsV1/YUP/blob/45bfcc908dbfe6bc3006755a0b5eb9990a283cf4/correctness/YUP/Built.lean)
-- `formalized-papers-general`: [`correctness/YUP/Checks.lean`](https://github.com/LaifsV1/YUP/blob/45bfcc908dbfe6bc3006755a0b5eb9990a283cf4/correctness/YUP/Checks.lean)
-- `number-theory`: [`correctness/YUP/Congruence.lean`](https://github.com/LaifsV1/YUP/blob/45bfcc908dbfe6bc3006755a0b5eb9990a283cf4/correctness/YUP/Congruence.lean)
-- `number-theory`: [`correctness/YUP/CongruencePoly.lean`](https://github.com/LaifsV1/YUP/blob/45bfcc908dbfe6bc3006755a0b5eb9990a283cf4/correctness/YUP/CongruencePoly.lean)
-- `tactics-meta-infrastructure`: [`tests/lean/theorems.lean`](https://github.com/LaifsV1/YUP/blob/45bfcc908dbfe6bc3006755a0b5eb9990a283cf4/tests/lean/theorems.lean)
+- `formalized-papers-general`: [`correctness/YUP.lean`](https://github.com/LaifsV1/YUP/blob/f04b7db77b08d013008107a95659e78feeb02eb7/correctness/YUP.lean)
+- `formalized-papers-general`: [`correctness/YUP/Built.lean`](https://github.com/LaifsV1/YUP/blob/f04b7db77b08d013008107a95659e78feeb02eb7/correctness/YUP/Built.lean)
+- `formalized-papers-general`: [`correctness/YUP/Checks.lean`](https://github.com/LaifsV1/YUP/blob/f04b7db77b08d013008107a95659e78feeb02eb7/correctness/YUP/Checks.lean)
+- `number-theory`: [`correctness/YUP/Congruence.lean`](https://github.com/LaifsV1/YUP/blob/f04b7db77b08d013008107a95659e78feeb02eb7/correctness/YUP/Congruence.lean)
+- `number-theory`: [`correctness/YUP/CongruencePoly.lean`](https://github.com/LaifsV1/YUP/blob/f04b7db77b08d013008107a95659e78feeb02eb7/correctness/YUP/CongruencePoly.lean)
+- `tactics-meta-infrastructure`: [`tests/lean/theorems.lean`](https://github.com/LaifsV1/YUP/blob/f04b7db77b08d013008107a95659e78feeb02eb7/tests/lean/theorems.lean)

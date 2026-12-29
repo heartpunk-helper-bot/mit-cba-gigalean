@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/hodge-computer/sextics
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d1f926717f662cc8df2b2c3536772d386df811a0`
+- **Pinned Commit (`main`):** `68093e14875e9ab1c3510f9f7bd4f52ccf2f562d`
 - **Formal Proof Files:** `707` (out of `1,605` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hodge-computer__sextics.jsonl.gz` (8.8 KB)
-- **Upstream Git Size:** `589.01 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:39:52Z`
+- **Upstream Git Size:** `589.16 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T21:43:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch hodge-computer/sextics --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`scripts/proposals/Audit.lean`](https://github.com/hodge-computer/sextics/blob/d1f926717f662cc8df2b2c3536772d386df811a0/scripts/proposals/Audit.lean)
-- `tactics-meta-infrastructure`: [`data/block-q2/Solution.lean`](https://github.com/hodge-computer/sextics/blob/d1f926717f662cc8df2b2c3536772d386df811a0/data/block-q2/Solution.lean)
-- `tactics-meta-infrastructure`: [`data/cofactor-eight/Solution.lean`](https://github.com/hodge-computer/sextics/blob/d1f926717f662cc8df2b2c3536772d386df811a0/data/cofactor-eight/Solution.lean)
-- `tactics-meta-infrastructure`: [`data/cofactor-mixed/Solution.lean`](https://github.com/hodge-computer/sextics/blob/d1f926717f662cc8df2b2c3536772d386df811a0/data/cofactor-mixed/Solution.lean)
+- `formalized-papers-general`: [`scripts/proposals/Audit.lean`](https://github.com/hodge-computer/sextics/blob/68093e14875e9ab1c3510f9f7bd4f52ccf2f562d/scripts/proposals/Audit.lean)
+- `tactics-meta-infrastructure`: [`data/block-q2/Solution.lean`](https://github.com/hodge-computer/sextics/blob/68093e14875e9ab1c3510f9f7bd4f52ccf2f562d/data/block-q2/Solution.lean)
+- `tactics-meta-infrastructure`: [`data/cofactor-eight/Solution.lean`](https://github.com/hodge-computer/sextics/blob/68093e14875e9ab1c3510f9f7bd4f52ccf2f562d/data/cofactor-eight/Solution.lean)
+- `tactics-meta-infrastructure`: [`data/cofactor-mixed/Solution.lean`](https://github.com/hodge-computer/sextics/blob/68093e14875e9ab1c3510f9f7bd4f52ccf2f562d/data/cofactor-mixed/Solution.lean)

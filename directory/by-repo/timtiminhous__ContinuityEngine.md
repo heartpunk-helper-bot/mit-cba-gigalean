@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `76d1318d09893df35acb77972ad1ff2817814b8b`
 - **Formal Proof Files:** `6` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/timtiminhous__ContinuityEngine.jsonl.gz` (274 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `28.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-12-09T23:32:09Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.toml mathlib).
 
 ## Agent Commands

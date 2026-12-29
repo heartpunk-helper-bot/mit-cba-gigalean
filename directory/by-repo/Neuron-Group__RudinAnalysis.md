@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a54a65f57ea2bd77922bc7c9b55908e3db241aef`
 - **Formal Proof Files:** `19` (out of `130` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Neuron-Group__RudinAnalysis.jsonl.gz` (477 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.24 MB` | **Stars:** `8` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-07-26T08:51:19Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.toml mathlib).
 
 ## Agent Commands

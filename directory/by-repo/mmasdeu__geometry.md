@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `58c4722d1ed544031e6d09e5e290b8f3635ca3d2`
 - **Formal Proof Files:** `46` (out of `77` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mmasdeu__geometry.jsonl.gz` (688 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `6.07 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `2026-11-05T15:42:58Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

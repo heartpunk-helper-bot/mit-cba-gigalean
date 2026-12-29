@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `88089c34533b46317c2c61aa89d6954b317000ad`
 - **Formal Proof Files:** `26` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tdzl2003__learn_lean.jsonl.gz` (692 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `54.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-12-22T13:53:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

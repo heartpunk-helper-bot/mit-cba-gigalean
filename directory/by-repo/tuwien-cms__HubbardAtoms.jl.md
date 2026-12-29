@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a3d14d0a55ae7a0e8156ee7dae33760389af443b`
 - **Formal Proof Files:** `125` (out of `199` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tuwien-cms__HubbardAtoms.jl.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `6.43 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-09T14:49:07Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/VictorLiwentao/math
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4ebfe106ed31ba9a79f6d0f164501cc3fa874c48`
-- **Formal Proof Files:** `1,725` (out of `4,765` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c6773c12f64c4e964566fd458f604cbb0d9e7ad8`
+- **Formal Proof Files:** `1,725` (out of `4,798` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VictorLiwentao__math.jsonl.gz` (21.0 KB)
-- **Upstream Git Size:** `276.30 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T14:51:55Z`
+- **Upstream Git Size:** `282.56 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T22:18:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,9 +29,9 @@ python3 scripts/gigalean.py fetch VictorLiwentao/math --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`docs/research-notes/kalton-stability/lean/Audit.lean`](https://github.com/VictorLiwentao/math/blob/4ebfe106ed31ba9a79f6d0f164501cc3fa874c48/docs/research-notes/kalton-stability/lean/Audit.lean)
-- `formalized-papers-general`: [`docs/research-notes/kalton-stability/lean/Kalton.lean`](https://github.com/VictorLiwentao/math/blob/4ebfe106ed31ba9a79f6d0f164501cc3fa874c48/docs/research-notes/kalton-stability/lean/Kalton.lean)
-- `formalized-papers-general`: [`docs/research-notes/kalton-stability/lean/Kalton/Assemble.lean`](https://github.com/VictorLiwentao/math/blob/4ebfe106ed31ba9a79f6d0f164501cc3fa874c48/docs/research-notes/kalton-stability/lean/Kalton/Assemble.lean)
-- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/VictorLiwentao/math/blob/4ebfe106ed31ba9a79f6d0f164501cc3fa874c48/lean/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/SolvedProblems.lean`](https://github.com/VictorLiwentao/math/blob/4ebfe106ed31ba9a79f6d0f164501cc3fa874c48/lean/SolvedProblems.lean)
-- `tactics-meta-infrastructure`: [`lean/SolvedProblems/AbelianRefinement.lean`](https://github.com/VictorLiwentao/math/blob/4ebfe106ed31ba9a79f6d0f164501cc3fa874c48/lean/SolvedProblems/AbelianRefinement.lean)
+- `formalized-papers-general`: [`docs/research-notes/kalton-stability/lean/Audit.lean`](https://github.com/VictorLiwentao/math/blob/c6773c12f64c4e964566fd458f604cbb0d9e7ad8/docs/research-notes/kalton-stability/lean/Audit.lean)
+- `formalized-papers-general`: [`docs/research-notes/kalton-stability/lean/Kalton.lean`](https://github.com/VictorLiwentao/math/blob/c6773c12f64c4e964566fd458f604cbb0d9e7ad8/docs/research-notes/kalton-stability/lean/Kalton.lean)
+- `formalized-papers-general`: [`docs/research-notes/kalton-stability/lean/Kalton/Assemble.lean`](https://github.com/VictorLiwentao/math/blob/c6773c12f64c4e964566fd458f604cbb0d9e7ad8/docs/research-notes/kalton-stability/lean/Kalton/Assemble.lean)
+- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/VictorLiwentao/math/blob/c6773c12f64c4e964566fd458f604cbb0d9e7ad8/lean/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/SolvedProblems.lean`](https://github.com/VictorLiwentao/math/blob/c6773c12f64c4e964566fd458f604cbb0d9e7ad8/lean/SolvedProblems.lean)
+- `tactics-meta-infrastructure`: [`lean/SolvedProblems/AbelianRefinement.lean`](https://github.com/VictorLiwentao/math/blob/c6773c12f64c4e964566fd458f604cbb0d9e7ad8/lean/SolvedProblems/AbelianRefinement.lean)

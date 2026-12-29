@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3ff9bb54158326d10799c68b633128fefb6d9c02`
 - **Formal Proof Files:** `50` (out of `68` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Arrow7000__boom.jsonl.gz` (758 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.36 MB` | **Stars:** `10` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-03T23:23:45Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.toml mathlib).
 
 ## Agent Commands

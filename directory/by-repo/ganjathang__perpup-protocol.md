@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ganjathang/perpup-protocol
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `956c62535a9cfe9a0a812d0ee8219b946f5139f2`
+- **Pinned Commit (`main`):** `113c4db363d360f4aa93a586fd69effd068a1e43`
 - **Formal Proof Files:** `158` (out of `822` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ganjathang__perpup-protocol.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `5.79 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T16:49:59Z`
+- **Upstream Git Size:** `6.26 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:05:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch ganjathang/perpup-protocol --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`protocol/generations/curve-first-1/rehearsal/sizing/MigrationStandIn.lean`](https://github.com/ganjathang/perpup-protocol/blob/956c62535a9cfe9a0a812d0ee8219b946f5139f2/protocol/generations/curve-first-1/rehearsal/sizing/MigrationStandIn.lean)
-- `computer-science-verification`: [`protocol/generations/curve-first-1/sources/fee-splitter/FeeSplitter.lean`](https://github.com/ganjathang/perpup-protocol/blob/956c62535a9cfe9a0a812d0ee8219b946f5139f2/protocol/generations/curve-first-1/sources/fee-splitter/FeeSplitter.lean)
-- `computer-science-verification`: [`protocol/generations/curve-first-1/sources/fee-splitter/FeeSplitterAudit.lean`](https://github.com/ganjathang/perpup-protocol/blob/956c62535a9cfe9a0a812d0ee8219b946f5139f2/protocol/generations/curve-first-1/sources/fee-splitter/FeeSplitterAudit.lean)
+- `computer-science-verification`: [`protocol/generations/curve-first-1/rehearsal/sizing/MigrationStandIn.lean`](https://github.com/ganjathang/perpup-protocol/blob/113c4db363d360f4aa93a586fd69effd068a1e43/protocol/generations/curve-first-1/rehearsal/sizing/MigrationStandIn.lean)
+- `computer-science-verification`: [`protocol/generations/curve-first-1/sources/fee-splitter/FeeSplitter.lean`](https://github.com/ganjathang/perpup-protocol/blob/113c4db363d360f4aa93a586fd69effd068a1e43/protocol/generations/curve-first-1/sources/fee-splitter/FeeSplitter.lean)
+- `computer-science-verification`: [`protocol/generations/curve-first-1/sources/fee-splitter/FeeSplitterAudit.lean`](https://github.com/ganjathang/perpup-protocol/blob/113c4db363d360f4aa93a586fd69effd068a1e43/protocol/generations/curve-first-1/sources/fee-splitter/FeeSplitterAudit.lean)

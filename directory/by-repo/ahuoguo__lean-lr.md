@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6bb45cec4a3d7b42b3fd369e48cb279089465c00`
 - **Formal Proof Files:** `107` (out of `117` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ahuoguo__lean-lr.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `429.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-09-14T01:40:19Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0804de278fdf1d355aea7b584ac5b67e0955f27b`
 - **Formal Proof Files:** `66` (out of `111` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Pengbinghui__pipeline-math.jsonl.gz` (1005 B)
-- **Upstream Git Size:** `7.34 MB` | **Stars:** `244` | **License:** `Unknown`
+- **Upstream Git Size:** `7.34 MB` | **Stars:** `243` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-07-20T21:20:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

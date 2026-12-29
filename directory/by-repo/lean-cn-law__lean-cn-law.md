@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lean-cn-law/lean-cn-law
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f8d5cfd4126bfe0e905ac16759251b12a6b01d72`
-- **Formal Proof Files:** `4,320` (out of `31,975` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/lean-cn-law__lean-cn-law.jsonl.gz` (56.9 KB)
-- **Upstream Git Size:** `564.84 MB` | **Stars:** `341` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T18:12:42Z`
+- **Pinned Commit (`main`):** `69e8d04323aedf807d8e22d4fa51fe3a32bc05f3`
+- **Formal Proof Files:** `4,327` (out of `32,001` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/lean-cn-law__lean-cn-law.jsonl.gz` (57.1 KB)
+- **Upstream Git Size:** `560.91 MB` | **Stars:** `341` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T00:23:25Z`
 - **Notes:** Open-source Lean 4 formalization and machine-checked legislative verification for Chinese statutory law.
 
 ## Agent Commands
@@ -18,21 +18,21 @@ python3 scripts/gigalean.py fetch lean-cn-law/lean-cn-law --dest .cache/checkout
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`law-policy-compliance`](../by-domain/law-policy-compliance.md) | 4,320 |
+| [`law-policy-compliance`](../by-domain/law-policy-compliance.md) | 4,327 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `law-policy-compliance` | `CnLaw` | 3,311 |
+| `law-policy-compliance` | `CnLaw` | 3,317 |
 | `law-policy-compliance` | `CnLawNational` | 918 |
 | `law-policy-compliance` | `docs` | 41 |
-| `law-policy-compliance` | `CnLawNormVerify` | 17 |
+| `law-policy-compliance` | `CnLawNormVerify` | 18 |
 | `law-policy-compliance` | `scripts` | 16 |
 | `law-policy-compliance` | `tests` | 13 |
 | `law-policy-compliance` | `Root` | 4 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `law-policy-compliance`: [`CnLaw.lean`](https://github.com/lean-cn-law/lean-cn-law/blob/f8d5cfd4126bfe0e905ac16759251b12a6b01d72/CnLaw.lean)
-- `law-policy-compliance`: [`CnLaw/AxiomAudit.lean`](https://github.com/lean-cn-law/lean-cn-law/blob/f8d5cfd4126bfe0e905ac16759251b12a6b01d72/CnLaw/AxiomAudit.lean)
-- `law-policy-compliance`: [`CnLaw/Examples/ConstructionPricePriorityPeriod.lean`](https://github.com/lean-cn-law/lean-cn-law/blob/f8d5cfd4126bfe0e905ac16759251b12a6b01d72/CnLaw/Examples/ConstructionPricePriorityPeriod.lean)
+- `law-policy-compliance`: [`CnLaw.lean`](https://github.com/lean-cn-law/lean-cn-law/blob/69e8d04323aedf807d8e22d4fa51fe3a32bc05f3/CnLaw.lean)
+- `law-policy-compliance`: [`CnLaw/AxiomAudit.lean`](https://github.com/lean-cn-law/lean-cn-law/blob/69e8d04323aedf807d8e22d4fa51fe3a32bc05f3/CnLaw/AxiomAudit.lean)
+- `law-policy-compliance`: [`CnLaw/Examples/ConstructionPricePriorityPeriod.lean`](https://github.com/lean-cn-law/lean-cn-law/blob/69e8d04323aedf807d8e22d4fa51fe3a32bc05f3/CnLaw/Examples/ConstructionPricePriorityPeriod.lean)

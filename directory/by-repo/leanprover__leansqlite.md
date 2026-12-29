@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c492dde5ad4e572c638b8c752d7413d9c73253c1`
 - **Formal Proof Files:** `20` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__leansqlite.jsonl.gz` (408 B)
-- **Upstream Git Size:** `2.71 MB` | **Stars:** `57` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `2.71 MB` | **Stars:** `58` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-19T12:21:18Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fgdorais/batteries-kmp
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e6d317eadb53756dbd134cf07f4c1e5f0373fa9f`
+- **Pinned Commit (`main`):** `d2e0dbe02918f3cdd2c4e7fa13bbbdf966c95fc2`
 - **Formal Proof Files:** `15` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__batteries-kmp.jsonl.gz` (332 B)
-- **Upstream Git Size:** `214.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-28T08:33:56Z`
+- **Upstream Git Size:** `217.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-28T19:25:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,6 +30,6 @@ python3 scripts/gigalean.py fetch fgdorais/batteries-kmp --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`.github/cell_info.lean`](https://github.com/fgdorais/batteries-kmp/blob/e6d317eadb53756dbd134cf07f4c1e5f0373fa9f/.github/cell_info.lean)
-- `formalized-papers-general`: [`BatteriesKMP.lean`](https://github.com/fgdorais/batteries-kmp/blob/e6d317eadb53756dbd134cf07f4c1e5f0373fa9f/BatteriesKMP.lean)
-- `formalized-papers-general`: [`BatteriesKMP/Array.lean`](https://github.com/fgdorais/batteries-kmp/blob/e6d317eadb53756dbd134cf07f4c1e5f0373fa9f/BatteriesKMP/Array.lean)
+- `formalized-papers-general`: [`.github/cell_info.lean`](https://github.com/fgdorais/batteries-kmp/blob/d2e0dbe02918f3cdd2c4e7fa13bbbdf966c95fc2/.github/cell_info.lean)
+- `formalized-papers-general`: [`BatteriesKMP.lean`](https://github.com/fgdorais/batteries-kmp/blob/d2e0dbe02918f3cdd2c4e7fa13bbbdf966c95fc2/BatteriesKMP.lean)
+- `formalized-papers-general`: [`BatteriesKMP/Array.lean`](https://github.com/fgdorais/batteries-kmp/blob/d2e0dbe02918f3cdd2c4e7fa13bbbdf966c95fc2/BatteriesKMP/Array.lean)

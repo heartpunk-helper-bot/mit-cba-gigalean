@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5f72da4231b2abc116e7e0f699defa833ed71ed5`
 - **Formal Proof Files:** `4` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aniruddhabora__HeatEnergyDecay_Lean.jsonl.gz` (201 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.9.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `15.0 KB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.9.1` | **Last Pushed:** `2026-01-24T17:30:16Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

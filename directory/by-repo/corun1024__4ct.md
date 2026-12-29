@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3db71e0a786a1f19be04c5266fe3d06fed216885`
 - **Formal Proof Files:** `498` (out of `521` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/corun1024__4ct.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.79 MB` | **Stars:** `11` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-09-16T14:31:08Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.toml mathlib).
 
 ## Agent Commands

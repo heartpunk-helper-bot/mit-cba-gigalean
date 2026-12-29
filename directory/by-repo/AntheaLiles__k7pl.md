@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/AntheaLiles/k7pl
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0136d276861f2ca2af49ad6a65aa206245609afb`
+- **Pinned Commit (`main`):** `4e4a401e0cc6c33d68d214bcdc346005ba3d7e98`
 - **Formal Proof Files:** `136` (out of `657` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AntheaLiles__k7pl.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `11.55 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-28T17:45:11Z`
+- **Upstream Git Size:** `12.67 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-28T23:00:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -38,8 +38,8 @@ python3 scripts/gigalean.py fetch AntheaLiles/k7pl --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `category-theory`: [`spec/Spec/C2/AmbientCategory.lean`](https://github.com/AntheaLiles/k7pl/blob/0136d276861f2ca2af49ad6a65aa206245609afb/spec/Spec/C2/AmbientCategory.lean)
-- `computer-science-verification`: [`lakefile.lean`](https://github.com/AntheaLiles/k7pl/blob/0136d276861f2ca2af49ad6a65aa206245609afb/lakefile.lean)
-- `computer-science-verification`: [`proofs/Grades.lean`](https://github.com/AntheaLiles/k7pl/blob/0136d276861f2ca2af49ad6a65aa206245609afb/proofs/Grades.lean)
-- `computer-science-verification`: [`proofs/Grades/Budget.lean`](https://github.com/AntheaLiles/k7pl/blob/0136d276861f2ca2af49ad6a65aa206245609afb/proofs/Grades/Budget.lean)
-- `tensors-ml-gpu`: [`spec/Spec/C3/EffectiveKernel.lean`](https://github.com/AntheaLiles/k7pl/blob/0136d276861f2ca2af49ad6a65aa206245609afb/spec/Spec/C3/EffectiveKernel.lean)
+- `category-theory`: [`spec/Spec/C2/AmbientCategory.lean`](https://github.com/AntheaLiles/k7pl/blob/4e4a401e0cc6c33d68d214bcdc346005ba3d7e98/spec/Spec/C2/AmbientCategory.lean)
+- `computer-science-verification`: [`lakefile.lean`](https://github.com/AntheaLiles/k7pl/blob/4e4a401e0cc6c33d68d214bcdc346005ba3d7e98/lakefile.lean)
+- `computer-science-verification`: [`proofs/Grades.lean`](https://github.com/AntheaLiles/k7pl/blob/4e4a401e0cc6c33d68d214bcdc346005ba3d7e98/proofs/Grades.lean)
+- `computer-science-verification`: [`proofs/Grades/Budget.lean`](https://github.com/AntheaLiles/k7pl/blob/4e4a401e0cc6c33d68d214bcdc346005ba3d7e98/proofs/Grades/Budget.lean)
+- `tensors-ml-gpu`: [`spec/Spec/C3/EffectiveKernel.lean`](https://github.com/AntheaLiles/k7pl/blob/4e4a401e0cc6c33d68d214bcdc346005ba3d7e98/spec/Spec/C3/EffectiveKernel.lean)

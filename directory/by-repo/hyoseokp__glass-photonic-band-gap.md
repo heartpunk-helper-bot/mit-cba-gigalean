@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4b03497c879d8b63a5b4b86500025a7bbcdee0d6`
 - **Formal Proof Files:** `11` (out of `405` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hyoseokp__glass-photonic-band-gap.jsonl.gz` (303 B)
-- **Upstream Git Size:** `32.09 MB` | **Stars:** `12` | **License:** `MIT`
+- **Upstream Git Size:** `32.11 MB` | **Stars:** `12` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:45:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

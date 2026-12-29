@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `26c6429b226698eb64d2eafb00df04bab8616dde`
 - **Formal Proof Files:** `11` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__matching-query-complexity-sharp-constants-converse.jsonl.gz` (323 B)
-- **Upstream Git Size:** `133.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `139.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T18:12:07Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp Leading Constants, O(n^{3/2}) Transition Window, and Exponential Strong Converse for Randomized Matching Reconstru.
 

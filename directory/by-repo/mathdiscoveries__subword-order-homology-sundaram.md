@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/subword-order-homology-sundaram
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2d74c7f0eff601b09de793b5bbf46e653906e12c`
+- **Pinned Commit (`main`):** `a5f6d88a980e76c5850ed1845df9566edc466b0c`
 - **Formal Proof Files:** `12` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__subword-order-homology-sundaram.jsonl.gz` (353 B)
-- **Upstream Git Size:** `381.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T10:01:28Z`
+- **Upstream Git Size:** `386.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T20:50:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Lean 4 Formalization of the Descent-Counting Polynomial Identity, Zero-Set Expansion, Kitaev-Remmel Identification, and .
 
 ## Agent Commands
@@ -30,8 +30,8 @@ python3 scripts/gigalean.py fetch mathdiscoveries/subword-order-homology-sundara
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Challenge.lean`](https://github.com/mathdiscoveries/subword-order-homology-sundaram/blob/2d74c7f0eff601b09de793b5bbf46e653906e12c/Challenge.lean)
-- `algebra`: [`Solution.lean`](https://github.com/mathdiscoveries/subword-order-homology-sundaram/blob/2d74c7f0eff601b09de793b5bbf46e653906e12c/Solution.lean)
-- `geometry-topology`: [`SubwordOrderHomologySundaram.lean`](https://github.com/mathdiscoveries/subword-order-homology-sundaram/blob/2d74c7f0eff601b09de793b5bbf46e653906e12c/SubwordOrderHomologySundaram.lean)
-- `geometry-topology`: [`SubwordOrderHomologySundaram/BoundaryAndIntervals.lean`](https://github.com/mathdiscoveries/subword-order-homology-sundaram/blob/2d74c7f0eff601b09de793b5bbf46e653906e12c/SubwordOrderHomologySundaram/BoundaryAndIntervals.lean)
-- `geometry-topology`: [`SubwordOrderHomologySundaram/Defs.lean`](https://github.com/mathdiscoveries/subword-order-homology-sundaram/blob/2d74c7f0eff601b09de793b5bbf46e653906e12c/SubwordOrderHomologySundaram/Defs.lean)
+- `algebra`: [`Challenge.lean`](https://github.com/mathdiscoveries/subword-order-homology-sundaram/blob/a5f6d88a980e76c5850ed1845df9566edc466b0c/Challenge.lean)
+- `algebra`: [`Solution.lean`](https://github.com/mathdiscoveries/subword-order-homology-sundaram/blob/a5f6d88a980e76c5850ed1845df9566edc466b0c/Solution.lean)
+- `geometry-topology`: [`SubwordOrderHomologySundaram.lean`](https://github.com/mathdiscoveries/subword-order-homology-sundaram/blob/a5f6d88a980e76c5850ed1845df9566edc466b0c/SubwordOrderHomologySundaram.lean)
+- `geometry-topology`: [`SubwordOrderHomologySundaram/BoundaryAndIntervals.lean`](https://github.com/mathdiscoveries/subword-order-homology-sundaram/blob/a5f6d88a980e76c5850ed1845df9566edc466b0c/SubwordOrderHomologySundaram/BoundaryAndIntervals.lean)
+- `geometry-topology`: [`SubwordOrderHomologySundaram/Defs.lean`](https://github.com/mathdiscoveries/subword-order-homology-sundaram/blob/a5f6d88a980e76c5850ed1845df9566edc466b0c/SubwordOrderHomologySundaram/Defs.lean)

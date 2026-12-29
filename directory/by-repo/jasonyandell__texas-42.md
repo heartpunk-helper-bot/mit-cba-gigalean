@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jasonyandell/texas-42
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `234370361446aab2332742b428e1ba468a4088df`
-- **Formal Proof Files:** `102` (out of `11,599` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `fb5fddf4b98da3dd71c7d51317441bdec1a77bbf`
+- **Formal Proof Files:** `102` (out of `11,607` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jasonyandell__texas-42.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `214.93 MB` | **Stars:** `2` | **License:** `CC0-1.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:42:02Z`
+- **Upstream Git Size:** `212.79 MB` | **Stars:** `2` | **License:** `CC0-1.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T19:28:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch jasonyandell/texas-42 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `information-game-theory`: [`walt/math/equivariant_lumpability_v0.5_errata.lean`](https://github.com/jasonyandell/texas-42/blob/234370361446aab2332742b428e1ba468a4088df/walt/math/equivariant_lumpability_v0.5_errata.lean)
-- `tactics-meta-infrastructure`: [`lean/Texas42.lean`](https://github.com/jasonyandell/texas-42/blob/234370361446aab2332742b428e1ba468a4088df/lean/Texas42.lean)
-- `tactics-meta-infrastructure`: [`lean/Texas42/AlternatingGraph.lean`](https://github.com/jasonyandell/texas-42/blob/234370361446aab2332742b428e1ba468a4088df/lean/Texas42/AlternatingGraph.lean)
-- `tactics-meta-infrastructure`: [`lean/Texas42/Auction.lean`](https://github.com/jasonyandell/texas-42/blob/234370361446aab2332742b428e1ba468a4088df/lean/Texas42/Auction.lean)
+- `information-game-theory`: [`walt/math/equivariant_lumpability_v0.5_errata.lean`](https://github.com/jasonyandell/texas-42/blob/fb5fddf4b98da3dd71c7d51317441bdec1a77bbf/walt/math/equivariant_lumpability_v0.5_errata.lean)
+- `tactics-meta-infrastructure`: [`lean/Texas42.lean`](https://github.com/jasonyandell/texas-42/blob/fb5fddf4b98da3dd71c7d51317441bdec1a77bbf/lean/Texas42.lean)
+- `tactics-meta-infrastructure`: [`lean/Texas42/AlternatingGraph.lean`](https://github.com/jasonyandell/texas-42/blob/fb5fddf4b98da3dd71c7d51317441bdec1a77bbf/lean/Texas42/AlternatingGraph.lean)
+- `tactics-meta-infrastructure`: [`lean/Texas42/Auction.lean`](https://github.com/jasonyandell/texas-42/blob/fb5fddf4b98da3dd71c7d51317441bdec1a77bbf/lean/Texas42/Auction.lean)

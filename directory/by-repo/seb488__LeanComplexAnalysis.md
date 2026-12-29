@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `266c59724ff6c44f18f0fcb167151ae7b69e4ded`
 - **Formal Proof Files:** `59` (out of `80` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/seb488__LeanComplexAnalysis.jsonl.gz` (808 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.06 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2026-10-06T18:35:41Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

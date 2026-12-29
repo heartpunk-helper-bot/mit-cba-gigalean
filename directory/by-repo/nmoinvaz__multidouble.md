@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nmoinvaz/multidouble
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ef1f4714f246d19f40eed1e93a13a5b9b3245e51`
+- **Pinned Commit (`main`):** `2b02a77c2728559bb79eb2527739ac3589146f33`
 - **Formal Proof Files:** `388` (out of `691` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nmoinvaz__multidouble.jsonl.gz` (3.2 KB)
-- **Upstream Git Size:** `16.02 MB` | **Stars:** `2` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T16:11:15Z`
+- **Upstream Git Size:** `16.10 MB` | **Stars:** `2` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T20:38:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch nmoinvaz/multidouble --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`paper/lean/Controls.lean`](https://github.com/nmoinvaz/multidouble/blob/ef1f4714f246d19f40eed1e93a13a5b9b3245e51/paper/lean/Controls.lean)
-- `tactics-meta-infrastructure`: [`paper/lean/Controls/Axioms.lean`](https://github.com/nmoinvaz/multidouble/blob/ef1f4714f246d19f40eed1e93a13a5b9b3245e51/paper/lean/Controls/Axioms.lean)
-- `tactics-meta-infrastructure`: [`paper/lean/Controls/DDExp2.lean`](https://github.com/nmoinvaz/multidouble/blob/ef1f4714f246d19f40eed1e93a13a5b9b3245e51/paper/lean/Controls/DDExp2.lean)
+- `tactics-meta-infrastructure`: [`paper/lean/Controls.lean`](https://github.com/nmoinvaz/multidouble/blob/2b02a77c2728559bb79eb2527739ac3589146f33/paper/lean/Controls.lean)
+- `tactics-meta-infrastructure`: [`paper/lean/Controls/Axioms.lean`](https://github.com/nmoinvaz/multidouble/blob/2b02a77c2728559bb79eb2527739ac3589146f33/paper/lean/Controls/Axioms.lean)
+- `tactics-meta-infrastructure`: [`paper/lean/Controls/DDExp2.lean`](https://github.com/nmoinvaz/multidouble/blob/2b02a77c2728559bb79eb2527739ac3589146f33/paper/lean/Controls/DDExp2.lean)

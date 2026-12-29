@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `973200bcbd26153d0e1b0255bf61cf8cfc8f905b`
 - **Formal Proof Files:** `11` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/siddhartha-gadgil__LeanPanda.jsonl.gz` (279 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.16.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `11.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.16.0` | **Last Pushed:** `2025-02-14T03:26:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

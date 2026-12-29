@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e583bcdbfc3c536879a1f06a95d1640e13a6512b`
 - **Formal Proof Files:** `4` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/arademaker__lean-prolog-demo.jsonl.gz` (198 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `20.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-03-06T20:52:21Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

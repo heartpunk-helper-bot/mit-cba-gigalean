@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d6ca17b987b23ec01a1e0242e38f217a3a54eb5f`
 - **Formal Proof Files:** `6` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/abap34__abstract-interpretation.lean.jsonl.gz` (288 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `19.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-01-22T10:51:46Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

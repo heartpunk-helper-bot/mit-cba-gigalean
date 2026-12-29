@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d3889e9f2d433b9edeeab87fc5dd025d9a0d14fd`
 - **Formal Proof Files:** `18` (out of `55` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/revofusion__ETHCryptoLean.jsonl.gz` (385 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.67 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc2` | **Last Pushed:** `2026-09-24T08:21:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

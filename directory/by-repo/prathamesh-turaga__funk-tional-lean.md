@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a861e1dd348f2cf1a469c55d74699f6aa318bae9`
 - **Formal Proof Files:** `8` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/prathamesh-turaga__funk-tional-lean.jsonl.gz` (274 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `22.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0-rc2` | **Last Pushed:** `2026-01-28T21:31:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

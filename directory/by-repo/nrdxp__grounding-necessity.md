@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `503e3287bd729c62a99938c5068fab5156b51f1a`
 - **Formal Proof Files:** `10` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nrdxp__grounding-necessity.jsonl.gz` (262 B)
-- **Upstream Git Size:** `1.61 MB` | **Stars:** `73` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-25T13:59:00Z`
+- **Upstream Git Size:** `1.83 MB` | **Stars:** `73` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-28T18:29:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

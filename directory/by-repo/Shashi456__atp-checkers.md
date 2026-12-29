@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3e7e99d027fece04d9cd96288cdd040c366458e5`
 - **Formal Proof Files:** `34` (out of `58` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Shashi456__atp-checkers.jsonl.gz` (654 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.22 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-04-28T14:21:03Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

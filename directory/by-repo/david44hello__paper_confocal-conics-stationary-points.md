@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `da313f27d062e015a7c400f2c2a67d816681f354`
 - **Formal Proof Files:** `12` (out of `54` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_confocal-conics-stationary-points.jsonl.gz` (331 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.69 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T14:18:05Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Explicit Twelve Stationary Pairs on Two Coplanar Confocal Ellipses (Theorem 1.1 Counterexample).
 
 ## Agent Commands

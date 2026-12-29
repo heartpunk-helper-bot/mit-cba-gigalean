@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a0f084bd7fd0b686aa56b6696cdf463c9692b447`
 - **Formal Proof Files:** `47` (out of `58` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tani__mathling.jsonl.gz` (765 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.81 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-07-22T13:23:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

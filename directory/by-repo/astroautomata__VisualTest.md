@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d540ccc8341dd85b17ae396c113f66d6959ceea7`
 - **Formal Proof Files:** `8` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/astroautomata__VisualTest.jsonl.gz` (286 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `33.0 KB` | **Stars:** `2` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-11-16T21:05:17Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `66a10282fec151c6ca447e28cebf050e5a815fb8`
 - **Formal Proof Files:** `150` (out of `2,515` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/maxvonhippel__budden-bench.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.76 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-02-14T17:30:29Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ccc49ef82deff7c3903c80971a1afc00edd58e91`
 - **Formal Proof Files:** `9` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AviCraimer__lax-logic-in-lean.jsonl.gz` (257 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.21.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `97.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.21.0-rc3` | **Last Pushed:** `2025-07-09T21:19:03Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

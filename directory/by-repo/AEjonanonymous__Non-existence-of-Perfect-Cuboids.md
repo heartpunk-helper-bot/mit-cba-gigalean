@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3ef0e4ba0b1efa0f774ab9e2e09f8e9b7b171d93`
 - **Formal Proof Files:** `5` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AEjonanonymous__Non-existence-of-Perfect-Cuboids.jsonl.gz` (239 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `814.0 KB` | **Stars:** `2` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-10-07T12:58:49Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

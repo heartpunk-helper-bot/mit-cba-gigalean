@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a854e2749a8709a29fdd9be81f12ed7aa8277f77`
 - **Formal Proof Files:** `7` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ooovi__AbstractPolytopes.jsonl.gz` (241 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `35.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc1` | **Last Pushed:** `2026-02-19T15:14:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

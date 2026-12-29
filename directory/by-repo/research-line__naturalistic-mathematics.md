@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/research-line/naturalistic-mathematics
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `40332e27b3d55ec68250c90d9a45393d5f251865`
+- **Pinned Commit (`main`):** `8348f0cc082a2e42784909331d05400f8ff1344d`
 - **Formal Proof Files:** `13` (out of `53` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/research-line__naturalistic-mathematics.jsonl.gz` (273 B)
-- **Upstream Git Size:** `279.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T11:50:23Z`
+- **Upstream Git Size:** `418.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T22:34:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch research-line/naturalistic-mathematics --dest 
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/ResearchProofs.lean`](https://github.com/research-line/naturalistic-mathematics/blob/40332e27b3d55ec68250c90d9a45393d5f251865/lean/ResearchProofs.lean)
-- `tactics-meta-infrastructure`: [`lean/ResearchProofs/Projects/VdfPaperI/Proof.lean`](https://github.com/research-line/naturalistic-mathematics/blob/40332e27b3d55ec68250c90d9a45393d5f251865/lean/ResearchProofs/Projects/VdfPaperI/Proof.lean)
-- `tactics-meta-infrastructure`: [`lean/ResearchProofs/Projects/VdfPaperI/Spec.lean`](https://github.com/research-line/naturalistic-mathematics/blob/40332e27b3d55ec68250c90d9a45393d5f251865/lean/ResearchProofs/Projects/VdfPaperI/Spec.lean)
+- `tactics-meta-infrastructure`: [`lean/ResearchProofs.lean`](https://github.com/research-line/naturalistic-mathematics/blob/8348f0cc082a2e42784909331d05400f8ff1344d/lean/ResearchProofs.lean)
+- `tactics-meta-infrastructure`: [`lean/ResearchProofs/Projects/VdfPaperI/Proof.lean`](https://github.com/research-line/naturalistic-mathematics/blob/8348f0cc082a2e42784909331d05400f8ff1344d/lean/ResearchProofs/Projects/VdfPaperI/Proof.lean)
+- `tactics-meta-infrastructure`: [`lean/ResearchProofs/Projects/VdfPaperI/Spec.lean`](https://github.com/research-line/naturalistic-mathematics/blob/8348f0cc082a2e42784909331d05400f8ff1344d/lean/ResearchProofs/Projects/VdfPaperI/Spec.lean)

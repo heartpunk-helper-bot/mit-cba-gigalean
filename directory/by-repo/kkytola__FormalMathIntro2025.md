@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0c281e98d6d1686fee01fe0835d9e675dc086d58`
 - **Formal Proof Files:** `21` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kkytola__FormalMathIntro2025.jsonl.gz` (493 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.17.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `243.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.17.0-rc1` | **Last Pushed:** `2025-04-24T09:49:30Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

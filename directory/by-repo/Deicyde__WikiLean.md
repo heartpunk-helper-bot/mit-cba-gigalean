@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/Deicyde/WikiLean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6231bae0257592239efcc68215e678ea3c91d1a6`
+- **Pinned Commit (`main`):** `5aa19c69fdb885a8d98add001677a531de7b49d8`
 - **Formal Proof Files:** `3` (out of `19,106` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Deicyde__WikiLean.jsonl.gz` (258 B)
 - **Upstream Git Size:** `164.44 MB` | **Stars:** `14` | **License:** `Unknown`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch Deicyde/WikiLean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`catalog/mathlib_deps/extract_deps.lean`](https://github.com/Deicyde/WikiLean/blob/6231bae0257592239efcc68215e678ea3c91d1a6/catalog/mathlib_deps/extract_deps.lean)
-- `formalized-papers-general`: [`scripts/tauceti_plans/fixtures/roadmap/TauCetiRoadmap/Alpha/Suggested.lean`](https://github.com/Deicyde/WikiLean/blob/6231bae0257592239efcc68215e678ea3c91d1a6/scripts/tauceti_plans/fixtures/roadmap/TauCetiRoadmap/Alpha/Suggested.lean)
-- `formalized-papers-general`: [`scripts/tauceti_plans_ll/fixtures/roadmap/TauCetiRoadmap/Alpha/Suggested.lean`](https://github.com/Deicyde/WikiLean/blob/6231bae0257592239efcc68215e678ea3c91d1a6/scripts/tauceti_plans_ll/fixtures/roadmap/TauCetiRoadmap/Alpha/Suggested.lean)
+- `formalized-papers-general`: [`catalog/mathlib_deps/extract_deps.lean`](https://github.com/Deicyde/WikiLean/blob/5aa19c69fdb885a8d98add001677a531de7b49d8/catalog/mathlib_deps/extract_deps.lean)
+- `formalized-papers-general`: [`scripts/tauceti_plans/fixtures/roadmap/TauCetiRoadmap/Alpha/Suggested.lean`](https://github.com/Deicyde/WikiLean/blob/5aa19c69fdb885a8d98add001677a531de7b49d8/scripts/tauceti_plans/fixtures/roadmap/TauCetiRoadmap/Alpha/Suggested.lean)
+- `formalized-papers-general`: [`scripts/tauceti_plans_ll/fixtures/roadmap/TauCetiRoadmap/Alpha/Suggested.lean`](https://github.com/Deicyde/WikiLean/blob/5aa19c69fdb885a8d98add001677a531de7b49d8/scripts/tauceti_plans_ll/fixtures/roadmap/TauCetiRoadmap/Alpha/Suggested.lean)

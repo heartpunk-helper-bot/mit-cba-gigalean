@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `64f0ff5a89f7e1deaff80f2af07d42e1649cd569`
 - **Formal Proof Files:** `66` (out of `66` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Woett__Lean-files.jsonl.gz` (801 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.09 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-26T23:22:02Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

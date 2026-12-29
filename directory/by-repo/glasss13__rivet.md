@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/glasss13/rivet
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `61e6223dd2194931398c5023af137bad97437dc3`
+- **Pinned Commit (`main`):** `ece5787338874842cdebca0a71639b4bf4fc0de8`
 - **Formal Proof Files:** `34` (out of `53` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/glasss13__rivet.jsonl.gz` (597 B)
-- **Upstream Git Size:** `3.54 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-28T18:07:22Z`
+- **Upstream Git Size:** `3.64 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-28T19:43:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,10 +34,10 @@ python3 scripts/gigalean.py fetch glasss13/rivet --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Rivet.lean`](https://github.com/glasss13/rivet/blob/61e6223dd2194931398c5023af137bad97437dc3/Rivet.lean)
-- `formalized-papers-general`: [`Rivet/Interpreter.lean`](https://github.com/glasss13/rivet/blob/61e6223dd2194931398c5023af137bad97437dc3/Rivet/Interpreter.lean)
-- `formalized-papers-general`: [`Rivet/Interpreter/Decode.lean`](https://github.com/glasss13/rivet/blob/61e6223dd2194931398c5023af137bad97437dc3/Rivet/Interpreter/Decode.lean)
-- `number-theory`: [`Rivet/Laws/Arithmetic.lean`](https://github.com/glasss13/rivet/blob/61e6223dd2194931398c5023af137bad97437dc3/Rivet/Laws/Arithmetic.lean)
-- `tactics-meta-infrastructure`: [`Rivet/Tactics/Arith.lean`](https://github.com/glasss13/rivet/blob/61e6223dd2194931398c5023af137bad97437dc3/Rivet/Tactics/Arith.lean)
-- `tactics-meta-infrastructure`: [`Rivet/Tactics/Call.lean`](https://github.com/glasss13/rivet/blob/61e6223dd2194931398c5023af137bad97437dc3/Rivet/Tactics/Call.lean)
-- `tactics-meta-infrastructure`: [`Rivet/Tactics/Fetch.lean`](https://github.com/glasss13/rivet/blob/61e6223dd2194931398c5023af137bad97437dc3/Rivet/Tactics/Fetch.lean)
+- `formalized-papers-general`: [`Rivet.lean`](https://github.com/glasss13/rivet/blob/ece5787338874842cdebca0a71639b4bf4fc0de8/Rivet.lean)
+- `formalized-papers-general`: [`Rivet/Interpreter.lean`](https://github.com/glasss13/rivet/blob/ece5787338874842cdebca0a71639b4bf4fc0de8/Rivet/Interpreter.lean)
+- `formalized-papers-general`: [`Rivet/Interpreter/Decode.lean`](https://github.com/glasss13/rivet/blob/ece5787338874842cdebca0a71639b4bf4fc0de8/Rivet/Interpreter/Decode.lean)
+- `number-theory`: [`Rivet/Laws/Arithmetic.lean`](https://github.com/glasss13/rivet/blob/ece5787338874842cdebca0a71639b4bf4fc0de8/Rivet/Laws/Arithmetic.lean)
+- `tactics-meta-infrastructure`: [`Rivet/Tactics/Arith.lean`](https://github.com/glasss13/rivet/blob/ece5787338874842cdebca0a71639b4bf4fc0de8/Rivet/Tactics/Arith.lean)
+- `tactics-meta-infrastructure`: [`Rivet/Tactics/Call.lean`](https://github.com/glasss13/rivet/blob/ece5787338874842cdebca0a71639b4bf4fc0de8/Rivet/Tactics/Call.lean)
+- `tactics-meta-infrastructure`: [`Rivet/Tactics/Fetch.lean`](https://github.com/glasss13/rivet/blob/ece5787338874842cdebca0a71639b4bf4fc0de8/Rivet/Tactics/Fetch.lean)

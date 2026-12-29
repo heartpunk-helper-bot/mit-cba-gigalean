@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `fdc8e9a6c7f9d203377503db2051309bed13aaee`
 - **Formal Proof Files:** `9` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vaibhavkarve__axiomatic-geometry.jsonl.gz` (278 B)
-- **Upstream Git Size:** `64.93 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T16:58:44Z`
+- **Upstream Git Size:** `64.96 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T18:50:40Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cc88c25b8ec40b4d22e4d9908c9e2f143d3123ad`
 - **Formal Proof Files:** `9` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kuruczgy__lean-model-checking.jsonl.gz` (278 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `68.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-06-10T06:23:22Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

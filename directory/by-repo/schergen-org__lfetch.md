@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `34fade5a270e88cdaba430d5750d77cba4e596b5`
 - **Formal Proof Files:** `27` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/schergen-org__lfetch.jsonl.gz` (472 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `194.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-04-02T19:36:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

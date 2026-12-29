@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fd7594d565fc1c37b368558f99e945bbb1fab01c`
 - **Formal Proof Files:** `12` (out of `91` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AydenLamp__FinDFA.jsonl.gz` (336 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.09 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.0-rc2` | **Last Pushed:** `2026-02-18T17:05:03Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

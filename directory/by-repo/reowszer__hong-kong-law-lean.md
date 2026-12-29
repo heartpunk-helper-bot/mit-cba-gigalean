@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/reowszer/hong-kong-law-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2015b74b8bc48480a098caad1549f5e177404d62`
-- **Formal Proof Files:** `91` (out of `388` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `76277bc5b0600f58cd6be40bf30a4a2765408bbc`
+- **Formal Proof Files:** `91` (out of `397` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/reowszer__hong-kong-law-lean.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `21.54 MB` | **Stars:** `23` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-26T06:50:17Z`
+- **Upstream Git Size:** `21.59 MB` | **Stars:** `23` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T19:33:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch reowszer/hong-kong-law-lean --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`CheckNorms.lean`](https://github.com/reowszer/hong-kong-law-lean/blob/2015b74b8bc48480a098caad1549f5e177404d62/CheckNorms.lean)
-- `formalized-papers-general`: [`CheckProvisions.lean`](https://github.com/reowszer/hong-kong-law-lean/blob/2015b74b8bc48480a098caad1549f5e177404d62/CheckProvisions.lean)
-- `formalized-papers-general`: [`Export.lean`](https://github.com/reowszer/hong-kong-law-lean/blob/2015b74b8bc48480a098caad1549f5e177404d62/Export.lean)
+- `formalized-papers-general`: [`CheckNorms.lean`](https://github.com/reowszer/hong-kong-law-lean/blob/76277bc5b0600f58cd6be40bf30a4a2765408bbc/CheckNorms.lean)
+- `formalized-papers-general`: [`CheckProvisions.lean`](https://github.com/reowszer/hong-kong-law-lean/blob/76277bc5b0600f58cd6be40bf30a4a2765408bbc/CheckProvisions.lean)
+- `formalized-papers-general`: [`Export.lean`](https://github.com/reowszer/hong-kong-law-lean/blob/76277bc5b0600f58cd6be40bf30a4a2765408bbc/Export.lean)

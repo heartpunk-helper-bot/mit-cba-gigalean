@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `69e7653d313773304939de58c575595ece3aa034`
 - **Formal Proof Files:** `10` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RaitoBezarius__avl-verification.jsonl.gz` (293 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `117.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.7.0` | **Last Pushed:** `2024-05-29T11:44:06Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

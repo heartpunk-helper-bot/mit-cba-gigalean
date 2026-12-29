@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f72cce80bc7f2914ff57b963d3388c478ca0b6f4`
 - **Formal Proof Files:** `8` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wildwestrom__smoothstep-curve-proof.jsonl.gz` (267 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `140.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-10-17T04:55:17Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

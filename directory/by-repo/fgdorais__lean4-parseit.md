@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2a82a7870d698043364dfaa83c5ccc0fdee7505a`
 - **Formal Proof Files:** `35` (out of `53` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__lean4-parseit.jsonl.gz` (558 B)
-- **Upstream Git Size:** `11.33 MB` | **Stars:** `18` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-28T13:03:53Z`
+- **Upstream Git Size:** `11.19 MB` | **Stars:** `18` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-28T22:10:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

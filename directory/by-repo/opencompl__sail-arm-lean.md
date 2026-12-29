@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5654b38c3221311758140f8044708142c95bf9ee`
 - **Formal Proof Files:** `39` (out of `51` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/opencompl__sail-arm-lean.jsonl.gz` (574 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:nightly-2025-08-02` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `11.86 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2025-08-02` | **Last Pushed:** `2025-11-25T04:32:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

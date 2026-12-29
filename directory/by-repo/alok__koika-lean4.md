@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `62bde0171cd3a2f3d922d0b87f4bb0f76f105b8e`
 - **Formal Proof Files:** `17` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__koika-lean4.jsonl.gz` (433 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `30.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-01-02T00:04:01Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

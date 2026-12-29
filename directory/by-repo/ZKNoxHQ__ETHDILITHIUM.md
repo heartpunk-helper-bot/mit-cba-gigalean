@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0e5c43a5cf8292488cd7e2dd566a98f1a3cde3fa`
 - **Formal Proof Files:** `1,802` (out of `5,258` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ZKNoxHQ__ETHDILITHIUM.jsonl.gz` (16.4 KB)
-- **Upstream Git Size:** `51.55 MB` | **Stars:** `29` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T14:40:37Z`
+- **Upstream Git Size:** `54.62 MB` | **Stars:** `29` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T21:36:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

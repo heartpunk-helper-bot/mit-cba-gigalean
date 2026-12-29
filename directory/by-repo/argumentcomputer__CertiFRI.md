@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `64a17ec8d298f210850c74394c3092d85d00b8f4`
 - **Formal Proof Files:** `1,091` (out of `1,484` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/argumentcomputer__CertiFRI.jsonl.gz` (10.7 KB)
-- **Upstream Git Size:** `20.51 MB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-27T18:24:39Z`
+- **Upstream Git Size:** `20.64 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-29T00:19:25Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via argumentcomputer/ix.
 
 ## Agent Commands

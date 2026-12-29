@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ad93b838cba7e0d1bcb5c53467f2f046403506e3`
 - **Formal Proof Files:** `13` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bjoernkjoshanssen__deontic.jsonl.gz` (333 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `162.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-06-07T01:38:22Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

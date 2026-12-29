@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0f480f4bc436ec95d90224d44ebb0eb659afa1a7`
 - **Formal Proof Files:** `10` (out of `49` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bernborgess__lean-cutting-planes.jsonl.gz` (286 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.15.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `7.92 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.15.0-rc1` | **Last Pushed:** `2025-06-13T13:31:03Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

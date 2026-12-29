@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9600448dccea5c00489f864e063355b4fe54d7b4`
 - **Formal Proof Files:** `9` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LeastAuthority__WHIR.jsonl.gz` (303 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `149.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0-rc2` | **Last Pushed:** `2025-05-07T15:58:00Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

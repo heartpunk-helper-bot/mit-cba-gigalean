@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `54093e7e510a6b71738edcfeeadc1890eac058f3`
 - **Formal Proof Files:** `46` (out of `56` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LucDuponcheelAtGitHub__PSBP.jsonl.gz` (770 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:stable` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.63 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:stable` | **Last Pushed:** `2025-10-05T14:57:03Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

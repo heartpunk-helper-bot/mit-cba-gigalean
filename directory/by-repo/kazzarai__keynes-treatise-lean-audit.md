@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `045403f8054683d99fe11bfc05da225411c38c69`
 - **Formal Proof Files:** `94` (out of `1,829` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kazzarai__keynes-treatise-lean-audit.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `8.25 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-28T06:46:45Z`
+- **Upstream Git Size:** `8.33 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-28T19:20:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

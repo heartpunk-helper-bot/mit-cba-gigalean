@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e3df4abd5f39481cbf86dc001f9a745225106cdf`
 - **Formal Proof Files:** `10` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/peter5000__Theorem-Proving-In-Lean-Solutions.jsonl.gz` (262 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.12.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `32.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.12.0-rc1` | **Last Pushed:** `2024-11-20T18:27:58Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ee235542e1ec91aa51da19facf95095286c3dfa6`
 - **Formal Proof Files:** `12` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/18jesorkin__lean4-equiv-Rw.jsonl.gz` (353 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc4` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `92.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc4` | **Last Pushed:** `2025-12-10T13:49:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

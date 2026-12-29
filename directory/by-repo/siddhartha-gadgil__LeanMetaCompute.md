@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `97f667fcc0488b4f3b251f0aa0a847b4ec458ea0`
 - **Formal Proof Files:** `13` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/siddhartha-gadgil__LeanMetaCompute.jsonl.gz` (372 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `62.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-10-01T08:05:26Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

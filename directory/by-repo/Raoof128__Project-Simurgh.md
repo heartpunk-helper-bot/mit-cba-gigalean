@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `abea54990850442182e6d6881e7f24688b55ca28`
 - **Formal Proof Files:** `41` (out of `10,023` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Raoof128__Project-Simurgh.jsonl.gz` (962 B)
-- **Upstream Git Size:** `67.59 MB` | **Stars:** `3` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T13:48:31Z`
+- **Upstream Git Size:** `68.08 MB` | **Stars:** `3` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T20:25:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

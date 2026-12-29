@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9abdcfdac608bd21e1f6c69d2a861a6eb322c867`
 - **Formal Proof Files:** `7` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/stg-tud__daimpl-2025-testing.jsonl.gz` (279 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.21.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `57.0 KB` | **Stars:** `3` | **License:** `EUPL-1.2`
+- **Lean Toolchain:** `leanprover/lean4:v4.21.0` | **Last Pushed:** `2025-10-01T00:46:04Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8fcfb4c1c201c071930efb311ee7f9f00dcf23bd`
 - **Formal Proof Files:** `4` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SamuelSchlesinger__analysis-of-boolean-functions.jsonl.gz` (219 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc6` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `82.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc6` | **Last Pushed:** `2026-03-31T00:53:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/skoranne/VLSI_LAYOUT
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `a787d04be6ae0c7bec40ad805a4d8ba775f81b15`
-- **Formal Proof Files:** `29` (out of `1,835` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `99b817edb98b8028f73b847296d71ae19918e20c`
+- **Formal Proof Files:** `29` (out of `1,845` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/skoranne__VLSI_LAYOUT.jsonl.gz` (537 B)
 - **Upstream Git Size:** `110.25 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:07:13Z`
@@ -29,9 +29,9 @@ python3 scripts/gigalean.py fetch skoranne/VLSI_LAYOUT --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`trs/legacy/Relations.lean`](https://github.com/skoranne/VLSI_LAYOUT/blob/a787d04be6ae0c7bec40ad805a4d8ba775f81b15/trs/legacy/Relations.lean)
-- `formalized-papers-general`: [`trs/legacy/RelationsAll.lean`](https://github.com/skoranne/VLSI_LAYOUT/blob/a787d04be6ae0c7bec40ad805a4d8ba775f81b15/trs/legacy/RelationsAll.lean)
-- `formalized-papers-general`: [`trs/legacy/RelationsDE9IM.lean`](https://github.com/skoranne/VLSI_LAYOUT/blob/a787d04be6ae0c7bec40ad805a4d8ba775f81b15/trs/legacy/RelationsDE9IM.lean)
-- `tactics-meta-infrastructure`: [`lean/Export.lean`](https://github.com/skoranne/VLSI_LAYOUT/blob/a787d04be6ae0c7bec40ad805a4d8ba775f81b15/lean/Export.lean)
-- `tactics-meta-infrastructure`: [`lean/HierBoolean.lean`](https://github.com/skoranne/VLSI_LAYOUT/blob/a787d04be6ae0c7bec40ad805a4d8ba775f81b15/lean/HierBoolean.lean)
-- `tactics-meta-infrastructure`: [`lean/HierBoolean/Basic.lean`](https://github.com/skoranne/VLSI_LAYOUT/blob/a787d04be6ae0c7bec40ad805a4d8ba775f81b15/lean/HierBoolean/Basic.lean)
+- `formalized-papers-general`: [`trs/legacy/Relations.lean`](https://github.com/skoranne/VLSI_LAYOUT/blob/99b817edb98b8028f73b847296d71ae19918e20c/trs/legacy/Relations.lean)
+- `formalized-papers-general`: [`trs/legacy/RelationsAll.lean`](https://github.com/skoranne/VLSI_LAYOUT/blob/99b817edb98b8028f73b847296d71ae19918e20c/trs/legacy/RelationsAll.lean)
+- `formalized-papers-general`: [`trs/legacy/RelationsDE9IM.lean`](https://github.com/skoranne/VLSI_LAYOUT/blob/99b817edb98b8028f73b847296d71ae19918e20c/trs/legacy/RelationsDE9IM.lean)
+- `tactics-meta-infrastructure`: [`lean/Export.lean`](https://github.com/skoranne/VLSI_LAYOUT/blob/99b817edb98b8028f73b847296d71ae19918e20c/lean/Export.lean)
+- `tactics-meta-infrastructure`: [`lean/HierBoolean.lean`](https://github.com/skoranne/VLSI_LAYOUT/blob/99b817edb98b8028f73b847296d71ae19918e20c/lean/HierBoolean.lean)
+- `tactics-meta-infrastructure`: [`lean/HierBoolean/Basic.lean`](https://github.com/skoranne/VLSI_LAYOUT/blob/99b817edb98b8028f73b847296d71ae19918e20c/lean/HierBoolean/Basic.lean)

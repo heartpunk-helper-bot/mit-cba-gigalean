@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c745ef601fda75b34e5b8c0d7f569f83d704baae`
 - **Formal Proof Files:** `260` (out of `982` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tytolabs__umst-formal.jsonl.gz` (3.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `7.61 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T14:33:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

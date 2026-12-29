@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `881d66911ad6face1ee0f280b95835737379202c`
 - **Formal Proof Files:** `6` (out of `6,084` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FrontierCS__FrontierSmith.jsonl.gz` (271 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `475.85 MB` | **Stars:** `90` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-19T17:25:34Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.toml mathlib).
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6008ae61899ba30cba168b4a5b303d2b6d705503`
 - **Formal Proof Files:** `17` (out of `49` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kory33__kripke-game-analysis.jsonl.gz` (478 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `354.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T20:25:48Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

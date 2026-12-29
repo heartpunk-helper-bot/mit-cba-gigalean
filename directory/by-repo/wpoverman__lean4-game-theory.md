@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7651d270264ac042b312fb8b73b11a3f54b84319`
 - **Formal Proof Files:** `13` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wpoverman__lean4-game-theory.jsonl.gz` (347 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc6` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `22.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc6` | **Last Pushed:** `2026-03-18T04:06:12Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

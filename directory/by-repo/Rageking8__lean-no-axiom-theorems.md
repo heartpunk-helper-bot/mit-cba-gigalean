@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ab35cdb5bcb81d8f2b8c0d8404a92fd03b8ec4f4`
 - **Formal Proof Files:** `15` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Rageking8__lean-no-axiom-theorems.jsonl.gz` (497 B)
-- **Upstream Git Size:** `88.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `97.0 KB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:nightly-2026-12-28` | **Last Pushed:** `2026-12-28T18:15:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

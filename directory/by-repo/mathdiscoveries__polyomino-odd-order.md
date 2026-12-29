@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `86d492e84d3b069369a99fdddc65058492d6074e`
 - **Formal Proof Files:** `48` (out of `102` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__polyomino-odd-order.jsonl.gz` (666 B)
-- **Upstream Git Size:** `899.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T16:11:44Z`
+- **Upstream Git Size:** `902.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T18:28:51Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Five congruent copies of a non-rectangular polyomino do not tile a rectangle, with the three-copy theorem.
 
 ## Agent Commands

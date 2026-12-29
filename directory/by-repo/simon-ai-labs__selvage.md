@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `52564d171e6bbc42800799c9186339f34dc465e0`
 - **Formal Proof Files:** `94` (out of `673` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/simon-ai-labs__selvage.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `21.75 MB` | **Stars:** `8` | **License:** `MIT`
+- **Upstream Git Size:** `21.76 MB` | **Stars:** `8` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:11:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7f7a793e71e43358a3e8b27d0ac3873b5d3edfac`
 - **Formal Proof Files:** `17` (out of `138` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gosuda__verificable.jsonl.gz` (388 B)
-- **Upstream Git Size:** `3.27 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:19:48Z`
+- **Upstream Git Size:** `3.64 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T22:53:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

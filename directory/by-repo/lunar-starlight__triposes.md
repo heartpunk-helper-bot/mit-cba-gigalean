@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b8757dc6e57879c34dbe68f91cd583ee695d4df0`
 - **Formal Proof Files:** `9` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lunar-starlight__triposes.jsonl.gz` (281 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.14.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `97.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.14.0-rc2` | **Last Pushed:** `2025-04-03T08:50:19Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

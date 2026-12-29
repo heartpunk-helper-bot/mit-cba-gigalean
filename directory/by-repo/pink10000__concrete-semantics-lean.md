@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `14f54d3034478d9b1396b448ed1f6e21c90463fd`
 - **Formal Proof Files:** `10` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pink10000__concrete-semantics-lean.jsonl.gz` (263 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.13.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `79.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.13.0-rc3` | **Last Pushed:** `2024-11-26T02:45:03Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

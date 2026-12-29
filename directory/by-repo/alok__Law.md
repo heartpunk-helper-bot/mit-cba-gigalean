@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7dd469c1bc50397e79ae29b43a2bb134a7287b3e`
 - **Formal Proof Files:** `64` (out of `76` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__Law.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `55.0 KB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-02-20T01:31:45Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

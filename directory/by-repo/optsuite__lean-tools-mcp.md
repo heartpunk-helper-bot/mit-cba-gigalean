@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f18fc1b1b0b5164409d245ade0b525d5421af949`
 - **Formal Proof Files:** `36` (out of `116` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/optsuite__lean-tools-mcp.jsonl.gz` (612 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `518.0 KB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-04-18T15:30:07Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

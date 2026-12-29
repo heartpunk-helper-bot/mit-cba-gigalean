@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `336089f800282bd0bc9335fbb105d1150aa31355`
 - **Formal Proof Files:** `158` (out of `848` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jyh__x86lean.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `59.78 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `59.78 MB` | **Stars:** `8` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T19:27:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c102e83f878b7a089f76de3836aa9b2e804d4544`
 - **Formal Proof Files:** `7` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Ranbaixin__three-weight-code-involutions.jsonl.gz` (240 B)
-- **Upstream Git Size:** `1.89 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `1.92 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T17:54:53Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (2 entries) — Sharp column collision and central weight bounds at length 48.
 

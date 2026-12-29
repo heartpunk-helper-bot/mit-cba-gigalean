@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/hyperpolymath/jtv-lang
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8c4f9fd7d956a4bdf82b88a2c7374f18d581693a`
-- **Formal Proof Files:** `12` (out of `514` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `a7ed42e5a4a83e48f4df648683d2dfc8e55064ec`
+- **Formal Proof Files:** `12` (out of `518` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hyperpolymath__jtv-lang.jsonl.gz` (333 B)
-- **Upstream Git Size:** `2.34 MB` | **Stars:** `3` | **License:** `MPL-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T15:54:54Z`
+- **Upstream Git Size:** `2.44 MB` | **Stars:** `3` | **License:** `MPL-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:12:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch hyperpolymath/jtv-lang --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`jtv_proofs/JtvSecurity.lean`](https://github.com/hyperpolymath/jtv-lang/blob/8c4f9fd7d956a4bdf82b88a2c7374f18d581693a/jtv_proofs/JtvSecurity.lean)
-- `tactics-meta-infrastructure`: [`jtv_proofs/JtvConditional.lean`](https://github.com/hyperpolymath/jtv-lang/blob/8c4f9fd7d956a4bdf82b88a2c7374f18d581693a/jtv_proofs/JtvConditional.lean)
-- `tactics-meta-infrastructure`: [`jtv_proofs/JtvCore.lean`](https://github.com/hyperpolymath/jtv-lang/blob/8c4f9fd7d956a4bdf82b88a2c7374f18d581693a/jtv_proofs/JtvCore.lean)
-- `tactics-meta-infrastructure`: [`jtv_proofs/JtvEcho.lean`](https://github.com/hyperpolymath/jtv-lang/blob/8c4f9fd7d956a4bdf82b88a2c7374f18d581693a/jtv_proofs/JtvEcho.lean)
+- `computer-science-verification`: [`jtv_proofs/JtvSecurity.lean`](https://github.com/hyperpolymath/jtv-lang/blob/a7ed42e5a4a83e48f4df648683d2dfc8e55064ec/jtv_proofs/JtvSecurity.lean)
+- `tactics-meta-infrastructure`: [`jtv_proofs/JtvConditional.lean`](https://github.com/hyperpolymath/jtv-lang/blob/a7ed42e5a4a83e48f4df648683d2dfc8e55064ec/jtv_proofs/JtvConditional.lean)
+- `tactics-meta-infrastructure`: [`jtv_proofs/JtvCore.lean`](https://github.com/hyperpolymath/jtv-lang/blob/a7ed42e5a4a83e48f4df648683d2dfc8e55064ec/jtv_proofs/JtvCore.lean)
+- `tactics-meta-infrastructure`: [`jtv_proofs/JtvEcho.lean`](https://github.com/hyperpolymath/jtv-lang/blob/a7ed42e5a4a83e48f4df648683d2dfc8e55064ec/jtv_proofs/JtvEcho.lean)
