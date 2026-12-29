@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/73is37backwards/loose-ends
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `46abde9653866ed8dfa286dabbb4c304a957921f`
-- **Formal Proof Files:** `1,737` (out of `2,789` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `94419c829668672cef6ab34722eac417fb774c72`
+- **Formal Proof Files:** `1,737` (out of `2,665` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/73is37backwards__loose-ends.jsonl.gz` (20.9 KB)
-- **Upstream Git Size:** `37.43 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T18:11:38Z`
+- **Upstream Git Size:** `37.57 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T00:30:38Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Problem 5.1 of Chen and Chen: the recursive-line Zarankiewicz number at 14 by 4.
 
 ## Agent Commands
@@ -33,10 +33,10 @@ python3 scripts/gigalean.py fetch 73is37backwards/loose-ends --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`problems/avkhadiev_hardy_problem8/scripts/audit.lean`](https://github.com/73is37backwards/loose-ends/blob/46abde9653866ed8dfa286dabbb4c304a957921f/problems/avkhadiev_hardy_problem8/scripts/audit.lean)
-- `combinatorics`: [`.github/axioms.lean`](https://github.com/73is37backwards/loose-ends/blob/46abde9653866ed8dfa286dabbb4c304a957921f/.github/axioms.lean)
-- `combinatorics`: [`.github/trees.lean`](https://github.com/73is37backwards/loose-ends/blob/46abde9653866ed8dfa286dabbb4c304a957921f/.github/trees.lean)
-- `combinatorics`: [`palomar/dow_recurrence_index/Challenge.lean`](https://github.com/73is37backwards/loose-ends/blob/46abde9653866ed8dfa286dabbb4c304a957921f/palomar/dow_recurrence_index/Challenge.lean)
-- `tactics-meta-infrastructure`: [`problems/augmented_happy_functions/lean/Assembly.lean`](https://github.com/73is37backwards/loose-ends/blob/46abde9653866ed8dfa286dabbb4c304a957921f/problems/augmented_happy_functions/lean/Assembly.lean)
-- `tactics-meta-infrastructure`: [`problems/augmented_happy_functions/lean/CycleTargets.lean`](https://github.com/73is37backwards/loose-ends/blob/46abde9653866ed8dfa286dabbb4c304a957921f/problems/augmented_happy_functions/lean/CycleTargets.lean)
-- `tactics-meta-infrastructure`: [`problems/augmented_happy_functions/lean/FiniteTransfer.lean`](https://github.com/73is37backwards/loose-ends/blob/46abde9653866ed8dfa286dabbb4c304a957921f/problems/augmented_happy_functions/lean/FiniteTransfer.lean)
+- `analysis`: [`problems/avkhadiev_hardy_problem8/scripts/audit.lean`](https://github.com/73is37backwards/loose-ends/blob/94419c829668672cef6ab34722eac417fb774c72/problems/avkhadiev_hardy_problem8/scripts/audit.lean)
+- `combinatorics`: [`.github/axioms.lean`](https://github.com/73is37backwards/loose-ends/blob/94419c829668672cef6ab34722eac417fb774c72/.github/axioms.lean)
+- `combinatorics`: [`.github/trees.lean`](https://github.com/73is37backwards/loose-ends/blob/94419c829668672cef6ab34722eac417fb774c72/.github/trees.lean)
+- `combinatorics`: [`palomar/dow_recurrence_index/Challenge.lean`](https://github.com/73is37backwards/loose-ends/blob/94419c829668672cef6ab34722eac417fb774c72/palomar/dow_recurrence_index/Challenge.lean)
+- `tactics-meta-infrastructure`: [`problems/augmented_happy_functions/lean/Assembly.lean`](https://github.com/73is37backwards/loose-ends/blob/94419c829668672cef6ab34722eac417fb774c72/problems/augmented_happy_functions/lean/Assembly.lean)
+- `tactics-meta-infrastructure`: [`problems/augmented_happy_functions/lean/CycleTargets.lean`](https://github.com/73is37backwards/loose-ends/blob/94419c829668672cef6ab34722eac417fb774c72/problems/augmented_happy_functions/lean/CycleTargets.lean)
+- `tactics-meta-infrastructure`: [`problems/augmented_happy_functions/lean/FiniteTransfer.lean`](https://github.com/73is37backwards/loose-ends/blob/94419c829668672cef6ab34722eac417fb774c72/problems/augmented_happy_functions/lean/FiniteTransfer.lean)

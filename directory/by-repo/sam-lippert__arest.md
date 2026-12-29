@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sam-lippert/arest
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `615573743e7a35bb98175a28e7be93c5cc2e1c35`
-- **Formal Proof Files:** `342` (out of `677` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `91b1bcc124674e89968de0173fed146d158afb9f`
+- **Formal Proof Files:** `343` (out of `678` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sam-lippert__arest.jsonl.gz` (3.5 KB)
-- **Upstream Git Size:** `267.43 MB` | **Stars:** `0` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T16:54:55Z`
+- **Upstream Git Size:** `267.63 MB` | **Stars:** `0` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:54:08Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch sam-lippert/arest --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 235 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 236 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 85 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 21 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 1 |
@@ -26,7 +26,7 @@ python3 scripts/gigalean.py fetch sam-lippert/arest --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `tools` | 235 |
+| `computer-science-verification` | `tools` | 236 |
 | `formalized-papers-general` | `core` | 68 |
 | `tensors-ml-gpu` | `tools` | 21 |
 | `formalized-papers-general` | `tools` | 17 |
@@ -34,13 +34,13 @@ python3 scripts/gigalean.py fetch sam-lippert/arest --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`tools/lean-host/LambdaHost.lean`](https://github.com/sam-lippert/arest/blob/615573743e7a35bb98175a28e7be93c5cc2e1c35/tools/lean-host/LambdaHost.lean)
-- `computer-science-verification`: [`tools/lean-host/LambdaHost/Admissibility.lean`](https://github.com/sam-lippert/arest/blob/615573743e7a35bb98175a28e7be93c5cc2e1c35/tools/lean-host/LambdaHost/Admissibility.lean)
-- `computer-science-verification`: [`tools/lean-host/LambdaHost/Algebra.lean`](https://github.com/sam-lippert/arest/blob/615573743e7a35bb98175a28e7be93c5cc2e1c35/tools/lean-host/LambdaHost/Algebra.lean)
-- `formalized-papers-general`: [`core/Arest.lean`](https://github.com/sam-lippert/arest/blob/615573743e7a35bb98175a28e7be93c5cc2e1c35/core/Arest.lean)
-- `formalized-papers-general`: [`core/Arest/Base.lean`](https://github.com/sam-lippert/arest/blob/615573743e7a35bb98175a28e7be93c5cc2e1c35/core/Arest/Base.lean)
-- `formalized-papers-general`: [`core/Arest/Clauses.lean`](https://github.com/sam-lippert/arest/blob/615573743e7a35bb98175a28e7be93c5cc2e1c35/core/Arest/Clauses.lean)
-- `hardware-circuits-zk`: [`tools/lean-host/LambdaHost/Core/GuardLookup.lean`](https://github.com/sam-lippert/arest/blob/615573743e7a35bb98175a28e7be93c5cc2e1c35/tools/lean-host/LambdaHost/Core/GuardLookup.lean)
-- `tensors-ml-gpu`: [`tools/lean-host/Kernel.lean`](https://github.com/sam-lippert/arest/blob/615573743e7a35bb98175a28e7be93c5cc2e1c35/tools/lean-host/Kernel.lean)
-- `tensors-ml-gpu`: [`tools/lean-host/KernelQuery.lean`](https://github.com/sam-lippert/arest/blob/615573743e7a35bb98175a28e7be93c5cc2e1c35/tools/lean-host/KernelQuery.lean)
-- `tensors-ml-gpu`: [`tools/lean-host/KernelTable.lean`](https://github.com/sam-lippert/arest/blob/615573743e7a35bb98175a28e7be93c5cc2e1c35/tools/lean-host/KernelTable.lean)
+- `computer-science-verification`: [`tools/lean-host/LambdaHost.lean`](https://github.com/sam-lippert/arest/blob/91b1bcc124674e89968de0173fed146d158afb9f/tools/lean-host/LambdaHost.lean)
+- `computer-science-verification`: [`tools/lean-host/LambdaHost/Admissibility.lean`](https://github.com/sam-lippert/arest/blob/91b1bcc124674e89968de0173fed146d158afb9f/tools/lean-host/LambdaHost/Admissibility.lean)
+- `computer-science-verification`: [`tools/lean-host/LambdaHost/Algebra.lean`](https://github.com/sam-lippert/arest/blob/91b1bcc124674e89968de0173fed146d158afb9f/tools/lean-host/LambdaHost/Algebra.lean)
+- `formalized-papers-general`: [`core/Arest.lean`](https://github.com/sam-lippert/arest/blob/91b1bcc124674e89968de0173fed146d158afb9f/core/Arest.lean)
+- `formalized-papers-general`: [`core/Arest/Base.lean`](https://github.com/sam-lippert/arest/blob/91b1bcc124674e89968de0173fed146d158afb9f/core/Arest/Base.lean)
+- `formalized-papers-general`: [`core/Arest/Clauses.lean`](https://github.com/sam-lippert/arest/blob/91b1bcc124674e89968de0173fed146d158afb9f/core/Arest/Clauses.lean)
+- `hardware-circuits-zk`: [`tools/lean-host/LambdaHost/Core/GuardLookup.lean`](https://github.com/sam-lippert/arest/blob/91b1bcc124674e89968de0173fed146d158afb9f/tools/lean-host/LambdaHost/Core/GuardLookup.lean)
+- `tensors-ml-gpu`: [`tools/lean-host/Kernel.lean`](https://github.com/sam-lippert/arest/blob/91b1bcc124674e89968de0173fed146d158afb9f/tools/lean-host/Kernel.lean)
+- `tensors-ml-gpu`: [`tools/lean-host/KernelQuery.lean`](https://github.com/sam-lippert/arest/blob/91b1bcc124674e89968de0173fed146d158afb9f/tools/lean-host/KernelQuery.lean)
+- `tensors-ml-gpu`: [`tools/lean-host/KernelTable.lean`](https://github.com/sam-lippert/arest/blob/91b1bcc124674e89968de0173fed146d158afb9f/tools/lean-host/KernelTable.lean)

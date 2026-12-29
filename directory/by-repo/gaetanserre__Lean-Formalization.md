@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f4a518a5d937676a975d921498ebf3607e40a285`
 - **Formal Proof Files:** `19` (out of `61` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gaetanserre__Lean-Formalization.jsonl.gz` (483 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `748.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-02-23T23:53:59Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.toml mathlib).
 
 ## Agent Commands

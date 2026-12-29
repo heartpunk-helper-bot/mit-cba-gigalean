@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mfornet/busybeaver
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fd01fc7e2035eb2c6f1f0a65b280b3719f724ce1`
+- **Pinned Commit (`main`):** `694c6c1612a8f4428dcc578d72452e9ca5f7a4f4`
 - **Formal Proof Files:** `97` (out of `175` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mfornet__busybeaver.jsonl.gz` (1.4 KB)
 - **Upstream Git Size:** `3.04 MB` | **Stars:** `5` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T23:46:28Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T19:58:45Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -39,13 +39,13 @@ python3 scripts/gigalean.py fetch mfornet/busybeaver --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Busybeaver/Deciders/NGramCPS/Generic/Matching.lean`](https://github.com/mfornet/busybeaver/blob/fd01fc7e2035eb2c6f1f0a65b280b3719f724ce1/Busybeaver/Deciders/NGramCPS/Generic/Matching.lean)
-- `combinatorics`: [`Busybeaver/Deciders/NGramCPS/MatchingLemmas.lean`](https://github.com/mfornet/busybeaver/blob/fd01fc7e2035eb2c6f1f0a65b280b3719f724ce1/Busybeaver/Deciders/NGramCPS/MatchingLemmas.lean)
-- `computer-science-verification`: [`Busybeaver/TuringExt.lean`](https://github.com/mfornet/busybeaver/blob/fd01fc7e2035eb2c6f1f0a65b280b3719f724ce1/Busybeaver/TuringExt.lean)
-- `formalized-papers-general`: [`BBTheorems.lean`](https://github.com/mfornet/busybeaver/blob/fd01fc7e2035eb2c6f1f0a65b280b3719f724ce1/BBTheorems.lean)
-- `formalized-papers-general`: [`BBTheorems/BB2.lean`](https://github.com/mfornet/busybeaver/blob/fd01fc7e2035eb2c6f1f0a65b280b3719f724ce1/BBTheorems/BB2.lean)
-- `formalized-papers-general`: [`BBTheorems/BB3.lean`](https://github.com/mfornet/busybeaver/blob/fd01fc7e2035eb2c6f1f0a65b280b3719f724ce1/BBTheorems/BB3.lean)
-- `hardware-circuits-zk`: [`Busybeaver/Pipeline.lean`](https://github.com/mfornet/busybeaver/blob/fd01fc7e2035eb2c6f1f0a65b280b3719f724ce1/Busybeaver/Pipeline.lean)
-- `tensors-ml-gpu`: [`Busybeaver/Deciders/BB5TableKernel.lean`](https://github.com/mfornet/busybeaver/blob/fd01fc7e2035eb2c6f1f0a65b280b3719f724ce1/Busybeaver/Deciders/BB5TableKernel.lean)
-- `tensors-ml-gpu`: [`Busybeaver/Deciders/Skelet/Skelet1Kernel.lean`](https://github.com/mfornet/busybeaver/blob/fd01fc7e2035eb2c6f1f0a65b280b3719f724ce1/Busybeaver/Deciders/Skelet/Skelet1Kernel.lean)
-- `tensors-ml-gpu`: [`MainKernel.lean`](https://github.com/mfornet/busybeaver/blob/fd01fc7e2035eb2c6f1f0a65b280b3719f724ce1/MainKernel.lean)
+- `combinatorics`: [`Busybeaver/Deciders/NGramCPS/Generic/Matching.lean`](https://github.com/mfornet/busybeaver/blob/694c6c1612a8f4428dcc578d72452e9ca5f7a4f4/Busybeaver/Deciders/NGramCPS/Generic/Matching.lean)
+- `combinatorics`: [`Busybeaver/Deciders/NGramCPS/MatchingLemmas.lean`](https://github.com/mfornet/busybeaver/blob/694c6c1612a8f4428dcc578d72452e9ca5f7a4f4/Busybeaver/Deciders/NGramCPS/MatchingLemmas.lean)
+- `computer-science-verification`: [`Busybeaver/TuringExt.lean`](https://github.com/mfornet/busybeaver/blob/694c6c1612a8f4428dcc578d72452e9ca5f7a4f4/Busybeaver/TuringExt.lean)
+- `formalized-papers-general`: [`BBTheorems.lean`](https://github.com/mfornet/busybeaver/blob/694c6c1612a8f4428dcc578d72452e9ca5f7a4f4/BBTheorems.lean)
+- `formalized-papers-general`: [`BBTheorems/BB2.lean`](https://github.com/mfornet/busybeaver/blob/694c6c1612a8f4428dcc578d72452e9ca5f7a4f4/BBTheorems/BB2.lean)
+- `formalized-papers-general`: [`BBTheorems/BB3.lean`](https://github.com/mfornet/busybeaver/blob/694c6c1612a8f4428dcc578d72452e9ca5f7a4f4/BBTheorems/BB3.lean)
+- `hardware-circuits-zk`: [`Busybeaver/Pipeline.lean`](https://github.com/mfornet/busybeaver/blob/694c6c1612a8f4428dcc578d72452e9ca5f7a4f4/Busybeaver/Pipeline.lean)
+- `tensors-ml-gpu`: [`Busybeaver/Deciders/BB5TableKernel.lean`](https://github.com/mfornet/busybeaver/blob/694c6c1612a8f4428dcc578d72452e9ca5f7a4f4/Busybeaver/Deciders/BB5TableKernel.lean)
+- `tensors-ml-gpu`: [`Busybeaver/Deciders/Skelet/Skelet1Kernel.lean`](https://github.com/mfornet/busybeaver/blob/694c6c1612a8f4428dcc578d72452e9ca5f7a4f4/Busybeaver/Deciders/Skelet/Skelet1Kernel.lean)
+- `tensors-ml-gpu`: [`MainKernel.lean`](https://github.com/mfornet/busybeaver/blob/694c6c1612a8f4428dcc578d72452e9ca5f7a4f4/MainKernel.lean)

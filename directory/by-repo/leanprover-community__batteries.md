@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `301` (out of `325` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__batteries.jsonl.gz` (3.6 KB)
 - **Upstream Git Size:** `30.85 MB` | **Stars:** `453` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-28T14:39:43Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-28T18:31:05Z`
 - **Notes:** Lean 4 standard library extensions and foundational data structures.
 
 ## Agent Commands

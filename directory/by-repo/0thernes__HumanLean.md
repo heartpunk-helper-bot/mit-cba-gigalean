@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f34d23099cdeece858ef718b36a4e89345cba238`
 - **Formal Proof Files:** `58` (out of `489` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/0thernes__HumanLean.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `18.66 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T16:50:53Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:blueprint.tex leanblueprint).
 
 ## Agent Commands

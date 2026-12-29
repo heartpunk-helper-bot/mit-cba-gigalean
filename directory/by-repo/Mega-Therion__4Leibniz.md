@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a168f678f785ef91cbea2421ec353d48a5c126da`
 - **Formal Proof Files:** `26` (out of `655` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Mega-Therion__4Leibniz.jsonl.gz` (634 B)
-- **Upstream Git Size:** `21.66 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-27T12:53:32Z`
+- **Upstream Git Size:** `21.81 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-28T19:38:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

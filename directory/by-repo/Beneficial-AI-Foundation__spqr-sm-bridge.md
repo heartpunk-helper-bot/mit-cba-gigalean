@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2a007a8699dba105c2e36c2c68a942b46e8756c5`
 - **Formal Proof Files:** `57` (out of `104` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Beneficial-AI-Foundation__spqr-sm-bridge.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `4.90 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T17:51:03Z`
+- **Upstream Git Size:** `4.89 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T19:39:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

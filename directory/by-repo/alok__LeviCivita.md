@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `df1d09218e308aa4705a48fe8c7ac36b63cafcf7`
 - **Formal Proof Files:** `40` (out of `47` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__LeviCivita.jsonl.gz` (662 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `607.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-11-04T10:02:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

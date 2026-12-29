@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f65fb7510fb45d4f8a3e0ddcddef93cf6f266ee7`
 - **Formal Proof Files:** `89` (out of `117` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/adnathanail__splean.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `984.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-10-12T12:50:08Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

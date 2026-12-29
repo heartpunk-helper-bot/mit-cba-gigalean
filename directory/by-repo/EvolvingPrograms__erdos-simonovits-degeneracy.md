@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f1c489563acbad5a6cf930a2c3590f6b0fccea00`
 - **Formal Proof Files:** `50` (out of `85` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/EvolvingPrograms__erdos-simonovits-degeneracy.jsonl.gz` (822 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `52.41 MB` | **Stars:** `9` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-10-11T21:32:41Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.toml mathlib).
 
 ## Agent Commands

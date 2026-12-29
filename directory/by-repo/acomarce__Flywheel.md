@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6b80194cc881335515493abd9271bf1d132baf33`
 - **Formal Proof Files:** `14` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/acomarce__Flywheel.jsonl.gz` (458 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `652.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-10-22T02:53:07Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `db61c17cfb347505fda0a4c82289cf05ed96e430`
 - **Formal Proof Files:** `34` (out of `56` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-1901-08334-overcomplete-independent-compon-synthesis.jsonl.gz` (751 B)
-- **Upstream Git Size:** `705.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `710.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T18:11:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Recovery Threshold Orders for the OverICA Semidefinite Program.
 

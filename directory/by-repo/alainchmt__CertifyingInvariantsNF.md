@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6c035d7123819ad79b3f37dfe27f5cdb2b658dad`
 - **Formal Proof Files:** `11,394` (out of `11,403` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alainchmt__CertifyingInvariantsNF.jsonl.gz` (95.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `201.31 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-12-17T11:29:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

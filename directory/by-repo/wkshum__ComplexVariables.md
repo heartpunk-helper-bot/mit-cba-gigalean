@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9ece07429716e05b376d5af44c926f1f764937a8`
 - **Formal Proof Files:** `27` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wkshum__ComplexVariables.jsonl.gz` (646 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `6.49 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-08-10T04:23:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

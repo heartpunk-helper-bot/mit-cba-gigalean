@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/JosiahPark/steklov-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1ed689f183b8453aac09250831057e5912316a5e`
-- **Formal Proof Files:** `300` (out of `380` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `614d1b94b2878f12cfa28b3217f3969906a318e7`
+- **Formal Proof Files:** `301` (out of `381` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JosiahPark__steklov-lean.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `9.38 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T09:13:18Z`
+- **Upstream Git Size:** `9.67 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T23:24:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch JosiahPark/steklov-lean --dest .cache/checkout
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`analysis`](../by-domain/analysis.md) | 279 |
+| [`analysis`](../by-domain/analysis.md) | 280 |
 | [`number-theory`](../by-domain/number-theory.md) | 9 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 8 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 2 |
@@ -28,7 +28,7 @@ python3 scripts/gigalean.py fetch JosiahPark/steklov-lean --dest .cache/checkout
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `analysis` | `SteklovAudit` | 278 |
+| `analysis` | `SteklovAudit` | 279 |
 | `number-theory` | `SteklovAudit` | 9 |
 | `geometry-topology` | `SteklovAudit` | 8 |
 | `optimization-numerical` | `SteklovAudit` | 2 |
@@ -38,16 +38,16 @@ python3 scripts/gigalean.py fetch JosiahPark/steklov-lean --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`SteklovAudit.lean`](https://github.com/JosiahPark/steklov-lean/blob/1ed689f183b8453aac09250831057e5912316a5e/SteklovAudit.lean)
-- `analysis`: [`SteklovAudit/AbstractHSDefect.lean`](https://github.com/JosiahPark/steklov-lean/blob/1ed689f183b8453aac09250831057e5912316a5e/SteklovAudit/AbstractHSDefect.lean)
-- `analysis`: [`SteklovAudit/AbstractHSDefectClosed.lean`](https://github.com/JosiahPark/steklov-lean/blob/1ed689f183b8453aac09250831057e5912316a5e/SteklovAudit/AbstractHSDefectClosed.lean)
-- `combinatorics`: [`SteklovAudit/PermutationExactTransfer.lean`](https://github.com/JosiahPark/steklov-lean/blob/1ed689f183b8453aac09250831057e5912316a5e/SteklovAudit/PermutationExactTransfer.lean)
-- `geometry-topology`: [`SteklovAudit/AffineCutoffTail.lean`](https://github.com/JosiahPark/steklov-lean/blob/1ed689f183b8453aac09250831057e5912316a5e/SteklovAudit/AffineCutoffTail.lean)
-- `geometry-topology`: [`SteklovAudit/AffineEigenbasisWitness.lean`](https://github.com/JosiahPark/steklov-lean/blob/1ed689f183b8453aac09250831057e5912316a5e/SteklovAudit/AffineEigenbasisWitness.lean)
-- `geometry-topology`: [`SteklovAudit/AffineFullTrace.lean`](https://github.com/JosiahPark/steklov-lean/blob/1ed689f183b8453aac09250831057e5912316a5e/SteklovAudit/AffineFullTrace.lean)
-- `information-game-theory`: [`SteklovAudit/WedgeChannel.lean`](https://github.com/JosiahPark/steklov-lean/blob/1ed689f183b8453aac09250831057e5912316a5e/SteklovAudit/WedgeChannel.lean)
-- `number-theory`: [`SteklovAudit/PartitionAdaptedRadius.lean`](https://github.com/JosiahPark/steklov-lean/blob/1ed689f183b8453aac09250831057e5912316a5e/SteklovAudit/PartitionAdaptedRadius.lean)
-- `number-theory`: [`SteklovAudit/PartitionAreaAdditivity.lean`](https://github.com/JosiahPark/steklov-lean/blob/1ed689f183b8453aac09250831057e5912316a5e/SteklovAudit/PartitionAreaAdditivity.lean)
-- `number-theory`: [`SteklovAudit/PartitionEdgeArea.lean`](https://github.com/JosiahPark/steklov-lean/blob/1ed689f183b8453aac09250831057e5912316a5e/SteklovAudit/PartitionEdgeArea.lean)
-- `optimization-numerical`: [`SteklovAudit/Section11ShiftBudgetOptimization.lean`](https://github.com/JosiahPark/steklov-lean/blob/1ed689f183b8453aac09250831057e5912316a5e/SteklovAudit/Section11ShiftBudgetOptimization.lean)
-- `optimization-numerical`: [`SteklovAudit/TriangleQuadrature.lean`](https://github.com/JosiahPark/steklov-lean/blob/1ed689f183b8453aac09250831057e5912316a5e/SteklovAudit/TriangleQuadrature.lean)
+- `analysis`: [`SteklovAudit.lean`](https://github.com/JosiahPark/steklov-lean/blob/614d1b94b2878f12cfa28b3217f3969906a318e7/SteklovAudit.lean)
+- `analysis`: [`SteklovAudit/AbstractHSDefect.lean`](https://github.com/JosiahPark/steklov-lean/blob/614d1b94b2878f12cfa28b3217f3969906a318e7/SteklovAudit/AbstractHSDefect.lean)
+- `analysis`: [`SteklovAudit/AbstractHSDefectClosed.lean`](https://github.com/JosiahPark/steklov-lean/blob/614d1b94b2878f12cfa28b3217f3969906a318e7/SteklovAudit/AbstractHSDefectClosed.lean)
+- `combinatorics`: [`SteklovAudit/PermutationExactTransfer.lean`](https://github.com/JosiahPark/steklov-lean/blob/614d1b94b2878f12cfa28b3217f3969906a318e7/SteklovAudit/PermutationExactTransfer.lean)
+- `geometry-topology`: [`SteklovAudit/AffineCutoffTail.lean`](https://github.com/JosiahPark/steklov-lean/blob/614d1b94b2878f12cfa28b3217f3969906a318e7/SteklovAudit/AffineCutoffTail.lean)
+- `geometry-topology`: [`SteklovAudit/AffineEigenbasisWitness.lean`](https://github.com/JosiahPark/steklov-lean/blob/614d1b94b2878f12cfa28b3217f3969906a318e7/SteklovAudit/AffineEigenbasisWitness.lean)
+- `geometry-topology`: [`SteklovAudit/AffineFullTrace.lean`](https://github.com/JosiahPark/steklov-lean/blob/614d1b94b2878f12cfa28b3217f3969906a318e7/SteklovAudit/AffineFullTrace.lean)
+- `information-game-theory`: [`SteklovAudit/WedgeChannel.lean`](https://github.com/JosiahPark/steklov-lean/blob/614d1b94b2878f12cfa28b3217f3969906a318e7/SteklovAudit/WedgeChannel.lean)
+- `number-theory`: [`SteklovAudit/PartitionAdaptedRadius.lean`](https://github.com/JosiahPark/steklov-lean/blob/614d1b94b2878f12cfa28b3217f3969906a318e7/SteklovAudit/PartitionAdaptedRadius.lean)
+- `number-theory`: [`SteklovAudit/PartitionAreaAdditivity.lean`](https://github.com/JosiahPark/steklov-lean/blob/614d1b94b2878f12cfa28b3217f3969906a318e7/SteklovAudit/PartitionAreaAdditivity.lean)
+- `number-theory`: [`SteklovAudit/PartitionEdgeArea.lean`](https://github.com/JosiahPark/steklov-lean/blob/614d1b94b2878f12cfa28b3217f3969906a318e7/SteklovAudit/PartitionEdgeArea.lean)
+- `optimization-numerical`: [`SteklovAudit/Section11ShiftBudgetOptimization.lean`](https://github.com/JosiahPark/steklov-lean/blob/614d1b94b2878f12cfa28b3217f3969906a318e7/SteklovAudit/Section11ShiftBudgetOptimization.lean)
+- `optimization-numerical`: [`SteklovAudit/TriangleQuadrature.lean`](https://github.com/JosiahPark/steklov-lean/blob/614d1b94b2878f12cfa28b3217f3969906a318e7/SteklovAudit/TriangleQuadrature.lean)

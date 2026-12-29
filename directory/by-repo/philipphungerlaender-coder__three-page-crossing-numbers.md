@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a680089da89749a05bab7d8dbd8f35cbfd74089f`
 - **Formal Proof Files:** `1,830` (out of `2,041` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/philipphungerlaender-coder__three-page-crossing-numbers.jsonl.gz` (14.1 KB)
-- **Upstream Git Size:** `59.00 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `59.44 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T18:05:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

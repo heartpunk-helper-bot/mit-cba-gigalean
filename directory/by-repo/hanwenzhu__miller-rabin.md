@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `13` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hanwenzhu__miller-rabin.jsonl.gz` (437 B)
 - **Upstream Git Size:** `189.0 KB` | **Stars:** `8` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2026-11-09T18:44:09Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2026-12-28T18:43:35Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jamiebullock/LibXtract
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`develop`):** `65183e8fc0c50a589c1c25d2d1984ffd80135b6c`
-- **Formal Proof Files:** `210` (out of `1,155` total files; `truncated: false`)
+- **Pinned Commit (`develop`):** `ebbd71ace6bebf49bf2b8dfac15e532be2327fe8`
+- **Formal Proof Files:** `210` (out of `1,158` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jamiebullock__LibXtract.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `31.38 MB` | **Stars:** `234` | **License:** `Zlib`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:44:49Z`
+- **Upstream Git Size:** `45.14 MB` | **Stars:** `234` | **License:** `Zlib`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:48:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -35,16 +35,16 @@ python3 scripts/gigalean.py fetch jamiebullock/LibXtract --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`spec/XtractSpec/Fourier.lean`](https://github.com/jamiebullock/LibXtract/blob/65183e8fc0c50a589c1c25d2d1984ffd80135b6c/spec/XtractSpec/Fourier.lean)
-- `analysis`: [`spec/XtractSpec/HarmonicProduct.lean`](https://github.com/jamiebullock/LibXtract/blob/65183e8fc0c50a589c1c25d2d1984ffd80135b6c/spec/XtractSpec/HarmonicProduct.lean)
-- `analysis`: [`spec/XtractSpec/Records/Fourier.lean`](https://github.com/jamiebullock/LibXtract/blob/65183e8fc0c50a589c1c25d2d1984ffd80135b6c/spec/XtractSpec/Records/Fourier.lean)
-- `combinatorics`: [`spec/XtractSpec/Records/PermutationEntropy.lean`](https://github.com/jamiebullock/LibXtract/blob/65183e8fc0c50a589c1c25d2d1984ffd80135b6c/spec/XtractSpec/Records/PermutationEntropy.lean)
-- `formalized-papers-general`: [`spec/XtractSpec.lean`](https://github.com/jamiebullock/LibXtract/blob/65183e8fc0c50a589c1c25d2d1984ffd80135b6c/spec/XtractSpec.lean)
-- `formalized-papers-general`: [`spec/XtractSpec/Axioms.lean`](https://github.com/jamiebullock/LibXtract/blob/65183e8fc0c50a589c1c25d2d1984ffd80135b6c/spec/XtractSpec/Axioms.lean)
-- `formalized-papers-general`: [`spec/XtractSpec/Bands.lean`](https://github.com/jamiebullock/LibXtract/blob/65183e8fc0c50a589c1c25d2d1984ffd80135b6c/spec/XtractSpec/Bands.lean)
-- `information-game-theory`: [`spec/XtractSpec/Entropy.lean`](https://github.com/jamiebullock/LibXtract/blob/65183e8fc0c50a589c1c25d2d1984ffd80135b6c/spec/XtractSpec/Entropy.lean)
-- `information-game-theory`: [`spec/XtractSpec/Records/Entropy.lean`](https://github.com/jamiebullock/LibXtract/blob/65183e8fc0c50a589c1c25d2d1984ffd80135b6c/spec/XtractSpec/Records/Entropy.lean)
-- `information-game-theory`: [`spec/XtractSpec/Records/SpectralEntropy.lean`](https://github.com/jamiebullock/LibXtract/blob/65183e8fc0c50a589c1c25d2d1984ffd80135b6c/spec/XtractSpec/Records/SpectralEntropy.lean)
-- `measure-dynamics`: [`spec/XtractSpec/Fractal.lean`](https://github.com/jamiebullock/LibXtract/blob/65183e8fc0c50a589c1c25d2d1984ffd80135b6c/spec/XtractSpec/Fractal.lean)
-- `measure-dynamics`: [`spec/XtractSpec/Records/Fractal.lean`](https://github.com/jamiebullock/LibXtract/blob/65183e8fc0c50a589c1c25d2d1984ffd80135b6c/spec/XtractSpec/Records/Fractal.lean)
-- `measure-dynamics`: [`spec/XtractSpec/Records/FractalLarge.lean`](https://github.com/jamiebullock/LibXtract/blob/65183e8fc0c50a589c1c25d2d1984ffd80135b6c/spec/XtractSpec/Records/FractalLarge.lean)
+- `analysis`: [`spec/XtractSpec/Fourier.lean`](https://github.com/jamiebullock/LibXtract/blob/ebbd71ace6bebf49bf2b8dfac15e532be2327fe8/spec/XtractSpec/Fourier.lean)
+- `analysis`: [`spec/XtractSpec/HarmonicProduct.lean`](https://github.com/jamiebullock/LibXtract/blob/ebbd71ace6bebf49bf2b8dfac15e532be2327fe8/spec/XtractSpec/HarmonicProduct.lean)
+- `analysis`: [`spec/XtractSpec/Records/Fourier.lean`](https://github.com/jamiebullock/LibXtract/blob/ebbd71ace6bebf49bf2b8dfac15e532be2327fe8/spec/XtractSpec/Records/Fourier.lean)
+- `combinatorics`: [`spec/XtractSpec/Records/PermutationEntropy.lean`](https://github.com/jamiebullock/LibXtract/blob/ebbd71ace6bebf49bf2b8dfac15e532be2327fe8/spec/XtractSpec/Records/PermutationEntropy.lean)
+- `formalized-papers-general`: [`spec/XtractSpec.lean`](https://github.com/jamiebullock/LibXtract/blob/ebbd71ace6bebf49bf2b8dfac15e532be2327fe8/spec/XtractSpec.lean)
+- `formalized-papers-general`: [`spec/XtractSpec/Axioms.lean`](https://github.com/jamiebullock/LibXtract/blob/ebbd71ace6bebf49bf2b8dfac15e532be2327fe8/spec/XtractSpec/Axioms.lean)
+- `formalized-papers-general`: [`spec/XtractSpec/Bands.lean`](https://github.com/jamiebullock/LibXtract/blob/ebbd71ace6bebf49bf2b8dfac15e532be2327fe8/spec/XtractSpec/Bands.lean)
+- `information-game-theory`: [`spec/XtractSpec/Entropy.lean`](https://github.com/jamiebullock/LibXtract/blob/ebbd71ace6bebf49bf2b8dfac15e532be2327fe8/spec/XtractSpec/Entropy.lean)
+- `information-game-theory`: [`spec/XtractSpec/Records/Entropy.lean`](https://github.com/jamiebullock/LibXtract/blob/ebbd71ace6bebf49bf2b8dfac15e532be2327fe8/spec/XtractSpec/Records/Entropy.lean)
+- `information-game-theory`: [`spec/XtractSpec/Records/SpectralEntropy.lean`](https://github.com/jamiebullock/LibXtract/blob/ebbd71ace6bebf49bf2b8dfac15e532be2327fe8/spec/XtractSpec/Records/SpectralEntropy.lean)
+- `measure-dynamics`: [`spec/XtractSpec/Fractal.lean`](https://github.com/jamiebullock/LibXtract/blob/ebbd71ace6bebf49bf2b8dfac15e532be2327fe8/spec/XtractSpec/Fractal.lean)
+- `measure-dynamics`: [`spec/XtractSpec/Records/Fractal.lean`](https://github.com/jamiebullock/LibXtract/blob/ebbd71ace6bebf49bf2b8dfac15e532be2327fe8/spec/XtractSpec/Records/Fractal.lean)
+- `measure-dynamics`: [`spec/XtractSpec/Records/FractalLarge.lean`](https://github.com/jamiebullock/LibXtract/blob/ebbd71ace6bebf49bf2b8dfac15e532be2327fe8/spec/XtractSpec/Records/FractalLarge.lean)

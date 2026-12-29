@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `af9b63b6a51ffe6e750cd2563cb1577ae729a13f`
 - **Formal Proof Files:** `336` (out of `494` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kim-em__asm_extern.jsonl.gz` (4.0 KB)
-- **Upstream Git Size:** `4.57 MB` | **Stars:** `14` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `4.57 MB` | **Stars:** `16` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-23T06:06:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

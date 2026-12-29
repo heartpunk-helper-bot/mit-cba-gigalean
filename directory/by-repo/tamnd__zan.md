@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/tamnd/zan
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fd170efd09d981b10f04a12c740bed988b2112c5`
-- **Formal Proof Files:** `594` (out of `4,241` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c3ce9e71fd2a2a90e7e0e50fa0e8505a7ca49d80`
+- **Formal Proof Files:** `594` (out of `4,252` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tamnd__zan.jsonl.gz` (5.5 KB)
-- **Upstream Git Size:** `5.47 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:58:24Z`
+- **Upstream Git Size:** `5.62 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:22:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,10 +32,10 @@ python3 scripts/gigalean.py fetch tamnd/zan --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`crates/zan-hash/tests/fixtures/taocp/TAOCP/Basic.lean`](https://github.com/tamnd/zan/blob/fd170efd09d981b10f04a12c740bed988b2112c5/crates/zan-hash/tests/fixtures/taocp/TAOCP/Basic.lean)
-- `measure-dynamics`: [`crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.32.0/Mathlib/MeasureTheory/Measure/Typeclasses/NoAtoms.lean`](https://github.com/tamnd/zan/blob/fd170efd09d981b10f04a12c740bed988b2112c5/crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.32.0/Mathlib/MeasureTheory/Measure/Typeclasses/NoAtoms.lean)
-- `measure-dynamics`: [`crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.32.2/Mathlib/MeasureTheory/Measure/Typeclasses/NoAtoms.lean`](https://github.com/tamnd/zan/blob/fd170efd09d981b10f04a12c740bed988b2112c5/crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.32.2/Mathlib/MeasureTheory/Measure/Typeclasses/NoAtoms.lean)
-- `measure-dynamics`: [`crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.33.0/Mathlib/MeasureTheory/Measure/Typeclasses/NoAtoms.lean`](https://github.com/tamnd/zan/blob/fd170efd09d981b10f04a12c740bed988b2112c5/crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.33.0/Mathlib/MeasureTheory/Measure/Typeclasses/NoAtoms.lean)
-- `tactics-meta-infrastructure`: [`.github/lake-diff/t1/lakefile.lean`](https://github.com/tamnd/zan/blob/fd170efd09d981b10f04a12c740bed988b2112c5/.github/lake-diff/t1/lakefile.lean)
-- `tactics-meta-infrastructure`: [`crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.30.0/Cache/Hashing.lean`](https://github.com/tamnd/zan/blob/fd170efd09d981b10f04a12c740bed988b2112c5/crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.30.0/Cache/Hashing.lean)
-- `tactics-meta-infrastructure`: [`crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.30.0/Cache/IO.lean`](https://github.com/tamnd/zan/blob/fd170efd09d981b10f04a12c740bed988b2112c5/crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.30.0/Cache/IO.lean)
+- `computer-science-verification`: [`crates/zan-hash/tests/fixtures/taocp/TAOCP/Basic.lean`](https://github.com/tamnd/zan/blob/c3ce9e71fd2a2a90e7e0e50fa0e8505a7ca49d80/crates/zan-hash/tests/fixtures/taocp/TAOCP/Basic.lean)
+- `measure-dynamics`: [`crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.32.0/Mathlib/MeasureTheory/Measure/Typeclasses/NoAtoms.lean`](https://github.com/tamnd/zan/blob/c3ce9e71fd2a2a90e7e0e50fa0e8505a7ca49d80/crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.32.0/Mathlib/MeasureTheory/Measure/Typeclasses/NoAtoms.lean)
+- `measure-dynamics`: [`crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.32.2/Mathlib/MeasureTheory/Measure/Typeclasses/NoAtoms.lean`](https://github.com/tamnd/zan/blob/c3ce9e71fd2a2a90e7e0e50fa0e8505a7ca49d80/crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.32.2/Mathlib/MeasureTheory/Measure/Typeclasses/NoAtoms.lean)
+- `measure-dynamics`: [`crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.33.0/Mathlib/MeasureTheory/Measure/Typeclasses/NoAtoms.lean`](https://github.com/tamnd/zan/blob/c3ce9e71fd2a2a90e7e0e50fa0e8505a7ca49d80/crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.33.0/Mathlib/MeasureTheory/Measure/Typeclasses/NoAtoms.lean)
+- `tactics-meta-infrastructure`: [`.github/lake-diff/t1/lakefile.lean`](https://github.com/tamnd/zan/blob/c3ce9e71fd2a2a90e7e0e50fa0e8505a7ca49d80/.github/lake-diff/t1/lakefile.lean)
+- `tactics-meta-infrastructure`: [`crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.30.0/Cache/Hashing.lean`](https://github.com/tamnd/zan/blob/c3ce9e71fd2a2a90e7e0e50fa0e8505a7ca49d80/crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.30.0/Cache/Hashing.lean)
+- `tactics-meta-infrastructure`: [`crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.30.0/Cache/IO.lean`](https://github.com/tamnd/zan/blob/c3ce9e71fd2a2a90e7e0e50fa0e8505a7ca49d80/crates/zan-cache-mathlib/tests/fixtures/cache-key/v4.30.0/Cache/IO.lean)

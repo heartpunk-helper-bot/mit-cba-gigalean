@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b6493074dd103ca32ea4f5e9b0bc9cb3a0379f2e`
 - **Formal Proof Files:** `52` (out of `62` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/logical-intelligence__erdos-unit-distance.jsonl.gz` (1021 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `321.0 KB` | **Stars:** `16` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-05-28T19:52:41Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.toml mathlib).
 
 ## Agent Commands

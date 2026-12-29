@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jvvk/mathematics
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `46a416ece3eb50de020005a28a73ed6a17e18ef1`
-- **Formal Proof Files:** `2,709` (out of `9,038` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/jvvk__mathematics.jsonl.gz` (32.3 KB)
-- **Upstream Git Size:** `190.32 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:23:10Z`
+- **Pinned Commit (`main`):** `ea203d93c50d3f09b400d6f9ef47c264005a3079`
+- **Formal Proof Files:** `2,826` (out of `9,257` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/jvvk__mathematics.jsonl.gz` (33.4 KB)
+- **Upstream Git Size:** `192.73 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:26:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch jvvk/mathematics --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2,709 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2,826 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
@@ -37,15 +37,15 @@ python3 scripts/gigalean.py fetch jvvk/mathematics --dest .cache/checkouts
 | `tactics-meta-infrastructure` | `slit-plane-catalan` | 43 |
 | `tactics-meta-infrastructure` | `descent-sets-inverse` | 42 |
 | `tactics-meta-infrastructure` | `three-row-pawns` | 42 |
+| `tactics-meta-infrastructure` | `two-valued-matrix-groups` | 35 |
 | `tactics-meta-infrastructure` | `n-times-sigma` | 34 |
 | `tactics-meta-infrastructure` | `hall-littlewood-three-rows` | 33 |
 | `tactics-meta-infrastructure` | `two-triangulations-hull` | 33 |
 | `tactics-meta-infrastructure` | `contact-tracing-reproduction-number` | 32 |
-| `tactics-meta-infrastructure` | `shuffle-anti-squares` | 31 |
-| `tactics-meta-infrastructure` | `fences-orbit-maximisers` | 29 |
+| `tactics-meta-infrastructure` | `five-cell-animals` | 31 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`albus-two-heaps/lean/CheckClaims.lean`](https://github.com/jvvk/mathematics/blob/46a416ece3eb50de020005a28a73ed6a17e18ef1/albus-two-heaps/lean/CheckClaims.lean)
-- `tactics-meta-infrastructure`: [`albus-two-heaps/lean/LeanProofs.lean`](https://github.com/jvvk/mathematics/blob/46a416ece3eb50de020005a28a73ed6a17e18ef1/albus-two-heaps/lean/LeanProofs.lean)
-- `tactics-meta-infrastructure`: [`albus-two-heaps/lean/LeanProofs/Albus.lean`](https://github.com/jvvk/mathematics/blob/46a416ece3eb50de020005a28a73ed6a17e18ef1/albus-two-heaps/lean/LeanProofs/Albus.lean)
+- `tactics-meta-infrastructure`: [`albus-two-heaps/lean/CheckClaims.lean`](https://github.com/jvvk/mathematics/blob/ea203d93c50d3f09b400d6f9ef47c264005a3079/albus-two-heaps/lean/CheckClaims.lean)
+- `tactics-meta-infrastructure`: [`albus-two-heaps/lean/LeanProofs.lean`](https://github.com/jvvk/mathematics/blob/ea203d93c50d3f09b400d6f9ef47c264005a3079/albus-two-heaps/lean/LeanProofs.lean)
+- `tactics-meta-infrastructure`: [`albus-two-heaps/lean/LeanProofs/Albus.lean`](https://github.com/jvvk/mathematics/blob/ea203d93c50d3f09b400d6f9ef47c264005a3079/albus-two-heaps/lean/LeanProofs/Albus.lean)

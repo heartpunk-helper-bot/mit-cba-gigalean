@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f052cd998e7413ae92d92eff39eecb0c81459907`
 - **Formal Proof Files:** `94` (out of `107` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/opencompl__EffectSSA.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `752.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-09-09T20:17:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

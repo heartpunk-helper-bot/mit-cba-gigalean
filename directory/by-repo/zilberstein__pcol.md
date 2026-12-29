@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `91d5445359da950694c68129b07342ececc4f749`
 - **Formal Proof Files:** `27` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zilberstein__pcol.jsonl.gz` (559 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.16.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `385.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.16.0` | **Last Pushed:** `2026-04-14T19:20:18Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

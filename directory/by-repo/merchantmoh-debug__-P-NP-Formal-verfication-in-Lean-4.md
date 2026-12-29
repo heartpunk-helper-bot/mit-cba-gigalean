@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `253a16d081176c6a62fb34f09f37445b3e08d435`
 - **Formal Proof Files:** `29` (out of `113` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/merchantmoh-debug__-P-NP-Formal-verfication-in-Lean-4.jsonl.gz` (605 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `792.0 KB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-02-19T08:43:39Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

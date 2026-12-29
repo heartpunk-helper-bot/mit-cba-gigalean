@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `96f2dcb1d0416dc6878708a1ff0ec676bcb8f62f`
 - **Formal Proof Files:** `200` (out of `2,259` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mizopl__we-star.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `89.66 MB` | **Stars:** `3` | **License:** `MIT`
+- **Upstream Git Size:** `89.66 MB` | **Stars:** `4` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T01:16:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

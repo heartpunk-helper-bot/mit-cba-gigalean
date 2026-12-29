@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `114417809e5497bb7a58f322751815edf21b2fb1`
 - **Formal Proof Files:** `27` (out of `55` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/glebourh-bzh__Morita-Equivalence.jsonl.gz` (574 B)
-- **Upstream Git Size:** `2.14 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-28T16:59:10Z`
+- **Upstream Git Size:** `2.15 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-28T18:21:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

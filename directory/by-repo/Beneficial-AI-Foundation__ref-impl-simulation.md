@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e2ba0c66bd0e0825929abc9708a2e20a206e2224`
 - **Formal Proof Files:** `229` (out of `647` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Beneficial-AI-Foundation__ref-impl-simulation.jsonl.gz` (3.0 KB)
-- **Upstream Git Size:** `4.75 MB` | **Stars:** `2` | **License:** `MIT`
+- **Upstream Git Size:** `4.71 MB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:29:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

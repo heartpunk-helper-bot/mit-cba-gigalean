@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/libdither/disp
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6e61b34a11ad5ea4cf7fdf16cd2680853c48632d`
-- **Formal Proof Files:** `50` (out of `2,828` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/libdither__disp.jsonl.gz` (713 B)
-- **Upstream Git Size:** `30.56 MB` | **Stars:** `42` | **License:** `Unlicense`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T15:52:03Z`
+- **Pinned Commit (`main`):** `ac1538dc0e2f8d615c8b35659a9e4aa0bd806fd2`
+- **Formal Proof Files:** `65` (out of `2,947` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/libdither__disp.jsonl.gz` (945 B)
+- **Upstream Git Size:** `35.06 MB` | **Stars:** `42` | **License:** `Unlicense`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:24:10Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,8 +18,8 @@ python3 scripts/gigalean.py fetch libdither/disp --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 35 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 28 |
-| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 20 |
 | [`algebra`](../by-domain/algebra.md) | 2 |
 
 ## Top Subareas
@@ -27,15 +27,16 @@ python3 scripts/gigalean.py fetch libdither/disp --dest .cache/checkouts
 |---|---|---:|
 | `tactics-meta-infrastructure` | `core` | 28 |
 | `hardware-circuits-zk` | `archive` | 20 |
+| `hardware-circuits-zk` | `bench` | 15 |
 | `algebra` | `archive` | 2 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`archive/research/linear-ic-net/ideal/dump_old.lean`](https://github.com/libdither/disp/blob/6e61b34a11ad5ea4cf7fdf16cd2680853c48632d/archive/research/linear-ic-net/ideal/dump_old.lean)
-- `algebra`: [`archive/research/linear-ic-net/lean/Ideal.lean`](https://github.com/libdither/disp/blob/6e61b34a11ad5ea4cf7fdf16cd2680853c48632d/archive/research/linear-ic-net/lean/Ideal.lean)
-- `hardware-circuits-zk`: [`archive/research/linear-ic-net/lean/Basic.lean`](https://github.com/libdither/disp/blob/6e61b34a11ad5ea4cf7fdf16cd2680853c48632d/archive/research/linear-ic-net/lean/Basic.lean)
-- `hardware-circuits-zk`: [`archive/research/linear-ic-net/lean/Check.lean`](https://github.com/libdither/disp/blob/6e61b34a11ad5ea4cf7fdf16cd2680853c48632d/archive/research/linear-ic-net/lean/Check.lean)
-- `hardware-circuits-zk`: [`archive/research/linear-ic-net/lean/Checked.lean`](https://github.com/libdither/disp/blob/6e61b34a11ad5ea4cf7fdf16cd2680853c48632d/archive/research/linear-ic-net/lean/Checked.lean)
-- `tactics-meta-infrastructure`: [`core/lean/Equivalence.lean`](https://github.com/libdither/disp/blob/6e61b34a11ad5ea4cf7fdf16cd2680853c48632d/core/lean/Equivalence.lean)
-- `tactics-meta-infrastructure`: [`core/lean/ExtProofs.lean`](https://github.com/libdither/disp/blob/6e61b34a11ad5ea4cf7fdf16cd2680853c48632d/core/lean/ExtProofs.lean)
-- `tactics-meta-infrastructure`: [`core/lean/ExtSpec.lean`](https://github.com/libdither/disp/blob/6e61b34a11ad5ea4cf7fdf16cd2680853c48632d/core/lean/ExtSpec.lean)
+- `algebra`: [`archive/research/linear-ic-net/ideal/dump_old.lean`](https://github.com/libdither/disp/blob/ac1538dc0e2f8d615c8b35659a9e4aa0bd806fd2/archive/research/linear-ic-net/ideal/dump_old.lean)
+- `algebra`: [`archive/research/linear-ic-net/lean/Ideal.lean`](https://github.com/libdither/disp/blob/ac1538dc0e2f8d615c8b35659a9e4aa0bd806fd2/archive/research/linear-ic-net/lean/Ideal.lean)
+- `hardware-circuits-zk`: [`archive/research/linear-ic-net/lean/Basic.lean`](https://github.com/libdither/disp/blob/ac1538dc0e2f8d615c8b35659a9e4aa0bd806fd2/archive/research/linear-ic-net/lean/Basic.lean)
+- `hardware-circuits-zk`: [`archive/research/linear-ic-net/lean/Check.lean`](https://github.com/libdither/disp/blob/ac1538dc0e2f8d615c8b35659a9e4aa0bd806fd2/archive/research/linear-ic-net/lean/Check.lean)
+- `hardware-circuits-zk`: [`archive/research/linear-ic-net/lean/Checked.lean`](https://github.com/libdither/disp/blob/ac1538dc0e2f8d615c8b35659a9e4aa0bd806fd2/archive/research/linear-ic-net/lean/Checked.lean)
+- `tactics-meta-infrastructure`: [`core/lean/Equivalence.lean`](https://github.com/libdither/disp/blob/ac1538dc0e2f8d615c8b35659a9e4aa0bd806fd2/core/lean/Equivalence.lean)
+- `tactics-meta-infrastructure`: [`core/lean/ExtProofs.lean`](https://github.com/libdither/disp/blob/ac1538dc0e2f8d615c8b35659a9e4aa0bd806fd2/core/lean/ExtProofs.lean)
+- `tactics-meta-infrastructure`: [`core/lean/ExtSpec.lean`](https://github.com/libdither/disp/blob/ac1538dc0e2f8d615c8b35659a9e4aa0bd806fd2/core/lean/ExtSpec.lean)

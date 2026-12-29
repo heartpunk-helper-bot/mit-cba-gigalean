@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `62db01af9388dc1d9b56b66d6674f4c09b2318a2`
 - **Formal Proof Files:** `23,560` (out of `23,571` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/frenzymath__PoincareConjecture.jsonl.gz` (309.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `93.00 MB` | **Stars:** `16` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-10-05T02:14:47Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.toml mathlib).
 
 ## Agent Commands

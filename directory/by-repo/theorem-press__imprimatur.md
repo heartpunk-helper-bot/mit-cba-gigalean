@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `214` (out of `647` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/theorem-press__imprimatur.jsonl.gz` (2.8 KB)
 - **Upstream Git Size:** `18.86 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T11:46:08Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T00:17:28Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

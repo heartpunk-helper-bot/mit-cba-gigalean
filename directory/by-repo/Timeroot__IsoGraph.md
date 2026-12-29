@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7cfa23706dd70245805ec157686049851c8372f1`
 - **Formal Proof Files:** `156` (out of `164` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Timeroot__IsoGraph.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.08 MB` | **Stars:** `8` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-09-02T13:36:14Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.toml mathlib).
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `79` (out of `281` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/posix4e__mailvault.jsonl.gz` (1.0 KB)
 - **Upstream Git Size:** `2.02 MB` | **Stars:** `1` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T15:14:23Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T21:21:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

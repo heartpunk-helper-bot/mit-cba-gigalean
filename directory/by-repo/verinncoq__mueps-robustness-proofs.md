@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0d30a4f642d207d1eef7870b9f19d7279f2cb67f`
 - **Formal Proof Files:** `92` (out of `129` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/verinncoq__mueps-robustness-proofs.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.20 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-11T20:51:49Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

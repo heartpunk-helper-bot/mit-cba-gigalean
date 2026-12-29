@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0c3c01f64b6e935e75cf9cb53061a0ae8605489e`
 - **Formal Proof Files:** `141` (out of `225` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RSoulatIOHK__Dion.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.55 MB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-04-08T13:03:11Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

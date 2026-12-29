@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `dd789a0484832e82dcaa94199d5acf7f7cf3c06d`
 - **Formal Proof Files:** `1,935` (out of `18,547` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mbackschat__a12-kernel-lean.jsonl.gz` (21.0 KB)
-- **Upstream Git Size:** `44.35 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `45.95 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-28T18:16:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

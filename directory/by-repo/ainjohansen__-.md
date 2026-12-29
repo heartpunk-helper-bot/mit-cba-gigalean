@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `064ab5d4d1c67f71f43a4e61aa68cffe3b7481e2`
 - **Formal Proof Files:** `182` (out of `249` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ainjohansen__-.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `26.86 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T02:37:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

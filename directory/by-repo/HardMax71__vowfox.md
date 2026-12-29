@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/HardMax71/vowfox
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c89aa4a6cf97ecb291a5b64742bd6036458b0216`
+- **Pinned Commit (`main`):** `b4db920fed6efdab995425366ae2d8ff35c3eba3`
 - **Formal Proof Files:** `161` (out of `360` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HardMax71__vowfox.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `1.31 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T16:49:57Z`
+- **Upstream Git Size:** `1.40 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T19:08:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -41,16 +41,16 @@ python3 scripts/gigalean.py fetch HardMax71/vowfox --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Fox/Decision/Boolean.lean`](https://github.com/HardMax71/vowfox/blob/c89aa4a6cf97ecb291a5b64742bd6036458b0216/Fox/Decision/Boolean.lean)
-- `algebra`: [`tests/FieldTests.lean`](https://github.com/HardMax71/vowfox/blob/c89aa4a6cf97ecb291a5b64742bd6036458b0216/tests/FieldTests.lean)
-- `combinatorics`: [`Fox/Flow/Graph.lean`](https://github.com/HardMax71/vowfox/blob/c89aa4a6cf97ecb291a5b64742bd6036458b0216/Fox/Flow/Graph.lean)
-- `combinatorics`: [`Fox/Flow/Zone/Permutation.lean`](https://github.com/HardMax71/vowfox/blob/c89aa4a6cf97ecb291a5b64742bd6036458b0216/Fox/Flow/Zone/Permutation.lean)
-- `computer-science-verification`: [`Fox/Application.lean`](https://github.com/HardMax71/vowfox/blob/c89aa4a6cf97ecb291a5b64742bd6036458b0216/Fox/Application.lean)
-- `computer-science-verification`: [`Fox/Application/Audit.lean`](https://github.com/HardMax71/vowfox/blob/c89aa4a6cf97ecb291a5b64742bd6036458b0216/Fox/Application/Audit.lean)
-- `computer-science-verification`: [`Fox/Application/Delivery.lean`](https://github.com/HardMax71/vowfox/blob/c89aa4a6cf97ecb291a5b64742bd6036458b0216/Fox/Application/Delivery.lean)
-- `formalized-papers-general`: [`docs/examples/HandoffHost.lean`](https://github.com/HardMax71/vowfox/blob/c89aa4a6cf97ecb291a5b64742bd6036458b0216/docs/examples/HandoffHost.lean)
-- `linear-representation`: [`Fox/Flow/Zone/Matrix.lean`](https://github.com/HardMax71/vowfox/blob/c89aa4a6cf97ecb291a5b64742bd6036458b0216/Fox/Flow/Zone/Matrix.lean)
-- `measure-dynamics`: [`Fox/Application/Flow.lean`](https://github.com/HardMax71/vowfox/blob/c89aa4a6cf97ecb291a5b64742bd6036458b0216/Fox/Application/Flow.lean)
-- `measure-dynamics`: [`Fox/Application/FlowExtract.lean`](https://github.com/HardMax71/vowfox/blob/c89aa4a6cf97ecb291a5b64742bd6036458b0216/Fox/Application/FlowExtract.lean)
-- `measure-dynamics`: [`Fox/Application/FlowGenerate.lean`](https://github.com/HardMax71/vowfox/blob/c89aa4a6cf97ecb291a5b64742bd6036458b0216/Fox/Application/FlowGenerate.lean)
-- `probability-statistics`: [`tests/codegen/Random.lean`](https://github.com/HardMax71/vowfox/blob/c89aa4a6cf97ecb291a5b64742bd6036458b0216/tests/codegen/Random.lean)
+- `algebra`: [`Fox/Decision/Boolean.lean`](https://github.com/HardMax71/vowfox/blob/b4db920fed6efdab995425366ae2d8ff35c3eba3/Fox/Decision/Boolean.lean)
+- `algebra`: [`tests/FieldTests.lean`](https://github.com/HardMax71/vowfox/blob/b4db920fed6efdab995425366ae2d8ff35c3eba3/tests/FieldTests.lean)
+- `combinatorics`: [`Fox/Flow/Graph.lean`](https://github.com/HardMax71/vowfox/blob/b4db920fed6efdab995425366ae2d8ff35c3eba3/Fox/Flow/Graph.lean)
+- `combinatorics`: [`Fox/Flow/Zone/Permutation.lean`](https://github.com/HardMax71/vowfox/blob/b4db920fed6efdab995425366ae2d8ff35c3eba3/Fox/Flow/Zone/Permutation.lean)
+- `computer-science-verification`: [`Fox/Application.lean`](https://github.com/HardMax71/vowfox/blob/b4db920fed6efdab995425366ae2d8ff35c3eba3/Fox/Application.lean)
+- `computer-science-verification`: [`Fox/Application/Audit.lean`](https://github.com/HardMax71/vowfox/blob/b4db920fed6efdab995425366ae2d8ff35c3eba3/Fox/Application/Audit.lean)
+- `computer-science-verification`: [`Fox/Application/Delivery.lean`](https://github.com/HardMax71/vowfox/blob/b4db920fed6efdab995425366ae2d8ff35c3eba3/Fox/Application/Delivery.lean)
+- `formalized-papers-general`: [`docs/examples/HandoffHost.lean`](https://github.com/HardMax71/vowfox/blob/b4db920fed6efdab995425366ae2d8ff35c3eba3/docs/examples/HandoffHost.lean)
+- `linear-representation`: [`Fox/Flow/Zone/Matrix.lean`](https://github.com/HardMax71/vowfox/blob/b4db920fed6efdab995425366ae2d8ff35c3eba3/Fox/Flow/Zone/Matrix.lean)
+- `measure-dynamics`: [`Fox/Application/Flow.lean`](https://github.com/HardMax71/vowfox/blob/b4db920fed6efdab995425366ae2d8ff35c3eba3/Fox/Application/Flow.lean)
+- `measure-dynamics`: [`Fox/Application/FlowExtract.lean`](https://github.com/HardMax71/vowfox/blob/b4db920fed6efdab995425366ae2d8ff35c3eba3/Fox/Application/FlowExtract.lean)
+- `measure-dynamics`: [`Fox/Application/FlowGenerate.lean`](https://github.com/HardMax71/vowfox/blob/b4db920fed6efdab995425366ae2d8ff35c3eba3/Fox/Application/FlowGenerate.lean)
+- `probability-statistics`: [`tests/codegen/Random.lean`](https://github.com/HardMax71/vowfox/blob/b4db920fed6efdab995425366ae2d8ff35c3eba3/tests/codegen/Random.lean)

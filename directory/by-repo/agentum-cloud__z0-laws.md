@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/agentum-cloud/z0-laws
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `74815240846fa9b98c5802dc4315f0059aa7ed41`
-- **Formal Proof Files:** `111` (out of `122` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `f42821fac4bd2a9563255b1b8495dec63f80e045`
+- **Formal Proof Files:** `112` (out of `123` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/agentum-cloud__z0-laws.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `3.14 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T07:36:20Z`
+- **Upstream Git Size:** `3.19 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T20:23:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch agentum-cloud/z0-laws --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 95 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 96 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 14 |
 | [`algebra`](../by-domain/algebra.md) | 1 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 1 |
@@ -26,7 +26,7 @@ python3 scripts/gigalean.py fetch agentum-cloud/z0-laws --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `Z0laws` | 93 |
+| `tactics-meta-infrastructure` | `Z0laws` | 94 |
 | `measure-dynamics` | `Z0laws` | 14 |
 | `tactics-meta-infrastructure` | `Root` | 1 |
 | `algebra` | `Z0laws` | 1 |
@@ -35,11 +35,11 @@ python3 scripts/gigalean.py fetch agentum-cloud/z0-laws --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Z0laws/ModuleWrite.lean`](https://github.com/agentum-cloud/z0-laws/blob/74815240846fa9b98c5802dc4315f0059aa7ed41/Z0laws/ModuleWrite.lean)
-- `hardware-circuits-zk`: [`Z0laws/Pipeline.lean`](https://github.com/agentum-cloud/z0-laws/blob/74815240846fa9b98c5802dc4315f0059aa7ed41/Z0laws/Pipeline.lean)
-- `measure-dynamics`: [`Z0laws/Flow.lean`](https://github.com/agentum-cloud/z0-laws/blob/74815240846fa9b98c5802dc4315f0059aa7ed41/Z0laws/Flow.lean)
-- `measure-dynamics`: [`Z0laws/FlowAt.lean`](https://github.com/agentum-cloud/z0-laws/blob/74815240846fa9b98c5802dc4315f0059aa7ed41/Z0laws/FlowAt.lean)
-- `measure-dynamics`: [`Z0laws/FlowAuthority.lean`](https://github.com/agentum-cloud/z0-laws/blob/74815240846fa9b98c5802dc4315f0059aa7ed41/Z0laws/FlowAuthority.lean)
-- `tactics-meta-infrastructure`: [`Z0laws.lean`](https://github.com/agentum-cloud/z0-laws/blob/74815240846fa9b98c5802dc4315f0059aa7ed41/Z0laws.lean)
-- `tactics-meta-infrastructure`: [`Z0laws/Accounts.lean`](https://github.com/agentum-cloud/z0-laws/blob/74815240846fa9b98c5802dc4315f0059aa7ed41/Z0laws/Accounts.lean)
-- `tactics-meta-infrastructure`: [`Z0laws/Actions.lean`](https://github.com/agentum-cloud/z0-laws/blob/74815240846fa9b98c5802dc4315f0059aa7ed41/Z0laws/Actions.lean)
+- `algebra`: [`Z0laws/ModuleWrite.lean`](https://github.com/agentum-cloud/z0-laws/blob/f42821fac4bd2a9563255b1b8495dec63f80e045/Z0laws/ModuleWrite.lean)
+- `hardware-circuits-zk`: [`Z0laws/Pipeline.lean`](https://github.com/agentum-cloud/z0-laws/blob/f42821fac4bd2a9563255b1b8495dec63f80e045/Z0laws/Pipeline.lean)
+- `measure-dynamics`: [`Z0laws/Flow.lean`](https://github.com/agentum-cloud/z0-laws/blob/f42821fac4bd2a9563255b1b8495dec63f80e045/Z0laws/Flow.lean)
+- `measure-dynamics`: [`Z0laws/FlowAt.lean`](https://github.com/agentum-cloud/z0-laws/blob/f42821fac4bd2a9563255b1b8495dec63f80e045/Z0laws/FlowAt.lean)
+- `measure-dynamics`: [`Z0laws/FlowAuthority.lean`](https://github.com/agentum-cloud/z0-laws/blob/f42821fac4bd2a9563255b1b8495dec63f80e045/Z0laws/FlowAuthority.lean)
+- `tactics-meta-infrastructure`: [`Z0laws.lean`](https://github.com/agentum-cloud/z0-laws/blob/f42821fac4bd2a9563255b1b8495dec63f80e045/Z0laws.lean)
+- `tactics-meta-infrastructure`: [`Z0laws/Accounts.lean`](https://github.com/agentum-cloud/z0-laws/blob/f42821fac4bd2a9563255b1b8495dec63f80e045/Z0laws/Accounts.lean)
+- `tactics-meta-infrastructure`: [`Z0laws/Actions.lean`](https://github.com/agentum-cloud/z0-laws/blob/f42821fac4bd2a9563255b1b8495dec63f80e045/Z0laws/Actions.lean)
