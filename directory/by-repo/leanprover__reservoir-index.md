@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/reservoir-index
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `393f50de41fe5562a3c5b6bfab4d05c781e0c0cd`
-- **Formal Proof Files:** `27` (out of `3,681` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `19a57dd3209450e64444a1666c54d2cd9b7ed0c4`
+- **Formal Proof Files:** `27` (out of `3,689` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__reservoir-index.jsonl.gz` (613 B)
-- **Upstream Git Size:** `763.39 MB` | **Stars:** `10` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T19:24:30Z`
+- **Upstream Git Size:** `764.36 MB` | **Stars:** `10` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T04:14:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -41,8 +41,8 @@ python3 scripts/gigalean.py fetch leanprover/reservoir-index --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`lurk-lab/wasm.lean`](https://github.com/leanprover/reservoir-index/blob/393f50de41fe5562a3c5b6bfab4d05c781e0c0cd/lurk-lab/wasm.lean)
-- `formalized-papers-general`: [`adrienchampion/loadterms.lean`](https://github.com/leanprover/reservoir-index/blob/393f50de41fe5562a3c5b6bfab4d05c781e0c0cd/adrienchampion/loadterms.lean)
-- `formalized-papers-general`: [`anderssorby/sdl.lean`](https://github.com/leanprover/reservoir-index/blob/393f50de41fe5562a3c5b6bfab4d05c781e0c0cd/anderssorby/sdl.lean)
-- `formalized-papers-general`: [`argumentcomputer/blake3.lean`](https://github.com/leanprover/reservoir-index/blob/393f50de41fe5562a3c5b6bfab4d05c781e0c0cd/argumentcomputer/blake3.lean)
-- `hardware-circuits-zk`: [`lurk-lab/poseidon.lean`](https://github.com/leanprover/reservoir-index/blob/393f50de41fe5562a3c5b6bfab4d05c781e0c0cd/lurk-lab/poseidon.lean)
+- `computer-science-verification`: [`lurk-lab/wasm.lean`](https://github.com/leanprover/reservoir-index/blob/19a57dd3209450e64444a1666c54d2cd9b7ed0c4/lurk-lab/wasm.lean)
+- `formalized-papers-general`: [`adrienchampion/loadterms.lean`](https://github.com/leanprover/reservoir-index/blob/19a57dd3209450e64444a1666c54d2cd9b7ed0c4/adrienchampion/loadterms.lean)
+- `formalized-papers-general`: [`anderssorby/sdl.lean`](https://github.com/leanprover/reservoir-index/blob/19a57dd3209450e64444a1666c54d2cd9b7ed0c4/anderssorby/sdl.lean)
+- `formalized-papers-general`: [`argumentcomputer/blake3.lean`](https://github.com/leanprover/reservoir-index/blob/19a57dd3209450e64444a1666c54d2cd9b7ed0c4/argumentcomputer/blake3.lean)
+- `hardware-circuits-zk`: [`lurk-lab/poseidon.lean`](https://github.com/leanprover/reservoir-index/blob/19a57dd3209450e64444a1666c54d2cd9b7ed0c4/lurk-lab/poseidon.lean)

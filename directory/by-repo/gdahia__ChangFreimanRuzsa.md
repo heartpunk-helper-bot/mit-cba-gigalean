@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `26` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gdahia__ChangFreimanRuzsa.jsonl.gz` (630 B)
 - **Upstream Git Size:** `1.07 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-28T22:51:27Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-29T00:50:10Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Chang's version of Freiman's theorem and the Bogolyubov–Ruzsa lemma.
 
 ## Agent Commands

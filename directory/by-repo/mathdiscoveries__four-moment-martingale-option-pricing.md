@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/four-moment-martingale-option-pricing
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0f8391da7fe0138607343273832c43719643e2f1`
+- **Pinned Commit (`main`):** `562e258b28856991c0ca0cfc2cd32ab6e7d769ff`
 - **Formal Proof Files:** `51` (out of `78` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__four-moment-martingale-option-pricing.jsonl.gz` (743 B)
 - **Upstream Git Size:** `2.28 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T16:05:14Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T07:25:47Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Four-Moment Martingale Option Pricing: Uniform Black-Scholes Dominance and Globally Regularized Two-Gaussian Mixtures.
 
 ## Agent Commands
@@ -32,8 +32,8 @@ python3 scripts/gigalean.py fetch mathdiscoveries/four-moment-martingale-option-
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`FourMomentOptionPricing/OverlapAlgebra.lean`](https://github.com/mathdiscoveries/four-moment-martingale-option-pricing/blob/0f8391da7fe0138607343273832c43719643e2f1/FourMomentOptionPricing/OverlapAlgebra.lean)
-- `geometry-topology`: [`FourMomentOptionPricing/DomWork/CallCurvature.lean`](https://github.com/mathdiscoveries/four-moment-martingale-option-pricing/blob/0f8391da7fe0138607343273832c43719643e2f1/FourMomentOptionPricing/DomWork/CallCurvature.lean)
-- `probability-statistics`: [`Challenge.lean`](https://github.com/mathdiscoveries/four-moment-martingale-option-pricing/blob/0f8391da7fe0138607343273832c43719643e2f1/Challenge.lean)
-- `probability-statistics`: [`FourMomentOptionPricing.lean`](https://github.com/mathdiscoveries/four-moment-martingale-option-pricing/blob/0f8391da7fe0138607343273832c43719643e2f1/FourMomentOptionPricing.lean)
-- `probability-statistics`: [`FourMomentOptionPricing/CallAxioms.lean`](https://github.com/mathdiscoveries/four-moment-martingale-option-pricing/blob/0f8391da7fe0138607343273832c43719643e2f1/FourMomentOptionPricing/CallAxioms.lean)
+- `algebra`: [`FourMomentOptionPricing/OverlapAlgebra.lean`](https://github.com/mathdiscoveries/four-moment-martingale-option-pricing/blob/562e258b28856991c0ca0cfc2cd32ab6e7d769ff/FourMomentOptionPricing/OverlapAlgebra.lean)
+- `geometry-topology`: [`FourMomentOptionPricing/DomWork/CallCurvature.lean`](https://github.com/mathdiscoveries/four-moment-martingale-option-pricing/blob/562e258b28856991c0ca0cfc2cd32ab6e7d769ff/FourMomentOptionPricing/DomWork/CallCurvature.lean)
+- `probability-statistics`: [`Challenge.lean`](https://github.com/mathdiscoveries/four-moment-martingale-option-pricing/blob/562e258b28856991c0ca0cfc2cd32ab6e7d769ff/Challenge.lean)
+- `probability-statistics`: [`FourMomentOptionPricing.lean`](https://github.com/mathdiscoveries/four-moment-martingale-option-pricing/blob/562e258b28856991c0ca0cfc2cd32ab6e7d769ff/FourMomentOptionPricing.lean)
+- `probability-statistics`: [`FourMomentOptionPricing/CallAxioms.lean`](https://github.com/mathdiscoveries/four-moment-martingale-option-pricing/blob/562e258b28856991c0ca0cfc2cd32ab6e7d769ff/FourMomentOptionPricing/CallAxioms.lean)

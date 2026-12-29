@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ac7143f65dd1c7b23316d1393d3691ea1704d511`
 - **Formal Proof Files:** `50` (out of `133` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jeffrey-dot-li__lean-homology.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `15.25 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-09-08T14:22:58Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

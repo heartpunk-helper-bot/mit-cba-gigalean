@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Beneficial-AI-Foundation/deductive-vericoding
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_date_slice`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `592c4ed50735d47902f1fd70382693cf7e507e5f`
-- **Formal Proof Files:** `20` (out of `43` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/Beneficial-AI-Foundation__deductive-vericoding.jsonl.gz` (464 B)
-- **Upstream Git Size:** `1.90 MB` | **Stars:** `11` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-11T15:30:55Z`
+- **Pinned Commit (`main`):** `2af24cb5dba91d084d4201e7a503ef71d379bf26`
+- **Formal Proof Files:** `20` (out of `44` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/Beneficial-AI-Foundation__deductive-vericoding.jsonl.gz` (469 B)
+- **Upstream Git Size:** `1.93 MB` | **Stars:** `11` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-29T07:43:05Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,8 +30,8 @@ python3 scripts/gigalean.py fetch Beneficial-AI-Foundation/deductive-vericoding 
 
 ## Sample Module Links (Pinned SHA)
 
-- `category-theory`: [`DeductiveVericoding/CategoryTheory/DoubleCat.lean`](https://github.com/Beneficial-AI-Foundation/deductive-vericoding/blob/592c4ed50735d47902f1fd70382693cf7e507e5f/DeductiveVericoding/CategoryTheory/DoubleCat.lean)
-- `category-theory`: [`DeductiveVericoding/CategoryTheory/DoubleCodable.lean`](https://github.com/Beneficial-AI-Foundation/deductive-vericoding/blob/592c4ed50735d47902f1fd70382693cf7e507e5f/DeductiveVericoding/CategoryTheory/DoubleCodable.lean)
-- `tactics-meta-infrastructure`: [`DeductiveVericoding.lean`](https://github.com/Beneficial-AI-Foundation/deductive-vericoding/blob/592c4ed50735d47902f1fd70382693cf7e507e5f/DeductiveVericoding.lean)
-- `tactics-meta-infrastructure`: [`DeductiveVericoding/Function/Function.lean`](https://github.com/Beneficial-AI-Foundation/deductive-vericoding/blob/592c4ed50735d47902f1fd70382693cf7e507e5f/DeductiveVericoding/Function/Function.lean)
-- `tactics-meta-infrastructure`: [`DeductiveVericoding/Function/FunctionLoom.lean`](https://github.com/Beneficial-AI-Foundation/deductive-vericoding/blob/592c4ed50735d47902f1fd70382693cf7e507e5f/DeductiveVericoding/Function/FunctionLoom.lean)
+- `category-theory`: [`DeductiveVericoding/CategoryTheory/DoubleCat.lean`](https://github.com/Beneficial-AI-Foundation/deductive-vericoding/blob/2af24cb5dba91d084d4201e7a503ef71d379bf26/DeductiveVericoding/CategoryTheory/DoubleCat.lean)
+- `category-theory`: [`DeductiveVericoding/CategoryTheory/DoubleCodable.lean`](https://github.com/Beneficial-AI-Foundation/deductive-vericoding/blob/2af24cb5dba91d084d4201e7a503ef71d379bf26/DeductiveVericoding/CategoryTheory/DoubleCodable.lean)
+- `tactics-meta-infrastructure`: [`DeductiveVericoding.lean`](https://github.com/Beneficial-AI-Foundation/deductive-vericoding/blob/2af24cb5dba91d084d4201e7a503ef71d379bf26/DeductiveVericoding.lean)
+- `tactics-meta-infrastructure`: [`DeductiveVericoding/Function/Function.lean`](https://github.com/Beneficial-AI-Foundation/deductive-vericoding/blob/2af24cb5dba91d084d4201e7a503ef71d379bf26/DeductiveVericoding/Function/Function.lean)
+- `tactics-meta-infrastructure`: [`DeductiveVericoding/Function/FunctionLoom.lean`](https://github.com/Beneficial-AI-Foundation/deductive-vericoding/blob/2af24cb5dba91d084d4201e7a503ef71d379bf26/DeductiveVericoding/Function/FunctionLoom.lean)

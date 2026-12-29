@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `bacb620b70ce0d4fa485cec09fdd5532e8329db7`
 - **Formal Proof Files:** `11` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__multi-species-lattice-gas-zero-free-polydisk.jsonl.gz` (372 B)
-- **Upstream Git Size:** `213.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `233.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T00:33:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp Lee-Yang-Fisher Zero-Free Polydisks, Mayer-Sum Tree Universality, and Periodic Transfer-Matrix Pinching for Multi-.
 

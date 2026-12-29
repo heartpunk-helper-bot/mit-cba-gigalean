@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/substratum-labs/harmonia
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4a6e4d7d09602662f56fd8cf4dd0e2554a91d0f6`
-- **Formal Proof Files:** `100` (out of `134` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/substratum-labs__harmonia.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `234.0 KB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-18T19:13:49Z`
+- **Pinned Commit (`main`):** `0c9687a0d35d403d5d385beafc0f976515fd850d`
+- **Formal Proof Files:** `203` (out of `240` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/substratum-labs__harmonia.jsonl.gz` (2.6 KB)
+- **Upstream Git Size:** `371.0 KB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T03:39:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch substratum-labs/harmonia --dest .cache/checkou
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 93 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 196 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 4 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 2 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 1 |
@@ -26,8 +26,8 @@ python3 scripts/gigalean.py fetch substratum-labs/harmonia --dest .cache/checkou
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `Harmonia` | 52 |
-| `computer-science-verification` | `HarmoniaTests` | 34 |
+| `computer-science-verification` | `Harmonia` | 121 |
+| `computer-science-verification` | `HarmoniaTests` | 68 |
 | `computer-science-verification` | `adapters` | 4 |
 | `theoretical-physics-quantum-gravity` | `HarmoniaTests` | 3 |
 | `computer-science-verification` | `Root` | 2 |
@@ -38,12 +38,12 @@ python3 scripts/gigalean.py fetch substratum-labs/harmonia --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`Harmonia.lean`](https://github.com/substratum-labs/harmonia/blob/4a6e4d7d09602662f56fd8cf4dd0e2554a91d0f6/Harmonia.lean)
-- `computer-science-verification`: [`Harmonia/Composition.lean`](https://github.com/substratum-labs/harmonia/blob/4a6e4d7d09602662f56fd8cf4dd0e2554a91d0f6/Harmonia/Composition.lean)
-- `computer-science-verification`: [`Harmonia/Composition/IOA.lean`](https://github.com/substratum-labs/harmonia/blob/4a6e4d7d09602662f56fd8cf4dd0e2554a91d0f6/Harmonia/Composition/IOA.lean)
-- `formalized-papers-general`: [`Harmonia/Examples/Distributed.lean`](https://github.com/substratum-labs/harmonia/blob/4a6e4d7d09602662f56fd8cf4dd0e2554a91d0f6/Harmonia/Examples/Distributed.lean)
-- `formalized-papers-general`: [`Harmonia/Examples/Foundation.lean`](https://github.com/substratum-labs/harmonia/blob/4a6e4d7d09602662f56fd8cf4dd0e2554a91d0f6/Harmonia/Examples/Foundation.lean)
-- `probability-statistics`: [`Harmonia/Distributed/RandomProgress.lean`](https://github.com/substratum-labs/harmonia/blob/4a6e4d7d09602662f56fd8cf4dd0e2554a91d0f6/Harmonia/Distributed/RandomProgress.lean)
-- `theoretical-physics-quantum-gravity`: [`Harmonia/Theorems/Causal.lean`](https://github.com/substratum-labs/harmonia/blob/4a6e4d7d09602662f56fd8cf4dd0e2554a91d0f6/Harmonia/Theorems/Causal.lean)
-- `theoretical-physics-quantum-gravity`: [`HarmoniaTests/CausalAxiomAudit.lean`](https://github.com/substratum-labs/harmonia/blob/4a6e4d7d09602662f56fd8cf4dd0e2554a91d0f6/HarmoniaTests/CausalAxiomAudit.lean)
-- `theoretical-physics-quantum-gravity`: [`HarmoniaTests/CausalRejection.lean`](https://github.com/substratum-labs/harmonia/blob/4a6e4d7d09602662f56fd8cf4dd0e2554a91d0f6/HarmoniaTests/CausalRejection.lean)
+- `computer-science-verification`: [`Harmonia.lean`](https://github.com/substratum-labs/harmonia/blob/0c9687a0d35d403d5d385beafc0f976515fd850d/Harmonia.lean)
+- `computer-science-verification`: [`Harmonia/CS.lean`](https://github.com/substratum-labs/harmonia/blob/0c9687a0d35d403d5d385beafc0f976515fd850d/Harmonia/CS.lean)
+- `computer-science-verification`: [`Harmonia/CS/Behavior.lean`](https://github.com/substratum-labs/harmonia/blob/0c9687a0d35d403d5d385beafc0f976515fd850d/Harmonia/CS/Behavior.lean)
+- `formalized-papers-general`: [`Harmonia/Examples/Distributed.lean`](https://github.com/substratum-labs/harmonia/blob/0c9687a0d35d403d5d385beafc0f976515fd850d/Harmonia/Examples/Distributed.lean)
+- `formalized-papers-general`: [`Harmonia/Examples/Foundation.lean`](https://github.com/substratum-labs/harmonia/blob/0c9687a0d35d403d5d385beafc0f976515fd850d/Harmonia/Examples/Foundation.lean)
+- `probability-statistics`: [`Harmonia/Distributed/RandomProgress.lean`](https://github.com/substratum-labs/harmonia/blob/0c9687a0d35d403d5d385beafc0f976515fd850d/Harmonia/Distributed/RandomProgress.lean)
+- `theoretical-physics-quantum-gravity`: [`Harmonia/Theorems/Causal.lean`](https://github.com/substratum-labs/harmonia/blob/0c9687a0d35d403d5d385beafc0f976515fd850d/Harmonia/Theorems/Causal.lean)
+- `theoretical-physics-quantum-gravity`: [`HarmoniaTests/CausalAxiomAudit.lean`](https://github.com/substratum-labs/harmonia/blob/0c9687a0d35d403d5d385beafc0f976515fd850d/HarmoniaTests/CausalAxiomAudit.lean)
+- `theoretical-physics-quantum-gravity`: [`HarmoniaTests/CausalRejection.lean`](https://github.com/substratum-labs/harmonia/blob/0c9687a0d35d403d5d385beafc0f976515fd850d/HarmoniaTests/CausalRejection.lean)

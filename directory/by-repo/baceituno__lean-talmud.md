@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/baceituno/lean-talmud
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ac2b9bb64a5d21d189c2d0b8265514485ffac90d`
+- **Pinned Commit (`main`):** `7efc840f960d8d28e0afe10eb6798817368a7c52`
 - **Formal Proof Files:** `217` (out of `276` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/baceituno__lean-talmud.jsonl.gz` (2.2 KB)
 - **Upstream Git Size:** `8.70 MB` | **Stars:** `7` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-22T01:52:00Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T01:14:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,12 +32,12 @@ python3 scripts/gigalean.py fetch baceituno/lean-talmud --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`Talmud/Semantics/Authority.lean`](https://github.com/baceituno/lean-talmud/blob/ac2b9bb64a5d21d189c2d0b8265514485ffac90d/Talmud/Semantics/Authority.lean)
-- `computer-science-verification`: [`Talmud/Semantics/BerachotAndTefillah.lean`](https://github.com/baceituno/lean-talmud/blob/ac2b9bb64a5d21d189c2d0b8265514485ffac90d/Talmud/Semantics/BerachotAndTefillah.lean)
-- `computer-science-verification`: [`Talmud/Semantics/CivilLaw.lean`](https://github.com/baceituno/lean-talmud/blob/ac2b9bb64a5d21d189c2d0b8265514485ffac90d/Talmud/Semantics/CivilLaw.lean)
-- `formalized-papers-general`: [`Talmud.lean`](https://github.com/baceituno/lean-talmud/blob/ac2b9bb64a5d21d189c2d0b8265514485ffac90d/Talmud.lean)
-- `formalized-papers-general`: [`Talmud/Bavli/All.lean`](https://github.com/baceituno/lean-talmud/blob/ac2b9bb64a5d21d189c2d0b8265514485ffac90d/Talmud/Bavli/All.lean)
-- `formalized-papers-general`: [`Talmud/Bavli/Arakhin.lean`](https://github.com/baceituno/lean-talmud/blob/ac2b9bb64a5d21d189c2d0b8265514485ffac90d/Talmud/Bavli/Arakhin.lean)
-- `tensors-ml-gpu`: [`Talmud/Kernel/Basic.lean`](https://github.com/baceituno/lean-talmud/blob/ac2b9bb64a5d21d189c2d0b8265514485ffac90d/Talmud/Kernel/Basic.lean)
-- `tensors-ml-gpu`: [`Talmud/Kernel/Dialectics.lean`](https://github.com/baceituno/lean-talmud/blob/ac2b9bb64a5d21d189c2d0b8265514485ffac90d/Talmud/Kernel/Dialectics.lean)
-- `tensors-ml-gpu`: [`Talmud/Kernel/Fault.lean`](https://github.com/baceituno/lean-talmud/blob/ac2b9bb64a5d21d189c2d0b8265514485ffac90d/Talmud/Kernel/Fault.lean)
+- `computer-science-verification`: [`Talmud/Semantics/Authority.lean`](https://github.com/baceituno/lean-talmud/blob/7efc840f960d8d28e0afe10eb6798817368a7c52/Talmud/Semantics/Authority.lean)
+- `computer-science-verification`: [`Talmud/Semantics/BerachotAndTefillah.lean`](https://github.com/baceituno/lean-talmud/blob/7efc840f960d8d28e0afe10eb6798817368a7c52/Talmud/Semantics/BerachotAndTefillah.lean)
+- `computer-science-verification`: [`Talmud/Semantics/CivilLaw.lean`](https://github.com/baceituno/lean-talmud/blob/7efc840f960d8d28e0afe10eb6798817368a7c52/Talmud/Semantics/CivilLaw.lean)
+- `formalized-papers-general`: [`Talmud.lean`](https://github.com/baceituno/lean-talmud/blob/7efc840f960d8d28e0afe10eb6798817368a7c52/Talmud.lean)
+- `formalized-papers-general`: [`Talmud/Bavli/All.lean`](https://github.com/baceituno/lean-talmud/blob/7efc840f960d8d28e0afe10eb6798817368a7c52/Talmud/Bavli/All.lean)
+- `formalized-papers-general`: [`Talmud/Bavli/Arakhin.lean`](https://github.com/baceituno/lean-talmud/blob/7efc840f960d8d28e0afe10eb6798817368a7c52/Talmud/Bavli/Arakhin.lean)
+- `tensors-ml-gpu`: [`Talmud/Kernel/Basic.lean`](https://github.com/baceituno/lean-talmud/blob/7efc840f960d8d28e0afe10eb6798817368a7c52/Talmud/Kernel/Basic.lean)
+- `tensors-ml-gpu`: [`Talmud/Kernel/Dialectics.lean`](https://github.com/baceituno/lean-talmud/blob/7efc840f960d8d28e0afe10eb6798817368a7c52/Talmud/Kernel/Dialectics.lean)
+- `tensors-ml-gpu`: [`Talmud/Kernel/Fault.lean`](https://github.com/baceituno/lean-talmud/blob/7efc840f960d8d28e0afe10eb6798817368a7c52/Talmud/Kernel/Fault.lean)

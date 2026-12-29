@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c697899ba2091de723cf9a25852e1d2c2d1f92d4`
 - **Formal Proof Files:** `113` (out of `198` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/edlontech__einsof.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.83 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-08-28T08:39:07Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

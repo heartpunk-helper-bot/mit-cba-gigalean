@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ChristianFranchi/Brahman
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b223399b5fee1c6191030f8f6c8d9f9188e9a0ff`
+- **Pinned Commit (`main`):** `333062963e61516ead2639c1004fc096446ed553`
 - **Formal Proof Files:** `6` (out of `172` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ChristianFranchi__Brahman.jsonl.gz` (382 B)
 - **Upstream Git Size:** `4.67 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T22:30:57Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T07:13:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,8 +32,8 @@ python3 scripts/gigalean.py fetch ChristianFranchi/Brahman --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Electrons/Dark_Energy/DarkEnergy_v916_Cert.lean`](https://github.com/ChristianFranchi/Brahman/blob/b223399b5fee1c6191030f8f6c8d9f9188e9a0ff/Electrons/Dark_Energy/DarkEnergy_v916_Cert.lean)
-- `formalized-papers-general`: [`Muons/Gödel-Bell_equivalence/Verify.lean`](https://github.com/ChristianFranchi/Brahman/blob/b223399b5fee1c6191030f8f6c8d9f9188e9a0ff/Muons/Gödel-Bell_equivalence/Verify.lean)
-- `formalized-papers-general`: [`Muons/Gödel-Bell_equivalence/certificate | ConjD Lean4 atomic resolution.lean`](https://github.com/ChristianFranchi/Brahman/blob/b223399b5fee1c6191030f8f6c8d9f9188e9a0ff/Muons/Gödel-Bell_equivalence/certificate | ConjD Lean4 atomic resolution.lean)
-- `logic-foundations`: [`Muons/Gödel-Bell_equivalence/certificate | Bell-Godel Lean4 verification.lean`](https://github.com/ChristianFranchi/Brahman/blob/b223399b5fee1c6191030f8f6c8d9f9188e9a0ff/Muons/Gödel-Bell_equivalence/certificate | Bell-Godel Lean4 verification.lean)
-- `tactics-meta-infrastructure`: [`Mathematics/Gödel-Bell_equivalence/certificate | Bell-Godel Lean4 verification.lean`](https://github.com/ChristianFranchi/Brahman/blob/b223399b5fee1c6191030f8f6c8d9f9188e9a0ff/Mathematics/Gödel-Bell_equivalence/certificate | Bell-Godel Lean4 verification.lean)
+- `formalized-papers-general`: [`Electrons/Dark_Energy/DarkEnergy_v916_Cert.lean`](https://github.com/ChristianFranchi/Brahman/blob/333062963e61516ead2639c1004fc096446ed553/Electrons/Dark_Energy/DarkEnergy_v916_Cert.lean)
+- `formalized-papers-general`: [`Muons/Gödel-Bell_equivalence/Verify.lean`](https://github.com/ChristianFranchi/Brahman/blob/333062963e61516ead2639c1004fc096446ed553/Muons/Gödel-Bell_equivalence/Verify.lean)
+- `formalized-papers-general`: [`Muons/Gödel-Bell_equivalence/certificate | ConjD Lean4 atomic resolution.lean`](https://github.com/ChristianFranchi/Brahman/blob/333062963e61516ead2639c1004fc096446ed553/Muons/Gödel-Bell_equivalence/certificate | ConjD Lean4 atomic resolution.lean)
+- `logic-foundations`: [`Muons/Gödel-Bell_equivalence/certificate | Bell-Godel Lean4 verification.lean`](https://github.com/ChristianFranchi/Brahman/blob/333062963e61516ead2639c1004fc096446ed553/Muons/Gödel-Bell_equivalence/certificate | Bell-Godel Lean4 verification.lean)
+- `tactics-meta-infrastructure`: [`Mathematics/Gödel-Bell_equivalence/certificate | Bell-Godel Lean4 verification.lean`](https://github.com/ChristianFranchi/Brahman/blob/333062963e61516ead2639c1004fc096446ed553/Mathematics/Gödel-Bell_equivalence/certificate | Bell-Godel Lean4 verification.lean)

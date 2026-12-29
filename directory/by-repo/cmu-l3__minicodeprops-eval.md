@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `58e3dd999e7d2dbdf09a39dba2f9bf97e457c7e8`
 - **Formal Proof Files:** `31` (out of `110` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cmu-l3__minicodeprops-eval.jsonl.gz` (603 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `82.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2024-08-20T16:46:37Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

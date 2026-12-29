@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/twinheterodox/dirichlet-series
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `06c9ae88298ce73b4e8aa1f4476c8d18c8f38920`
-- **Formal Proof Files:** `976` (out of `1,944` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `1d4db7d61a4f7ad0817ff2e401b881192fc0c6c7`
+- **Formal Proof Files:** `976` (out of `1,955` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/twinheterodox__dirichlet-series.jsonl.gz` (10.0 KB)
 - **Upstream Git Size:** `23.84 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T22:47:29Z`
@@ -42,6 +42,6 @@ python3 scripts/gigalean.py fetch twinheterodox/dirichlet-series --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`asymptotic-even-beta-counts/lean/AsymptoticBeta.lean`](https://github.com/twinheterodox/dirichlet-series/blob/06c9ae88298ce73b4e8aa1f4476c8d18c8f38920/asymptotic-even-beta-counts/lean/AsymptoticBeta.lean)
-- `tactics-meta-infrastructure`: [`asymptotic-even-beta-counts/lean/AsymptoticBeta/AtomBound.lean`](https://github.com/twinheterodox/dirichlet-series/blob/06c9ae88298ce73b4e8aa1f4476c8d18c8f38920/asymptotic-even-beta-counts/lean/AsymptoticBeta/AtomBound.lean)
-- `tactics-meta-infrastructure`: [`asymptotic-even-beta-counts/lean/AsymptoticBeta/Basic.lean`](https://github.com/twinheterodox/dirichlet-series/blob/06c9ae88298ce73b4e8aa1f4476c8d18c8f38920/asymptotic-even-beta-counts/lean/AsymptoticBeta/Basic.lean)
+- `tactics-meta-infrastructure`: [`asymptotic-even-beta-counts/lean/AsymptoticBeta.lean`](https://github.com/twinheterodox/dirichlet-series/blob/1d4db7d61a4f7ad0817ff2e401b881192fc0c6c7/asymptotic-even-beta-counts/lean/AsymptoticBeta.lean)
+- `tactics-meta-infrastructure`: [`asymptotic-even-beta-counts/lean/AsymptoticBeta/AtomBound.lean`](https://github.com/twinheterodox/dirichlet-series/blob/1d4db7d61a4f7ad0817ff2e401b881192fc0c6c7/asymptotic-even-beta-counts/lean/AsymptoticBeta/AtomBound.lean)
+- `tactics-meta-infrastructure`: [`asymptotic-even-beta-counts/lean/AsymptoticBeta/Basic.lean`](https://github.com/twinheterodox/dirichlet-series/blob/1d4db7d61a4f7ad0817ff2e401b881192fc0c6c7/asymptotic-even-beta-counts/lean/AsymptoticBeta/Basic.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/andreibrash/lev-conjecture
 - **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `community` (`arxiv_paper`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `152c665c5436db88cc6fcaa0342fc9084a42b223`
+- **Pinned Commit (`main`):** `f72ffeaad2ab7f6018ca75fe12aef5fd7abd5a2b`
 - **Formal Proof Files:** `68` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/andreibrash__lev-conjecture.jsonl.gz` (989 B)
-- **Upstream Git Size:** `412.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-26T07:53:45Z`
+- **Upstream Git Size:** `415.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-29T07:08:38Z`
 - **Notes:** Auto-discovered from arXiv:2612.33393 — Distinct partial sums of a random ordering of a finite abelian group: a proof of Lev's conjecture
 
 ## Agent Commands
@@ -34,10 +34,10 @@ python3 scripts/gigalean.py fetch andreibrash/lev-conjecture --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LevConjecture.lean`](https://github.com/andreibrash/lev-conjecture/blob/152c665c5436db88cc6fcaa0342fc9084a42b223/LevConjecture.lean)
-- `algebra`: [`LevConjecture/Audit.lean`](https://github.com/andreibrash/lev-conjecture/blob/152c665c5436db88cc6fcaa0342fc9084a42b223/LevConjecture/Audit.lean)
-- `algebra`: [`LevConjecture/CLT/Audit.lean`](https://github.com/andreibrash/lev-conjecture/blob/152c665c5436db88cc6fcaa0342fc9084a42b223/LevConjecture/CLT/Audit.lean)
-- `analysis`: [`LevConjecture/CLT/Esseen/Fourier.lean`](https://github.com/andreibrash/lev-conjecture/blob/152c665c5436db88cc6fcaa0342fc9084a42b223/LevConjecture/CLT/Esseen/Fourier.lean)
-- `probability-statistics`: [`LevConjecture/CLT/BiasVariance.lean`](https://github.com/andreibrash/lev-conjecture/blob/152c665c5436db88cc6fcaa0342fc9084a42b223/LevConjecture/CLT/BiasVariance.lean)
-- `probability-statistics`: [`LevConjecture/CLT/Covariance.lean`](https://github.com/andreibrash/lev-conjecture/blob/152c665c5436db88cc6fcaa0342fc9084a42b223/LevConjecture/CLT/Covariance.lean)
-- `probability-statistics`: [`LevConjecture/CLT/MartingaleLimit.lean`](https://github.com/andreibrash/lev-conjecture/blob/152c665c5436db88cc6fcaa0342fc9084a42b223/LevConjecture/CLT/MartingaleLimit.lean)
+- `algebra`: [`LevConjecture.lean`](https://github.com/andreibrash/lev-conjecture/blob/f72ffeaad2ab7f6018ca75fe12aef5fd7abd5a2b/LevConjecture.lean)
+- `algebra`: [`LevConjecture/Audit.lean`](https://github.com/andreibrash/lev-conjecture/blob/f72ffeaad2ab7f6018ca75fe12aef5fd7abd5a2b/LevConjecture/Audit.lean)
+- `algebra`: [`LevConjecture/CLT/Audit.lean`](https://github.com/andreibrash/lev-conjecture/blob/f72ffeaad2ab7f6018ca75fe12aef5fd7abd5a2b/LevConjecture/CLT/Audit.lean)
+- `analysis`: [`LevConjecture/CLT/Esseen/Fourier.lean`](https://github.com/andreibrash/lev-conjecture/blob/f72ffeaad2ab7f6018ca75fe12aef5fd7abd5a2b/LevConjecture/CLT/Esseen/Fourier.lean)
+- `probability-statistics`: [`LevConjecture/CLT/BiasVariance.lean`](https://github.com/andreibrash/lev-conjecture/blob/f72ffeaad2ab7f6018ca75fe12aef5fd7abd5a2b/LevConjecture/CLT/BiasVariance.lean)
+- `probability-statistics`: [`LevConjecture/CLT/Covariance.lean`](https://github.com/andreibrash/lev-conjecture/blob/f72ffeaad2ab7f6018ca75fe12aef5fd7abd5a2b/LevConjecture/CLT/Covariance.lean)
+- `probability-statistics`: [`LevConjecture/CLT/MartingaleLimit.lean`](https://github.com/andreibrash/lev-conjecture/blob/f72ffeaad2ab7f6018ca75fe12aef5fd7abd5a2b/LevConjecture/CLT/MartingaleLimit.lean)

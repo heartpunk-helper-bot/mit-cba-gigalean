@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/katopz/katgpt-rs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`polyglot_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`develop`):** `1206cebaec7685c38b5537ef212db785ec2a9056`
+- **Pinned Commit (`develop`):** `37c3c20fcc54e1fa1056f8a3907209e5e6ac1d19`
 - **Formal Proof Files:** `28` (out of `5,642` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/katopz__katgpt-rs.jsonl.gz` (560 B)
-- **Upstream Git Size:** `205.94 MB` | **Stars:** `144` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:30:30Z`
+- **Upstream Git Size:** `205.95 MB` | **Stars:** `144` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T07:07:19Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lean-toolchain leanprover/lean4).
 
 ## Agent Commands
@@ -33,10 +33,10 @@ python3 scripts/gigalean.py fetch katopz/katgpt-rs --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`.proofs/KatgptProof/Ssmax/Asymptotic.lean`](https://github.com/katopz/katgpt-rs/blob/1206cebaec7685c38b5537ef212db785ec2a9056/.proofs/KatgptProof/Ssmax/Asymptotic.lean)
-- `formalized-papers-general`: [`.proofs/KatgptProof.lean`](https://github.com/katopz/katgpt-rs/blob/1206cebaec7685c38b5537ef212db785ec2a9056/.proofs/KatgptProof.lean)
-- `formalized-papers-general`: [`.proofs/KatgptProof/Bridge/Basic.lean`](https://github.com/katopz/katgpt-rs/blob/1206cebaec7685c38b5537ef212db785ec2a9056/.proofs/KatgptProof/Bridge/Basic.lean)
-- `formalized-papers-general`: [`.proofs/KatgptProof/Bridge/RankingPreserved.lean`](https://github.com/katopz/katgpt-rs/blob/1206cebaec7685c38b5537ef212db785ec2a9056/.proofs/KatgptProof/Bridge/RankingPreserved.lean)
-- `linear-representation`: [`.proofs/KatgptProof/Pencil/Weyl.lean`](https://github.com/katopz/katgpt-rs/blob/1206cebaec7685c38b5537ef212db785ec2a9056/.proofs/KatgptProof/Pencil/Weyl.lean)
-- `optimization-numerical`: [`.proofs/KatgptProof/HintRegret/Basic.lean`](https://github.com/katopz/katgpt-rs/blob/1206cebaec7685c38b5537ef212db785ec2a9056/.proofs/KatgptProof/HintRegret/Basic.lean)
-- `optimization-numerical`: [`.proofs/KatgptProof/HintRegret/SpecTests.lean`](https://github.com/katopz/katgpt-rs/blob/1206cebaec7685c38b5537ef212db785ec2a9056/.proofs/KatgptProof/HintRegret/SpecTests.lean)
+- `analysis`: [`.proofs/KatgptProof/Ssmax/Asymptotic.lean`](https://github.com/katopz/katgpt-rs/blob/37c3c20fcc54e1fa1056f8a3907209e5e6ac1d19/.proofs/KatgptProof/Ssmax/Asymptotic.lean)
+- `formalized-papers-general`: [`.proofs/KatgptProof.lean`](https://github.com/katopz/katgpt-rs/blob/37c3c20fcc54e1fa1056f8a3907209e5e6ac1d19/.proofs/KatgptProof.lean)
+- `formalized-papers-general`: [`.proofs/KatgptProof/Bridge/Basic.lean`](https://github.com/katopz/katgpt-rs/blob/37c3c20fcc54e1fa1056f8a3907209e5e6ac1d19/.proofs/KatgptProof/Bridge/Basic.lean)
+- `formalized-papers-general`: [`.proofs/KatgptProof/Bridge/RankingPreserved.lean`](https://github.com/katopz/katgpt-rs/blob/37c3c20fcc54e1fa1056f8a3907209e5e6ac1d19/.proofs/KatgptProof/Bridge/RankingPreserved.lean)
+- `linear-representation`: [`.proofs/KatgptProof/Pencil/Weyl.lean`](https://github.com/katopz/katgpt-rs/blob/37c3c20fcc54e1fa1056f8a3907209e5e6ac1d19/.proofs/KatgptProof/Pencil/Weyl.lean)
+- `optimization-numerical`: [`.proofs/KatgptProof/HintRegret/Basic.lean`](https://github.com/katopz/katgpt-rs/blob/37c3c20fcc54e1fa1056f8a3907209e5e6ac1d19/.proofs/KatgptProof/HintRegret/Basic.lean)
+- `optimization-numerical`: [`.proofs/KatgptProof/HintRegret/SpecTests.lean`](https://github.com/katopz/katgpt-rs/blob/37c3c20fcc54e1fa1056f8a3907209e5e6ac1d19/.proofs/KatgptProof/HintRegret/SpecTests.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/scidonia/SpecAMQP
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `014a99ecf51fb2c46f38d2d2c7fb7b34653d2a33`
+- **Pinned Commit (`main`):** `a6aa4ef7a3ee0b51cbf5e3578e93dd21a99069ee`
 - **Formal Proof Files:** `146` (out of `372` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/scidonia__SpecAMQP.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `7.04 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T22:28:38Z`
+- **Upstream Git Size:** `7.08 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T07:06:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,11 +32,11 @@ python3 scripts/gigalean.py fetch scidonia/SpecAMQP --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`packages/amqp-leanin/AmqpLeanIn.lean`](https://github.com/scidonia/SpecAMQP/blob/014a99ecf51fb2c46f38d2d2c7fb7b34653d2a33/packages/amqp-leanin/AmqpLeanIn.lean)
-- `formalized-papers-general`: [`packages/amqp-leanin/AmqpLeanIn/Auth.lean`](https://github.com/scidonia/SpecAMQP/blob/014a99ecf51fb2c46f38d2d2c7fb7b34653d2a33/packages/amqp-leanin/AmqpLeanIn/Auth.lean)
-- `formalized-papers-general`: [`packages/amqp-leanin/AmqpLeanIn/Client.lean`](https://github.com/scidonia/SpecAMQP/blob/014a99ecf51fb2c46f38d2d2c7fb7b34653d2a33/packages/amqp-leanin/AmqpLeanIn/Client.lean)
-- `information-game-theory`: [`packages/amqp-leanin/AmqpLeanIn/Channel.lean`](https://github.com/scidonia/SpecAMQP/blob/014a99ecf51fb2c46f38d2d2c7fb7b34653d2a33/packages/amqp-leanin/AmqpLeanIn/Channel.lean)
-- `information-game-theory`: [`packages/amqp-leanin/tests/channel/Driver.lean`](https://github.com/scidonia/SpecAMQP/blob/014a99ecf51fb2c46f38d2d2c7fb7b34653d2a33/packages/amqp-leanin/tests/channel/Driver.lean)
-- `tactics-meta-infrastructure`: [`lean/Client/BrokerProfile.lean`](https://github.com/scidonia/SpecAMQP/blob/014a99ecf51fb2c46f38d2d2c7fb7b34653d2a33/lean/Client/BrokerProfile.lean)
-- `tactics-meta-infrastructure`: [`lean/Client/Connection.lean`](https://github.com/scidonia/SpecAMQP/blob/014a99ecf51fb2c46f38d2d2c7fb7b34653d2a33/lean/Client/Connection.lean)
-- `tactics-meta-infrastructure`: [`lean/Client/Disposition.lean`](https://github.com/scidonia/SpecAMQP/blob/014a99ecf51fb2c46f38d2d2c7fb7b34653d2a33/lean/Client/Disposition.lean)
+- `formalized-papers-general`: [`packages/amqp-leanin/AmqpLeanIn.lean`](https://github.com/scidonia/SpecAMQP/blob/a6aa4ef7a3ee0b51cbf5e3578e93dd21a99069ee/packages/amqp-leanin/AmqpLeanIn.lean)
+- `formalized-papers-general`: [`packages/amqp-leanin/AmqpLeanIn/Auth.lean`](https://github.com/scidonia/SpecAMQP/blob/a6aa4ef7a3ee0b51cbf5e3578e93dd21a99069ee/packages/amqp-leanin/AmqpLeanIn/Auth.lean)
+- `formalized-papers-general`: [`packages/amqp-leanin/AmqpLeanIn/Client.lean`](https://github.com/scidonia/SpecAMQP/blob/a6aa4ef7a3ee0b51cbf5e3578e93dd21a99069ee/packages/amqp-leanin/AmqpLeanIn/Client.lean)
+- `information-game-theory`: [`packages/amqp-leanin/AmqpLeanIn/Channel.lean`](https://github.com/scidonia/SpecAMQP/blob/a6aa4ef7a3ee0b51cbf5e3578e93dd21a99069ee/packages/amqp-leanin/AmqpLeanIn/Channel.lean)
+- `information-game-theory`: [`packages/amqp-leanin/tests/channel/Driver.lean`](https://github.com/scidonia/SpecAMQP/blob/a6aa4ef7a3ee0b51cbf5e3578e93dd21a99069ee/packages/amqp-leanin/tests/channel/Driver.lean)
+- `tactics-meta-infrastructure`: [`lean/Client/BrokerProfile.lean`](https://github.com/scidonia/SpecAMQP/blob/a6aa4ef7a3ee0b51cbf5e3578e93dd21a99069ee/lean/Client/BrokerProfile.lean)
+- `tactics-meta-infrastructure`: [`lean/Client/Connection.lean`](https://github.com/scidonia/SpecAMQP/blob/a6aa4ef7a3ee0b51cbf5e3578e93dd21a99069ee/lean/Client/Connection.lean)
+- `tactics-meta-infrastructure`: [`lean/Client/Disposition.lean`](https://github.com/scidonia/SpecAMQP/blob/a6aa4ef7a3ee0b51cbf5e3578e93dd21a99069ee/lean/Client/Disposition.lean)

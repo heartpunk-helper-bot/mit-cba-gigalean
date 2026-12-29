@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `16f762db5d30664fe0ffc8c9f81f90aa63c8fa81`
 - **Formal Proof Files:** `118` (out of `337` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lexzaiello__DCC.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `10.39 MB` | **Stars:** `3` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-16T04:04:40Z`
+- **Upstream Git Size:** `10.40 MB` | **Stars:** `3` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-29T05:30:36Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

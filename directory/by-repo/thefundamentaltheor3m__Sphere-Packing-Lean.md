@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a7edea16ba530904519f8e143111e626703dae4a`
+- **Pinned Commit (`main`):** `eb4495960d23dd8d4713b2edfcab19eb6affa992`
 - **Formal Proof Files:** `72` (out of `126` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/thefundamentaltheor3m__Sphere-Packing-Lean.jsonl.gz` (1.2 KB)
 - **Upstream Git Size:** `18.17 MB` | **Stars:** `118` | **License:** `Apache-2.0`
@@ -34,14 +34,14 @@ python3 scripts/gigalean.py fetch thefundamentaltheor3m/Sphere-Packing-Lean --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`SpherePacking.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/SpherePacking.lean)
-- `algebra`: [`SpherePacking/CohnElkies/LPBound.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/SpherePacking/CohnElkies/LPBound.lean)
-- `algebra`: [`SpherePacking/CohnElkies/Prereqs.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/SpherePacking/CohnElkies/Prereqs.lean)
-- `analysis`: [`SpherePacking/ForMathlib/Fourier.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/SpherePacking/ForMathlib/Fourier.lean)
-- `analysis`: [`SpherePacking/MagicFunction/PolyFourierCoeffBound.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/SpherePacking/MagicFunction/PolyFourierCoeffBound.lean)
-- `number-theory`: [`SpherePacking/ModularForms/Delta.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/SpherePacking/ModularForms/Delta.lean)
-- `number-theory`: [`SpherePacking/ModularForms/Derivative.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/SpherePacking/ModularForms/Derivative.lean)
-- `number-theory`: [`SpherePacking/ModularForms/DimensionFormulas.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/SpherePacking/ModularForms/DimensionFormulas.lean)
-- `tactics-meta-infrastructure`: [`SpherePacking/Basic/E8.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/SpherePacking/Basic/E8.lean)
-- `tactics-meta-infrastructure`: [`SpherePacking/Basic/PeriodicPacking.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/SpherePacking/Basic/PeriodicPacking.lean)
-- `tactics-meta-infrastructure`: [`SpherePacking/Basic/SpherePacking.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/a7edea16ba530904519f8e143111e626703dae4a/SpherePacking/Basic/SpherePacking.lean)
+- `algebra`: [`SpherePacking.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/SpherePacking.lean)
+- `algebra`: [`SpherePacking/CohnElkies/LPBound.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/SpherePacking/CohnElkies/LPBound.lean)
+- `algebra`: [`SpherePacking/CohnElkies/Prereqs.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/SpherePacking/CohnElkies/Prereqs.lean)
+- `analysis`: [`SpherePacking/ForMathlib/Fourier.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/SpherePacking/ForMathlib/Fourier.lean)
+- `analysis`: [`SpherePacking/MagicFunction/PolyFourierCoeffBound.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/SpherePacking/MagicFunction/PolyFourierCoeffBound.lean)
+- `number-theory`: [`SpherePacking/ModularForms/Delta.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/SpherePacking/ModularForms/Delta.lean)
+- `number-theory`: [`SpherePacking/ModularForms/Derivative.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/SpherePacking/ModularForms/Derivative.lean)
+- `number-theory`: [`SpherePacking/ModularForms/DimensionFormulas.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/SpherePacking/ModularForms/DimensionFormulas.lean)
+- `tactics-meta-infrastructure`: [`SpherePacking/Basic/E8.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/SpherePacking/Basic/E8.lean)
+- `tactics-meta-infrastructure`: [`SpherePacking/Basic/PeriodicPacking.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/SpherePacking/Basic/PeriodicPacking.lean)
+- `tactics-meta-infrastructure`: [`SpherePacking/Basic/SpherePacking.lean`](https://github.com/thefundamentaltheor3m/Sphere-Packing-Lean/blob/eb4495960d23dd8d4713b2edfcab19eb6affa992/SpherePacking/Basic/SpherePacking.lean)

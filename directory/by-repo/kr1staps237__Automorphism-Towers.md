@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `cace403353c070b2b164395a886a405ec1ad4458`
 - **Formal Proof Files:** `71` (out of `93` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kr1staps237__Automorphism-Towers.jsonl.gz` (924 B)
-- **Upstream Git Size:** `27.47 MB` | **Stars:** `10` | **License:** `Unknown`
+- **Upstream Git Size:** `27.47 MB` | **Stars:** `11` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-27T02:50:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

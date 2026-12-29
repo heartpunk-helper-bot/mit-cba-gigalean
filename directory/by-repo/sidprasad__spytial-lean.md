@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `425ea864100146481fd3b737e0d6b7b646ceedd8`
 - **Formal Proof Files:** `103` (out of `149` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sidprasad__spytial-lean.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `4.36 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Upstream Git Size:** `4.39 MB` | **Stars:** `2` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-29T00:01:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

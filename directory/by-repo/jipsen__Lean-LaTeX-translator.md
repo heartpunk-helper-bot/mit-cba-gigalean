@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jipsen/Lean-LaTeX-translator
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `10fc49d74b68db90516befd9cda2abd9d6e470ed`
+- **Pinned Commit (`main`):** `cbf96c6bb12c92289a80ebf9447cdd917649e697`
 - **Formal Proof Files:** `54` (out of `151` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jipsen__Lean-LaTeX-translator.jsonl.gz` (863 B)
-- **Upstream Git Size:** `34.05 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T21:31:52Z`
+- **Upstream Git Size:** `44.49 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T03:58:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -38,12 +38,12 @@ python3 scripts/gigalean.py fetch jipsen/Lean-LaTeX-translator --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`equational/lean-returned/Equational/DeriveAlgebra.lean`](https://github.com/jipsen/Lean-LaTeX-translator/blob/10fc49d74b68db90516befd9cda2abd9d6e470ed/equational/lean-returned/Equational/DeriveAlgebra.lean)
-- `category-theory`: [`equational/lean-returned/Equational/Category.lean`](https://github.com/jipsen/Lean-LaTeX-translator/blob/10fc49d74b68db90516befd9cda2abd9d6e470ed/equational/lean-returned/Equational/Category.lean)
-- `combinatorics`: [`lattice-file/Attributes.lean`](https://github.com/jipsen/Lean-LaTeX-translator/blob/10fc49d74b68db90516befd9cda2abd9d6e470ed/lattice-file/Attributes.lean)
-- `combinatorics`: [`lattice-file/Compare.lean`](https://github.com/jipsen/Lean-LaTeX-translator/blob/10fc49d74b68db90516befd9cda2abd9d6e470ed/lattice-file/Compare.lean)
-- `combinatorics`: [`lattice-file/Form.lean`](https://github.com/jipsen/Lean-LaTeX-translator/blob/10fc49d74b68db90516befd9cda2abd9d6e470ed/lattice-file/Form.lean)
-- `formalized-papers-general`: [`RoundTrip.lean`](https://github.com/jipsen/Lean-LaTeX-translator/blob/10fc49d74b68db90516befd9cda2abd9d6e470ed/RoundTrip.lean)
-- `formalized-papers-general`: [`Sweep.lean`](https://github.com/jipsen/Lean-LaTeX-translator/blob/10fc49d74b68db90516befd9cda2abd9d6e470ed/Sweep.lean)
-- `formalized-papers-general`: [`Trial.lean`](https://github.com/jipsen/Lean-LaTeX-translator/blob/10fc49d74b68db90516befd9cda2abd9d6e470ed/Trial.lean)
-- `geometry-topology`: [`equational/lean-returned/Equational/Compactness.lean`](https://github.com/jipsen/Lean-LaTeX-translator/blob/10fc49d74b68db90516befd9cda2abd9d6e470ed/equational/lean-returned/Equational/Compactness.lean)
+- `algebra`: [`equational/lean-returned/Equational/DeriveAlgebra.lean`](https://github.com/jipsen/Lean-LaTeX-translator/blob/cbf96c6bb12c92289a80ebf9447cdd917649e697/equational/lean-returned/Equational/DeriveAlgebra.lean)
+- `category-theory`: [`equational/lean-returned/Equational/Category.lean`](https://github.com/jipsen/Lean-LaTeX-translator/blob/cbf96c6bb12c92289a80ebf9447cdd917649e697/equational/lean-returned/Equational/Category.lean)
+- `combinatorics`: [`lattice-file/Attributes.lean`](https://github.com/jipsen/Lean-LaTeX-translator/blob/cbf96c6bb12c92289a80ebf9447cdd917649e697/lattice-file/Attributes.lean)
+- `combinatorics`: [`lattice-file/Compare.lean`](https://github.com/jipsen/Lean-LaTeX-translator/blob/cbf96c6bb12c92289a80ebf9447cdd917649e697/lattice-file/Compare.lean)
+- `combinatorics`: [`lattice-file/Form.lean`](https://github.com/jipsen/Lean-LaTeX-translator/blob/cbf96c6bb12c92289a80ebf9447cdd917649e697/lattice-file/Form.lean)
+- `formalized-papers-general`: [`RoundTrip.lean`](https://github.com/jipsen/Lean-LaTeX-translator/blob/cbf96c6bb12c92289a80ebf9447cdd917649e697/RoundTrip.lean)
+- `formalized-papers-general`: [`Sweep.lean`](https://github.com/jipsen/Lean-LaTeX-translator/blob/cbf96c6bb12c92289a80ebf9447cdd917649e697/Sweep.lean)
+- `formalized-papers-general`: [`Trial.lean`](https://github.com/jipsen/Lean-LaTeX-translator/blob/cbf96c6bb12c92289a80ebf9447cdd917649e697/Trial.lean)
+- `geometry-topology`: [`equational/lean-returned/Equational/Compactness.lean`](https://github.com/jipsen/Lean-LaTeX-translator/blob/cbf96c6bb12c92289a80ebf9447cdd917649e697/equational/lean-returned/Equational/Compactness.lean)

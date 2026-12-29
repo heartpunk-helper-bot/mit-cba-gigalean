@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/pleblang/pleb
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cc737c9451946779f360b3db8a57b55ca85cd44a`
-- **Formal Proof Files:** `16` (out of `282` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `26d18bc1463bed6a9f0e112d8899f49f91ebbb5d`
+- **Formal Proof Files:** `16` (out of `283` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pleblang__pleb.jsonl.gz` (437 B)
-- **Upstream Git Size:** `1.60 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:30:21Z`
+- **Upstream Git Size:** `1.94 MB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T10:49:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -33,10 +33,10 @@ python3 scripts/gigalean.py fetch pleblang/pleb --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`hardening/proofs/DecimalAtoms.lean`](https://github.com/pleblang/pleb/blob/cc737c9451946779f360b3db8a57b55ca85cd44a/hardening/proofs/DecimalAtoms.lean)
-- `formalized-papers-general`: [`hardening/proofs/DoneEncoding.lean`](https://github.com/pleblang/pleb/blob/cc737c9451946779f360b3db8a57b55ca85cd44a/hardening/proofs/DoneEncoding.lean)
-- `formalized-papers-general`: [`hardening/proofs/GoalStack.lean`](https://github.com/pleblang/pleb/blob/cc737c9451946779f360b3db8a57b55ca85cd44a/hardening/proofs/GoalStack.lean)
-- `information-game-theory`: [`hardening/proofs/ChannelSafety.lean`](https://github.com/pleblang/pleb/blob/cc737c9451946779f360b3db8a57b55ca85cd44a/hardening/proofs/ChannelSafety.lean)
-- `measure-dynamics`: [`hardening/proofs/OwnershipFlow.lean`](https://github.com/pleblang/pleb/blob/cc737c9451946779f360b3db8a57b55ca85cd44a/hardening/proofs/OwnershipFlow.lean)
-- `tensors-ml-gpu`: [`hardening/proofs/KernelCheck.lean`](https://github.com/pleblang/pleb/blob/cc737c9451946779f360b3db8a57b55ca85cd44a/hardening/proofs/KernelCheck.lean)
-- `tensors-ml-gpu`: [`hardening/proofs/KernelRules.lean`](https://github.com/pleblang/pleb/blob/cc737c9451946779f360b3db8a57b55ca85cd44a/hardening/proofs/KernelRules.lean)
+- `formalized-papers-general`: [`hardening/proofs/DecimalAtoms.lean`](https://github.com/pleblang/pleb/blob/26d18bc1463bed6a9f0e112d8899f49f91ebbb5d/hardening/proofs/DecimalAtoms.lean)
+- `formalized-papers-general`: [`hardening/proofs/DoneEncoding.lean`](https://github.com/pleblang/pleb/blob/26d18bc1463bed6a9f0e112d8899f49f91ebbb5d/hardening/proofs/DoneEncoding.lean)
+- `formalized-papers-general`: [`hardening/proofs/GoalStack.lean`](https://github.com/pleblang/pleb/blob/26d18bc1463bed6a9f0e112d8899f49f91ebbb5d/hardening/proofs/GoalStack.lean)
+- `information-game-theory`: [`hardening/proofs/ChannelSafety.lean`](https://github.com/pleblang/pleb/blob/26d18bc1463bed6a9f0e112d8899f49f91ebbb5d/hardening/proofs/ChannelSafety.lean)
+- `measure-dynamics`: [`hardening/proofs/OwnershipFlow.lean`](https://github.com/pleblang/pleb/blob/26d18bc1463bed6a9f0e112d8899f49f91ebbb5d/hardening/proofs/OwnershipFlow.lean)
+- `tensors-ml-gpu`: [`hardening/proofs/KernelCheck.lean`](https://github.com/pleblang/pleb/blob/26d18bc1463bed6a9f0e112d8899f49f91ebbb5d/hardening/proofs/KernelCheck.lean)
+- `tensors-ml-gpu`: [`hardening/proofs/KernelRules.lean`](https://github.com/pleblang/pleb/blob/26d18bc1463bed6a9f0e112d8899f49f91ebbb5d/hardening/proofs/KernelRules.lean)

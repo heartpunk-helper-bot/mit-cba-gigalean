@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8070ba0088146093e5bb57cbddade9b55bf84e67`
 - **Formal Proof Files:** `20` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/frenzymath__Archon-FirstProof-problem6-augmentation.jsonl.gz` (448 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `56.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-03-07T17:42:24Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

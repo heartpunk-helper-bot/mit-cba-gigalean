@@ -1,0 +1,42 @@
+# dak2/lydite
+
+- **Upstream URL:** https://github.com/dak2/lydite
+- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Pinned Commit (`main`):** `3321b6d754643851c94c6d4216511b820ac6a676`
+- **Formal Proof Files:** `31` (out of `74` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/dak2__lydite.jsonl.gz` (566 B)
+- **Upstream Git Size:** `1.59 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T06:43:29Z`
+- **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
+
+## Agent Commands
+```bash
+python3 scripts/gigalean.py search "<query>" --repo dak2/lydite
+python3 scripts/gigalean.py fetch dak2/lydite --dest .cache/checkouts
+```
+
+## Auto-Classified Domains
+| Domain | Files |
+|---|---:|
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 19 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 10 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 2 |
+
+## Top Subareas
+| Domain | Subarea | Files |
+|---|---|---:|
+| `tactics-meta-infrastructure` | `test` | 19 |
+| `computer-science-verification` | `Lydite` | 8 |
+| `computer-science-verification` | `Root` | 2 |
+| `formalized-papers-general` | `examples` | 2 |
+
+## Sample Module Links (Pinned SHA)
+
+- `computer-science-verification`: [`Lydite.lean`](https://github.com/dak2/lydite/blob/3321b6d754643851c94c6d4216511b820ac6a676/Lydite.lean)
+- `computer-science-verification`: [`Lydite/Collect.lean`](https://github.com/dak2/lydite/blob/3321b6d754643851c94c6d4216511b820ac6a676/Lydite/Collect.lean)
+- `computer-science-verification`: [`Lydite/Emit.lean`](https://github.com/dak2/lydite/blob/3321b6d754643851c94c6d4216511b820ac6a676/Lydite/Emit.lean)
+- `formalized-papers-general`: [`examples/booking/Booking.lean`](https://github.com/dak2/lydite/blob/3321b6d754643851c94c6d4216511b820ac6a676/examples/booking/Booking.lean)
+- `formalized-papers-general`: [`examples/shop/Shop.lean`](https://github.com/dak2/lydite/blob/3321b6d754643851c94c6d4216511b820ac6a676/examples/shop/Shop.lean)
+- `tactics-meta-infrastructure`: [`test/lean/Cases.lean`](https://github.com/dak2/lydite/blob/3321b6d754643851c94c6d4216511b820ac6a676/test/lean/Cases.lean)
+- `tactics-meta-infrastructure`: [`test/lean/Fixture.lean`](https://github.com/dak2/lydite/blob/3321b6d754643851c94c6d4216511b820ac6a676/test/lean/Fixture.lean)
+- `tactics-meta-infrastructure`: [`test/lean/Fixture/Nested.lean`](https://github.com/dak2/lydite/blob/3321b6d754643851c94c6d4216511b820ac6a676/test/lean/Fixture/Nested.lean)

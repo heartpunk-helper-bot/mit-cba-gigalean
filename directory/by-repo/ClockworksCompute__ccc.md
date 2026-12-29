@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6a9d1a1eca80e15ba561184dca8f6f4a5eb6644d`
 - **Formal Proof Files:** `61` (out of `121` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ClockworksCompute__ccc.jsonl.gz` (976 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `697.0 KB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-09-22T21:46:39Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

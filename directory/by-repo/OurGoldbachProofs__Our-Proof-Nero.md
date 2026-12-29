@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/OurGoldbachProofs/Our-Proof-Nero
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7e916e04cbf9599c79d53aba85a8688a9dc21d65`
-- **Formal Proof Files:** `18,818` (out of `21,000` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/OurGoldbachProofs__Our-Proof-Nero.jsonl.gz` (220.1 KB)
-- **Upstream Git Size:** `49.80 MB` | **Stars:** `18` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T20:02:39Z`
+- **Pinned Commit (`main`):** `a1eb3a8520dc674a757492d5e851659176be4fae`
+- **Formal Proof Files:** `19,162` (out of `21,350` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/OurGoldbachProofs__Our-Proof-Nero.jsonl.gz` (223.3 KB)
+- **Upstream Git Size:** `50.24 MB` | **Stars:** `18` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T02:19:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch OurGoldbachProofs/Our-Proof-Nero --dest .cache
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 18,818 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 19,162 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
@@ -32,6 +32,7 @@ python3 scripts/gigalean.py fetch OurGoldbachProofs/Our-Proof-Nero --dest .cache
 | `tactics-meta-infrastructure` | `Erdős Problem 949： Sum-free sets and the size of the continuum` | 528 |
 | `tactics-meta-infrastructure` | `Uniform torsion over solvable extensions` | 526 |
 | `tactics-meta-infrastructure` | `The Goel conjecture on orbit intersections` | 375 |
+| `tactics-meta-infrastructure` | `Erdős Problem 1084： Contact numbers of congruent balls in high dimensions` | 344 |
 | `tactics-meta-infrastructure` | `The Bays conjecture` | 279 |
 | `tactics-meta-infrastructure` | `Erdős Problem： Symmetric sums and products of primes` | 179 |
 | `tactics-meta-infrastructure` | `Erdős Problem： The minimum integral of the Lebesgue function` | 163 |
@@ -42,10 +43,9 @@ python3 scripts/gigalean.py fetch OurGoldbachProofs/Our-Proof-Nero --dest .cache
 | `tactics-meta-infrastructure` | `Embedding finite graphs in the real line at the critical distance` | 13 |
 | `tactics-meta-infrastructure` | `Rearranging the digits of a fraction` | 11 |
 | `tactics-meta-infrastructure` | `Odd determinants of Fibonacci convolutions` | 8 |
-| `tactics-meta-infrastructure` | `The largest iterated binomial coefficient` | 7 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`A counterexample to Czipszer's translation conjecture/Lean/Base.lean`](https://github.com/OurGoldbachProofs/Our-Proof-Nero/blob/7e916e04cbf9599c79d53aba85a8688a9dc21d65/A counterexample to Czipszer's translation conjecture/Lean/Base.lean)
-- `tactics-meta-infrastructure`: [`A counterexample to Czipszer's translation conjecture/Lean/Blow.lean`](https://github.com/OurGoldbachProofs/Our-Proof-Nero/blob/7e916e04cbf9599c79d53aba85a8688a9dc21d65/A counterexample to Czipszer's translation conjecture/Lean/Blow.lean)
-- `tactics-meta-infrastructure`: [`A counterexample to Czipszer's translation conjecture/Lean/Cert.lean`](https://github.com/OurGoldbachProofs/Our-Proof-Nero/blob/7e916e04cbf9599c79d53aba85a8688a9dc21d65/A counterexample to Czipszer's translation conjecture/Lean/Cert.lean)
+- `tactics-meta-infrastructure`: [`A counterexample to Czipszer's translation conjecture/Lean/Base.lean`](https://github.com/OurGoldbachProofs/Our-Proof-Nero/blob/a1eb3a8520dc674a757492d5e851659176be4fae/A counterexample to Czipszer's translation conjecture/Lean/Base.lean)
+- `tactics-meta-infrastructure`: [`A counterexample to Czipszer's translation conjecture/Lean/Blow.lean`](https://github.com/OurGoldbachProofs/Our-Proof-Nero/blob/a1eb3a8520dc674a757492d5e851659176be4fae/A counterexample to Czipszer's translation conjecture/Lean/Blow.lean)
+- `tactics-meta-infrastructure`: [`A counterexample to Czipszer's translation conjecture/Lean/Cert.lean`](https://github.com/OurGoldbachProofs/Our-Proof-Nero/blob/a1eb3a8520dc674a757492d5e851659176be4fae/A counterexample to Czipszer's translation conjecture/Lean/Cert.lean)

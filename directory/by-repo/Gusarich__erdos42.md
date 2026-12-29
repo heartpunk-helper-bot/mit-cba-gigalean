@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `90a26905eae2c7311fc44c3d1e31ccc8a3917d40`
 - **Formal Proof Files:** `78` (out of `83` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Gusarich__erdos42.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `62.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-01-19T12:56:28Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

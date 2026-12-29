@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `acd644009b3e9b62b7b8c28fe29eabe16228ad6f`
+- **Pinned Commit (`main`):** `98ec09a82fb518bac55c029a55eefaa9e1f9bd80`
 - **Formal Proof Files:** `15` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis.jsonl.gz` (410 B)
-- **Upstream Git Size:** `404.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T09:50:16Z`
+- **Upstream Git Size:** `424.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T04:27:42Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exact-Mass Gaussian Adaptive Greedy Rejection Sampling: Multivariate Runtime and One-Dimensional Iterated-Logarithm and .
 
 ## Agent Commands
@@ -30,8 +30,8 @@ python3 scripts/gigalean.py fetch mathdiscoveries/arxiv-2304-10407-adaptive-gree
 
 ## Sample Module Links (Pinned SHA)
 
-- `probability-statistics`: [`GaussianAGRS.lean`](https://github.com/mathdiscoveries/arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis/blob/acd644009b3e9b62b7b8c28fe29eabe16228ad6f/GaussianAGRS.lean)
-- `probability-statistics`: [`GaussianAGRS/AlgorithmCore.lean`](https://github.com/mathdiscoveries/arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis/blob/acd644009b3e9b62b7b8c28fe29eabe16228ad6f/GaussianAGRS/AlgorithmCore.lean)
-- `probability-statistics`: [`GaussianAGRS/Contraction.lean`](https://github.com/mathdiscoveries/arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis/blob/acd644009b3e9b62b7b8c28fe29eabe16228ad6f/GaussianAGRS/Contraction.lean)
-- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis/blob/acd644009b3e9b62b7b8c28fe29eabe16228ad6f/Challenge.lean)
-- `tensors-ml-gpu`: [`Solution.lean`](https://github.com/mathdiscoveries/arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis/blob/acd644009b3e9b62b7b8c28fe29eabe16228ad6f/Solution.lean)
+- `probability-statistics`: [`GaussianAGRS.lean`](https://github.com/mathdiscoveries/arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis/blob/98ec09a82fb518bac55c029a55eefaa9e1f9bd80/GaussianAGRS.lean)
+- `probability-statistics`: [`GaussianAGRS/AlgorithmCore.lean`](https://github.com/mathdiscoveries/arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis/blob/98ec09a82fb518bac55c029a55eefaa9e1f9bd80/GaussianAGRS/AlgorithmCore.lean)
+- `probability-statistics`: [`GaussianAGRS/Contraction.lean`](https://github.com/mathdiscoveries/arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis/blob/98ec09a82fb518bac55c029a55eefaa9e1f9bd80/GaussianAGRS/Contraction.lean)
+- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis/blob/98ec09a82fb518bac55c029a55eefaa9e1f9bd80/Challenge.lean)
+- `tensors-ml-gpu`: [`Solution.lean`](https://github.com/mathdiscoveries/arxiv-2304-10407-adaptive-greedy-rejection-sampl-synthesis/blob/98ec09a82fb518bac55c029a55eefaa9e1f9bd80/Solution.lean)

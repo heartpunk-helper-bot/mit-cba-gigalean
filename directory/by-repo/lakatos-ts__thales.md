@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lakatos-ts/thales
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `51a7630f626694e1fbb2ae459cd54adcd7e5373f`
+- **Pinned Commit (`main`):** `ef41ab7fefac823f4899f2e5f70044f7a8541f16`
 - **Formal Proof Files:** `221` (out of `560` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lakatos-ts__thales.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `3.83 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T23:07:19Z`
+- **Upstream Git Size:** `2.43 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T08:38:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -47,13 +47,13 @@ python3 scripts/gigalean.py fetch lakatos-ts/thales --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Test/Tarski/BooleanTest.lean`](https://github.com/lakatos-ts/thales/blob/51a7630f626694e1fbb2ae459cd54adcd7e5373f/Test/Tarski/BooleanTest.lean)
-- `category-theory`: [`Tarski/Monad.lean`](https://github.com/lakatos-ts/thales/blob/51a7630f626694e1fbb2ae459cd54adcd7e5373f/Tarski/Monad.lean)
-- `computer-science-verification`: [`Test/Tarski/PropertyProtocolTest.lean`](https://github.com/lakatos-ts/thales/blob/51a7630f626694e1fbb2ae459cd54adcd7e5373f/Test/Tarski/PropertyProtocolTest.lean)
-- `formalized-papers-general`: [`Js.lean`](https://github.com/lakatos-ts/thales/blob/51a7630f626694e1fbb2ae459cd54adcd7e5373f/Js.lean)
-- `formalized-papers-general`: [`Js/Binders.lean`](https://github.com/lakatos-ts/thales/blob/51a7630f626694e1fbb2ae459cd54adcd7e5373f/Js/Binders.lean)
-- `formalized-papers-general`: [`Js/Norm.lean`](https://github.com/lakatos-ts/thales/blob/51a7630f626694e1fbb2ae459cd54adcd7e5373f/Js/Norm.lean)
-- `information-game-theory`: [`Test/Thales/ChannelTest.lean`](https://github.com/lakatos-ts/thales/blob/51a7630f626694e1fbb2ae459cd54adcd7e5373f/Test/Thales/ChannelTest.lean)
-- `information-game-theory`: [`Thales/Channel.lean`](https://github.com/lakatos-ts/thales/blob/51a7630f626694e1fbb2ae459cd54adcd7e5373f/Thales/Channel.lean)
-- `information-game-theory`: [`tests/fixtures/verdict-channel.lean`](https://github.com/lakatos-ts/thales/blob/51a7630f626694e1fbb2ae459cd54adcd7e5373f/tests/fixtures/verdict-channel.lean)
-- `measure-dynamics`: [`Test/Tarski/ControlFlowTest.lean`](https://github.com/lakatos-ts/thales/blob/51a7630f626694e1fbb2ae459cd54adcd7e5373f/Test/Tarski/ControlFlowTest.lean)
+- `algebra`: [`Test/Tarski/BooleanTest.lean`](https://github.com/lakatos-ts/thales/blob/ef41ab7fefac823f4899f2e5f70044f7a8541f16/Test/Tarski/BooleanTest.lean)
+- `category-theory`: [`Tarski/Monad.lean`](https://github.com/lakatos-ts/thales/blob/ef41ab7fefac823f4899f2e5f70044f7a8541f16/Tarski/Monad.lean)
+- `computer-science-verification`: [`Test/Tarski/PropertyProtocolTest.lean`](https://github.com/lakatos-ts/thales/blob/ef41ab7fefac823f4899f2e5f70044f7a8541f16/Test/Tarski/PropertyProtocolTest.lean)
+- `formalized-papers-general`: [`Js.lean`](https://github.com/lakatos-ts/thales/blob/ef41ab7fefac823f4899f2e5f70044f7a8541f16/Js.lean)
+- `formalized-papers-general`: [`Js/Binders.lean`](https://github.com/lakatos-ts/thales/blob/ef41ab7fefac823f4899f2e5f70044f7a8541f16/Js/Binders.lean)
+- `formalized-papers-general`: [`Js/Norm.lean`](https://github.com/lakatos-ts/thales/blob/ef41ab7fefac823f4899f2e5f70044f7a8541f16/Js/Norm.lean)
+- `information-game-theory`: [`Test/Thales/ChannelTest.lean`](https://github.com/lakatos-ts/thales/blob/ef41ab7fefac823f4899f2e5f70044f7a8541f16/Test/Thales/ChannelTest.lean)
+- `information-game-theory`: [`Thales/Channel.lean`](https://github.com/lakatos-ts/thales/blob/ef41ab7fefac823f4899f2e5f70044f7a8541f16/Thales/Channel.lean)
+- `information-game-theory`: [`tests/fixtures/verdict-channel.lean`](https://github.com/lakatos-ts/thales/blob/ef41ab7fefac823f4899f2e5f70044f7a8541f16/tests/fixtures/verdict-channel.lean)
+- `measure-dynamics`: [`Test/Tarski/ControlFlowTest.lean`](https://github.com/lakatos-ts/thales/blob/ef41ab7fefac823f4899f2e5f70044f7a8541f16/Test/Tarski/ControlFlowTest.lean)

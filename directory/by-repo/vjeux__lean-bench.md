@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/vjeux/lean-bench
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8300ba85a34053b33064ffd191fbe7973f550286`
-- **Formal Proof Files:** `185` (out of `497` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3584346a31c8d67a3a650e4d3de8d84fa4d8449d`
+- **Formal Proof Files:** `185` (out of `502` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vjeux__lean-bench.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `5.33 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:34:34Z`
+- **Upstream Git Size:** `5.35 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T03:43:23Z`
 - **Notes:** Performance benchmark suite for Lean 4 toolchains across 20 Lean programs.
 
 ## Agent Commands
@@ -36,14 +36,14 @@ python3 scripts/gigalean.py fetch vjeux/lean-bench --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`benchmarks/lake-incremental/ModulePkg.lean`](https://github.com/vjeux/lean-bench/blob/8300ba85a34053b33064ffd191fbe7973f550286/benchmarks/lake-incremental/ModulePkg.lean)
-- `algebra`: [`benchmarks/lake-incremental/ModulePkg/A0.lean`](https://github.com/vjeux/lean-bench/blob/8300ba85a34053b33064ffd191fbe7973f550286/benchmarks/lake-incremental/ModulePkg/A0.lean)
-- `algebra`: [`benchmarks/lake-incremental/ModulePkg/A1.lean`](https://github.com/vjeux/lean-bench/blob/8300ba85a34053b33064ffd191fbe7973f550286/benchmarks/lake-incremental/ModulePkg/A1.lean)
-- `computer-science-verification`: [`benchmarks/bv-sat/BvSat.lean`](https://github.com/vjeux/lean-bench/blob/8300ba85a34053b33064ffd191fbe7973f550286/benchmarks/bv-sat/BvSat.lean)
-- `computer-science-verification`: [`benchmarks/cb-parser/Main.lean`](https://github.com/vjeux/lean-bench/blob/8300ba85a34053b33064ffd191fbe7973f550286/benchmarks/cb-parser/Main.lean)
-- `computer-science-verification`: [`benchmarks/cb-parser/input/Prelude.lean`](https://github.com/vjeux/lean-bench/blob/8300ba85a34053b33064ffd191fbe7973f550286/benchmarks/cb-parser/input/Prelude.lean)
-- `information-game-theory`: [`benchmarks/cb-channel/Main.lean`](https://github.com/vjeux/lean-bench/blob/8300ba85a34053b33064ffd191fbe7973f550286/benchmarks/cb-channel/Main.lean)
-- `tactics-meta-infrastructure`: [`benchmarks/big-proof/BigProof.lean`](https://github.com/vjeux/lean-bench/blob/8300ba85a34053b33064ffd191fbe7973f550286/benchmarks/big-proof/BigProof.lean)
-- `tactics-meta-infrastructure`: [`benchmarks/bv-lrat/BvLrat.lean`](https://github.com/vjeux/lean-bench/blob/8300ba85a34053b33064ffd191fbe7973f550286/benchmarks/bv-lrat/BvLrat.lean)
-- `tactics-meta-infrastructure`: [`benchmarks/cb-binarytrees-st/Main.lean`](https://github.com/vjeux/lean-bench/blob/8300ba85a34053b33064ffd191fbe7973f550286/benchmarks/cb-binarytrees-st/Main.lean)
-- `tensors-ml-gpu`: [`benchmarks/kernel-reduce/KernelReduce.lean`](https://github.com/vjeux/lean-bench/blob/8300ba85a34053b33064ffd191fbe7973f550286/benchmarks/kernel-reduce/KernelReduce.lean)
+- `algebra`: [`benchmarks/lake-incremental/ModulePkg.lean`](https://github.com/vjeux/lean-bench/blob/3584346a31c8d67a3a650e4d3de8d84fa4d8449d/benchmarks/lake-incremental/ModulePkg.lean)
+- `algebra`: [`benchmarks/lake-incremental/ModulePkg/A0.lean`](https://github.com/vjeux/lean-bench/blob/3584346a31c8d67a3a650e4d3de8d84fa4d8449d/benchmarks/lake-incremental/ModulePkg/A0.lean)
+- `algebra`: [`benchmarks/lake-incremental/ModulePkg/A1.lean`](https://github.com/vjeux/lean-bench/blob/3584346a31c8d67a3a650e4d3de8d84fa4d8449d/benchmarks/lake-incremental/ModulePkg/A1.lean)
+- `computer-science-verification`: [`benchmarks/bv-sat/BvSat.lean`](https://github.com/vjeux/lean-bench/blob/3584346a31c8d67a3a650e4d3de8d84fa4d8449d/benchmarks/bv-sat/BvSat.lean)
+- `computer-science-verification`: [`benchmarks/cb-parser/Main.lean`](https://github.com/vjeux/lean-bench/blob/3584346a31c8d67a3a650e4d3de8d84fa4d8449d/benchmarks/cb-parser/Main.lean)
+- `computer-science-verification`: [`benchmarks/cb-parser/input/Prelude.lean`](https://github.com/vjeux/lean-bench/blob/3584346a31c8d67a3a650e4d3de8d84fa4d8449d/benchmarks/cb-parser/input/Prelude.lean)
+- `information-game-theory`: [`benchmarks/cb-channel/Main.lean`](https://github.com/vjeux/lean-bench/blob/3584346a31c8d67a3a650e4d3de8d84fa4d8449d/benchmarks/cb-channel/Main.lean)
+- `tactics-meta-infrastructure`: [`benchmarks/big-proof/BigProof.lean`](https://github.com/vjeux/lean-bench/blob/3584346a31c8d67a3a650e4d3de8d84fa4d8449d/benchmarks/big-proof/BigProof.lean)
+- `tactics-meta-infrastructure`: [`benchmarks/bv-lrat/BvLrat.lean`](https://github.com/vjeux/lean-bench/blob/3584346a31c8d67a3a650e4d3de8d84fa4d8449d/benchmarks/bv-lrat/BvLrat.lean)
+- `tactics-meta-infrastructure`: [`benchmarks/cb-binarytrees-st/Main.lean`](https://github.com/vjeux/lean-bench/blob/3584346a31c8d67a3a650e4d3de8d84fa4d8449d/benchmarks/cb-binarytrees-st/Main.lean)
+- `tensors-ml-gpu`: [`benchmarks/kernel-reduce/KernelReduce.lean`](https://github.com/vjeux/lean-bench/blob/3584346a31c8d67a3a650e4d3de8d84fa4d8449d/benchmarks/kernel-reduce/KernelReduce.lean)

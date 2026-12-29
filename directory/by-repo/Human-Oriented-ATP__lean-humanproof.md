@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `96d26bfc494ca1d95e5f25eb1453d8767ff5e75d`
 - **Formal Proof Files:** `28` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Human-Oriented-ATP__lean-humanproof.jsonl.gz` (564 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.21.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `233.0 KB` | **Stars:** `2` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.21.0-rc3` | **Last Pushed:** `2025-06-26T14:39:47Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

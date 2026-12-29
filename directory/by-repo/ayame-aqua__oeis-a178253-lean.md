@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9f60bd5a5477974435c7be5031e6d8fa7af02e27`
 - **Formal Proof Files:** `15` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ayame-aqua__oeis-a178253-lean.jsonl.gz` (400 B)
-- **Upstream Git Size:** `969.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-27T09:38:40Z`
+- **Upstream Git Size:** `997.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-29T06:16:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

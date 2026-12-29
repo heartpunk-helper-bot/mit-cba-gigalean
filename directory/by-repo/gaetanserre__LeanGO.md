@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `795e0ac21a379b6cb6ac96ca2473ce84d6a1a59e`
 - **Formal Proof Files:** `23` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gaetanserre__LeanGO.jsonl.gz` (489 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.08 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-07T14:33:47Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

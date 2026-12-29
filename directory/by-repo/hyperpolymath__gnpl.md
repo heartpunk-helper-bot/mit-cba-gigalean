@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a9a32ecb085ab45689a5b108bdd51f567bdd60f6`
 - **Formal Proof Files:** `48` (out of `162` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hyperpolymath__gnpl.jsonl.gz` (773 B)
-- **Upstream Git Size:** `424.0 KB` | **Stars:** `1` | **License:** `MPL-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-12-28T23:31:45Z`
+- **Upstream Git Size:** `431.0 KB` | **Stars:** `1` | **License:** `MPL-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-12-29T04:43:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

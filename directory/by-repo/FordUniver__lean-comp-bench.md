@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f0e3b8e92806569d12a5d1142c688ef6160a34b2`
 - **Formal Proof Files:** `15` (out of `65` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FordUniver__lean-comp-bench.jsonl.gz` (365 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `26.57 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-03-17T17:37:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

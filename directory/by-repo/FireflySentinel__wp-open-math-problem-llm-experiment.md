@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fireflySentinel-experiments/wp-open-math-problem-llm-experiment
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d0bf4a5542c6515d715621ce38bf0c3fd2a1ef2d`
-- **Formal Proof Files:** `779` (out of `889` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `fb7e396b3fcfaf05c525caa4134444074d5e1360`
+- **Formal Proof Files:** `779` (out of `891` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FireflySentinel__wp-open-math-problem-llm-experiment.jsonl.gz` (7.4 KB)
-- **Upstream Git Size:** `37.62 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T19:31:56Z`
+- **Upstream Git Size:** `39.42 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T01:07:12Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Four-connected toroidal graphs are Hamiltonian.
 
 ## Agent Commands
@@ -33,6 +33,6 @@ python3 scripts/gigalean.py fetch FireflySentinel/wp-open-math-problem-llm-exper
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`cfree-universality/lean/CFree.lean`](https://github.com/FireflySentinel/wp-open-math-problem-llm-experiment/blob/d0bf4a5542c6515d715621ce38bf0c3fd2a1ef2d/cfree-universality/lean/CFree.lean)
-- `tactics-meta-infrastructure`: [`cfree-universality/lean/CFree/Amalgam.lean`](https://github.com/FireflySentinel/wp-open-math-problem-llm-experiment/blob/d0bf4a5542c6515d715621ce38bf0c3fd2a1ef2d/cfree-universality/lean/CFree/Amalgam.lean)
-- `tactics-meta-infrastructure`: [`cfree-universality/lean/CFree/Closure.lean`](https://github.com/FireflySentinel/wp-open-math-problem-llm-experiment/blob/d0bf4a5542c6515d715621ce38bf0c3fd2a1ef2d/cfree-universality/lean/CFree/Closure.lean)
+- `tactics-meta-infrastructure`: [`cfree-universality/lean/CFree.lean`](https://github.com/FireflySentinel/wp-open-math-problem-llm-experiment/blob/fb7e396b3fcfaf05c525caa4134444074d5e1360/cfree-universality/lean/CFree.lean)
+- `tactics-meta-infrastructure`: [`cfree-universality/lean/CFree/Amalgam.lean`](https://github.com/FireflySentinel/wp-open-math-problem-llm-experiment/blob/fb7e396b3fcfaf05c525caa4134444074d5e1360/cfree-universality/lean/CFree/Amalgam.lean)
+- `tactics-meta-infrastructure`: [`cfree-universality/lean/CFree/Closure.lean`](https://github.com/FireflySentinel/wp-open-math-problem-llm-experiment/blob/fb7e396b3fcfaf05c525caa4134444074d5e1360/cfree-universality/lean/CFree/Closure.lean)

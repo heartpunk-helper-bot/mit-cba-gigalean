@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1fcb15cb69da5f2a69f6ce07a0c017a3e68cc7d6`
 - **Formal Proof Files:** `6` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BlackHC__lean-codex-formalization.jsonl.gz` (284 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `161.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0-rc1` | **Last Pushed:** `2025-10-02T22:40:29Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `11b3cf490d9839d71b25188c6f710cd663899af5`
 - **Formal Proof Files:** `24` (out of `56` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FordUniver__LeanBlockCourse26.jsonl.gz` (665 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.41 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-03-13T08:29:12Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

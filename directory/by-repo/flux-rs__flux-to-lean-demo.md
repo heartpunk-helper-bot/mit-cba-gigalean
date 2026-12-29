@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f8fae17bc142311ee4906bbe3672151c1e529767`
 - **Formal Proof Files:** `63` (out of `83` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/flux-rs__flux-to-lean-demo.jsonl.gz` (917 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `227.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-29T04:19:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
