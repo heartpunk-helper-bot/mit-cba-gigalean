@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `70b9a581843e0cd96ac25835710a3c56f7ea43b7`
 - **Formal Proof Files:** `1,502` (out of `1,551` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LeanMachineLearning__LMLExplore.jsonl.gz` (20.7 KB)
-- **Upstream Git Size:** `17.61 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `17.63 MB` | **Stars:** `5` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-28T17:53:42Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Machine Learning for Theorem Proving).
 

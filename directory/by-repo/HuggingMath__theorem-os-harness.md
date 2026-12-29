@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6ba35b3bf921c2ad8a7c4dfc9412a31e82ec0d6b`
 - **Formal Proof Files:** `821` (out of `4,095` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HuggingMath__theorem-os-harness.jsonl.gz` (14.9 KB)
-- **Upstream Git Size:** `69.75 MB` | **Stars:** `7` | **License:** `AGPL-3.0`
+- **Upstream Git Size:** `70.12 MB` | **Stars:** `7` | **License:** `AGPL-3.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:04:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

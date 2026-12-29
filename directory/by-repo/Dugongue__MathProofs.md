@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Dugongue/MathProofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f2f21f127681cc2444171505637693f6b41dad32`
-- **Formal Proof Files:** `3,993` (out of `22,139` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `85e81e13eb78cda45c6217c3e4b3746da7621784`
+- **Formal Proof Files:** `3,993` (out of `22,279` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Dugongue__MathProofs.jsonl.gz` (59.4 KB)
-- **Upstream Git Size:** `131.84 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:03:01Z`
+- **Upstream Git Size:** `109.77 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:38:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -65,21 +65,21 @@ python3 scripts/gigalean.py fetch Dugongue/MathProofs --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`CentroidRingOrientation/FourthPower.lean`](https://github.com/Dugongue/MathProofs/blob/f2f21f127681cc2444171505637693f6b41dad32/CentroidRingOrientation/FourthPower.lean)
-- `algebra`: [`ClassTwoOracleApplications/RingIsomorphismFibers.lean`](https://github.com/Dugongue/MathProofs/blob/f2f21f127681cc2444171505637693f6b41dad32/ClassTwoOracleApplications/RingIsomorphismFibers.lean)
-- `algebra`: [`CoefficientRingAdvances/CoefficientRingAdvances.lean`](https://github.com/Dugongue/MathProofs/blob/f2f21f127681cc2444171505637693f6b41dad32/CoefficientRingAdvances/CoefficientRingAdvances.lean)
-- `algebraic-geometry`: [`ToricJetDeterminants/ToricJetRecovery.lean`](https://github.com/Dugongue/MathProofs/blob/f2f21f127681cc2444171505637693f6b41dad32/ToricJetDeterminants/ToricJetRecovery.lean)
-- `algebraic-geometry`: [`TurksHeadCharacterVarietiesLean/TurksHeadCharacterVarieties.lean`](https://github.com/Dugongue/MathProofs/blob/f2f21f127681cc2444171505637693f6b41dad32/TurksHeadCharacterVarietiesLean/TurksHeadCharacterVarieties.lean)
-- `analysis`: [`DesignolleExtensions/LeanCertification/DesignolleSpectral.lean`](https://github.com/Dugongue/MathProofs/blob/f2f21f127681cc2444171505637693f6b41dad32/DesignolleExtensions/LeanCertification/DesignolleSpectral.lean)
-- `analysis`: [`FurtherHilbertGrochow/FiniteReversion.lean`](https://github.com/Dugongue/MathProofs/blob/f2f21f127681cc2444171505637693f6b41dad32/FurtherHilbertGrochow/FiniteReversion.lean)
-- `analysis`: [`FurtherHilbertGrochow/GeometryCore.lean`](https://github.com/Dugongue/MathProofs/blob/f2f21f127681cc2444171505637693f6b41dad32/FurtherHilbertGrochow/GeometryCore.lean)
-- `category-theory`: [`LogspaceMinimumGenerationCayleyReplay/Mathproof/MinimumGenerationAbelianLift.lean`](https://github.com/Dugongue/MathProofs/blob/f2f21f127681cc2444171505637693f6b41dad32/LogspaceMinimumGenerationCayleyReplay/Mathproof/MinimumGenerationAbelianLift.lean)
-- `category-theory`: [`LogspaceMinimumGenerationLean/Mathproof/MinimumGenerationAbelianLift.lean`](https://github.com/Dugongue/MathProofs/blob/f2f21f127681cc2444171505637693f6b41dad32/LogspaceMinimumGenerationLean/Mathproof/MinimumGenerationAbelianLift.lean)
-- `category-theory`: [`LogspaceMinimumGenerationLeanSteps1To4/Mathproof/MinimumGenerationAbelianLift.lean`](https://github.com/Dugongue/MathProofs/blob/f2f21f127681cc2444171505637693f6b41dad32/LogspaceMinimumGenerationLeanSteps1To4/Mathproof/MinimumGenerationAbelianLift.lean)
-- `combinatorics`: [`BentFunctionCodesAndDesigns/MaioranaPermutationCounterexample.lean`](https://github.com/Dugongue/MathProofs/blob/f2f21f127681cc2444171505637693f6b41dad32/BentFunctionCodesAndDesigns/MaioranaPermutationCounterexample.lean)
-- `combinatorics`: [`BipartiteMixedSplits/AuditBipartiteCorrection.lean`](https://github.com/Dugongue/MathProofs/blob/f2f21f127681cc2444171505637693f6b41dad32/BipartiteMixedSplits/AuditBipartiteCorrection.lean)
-- `combinatorics`: [`BipartiteMixedSplits/AuditBipartiteEndpoint.lean`](https://github.com/Dugongue/MathProofs/blob/f2f21f127681cc2444171505637693f6b41dad32/BipartiteMixedSplits/AuditBipartiteEndpoint.lean)
-- `computer-science-verification`: [`AdaptiveHellyTests/Mathproof/Computability/UEGeo1216Helly.lean`](https://github.com/Dugongue/MathProofs/blob/f2f21f127681cc2444171505637693f6b41dad32/AdaptiveHellyTests/Mathproof/Computability/UEGeo1216Helly.lean)
-- `computer-science-verification`: [`CompactBudgetTests/Mathproof/Computability/UEGeo1216Budget.lean`](https://github.com/Dugongue/MathProofs/blob/f2f21f127681cc2444171505637693f6b41dad32/CompactBudgetTests/Mathproof/Computability/UEGeo1216Budget.lean)
-- `computer-science-verification`: [`CompactQueryCoverage/Mathproof/Computability/UEGeo1216Compact.lean`](https://github.com/Dugongue/MathProofs/blob/f2f21f127681cc2444171505637693f6b41dad32/CompactQueryCoverage/Mathproof/Computability/UEGeo1216Compact.lean)
-- `formalized-papers-general`: [`AdditionChainTransport/AdditionChainTransport.lean`](https://github.com/Dugongue/MathProofs/blob/f2f21f127681cc2444171505637693f6b41dad32/AdditionChainTransport/AdditionChainTransport.lean)
+- `algebra`: [`CentroidRingOrientation/FourthPower.lean`](https://github.com/Dugongue/MathProofs/blob/85e81e13eb78cda45c6217c3e4b3746da7621784/CentroidRingOrientation/FourthPower.lean)
+- `algebra`: [`ClassTwoOracleApplications/RingIsomorphismFibers.lean`](https://github.com/Dugongue/MathProofs/blob/85e81e13eb78cda45c6217c3e4b3746da7621784/ClassTwoOracleApplications/RingIsomorphismFibers.lean)
+- `algebra`: [`CoefficientRingAdvances/CoefficientRingAdvances.lean`](https://github.com/Dugongue/MathProofs/blob/85e81e13eb78cda45c6217c3e4b3746da7621784/CoefficientRingAdvances/CoefficientRingAdvances.lean)
+- `algebraic-geometry`: [`ToricJetDeterminants/ToricJetRecovery.lean`](https://github.com/Dugongue/MathProofs/blob/85e81e13eb78cda45c6217c3e4b3746da7621784/ToricJetDeterminants/ToricJetRecovery.lean)
+- `algebraic-geometry`: [`TurksHeadCharacterVarietiesLean/TurksHeadCharacterVarieties.lean`](https://github.com/Dugongue/MathProofs/blob/85e81e13eb78cda45c6217c3e4b3746da7621784/TurksHeadCharacterVarietiesLean/TurksHeadCharacterVarieties.lean)
+- `analysis`: [`DesignolleExtensions/LeanCertification/DesignolleSpectral.lean`](https://github.com/Dugongue/MathProofs/blob/85e81e13eb78cda45c6217c3e4b3746da7621784/DesignolleExtensions/LeanCertification/DesignolleSpectral.lean)
+- `analysis`: [`FurtherHilbertGrochow/FiniteReversion.lean`](https://github.com/Dugongue/MathProofs/blob/85e81e13eb78cda45c6217c3e4b3746da7621784/FurtherHilbertGrochow/FiniteReversion.lean)
+- `analysis`: [`FurtherHilbertGrochow/GeometryCore.lean`](https://github.com/Dugongue/MathProofs/blob/85e81e13eb78cda45c6217c3e4b3746da7621784/FurtherHilbertGrochow/GeometryCore.lean)
+- `category-theory`: [`LogspaceMinimumGenerationCayleyReplay/Mathproof/MinimumGenerationAbelianLift.lean`](https://github.com/Dugongue/MathProofs/blob/85e81e13eb78cda45c6217c3e4b3746da7621784/LogspaceMinimumGenerationCayleyReplay/Mathproof/MinimumGenerationAbelianLift.lean)
+- `category-theory`: [`LogspaceMinimumGenerationLean/Mathproof/MinimumGenerationAbelianLift.lean`](https://github.com/Dugongue/MathProofs/blob/85e81e13eb78cda45c6217c3e4b3746da7621784/LogspaceMinimumGenerationLean/Mathproof/MinimumGenerationAbelianLift.lean)
+- `category-theory`: [`LogspaceMinimumGenerationLeanSteps1To4/Mathproof/MinimumGenerationAbelianLift.lean`](https://github.com/Dugongue/MathProofs/blob/85e81e13eb78cda45c6217c3e4b3746da7621784/LogspaceMinimumGenerationLeanSteps1To4/Mathproof/MinimumGenerationAbelianLift.lean)
+- `combinatorics`: [`BentFunctionCodesAndDesigns/MaioranaPermutationCounterexample.lean`](https://github.com/Dugongue/MathProofs/blob/85e81e13eb78cda45c6217c3e4b3746da7621784/BentFunctionCodesAndDesigns/MaioranaPermutationCounterexample.lean)
+- `combinatorics`: [`BipartiteMixedSplits/AuditBipartiteCorrection.lean`](https://github.com/Dugongue/MathProofs/blob/85e81e13eb78cda45c6217c3e4b3746da7621784/BipartiteMixedSplits/AuditBipartiteCorrection.lean)
+- `combinatorics`: [`BipartiteMixedSplits/AuditBipartiteEndpoint.lean`](https://github.com/Dugongue/MathProofs/blob/85e81e13eb78cda45c6217c3e4b3746da7621784/BipartiteMixedSplits/AuditBipartiteEndpoint.lean)
+- `computer-science-verification`: [`AdaptiveHellyTests/Mathproof/Computability/UEGeo1216Helly.lean`](https://github.com/Dugongue/MathProofs/blob/85e81e13eb78cda45c6217c3e4b3746da7621784/AdaptiveHellyTests/Mathproof/Computability/UEGeo1216Helly.lean)
+- `computer-science-verification`: [`CompactBudgetTests/Mathproof/Computability/UEGeo1216Budget.lean`](https://github.com/Dugongue/MathProofs/blob/85e81e13eb78cda45c6217c3e4b3746da7621784/CompactBudgetTests/Mathproof/Computability/UEGeo1216Budget.lean)
+- `computer-science-verification`: [`CompactQueryCoverage/Mathproof/Computability/UEGeo1216Compact.lean`](https://github.com/Dugongue/MathProofs/blob/85e81e13eb78cda45c6217c3e4b3746da7621784/CompactQueryCoverage/Mathproof/Computability/UEGeo1216Compact.lean)
+- `formalized-papers-general`: [`AdditionChainTransport/AdditionChainTransport.lean`](https://github.com/Dugongue/MathProofs/blob/85e81e13eb78cda45c6217c3e4b3746da7621784/AdditionChainTransport/AdditionChainTransport.lean)

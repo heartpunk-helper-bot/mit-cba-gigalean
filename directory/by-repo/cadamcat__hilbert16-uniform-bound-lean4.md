@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dfcaff4c515729dbd99c75a88d30ad513579ed63`
 - **Formal Proof Files:** `20,193` (out of `20,205` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cadamcat__hilbert16-uniform-bound-lean4.jsonl.gz` (233.7 KB)
-- **Upstream Git Size:** `48.30 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-28T17:46:41Z`
+- **Upstream Git Size:** `48.32 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-28T18:18:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

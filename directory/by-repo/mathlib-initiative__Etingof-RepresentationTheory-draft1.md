@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9377f63e644f4853907e01692ddb50b19f020163`
 - **Formal Proof Files:** `3,815` (out of `16,408` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathlib-initiative__Etingof-RepresentationTheory-draft1.jsonl.gz` (46.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `92.51 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-19T14:22:10Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

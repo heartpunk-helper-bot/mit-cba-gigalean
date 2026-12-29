@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ccce4d566e1c65b0f49e1053de42b593c0cc33de`
 - **Formal Proof Files:** `1,649` (out of `5,484` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/YOUTH368__wowii-solved-problems.jsonl.gz` (23.6 KB)
-- **Upstream Git Size:** `8.82 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `6.83 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:23:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

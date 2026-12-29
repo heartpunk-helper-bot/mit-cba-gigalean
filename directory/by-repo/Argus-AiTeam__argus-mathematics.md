@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e91b579d87f798271b5148a42b3561d48b91a1ff`
 - **Formal Proof Files:** `552` (out of `13,479` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Argus-AiTeam__argus-mathematics.jsonl.gz` (10.8 KB)
-- **Upstream Git Size:** `75.94 MB` | **Stars:** `5` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `77.27 MB` | **Stars:** `5` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:14:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

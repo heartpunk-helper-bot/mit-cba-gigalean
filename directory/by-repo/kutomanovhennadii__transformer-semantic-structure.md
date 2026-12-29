@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0f1b549e73fc5f8509c6349684d9770a96f1f008`
 - **Formal Proof Files:** `818` (out of `881` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kutomanovhennadii__transformer-semantic-structure.jsonl.gz` (10.1 KB)
-- **Upstream Git Size:** `9.50 MB` | **Stars:** `0` | **License:** `MIT`
+- **Upstream Git Size:** `9.50 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T13:06:13Z`
 - **Notes:** Auto-discovered from arXiv:2612.41131 — How Transformers Learn the Semantic Structure of Language: Compositionality and Invariants of Internal Representations
 
