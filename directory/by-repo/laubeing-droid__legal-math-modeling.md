@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `806f60d020e53120e5c47ceae3738b72d0e0cd1f`
 - **Formal Proof Files:** `686` (out of `3,492` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/laubeing-droid__legal-math-modeling.jsonl.gz` (9.3 KB)
-- **Upstream Git Size:** `27.75 MB` | **Stars:** `8` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `27.75 MB` | **Stars:** `9` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T05:32:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
