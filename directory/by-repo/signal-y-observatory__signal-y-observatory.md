@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/signal-y-observatory/affinity-affine-mapper
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3a6e10116fc005dddfe327a29b8e31102f2893d1`
-- **Formal Proof Files:** `796` (out of `51,050` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `2a6374f0d2642c43390f43f3ecdcc645470f8b07`
+- **Formal Proof Files:** `796` (out of `51,051` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/signal-y-observatory__signal-y-observatory.jsonl.gz` (12.3 KB)
-- **Upstream Git Size:** `208.19 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T18:12:34Z`
+- **Upstream Git Size:** `217.98 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:41:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch signal-y-observatory/signal-y-observatory --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`AuditTernaryGroup.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/3a6e10116fc005dddfe327a29b8e31102f2893d1/AuditTernaryGroup.lean)
-- `algebra`: [`SignalY/AssociativeIdealGate.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/3a6e10116fc005dddfe327a29b8e31102f2893d1/SignalY/AssociativeIdealGate.lean)
-- `algebra`: [`SignalY/ExactGroupCommutator.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/3a6e10116fc005dddfe327a29b8e31102f2893d1/SignalY/ExactGroupCommutator.lean)
-- `algebraic-geometry`: [`SignalY/SetspaceDivisor.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/3a6e10116fc005dddfe327a29b8e31102f2893d1/SignalY/SetspaceDivisor.lean)
-- `analysis`: [`SignalY/AffineOperator.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/3a6e10116fc005dddfe327a29b8e31102f2893d1/SignalY/AffineOperator.lean)
-- `analysis`: [`SignalY/AffineOperatorRelation.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/3a6e10116fc005dddfe327a29b8e31102f2893d1/SignalY/AffineOperatorRelation.lean)
-- `analysis`: [`SignalY/SetspaceSpectral.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/3a6e10116fc005dddfe327a29b8e31102f2893d1/SignalY/SetspaceSpectral.lean)
-- `category-theory`: [`SignalY/MovementAdjunction.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/3a6e10116fc005dddfe327a29b8e31102f2893d1/SignalY/MovementAdjunction.lean)
-- `combinatorics`: [`AuditThreeLatticeCycle.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/3a6e10116fc005dddfe327a29b8e31102f2893d1/AuditThreeLatticeCycle.lean)
-- `combinatorics`: [`SignalY/AffineLattice.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/3a6e10116fc005dddfe327a29b8e31102f2893d1/SignalY/AffineLattice.lean)
-- `combinatorics`: [`SignalY/AffineLatticeExtensionBundle.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/3a6e10116fc005dddfe327a29b8e31102f2893d1/SignalY/AffineLatticeExtensionBundle.lean)
-- `computer-science-verification`: [`SignalY/CarrierCompression.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/3a6e10116fc005dddfe327a29b8e31102f2893d1/SignalY/CarrierCompression.lean)
-- `computer-science-verification`: [`SignalY/CompressionContinuity.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/3a6e10116fc005dddfe327a29b8e31102f2893d1/SignalY/CompressionContinuity.lean)
-- `computer-science-verification`: [`verification/mathlib/BroadcastErasureCoupling.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/3a6e10116fc005dddfe327a29b8e31102f2893d1/verification/mathlib/BroadcastErasureCoupling.lean)
-- `geometry-topology`: [`Audit.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/3a6e10116fc005dddfe327a29b8e31102f2893d1/Audit.lean)
-- `geometry-topology`: [`AuditAffineBackwardAlignment.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/3a6e10116fc005dddfe327a29b8e31102f2893d1/AuditAffineBackwardAlignment.lean)
-- `geometry-topology`: [`AuditAffineBalancedGrowth.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/3a6e10116fc005dddfe327a29b8e31102f2893d1/AuditAffineBalancedGrowth.lean)
-- `information-game-theory`: [`SignalY/CarrierCapacity.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/3a6e10116fc005dddfe327a29b8e31102f2893d1/SignalY/CarrierCapacity.lean)
+- `algebra`: [`AuditTernaryGroup.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/2a6374f0d2642c43390f43f3ecdcc645470f8b07/AuditTernaryGroup.lean)
+- `algebra`: [`SignalY/AssociativeIdealGate.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/2a6374f0d2642c43390f43f3ecdcc645470f8b07/SignalY/AssociativeIdealGate.lean)
+- `algebra`: [`SignalY/ExactGroupCommutator.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/2a6374f0d2642c43390f43f3ecdcc645470f8b07/SignalY/ExactGroupCommutator.lean)
+- `algebraic-geometry`: [`SignalY/SetspaceDivisor.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/2a6374f0d2642c43390f43f3ecdcc645470f8b07/SignalY/SetspaceDivisor.lean)
+- `analysis`: [`SignalY/AffineOperator.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/2a6374f0d2642c43390f43f3ecdcc645470f8b07/SignalY/AffineOperator.lean)
+- `analysis`: [`SignalY/AffineOperatorRelation.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/2a6374f0d2642c43390f43f3ecdcc645470f8b07/SignalY/AffineOperatorRelation.lean)
+- `analysis`: [`SignalY/SetspaceSpectral.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/2a6374f0d2642c43390f43f3ecdcc645470f8b07/SignalY/SetspaceSpectral.lean)
+- `category-theory`: [`SignalY/MovementAdjunction.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/2a6374f0d2642c43390f43f3ecdcc645470f8b07/SignalY/MovementAdjunction.lean)
+- `combinatorics`: [`AuditThreeLatticeCycle.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/2a6374f0d2642c43390f43f3ecdcc645470f8b07/AuditThreeLatticeCycle.lean)
+- `combinatorics`: [`SignalY/AffineLattice.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/2a6374f0d2642c43390f43f3ecdcc645470f8b07/SignalY/AffineLattice.lean)
+- `combinatorics`: [`SignalY/AffineLatticeExtensionBundle.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/2a6374f0d2642c43390f43f3ecdcc645470f8b07/SignalY/AffineLatticeExtensionBundle.lean)
+- `computer-science-verification`: [`SignalY/CarrierCompression.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/2a6374f0d2642c43390f43f3ecdcc645470f8b07/SignalY/CarrierCompression.lean)
+- `computer-science-verification`: [`SignalY/CompressionContinuity.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/2a6374f0d2642c43390f43f3ecdcc645470f8b07/SignalY/CompressionContinuity.lean)
+- `computer-science-verification`: [`verification/mathlib/BroadcastErasureCoupling.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/2a6374f0d2642c43390f43f3ecdcc645470f8b07/verification/mathlib/BroadcastErasureCoupling.lean)
+- `geometry-topology`: [`Audit.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/2a6374f0d2642c43390f43f3ecdcc645470f8b07/Audit.lean)
+- `geometry-topology`: [`AuditAffineBackwardAlignment.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/2a6374f0d2642c43390f43f3ecdcc645470f8b07/AuditAffineBackwardAlignment.lean)
+- `geometry-topology`: [`AuditAffineBalancedGrowth.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/2a6374f0d2642c43390f43f3ecdcc645470f8b07/AuditAffineBalancedGrowth.lean)
+- `information-game-theory`: [`SignalY/CarrierCapacity.lean`](https://github.com/signal-y-observatory/signal-y-observatory/blob/2a6374f0d2642c43390f43f3ecdcc645470f8b07/SignalY/CarrierCapacity.lean)
