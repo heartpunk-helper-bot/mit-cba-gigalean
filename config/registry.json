@@ -1352,6 +1352,13 @@
       "notes": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community."
     },
     {
+      "full_name": "constantterm/gln",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Large-scale Lean 4 formalization (~129.5k files, ~1.55M decls) of Langlands reciprocity, Ramanujan, Selberg, Artin, ABC, Zilber-Pink, Grand Riemann, and Fontaine-Mazur for GL_n over number fields."
+    },
+    {
       "full_name": "gmntl/soma",
       "tier": "systems-hardware-physics",
       "proof_assistant": "lean4",
