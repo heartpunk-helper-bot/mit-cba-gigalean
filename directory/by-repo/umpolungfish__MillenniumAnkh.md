@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fd2e059dbfa53cd732b68b2c23670535010a1af9`
 - **Formal Proof Files:** `168` (out of `329` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/umpolungfish__MillenniumAnkh.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `22.35 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-06-01T13:08:34Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.toml mathlib).
 
 ## Agent Commands

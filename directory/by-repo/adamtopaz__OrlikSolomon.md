@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1568c3994d24e53d39471ffe810cb076cfbccc8c`
 - **Formal Proof Files:** `454` (out of `486` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/adamtopaz__OrlikSolomon.jsonl.gz` (5.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.67 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-11-10T21:18:47Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:blueprint.tex leanblueprint).
 
 ## Agent Commands

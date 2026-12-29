@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/SwayStar123/Tensor-Engine
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `ab0adca77dfdcc3717198dc875638437c0105995`
+- **Pinned Commit (`master`):** `bb8173fabe3994db10c5415bfcae28fbc84e9730`
 - **Formal Proof Files:** `4,125` (out of `5,931` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SwayStar123__Tensor-Engine.jsonl.gz` (43.9 KB)
-- **Upstream Git Size:** `2.70 GB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T15:27:13Z`
+- **Upstream Git Size:** `2.72 GB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:34:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -54,21 +54,21 @@ python3 scripts/gigalean.py fetch SwayStar123/Tensor-Engine --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`formal/TensorEngine/Core/Divisor.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/ab0adca77dfdcc3717198dc875638437c0105995/formal/TensorEngine/Core/Divisor.lean)
-- `algebraic-geometry`: [`formal/TensorEngine/Proofs/Core/Divisor.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/ab0adca77dfdcc3717198dc875638437c0105995/formal/TensorEngine/Proofs/Core/Divisor.lean)
-- `analysis`: [`formal/TensorEngine/Axioms/VardimPoincare.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/ab0adca77dfdcc3717198dc875638437c0105995/formal/TensorEngine/Axioms/VardimPoincare.lean)
-- `analysis`: [`formal/TensorEngine/Core/Lp.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/ab0adca77dfdcc3717198dc875638437c0105995/formal/TensorEngine/Core/Lp.lean)
-- `analysis`: [`formal/TensorEngine/Generated/VardimPoincare.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/ab0adca77dfdcc3717198dc875638437c0105995/formal/TensorEngine/Generated/VardimPoincare.lean)
-- `combinatorics`: [`formal/TensorEngine/Proofs/RuleCheck/BridgeGraph.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/ab0adca77dfdcc3717198dc875638437c0105995/formal/TensorEngine/Proofs/RuleCheck/BridgeGraph.lean)
-- `combinatorics`: [`formal/TensorEngine/Proofs/RuleCheck/ChannelGraph.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/ab0adca77dfdcc3717198dc875638437c0105995/formal/TensorEngine/Proofs/RuleCheck/ChannelGraph.lean)
-- `combinatorics`: [`formal/TensorEngine/Proofs/RuleCheck/ChannelGraphBasic.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/ab0adca77dfdcc3717198dc875638437c0105995/formal/TensorEngine/Proofs/RuleCheck/ChannelGraphBasic.lean)
-- `computer-science-verification`: [`formal/TensorEngine/Axioms/Compression.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/ab0adca77dfdcc3717198dc875638437c0105995/formal/TensorEngine/Axioms/Compression.lean)
-- `computer-science-verification`: [`formal/TensorEngine/Core/Protocol.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/ab0adca77dfdcc3717198dc875638437c0105995/formal/TensorEngine/Core/Protocol.lean)
-- `computer-science-verification`: [`formal/TensorEngine/Generated/Compression.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/ab0adca77dfdcc3717198dc875638437c0105995/formal/TensorEngine/Generated/Compression.lean)
-- `geometry-topology`: [`formal/TensorEngine/Core/ScalarAffine.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/ab0adca77dfdcc3717198dc875638437c0105995/formal/TensorEngine/Core/ScalarAffine.lean)
-- `geometry-topology`: [`formal/TensorEngine/Proofs/Core/ScalarAffine.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/ab0adca77dfdcc3717198dc875638437c0105995/formal/TensorEngine/Proofs/Core/ScalarAffine.lean)
-- `geometry-topology`: [`formal/TensorEngine/Proofs/DyckTracking/Affine.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/ab0adca77dfdcc3717198dc875638437c0105995/formal/TensorEngine/Proofs/DyckTracking/Affine.lean)
-- `hardware-circuits-zk`: [`formal/TensorEngine/Core/Lookup.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/ab0adca77dfdcc3717198dc875638437c0105995/formal/TensorEngine/Core/Lookup.lean)
-- `hardware-circuits-zk`: [`formal/TensorEngine/Proofs/Core/Lookup.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/ab0adca77dfdcc3717198dc875638437c0105995/formal/TensorEngine/Proofs/Core/Lookup.lean)
-- `hardware-circuits-zk`: [`formal/TensorEngine/Rules/Claims/LinearLookup.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/ab0adca77dfdcc3717198dc875638437c0105995/formal/TensorEngine/Rules/Claims/LinearLookup.lean)
-- `information-game-theory`: [`formal/TensorEngine/Proofs/Blocks/RectZdot/Channel.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/ab0adca77dfdcc3717198dc875638437c0105995/formal/TensorEngine/Proofs/Blocks/RectZdot/Channel.lean)
+- `algebraic-geometry`: [`formal/TensorEngine/Core/Divisor.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/bb8173fabe3994db10c5415bfcae28fbc84e9730/formal/TensorEngine/Core/Divisor.lean)
+- `algebraic-geometry`: [`formal/TensorEngine/Proofs/Core/Divisor.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/bb8173fabe3994db10c5415bfcae28fbc84e9730/formal/TensorEngine/Proofs/Core/Divisor.lean)
+- `analysis`: [`formal/TensorEngine/Axioms/VardimPoincare.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/bb8173fabe3994db10c5415bfcae28fbc84e9730/formal/TensorEngine/Axioms/VardimPoincare.lean)
+- `analysis`: [`formal/TensorEngine/Core/Lp.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/bb8173fabe3994db10c5415bfcae28fbc84e9730/formal/TensorEngine/Core/Lp.lean)
+- `analysis`: [`formal/TensorEngine/Generated/VardimPoincare.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/bb8173fabe3994db10c5415bfcae28fbc84e9730/formal/TensorEngine/Generated/VardimPoincare.lean)
+- `combinatorics`: [`formal/TensorEngine/Proofs/RuleCheck/BridgeGraph.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/bb8173fabe3994db10c5415bfcae28fbc84e9730/formal/TensorEngine/Proofs/RuleCheck/BridgeGraph.lean)
+- `combinatorics`: [`formal/TensorEngine/Proofs/RuleCheck/ChannelGraph.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/bb8173fabe3994db10c5415bfcae28fbc84e9730/formal/TensorEngine/Proofs/RuleCheck/ChannelGraph.lean)
+- `combinatorics`: [`formal/TensorEngine/Proofs/RuleCheck/ChannelGraphBasic.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/bb8173fabe3994db10c5415bfcae28fbc84e9730/formal/TensorEngine/Proofs/RuleCheck/ChannelGraphBasic.lean)
+- `computer-science-verification`: [`formal/TensorEngine/Axioms/Compression.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/bb8173fabe3994db10c5415bfcae28fbc84e9730/formal/TensorEngine/Axioms/Compression.lean)
+- `computer-science-verification`: [`formal/TensorEngine/Core/Protocol.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/bb8173fabe3994db10c5415bfcae28fbc84e9730/formal/TensorEngine/Core/Protocol.lean)
+- `computer-science-verification`: [`formal/TensorEngine/Generated/Compression.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/bb8173fabe3994db10c5415bfcae28fbc84e9730/formal/TensorEngine/Generated/Compression.lean)
+- `geometry-topology`: [`formal/TensorEngine/Core/ScalarAffine.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/bb8173fabe3994db10c5415bfcae28fbc84e9730/formal/TensorEngine/Core/ScalarAffine.lean)
+- `geometry-topology`: [`formal/TensorEngine/Proofs/Core/ScalarAffine.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/bb8173fabe3994db10c5415bfcae28fbc84e9730/formal/TensorEngine/Proofs/Core/ScalarAffine.lean)
+- `geometry-topology`: [`formal/TensorEngine/Proofs/DyckTracking/Affine.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/bb8173fabe3994db10c5415bfcae28fbc84e9730/formal/TensorEngine/Proofs/DyckTracking/Affine.lean)
+- `hardware-circuits-zk`: [`formal/TensorEngine/Core/Lookup.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/bb8173fabe3994db10c5415bfcae28fbc84e9730/formal/TensorEngine/Core/Lookup.lean)
+- `hardware-circuits-zk`: [`formal/TensorEngine/Proofs/Core/Lookup.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/bb8173fabe3994db10c5415bfcae28fbc84e9730/formal/TensorEngine/Proofs/Core/Lookup.lean)
+- `hardware-circuits-zk`: [`formal/TensorEngine/Rules/Claims/LinearLookup.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/bb8173fabe3994db10c5415bfcae28fbc84e9730/formal/TensorEngine/Rules/Claims/LinearLookup.lean)
+- `information-game-theory`: [`formal/TensorEngine/Proofs/Blocks/RectZdot/Channel.lean`](https://github.com/SwayStar123/Tensor-Engine/blob/bb8173fabe3994db10c5415bfcae28fbc84e9730/formal/TensorEngine/Proofs/Blocks/RectZdot/Channel.lean)

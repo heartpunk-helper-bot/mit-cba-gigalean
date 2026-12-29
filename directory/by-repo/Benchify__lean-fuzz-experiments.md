@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `891ba4f3538b70f98ce0c98b7220c387a2fba8ce`
 - **Formal Proof Files:** `145` (out of `355` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Benchify__lean-fuzz-experiments.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `26.79 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-02-12T01:18:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

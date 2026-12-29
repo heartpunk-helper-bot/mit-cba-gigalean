@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/omerliran/mandelbrot-area-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9d761bebf65c14ea087dedac8f6ac9b4406f03f7`
-- **Formal Proof Files:** `10,358` (out of `10,735` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `fed59093467e83e6a70668fef1181efd58a507b5`
+- **Formal Proof Files:** `10,359` (out of `10,771` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/omerliran__mandelbrot-area-lean.jsonl.gz` (96.4 KB)
-- **Upstream Git Size:** `39.34 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T17:32:16Z`
+- **Upstream Git Size:** `40.02 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T00:10:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch omerliran/mandelbrot-area-lean --dest .cache/c
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 9,641 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 9,642 |
 | [`number-theory`](../by-domain/number-theory.md) | 176 |
 | [`analysis`](../by-domain/analysis.md) | 106 |
 | [`algebra`](../by-domain/algebra.md) | 97 |
@@ -39,7 +39,7 @@ python3 scripts/gigalean.py fetch omerliran/mandelbrot-area-lean --dest .cache/c
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `MandelbrotArea` | 9,369 |
+| `formalized-papers-general` | `MandelbrotArea` | 9,370 |
 | `number-theory` | `MandelbrotArea` | 175 |
 | `formalized-papers-general` | `KurikPort` | 123 |
 | `formalized-papers-general` | `KurikBridge` | 107 |
@@ -62,21 +62,21 @@ python3 scripts/gigalean.py fetch omerliran/mandelbrot-area-lean --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`MandelbrotArea/AlternatingPolynomial.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/9d761bebf65c14ea087dedac8f6ac9b4406f03f7/MandelbrotArea/AlternatingPolynomial.lean)
-- `algebra`: [`MandelbrotArea/AnnulusTurnRing.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/9d761bebf65c14ea087dedac8f6ac9b4406f03f7/MandelbrotArea/AnnulusTurnRing.lean)
-- `algebra`: [`MandelbrotArea/CriticalPolynomial.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/9d761bebf65c14ea087dedac8f6ac9b4406f03f7/MandelbrotArea/CriticalPolynomial.lean)
-- `algebraic-geometry`: [`MandelbrotArea/LandingDivisor.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/9d761bebf65c14ea087dedac8f6ac9b4406f03f7/MandelbrotArea/LandingDivisor.lean)
-- `algebraic-geometry`: [`MandelbrotArea/PreimageModuli.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/9d761bebf65c14ea087dedac8f6ac9b4406f03f7/MandelbrotArea/PreimageModuli.lean)
-- `algebraic-geometry`: [`MandelbrotArea/RadialSumLogCommonDivisor.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/9d761bebf65c14ea087dedac8f6ac9b4406f03f7/MandelbrotArea/RadialSumLogCommonDivisor.lean)
-- `analysis`: [`MandelbrotArea/AnalyticCoefficients.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/9d761bebf65c14ea087dedac8f6ac9b4406f03f7/MandelbrotArea/AnalyticCoefficients.lean)
-- `analysis`: [`MandelbrotArea/AnalyticCollar.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/9d761bebf65c14ea087dedac8f6ac9b4406f03f7/MandelbrotArea/AnalyticCollar.lean)
-- `analysis`: [`MandelbrotArea/AnalyticConnect.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/9d761bebf65c14ea087dedac8f6ac9b4406f03f7/MandelbrotArea/AnalyticConnect.lean)
-- `combinatorics`: [`MandelbrotArea/CoshLattice.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/9d761bebf65c14ea087dedac8f6ac9b4406f03f7/MandelbrotArea/CoshLattice.lean)
-- `combinatorics`: [`MandelbrotArea/GraphChoice.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/9d761bebf65c14ea087dedac8f6ac9b4406f03f7/MandelbrotArea/GraphChoice.lean)
-- `combinatorics`: [`MandelbrotArea/GraphLocus.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/9d761bebf65c14ea087dedac8f6ac9b4406f03f7/MandelbrotArea/GraphLocus.lean)
-- `computer-science-verification`: [`MandelbrotArea/SingleFold/FunctionalCompiler.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/9d761bebf65c14ea087dedac8f6ac9b4406f03f7/MandelbrotArea/SingleFold/FunctionalCompiler.lean)
-- `computer-science-verification`: [`MandelbrotArea/SingleFold/PolynomialCompiler.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/9d761bebf65c14ea087dedac8f6ac9b4406f03f7/MandelbrotArea/SingleFold/PolynomialCompiler.lean)
-- `computer-science-verification`: [`MandelbrotArea/VisitCompression.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/9d761bebf65c14ea087dedac8f6ac9b4406f03f7/MandelbrotArea/VisitCompression.lean)
-- `formalized-papers-general`: [`Audit.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/9d761bebf65c14ea087dedac8f6ac9b4406f03f7/Audit.lean)
-- `formalized-papers-general`: [`Check.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/9d761bebf65c14ea087dedac8f6ac9b4406f03f7/Check.lean)
-- `formalized-papers-general`: [`KurikBridge/Audit.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/9d761bebf65c14ea087dedac8f6ac9b4406f03f7/KurikBridge/Audit.lean)
+- `algebra`: [`MandelbrotArea/AlternatingPolynomial.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/fed59093467e83e6a70668fef1181efd58a507b5/MandelbrotArea/AlternatingPolynomial.lean)
+- `algebra`: [`MandelbrotArea/AnnulusTurnRing.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/fed59093467e83e6a70668fef1181efd58a507b5/MandelbrotArea/AnnulusTurnRing.lean)
+- `algebra`: [`MandelbrotArea/CriticalPolynomial.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/fed59093467e83e6a70668fef1181efd58a507b5/MandelbrotArea/CriticalPolynomial.lean)
+- `algebraic-geometry`: [`MandelbrotArea/LandingDivisor.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/fed59093467e83e6a70668fef1181efd58a507b5/MandelbrotArea/LandingDivisor.lean)
+- `algebraic-geometry`: [`MandelbrotArea/PreimageModuli.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/fed59093467e83e6a70668fef1181efd58a507b5/MandelbrotArea/PreimageModuli.lean)
+- `algebraic-geometry`: [`MandelbrotArea/RadialSumLogCommonDivisor.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/fed59093467e83e6a70668fef1181efd58a507b5/MandelbrotArea/RadialSumLogCommonDivisor.lean)
+- `analysis`: [`MandelbrotArea/AnalyticCoefficients.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/fed59093467e83e6a70668fef1181efd58a507b5/MandelbrotArea/AnalyticCoefficients.lean)
+- `analysis`: [`MandelbrotArea/AnalyticCollar.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/fed59093467e83e6a70668fef1181efd58a507b5/MandelbrotArea/AnalyticCollar.lean)
+- `analysis`: [`MandelbrotArea/AnalyticConnect.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/fed59093467e83e6a70668fef1181efd58a507b5/MandelbrotArea/AnalyticConnect.lean)
+- `combinatorics`: [`MandelbrotArea/CoshLattice.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/fed59093467e83e6a70668fef1181efd58a507b5/MandelbrotArea/CoshLattice.lean)
+- `combinatorics`: [`MandelbrotArea/GraphChoice.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/fed59093467e83e6a70668fef1181efd58a507b5/MandelbrotArea/GraphChoice.lean)
+- `combinatorics`: [`MandelbrotArea/GraphLocus.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/fed59093467e83e6a70668fef1181efd58a507b5/MandelbrotArea/GraphLocus.lean)
+- `computer-science-verification`: [`MandelbrotArea/SingleFold/FunctionalCompiler.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/fed59093467e83e6a70668fef1181efd58a507b5/MandelbrotArea/SingleFold/FunctionalCompiler.lean)
+- `computer-science-verification`: [`MandelbrotArea/SingleFold/PolynomialCompiler.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/fed59093467e83e6a70668fef1181efd58a507b5/MandelbrotArea/SingleFold/PolynomialCompiler.lean)
+- `computer-science-verification`: [`MandelbrotArea/VisitCompression.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/fed59093467e83e6a70668fef1181efd58a507b5/MandelbrotArea/VisitCompression.lean)
+- `formalized-papers-general`: [`Audit.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/fed59093467e83e6a70668fef1181efd58a507b5/Audit.lean)
+- `formalized-papers-general`: [`Check.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/fed59093467e83e6a70668fef1181efd58a507b5/Check.lean)
+- `formalized-papers-general`: [`KurikBridge/Audit.lean`](https://github.com/omerliran/mandelbrot-area-lean/blob/fed59093467e83e6a70668fef1181efd58a507b5/KurikBridge/Audit.lean)

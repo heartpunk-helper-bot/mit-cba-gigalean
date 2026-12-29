@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/seaneberhard/finitary-gromov-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f3553aaa6a5b2cc8a667a9a2f283d9f6a10bd385`
-- **Formal Proof Files:** `11,269` (out of `11,283` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/seaneberhard__finitary-gromov-lean.jsonl.gz` (99.3 KB)
-- **Upstream Git Size:** `59.45 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:02:01Z`
+- **Pinned Commit (`main`):** `0fe185dd6b61c26abff04993e661795bbb35a7a9`
+- **Formal Proof Files:** `11,288` (out of `11,302` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/seaneberhard__finitary-gromov-lean.jsonl.gz` (99.5 KB)
+- **Upstream Git Size:** `62.58 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:25:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch seaneberhard/finitary-gromov-lean --dest .cach
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`algebra`](../by-domain/algebra.md) | 10,192 |
+| [`algebra`](../by-domain/algebra.md) | 10,211 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 426 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 216 |
 | [`analysis`](../by-domain/analysis.md) | 181 |
@@ -36,7 +36,7 @@ python3 scripts/gigalean.py fetch seaneberhard/finitary-gromov-lean --dest .cach
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `algebra` | `powergap` | 10,192 |
+| `algebra` | `powergap` | 10,211 |
 | `linear-representation` | `powergap` | 426 |
 | `tensors-ml-gpu` | `powergap` | 216 |
 | `analysis` | `powergap` | 181 |
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch seaneberhard/finitary-gromov-lean --dest .cach
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`powergap/PowerGap.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/f3553aaa6a5b2cc8a667a9a2f283d9f6a10bd385/powergap/PowerGap.lean)
-- `algebra`: [`powergap/PowerGap/AccumulatedError.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/f3553aaa6a5b2cc8a667a9a2f283d9f6a10bd385/powergap/PowerGap/AccumulatedError.lean)
-- `algebra`: [`powergap/PowerGap/ActiveFamily.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/f3553aaa6a5b2cc8a667a9a2f283d9f6a10bd385/powergap/PowerGap/ActiveFamily.lean)
-- `algebraic-geometry`: [`powergap/PowerGap/DivisorBound.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/f3553aaa6a5b2cc8a667a9a2f283d9f6a10bd385/powergap/PowerGap/DivisorBound.lean)
-- `algebraic-geometry`: [`powergap/PowerGap/DivisorFactors.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/f3553aaa6a5b2cc8a667a9a2f283d9f6a10bd385/powergap/PowerGap/DivisorFactors.lean)
-- `algebraic-geometry`: [`powergap/PowerGap/DivisorScale.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/f3553aaa6a5b2cc8a667a9a2f283d9f6a10bd385/powergap/PowerGap/DivisorScale.lean)
-- `analysis`: [`powergap/PowerGap/BriefSpectralMinor.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/f3553aaa6a5b2cc8a667a9a2f283d9f6a10bd385/powergap/PowerGap/BriefSpectralMinor.lean)
-- `analysis`: [`powergap/PowerGap/BriskSpectralMinor.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/f3553aaa6a5b2cc8a667a9a2f283d9f6a10bd385/powergap/PowerGap/BriskSpectralMinor.lean)
-- `analysis`: [`powergap/PowerGap/ClosingSpectralMinor.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/f3553aaa6a5b2cc8a667a9a2f283d9f6a10bd385/powergap/PowerGap/ClosingSpectralMinor.lean)
-- `category-theory`: [`powergap/PowerGap/AbelianChild.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/f3553aaa6a5b2cc8a667a9a2f283d9f6a10bd385/powergap/PowerGap/AbelianChild.lean)
-- `category-theory`: [`powergap/PowerGap/AbelianCorner.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/f3553aaa6a5b2cc8a667a9a2f283d9f6a10bd385/powergap/PowerGap/AbelianCorner.lean)
-- `category-theory`: [`powergap/PowerGap/AbelianMultiply.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/f3553aaa6a5b2cc8a667a9a2f283d9f6a10bd385/powergap/PowerGap/AbelianMultiply.lean)
-- `combinatorics`: [`powergap/PowerGap/BridgeRamsey.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/f3553aaa6a5b2cc8a667a9a2f283d9f6a10bd385/powergap/PowerGap/BridgeRamsey.lean)
-- `combinatorics`: [`powergap/PowerGap/BriskBridgeRamsey.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/f3553aaa6a5b2cc8a667a9a2f283d9f6a10bd385/powergap/PowerGap/BriskBridgeRamsey.lean)
-- `combinatorics`: [`powergap/PowerGap/CompactBridgeRamsey.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/f3553aaa6a5b2cc8a667a9a2f283d9f6a10bd385/powergap/PowerGap/CompactBridgeRamsey.lean)
-- `geometry-topology`: [`powergap/PowerGap/FrontBandMetric.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/f3553aaa6a5b2cc8a667a9a2f283d9f6a10bd385/powergap/PowerGap/FrontBandMetric.lean)
-- `geometry-topology`: [`powergap/PowerGap/FrontExternalMetric.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/f3553aaa6a5b2cc8a667a9a2f283d9f6a10bd385/powergap/PowerGap/FrontExternalMetric.lean)
-- `geometry-topology`: [`powergap/PowerGap/FrontNormalMetric.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/f3553aaa6a5b2cc8a667a9a2f283d9f6a10bd385/powergap/PowerGap/FrontNormalMetric.lean)
+- `algebra`: [`powergap/PowerGap.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/0fe185dd6b61c26abff04993e661795bbb35a7a9/powergap/PowerGap.lean)
+- `algebra`: [`powergap/PowerGap/AccumulatedError.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/0fe185dd6b61c26abff04993e661795bbb35a7a9/powergap/PowerGap/AccumulatedError.lean)
+- `algebra`: [`powergap/PowerGap/ActiveFamily.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/0fe185dd6b61c26abff04993e661795bbb35a7a9/powergap/PowerGap/ActiveFamily.lean)
+- `algebraic-geometry`: [`powergap/PowerGap/DivisorBound.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/0fe185dd6b61c26abff04993e661795bbb35a7a9/powergap/PowerGap/DivisorBound.lean)
+- `algebraic-geometry`: [`powergap/PowerGap/DivisorFactors.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/0fe185dd6b61c26abff04993e661795bbb35a7a9/powergap/PowerGap/DivisorFactors.lean)
+- `algebraic-geometry`: [`powergap/PowerGap/DivisorScale.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/0fe185dd6b61c26abff04993e661795bbb35a7a9/powergap/PowerGap/DivisorScale.lean)
+- `analysis`: [`powergap/PowerGap/BriefSpectralMinor.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/0fe185dd6b61c26abff04993e661795bbb35a7a9/powergap/PowerGap/BriefSpectralMinor.lean)
+- `analysis`: [`powergap/PowerGap/BriskSpectralMinor.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/0fe185dd6b61c26abff04993e661795bbb35a7a9/powergap/PowerGap/BriskSpectralMinor.lean)
+- `analysis`: [`powergap/PowerGap/ClosingSpectralMinor.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/0fe185dd6b61c26abff04993e661795bbb35a7a9/powergap/PowerGap/ClosingSpectralMinor.lean)
+- `category-theory`: [`powergap/PowerGap/AbelianChild.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/0fe185dd6b61c26abff04993e661795bbb35a7a9/powergap/PowerGap/AbelianChild.lean)
+- `category-theory`: [`powergap/PowerGap/AbelianCorner.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/0fe185dd6b61c26abff04993e661795bbb35a7a9/powergap/PowerGap/AbelianCorner.lean)
+- `category-theory`: [`powergap/PowerGap/AbelianMultiply.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/0fe185dd6b61c26abff04993e661795bbb35a7a9/powergap/PowerGap/AbelianMultiply.lean)
+- `combinatorics`: [`powergap/PowerGap/BridgeRamsey.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/0fe185dd6b61c26abff04993e661795bbb35a7a9/powergap/PowerGap/BridgeRamsey.lean)
+- `combinatorics`: [`powergap/PowerGap/BriskBridgeRamsey.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/0fe185dd6b61c26abff04993e661795bbb35a7a9/powergap/PowerGap/BriskBridgeRamsey.lean)
+- `combinatorics`: [`powergap/PowerGap/CompactBridgeRamsey.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/0fe185dd6b61c26abff04993e661795bbb35a7a9/powergap/PowerGap/CompactBridgeRamsey.lean)
+- `geometry-topology`: [`powergap/PowerGap/FrontBandMetric.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/0fe185dd6b61c26abff04993e661795bbb35a7a9/powergap/PowerGap/FrontBandMetric.lean)
+- `geometry-topology`: [`powergap/PowerGap/FrontExternalMetric.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/0fe185dd6b61c26abff04993e661795bbb35a7a9/powergap/PowerGap/FrontExternalMetric.lean)
+- `geometry-topology`: [`powergap/PowerGap/FrontNormalMetric.lean`](https://github.com/seaneberhard/finitary-gromov-lean/blob/0fe185dd6b61c26abff04993e661795bbb35a7a9/powergap/PowerGap/FrontNormalMetric.lean)

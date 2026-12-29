@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b783b990d46c5f5ce02a4ecbbb2c02408b452cde`
 - **Formal Proof Files:** `765` (out of `789` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/deancureton__sphere-six-complex.jsonl.gz` (11.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `11.79 MB` | **Stars:** `18` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-10-08T20:27:27Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.toml mathlib).
 
 ## Agent Commands

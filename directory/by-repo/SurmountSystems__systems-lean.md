@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1af02f7fb33211955c70fbb2a91ff9845f6dc5a3`
 - **Formal Proof Files:** `2,941` (out of `3,818` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SurmountSystems__systems-lean.jsonl.gz` (25.5 KB)
-- **Upstream Git Size:** `15.40 MB` | **Stars:** `13` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T02:41:36Z`
+- **Upstream Git Size:** `15.67 MB` | **Stars:** `13` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:27:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

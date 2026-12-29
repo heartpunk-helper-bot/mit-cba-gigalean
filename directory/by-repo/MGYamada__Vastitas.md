@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/MGYamada/Vastitas
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ff01595e02ed29a4a5e19196a8d94e1ed97d2a6d`
-- **Formal Proof Files:** `1,013` (out of `2,808` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/MGYamada__Vastitas.jsonl.gz` (11.5 KB)
+- **Pinned Commit (`main`):** `37c743c134db61bf38e119103fb2f86eeba04115`
+- **Formal Proof Files:** `1,018` (out of `2,817` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/MGYamada__Vastitas.jsonl.gz` (11.6 KB)
 - **Upstream Git Size:** `490.23 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T14:00:08Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T00:33:05Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -18,9 +18,9 @@ python3 scripts/gigalean.py fetch MGYamada/Vastitas --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 363 |
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 291 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 224 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 366 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 292 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 225 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 92 |
 | [`analysis`](../by-domain/analysis.md) | 14 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 12 |
@@ -34,10 +34,10 @@ python3 scripts/gigalean.py fetch MGYamada/Vastitas --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tensors-ml-gpu` | `lean-kernel` | 358 |
-| `tactics-meta-infrastructure` | `lean` | 291 |
+| `tensors-ml-gpu` | `lean-kernel` | 361 |
+| `tactics-meta-infrastructure` | `lean` | 292 |
 | `theoretical-physics-quantum-gravity` | `tests` | 111 |
-| `theoretical-physics-quantum-gravity` | `cli` | 68 |
+| `theoretical-physics-quantum-gravity` | `cli` | 69 |
 | `computer-science-verification` | `experiments` | 57 |
 | `computer-science-verification` | `cli` | 23 |
 | `theoretical-physics-quantum-gravity` | `lean-bridge` | 13 |
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch MGYamada/Vastitas --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`cli/Frontend/Polynomial.lean`](https://github.com/MGYamada/Vastitas/blob/ff01595e02ed29a4a5e19196a8d94e1ed97d2a6d/cli/Frontend/Polynomial.lean)
-- `algebraic-geometry`: [`lean-bridge/VastitasBridge/AlgebraicGeometry/Buchberger.lean`](https://github.com/MGYamada/Vastitas/blob/ff01595e02ed29a4a5e19196a8d94e1ed97d2a6d/lean-bridge/VastitasBridge/AlgebraicGeometry/Buchberger.lean)
-- `algebraic-geometry`: [`lean-bridge/VastitasBridge/AlgebraicGeometry/Kernel/DualNumbers.lean`](https://github.com/MGYamada/Vastitas/blob/ff01595e02ed29a4a5e19196a8d94e1ed97d2a6d/lean-bridge/VastitasBridge/AlgebraicGeometry/Kernel/DualNumbers.lean)
-- `algebraic-geometry`: [`lean-bridge/VastitasBridge/AlgebraicGeometry/Kernel/Embed.lean`](https://github.com/MGYamada/Vastitas/blob/ff01595e02ed29a4a5e19196a8d94e1ed97d2a6d/lean-bridge/VastitasBridge/AlgebraicGeometry/Kernel/Embed.lean)
-- `analysis`: [`lean-bridge/VastitasBridge/Analysis/DaleckiiKrein.lean`](https://github.com/MGYamada/Vastitas/blob/ff01595e02ed29a4a5e19196a8d94e1ed97d2a6d/lean-bridge/VastitasBridge/Analysis/DaleckiiKrein.lean)
-- `analysis`: [`lean-bridge/VastitasBridge/Analysis/DaleckiiKreinTyped.lean`](https://github.com/MGYamada/Vastitas/blob/ff01595e02ed29a4a5e19196a8d94e1ed97d2a6d/lean-bridge/VastitasBridge/Analysis/DaleckiiKreinTyped.lean)
-- `analysis`: [`lean-bridge/VastitasBridge/Analysis/ExactComplex.lean`](https://github.com/MGYamada/Vastitas/blob/ff01595e02ed29a4a5e19196a8d94e1ed97d2a6d/lean-bridge/VastitasBridge/Analysis/ExactComplex.lean)
-- `category-theory`: [`monad/proofs/Input.lean`](https://github.com/MGYamada/Vastitas/blob/ff01595e02ed29a4a5e19196a8d94e1ed97d2a6d/monad/proofs/Input.lean)
-- `category-theory`: [`monad/proofs/StdIO.lean`](https://github.com/MGYamada/Vastitas/blob/ff01595e02ed29a4a5e19196a8d94e1ed97d2a6d/monad/proofs/StdIO.lean)
-- `category-theory`: [`monad/proofs/StdIOTests.lean`](https://github.com/MGYamada/Vastitas/blob/ff01595e02ed29a4a5e19196a8d94e1ed97d2a6d/monad/proofs/StdIOTests.lean)
-- `computer-science-verification`: [`cli/Frontend/Lexer.lean`](https://github.com/MGYamada/Vastitas/blob/ff01595e02ed29a4a5e19196a8d94e1ed97d2a6d/cli/Frontend/Lexer.lean)
-- `computer-science-verification`: [`cli/Frontend/Parser.lean`](https://github.com/MGYamada/Vastitas/blob/ff01595e02ed29a4a5e19196a8d94e1ed97d2a6d/cli/Frontend/Parser.lean)
-- `computer-science-verification`: [`cli/Verification/Authority.lean`](https://github.com/MGYamada/Vastitas/blob/ff01595e02ed29a4a5e19196a8d94e1ed97d2a6d/cli/Verification/Authority.lean)
-- `geometry-topology`: [`lean-bridge/VastitasBridge/Differential/Metric.lean`](https://github.com/MGYamada/Vastitas/blob/ff01595e02ed29a4a5e19196a8d94e1ed97d2a6d/lean-bridge/VastitasBridge/Differential/Metric.lean)
-- `geometry-topology`: [`lean-bridge/VastitasBridge/Differential/MetricPrerequisites.lean`](https://github.com/MGYamada/Vastitas/blob/ff01595e02ed29a4a5e19196a8d94e1ed97d2a6d/lean-bridge/VastitasBridge/Differential/MetricPrerequisites.lean)
-- `geometry-topology`: [`tests/affine_geometry.lean`](https://github.com/MGYamada/Vastitas/blob/ff01595e02ed29a4a5e19196a8d94e1ed97d2a6d/tests/affine_geometry.lean)
-- `hardware-circuits-zk`: [`experiments/compiler_validation/llvm/StructuredLookupComparison.lean`](https://github.com/MGYamada/Vastitas/blob/ff01595e02ed29a4a5e19196a8d94e1ed97d2a6d/experiments/compiler_validation/llvm/StructuredLookupComparison.lean)
-- `hardware-circuits-zk`: [`experiments/compiler_validation/official_exit/CompatibilityLookup.lean`](https://github.com/MGYamada/Vastitas/blob/ff01595e02ed29a4a5e19196a8d94e1ed97d2a6d/experiments/compiler_validation/official_exit/CompatibilityLookup.lean)
+- `algebra`: [`cli/Frontend/Polynomial.lean`](https://github.com/MGYamada/Vastitas/blob/37c743c134db61bf38e119103fb2f86eeba04115/cli/Frontend/Polynomial.lean)
+- `algebraic-geometry`: [`lean-bridge/VastitasBridge/AlgebraicGeometry/Buchberger.lean`](https://github.com/MGYamada/Vastitas/blob/37c743c134db61bf38e119103fb2f86eeba04115/lean-bridge/VastitasBridge/AlgebraicGeometry/Buchberger.lean)
+- `algebraic-geometry`: [`lean-bridge/VastitasBridge/AlgebraicGeometry/Kernel/DualNumbers.lean`](https://github.com/MGYamada/Vastitas/blob/37c743c134db61bf38e119103fb2f86eeba04115/lean-bridge/VastitasBridge/AlgebraicGeometry/Kernel/DualNumbers.lean)
+- `algebraic-geometry`: [`lean-bridge/VastitasBridge/AlgebraicGeometry/Kernel/Embed.lean`](https://github.com/MGYamada/Vastitas/blob/37c743c134db61bf38e119103fb2f86eeba04115/lean-bridge/VastitasBridge/AlgebraicGeometry/Kernel/Embed.lean)
+- `analysis`: [`lean-bridge/VastitasBridge/Analysis/DaleckiiKrein.lean`](https://github.com/MGYamada/Vastitas/blob/37c743c134db61bf38e119103fb2f86eeba04115/lean-bridge/VastitasBridge/Analysis/DaleckiiKrein.lean)
+- `analysis`: [`lean-bridge/VastitasBridge/Analysis/DaleckiiKreinTyped.lean`](https://github.com/MGYamada/Vastitas/blob/37c743c134db61bf38e119103fb2f86eeba04115/lean-bridge/VastitasBridge/Analysis/DaleckiiKreinTyped.lean)
+- `analysis`: [`lean-bridge/VastitasBridge/Analysis/ExactComplex.lean`](https://github.com/MGYamada/Vastitas/blob/37c743c134db61bf38e119103fb2f86eeba04115/lean-bridge/VastitasBridge/Analysis/ExactComplex.lean)
+- `category-theory`: [`monad/proofs/Input.lean`](https://github.com/MGYamada/Vastitas/blob/37c743c134db61bf38e119103fb2f86eeba04115/monad/proofs/Input.lean)
+- `category-theory`: [`monad/proofs/StdIO.lean`](https://github.com/MGYamada/Vastitas/blob/37c743c134db61bf38e119103fb2f86eeba04115/monad/proofs/StdIO.lean)
+- `category-theory`: [`monad/proofs/StdIOTests.lean`](https://github.com/MGYamada/Vastitas/blob/37c743c134db61bf38e119103fb2f86eeba04115/monad/proofs/StdIOTests.lean)
+- `computer-science-verification`: [`cli/Frontend/Lexer.lean`](https://github.com/MGYamada/Vastitas/blob/37c743c134db61bf38e119103fb2f86eeba04115/cli/Frontend/Lexer.lean)
+- `computer-science-verification`: [`cli/Frontend/Parser.lean`](https://github.com/MGYamada/Vastitas/blob/37c743c134db61bf38e119103fb2f86eeba04115/cli/Frontend/Parser.lean)
+- `computer-science-verification`: [`cli/Verification/Authority.lean`](https://github.com/MGYamada/Vastitas/blob/37c743c134db61bf38e119103fb2f86eeba04115/cli/Verification/Authority.lean)
+- `geometry-topology`: [`lean-bridge/VastitasBridge/Differential/Metric.lean`](https://github.com/MGYamada/Vastitas/blob/37c743c134db61bf38e119103fb2f86eeba04115/lean-bridge/VastitasBridge/Differential/Metric.lean)
+- `geometry-topology`: [`lean-bridge/VastitasBridge/Differential/MetricPrerequisites.lean`](https://github.com/MGYamada/Vastitas/blob/37c743c134db61bf38e119103fb2f86eeba04115/lean-bridge/VastitasBridge/Differential/MetricPrerequisites.lean)
+- `geometry-topology`: [`tests/affine_geometry.lean`](https://github.com/MGYamada/Vastitas/blob/37c743c134db61bf38e119103fb2f86eeba04115/tests/affine_geometry.lean)
+- `hardware-circuits-zk`: [`experiments/compiler_validation/llvm/StructuredLookupComparison.lean`](https://github.com/MGYamada/Vastitas/blob/37c743c134db61bf38e119103fb2f86eeba04115/experiments/compiler_validation/llvm/StructuredLookupComparison.lean)
+- `hardware-circuits-zk`: [`experiments/compiler_validation/official_exit/CompatibilityLookup.lean`](https://github.com/MGYamada/Vastitas/blob/37c743c134db61bf38e119103fb2f86eeba04115/experiments/compiler_validation/official_exit/CompatibilityLookup.lean)

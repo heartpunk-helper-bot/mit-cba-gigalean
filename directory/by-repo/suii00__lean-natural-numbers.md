@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9aa4c0db095f4112eb0f727fa8dd3958a0cc6046`
 - **Formal Proof Files:** `891` (out of `2,134` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/suii00__lean-natural-numbers.jsonl.gz` (12.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `6.19 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-05-23T15:19:35Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.toml mathlib).
 
 ## Agent Commands

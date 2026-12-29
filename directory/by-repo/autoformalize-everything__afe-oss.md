@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `a8848afd625126c814ca2c6c065951c9601b1172`
 - **Formal Proof Files:** `1,637` (out of `4,949` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/autoformalize-everything__afe-oss.jsonl.gz` (17.4 KB)
-- **Upstream Git Size:** `10.51 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:13:55Z`
+- **Upstream Git Size:** `10.59 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T20:36:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9327963d4ec14fba49c7b14b004fd00707ffc2e9`
 - **Formal Proof Files:** `2,081` (out of `2,179` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Vilin97__MazurTheorem.jsonl.gz` (24.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `32.44 MB` | **Stars:** `10` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc1` | **Last Pushed:** `2026-12-16T20:20:13Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.toml mathlib).
 
 ## Agent Commands

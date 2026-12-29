@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `23aaa4c1118f73240c1f1ed3d3891c3bf3c43331`
 - **Formal Proof Files:** `243` (out of `395` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ymontenegro__formal-conjectures-palomar.jsonl.gz` (3.5 KB)
-- **Upstream Git Size:** `774.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `817.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:54:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (3 entries) — Induced non-separating paths in 3-connected graphs.
 
