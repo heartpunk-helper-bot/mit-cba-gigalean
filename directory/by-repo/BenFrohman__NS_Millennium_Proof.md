@@ -1,12 +1,12 @@
 # BenFrohman/NS_Millennium_Proof
 
-- **Upstream URL:** https://github.com/BenFrohman/NS_Millennium_Proof
+- **Upstream URL:** https://github.com/BenFrohman/ns-tether-conditional-regularity-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cf71901cccb1056c5d1072c66c3c98d6fc129bfc`
+- **Pinned Commit (`main`):** `fd84e350fe6a083dd2958e0b7e972f0317dcb8e1`
 - **Formal Proof Files:** `115` (out of `413` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__NS_Millennium_Proof.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `76.15 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T01:45:31Z`
+- **Upstream Git Size:** `76.16 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-12-28T22:06:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -45,17 +45,17 @@ python3 scripts/gigalean.py fetch BenFrohman/NS_Millennium_Proof --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`.grok/skills/lean-standard-stack/StandardStack.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/cf71901cccb1056c5d1072c66c3c98d6fc129bfc/.grok/skills/lean-standard-stack/StandardStack.lean)
-- `analysis`: [`ForMathlib.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/cf71901cccb1056c5d1072c66c3c98d6fc129bfc/ForMathlib.lean)
-- `analysis`: [`ForMathlib/Analysis/Sobolev/Torus/Basic.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/cf71901cccb1056c5d1072c66c3c98d6fc129bfc/ForMathlib/Analysis/Sobolev/Torus/Basic.lean)
-- `geometry-topology`: [`Modules/SymplecticConstraint.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/cf71901cccb1056c5d1072c66c3c98d6fc129bfc/Modules/SymplecticConstraint.lean)
-- `geometry-topology`: [`Modules/SymplecticTether.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/cf71901cccb1056c5d1072c66c3c98d6fc129bfc/Modules/SymplecticTether.lean)
-- `geometry-topology`: [`NS_Millennium_Proof/Modules/SymplecticConstraint.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/cf71901cccb1056c5d1072c66c3c98d6fc129bfc/NS_Millennium_Proof/Modules/SymplecticConstraint.lean)
-- `hardware-circuits-zk`: [`Modules/AnalyticPipeline.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/cf71901cccb1056c5d1072c66c3c98d6fc129bfc/Modules/AnalyticPipeline.lean)
-- `hardware-circuits-zk`: [`NS_Millennium_Proof/Modules/AnalyticPipeline.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/cf71901cccb1056c5d1072c66c3c98d6fc129bfc/NS_Millennium_Proof/Modules/AnalyticPipeline.lean)
-- `measure-dynamics`: [`Modules/LyapunovDIStatus.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/cf71901cccb1056c5d1072c66c3c98d6fc129bfc/Modules/LyapunovDIStatus.lean)
-- `measure-dynamics`: [`Modules/TetheredLyapunov.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/cf71901cccb1056c5d1072c66c3c98d6fc129bfc/Modules/TetheredLyapunov.lean)
-- `measure-dynamics`: [`NS_Millennium_Proof/Modules/LyapunovDIStatus.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/cf71901cccb1056c5d1072c66c3c98d6fc129bfc/NS_Millennium_Proof/Modules/LyapunovDIStatus.lean)
-- `tactics-meta-infrastructure`: [`manuscript/lean/Clay_B_exact.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/cf71901cccb1056c5d1072c66c3c98d6fc129bfc/manuscript/lean/Clay_B_exact.lean)
-- `tactics-meta-infrastructure`: [`manuscript/lean/CoadjointAction.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/cf71901cccb1056c5d1072c66c3c98d6fc129bfc/manuscript/lean/CoadjointAction.lean)
-- `tactics-meta-infrastructure`: [`manuscript/lean/FrohmanianTetherBound_trial.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/cf71901cccb1056c5d1072c66c3c98d6fc129bfc/manuscript/lean/FrohmanianTetherBound_trial.lean)
+- `analysis`: [`.grok/skills/lean-standard-stack/StandardStack.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/fd84e350fe6a083dd2958e0b7e972f0317dcb8e1/.grok/skills/lean-standard-stack/StandardStack.lean)
+- `analysis`: [`ForMathlib.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/fd84e350fe6a083dd2958e0b7e972f0317dcb8e1/ForMathlib.lean)
+- `analysis`: [`ForMathlib/Analysis/Sobolev/Torus/Basic.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/fd84e350fe6a083dd2958e0b7e972f0317dcb8e1/ForMathlib/Analysis/Sobolev/Torus/Basic.lean)
+- `geometry-topology`: [`Modules/SymplecticConstraint.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/fd84e350fe6a083dd2958e0b7e972f0317dcb8e1/Modules/SymplecticConstraint.lean)
+- `geometry-topology`: [`Modules/SymplecticTether.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/fd84e350fe6a083dd2958e0b7e972f0317dcb8e1/Modules/SymplecticTether.lean)
+- `geometry-topology`: [`NS_Millennium_Proof/Modules/SymplecticConstraint.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/fd84e350fe6a083dd2958e0b7e972f0317dcb8e1/NS_Millennium_Proof/Modules/SymplecticConstraint.lean)
+- `hardware-circuits-zk`: [`Modules/AnalyticPipeline.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/fd84e350fe6a083dd2958e0b7e972f0317dcb8e1/Modules/AnalyticPipeline.lean)
+- `hardware-circuits-zk`: [`NS_Millennium_Proof/Modules/AnalyticPipeline.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/fd84e350fe6a083dd2958e0b7e972f0317dcb8e1/NS_Millennium_Proof/Modules/AnalyticPipeline.lean)
+- `measure-dynamics`: [`Modules/LyapunovDIStatus.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/fd84e350fe6a083dd2958e0b7e972f0317dcb8e1/Modules/LyapunovDIStatus.lean)
+- `measure-dynamics`: [`Modules/TetheredLyapunov.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/fd84e350fe6a083dd2958e0b7e972f0317dcb8e1/Modules/TetheredLyapunov.lean)
+- `measure-dynamics`: [`NS_Millennium_Proof/Modules/LyapunovDIStatus.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/fd84e350fe6a083dd2958e0b7e972f0317dcb8e1/NS_Millennium_Proof/Modules/LyapunovDIStatus.lean)
+- `tactics-meta-infrastructure`: [`manuscript/lean/Clay_B_exact.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/fd84e350fe6a083dd2958e0b7e972f0317dcb8e1/manuscript/lean/Clay_B_exact.lean)
+- `tactics-meta-infrastructure`: [`manuscript/lean/CoadjointAction.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/fd84e350fe6a083dd2958e0b7e972f0317dcb8e1/manuscript/lean/CoadjointAction.lean)
+- `tactics-meta-infrastructure`: [`manuscript/lean/FrohmanianTetherBound_trial.lean`](https://github.com/BenFrohman/NS_Millennium_Proof/blob/fd84e350fe6a083dd2958e0b7e972f0317dcb8e1/manuscript/lean/FrohmanianTetherBound_trial.lean)

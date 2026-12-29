@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `769f16832e495fd1abaf948c82f7e17a512c386d`
 - **Formal Proof Files:** `1,714` (out of `2,916` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/brianrabern__bkdb.jsonl.gz` (17.4 KB)
-- **Upstream Git Size:** `13.38 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:13:36Z`
+- **Upstream Git Size:** `14.01 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:35:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

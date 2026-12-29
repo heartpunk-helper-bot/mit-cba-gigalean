@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9cfbfc78048e15961418b84b4595ef38baea619e`
 - **Formal Proof Files:** `1,542` (out of `2,248` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Tianshi-Xu__tainverify_lean.jsonl.gz` (12.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `49.27 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-09-15T05:42:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

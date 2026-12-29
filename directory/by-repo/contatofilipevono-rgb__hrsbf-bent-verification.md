@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/contatofilipevono-rgb/hrsbf-bent-verification
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b721a4fe79582127ffb66755766510c8a1c38366`
+- **Pinned Commit (`main`):** `8ff93750c75ab428e450002eabfe5df8eb0844c0`
 - **Formal Proof Files:** `316` (out of `3,193` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/contatofilipevono-rgb__hrsbf-bent-verification.jsonl.gz` (3.4 KB)
-- **Upstream Git Size:** `430.03 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T09:55:01Z`
+- **Upstream Git Size:** `430.04 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:05:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -39,14 +39,14 @@ python3 scripts/gigalean.py fetch contatofilipevono-rgb/hrsbf-bent-verification 
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`research_updates/2026_10_20_final_integration/certified_final_sources/H12Fourier.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/b721a4fe79582127ffb66755766510c8a1c38366/research_updates/2026_10_20_final_integration/certified_final_sources/H12Fourier.lean)
-- `combinatorics`: [`ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/GraphClassificationAudit.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/b721a4fe79582127ffb66755766510c8a1c38366/ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/GraphClassificationAudit.lean)
-- `combinatorics`: [`ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/GraphFamilyAudit.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/b721a4fe79582127ffb66755766510c8a1c38366/ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/GraphFamilyAudit.lean)
-- `combinatorics`: [`ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/VonoExactIndex/GraphBlockRecovery.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/b721a4fe79582127ffb66755766510c8a1c38366/ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/VonoExactIndex/GraphBlockRecovery.lean)
-- `formalized-papers-general`: [`ACERVO_CIENTIFICO/V2/entrega_gemini_2026-10-14/CERTIFICADOS_V2/V2_NovosTeoremas_Lean4.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/b721a4fe79582127ffb66755766510c8a1c38366/ACERVO_CIENTIFICO/V2/entrega_gemini_2026-10-14/CERTIFICADOS_V2/V2_NovosTeoremas_Lean4.lean)
-- `formalized-papers-general`: [`ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/SeedPropertyAAudit.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/b721a4fe79582127ffb66755766510c8a1c38366/ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/SeedPropertyAAudit.lean)
-- `formalized-papers-general`: [`ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/VonoExactIndex.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/b721a4fe79582127ffb66755766510c8a1c38366/ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/VonoExactIndex.lean)
-- `number-theory`: [`ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/VonoExactIndex/GraphQuadratic.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/b721a4fe79582127ffb66755766510c8a1c38366/ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/VonoExactIndex/GraphQuadratic.lean)
-- `tactics-meta-infrastructure`: [`ACERVO_CIENTIFICO/V3-C/lean/Audit.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/b721a4fe79582127ffb66755766510c8a1c38366/ACERVO_CIENTIFICO/V3-C/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`ACERVO_CIENTIFICO/V3-C/lean/GraphContinuationAudit.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/b721a4fe79582127ffb66755766510c8a1c38366/ACERVO_CIENTIFICO/V3-C/lean/GraphContinuationAudit.lean)
-- `tactics-meta-infrastructure`: [`ACERVO_CIENTIFICO/V3-C/lean/GraphQuadraticAudit.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/b721a4fe79582127ffb66755766510c8a1c38366/ACERVO_CIENTIFICO/V3-C/lean/GraphQuadraticAudit.lean)
+- `analysis`: [`research_updates/2026_10_20_final_integration/certified_final_sources/H12Fourier.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/8ff93750c75ab428e450002eabfe5df8eb0844c0/research_updates/2026_10_20_final_integration/certified_final_sources/H12Fourier.lean)
+- `combinatorics`: [`ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/GraphClassificationAudit.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/8ff93750c75ab428e450002eabfe5df8eb0844c0/ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/GraphClassificationAudit.lean)
+- `combinatorics`: [`ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/GraphFamilyAudit.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/8ff93750c75ab428e450002eabfe5df8eb0844c0/ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/GraphFamilyAudit.lean)
+- `combinatorics`: [`ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/VonoExactIndex/GraphBlockRecovery.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/8ff93750c75ab428e450002eabfe5df8eb0844c0/ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/VonoExactIndex/GraphBlockRecovery.lean)
+- `formalized-papers-general`: [`ACERVO_CIENTIFICO/V2/entrega_gemini_2026-10-14/CERTIFICADOS_V2/V2_NovosTeoremas_Lean4.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/8ff93750c75ab428e450002eabfe5df8eb0844c0/ACERVO_CIENTIFICO/V2/entrega_gemini_2026-10-14/CERTIFICADOS_V2/V2_NovosTeoremas_Lean4.lean)
+- `formalized-papers-general`: [`ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/SeedPropertyAAudit.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/8ff93750c75ab428e450002eabfe5df8eb0844c0/ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/SeedPropertyAAudit.lean)
+- `formalized-papers-general`: [`ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/VonoExactIndex.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/8ff93750c75ab428e450002eabfe5df8eb0844c0/ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/VonoExactIndex.lean)
+- `number-theory`: [`ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/VonoExactIndex/GraphQuadratic.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/8ff93750c75ab428e450002eabfe5df8eb0844c0/ACERVO_CIENTIFICO/V2/lean_snapshot_2026-10-08/VonoExactIndex/GraphQuadratic.lean)
+- `tactics-meta-infrastructure`: [`ACERVO_CIENTIFICO/V3-C/lean/Audit.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/8ff93750c75ab428e450002eabfe5df8eb0844c0/ACERVO_CIENTIFICO/V3-C/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`ACERVO_CIENTIFICO/V3-C/lean/GraphContinuationAudit.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/8ff93750c75ab428e450002eabfe5df8eb0844c0/ACERVO_CIENTIFICO/V3-C/lean/GraphContinuationAudit.lean)
+- `tactics-meta-infrastructure`: [`ACERVO_CIENTIFICO/V3-C/lean/GraphQuadraticAudit.lean`](https://github.com/contatofilipevono-rgb/hrsbf-bent-verification/blob/8ff93750c75ab428e450002eabfe5df8eb0844c0/ACERVO_CIENTIFICO/V3-C/lean/GraphQuadraticAudit.lean)

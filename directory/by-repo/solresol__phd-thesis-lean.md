@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/solresol/phd-thesis-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `781dc2a92ee7f2d7388a34cabea2fe933d6dd06b`
+- **Pinned Commit (`main`):** `54fee0baa8593e2f1501494689215f8e7d2eadb0`
 - **Formal Proof Files:** `287` (out of `334` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/solresol__phd-thesis-lean.jsonl.gz` (3.3 KB)
-- **Upstream Git Size:** `9.22 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T19:35:37Z`
+- **Upstream Git Size:** `9.50 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T19:19:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -42,21 +42,21 @@ python3 scripts/gigalean.py fetch solresol/phd-thesis-lean --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`PhdThesisLean/PolynomialCorollary.lean`](https://github.com/solresol/phd-thesis-lean/blob/781dc2a92ee7f2d7388a34cabea2fe933d6dd06b/PhdThesisLean/PolynomialCorollary.lean)
-- `algebra`: [`PhdThesisLean/PolynomialResidualHardness.lean`](https://github.com/solresol/phd-thesis-lean/blob/781dc2a92ee7f2d7388a34cabea2fe933d6dd06b/PhdThesisLean/PolynomialResidualHardness.lean)
-- `algebra`: [`PhdThesisLean/PolynomialResidualLanguage.lean`](https://github.com/solresol/phd-thesis-lean/blob/781dc2a92ee7f2d7388a34cabea2fe933d6dd06b/PhdThesisLean/PolynomialResidualLanguage.lean)
-- `algebraic-geometry`: [`PhdThesisLean/FixedDivisorBinary.lean`](https://github.com/solresol/phd-thesis-lean/blob/781dc2a92ee7f2d7388a34cabea2fe933d6dd06b/PhdThesisLean/FixedDivisorBinary.lean)
-- `computer-science-verification`: [`PhdThesisLean/AllDifferentCSPStructuralCompiler.lean`](https://github.com/solresol/phd-thesis-lean/blob/781dc2a92ee7f2d7388a34cabea2fe933d6dd06b/PhdThesisLean/AllDifferentCSPStructuralCompiler.lean)
-- `computer-science-verification`: [`PhdThesisLean/ClauseCompiler.lean`](https://github.com/solresol/phd-thesis-lean/blob/781dc2a92ee7f2d7388a34cabea2fe933d6dd06b/PhdThesisLean/ClauseCompiler.lean)
-- `computer-science-verification`: [`PhdThesisLean/FiniteDomainCompiler.lean`](https://github.com/solresol/phd-thesis-lean/blob/781dc2a92ee7f2d7388a34cabea2fe933d6dd06b/PhdThesisLean/FiniteDomainCompiler.lean)
-- `geometry-topology`: [`PhdThesisLean/RationalAffineData.lean`](https://github.com/solresol/phd-thesis-lean/blob/781dc2a92ee7f2d7388a34cabea2fe933d6dd06b/PhdThesisLean/RationalAffineData.lean)
-- `geometry-topology`: [`PhdThesisLean/RationalAffineNP.lean`](https://github.com/solresol/phd-thesis-lean/blob/781dc2a92ee7f2d7388a34cabea2fe933d6dd06b/PhdThesisLean/RationalAffineNP.lean)
-- `hardware-circuits-zk`: [`PhdThesisLean/CircuitBinaryCNF.lean`](https://github.com/solresol/phd-thesis-lean/blob/781dc2a92ee7f2d7388a34cabea2fe933d6dd06b/PhdThesisLean/CircuitBinaryCNF.lean)
-- `hardware-circuits-zk`: [`PhdThesisLean/CountingCircuitCNF.lean`](https://github.com/solresol/phd-thesis-lean/blob/781dc2a92ee7f2d7388a34cabea2fe933d6dd06b/PhdThesisLean/CountingCircuitCNF.lean)
-- `hardware-circuits-zk`: [`PhdThesisLean/FiniteTableLookupMachine.lean`](https://github.com/solresol/phd-thesis-lean/blob/781dc2a92ee7f2d7388a34cabea2fe933d6dd06b/PhdThesisLean/FiniteTableLookupMachine.lean)
-- `number-theory`: [`PhdThesisLean.lean`](https://github.com/solresol/phd-thesis-lean/blob/781dc2a92ee7f2d7388a34cabea2fe933d6dd06b/PhdThesisLean.lean)
-- `number-theory`: [`PhdThesisLean/AdditiveContact.lean`](https://github.com/solresol/phd-thesis-lean/blob/781dc2a92ee7f2d7388a34cabea2fe933d6dd06b/PhdThesisLean/AdditiveContact.lean)
-- `number-theory`: [`PhdThesisLean/AllDifferent.lean`](https://github.com/solresol/phd-thesis-lean/blob/781dc2a92ee7f2d7388a34cabea2fe933d6dd06b/PhdThesisLean/AllDifferent.lean)
-- `probability-statistics`: [`DiscreteMetricRegression.lean`](https://github.com/solresol/phd-thesis-lean/blob/781dc2a92ee7f2d7388a34cabea2fe933d6dd06b/DiscreteMetricRegression.lean)
-- `probability-statistics`: [`PhdThesisLean/RationalRegressionComplete.lean`](https://github.com/solresol/phd-thesis-lean/blob/781dc2a92ee7f2d7388a34cabea2fe933d6dd06b/PhdThesisLean/RationalRegressionComplete.lean)
-- `probability-statistics`: [`PhdThesisLean/RationalRegressionInternal.lean`](https://github.com/solresol/phd-thesis-lean/blob/781dc2a92ee7f2d7388a34cabea2fe933d6dd06b/PhdThesisLean/RationalRegressionInternal.lean)
+- `algebra`: [`PhdThesisLean/PolynomialCorollary.lean`](https://github.com/solresol/phd-thesis-lean/blob/54fee0baa8593e2f1501494689215f8e7d2eadb0/PhdThesisLean/PolynomialCorollary.lean)
+- `algebra`: [`PhdThesisLean/PolynomialResidualHardness.lean`](https://github.com/solresol/phd-thesis-lean/blob/54fee0baa8593e2f1501494689215f8e7d2eadb0/PhdThesisLean/PolynomialResidualHardness.lean)
+- `algebra`: [`PhdThesisLean/PolynomialResidualLanguage.lean`](https://github.com/solresol/phd-thesis-lean/blob/54fee0baa8593e2f1501494689215f8e7d2eadb0/PhdThesisLean/PolynomialResidualLanguage.lean)
+- `algebraic-geometry`: [`PhdThesisLean/FixedDivisorBinary.lean`](https://github.com/solresol/phd-thesis-lean/blob/54fee0baa8593e2f1501494689215f8e7d2eadb0/PhdThesisLean/FixedDivisorBinary.lean)
+- `computer-science-verification`: [`PhdThesisLean/AllDifferentCSPStructuralCompiler.lean`](https://github.com/solresol/phd-thesis-lean/blob/54fee0baa8593e2f1501494689215f8e7d2eadb0/PhdThesisLean/AllDifferentCSPStructuralCompiler.lean)
+- `computer-science-verification`: [`PhdThesisLean/ClauseCompiler.lean`](https://github.com/solresol/phd-thesis-lean/blob/54fee0baa8593e2f1501494689215f8e7d2eadb0/PhdThesisLean/ClauseCompiler.lean)
+- `computer-science-verification`: [`PhdThesisLean/FiniteDomainCompiler.lean`](https://github.com/solresol/phd-thesis-lean/blob/54fee0baa8593e2f1501494689215f8e7d2eadb0/PhdThesisLean/FiniteDomainCompiler.lean)
+- `geometry-topology`: [`PhdThesisLean/RationalAffineData.lean`](https://github.com/solresol/phd-thesis-lean/blob/54fee0baa8593e2f1501494689215f8e7d2eadb0/PhdThesisLean/RationalAffineData.lean)
+- `geometry-topology`: [`PhdThesisLean/RationalAffineNP.lean`](https://github.com/solresol/phd-thesis-lean/blob/54fee0baa8593e2f1501494689215f8e7d2eadb0/PhdThesisLean/RationalAffineNP.lean)
+- `hardware-circuits-zk`: [`PhdThesisLean/CircuitBinaryCNF.lean`](https://github.com/solresol/phd-thesis-lean/blob/54fee0baa8593e2f1501494689215f8e7d2eadb0/PhdThesisLean/CircuitBinaryCNF.lean)
+- `hardware-circuits-zk`: [`PhdThesisLean/CountingCircuitCNF.lean`](https://github.com/solresol/phd-thesis-lean/blob/54fee0baa8593e2f1501494689215f8e7d2eadb0/PhdThesisLean/CountingCircuitCNF.lean)
+- `hardware-circuits-zk`: [`PhdThesisLean/FiniteTableLookupMachine.lean`](https://github.com/solresol/phd-thesis-lean/blob/54fee0baa8593e2f1501494689215f8e7d2eadb0/PhdThesisLean/FiniteTableLookupMachine.lean)
+- `number-theory`: [`PhdThesisLean.lean`](https://github.com/solresol/phd-thesis-lean/blob/54fee0baa8593e2f1501494689215f8e7d2eadb0/PhdThesisLean.lean)
+- `number-theory`: [`PhdThesisLean/AdditiveContact.lean`](https://github.com/solresol/phd-thesis-lean/blob/54fee0baa8593e2f1501494689215f8e7d2eadb0/PhdThesisLean/AdditiveContact.lean)
+- `number-theory`: [`PhdThesisLean/AllDifferent.lean`](https://github.com/solresol/phd-thesis-lean/blob/54fee0baa8593e2f1501494689215f8e7d2eadb0/PhdThesisLean/AllDifferent.lean)
+- `probability-statistics`: [`DiscreteMetricRegression.lean`](https://github.com/solresol/phd-thesis-lean/blob/54fee0baa8593e2f1501494689215f8e7d2eadb0/DiscreteMetricRegression.lean)
+- `probability-statistics`: [`PhdThesisLean/RationalRegressionComplete.lean`](https://github.com/solresol/phd-thesis-lean/blob/54fee0baa8593e2f1501494689215f8e7d2eadb0/PhdThesisLean/RationalRegressionComplete.lean)
+- `probability-statistics`: [`PhdThesisLean/RationalRegressionInternal.lean`](https://github.com/solresol/phd-thesis-lean/blob/54fee0baa8593e2f1501494689215f8e7d2eadb0/PhdThesisLean/RationalRegressionInternal.lean)

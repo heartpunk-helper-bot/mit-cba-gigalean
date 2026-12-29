@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fb6de7a1eb28086769efd61b5428ddbc86bcb422`
 - **Formal Proof Files:** `173` (out of `189` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jdhart81__ecolib.jsonl.gz` (3.1 KB)
-- **Upstream Git Size:** `1.38 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.38 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-28T01:22:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

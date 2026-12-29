@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `25,983` (out of `75,032` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/competemath__emissary-archangel__part01.jsonl.gz`, `index/repos/competemath__emissary-archangel__part02.jsonl.gz` (313.7 KB)
 - **Upstream Git Size:** `3.58 GB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T13:22:47Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T19:22:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

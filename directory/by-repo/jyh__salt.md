@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jyh/salt
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `eb3349e44a748f605c99826d5140cfdf061c75e8`
-- **Formal Proof Files:** `1,565` (out of `1,923` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `9f1dadd5c04b7858e2d18853ddd86a6fa1bac059`
+- **Formal Proof Files:** `1,565` (out of `1,929` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jyh__salt.jsonl.gz` (16.2 KB)
-- **Upstream Git Size:** `62.22 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-12-28T17:41:01Z`
+- **Upstream Git Size:** `62.73 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T21:58:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -60,21 +60,21 @@ python3 scripts/gigalean.py fetch jyh/salt --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Salt/MR/EvenChiAlgebra.lean`](https://github.com/jyh/salt/blob/eb3349e44a748f605c99826d5140cfdf061c75e8/Salt/MR/EvenChiAlgebra.lean)
-- `algebra`: [`Salt/MR/EvenChiRingBridge.lean`](https://github.com/jyh/salt/blob/eb3349e44a748f605c99826d5140cfdf061c75e8/Salt/MR/EvenChiRingBridge.lean)
-- `algebra`: [`Salt/MR/JointWitnessesField.lean`](https://github.com/jyh/salt/blob/eb3349e44a748f605c99826d5140cfdf061c75e8/Salt/MR/JointWitnessesField.lean)
-- `algebraic-geometry`: [`Salt/BV/DivisorSum.lean`](https://github.com/jyh/salt/blob/eb3349e44a748f605c99826d5140cfdf061c75e8/Salt/BV/DivisorSum.lean)
-- `algebraic-geometry`: [`Salt/Chen/DivisorBound.lean`](https://github.com/jyh/salt/blob/eb3349e44a748f605c99826d5140cfdf061c75e8/Salt/Chen/DivisorBound.lean)
-- `algebraic-geometry`: [`Salt/Maynard/DivisorCount.lean`](https://github.com/jyh/salt/blob/eb3349e44a748f605c99826d5140cfdf061c75e8/Salt/Maynard/DivisorCount.lean)
-- `analysis`: [`Salt/HardyLittlewood/All.lean`](https://github.com/jyh/salt/blob/eb3349e44a748f605c99826d5140cfdf061c75e8/Salt/HardyLittlewood/All.lean)
-- `analysis`: [`Salt/HardyLittlewood/Frame.lean`](https://github.com/jyh/salt/blob/eb3349e44a748f605c99826d5140cfdf061c75e8/Salt/HardyLittlewood/Frame.lean)
-- `analysis`: [`Salt/HardyLittlewood/Selberg16.lean`](https://github.com/jyh/salt/blob/eb3349e44a748f605c99826d5140cfdf061c75e8/Salt/HardyLittlewood/Selberg16.lean)
-- `combinatorics`: [`Salt/MR/TuranKubilius.lean`](https://github.com/jyh/salt/blob/eb3349e44a748f605c99826d5140cfdf061c75e8/Salt/MR/TuranKubilius.lean)
-- `computer-science-verification`: [`Salt/MR/HalaszLambda.lean`](https://github.com/jyh/salt/blob/eb3349e44a748f605c99826d5140cfdf061c75e8/Salt/MR/HalaszLambda.lean)
-- `computer-science-verification`: [`Salt/MR/LambdaChiMask.lean`](https://github.com/jyh/salt/blob/eb3349e44a748f605c99826d5140cfdf061c75e8/Salt/MR/LambdaChiMask.lean)
-- `computer-science-verification`: [`Salt/MR/LambdaChiRamare.lean`](https://github.com/jyh/salt/blob/eb3349e44a748f605c99826d5140cfdf061c75e8/Salt/MR/LambdaChiRamare.lean)
-- `formalized-papers-general`: [`Salt.lean`](https://github.com/jyh/salt/blob/eb3349e44a748f605c99826d5140cfdf061c75e8/Salt.lean)
-- `formalized-papers-general`: [`Salt/BV/Abel.lean`](https://github.com/jyh/salt/blob/eb3349e44a748f605c99826d5140cfdf061c75e8/Salt/BV/Abel.lean)
-- `formalized-papers-general`: [`Salt/BV/AbelCore.lean`](https://github.com/jyh/salt/blob/eb3349e44a748f605c99826d5140cfdf061c75e8/Salt/BV/AbelCore.lean)
-- `geometry-topology`: [`Salt/Certs/FundamentalLemma.lean`](https://github.com/jyh/salt/blob/eb3349e44a748f605c99826d5140cfdf061c75e8/Salt/Certs/FundamentalLemma.lean)
-- `geometry-topology`: [`Salt/MR/AffineSupplyH.lean`](https://github.com/jyh/salt/blob/eb3349e44a748f605c99826d5140cfdf061c75e8/Salt/MR/AffineSupplyH.lean)
+- `algebra`: [`Salt/MR/EvenChiAlgebra.lean`](https://github.com/jyh/salt/blob/9f1dadd5c04b7858e2d18853ddd86a6fa1bac059/Salt/MR/EvenChiAlgebra.lean)
+- `algebra`: [`Salt/MR/EvenChiRingBridge.lean`](https://github.com/jyh/salt/blob/9f1dadd5c04b7858e2d18853ddd86a6fa1bac059/Salt/MR/EvenChiRingBridge.lean)
+- `algebra`: [`Salt/MR/JointWitnessesField.lean`](https://github.com/jyh/salt/blob/9f1dadd5c04b7858e2d18853ddd86a6fa1bac059/Salt/MR/JointWitnessesField.lean)
+- `algebraic-geometry`: [`Salt/BV/DivisorSum.lean`](https://github.com/jyh/salt/blob/9f1dadd5c04b7858e2d18853ddd86a6fa1bac059/Salt/BV/DivisorSum.lean)
+- `algebraic-geometry`: [`Salt/Chen/DivisorBound.lean`](https://github.com/jyh/salt/blob/9f1dadd5c04b7858e2d18853ddd86a6fa1bac059/Salt/Chen/DivisorBound.lean)
+- `algebraic-geometry`: [`Salt/Maynard/DivisorCount.lean`](https://github.com/jyh/salt/blob/9f1dadd5c04b7858e2d18853ddd86a6fa1bac059/Salt/Maynard/DivisorCount.lean)
+- `analysis`: [`Salt/HardyLittlewood/All.lean`](https://github.com/jyh/salt/blob/9f1dadd5c04b7858e2d18853ddd86a6fa1bac059/Salt/HardyLittlewood/All.lean)
+- `analysis`: [`Salt/HardyLittlewood/Frame.lean`](https://github.com/jyh/salt/blob/9f1dadd5c04b7858e2d18853ddd86a6fa1bac059/Salt/HardyLittlewood/Frame.lean)
+- `analysis`: [`Salt/HardyLittlewood/Selberg16.lean`](https://github.com/jyh/salt/blob/9f1dadd5c04b7858e2d18853ddd86a6fa1bac059/Salt/HardyLittlewood/Selberg16.lean)
+- `combinatorics`: [`Salt/MR/TuranKubilius.lean`](https://github.com/jyh/salt/blob/9f1dadd5c04b7858e2d18853ddd86a6fa1bac059/Salt/MR/TuranKubilius.lean)
+- `computer-science-verification`: [`Salt/MR/HalaszLambda.lean`](https://github.com/jyh/salt/blob/9f1dadd5c04b7858e2d18853ddd86a6fa1bac059/Salt/MR/HalaszLambda.lean)
+- `computer-science-verification`: [`Salt/MR/LambdaChiMask.lean`](https://github.com/jyh/salt/blob/9f1dadd5c04b7858e2d18853ddd86a6fa1bac059/Salt/MR/LambdaChiMask.lean)
+- `computer-science-verification`: [`Salt/MR/LambdaChiRamare.lean`](https://github.com/jyh/salt/blob/9f1dadd5c04b7858e2d18853ddd86a6fa1bac059/Salt/MR/LambdaChiRamare.lean)
+- `formalized-papers-general`: [`Salt.lean`](https://github.com/jyh/salt/blob/9f1dadd5c04b7858e2d18853ddd86a6fa1bac059/Salt.lean)
+- `formalized-papers-general`: [`Salt/BV/Abel.lean`](https://github.com/jyh/salt/blob/9f1dadd5c04b7858e2d18853ddd86a6fa1bac059/Salt/BV/Abel.lean)
+- `formalized-papers-general`: [`Salt/BV/AbelCore.lean`](https://github.com/jyh/salt/blob/9f1dadd5c04b7858e2d18853ddd86a6fa1bac059/Salt/BV/AbelCore.lean)
+- `geometry-topology`: [`Salt/Certs/FundamentalLemma.lean`](https://github.com/jyh/salt/blob/9f1dadd5c04b7858e2d18853ddd86a6fa1bac059/Salt/Certs/FundamentalLemma.lean)
+- `geometry-topology`: [`Salt/MR/AffineSupplyH.lean`](https://github.com/jyh/salt/blob/9f1dadd5c04b7858e2d18853ddd86a6fa1bac059/Salt/MR/AffineSupplyH.lean)

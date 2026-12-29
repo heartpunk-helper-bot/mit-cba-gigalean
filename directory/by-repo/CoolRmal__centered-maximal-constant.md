@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `72c022ba09032b522c878cca2f9b6c68217d77ea`
 - **Formal Proof Files:** `124` (out of `141` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CoolRmal__centered-maximal-constant.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `1.15 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-10-01T01:14:25Z`
+- **Upstream Git Size:** `1.19 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-28T23:10:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Centred maximal constants for cubes and Euclidean balls.
 
 ## Agent Commands

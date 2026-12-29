@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9e858f2896c6229cbbf8f0af605767d4d6c53f59`
 - **Formal Proof Files:** `1,656` (out of `1,682` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FloatingRobotHead__Intrexagon.jsonl.gz` (15.1 KB)
-- **Upstream Git Size:** `14.89 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-26T00:27:57Z`
+- **Upstream Git Size:** `14.90 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T19:13:48Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The intrexagon theorem.
 
 ## Agent Commands

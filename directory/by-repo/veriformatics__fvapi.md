@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/veriformatics/fvapi
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b2d1427c27bcf34295879ae077ea414732942337`
+- **Pinned Commit (`main`):** `9497fa49726303d27845e94346443dc9dc62d69e`
 - **Formal Proof Files:** `613` (out of `2,651` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/veriformatics__fvapi.jsonl.gz` (6.7 KB)
-- **Upstream Git Size:** `6.55 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T12:16:24Z`
+- **Upstream Git Size:** `6.56 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T20:28:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -54,21 +54,21 @@ python3 scripts/gigalean.py fetch veriformatics/fvapi --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`FvapiProof/Store/StartupGroups.lean`](https://github.com/veriformatics/fvapi/blob/b2d1427c27bcf34295879ae077ea414732942337/FvapiProof/Store/StartupGroups.lean)
-- `combinatorics`: [`Fvapi/Store/CostGraph.lean`](https://github.com/veriformatics/fvapi/blob/b2d1427c27bcf34295879ae077ea414732942337/Fvapi/Store/CostGraph.lean)
-- `combinatorics`: [`Fvapi/Store/Graph.lean`](https://github.com/veriformatics/fvapi/blob/b2d1427c27bcf34295879ae077ea414732942337/Fvapi/Store/Graph.lean)
-- `combinatorics`: [`Fvapi/Store/GraphBy.lean`](https://github.com/veriformatics/fvapi/blob/b2d1427c27bcf34295879ae077ea414732942337/Fvapi/Store/GraphBy.lean)
-- `computer-science-verification`: [`Fvapi/Hash/Sha256.lean`](https://github.com/veriformatics/fvapi/blob/b2d1427c27bcf34295879ae077ea414732942337/Fvapi/Hash/Sha256.lean)
-- `computer-science-verification`: [`Fvapi/Store/DevProtocol.lean`](https://github.com/veriformatics/fvapi/blob/b2d1427c27bcf34295879ae077ea414732942337/Fvapi/Store/DevProtocol.lean)
-- `computer-science-verification`: [`FvapiProof/Hash.lean`](https://github.com/veriformatics/fvapi/blob/b2d1427c27bcf34295879ae077ea414732942337/FvapiProof/Hash.lean)
-- `formalized-papers-general`: [`Fvapi.lean`](https://github.com/veriformatics/fvapi/blob/b2d1427c27bcf34295879ae077ea414732942337/Fvapi.lean)
-- `formalized-papers-general`: [`Fvapi/Cli.lean`](https://github.com/veriformatics/fvapi/blob/b2d1427c27bcf34295879ae077ea414732942337/Fvapi/Cli.lean)
-- `formalized-papers-general`: [`Fvapi/Dev.lean`](https://github.com/veriformatics/fvapi/blob/b2d1427c27bcf34295879ae077ea414732942337/Fvapi/Dev.lean)
-- `information-game-theory`: [`Fvapi/Store/EntropyDemand.lean`](https://github.com/veriformatics/fvapi/blob/b2d1427c27bcf34295879ae077ea414732942337/Fvapi/Store/EntropyDemand.lean)
-- `number-theory`: [`FvapiProof/Store/StartupCongruence.lean`](https://github.com/veriformatics/fvapi/blob/b2d1427c27bcf34295879ae077ea414732942337/FvapiProof/Store/StartupCongruence.lean)
-- `tactics-meta-infrastructure`: [`tools/lean/AxiomAudit.lean`](https://github.com/veriformatics/fvapi/blob/b2d1427c27bcf34295879ae077ea414732942337/tools/lean/AxiomAudit.lean)
-- `tactics-meta-infrastructure`: [`tools/lean/CallPaths.lean`](https://github.com/veriformatics/fvapi/blob/b2d1427c27bcf34295879ae077ea414732942337/tools/lean/CallPaths.lean)
-- `tactics-meta-infrastructure`: [`tools/lean/Inventory.lean`](https://github.com/veriformatics/fvapi/blob/b2d1427c27bcf34295879ae077ea414732942337/tools/lean/Inventory.lean)
-- `tensors-ml-gpu`: [`FvapiProof/Store/NativeKernel.lean`](https://github.com/veriformatics/fvapi/blob/b2d1427c27bcf34295879ae077ea414732942337/FvapiProof/Store/NativeKernel.lean)
-- `tensors-ml-gpu`: [`tests/store/native/Kernel.lean`](https://github.com/veriformatics/fvapi/blob/b2d1427c27bcf34295879ae077ea414732942337/tests/store/native/Kernel.lean)
-- `theoretical-physics-quantum-gravity`: [`FvapiProof/Store/Model/Causal.lean`](https://github.com/veriformatics/fvapi/blob/b2d1427c27bcf34295879ae077ea414732942337/FvapiProof/Store/Model/Causal.lean)
+- `algebra`: [`FvapiProof/Store/StartupGroups.lean`](https://github.com/veriformatics/fvapi/blob/9497fa49726303d27845e94346443dc9dc62d69e/FvapiProof/Store/StartupGroups.lean)
+- `combinatorics`: [`Fvapi/Store/CostGraph.lean`](https://github.com/veriformatics/fvapi/blob/9497fa49726303d27845e94346443dc9dc62d69e/Fvapi/Store/CostGraph.lean)
+- `combinatorics`: [`Fvapi/Store/Graph.lean`](https://github.com/veriformatics/fvapi/blob/9497fa49726303d27845e94346443dc9dc62d69e/Fvapi/Store/Graph.lean)
+- `combinatorics`: [`Fvapi/Store/GraphBy.lean`](https://github.com/veriformatics/fvapi/blob/9497fa49726303d27845e94346443dc9dc62d69e/Fvapi/Store/GraphBy.lean)
+- `computer-science-verification`: [`Fvapi/Hash/Sha256.lean`](https://github.com/veriformatics/fvapi/blob/9497fa49726303d27845e94346443dc9dc62d69e/Fvapi/Hash/Sha256.lean)
+- `computer-science-verification`: [`Fvapi/Store/DevProtocol.lean`](https://github.com/veriformatics/fvapi/blob/9497fa49726303d27845e94346443dc9dc62d69e/Fvapi/Store/DevProtocol.lean)
+- `computer-science-verification`: [`FvapiProof/Hash.lean`](https://github.com/veriformatics/fvapi/blob/9497fa49726303d27845e94346443dc9dc62d69e/FvapiProof/Hash.lean)
+- `formalized-papers-general`: [`Fvapi.lean`](https://github.com/veriformatics/fvapi/blob/9497fa49726303d27845e94346443dc9dc62d69e/Fvapi.lean)
+- `formalized-papers-general`: [`Fvapi/Cli.lean`](https://github.com/veriformatics/fvapi/blob/9497fa49726303d27845e94346443dc9dc62d69e/Fvapi/Cli.lean)
+- `formalized-papers-general`: [`Fvapi/Dev.lean`](https://github.com/veriformatics/fvapi/blob/9497fa49726303d27845e94346443dc9dc62d69e/Fvapi/Dev.lean)
+- `information-game-theory`: [`Fvapi/Store/EntropyDemand.lean`](https://github.com/veriformatics/fvapi/blob/9497fa49726303d27845e94346443dc9dc62d69e/Fvapi/Store/EntropyDemand.lean)
+- `number-theory`: [`FvapiProof/Store/StartupCongruence.lean`](https://github.com/veriformatics/fvapi/blob/9497fa49726303d27845e94346443dc9dc62d69e/FvapiProof/Store/StartupCongruence.lean)
+- `tactics-meta-infrastructure`: [`tools/lean/AxiomAudit.lean`](https://github.com/veriformatics/fvapi/blob/9497fa49726303d27845e94346443dc9dc62d69e/tools/lean/AxiomAudit.lean)
+- `tactics-meta-infrastructure`: [`tools/lean/CallPaths.lean`](https://github.com/veriformatics/fvapi/blob/9497fa49726303d27845e94346443dc9dc62d69e/tools/lean/CallPaths.lean)
+- `tactics-meta-infrastructure`: [`tools/lean/Inventory.lean`](https://github.com/veriformatics/fvapi/blob/9497fa49726303d27845e94346443dc9dc62d69e/tools/lean/Inventory.lean)
+- `tensors-ml-gpu`: [`FvapiProof/Store/NativeKernel.lean`](https://github.com/veriformatics/fvapi/blob/9497fa49726303d27845e94346443dc9dc62d69e/FvapiProof/Store/NativeKernel.lean)
+- `tensors-ml-gpu`: [`tests/store/native/Kernel.lean`](https://github.com/veriformatics/fvapi/blob/9497fa49726303d27845e94346443dc9dc62d69e/tests/store/native/Kernel.lean)
+- `theoretical-physics-quantum-gravity`: [`FvapiProof/Store/Model/Causal.lean`](https://github.com/veriformatics/fvapi/blob/9497fa49726303d27845e94346443dc9dc62d69e/FvapiProof/Store/Model/Causal.lean)

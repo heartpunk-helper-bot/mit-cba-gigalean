@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1bd7ed7d11c6d11bd0ee869ba93066248c22a162`
 - **Formal Proof Files:** `131` (out of `148` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/or4nge19__MCMC.jsonl.gz` (2.4 KB)
-- **Upstream Git Size:** `2.21 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-26T16:43:53Z`
+- **Upstream Git Size:** `2.27 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-28T18:24:59Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
