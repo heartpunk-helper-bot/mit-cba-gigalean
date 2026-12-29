@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/CrocSwap/CertiFFI
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `42889e1ef5d1aafee2e80cdb9706945dd376b5d0`
-- **Formal Proof Files:** `3,281` (out of `4,556` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `24288d6af8837fbc14f7a68c843b2b2a0295a16c`
+- **Formal Proof Files:** `3,284` (out of `4,564` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CrocSwap__CertiFFI.jsonl.gz` (34.9 KB)
-- **Upstream Git Size:** `43.34 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T23:12:43Z`
+- **Upstream Git Size:** `44.16 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T07:11:40Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch CrocSwap/CertiFFI --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 3,055 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 3,058 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 161 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 20 |
 | [`algebra`](../by-domain/algebra.md) | 14 |
@@ -34,10 +34,10 @@ python3 scripts/gigalean.py fetch CrocSwap/CertiFFI --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `CertiFFI` | 2,902 |
+| `formalized-papers-general` | `CertiFFI` | 2,903 |
 | `computer-science-verification` | `CertiFFI` | 161 |
 | `formalized-papers-general` | `tools` | 95 |
-| `formalized-papers-general` | `docs` | 55 |
+| `formalized-papers-general` | `docs` | 57 |
 | `tensors-ml-gpu` | `CertiFFI` | 20 |
 | `algebra` | `CertiFFI` | 13 |
 | `hardware-circuits-zk` | `CertiFFI` | 12 |
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch CrocSwap/CertiFFI --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`CertiFFI/Card/Bridge/Forms/InstructionFields.lean`](https://github.com/CrocSwap/CertiFFI/blob/42889e1ef5d1aafee2e80cdb9706945dd376b5d0/CertiFFI/Card/Bridge/Forms/InstructionFields.lean)
-- `algebra`: [`CertiFFI/Card/Walk/UnsignedField.lean`](https://github.com/CrocSwap/CertiFFI/blob/42889e1ef5d1aafee2e80cdb9706945dd376b5d0/CertiFFI/Card/Walk/UnsignedField.lean)
-- `algebra`: [`CertiFFI/Programs/Signer/Function/CTKernel/EC/FieldAccess.lean`](https://github.com/CrocSwap/CertiFFI/blob/42889e1ef5d1aafee2e80cdb9706945dd376b5d0/CertiFFI/Programs/Signer/Function/CTKernel/EC/FieldAccess.lean)
-- `combinatorics`: [`CertiFFI/Card/Rules/Release/TwoRun/CalleeSummary/Rep/HeapPermutation.lean`](https://github.com/CrocSwap/CertiFFI/blob/42889e1ef5d1aafee2e80cdb9706945dd376b5d0/CertiFFI/Card/Rules/Release/TwoRun/CalleeSummary/Rep/HeapPermutation.lean)
-- `computer-science-verification`: [`CertiFFI/Card/Execution/Release/Export/ReadDoneCutSatV3.lean`](https://github.com/CrocSwap/CertiFFI/blob/42889e1ef5d1aafee2e80cdb9706945dd376b5d0/CertiFFI/Card/Execution/Release/Export/ReadDoneCutSatV3.lean)
-- `computer-science-verification`: [`CertiFFI/Card/Execution/Release/Export/StructureLoopSat.lean`](https://github.com/CrocSwap/CertiFFI/blob/42889e1ef5d1aafee2e80cdb9706945dd376b5d0/CertiFFI/Card/Execution/Release/Export/StructureLoopSat.lean)
-- `computer-science-verification`: [`CertiFFI/Card/Tests/State/W11/ReleaseAddressSat.lean`](https://github.com/CrocSwap/CertiFFI/blob/42889e1ef5d1aafee2e80cdb9706945dd376b5d0/CertiFFI/Card/Tests/State/W11/ReleaseAddressSat.lean)
-- `formalized-papers-general`: [`CertiFFI/Abi/Defs/A64Refs.lean`](https://github.com/CrocSwap/CertiFFI/blob/42889e1ef5d1aafee2e80cdb9706945dd376b5d0/CertiFFI/Abi/Defs/A64Refs.lean)
-- `formalized-papers-general`: [`CertiFFI/Abi/Defs/Abi.lean`](https://github.com/CrocSwap/CertiFFI/blob/42889e1ef5d1aafee2e80cdb9706945dd376b5d0/CertiFFI/Abi/Defs/Abi.lean)
-- `formalized-papers-general`: [`CertiFFI/Abi/Defs/ImageStored.lean`](https://github.com/CrocSwap/CertiFFI/blob/42889e1ef5d1aafee2e80cdb9706945dd376b5d0/CertiFFI/Abi/Defs/ImageStored.lean)
-- `geometry-topology`: [`CertiFFI/Programs/Signer/Function/CTKernel/EC/AffineBudget.lean`](https://github.com/CrocSwap/CertiFFI/blob/42889e1ef5d1aafee2e80cdb9706945dd376b5d0/CertiFFI/Programs/Signer/Function/CTKernel/EC/AffineBudget.lean)
-- `geometry-topology`: [`CertiFFI/Programs/Signer/Function/CTKernel/EC/GejToAffine.lean`](https://github.com/CrocSwap/CertiFFI/blob/42889e1ef5d1aafee2e80cdb9706945dd376b5d0/CertiFFI/Programs/Signer/Function/CTKernel/EC/GejToAffine.lean)
-- `hardware-circuits-zk`: [`CertiFFI/Card/Bridge/Release/TwoRun/AluWord.lean`](https://github.com/CrocSwap/CertiFFI/blob/42889e1ef5d1aafee2e80cdb9706945dd376b5d0/CertiFFI/Card/Bridge/Release/TwoRun/AluWord.lean)
-- `hardware-circuits-zk`: [`CertiFFI/Card/Bridge/Release/TwoRun/DecodeNoErrAlu.lean`](https://github.com/CrocSwap/CertiFFI/blob/42889e1ef5d1aafee2e80cdb9706945dd376b5d0/CertiFFI/Card/Bridge/Release/TwoRun/DecodeNoErrAlu.lean)
-- `hardware-circuits-zk`: [`CertiFFI/Card/Entry/CallSafety/RetryLookup.lean`](https://github.com/CrocSwap/CertiFFI/blob/42889e1ef5d1aafee2e80cdb9706945dd376b5d0/CertiFFI/Card/Entry/CallSafety/RetryLookup.lean)
-- `logic-foundations`: [`CertiFFI/Card/Walk/OpStepLogic.lean`](https://github.com/CrocSwap/CertiFFI/blob/42889e1ef5d1aafee2e80cdb9706945dd376b5d0/CertiFFI/Card/Walk/OpStepLogic.lean)
-- `logic-foundations`: [`CertiFFI/Programs/Signer/Function/Card/CTKernel/CT0RegLogic.lean`](https://github.com/CrocSwap/CertiFFI/blob/42889e1ef5d1aafee2e80cdb9706945dd376b5d0/CertiFFI/Programs/Signer/Function/Card/CTKernel/CT0RegLogic.lean)
-- `measure-dynamics`: [`CertiFFI/Programs/Signer/Function/CTKernel/SHA/Flow.lean`](https://github.com/CrocSwap/CertiFFI/blob/42889e1ef5d1aafee2e80cdb9706945dd376b5d0/CertiFFI/Programs/Signer/Function/CTKernel/SHA/Flow.lean)
+- `algebra`: [`CertiFFI/Card/Bridge/Forms/InstructionFields.lean`](https://github.com/CrocSwap/CertiFFI/blob/24288d6af8837fbc14f7a68c843b2b2a0295a16c/CertiFFI/Card/Bridge/Forms/InstructionFields.lean)
+- `algebra`: [`CertiFFI/Card/Walk/UnsignedField.lean`](https://github.com/CrocSwap/CertiFFI/blob/24288d6af8837fbc14f7a68c843b2b2a0295a16c/CertiFFI/Card/Walk/UnsignedField.lean)
+- `algebra`: [`CertiFFI/Programs/Signer/Function/CTKernel/EC/FieldAccess.lean`](https://github.com/CrocSwap/CertiFFI/blob/24288d6af8837fbc14f7a68c843b2b2a0295a16c/CertiFFI/Programs/Signer/Function/CTKernel/EC/FieldAccess.lean)
+- `combinatorics`: [`CertiFFI/Card/Rules/Release/TwoRun/CalleeSummary/Rep/HeapPermutation.lean`](https://github.com/CrocSwap/CertiFFI/blob/24288d6af8837fbc14f7a68c843b2b2a0295a16c/CertiFFI/Card/Rules/Release/TwoRun/CalleeSummary/Rep/HeapPermutation.lean)
+- `computer-science-verification`: [`CertiFFI/Card/Execution/Release/Export/ReadDoneCutSatV3.lean`](https://github.com/CrocSwap/CertiFFI/blob/24288d6af8837fbc14f7a68c843b2b2a0295a16c/CertiFFI/Card/Execution/Release/Export/ReadDoneCutSatV3.lean)
+- `computer-science-verification`: [`CertiFFI/Card/Execution/Release/Export/StructureLoopSat.lean`](https://github.com/CrocSwap/CertiFFI/blob/24288d6af8837fbc14f7a68c843b2b2a0295a16c/CertiFFI/Card/Execution/Release/Export/StructureLoopSat.lean)
+- `computer-science-verification`: [`CertiFFI/Card/Tests/State/W11/ReleaseAddressSat.lean`](https://github.com/CrocSwap/CertiFFI/blob/24288d6af8837fbc14f7a68c843b2b2a0295a16c/CertiFFI/Card/Tests/State/W11/ReleaseAddressSat.lean)
+- `formalized-papers-general`: [`CertiFFI/Abi/Defs/A64Refs.lean`](https://github.com/CrocSwap/CertiFFI/blob/24288d6af8837fbc14f7a68c843b2b2a0295a16c/CertiFFI/Abi/Defs/A64Refs.lean)
+- `formalized-papers-general`: [`CertiFFI/Abi/Defs/Abi.lean`](https://github.com/CrocSwap/CertiFFI/blob/24288d6af8837fbc14f7a68c843b2b2a0295a16c/CertiFFI/Abi/Defs/Abi.lean)
+- `formalized-papers-general`: [`CertiFFI/Abi/Defs/ImageStored.lean`](https://github.com/CrocSwap/CertiFFI/blob/24288d6af8837fbc14f7a68c843b2b2a0295a16c/CertiFFI/Abi/Defs/ImageStored.lean)
+- `geometry-topology`: [`CertiFFI/Programs/Signer/Function/CTKernel/EC/AffineBudget.lean`](https://github.com/CrocSwap/CertiFFI/blob/24288d6af8837fbc14f7a68c843b2b2a0295a16c/CertiFFI/Programs/Signer/Function/CTKernel/EC/AffineBudget.lean)
+- `geometry-topology`: [`CertiFFI/Programs/Signer/Function/CTKernel/EC/GejToAffine.lean`](https://github.com/CrocSwap/CertiFFI/blob/24288d6af8837fbc14f7a68c843b2b2a0295a16c/CertiFFI/Programs/Signer/Function/CTKernel/EC/GejToAffine.lean)
+- `hardware-circuits-zk`: [`CertiFFI/Card/Bridge/Release/TwoRun/AluWord.lean`](https://github.com/CrocSwap/CertiFFI/blob/24288d6af8837fbc14f7a68c843b2b2a0295a16c/CertiFFI/Card/Bridge/Release/TwoRun/AluWord.lean)
+- `hardware-circuits-zk`: [`CertiFFI/Card/Bridge/Release/TwoRun/DecodeNoErrAlu.lean`](https://github.com/CrocSwap/CertiFFI/blob/24288d6af8837fbc14f7a68c843b2b2a0295a16c/CertiFFI/Card/Bridge/Release/TwoRun/DecodeNoErrAlu.lean)
+- `hardware-circuits-zk`: [`CertiFFI/Card/Entry/CallSafety/RetryLookup.lean`](https://github.com/CrocSwap/CertiFFI/blob/24288d6af8837fbc14f7a68c843b2b2a0295a16c/CertiFFI/Card/Entry/CallSafety/RetryLookup.lean)
+- `logic-foundations`: [`CertiFFI/Card/Walk/OpStepLogic.lean`](https://github.com/CrocSwap/CertiFFI/blob/24288d6af8837fbc14f7a68c843b2b2a0295a16c/CertiFFI/Card/Walk/OpStepLogic.lean)
+- `logic-foundations`: [`CertiFFI/Programs/Signer/Function/Card/CTKernel/CT0RegLogic.lean`](https://github.com/CrocSwap/CertiFFI/blob/24288d6af8837fbc14f7a68c843b2b2a0295a16c/CertiFFI/Programs/Signer/Function/Card/CTKernel/CT0RegLogic.lean)
+- `measure-dynamics`: [`CertiFFI/Programs/Signer/Function/CTKernel/SHA/Flow.lean`](https://github.com/CrocSwap/CertiFFI/blob/24288d6af8837fbc14f7a68c843b2b2a0295a16c/CertiFFI/Programs/Signer/Function/CTKernel/SHA/Flow.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/the-omega-institute/omegamath
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`dev`):** `143b9fbd83e19b2f14ddd7d37fa560d23e55fbdb`
-- **Formal Proof Files:** `1,312` (out of `1,481` total files; `truncated: false`)
+- **Pinned Commit (`dev`):** `0e7104104dfb4f9f58f3bc58075caa8e50ab1886`
+- **Formal Proof Files:** `1,317` (out of `1,486` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/the-omega-institute__omegamath.jsonl.gz` (16.9 KB)
-- **Upstream Git Size:** `8.59 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T23:58:46Z`
+- **Upstream Git Size:** `8.85 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T11:30:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -20,12 +20,12 @@ python3 scripts/gigalean.py fetch the-omega-institute/omegamath --dest .cache/ch
 |---|---:|
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 458 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 236 |
-| [`algebra`](../by-domain/algebra.md) | 182 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 102 |
+| [`algebra`](../by-domain/algebra.md) | 184 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 104 |
 | [`number-theory`](../by-domain/number-theory.md) | 102 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 69 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 59 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 48 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 49 |
 | [`analysis`](../by-domain/analysis.md) | 17 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 15 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 9 |
@@ -38,15 +38,15 @@ python3 scripts/gigalean.py fetch the-omega-institute/omegamath --dest .cache/ch
 | Domain | Subarea | Files |
 |---|---|---:|
 | `formalized-papers-general` | `OmegaChecks` | 326 |
-| `algebra` | `OmegaMath` | 157 |
+| `algebra` | `OmegaMath` | 159 |
 | `number-theory` | `OmegaMath` | 100 |
 | `tactics-meta-infrastructure` | `strict` | 98 |
 | `tactics-meta-infrastructure` | `OmegaInit` | 95 |
-| `computer-science-verification` | `OmegaMath` | 87 |
+| `computer-science-verification` | `OmegaMath` | 89 |
 | `linear-representation` | `OmegaMath` | 67 |
 | `formalized-papers-general` | `strict` | 64 |
 | `geometry-topology` | `OmegaMath` | 58 |
-| `combinatorics` | `OmegaMath` | 48 |
+| `combinatorics` | `OmegaMath` | 49 |
 | `tactics-meta-infrastructure` | `OmegaMath` | 40 |
 | `formalized-papers-general` | `OmegaMath` | 34 |
 | `formalized-papers-general` | `OmegaInit` | 21 |
@@ -60,21 +60,21 @@ python3 scripts/gigalean.py fetch the-omega-institute/omegamath --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`src/OmegaChecks/FieldMethods.lean`](https://github.com/the-omega-institute/omegamath/blob/143b9fbd83e19b2f14ddd7d37fa560d23e55fbdb/src/OmegaChecks/FieldMethods.lean)
-- `algebra`: [`src/OmegaChecks/InitInventory/FieldNormalization.lean`](https://github.com/the-omega-institute/omegamath/blob/143b9fbd83e19b2f14ddd7d37fa560d23e55fbdb/src/OmegaChecks/InitInventory/FieldNormalization.lean)
-- `algebra`: [`src/OmegaChecks/InitInventory/ModuleEnvelopeExact.lean`](https://github.com/the-omega-institute/omegamath/blob/143b9fbd83e19b2f14ddd7d37fa560d23e55fbdb/src/OmegaChecks/InitInventory/ModuleEnvelopeExact.lean)
-- `analysis`: [`src/OmegaMath/Harmonic/AllDegreeHaar.lean`](https://github.com/the-omega-institute/omegamath/blob/143b9fbd83e19b2f14ddd7d37fa560d23e55fbdb/src/OmegaMath/Harmonic/AllDegreeHaar.lean)
-- `analysis`: [`src/OmegaMath/Harmonic/AllDegreeHaar/Characters.lean`](https://github.com/the-omega-institute/omegamath/blob/143b9fbd83e19b2f14ddd7d37fa560d23e55fbdb/src/OmegaMath/Harmonic/AllDegreeHaar/Characters.lean)
-- `analysis`: [`src/OmegaMath/Harmonic/AllDegreeHaar/Coefficients.lean`](https://github.com/the-omega-institute/omegamath/blob/143b9fbd83e19b2f14ddd7d37fa560d23e55fbdb/src/OmegaMath/Harmonic/AllDegreeHaar/Coefficients.lean)
-- `category-theory`: [`src/OmegaChecks/InitPort/Alternatives/Monad.lean`](https://github.com/the-omega-institute/omegamath/blob/143b9fbd83e19b2f14ddd7d37fa560d23e55fbdb/src/OmegaChecks/InitPort/Alternatives/Monad.lean)
-- `category-theory`: [`src/OmegaMath/CategoryTheory/Naturality.lean`](https://github.com/the-omega-institute/omegamath/blob/143b9fbd83e19b2f14ddd7d37fa560d23e55fbdb/src/OmegaMath/CategoryTheory/Naturality.lean)
-- `combinatorics`: [`src/OmegaMath/Combinatorics/BinaryWords.lean`](https://github.com/the-omega-institute/omegamath/blob/143b9fbd83e19b2f14ddd7d37fa560d23e55fbdb/src/OmegaMath/Combinatorics/BinaryWords.lean)
-- `combinatorics`: [`src/OmegaMath/Combinatorics/BooleanColoringParity.lean`](https://github.com/the-omega-institute/omegamath/blob/143b9fbd83e19b2f14ddd7d37fa560d23e55fbdb/src/OmegaMath/Combinatorics/BooleanColoringParity.lean)
-- `combinatorics`: [`src/OmegaMath/Combinatorics/ClosedWalks.lean`](https://github.com/the-omega-institute/omegamath/blob/143b9fbd83e19b2f14ddd7d37fa560d23e55fbdb/src/OmegaMath/Combinatorics/ClosedWalks.lean)
-- `computer-science-verification`: [`src/OmegaChecks/InitCompiler.lean`](https://github.com/the-omega-institute/omegamath/blob/143b9fbd83e19b2f14ddd7d37fa560d23e55fbdb/src/OmegaChecks/InitCompiler.lean)
-- `computer-science-verification`: [`src/OmegaChecks/InitCompiler/CompilerMarkers.lean`](https://github.com/the-omega-institute/omegamath/blob/143b9fbd83e19b2f14ddd7d37fa560d23e55fbdb/src/OmegaChecks/InitCompiler/CompilerMarkers.lean)
-- `computer-science-verification`: [`src/OmegaChecks/InitCompiler/DiscoverProofs.lean`](https://github.com/the-omega-institute/omegamath/blob/143b9fbd83e19b2f14ddd7d37fa560d23e55fbdb/src/OmegaChecks/InitCompiler/DiscoverProofs.lean)
-- `formalized-papers-general`: [`checks/mathlib/ProductCorrespondence.lean`](https://github.com/the-omega-institute/omegamath/blob/143b9fbd83e19b2f14ddd7d37fa560d23e55fbdb/checks/mathlib/ProductCorrespondence.lean)
-- `formalized-papers-general`: [`checks/mathlib/fixtures/backend-plan/Check.lean`](https://github.com/the-omega-institute/omegamath/blob/143b9fbd83e19b2f14ddd7d37fa560d23e55fbdb/checks/mathlib/fixtures/backend-plan/Check.lean)
-- `formalized-papers-general`: [`checks/mathlib/fixtures/backend-plan/PlannerFixture.lean`](https://github.com/the-omega-institute/omegamath/blob/143b9fbd83e19b2f14ddd7d37fa560d23e55fbdb/checks/mathlib/fixtures/backend-plan/PlannerFixture.lean)
-- `geometry-topology`: [`src/OmegaChecks/ProjectiveOverlap.lean`](https://github.com/the-omega-institute/omegamath/blob/143b9fbd83e19b2f14ddd7d37fa560d23e55fbdb/src/OmegaChecks/ProjectiveOverlap.lean)
+- `algebra`: [`src/OmegaChecks/FieldMethods.lean`](https://github.com/the-omega-institute/omegamath/blob/0e7104104dfb4f9f58f3bc58075caa8e50ab1886/src/OmegaChecks/FieldMethods.lean)
+- `algebra`: [`src/OmegaChecks/InitInventory/FieldNormalization.lean`](https://github.com/the-omega-institute/omegamath/blob/0e7104104dfb4f9f58f3bc58075caa8e50ab1886/src/OmegaChecks/InitInventory/FieldNormalization.lean)
+- `algebra`: [`src/OmegaChecks/InitInventory/ModuleEnvelopeExact.lean`](https://github.com/the-omega-institute/omegamath/blob/0e7104104dfb4f9f58f3bc58075caa8e50ab1886/src/OmegaChecks/InitInventory/ModuleEnvelopeExact.lean)
+- `analysis`: [`src/OmegaMath/Harmonic/AllDegreeHaar.lean`](https://github.com/the-omega-institute/omegamath/blob/0e7104104dfb4f9f58f3bc58075caa8e50ab1886/src/OmegaMath/Harmonic/AllDegreeHaar.lean)
+- `analysis`: [`src/OmegaMath/Harmonic/AllDegreeHaar/Characters.lean`](https://github.com/the-omega-institute/omegamath/blob/0e7104104dfb4f9f58f3bc58075caa8e50ab1886/src/OmegaMath/Harmonic/AllDegreeHaar/Characters.lean)
+- `analysis`: [`src/OmegaMath/Harmonic/AllDegreeHaar/Coefficients.lean`](https://github.com/the-omega-institute/omegamath/blob/0e7104104dfb4f9f58f3bc58075caa8e50ab1886/src/OmegaMath/Harmonic/AllDegreeHaar/Coefficients.lean)
+- `category-theory`: [`src/OmegaChecks/InitPort/Alternatives/Monad.lean`](https://github.com/the-omega-institute/omegamath/blob/0e7104104dfb4f9f58f3bc58075caa8e50ab1886/src/OmegaChecks/InitPort/Alternatives/Monad.lean)
+- `category-theory`: [`src/OmegaMath/CategoryTheory/Naturality.lean`](https://github.com/the-omega-institute/omegamath/blob/0e7104104dfb4f9f58f3bc58075caa8e50ab1886/src/OmegaMath/CategoryTheory/Naturality.lean)
+- `combinatorics`: [`src/OmegaMath/Combinatorics/BinaryWords.lean`](https://github.com/the-omega-institute/omegamath/blob/0e7104104dfb4f9f58f3bc58075caa8e50ab1886/src/OmegaMath/Combinatorics/BinaryWords.lean)
+- `combinatorics`: [`src/OmegaMath/Combinatorics/BooleanColoringParity.lean`](https://github.com/the-omega-institute/omegamath/blob/0e7104104dfb4f9f58f3bc58075caa8e50ab1886/src/OmegaMath/Combinatorics/BooleanColoringParity.lean)
+- `combinatorics`: [`src/OmegaMath/Combinatorics/ClosedWalks.lean`](https://github.com/the-omega-institute/omegamath/blob/0e7104104dfb4f9f58f3bc58075caa8e50ab1886/src/OmegaMath/Combinatorics/ClosedWalks.lean)
+- `computer-science-verification`: [`src/OmegaChecks/InitCompiler.lean`](https://github.com/the-omega-institute/omegamath/blob/0e7104104dfb4f9f58f3bc58075caa8e50ab1886/src/OmegaChecks/InitCompiler.lean)
+- `computer-science-verification`: [`src/OmegaChecks/InitCompiler/CompilerMarkers.lean`](https://github.com/the-omega-institute/omegamath/blob/0e7104104dfb4f9f58f3bc58075caa8e50ab1886/src/OmegaChecks/InitCompiler/CompilerMarkers.lean)
+- `computer-science-verification`: [`src/OmegaChecks/InitCompiler/DiscoverProofs.lean`](https://github.com/the-omega-institute/omegamath/blob/0e7104104dfb4f9f58f3bc58075caa8e50ab1886/src/OmegaChecks/InitCompiler/DiscoverProofs.lean)
+- `formalized-papers-general`: [`checks/mathlib/ProductCorrespondence.lean`](https://github.com/the-omega-institute/omegamath/blob/0e7104104dfb4f9f58f3bc58075caa8e50ab1886/checks/mathlib/ProductCorrespondence.lean)
+- `formalized-papers-general`: [`checks/mathlib/fixtures/backend-plan/Check.lean`](https://github.com/the-omega-institute/omegamath/blob/0e7104104dfb4f9f58f3bc58075caa8e50ab1886/checks/mathlib/fixtures/backend-plan/Check.lean)
+- `formalized-papers-general`: [`checks/mathlib/fixtures/backend-plan/PlannerFixture.lean`](https://github.com/the-omega-institute/omegamath/blob/0e7104104dfb4f9f58f3bc58075caa8e50ab1886/checks/mathlib/fixtures/backend-plan/PlannerFixture.lean)
+- `geometry-topology`: [`src/OmegaChecks/ProjectiveOverlap.lean`](https://github.com/the-omega-institute/omegamath/blob/0e7104104dfb4f9f58f3bc58075caa8e50ab1886/src/OmegaChecks/ProjectiveOverlap.lean)

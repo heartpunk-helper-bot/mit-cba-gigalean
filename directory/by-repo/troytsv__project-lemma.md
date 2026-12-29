@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a81e847c66fef11621a42d4c025236137695b8e1`
 - **Formal Proof Files:** `8,570` (out of `10,720` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/troytsv__project-lemma.jsonl.gz` (74.4 KB)
-- **Upstream Git Size:** `201.72 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `201.74 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:24:09Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The gap-vertex number of generalized Petersen graphs.
 

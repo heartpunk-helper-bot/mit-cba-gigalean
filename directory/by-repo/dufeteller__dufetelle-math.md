@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `64c22a5a4e81f0fa30f3696a3dde344c87f41c0d`
 - **Formal Proof Files:** `6,217` (out of `6,342` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dufeteller__dufetelle-math.jsonl.gz` (73.2 KB)
-- **Upstream Git Size:** `71.87 MB` | **Stars:** `1` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-29T00:33:11Z`
+- **Upstream Git Size:** `74.33 MB` | **Stars:** `1` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-29T05:26:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

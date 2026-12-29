@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `02310dc04de9cb29741528efa56d5f3d0d3a8d73`
 - **Formal Proof Files:** `6,869` (out of `54,822` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lisresearchgroup__math-rsi.jsonl.gz` (53.5 KB)
-- **Upstream Git Size:** `324.28 MB` | **Stars:** `85` | **License:** `MIT`
+- **Upstream Git Size:** `324.28 MB` | **Stars:** `87` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T10:33:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

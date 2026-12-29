@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ryanmickler/StanleyConjecture
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8e958dd202cabda6032e429af547fb65aeac3935`
-- **Formal Proof Files:** `1,767` (out of `2,242` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/ryanmickler__StanleyConjecture.jsonl.gz` (17.8 KB)
-- **Upstream Git Size:** `8.61 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-28T23:54:03Z`
+- **Pinned Commit (`main`):** `62aa2516048b6936cb6ed08e9341a58b926d0dd5`
+- **Formal Proof Files:** `1,856` (out of `2,334` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/ryanmickler__StanleyConjecture.jsonl.gz` (18.7 KB)
+- **Upstream Git Size:** `9.73 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-29T09:23:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,17 +18,17 @@ python3 scripts/gigalean.py fetch ryanmickler/StanleyConjecture --dest .cache/ch
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,456 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,535 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 93 |
 | [`number-theory`](../by-domain/number-theory.md) | 60 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 48 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 36 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 26 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 33 |
 | [`algebra`](../by-domain/algebra.md) | 16 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 9 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 8 |
-| [`analysis`](../by-domain/analysis.md) | 7 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 2 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 9 |
+| [`analysis`](../by-domain/analysis.md) | 8 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 3 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 2 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 2 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1 |
@@ -37,18 +37,18 @@ python3 scripts/gigalean.py fetch ryanmickler/StanleyConjecture --dest .cache/ch
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `StanleyConj` | 1,452 |
+| `formalized-papers-general` | `StanleyConj` | 1,531 |
 | `measure-dynamics` | `StanleyConj` | 93 |
 | `number-theory` | `StanleyConj` | 60 |
 | `tensors-ml-gpu` | `StanleyConj` | 48 |
 | `combinatorics` | `StanleyConj` | 35 |
-| `linear-representation` | `StanleyConj` | 26 |
+| `linear-representation` | `StanleyConj` | 33 |
 | `algebra` | `StanleyConj` | 16 |
 | `algebraic-geometry` | `StanleyConj` | 9 |
-| `optimization-numerical` | `StanleyConj` | 8 |
-| `analysis` | `StanleyConj` | 7 |
+| `optimization-numerical` | `StanleyConj` | 9 |
+| `analysis` | `StanleyConj` | 8 |
+| `geometry-topology` | `StanleyConj` | 3 |
 | `theoretical-physics-quantum-gravity` | `StanleyConj` | 2 |
-| `geometry-topology` | `StanleyConj` | 2 |
 | `hardware-circuits-zk` | `StanleyConj` | 2 |
 | `formalized-papers-general` | `scripts` | 2 |
 | `formalized-papers-general` | `Root` | 1 |
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch ryanmickler/StanleyConjecture --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`StanleyConj/BddPairPolynomial.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/8e958dd202cabda6032e429af547fb65aeac3935/StanleyConj/BddPairPolynomial.lean)
-- `algebra`: [`StanleyConj/Case2Group.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/8e958dd202cabda6032e429af547fb65aeac3935/StanleyConj/Case2Group.lean)
-- `algebra`: [`StanleyConj/GenKTTJointAlgebra.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/8e958dd202cabda6032e429af547fb65aeac3935/StanleyConj/GenKTTJointAlgebra.lean)
-- `algebraic-geometry`: [`StanleyConj/GeoVarieties.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/8e958dd202cabda6032e429af547fb65aeac3935/StanleyConj/GeoVarieties.lean)
-- `algebraic-geometry`: [`StanleyConj/HookRibbonNodalEtale.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/8e958dd202cabda6032e429af547fb65aeac3935/StanleyConj/HookRibbonNodalEtale.lean)
-- `algebraic-geometry`: [`StanleyConj/HookRibbonNodalEtaleCriterion.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/8e958dd202cabda6032e429af547fb65aeac3935/StanleyConj/HookRibbonNodalEtaleCriterion.lean)
-- `analysis`: [`StanleyConj/HookRibbonInitialHilbert.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/8e958dd202cabda6032e429af547fb65aeac3935/StanleyConj/HookRibbonInitialHilbert.lean)
-- `analysis`: [`StanleyConj/HookRibbonPrefixSignatureHilbert.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/8e958dd202cabda6032e429af547fb65aeac3935/StanleyConj/HookRibbonPrefixSignatureHilbert.lean)
-- `analysis`: [`StanleyConj/MacdonaldOperator.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/8e958dd202cabda6032e429af547fb65aeac3935/StanleyConj/MacdonaldOperator.lean)
-- `combinatorics`: [`StanleyConj/Case2Graph.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/8e958dd202cabda6032e429af547fb65aeac3935/StanleyConj/Case2Graph.lean)
-- `combinatorics`: [`StanleyConj/GenKTTDisjointGraph.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/8e958dd202cabda6032e429af547fb65aeac3935/StanleyConj/GenKTTDisjointGraph.lean)
-- `combinatorics`: [`StanleyConj/GenKTTFlagIncidence.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/8e958dd202cabda6032e429af547fb65aeac3935/StanleyConj/GenKTTFlagIncidence.lean)
-- `computer-science-verification`: [`StanleyConj/HookRibbonToursSorting.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/8e958dd202cabda6032e429af547fb65aeac3935/StanleyConj/HookRibbonToursSorting.lean)
-- `formalized-papers-general`: [`StanleyConj.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/8e958dd202cabda6032e429af547fb65aeac3935/StanleyConj.lean)
-- `formalized-papers-general`: [`StanleyConj/AlexanderssonMicklerRectangle.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/8e958dd202cabda6032e429af547fb65aeac3935/StanleyConj/AlexanderssonMicklerRectangle.lean)
-- `formalized-papers-general`: [`StanleyConj/AlexanderssonMicklerUnion.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/8e958dd202cabda6032e429af547fb65aeac3935/StanleyConj/AlexanderssonMicklerUnion.lean)
-- `geometry-topology`: [`StanleyConj/HookRibbonOffBlockAffine.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/8e958dd202cabda6032e429af547fb65aeac3935/StanleyConj/HookRibbonOffBlockAffine.lean)
-- `geometry-topology`: [`StanleyConj/UnionAffineCodimension.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/8e958dd202cabda6032e429af547fb65aeac3935/StanleyConj/UnionAffineCodimension.lean)
+- `algebra`: [`StanleyConj/BddPairPolynomial.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/62aa2516048b6936cb6ed08e9341a58b926d0dd5/StanleyConj/BddPairPolynomial.lean)
+- `algebra`: [`StanleyConj/Case2Group.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/62aa2516048b6936cb6ed08e9341a58b926d0dd5/StanleyConj/Case2Group.lean)
+- `algebra`: [`StanleyConj/GenKTTJointAlgebra.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/62aa2516048b6936cb6ed08e9341a58b926d0dd5/StanleyConj/GenKTTJointAlgebra.lean)
+- `algebraic-geometry`: [`StanleyConj/GeoVarieties.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/62aa2516048b6936cb6ed08e9341a58b926d0dd5/StanleyConj/GeoVarieties.lean)
+- `algebraic-geometry`: [`StanleyConj/HookRibbonNodalEtale.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/62aa2516048b6936cb6ed08e9341a58b926d0dd5/StanleyConj/HookRibbonNodalEtale.lean)
+- `algebraic-geometry`: [`StanleyConj/HookRibbonNodalEtaleCriterion.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/62aa2516048b6936cb6ed08e9341a58b926d0dd5/StanleyConj/HookRibbonNodalEtaleCriterion.lean)
+- `analysis`: [`StanleyConj/DolegaEndpointsHilbert.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/62aa2516048b6936cb6ed08e9341a58b926d0dd5/StanleyConj/DolegaEndpointsHilbert.lean)
+- `analysis`: [`StanleyConj/HookRibbonInitialHilbert.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/62aa2516048b6936cb6ed08e9341a58b926d0dd5/StanleyConj/HookRibbonInitialHilbert.lean)
+- `analysis`: [`StanleyConj/HookRibbonPrefixSignatureHilbert.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/62aa2516048b6936cb6ed08e9341a58b926d0dd5/StanleyConj/HookRibbonPrefixSignatureHilbert.lean)
+- `combinatorics`: [`StanleyConj/Case2Graph.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/62aa2516048b6936cb6ed08e9341a58b926d0dd5/StanleyConj/Case2Graph.lean)
+- `combinatorics`: [`StanleyConj/GenKTTDisjointGraph.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/62aa2516048b6936cb6ed08e9341a58b926d0dd5/StanleyConj/GenKTTDisjointGraph.lean)
+- `combinatorics`: [`StanleyConj/GenKTTFlagIncidence.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/62aa2516048b6936cb6ed08e9341a58b926d0dd5/StanleyConj/GenKTTFlagIncidence.lean)
+- `computer-science-verification`: [`StanleyConj/HookRibbonToursSorting.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/62aa2516048b6936cb6ed08e9341a58b926d0dd5/StanleyConj/HookRibbonToursSorting.lean)
+- `formalized-papers-general`: [`StanleyConj.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/62aa2516048b6936cb6ed08e9341a58b926d0dd5/StanleyConj.lean)
+- `formalized-papers-general`: [`StanleyConj/AlexanderssonMicklerRectangle.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/62aa2516048b6936cb6ed08e9341a58b926d0dd5/StanleyConj/AlexanderssonMicklerRectangle.lean)
+- `formalized-papers-general`: [`StanleyConj/AlexanderssonMicklerUnion.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/62aa2516048b6936cb6ed08e9341a58b926d0dd5/StanleyConj/AlexanderssonMicklerUnion.lean)
+- `geometry-topology`: [`StanleyConj/DolegaComplexHomotopy.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/62aa2516048b6936cb6ed08e9341a58b926d0dd5/StanleyConj/DolegaComplexHomotopy.lean)
+- `geometry-topology`: [`StanleyConj/HookRibbonOffBlockAffine.lean`](https://github.com/ryanmickler/StanleyConjecture/blob/62aa2516048b6936cb6ed08e9341a58b926d0dd5/StanleyConj/HookRibbonOffBlockAffine.lean)

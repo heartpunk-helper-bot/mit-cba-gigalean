@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Beneficial-AI-Foundation/secure-messaging
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ffeda4517974a38a8df064e198efc36d418ca6c0`
-- **Formal Proof Files:** `444` (out of `482` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/Beneficial-AI-Foundation__secure-messaging.jsonl.gz` (5.9 KB)
-- **Upstream Git Size:** `5.67 MB` | **Stars:** `8` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T19:31:49Z`
+- **Pinned Commit (`main`):** `b15692bf5aeda7db6a213b4b2189b1806f0b03fd`
+- **Formal Proof Files:** `431` (out of `469` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/Beneficial-AI-Foundation__secure-messaging.jsonl.gz` (5.8 KB)
+- **Upstream Git Size:** `6.11 MB` | **Stars:** `8` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T12:14:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch Beneficial-AI-Foundation/secure-messaging --de
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 238 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 225 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 151 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 18 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 18 |
@@ -33,36 +33,36 @@ python3 scripts/gigalean.py fetch Beneficial-AI-Foundation/secure-messaging --de
 |---|---|---:|
 | `computer-science-verification` | `SecureMessaging` | 140 |
 | `formalized-papers-general` | `SecureMessaging` | 133 |
-| `formalized-papers-general` | `docs` | 79 |
-| `formalized-papers-general` | `ToVCVio` | 22 |
+| `formalized-papers-general` | `docs` | 69 |
+| `formalized-papers-general` | `ToVCVio` | 20 |
 | `probability-statistics` | `ToVCVio` | 18 |
 | `combinatorics` | `ToVCVio` | 18 |
 | `computer-science-verification` | `ToVCVio` | 11 |
 | `information-game-theory` | `SecureMessaging` | 6 |
-| `formalized-papers-general` | `Root` | 4 |
 | `tactics-meta-infrastructure` | `ToVCVio` | 4 |
 | `logic-foundations` | `ToVCVio` | 4 |
+| `formalized-papers-general` | `Root` | 3 |
 | `information-game-theory` | `docs` | 3 |
 | `hardware-circuits-zk` | `SecureMessaging` | 1 |
 | `category-theory` | `ToVCVio` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `category-theory`: [`ToVCVio/EvalDist/Monad/Basic.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/ffeda4517974a38a8df064e198efc36d418ca6c0/ToVCVio/EvalDist/Monad/Basic.lean)
-- `combinatorics`: [`ToVCVio/LatticeCrypto/FrodoKEM/Bits.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/ffeda4517974a38a8df064e198efc36d418ca6c0/ToVCVio/LatticeCrypto/FrodoKEM/Bits.lean)
-- `combinatorics`: [`ToVCVio/LatticeCrypto/FrodoKEM/Construction.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/ffeda4517974a38a8df064e198efc36d418ca6c0/ToVCVio/LatticeCrypto/FrodoKEM/Construction.lean)
-- `combinatorics`: [`ToVCVio/LatticeCrypto/FrodoKEM/Correctness.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/ffeda4517974a38a8df064e198efc36d418ca6c0/ToVCVio/LatticeCrypto/FrodoKEM/Correctness.lean)
-- `computer-science-verification`: [`SecureMessaging/AEAD/FromEtM/Security.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/ffeda4517974a38a8df064e198efc36d418ca6c0/SecureMessaging/AEAD/FromEtM/Security.lean)
-- `computer-science-verification`: [`SecureMessaging/AEAD/FromEtM/Security/Auth/Defs.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/ffeda4517974a38a8df064e198efc36d418ca6c0/SecureMessaging/AEAD/FromEtM/Security/Auth/Defs.lean)
-- `computer-science-verification`: [`SecureMessaging/AEAD/FromEtM/Security/Auth/Forge.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/ffeda4517974a38a8df064e198efc36d418ca6c0/SecureMessaging/AEAD/FromEtM/Security/Auth/Forge.lean)
-- `formalized-papers-general`: [`BlueprintMain.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/ffeda4517974a38a8df064e198efc36d418ca6c0/BlueprintMain.lean)
-- `formalized-papers-general`: [`SecureMessaging.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/ffeda4517974a38a8df064e198efc36d418ca6c0/SecureMessaging.lean)
-- `formalized-papers-general`: [`SecureMessaging/AEAD/Defs.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/ffeda4517974a38a8df064e198efc36d418ca6c0/SecureMessaging/AEAD/Defs.lean)
-- `hardware-circuits-zk`: [`SecureMessaging/FSAEAD/FromAEADPRG/Security/Shared/Lookup.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/ffeda4517974a38a8df064e198efc36d418ca6c0/SecureMessaging/FSAEAD/FromAEADPRG/Security/Shared/Lookup.lean)
-- `information-game-theory`: [`SecureMessaging/ErasureCode/ReedSolomon/Construction.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/ffeda4517974a38a8df064e198efc36d418ca6c0/SecureMessaging/ErasureCode/ReedSolomon/Construction.lean)
-- `information-game-theory`: [`SecureMessaging/ErasureCode/ReedSolomon/Correctness.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/ffeda4517974a38a8df064e198efc36d418ca6c0/SecureMessaging/ErasureCode/ReedSolomon/Correctness.lean)
-- `information-game-theory`: [`SecureMessaging/ErasureCode/SPQRReedSolomon/Construction.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/ffeda4517974a38a8df064e198efc36d418ca6c0/SecureMessaging/ErasureCode/SPQRReedSolomon/Construction.lean)
-- `logic-foundations`: [`ToVCVio/ProgramLogic/Relational/Basic.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/ffeda4517974a38a8df064e198efc36d418ca6c0/ToVCVio/ProgramLogic/Relational/Basic.lean)
-- `logic-foundations`: [`ToVCVio/ProgramLogic/Relational/IdenticalUntilBad.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/ffeda4517974a38a8df064e198efc36d418ca6c0/ToVCVio/ProgramLogic/Relational/IdenticalUntilBad.lean)
-- `logic-foundations`: [`ToVCVio/ProgramLogic/Relational/SimulateQ.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/ffeda4517974a38a8df064e198efc36d418ca6c0/ToVCVio/ProgramLogic/Relational/SimulateQ.lean)
-- `probability-statistics`: [`ToVCVio/CryptoFoundations/RandomOracleForgery.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/ffeda4517974a38a8df064e198efc36d418ca6c0/ToVCVio/CryptoFoundations/RandomOracleForgery.lean)
+- `category-theory`: [`ToVCVio/EvalDist/Monad/Basic.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/b15692bf5aeda7db6a213b4b2189b1806f0b03fd/ToVCVio/EvalDist/Monad/Basic.lean)
+- `combinatorics`: [`ToVCVio/LatticeCrypto/FrodoKEM/Bits.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/b15692bf5aeda7db6a213b4b2189b1806f0b03fd/ToVCVio/LatticeCrypto/FrodoKEM/Bits.lean)
+- `combinatorics`: [`ToVCVio/LatticeCrypto/FrodoKEM/Construction.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/b15692bf5aeda7db6a213b4b2189b1806f0b03fd/ToVCVio/LatticeCrypto/FrodoKEM/Construction.lean)
+- `combinatorics`: [`ToVCVio/LatticeCrypto/FrodoKEM/Correctness.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/b15692bf5aeda7db6a213b4b2189b1806f0b03fd/ToVCVio/LatticeCrypto/FrodoKEM/Correctness.lean)
+- `computer-science-verification`: [`SecureMessaging/AEAD/FromEtM/Security.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/b15692bf5aeda7db6a213b4b2189b1806f0b03fd/SecureMessaging/AEAD/FromEtM/Security.lean)
+- `computer-science-verification`: [`SecureMessaging/AEAD/FromEtM/Security/Auth/Defs.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/b15692bf5aeda7db6a213b4b2189b1806f0b03fd/SecureMessaging/AEAD/FromEtM/Security/Auth/Defs.lean)
+- `computer-science-verification`: [`SecureMessaging/AEAD/FromEtM/Security/Auth/Forge.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/b15692bf5aeda7db6a213b4b2189b1806f0b03fd/SecureMessaging/AEAD/FromEtM/Security/Auth/Forge.lean)
+- `formalized-papers-general`: [`SecureMessaging.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/b15692bf5aeda7db6a213b4b2189b1806f0b03fd/SecureMessaging.lean)
+- `formalized-papers-general`: [`SecureMessaging/AEAD/Defs.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/b15692bf5aeda7db6a213b4b2189b1806f0b03fd/SecureMessaging/AEAD/Defs.lean)
+- `formalized-papers-general`: [`SecureMessaging/AEAD/FromEtM/Construction.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/b15692bf5aeda7db6a213b4b2189b1806f0b03fd/SecureMessaging/AEAD/FromEtM/Construction.lean)
+- `hardware-circuits-zk`: [`SecureMessaging/FSAEAD/FromAEADPRG/Security/Shared/Lookup.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/b15692bf5aeda7db6a213b4b2189b1806f0b03fd/SecureMessaging/FSAEAD/FromAEADPRG/Security/Shared/Lookup.lean)
+- `information-game-theory`: [`SecureMessaging/ErasureCode/ReedSolomon/Construction.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/b15692bf5aeda7db6a213b4b2189b1806f0b03fd/SecureMessaging/ErasureCode/ReedSolomon/Construction.lean)
+- `information-game-theory`: [`SecureMessaging/ErasureCode/ReedSolomon/Correctness.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/b15692bf5aeda7db6a213b4b2189b1806f0b03fd/SecureMessaging/ErasureCode/ReedSolomon/Correctness.lean)
+- `information-game-theory`: [`SecureMessaging/ErasureCode/SPQRReedSolomon/Construction.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/b15692bf5aeda7db6a213b4b2189b1806f0b03fd/SecureMessaging/ErasureCode/SPQRReedSolomon/Construction.lean)
+- `logic-foundations`: [`ToVCVio/ProgramLogic/Relational/Basic.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/b15692bf5aeda7db6a213b4b2189b1806f0b03fd/ToVCVio/ProgramLogic/Relational/Basic.lean)
+- `logic-foundations`: [`ToVCVio/ProgramLogic/Relational/IdenticalUntilBad.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/b15692bf5aeda7db6a213b4b2189b1806f0b03fd/ToVCVio/ProgramLogic/Relational/IdenticalUntilBad.lean)
+- `logic-foundations`: [`ToVCVio/ProgramLogic/Relational/SimulateQ.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/b15692bf5aeda7db6a213b4b2189b1806f0b03fd/ToVCVio/ProgramLogic/Relational/SimulateQ.lean)
+- `probability-statistics`: [`ToVCVio/CryptoFoundations/RandomOracleForgery.lean`](https://github.com/Beneficial-AI-Foundation/secure-messaging/blob/b15692bf5aeda7db6a213b4b2189b1806f0b03fd/ToVCVio/CryptoFoundations/RandomOracleForgery.lean)

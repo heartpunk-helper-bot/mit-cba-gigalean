@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/KiringYJ/fidelitylib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ec796f77e181611bc4201e422debd25c582301ab`
-- **Formal Proof Files:** `9,545` (out of `9,977` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8`
+- **Formal Proof Files:** `9,546` (out of `9,980` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/KiringYJ__mathlib4.jsonl.gz` (112.5 KB)
-- **Upstream Git Size:** `412.15 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-28T09:06:04Z`
+- **Upstream Git Size:** `411.95 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-29T06:49:33Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Broughton--Huff theorem on increasing unions of sigma-fields.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch KiringYJ/mathlib4 --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`algebra`](../by-domain/algebra.md) | 3,112 |
+| [`algebra`](../by-domain/algebra.md) | 3,113 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1,401 |
 | [`category-theory`](../by-domain/category-theory.md) | 1,153 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 1,046 |
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch KiringYJ/mathlib4 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Archive.lean`](https://github.com/KiringYJ/mathlib4/blob/ec796f77e181611bc4201e422debd25c582301ab/Archive.lean)
-- `algebra`: [`Archive/Arithcc.lean`](https://github.com/KiringYJ/mathlib4/blob/ec796f77e181611bc4201e422debd25c582301ab/Archive/Arithcc.lean)
-- `algebra`: [`Archive/Hairer.lean`](https://github.com/KiringYJ/mathlib4/blob/ec796f77e181611bc4201e422debd25c582301ab/Archive/Hairer.lean)
-- `algebraic-geometry`: [`Counterexamples/GrothendieckPower.lean`](https://github.com/KiringYJ/mathlib4/blob/ec796f77e181611bc4201e422debd25c582301ab/Counterexamples/GrothendieckPower.lean)
-- `algebraic-geometry`: [`FidelityTest/AlgebraicGeometry/EllipticCurveReduction.lean`](https://github.com/KiringYJ/mathlib4/blob/ec796f77e181611bc4201e422debd25c582301ab/FidelityTest/AlgebraicGeometry/EllipticCurveReduction.lean)
-- `algebraic-geometry`: [`FidelityTest/AlgebraicGeometry/LocalEulerFactorStrict.lean`](https://github.com/KiringYJ/mathlib4/blob/ec796f77e181611bc4201e422debd25c582301ab/FidelityTest/AlgebraicGeometry/LocalEulerFactorStrict.lean)
-- `analysis`: [`FidelityTest/Analysis/Analytic/AnalyticDomain.lean`](https://github.com/KiringYJ/mathlib4/blob/ec796f77e181611bc4201e422debd25c582301ab/FidelityTest/Analysis/Analytic/AnalyticDomain.lean)
-- `analysis`: [`FidelityTest/Analysis/Analytic/FormalMultilinearSeriesCat.lean`](https://github.com/KiringYJ/mathlib4/blob/ec796f77e181611bc4201e422debd25c582301ab/FidelityTest/Analysis/Analytic/FormalMultilinearSeriesCat.lean)
-- `analysis`: [`FidelityTest/Analysis/Analytic/FormalMultilinearSeriesCompBasepoint.lean`](https://github.com/KiringYJ/mathlib4/blob/ec796f77e181611bc4201e422debd25c582301ab/FidelityTest/Analysis/Analytic/FormalMultilinearSeriesCompBasepoint.lean)
-- `category-theory`: [`Mathlib/CategoryTheory/Abelian/Basic.lean`](https://github.com/KiringYJ/mathlib4/blob/ec796f77e181611bc4201e422debd25c582301ab/Mathlib/CategoryTheory/Abelian/Basic.lean)
-- `category-theory`: [`Mathlib/CategoryTheory/Abelian/CommSq.lean`](https://github.com/KiringYJ/mathlib4/blob/ec796f77e181611bc4201e422debd25c582301ab/Mathlib/CategoryTheory/Abelian/CommSq.lean)
-- `category-theory`: [`Mathlib/CategoryTheory/Abelian/DiagramLemmas/Four.lean`](https://github.com/KiringYJ/mathlib4/blob/ec796f77e181611bc4201e422debd25c582301ab/Mathlib/CategoryTheory/Abelian/DiagramLemmas/Four.lean)
-- `combinatorics`: [`Archive/Wiedijk100Theorems/FriendshipGraphs.lean`](https://github.com/KiringYJ/mathlib4/blob/ec796f77e181611bc4201e422debd25c582301ab/Archive/Wiedijk100Theorems/FriendshipGraphs.lean)
-- `combinatorics`: [`Counterexamples/SeminormLatticeNotDistrib.lean`](https://github.com/KiringYJ/mathlib4/blob/ec796f77e181611bc4201e422debd25c582301ab/Counterexamples/SeminormLatticeNotDistrib.lean)
-- `combinatorics`: [`FidelityTest/Combinatorics/CliqueNumStrict.lean`](https://github.com/KiringYJ/mathlib4/blob/ec796f77e181611bc4201e422debd25c582301ab/FidelityTest/Combinatorics/CliqueNumStrict.lean)
-- `computer-science-verification`: [`FidelityTest/Elab/PriorityIndependentParser.lean`](https://github.com/KiringYJ/mathlib4/blob/ec796f77e181611bc4201e422debd25c582301ab/FidelityTest/Elab/PriorityIndependentParser.lean)
-- `computer-science-verification`: [`Mathlib/Computability/Ackermann.lean`](https://github.com/KiringYJ/mathlib4/blob/ec796f77e181611bc4201e422debd25c582301ab/Mathlib/Computability/Ackermann.lean)
-- `computer-science-verification`: [`Mathlib/Computability/AkraBazzi/AkraBazzi.lean`](https://github.com/KiringYJ/mathlib4/blob/ec796f77e181611bc4201e422debd25c582301ab/Mathlib/Computability/AkraBazzi/AkraBazzi.lean)
+- `algebra`: [`Archive.lean`](https://github.com/KiringYJ/mathlib4/blob/77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8/Archive.lean)
+- `algebra`: [`Archive/Arithcc.lean`](https://github.com/KiringYJ/mathlib4/blob/77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8/Archive/Arithcc.lean)
+- `algebra`: [`Archive/Hairer.lean`](https://github.com/KiringYJ/mathlib4/blob/77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8/Archive/Hairer.lean)
+- `algebraic-geometry`: [`Counterexamples/GrothendieckPower.lean`](https://github.com/KiringYJ/mathlib4/blob/77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8/Counterexamples/GrothendieckPower.lean)
+- `algebraic-geometry`: [`FidelityTest/AlgebraicGeometry/EllipticCurveReduction.lean`](https://github.com/KiringYJ/mathlib4/blob/77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8/FidelityTest/AlgebraicGeometry/EllipticCurveReduction.lean)
+- `algebraic-geometry`: [`FidelityTest/AlgebraicGeometry/LocalEulerFactorStrict.lean`](https://github.com/KiringYJ/mathlib4/blob/77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8/FidelityTest/AlgebraicGeometry/LocalEulerFactorStrict.lean)
+- `analysis`: [`FidelityTest/Analysis/Analytic/AnalyticDomain.lean`](https://github.com/KiringYJ/mathlib4/blob/77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8/FidelityTest/Analysis/Analytic/AnalyticDomain.lean)
+- `analysis`: [`FidelityTest/Analysis/Analytic/FormalMultilinearSeriesCat.lean`](https://github.com/KiringYJ/mathlib4/blob/77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8/FidelityTest/Analysis/Analytic/FormalMultilinearSeriesCat.lean)
+- `analysis`: [`FidelityTest/Analysis/Analytic/FormalMultilinearSeriesCompBasepoint.lean`](https://github.com/KiringYJ/mathlib4/blob/77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8/FidelityTest/Analysis/Analytic/FormalMultilinearSeriesCompBasepoint.lean)
+- `category-theory`: [`Mathlib/CategoryTheory/Abelian/Basic.lean`](https://github.com/KiringYJ/mathlib4/blob/77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8/Mathlib/CategoryTheory/Abelian/Basic.lean)
+- `category-theory`: [`Mathlib/CategoryTheory/Abelian/CommSq.lean`](https://github.com/KiringYJ/mathlib4/blob/77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8/Mathlib/CategoryTheory/Abelian/CommSq.lean)
+- `category-theory`: [`Mathlib/CategoryTheory/Abelian/DiagramLemmas/Four.lean`](https://github.com/KiringYJ/mathlib4/blob/77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8/Mathlib/CategoryTheory/Abelian/DiagramLemmas/Four.lean)
+- `combinatorics`: [`Archive/Wiedijk100Theorems/FriendshipGraphs.lean`](https://github.com/KiringYJ/mathlib4/blob/77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8/Archive/Wiedijk100Theorems/FriendshipGraphs.lean)
+- `combinatorics`: [`Counterexamples/SeminormLatticeNotDistrib.lean`](https://github.com/KiringYJ/mathlib4/blob/77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8/Counterexamples/SeminormLatticeNotDistrib.lean)
+- `combinatorics`: [`FidelityTest/Combinatorics/CliqueNumStrict.lean`](https://github.com/KiringYJ/mathlib4/blob/77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8/FidelityTest/Combinatorics/CliqueNumStrict.lean)
+- `computer-science-verification`: [`FidelityTest/Elab/PriorityIndependentParser.lean`](https://github.com/KiringYJ/mathlib4/blob/77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8/FidelityTest/Elab/PriorityIndependentParser.lean)
+- `computer-science-verification`: [`Mathlib/Computability/Ackermann.lean`](https://github.com/KiringYJ/mathlib4/blob/77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8/Mathlib/Computability/Ackermann.lean)
+- `computer-science-verification`: [`Mathlib/Computability/AkraBazzi/AkraBazzi.lean`](https://github.com/KiringYJ/mathlib4/blob/77ee8ab1d24b0bf99e0ed5c858bd25bafecdc5a8/Mathlib/Computability/AkraBazzi/AkraBazzi.lean)

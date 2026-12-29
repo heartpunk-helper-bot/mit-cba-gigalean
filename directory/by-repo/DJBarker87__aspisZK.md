@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DJBarker87/aspisZK
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9fd640ea2718d4bf7c3ade27fdd53c87c556bb0e`
-- **Formal Proof Files:** `3,156` (out of `7,310` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/DJBarker87__aspisZK.jsonl.gz` (34.2 KB)
-- **Upstream Git Size:** `1.82 GB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T11:22:31Z`
+- **Pinned Commit (`main`):** `1e9577c52ae886370ce7865e71b7ab483b0b9192`
+- **Formal Proof Files:** `3,379` (out of `7,680` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/DJBarker87__aspisZK.jsonl.gz` (36.7 KB)
+- **Upstream Git Size:** `1.83 GB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T10:15:47Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,58 +18,58 @@ python3 scripts/gigalean.py fetch DJBarker87/aspisZK --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 2,403 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 2,620 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 474 |
-| [`algebra`](../by-domain/algebra.md) | 117 |
+| [`algebra`](../by-domain/algebra.md) | 118 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 59 |
-| [`information-game-theory`](../by-domain/information-game-theory.md) | 37 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 38 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 29 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 13 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 11 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 4 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 4 |
+| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 3 |
 | [`number-theory`](../by-domain/number-theory.md) | 3 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 2 |
 | [`category-theory`](../by-domain/category-theory.md) | 1 |
-| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 1 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 1 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `proofs` | 2,403 |
+| `computer-science-verification` | `proofs` | 2,620 |
 | `tactics-meta-infrastructure` | `proofs` | 474 |
-| `algebra` | `proofs` | 117 |
+| `algebra` | `proofs` | 118 |
 | `hardware-circuits-zk` | `proofs` | 59 |
-| `information-game-theory` | `proofs` | 37 |
+| `information-game-theory` | `proofs` | 38 |
 | `optimization-numerical` | `proofs` | 29 |
 | `linear-representation` | `proofs` | 13 |
 | `combinatorics` | `proofs` | 11 |
 | `geometry-topology` | `proofs` | 4 |
+| `theoretical-physics-quantum-gravity` | `proofs` | 4 |
 | `number-theory` | `proofs` | 3 |
-| `theoretical-physics-quantum-gravity` | `proofs` | 2 |
+| `measure-dynamics` | `proofs` | 3 |
 | `tensors-ml-gpu` | `proofs` | 1 |
 | `probability-statistics` | `proofs` | 1 |
 | `category-theory` | `proofs` | 1 |
-| `measure-dynamics` | `proofs` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proofs/v2/b3replay/Field.lean`](https://github.com/DJBarker87/aspisZK/blob/9fd640ea2718d4bf7c3ade27fdd53c87c556bb0e/proofs/v2/b3replay/Field.lean)
-- `algebra`: [`proofs/v2/bchlink/vendor/ArkLib/Data/MvPolynomial/JointDegree.lean`](https://github.com/DJBarker87/aspisZK/blob/9fd640ea2718d4bf7c3ade27fdd53c87c556bb0e/proofs/v2/bchlink/vendor/ArkLib/Data/MvPolynomial/JointDegree.lean)
-- `algebra`: [`proofs/v2/bchlink/vendor/ArkLib/Data/MvPolynomial/WeightAtMost.lean`](https://github.com/DJBarker87/aspisZK/blob/9fd640ea2718d4bf7c3ade27fdd53c87c556bb0e/proofs/v2/bchlink/vendor/ArkLib/Data/MvPolynomial/WeightAtMost.lean)
-- `category-theory`: [`proofs/v2/lean436/Cost/Monad.lean`](https://github.com/DJBarker87/aspisZK/blob/9fd640ea2718d4bf7c3ade27fdd53c87c556bb0e/proofs/v2/lean436/Cost/Monad.lean)
-- `combinatorics`: [`proofs/v2/bchlink/vendor/ArkLib/Data/Polynomial/Differential/TaylorChartIncidence.lean`](https://github.com/DJBarker87/aspisZK/blob/9fd640ea2718d4bf7c3ade27fdd53c87c556bb0e/proofs/v2/bchlink/vendor/ArkLib/Data/Polynomial/Differential/TaylorChartIncidence.lean)
-- `combinatorics`: [`proofs/v2/bchlink/vendor/ArkLib/ToMathlib/Combinatorics/Enumerative/DoubleCounting.lean`](https://github.com/DJBarker87/aspisZK/blob/9fd640ea2718d4bf7c3ade27fdd53c87c556bb0e/proofs/v2/bchlink/vendor/ArkLib/ToMathlib/Combinatorics/Enumerative/DoubleCounting.lean)
-- `combinatorics`: [`proofs/v2/bchlink/vendor/ArkLib/ToMathlib/Combinatorics/Enumerative/IncidenceProduct.lean`](https://github.com/DJBarker87/aspisZK/blob/9fd640ea2718d4bf7c3ade27fdd53c87c556bb0e/proofs/v2/bchlink/vendor/ArkLib/ToMathlib/Combinatorics/Enumerative/IncidenceProduct.lean)
-- `computer-science-verification`: [`proofs/v2/MaskBalance.lean`](https://github.com/DJBarker87/aspisZK/blob/9fd640ea2718d4bf7c3ade27fdd53c87c556bb0e/proofs/v2/MaskBalance.lean)
-- `computer-science-verification`: [`proofs/v2/arith/ArithBalanced.lean`](https://github.com/DJBarker87/aspisZK/blob/9fd640ea2718d4bf7c3ade27fdd53c87c556bb0e/proofs/v2/arith/ArithBalanced.lean)
-- `computer-science-verification`: [`proofs/v2/arith/ArithBound.lean`](https://github.com/DJBarker87/aspisZK/blob/9fd640ea2718d4bf7c3ade27fdd53c87c556bb0e/proofs/v2/arith/ArithBound.lean)
-- `geometry-topology`: [`proofs/v2/bchlink/vendor/ArkLib/Data/CodingTheory/ProximityGap/BCIKS20/AffineLines/JohnsonBridge.lean`](https://github.com/DJBarker87/aspisZK/blob/9fd640ea2718d4bf7c3ade27fdd53c87c556bb0e/proofs/v2/bchlink/vendor/ArkLib/Data/CodingTheory/ProximityGap/BCIKS20/AffineLines/JohnsonBridge.lean)
-- `geometry-topology`: [`proofs/v2/lean436/P8/Affine.lean`](https://github.com/DJBarker87/aspisZK/blob/9fd640ea2718d4bf7c3ade27fdd53c87c556bb0e/proofs/v2/lean436/P8/Affine.lean)
-- `geometry-topology`: [`proofs/v2/refine/Affine.lean`](https://github.com/DJBarker87/aspisZK/blob/9fd640ea2718d4bf7c3ade27fdd53c87c556bb0e/proofs/v2/refine/Affine.lean)
-- `hardware-circuits-zk`: [`proofs/v2/b3replay/Pin5Air.lean`](https://github.com/DJBarker87/aspisZK/blob/9fd640ea2718d4bf7c3ade27fdd53c87c556bb0e/proofs/v2/b3replay/Pin5Air.lean)
-- `hardware-circuits-zk`: [`proofs/v2/clientproof6/AirStep.lean`](https://github.com/DJBarker87/aspisZK/blob/9fd640ea2718d4bf7c3ade27fdd53c87c556bb0e/proofs/v2/clientproof6/AirStep.lean)
-- `hardware-circuits-zk`: [`proofs/v2/clientproof6/BlockAir.lean`](https://github.com/DJBarker87/aspisZK/blob/9fd640ea2718d4bf7c3ade27fdd53c87c556bb0e/proofs/v2/clientproof6/BlockAir.lean)
-- `information-game-theory`: [`proofs/v2/bchlink/vendor/ArkLib/Data/CodingTheory/ReedSolomon/Agreement.lean`](https://github.com/DJBarker87/aspisZK/blob/9fd640ea2718d4bf7c3ade27fdd53c87c556bb0e/proofs/v2/bchlink/vendor/ArkLib/Data/CodingTheory/ReedSolomon/Agreement.lean)
-- `information-game-theory`: [`proofs/v2/bchlink/vendor/ArkLib/Data/CodingTheory/ReedSolomon/MutualCorrelatedAgreement/ComponentDimension.lean`](https://github.com/DJBarker87/aspisZK/blob/9fd640ea2718d4bf7c3ade27fdd53c87c556bb0e/proofs/v2/bchlink/vendor/ArkLib/Data/CodingTheory/ReedSolomon/MutualCorrelatedAgreement/ComponentDimension.lean)
+- `algebra`: [`proofs/v2/b3replay/Field.lean`](https://github.com/DJBarker87/aspisZK/blob/1e9577c52ae886370ce7865e71b7ab483b0b9192/proofs/v2/b3replay/Field.lean)
+- `algebra`: [`proofs/v2/bchlink/vendor/ArkLib/Data/MvPolynomial/JointDegree.lean`](https://github.com/DJBarker87/aspisZK/blob/1e9577c52ae886370ce7865e71b7ab483b0b9192/proofs/v2/bchlink/vendor/ArkLib/Data/MvPolynomial/JointDegree.lean)
+- `algebra`: [`proofs/v2/bchlink/vendor/ArkLib/Data/MvPolynomial/WeightAtMost.lean`](https://github.com/DJBarker87/aspisZK/blob/1e9577c52ae886370ce7865e71b7ab483b0b9192/proofs/v2/bchlink/vendor/ArkLib/Data/MvPolynomial/WeightAtMost.lean)
+- `category-theory`: [`proofs/v2/lean436/Cost/Monad.lean`](https://github.com/DJBarker87/aspisZK/blob/1e9577c52ae886370ce7865e71b7ab483b0b9192/proofs/v2/lean436/Cost/Monad.lean)
+- `combinatorics`: [`proofs/v2/bchlink/vendor/ArkLib/Data/Polynomial/Differential/TaylorChartIncidence.lean`](https://github.com/DJBarker87/aspisZK/blob/1e9577c52ae886370ce7865e71b7ab483b0b9192/proofs/v2/bchlink/vendor/ArkLib/Data/Polynomial/Differential/TaylorChartIncidence.lean)
+- `combinatorics`: [`proofs/v2/bchlink/vendor/ArkLib/ToMathlib/Combinatorics/Enumerative/DoubleCounting.lean`](https://github.com/DJBarker87/aspisZK/blob/1e9577c52ae886370ce7865e71b7ab483b0b9192/proofs/v2/bchlink/vendor/ArkLib/ToMathlib/Combinatorics/Enumerative/DoubleCounting.lean)
+- `combinatorics`: [`proofs/v2/bchlink/vendor/ArkLib/ToMathlib/Combinatorics/Enumerative/IncidenceProduct.lean`](https://github.com/DJBarker87/aspisZK/blob/1e9577c52ae886370ce7865e71b7ab483b0b9192/proofs/v2/bchlink/vendor/ArkLib/ToMathlib/Combinatorics/Enumerative/IncidenceProduct.lean)
+- `computer-science-verification`: [`proofs/v2/MaskBalance.lean`](https://github.com/DJBarker87/aspisZK/blob/1e9577c52ae886370ce7865e71b7ab483b0b9192/proofs/v2/MaskBalance.lean)
+- `computer-science-verification`: [`proofs/v2/arith/ArithBalanced.lean`](https://github.com/DJBarker87/aspisZK/blob/1e9577c52ae886370ce7865e71b7ab483b0b9192/proofs/v2/arith/ArithBalanced.lean)
+- `computer-science-verification`: [`proofs/v2/arith/ArithBound.lean`](https://github.com/DJBarker87/aspisZK/blob/1e9577c52ae886370ce7865e71b7ab483b0b9192/proofs/v2/arith/ArithBound.lean)
+- `geometry-topology`: [`proofs/v2/bchlink/vendor/ArkLib/Data/CodingTheory/ProximityGap/BCIKS20/AffineLines/JohnsonBridge.lean`](https://github.com/DJBarker87/aspisZK/blob/1e9577c52ae886370ce7865e71b7ab483b0b9192/proofs/v2/bchlink/vendor/ArkLib/Data/CodingTheory/ProximityGap/BCIKS20/AffineLines/JohnsonBridge.lean)
+- `geometry-topology`: [`proofs/v2/lean436/P8/Affine.lean`](https://github.com/DJBarker87/aspisZK/blob/1e9577c52ae886370ce7865e71b7ab483b0b9192/proofs/v2/lean436/P8/Affine.lean)
+- `geometry-topology`: [`proofs/v2/refine/Affine.lean`](https://github.com/DJBarker87/aspisZK/blob/1e9577c52ae886370ce7865e71b7ab483b0b9192/proofs/v2/refine/Affine.lean)
+- `hardware-circuits-zk`: [`proofs/v2/b3replay/Pin5Air.lean`](https://github.com/DJBarker87/aspisZK/blob/1e9577c52ae886370ce7865e71b7ab483b0b9192/proofs/v2/b3replay/Pin5Air.lean)
+- `hardware-circuits-zk`: [`proofs/v2/clientproof6/AirStep.lean`](https://github.com/DJBarker87/aspisZK/blob/1e9577c52ae886370ce7865e71b7ab483b0b9192/proofs/v2/clientproof6/AirStep.lean)
+- `hardware-circuits-zk`: [`proofs/v2/clientproof6/BlockAir.lean`](https://github.com/DJBarker87/aspisZK/blob/1e9577c52ae886370ce7865e71b7ab483b0b9192/proofs/v2/clientproof6/BlockAir.lean)
+- `information-game-theory`: [`proofs/v2/bchlink/vendor/ArkLib/Data/CodingTheory/ReedSolomon/Agreement.lean`](https://github.com/DJBarker87/aspisZK/blob/1e9577c52ae886370ce7865e71b7ab483b0b9192/proofs/v2/bchlink/vendor/ArkLib/Data/CodingTheory/ReedSolomon/Agreement.lean)
+- `information-game-theory`: [`proofs/v2/bchlink/vendor/ArkLib/Data/CodingTheory/ReedSolomon/MutualCorrelatedAgreement/ComponentDimension.lean`](https://github.com/DJBarker87/aspisZK/blob/1e9577c52ae886370ce7865e71b7ab483b0b9192/proofs/v2/bchlink/vendor/ArkLib/Data/CodingTheory/ReedSolomon/MutualCorrelatedAgreement/ComponentDimension.lean)

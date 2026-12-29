@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mensch72/lean_safe_agent_design
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d2f7e0b3148404c6d0eba584e75cedef11cb3baa`
+- **Pinned Commit (`main`):** `bdf03ddaa6f0ff08cfbf84d4526fa8c4a99e498d`
 - **Formal Proof Files:** `2,161` (out of `2,308` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mensch72__lean_safe_agent_design.jsonl.gz` (21.0 KB)
-- **Upstream Git Size:** `647.27 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:21:27Z`
+- **Upstream Git Size:** `699.61 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T09:05:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch mensch72/lean_safe_agent_design --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Responsibility/Results/Open2Group.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/d2f7e0b3148404c6d0eba584e75cedef11cb3baa/Responsibility/Results/Open2Group.lean)
-- `algebra`: [`SafeAgents/Power/Axioms/TickZ2Algebra.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/d2f7e0b3148404c6d0eba584e75cedef11cb3baa/SafeAgents/Power/Axioms/TickZ2Algebra.lean)
-- `algebra`: [`SafeAgents/Power/Axioms/WeightField.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/d2f7e0b3148404c6d0eba584e75cedef11cb3baa/SafeAgents/Power/Axioms/WeightField.lean)
-- `analysis`: [`RevealingGoals/Analytic.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/d2f7e0b3148404c6d0eba584e75cedef11cb3baa/RevealingGoals/Analytic.lean)
-- `analysis`: [`SafeAgents/Measurable/ProofsLaplace.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/d2f7e0b3148404c6d0eba584e75cedef11cb3baa/SafeAgents/Measurable/ProofsLaplace.lean)
-- `analysis`: [`SafeAgents/Power/EmbeddingLP.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/d2f7e0b3148404c6d0eba584e75cedef11cb3baa/SafeAgents/Power/EmbeddingLP.lean)
-- `combinatorics`: [`SafeAgents/Power/Axioms/CountGraph.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/d2f7e0b3148404c6d0eba584e75cedef11cb3baa/SafeAgents/Power/Axioms/CountGraph.lean)
-- `combinatorics`: [`SafeAgents/Power/Axioms/CountGraphB4.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/d2f7e0b3148404c6d0eba584e75cedef11cb3baa/SafeAgents/Power/Axioms/CountGraphB4.lean)
-- `combinatorics`: [`Trial/Power/TrajCountGraph.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/d2f7e0b3148404c6d0eba584e75cedef11cb3baa/Trial/Power/TrajCountGraph.lean)
-- `computer-science-verification`: [`RevealingGoals/SatFloor.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/d2f7e0b3148404c6d0eba584e75cedef11cb3baa/RevealingGoals/SatFloor.lean)
-- `computer-science-verification`: [`SafeAgents/Power/Axioms/LevelCEndSat.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/d2f7e0b3148404c6d0eba584e75cedef11cb3baa/SafeAgents/Power/Axioms/LevelCEndSat.lean)
-- `computer-science-verification`: [`SafeAgents/Power/Axioms/P5aExpSat.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/d2f7e0b3148404c6d0eba584e75cedef11cb3baa/SafeAgents/Power/Axioms/P5aExpSat.lean)
-- `formalized-papers-general`: [`Audit/Axioms.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/d2f7e0b3148404c6d0eba584e75cedef11cb3baa/Audit/Axioms.lean)
-- `formalized-papers-general`: [`Audit/Responsibility.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/d2f7e0b3148404c6d0eba584e75cedef11cb3baa/Audit/Responsibility.lean)
-- `formalized-papers-general`: [`Audit/RevealingGoals.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/d2f7e0b3148404c6d0eba584e75cedef11cb3baa/Audit/RevealingGoals.lean)
-- `geometry-topology`: [`SafeAgents/Power/CompoundMetric.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/d2f7e0b3148404c6d0eba584e75cedef11cb3baa/SafeAgents/Power/CompoundMetric.lean)
-- `geometry-topology`: [`SafeAgents/Power/EndlessMetric.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/d2f7e0b3148404c6d0eba584e75cedef11cb3baa/SafeAgents/Power/EndlessMetric.lean)
-- `geometry-topology`: [`SafeAgents/Power/RandMetric.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/d2f7e0b3148404c6d0eba584e75cedef11cb3baa/SafeAgents/Power/RandMetric.lean)
+- `algebra`: [`Responsibility/Results/Open2Group.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/bdf03ddaa6f0ff08cfbf84d4526fa8c4a99e498d/Responsibility/Results/Open2Group.lean)
+- `algebra`: [`SafeAgents/Power/Axioms/TickZ2Algebra.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/bdf03ddaa6f0ff08cfbf84d4526fa8c4a99e498d/SafeAgents/Power/Axioms/TickZ2Algebra.lean)
+- `algebra`: [`SafeAgents/Power/Axioms/WeightField.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/bdf03ddaa6f0ff08cfbf84d4526fa8c4a99e498d/SafeAgents/Power/Axioms/WeightField.lean)
+- `analysis`: [`RevealingGoals/Analytic.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/bdf03ddaa6f0ff08cfbf84d4526fa8c4a99e498d/RevealingGoals/Analytic.lean)
+- `analysis`: [`SafeAgents/Measurable/ProofsLaplace.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/bdf03ddaa6f0ff08cfbf84d4526fa8c4a99e498d/SafeAgents/Measurable/ProofsLaplace.lean)
+- `analysis`: [`SafeAgents/Power/EmbeddingLP.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/bdf03ddaa6f0ff08cfbf84d4526fa8c4a99e498d/SafeAgents/Power/EmbeddingLP.lean)
+- `combinatorics`: [`SafeAgents/Power/Axioms/CountGraph.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/bdf03ddaa6f0ff08cfbf84d4526fa8c4a99e498d/SafeAgents/Power/Axioms/CountGraph.lean)
+- `combinatorics`: [`SafeAgents/Power/Axioms/CountGraphB4.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/bdf03ddaa6f0ff08cfbf84d4526fa8c4a99e498d/SafeAgents/Power/Axioms/CountGraphB4.lean)
+- `combinatorics`: [`Trial/Power/TrajCountGraph.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/bdf03ddaa6f0ff08cfbf84d4526fa8c4a99e498d/Trial/Power/TrajCountGraph.lean)
+- `computer-science-verification`: [`RevealingGoals/SatFloor.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/bdf03ddaa6f0ff08cfbf84d4526fa8c4a99e498d/RevealingGoals/SatFloor.lean)
+- `computer-science-verification`: [`SafeAgents/Power/Axioms/LevelCEndSat.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/bdf03ddaa6f0ff08cfbf84d4526fa8c4a99e498d/SafeAgents/Power/Axioms/LevelCEndSat.lean)
+- `computer-science-verification`: [`SafeAgents/Power/Axioms/P5aExpSat.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/bdf03ddaa6f0ff08cfbf84d4526fa8c4a99e498d/SafeAgents/Power/Axioms/P5aExpSat.lean)
+- `formalized-papers-general`: [`Audit/Axioms.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/bdf03ddaa6f0ff08cfbf84d4526fa8c4a99e498d/Audit/Axioms.lean)
+- `formalized-papers-general`: [`Audit/Responsibility.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/bdf03ddaa6f0ff08cfbf84d4526fa8c4a99e498d/Audit/Responsibility.lean)
+- `formalized-papers-general`: [`Audit/RevealingGoals.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/bdf03ddaa6f0ff08cfbf84d4526fa8c4a99e498d/Audit/RevealingGoals.lean)
+- `geometry-topology`: [`SafeAgents/Power/CompoundMetric.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/bdf03ddaa6f0ff08cfbf84d4526fa8c4a99e498d/SafeAgents/Power/CompoundMetric.lean)
+- `geometry-topology`: [`SafeAgents/Power/EndlessMetric.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/bdf03ddaa6f0ff08cfbf84d4526fa8c4a99e498d/SafeAgents/Power/EndlessMetric.lean)
+- `geometry-topology`: [`SafeAgents/Power/RandMetric.lean`](https://github.com/mensch72/lean_safe_agent_design/blob/bdf03ddaa6f0ff08cfbf84d4526fa8c4a99e498d/SafeAgents/Power/RandMetric.lean)

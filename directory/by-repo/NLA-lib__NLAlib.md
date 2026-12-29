@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/NLA-lib/NLAlib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8a184254cf8ed68069f61ba3de9fd56de49bcb9a`
+- **Pinned Commit (`main`):** `2234552c8804a84e625c10eb3fa7c36151549fd2`
 - **Formal Proof Files:** `2,390` (out of `2,719` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NLA-lib__NLAlib.jsonl.gz` (27.8 KB)
 - **Upstream Git Size:** `19.80 MB` | **Stars:** `8` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-19T10:08:26Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-29T01:37:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -64,21 +64,21 @@ python3 scripts/gigalean.py fetch NLA-lib/NLAlib --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`NLAlib.lean`](https://github.com/NLA-lib/NLAlib/blob/8a184254cf8ed68069f61ba3de9fd56de49bcb9a/NLAlib.lean)
-- `algebra`: [`NLAlib/Eigensolvers/Deflation/Alg.lean`](https://github.com/NLA-lib/NLAlib/blob/8a184254cf8ed68069f61ba3de9fd56de49bcb9a/NLAlib/Eigensolvers/Deflation/Alg.lean)
-- `algebra`: [`NLAlib/Eigensolvers/Deflation/Certification.lean`](https://github.com/NLA-lib/NLAlib/blob/8a184254cf8ed68069f61ba3de9fd56de49bcb9a/NLAlib/Eigensolvers/Deflation/Certification.lean)
-- `algebraic-geometry`: [`NLAlib/Eigensolvers/ShiftedQR/RoundedModuli.lean`](https://github.com/NLA-lib/NLAlib/blob/8a184254cf8ed68069f61ba3de9fd56de49bcb9a/NLAlib/Eigensolvers/ShiftedQR/RoundedModuli.lean)
-- `analysis`: [`NLAlib/Eigensolvers/SpectralBisection.lean`](https://github.com/NLA-lib/NLAlib/blob/8a184254cf8ed68069f61ba3de9fd56de49bcb9a/NLAlib/Eigensolvers/SpectralBisection.lean)
-- `analysis`: [`NLAlib/Eigensolvers/SpectralBisection/Accuracy.lean`](https://github.com/NLA-lib/NLAlib/blob/8a184254cf8ed68069f61ba3de9fd56de49bcb9a/NLAlib/Eigensolvers/SpectralBisection/Accuracy.lean)
-- `analysis`: [`NLAlib/Eigensolvers/SpectralBisection/Alg.lean`](https://github.com/NLA-lib/NLAlib/blob/8a184254cf8ed68069f61ba3de9fd56de49bcb9a/NLAlib/Eigensolvers/SpectralBisection/Alg.lean)
-- `combinatorics`: [`NLAlib/Matrix/Perturbation/EigenvalueMatching.lean`](https://github.com/NLA-lib/NLAlib/blob/8a184254cf8ed68069f61ba3de9fd56de49bcb9a/NLAlib/Matrix/Perturbation/EigenvalueMatching.lean)
-- `combinatorics`: [`NLAlib/Matrix/Structured/Circulant.lean`](https://github.com/NLA-lib/NLAlib/blob/8a184254cf8ed68069f61ba3de9fd56de49bcb9a/NLAlib/Matrix/Structured/Circulant.lean)
-- `computer-science-verification`: [`NLAlib/Eigensolvers/SpectralBisection/Compression.lean`](https://github.com/NLA-lib/NLAlib/blob/8a184254cf8ed68069f61ba3de9fd56de49bcb9a/NLAlib/Eigensolvers/SpectralBisection/Compression.lean)
-- `computer-science-verification`: [`NLAlib/LowRank/Structural/OracleCompression.lean`](https://github.com/NLA-lib/NLAlib/blob/8a184254cf8ed68069f61ba3de9fd56de49bcb9a/NLAlib/LowRank/Structural/OracleCompression.lean)
-- `computer-science-verification`: [`NLAlib/Matrix/Spectral/CompressionSingularValues.lean`](https://github.com/NLA-lib/NLAlib/blob/8a184254cf8ed68069f61ba3de9fd56de49bcb9a/NLAlib/Matrix/Spectral/CompressionSingularValues.lean)
-- `formalized-papers-general`: [`NLAlib/Ops/Examples/Backward.lean`](https://github.com/NLA-lib/NLAlib/blob/8a184254cf8ed68069f61ba3de9fd56de49bcb9a/NLAlib/Ops/Examples/Backward.lean)
-- `formalized-papers-general`: [`NLAlib/Ops/Examples/Batched.lean`](https://github.com/NLA-lib/NLAlib/blob/8a184254cf8ed68069f61ba3de9fd56de49bcb9a/NLAlib/Ops/Examples/Batched.lean)
-- `formalized-papers-general`: [`NLAlib/Ops/Examples/Bilinear.lean`](https://github.com/NLA-lib/NLAlib/blob/8a184254cf8ed68069f61ba3de9fd56de49bcb9a/NLAlib/Ops/Examples/Bilinear.lean)
-- `geometry-topology`: [`NLAlib/ForMathlib/Topology/Algebra/Module/FiniteDimension.lean`](https://github.com/NLA-lib/NLAlib/blob/8a184254cf8ed68069f61ba3de9fd56de49bcb9a/NLAlib/ForMathlib/Topology/Algebra/Module/FiniteDimension.lean)
-- `geometry-topology`: [`NLAlib/ForMathlib/Topology/ContinuousMap/Compact.lean`](https://github.com/NLA-lib/NLAlib/blob/8a184254cf8ed68069f61ba3de9fd56de49bcb9a/NLAlib/ForMathlib/Topology/ContinuousMap/Compact.lean)
-- `geometry-topology`: [`NLAlib/ForMathlib/Topology/Instances/Matrix.lean`](https://github.com/NLA-lib/NLAlib/blob/8a184254cf8ed68069f61ba3de9fd56de49bcb9a/NLAlib/ForMathlib/Topology/Instances/Matrix.lean)
+- `algebra`: [`NLAlib.lean`](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib.lean)
+- `algebra`: [`NLAlib/Eigensolvers/Deflation/Alg.lean`](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/Eigensolvers/Deflation/Alg.lean)
+- `algebra`: [`NLAlib/Eigensolvers/Deflation/Certification.lean`](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/Eigensolvers/Deflation/Certification.lean)
+- `algebraic-geometry`: [`NLAlib/Eigensolvers/ShiftedQR/RoundedModuli.lean`](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/Eigensolvers/ShiftedQR/RoundedModuli.lean)
+- `analysis`: [`NLAlib/Eigensolvers/SpectralBisection.lean`](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/Eigensolvers/SpectralBisection.lean)
+- `analysis`: [`NLAlib/Eigensolvers/SpectralBisection/Accuracy.lean`](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/Eigensolvers/SpectralBisection/Accuracy.lean)
+- `analysis`: [`NLAlib/Eigensolvers/SpectralBisection/Alg.lean`](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/Eigensolvers/SpectralBisection/Alg.lean)
+- `combinatorics`: [`NLAlib/Matrix/Perturbation/EigenvalueMatching.lean`](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/Matrix/Perturbation/EigenvalueMatching.lean)
+- `combinatorics`: [`NLAlib/Matrix/Structured/Circulant.lean`](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/Matrix/Structured/Circulant.lean)
+- `computer-science-verification`: [`NLAlib/Eigensolvers/SpectralBisection/Compression.lean`](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/Eigensolvers/SpectralBisection/Compression.lean)
+- `computer-science-verification`: [`NLAlib/LowRank/Structural/OracleCompression.lean`](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/LowRank/Structural/OracleCompression.lean)
+- `computer-science-verification`: [`NLAlib/Matrix/Spectral/CompressionSingularValues.lean`](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/Matrix/Spectral/CompressionSingularValues.lean)
+- `formalized-papers-general`: [`NLAlib/Ops/Examples/Backward.lean`](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/Ops/Examples/Backward.lean)
+- `formalized-papers-general`: [`NLAlib/Ops/Examples/Batched.lean`](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/Ops/Examples/Batched.lean)
+- `formalized-papers-general`: [`NLAlib/Ops/Examples/Bilinear.lean`](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/Ops/Examples/Bilinear.lean)
+- `geometry-topology`: [`NLAlib/ForMathlib/Topology/Algebra/Module/FiniteDimension.lean`](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/ForMathlib/Topology/Algebra/Module/FiniteDimension.lean)
+- `geometry-topology`: [`NLAlib/ForMathlib/Topology/ContinuousMap/Compact.lean`](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/ForMathlib/Topology/ContinuousMap/Compact.lean)
+- `geometry-topology`: [`NLAlib/ForMathlib/Topology/Instances/Matrix.lean`](https://github.com/NLA-lib/NLAlib/blob/2234552c8804a84e625c10eb3fa7c36151549fd2/NLAlib/ForMathlib/Topology/Instances/Matrix.lean)

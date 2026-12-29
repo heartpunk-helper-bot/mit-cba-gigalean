@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leobon12/lean-formalizations
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `45e87fc8d0b4d4d203fc1acf29485fa5aed195b7`
+- **Pinned Commit (`main`):** `bd7b80b59a02339db6a885f3b9e4f8a2eed80922`
 - **Formal Proof Files:** `29,888` (out of `30,002` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leobon12__lean-formalizations__part01.jsonl.gz`, `index/repos/leobon12__lean-formalizations__part02.jsonl.gz` (299.3 KB)
-- **Upstream Git Size:** `111.39 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-26T15:16:41Z`
+- **Upstream Git Size:** `114.42 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-29T02:10:20Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch leobon12/lean-formalizations --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`AlmostSureLFPP/BorField.lean`](https://github.com/leobon12/lean-formalizations/blob/45e87fc8d0b4d4d203fc1acf29485fa5aed195b7/AlmostSureLFPP/BorField.lean)
-- `algebra`: [`AlmostSureLFPP/StatementCheckField.lean`](https://github.com/leobon12/lean-formalizations/blob/45e87fc8d0b4d4d203fc1acf29485fa5aed195b7/AlmostSureLFPP/StatementCheckField.lean)
-- `algebra`: [`AlmostSureLFPP/StatementField.lean`](https://github.com/leobon12/lean-formalizations/blob/45e87fc8d0b4d4d203fc1acf29485fa5aed195b7/AlmostSureLFPP/StatementField.lean)
-- `algebraic-geometry`: [`HigherDimLQGContinuity/Routing/ArcModuli.lean`](https://github.com/leobon12/lean-formalizations/blob/45e87fc8d0b4d4d203fc1acf29485fa5aed195b7/HigherDimLQGContinuity/Routing/ArcModuli.lean)
-- `algebraic-geometry`: [`PositiveQMetric/S20/S20cModuli.lean`](https://github.com/leobon12/lean-formalizations/blob/45e87fc8d0b4d4d203fc1acf29485fa5aed195b7/PositiveQMetric/S20/S20cModuli.lean)
-- `algebraic-geometry`: [`PositiveQMetric/S20/S20cModuliCross.lean`](https://github.com/leobon12/lean-formalizations/blob/45e87fc8d0b4d4d203fc1acf29485fa5aed195b7/PositiveQMetric/S20/S20cModuliCross.lean)
-- `analysis`: [`AlmostSureLFPP/AcvHeat.lean`](https://github.com/leobon12/lean-formalizations/blob/45e87fc8d0b4d4d203fc1acf29485fa5aed195b7/AlmostSureLFPP/AcvHeat.lean)
-- `analysis`: [`AlmostSureLFPP/DirHeat.lean`](https://github.com/leobon12/lean-formalizations/blob/45e87fc8d0b4d4d203fc1acf29485fa5aed195b7/AlmostSureLFPP/DirHeat.lean)
-- `analysis`: [`AlmostSureLFPP/NzrHeat.lean`](https://github.com/leobon12/lean-formalizations/blob/45e87fc8d0b4d4d203fc1acf29485fa5aed195b7/AlmostSureLFPP/NzrHeat.lean)
-- `combinatorics`: [`AlmostSureLFPP/LwcGraph.lean`](https://github.com/leobon12/lean-formalizations/blob/45e87fc8d0b4d4d203fc1acf29485fa5aed195b7/AlmostSureLFPP/LwcGraph.lean)
-- `combinatorics`: [`BouRabeeGwynne/GraphMeasure.lean`](https://github.com/leobon12/lean-formalizations/blob/45e87fc8d0b4d4d203fc1acf29485fa5aed195b7/BouRabeeGwynne/GraphMeasure.lean)
-- `combinatorics`: [`BouRabeeGwynne/HyperplaneGraph.lean`](https://github.com/leobon12/lean-formalizations/blob/45e87fc8d0b4d4d203fc1acf29485fa5aed195b7/BouRabeeGwynne/HyperplaneGraph.lean)
-- `computer-science-verification`: [`HigherDimLQGMetric/DGZ/NondegLambdaComparable.lean`](https://github.com/leobon12/lean-formalizations/blob/45e87fc8d0b4d4d203fc1acf29485fa5aed195b7/HigherDimLQGMetric/DGZ/NondegLambdaComparable.lean)
-- `computer-science-verification`: [`HigherDimLQGMetric/DGZ/NondegLambdaEventually.lean`](https://github.com/leobon12/lean-formalizations/blob/45e87fc8d0b4d4d203fc1acf29485fa5aed195b7/HigherDimLQGMetric/DGZ/NondegLambdaEventually.lean)
-- `computer-science-verification`: [`InteractingSLE/Frozen/Spec/sleLambda.lean`](https://github.com/leobon12/lean-formalizations/blob/45e87fc8d0b4d4d203fc1acf29485fa5aed195b7/InteractingSLE/Frozen/Spec/sleLambda.lean)
-- `geometry-topology`: [`AlmostSureLFPP/NzrMetric.lean`](https://github.com/leobon12/lean-formalizations/blob/45e87fc8d0b4d4d203fc1acf29485fa5aed195b7/AlmostSureLFPP/NzrMetric.lean)
-- `geometry-topology`: [`AlmostSureLFPP/StatementCheckMetric.lean`](https://github.com/leobon12/lean-formalizations/blob/45e87fc8d0b4d4d203fc1acf29485fa5aed195b7/AlmostSureLFPP/StatementCheckMetric.lean)
-- `geometry-topology`: [`AlmostSureLFPP/StatementMetric.lean`](https://github.com/leobon12/lean-formalizations/blob/45e87fc8d0b4d4d203fc1acf29485fa5aed195b7/AlmostSureLFPP/StatementMetric.lean)
+- `algebra`: [`AlmostSureLFPP/BorField.lean`](https://github.com/leobon12/lean-formalizations/blob/bd7b80b59a02339db6a885f3b9e4f8a2eed80922/AlmostSureLFPP/BorField.lean)
+- `algebra`: [`AlmostSureLFPP/StatementCheckField.lean`](https://github.com/leobon12/lean-formalizations/blob/bd7b80b59a02339db6a885f3b9e4f8a2eed80922/AlmostSureLFPP/StatementCheckField.lean)
+- `algebra`: [`AlmostSureLFPP/StatementField.lean`](https://github.com/leobon12/lean-formalizations/blob/bd7b80b59a02339db6a885f3b9e4f8a2eed80922/AlmostSureLFPP/StatementField.lean)
+- `algebraic-geometry`: [`HigherDimLQGContinuity/Routing/ArcModuli.lean`](https://github.com/leobon12/lean-formalizations/blob/bd7b80b59a02339db6a885f3b9e4f8a2eed80922/HigherDimLQGContinuity/Routing/ArcModuli.lean)
+- `algebraic-geometry`: [`PositiveQMetric/S20/S20cModuli.lean`](https://github.com/leobon12/lean-formalizations/blob/bd7b80b59a02339db6a885f3b9e4f8a2eed80922/PositiveQMetric/S20/S20cModuli.lean)
+- `algebraic-geometry`: [`PositiveQMetric/S20/S20cModuliCross.lean`](https://github.com/leobon12/lean-formalizations/blob/bd7b80b59a02339db6a885f3b9e4f8a2eed80922/PositiveQMetric/S20/S20cModuliCross.lean)
+- `analysis`: [`AlmostSureLFPP/AcvHeat.lean`](https://github.com/leobon12/lean-formalizations/blob/bd7b80b59a02339db6a885f3b9e4f8a2eed80922/AlmostSureLFPP/AcvHeat.lean)
+- `analysis`: [`AlmostSureLFPP/DirHeat.lean`](https://github.com/leobon12/lean-formalizations/blob/bd7b80b59a02339db6a885f3b9e4f8a2eed80922/AlmostSureLFPP/DirHeat.lean)
+- `analysis`: [`AlmostSureLFPP/NzrHeat.lean`](https://github.com/leobon12/lean-formalizations/blob/bd7b80b59a02339db6a885f3b9e4f8a2eed80922/AlmostSureLFPP/NzrHeat.lean)
+- `combinatorics`: [`AlmostSureLFPP/LwcGraph.lean`](https://github.com/leobon12/lean-formalizations/blob/bd7b80b59a02339db6a885f3b9e4f8a2eed80922/AlmostSureLFPP/LwcGraph.lean)
+- `combinatorics`: [`BouRabeeGwynne/GraphMeasure.lean`](https://github.com/leobon12/lean-formalizations/blob/bd7b80b59a02339db6a885f3b9e4f8a2eed80922/BouRabeeGwynne/GraphMeasure.lean)
+- `combinatorics`: [`BouRabeeGwynne/HyperplaneGraph.lean`](https://github.com/leobon12/lean-formalizations/blob/bd7b80b59a02339db6a885f3b9e4f8a2eed80922/BouRabeeGwynne/HyperplaneGraph.lean)
+- `computer-science-verification`: [`HigherDimLQGMetric/DGZ/NondegLambdaComparable.lean`](https://github.com/leobon12/lean-formalizations/blob/bd7b80b59a02339db6a885f3b9e4f8a2eed80922/HigherDimLQGMetric/DGZ/NondegLambdaComparable.lean)
+- `computer-science-verification`: [`HigherDimLQGMetric/DGZ/NondegLambdaEventually.lean`](https://github.com/leobon12/lean-formalizations/blob/bd7b80b59a02339db6a885f3b9e4f8a2eed80922/HigherDimLQGMetric/DGZ/NondegLambdaEventually.lean)
+- `computer-science-verification`: [`InteractingSLE/Frozen/Spec/sleLambda.lean`](https://github.com/leobon12/lean-formalizations/blob/bd7b80b59a02339db6a885f3b9e4f8a2eed80922/InteractingSLE/Frozen/Spec/sleLambda.lean)
+- `geometry-topology`: [`AlmostSureLFPP/NzrMetric.lean`](https://github.com/leobon12/lean-formalizations/blob/bd7b80b59a02339db6a885f3b9e4f8a2eed80922/AlmostSureLFPP/NzrMetric.lean)
+- `geometry-topology`: [`AlmostSureLFPP/StatementCheckMetric.lean`](https://github.com/leobon12/lean-formalizations/blob/bd7b80b59a02339db6a885f3b9e4f8a2eed80922/AlmostSureLFPP/StatementCheckMetric.lean)
+- `geometry-topology`: [`AlmostSureLFPP/StatementMetric.lean`](https://github.com/leobon12/lean-formalizations/blob/bd7b80b59a02339db6a885f3b9e4f8a2eed80922/AlmostSureLFPP/StatementMetric.lean)

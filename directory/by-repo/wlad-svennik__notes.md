@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/wlad-svennik/notes
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6dbb5c484ae74494fd07cf29670852afb1ab9796`
-- **Formal Proof Files:** `3,477` (out of `5,022` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/wlad-svennik__notes.jsonl.gz` (33.7 KB)
-- **Upstream Git Size:** `155.85 MB` | **Stars:** `5` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T14:03:10Z`
+- **Pinned Commit (`main`):** `6a62fe28c78bd6be2d929f842409b42dccfc2e1a`
+- **Formal Proof Files:** `3,779` (out of `5,364` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/wlad-svennik__notes.jsonl.gz` (37.0 KB)
+- **Upstream Git Size:** `157.25 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T06:58:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,13 +18,14 @@ python3 scripts/gigalean.py fetch wlad-svennik/notes --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 3,403 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 3,446 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 261 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 25 |
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 22 |
+| [`number-theory`](../by-domain/number-theory.md) | 21 |
 | [`algebra`](../by-domain/algebra.md) | 12 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 5 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 5 |
-| [`number-theory`](../by-domain/number-theory.md) | 2 |
+| [`category-theory`](../by-domain/category-theory.md) | 1 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 1 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 1 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 1 |
@@ -48,28 +49,28 @@ python3 scripts/gigalean.py fetch wlad-svennik/notes --dest .cache/checkouts
 | `formalized-papers-general` | `nf-so-lo-bb173` | 145 |
 | `formalized-papers-general` | `nf-so-lo-bb175` | 145 |
 | `formalized-papers-general` | `zf-bb150` | 145 |
+| `tactics-meta-infrastructure` | `cocone-rigidity` | 144 |
 | `formalized-papers-general` | `nf-axcount-bb137` | 136 |
 | `formalized-papers-general` | `nf-axcount-bb136` | 135 |
 | `formalized-papers-general` | `nf-axcount-bb138` | 133 |
-| `formalized-papers-general` | `fusion` | 112 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`NewfoundJSON/research/duplication-depth/native-transfer/GroupTime.lean`](https://github.com/wlad-svennik/notes/blob/6dbb5c484ae74494fd07cf29670852afb1ab9796/NewfoundJSON/research/duplication-depth/native-transfer/GroupTime.lean)
-- `algebra`: [`NewfoundJSON/research/duplication-depth/native-transfer/PolynomialWork.lean`](https://github.com/wlad-svennik/notes/blob/6dbb5c484ae74494fd07cf29670852afb1ab9796/NewfoundJSON/research/duplication-depth/native-transfer/PolynomialWork.lean)
-- `algebra`: [`NewfoundJSON/research/level-span/Polynomial.lean`](https://github.com/wlad-svennik/notes/blob/6dbb5c484ae74494fd07cf29670852afb1ab9796/NewfoundJSON/research/level-span/Polynomial.lean)
-- `combinatorics`: [`fusion/proof/templates/Graph.lean`](https://github.com/wlad-svennik/notes/blob/6dbb5c484ae74494fd07cf29670852afb1ab9796/fusion/proof/templates/Graph.lean)
-- `combinatorics`: [`nf-axcount-bb136/proof/Graph.lean`](https://github.com/wlad-svennik/notes/blob/6dbb5c484ae74494fd07cf29670852afb1ab9796/nf-axcount-bb136/proof/Graph.lean)
-- `combinatorics`: [`nf-axcount-bb136/proof/SwapGraph.lean`](https://github.com/wlad-svennik/notes/blob/6dbb5c484ae74494fd07cf29670852afb1ab9796/nf-axcount-bb136/proof/SwapGraph.lean)
-- `computer-science-verification`: [`NewfoundJSON/native/Lexer.lean`](https://github.com/wlad-svennik/notes/blob/6dbb5c484ae74494fd07cf29670852afb1ab9796/NewfoundJSON/native/Lexer.lean)
-- `computer-science-verification`: [`NewfoundJSON/native/Parser.lean`](https://github.com/wlad-svennik/notes/blob/6dbb5c484ae74494fd07cf29670852afb1ab9796/NewfoundJSON/native/Parser.lean)
-- `computer-science-verification`: [`nf-axcount-bb138/verification/Audit138.lean`](https://github.com/wlad-svennik/notes/blob/6dbb5c484ae74494fd07cf29670852afb1ab9796/nf-axcount-bb138/verification/Audit138.lean)
-- `formalized-papers-general`: [`NewfoundJSON/native/CLI.lean`](https://github.com/wlad-svennik/notes/blob/6dbb5c484ae74494fd07cf29670852afb1ab9796/NewfoundJSON/native/CLI.lean)
-- `formalized-papers-general`: [`NewfoundJSON/native/Calls.lean`](https://github.com/wlad-svennik/notes/blob/6dbb5c484ae74494fd07cf29670852afb1ab9796/NewfoundJSON/native/Calls.lean)
-- `formalized-papers-general`: [`NewfoundJSON/native/Checker.lean`](https://github.com/wlad-svennik/notes/blob/6dbb5c484ae74494fd07cf29670852afb1ab9796/NewfoundJSON/native/Checker.lean)
-- `geometry-topology`: [`NewfoundJSON/research/level-span/Fundamental.lean`](https://github.com/wlad-svennik/notes/blob/6dbb5c484ae74494fd07cf29670852afb1ab9796/NewfoundJSON/research/level-span/Fundamental.lean)
-- `hardware-circuits-zk`: [`NewfoundJSON/research/output-size/Lookup.lean`](https://github.com/wlad-svennik/notes/blob/6dbb5c484ae74494fd07cf29670852afb1ab9796/NewfoundJSON/research/output-size/Lookup.lean)
-- `information-game-theory`: [`nf-bb192/interpretations/MutualInterpretability.lean`](https://github.com/wlad-svennik/notes/blob/6dbb5c484ae74494fd07cf29670852afb1ab9796/nf-bb192/interpretations/MutualInterpretability.lean)
-- `logic-foundations`: [`NewfoundJSON/research/output-size/FoldLogic.lean`](https://github.com/wlad-svennik/notes/blob/6dbb5c484ae74494fd07cf29670852afb1ab9796/NewfoundJSON/research/output-size/FoldLogic.lean)
-- `logic-foundations`: [`nf-fiber-bb143/proof/FiberLogic.lean`](https://github.com/wlad-svennik/notes/blob/6dbb5c484ae74494fd07cf29670852afb1ab9796/nf-fiber-bb143/proof/FiberLogic.lean)
-- `logic-foundations`: [`nf-fiber-bb144/proof/FiberLogic.lean`](https://github.com/wlad-svennik/notes/blob/6dbb5c484ae74494fd07cf29670852afb1ab9796/nf-fiber-bb144/proof/FiberLogic.lean)
+- `algebra`: [`NewfoundJSON/research/duplication-depth/native-transfer/GroupTime.lean`](https://github.com/wlad-svennik/notes/blob/6a62fe28c78bd6be2d929f842409b42dccfc2e1a/NewfoundJSON/research/duplication-depth/native-transfer/GroupTime.lean)
+- `algebra`: [`NewfoundJSON/research/duplication-depth/native-transfer/PolynomialWork.lean`](https://github.com/wlad-svennik/notes/blob/6a62fe28c78bd6be2d929f842409b42dccfc2e1a/NewfoundJSON/research/duplication-depth/native-transfer/PolynomialWork.lean)
+- `algebra`: [`NewfoundJSON/research/level-span/Polynomial.lean`](https://github.com/wlad-svennik/notes/blob/6a62fe28c78bd6be2d929f842409b42dccfc2e1a/NewfoundJSON/research/level-span/Polynomial.lean)
+- `category-theory`: [`robust-pairs/separation/Separation/Category.lean`](https://github.com/wlad-svennik/notes/blob/6a62fe28c78bd6be2d929f842409b42dccfc2e1a/robust-pairs/separation/Separation/Category.lean)
+- `combinatorics`: [`fusion/proof/templates/Graph.lean`](https://github.com/wlad-svennik/notes/blob/6a62fe28c78bd6be2d929f842409b42dccfc2e1a/fusion/proof/templates/Graph.lean)
+- `combinatorics`: [`nf-axcount-bb136/proof/Graph.lean`](https://github.com/wlad-svennik/notes/blob/6a62fe28c78bd6be2d929f842409b42dccfc2e1a/nf-axcount-bb136/proof/Graph.lean)
+- `combinatorics`: [`nf-axcount-bb136/proof/SwapGraph.lean`](https://github.com/wlad-svennik/notes/blob/6a62fe28c78bd6be2d929f842409b42dccfc2e1a/nf-axcount-bb136/proof/SwapGraph.lean)
+- `computer-science-verification`: [`NewfoundJSON/native/Lexer.lean`](https://github.com/wlad-svennik/notes/blob/6a62fe28c78bd6be2d929f842409b42dccfc2e1a/NewfoundJSON/native/Lexer.lean)
+- `computer-science-verification`: [`NewfoundJSON/native/Parser.lean`](https://github.com/wlad-svennik/notes/blob/6a62fe28c78bd6be2d929f842409b42dccfc2e1a/NewfoundJSON/native/Parser.lean)
+- `computer-science-verification`: [`nf-axcount-bb138/verification/Audit138.lean`](https://github.com/wlad-svennik/notes/blob/6a62fe28c78bd6be2d929f842409b42dccfc2e1a/nf-axcount-bb138/verification/Audit138.lean)
+- `formalized-papers-general`: [`NewfoundJSON/native/CLI.lean`](https://github.com/wlad-svennik/notes/blob/6a62fe28c78bd6be2d929f842409b42dccfc2e1a/NewfoundJSON/native/CLI.lean)
+- `formalized-papers-general`: [`NewfoundJSON/native/Calls.lean`](https://github.com/wlad-svennik/notes/blob/6a62fe28c78bd6be2d929f842409b42dccfc2e1a/NewfoundJSON/native/Calls.lean)
+- `formalized-papers-general`: [`NewfoundJSON/native/Checker.lean`](https://github.com/wlad-svennik/notes/blob/6a62fe28c78bd6be2d929f842409b42dccfc2e1a/NewfoundJSON/native/Checker.lean)
+- `geometry-topology`: [`NewfoundJSON/research/level-span/Fundamental.lean`](https://github.com/wlad-svennik/notes/blob/6a62fe28c78bd6be2d929f842409b42dccfc2e1a/NewfoundJSON/research/level-span/Fundamental.lean)
+- `hardware-circuits-zk`: [`NewfoundJSON/research/output-size/Lookup.lean`](https://github.com/wlad-svennik/notes/blob/6a62fe28c78bd6be2d929f842409b42dccfc2e1a/NewfoundJSON/research/output-size/Lookup.lean)
+- `information-game-theory`: [`nf-bb192/interpretations/MutualInterpretability.lean`](https://github.com/wlad-svennik/notes/blob/6a62fe28c78bd6be2d929f842409b42dccfc2e1a/nf-bb192/interpretations/MutualInterpretability.lean)
+- `logic-foundations`: [`NewfoundJSON/research/output-size/FoldLogic.lean`](https://github.com/wlad-svennik/notes/blob/6a62fe28c78bd6be2d929f842409b42dccfc2e1a/NewfoundJSON/research/output-size/FoldLogic.lean)
+- `logic-foundations`: [`nf-fiber-bb143/proof/FiberLogic.lean`](https://github.com/wlad-svennik/notes/blob/6a62fe28c78bd6be2d929f842409b42dccfc2e1a/nf-fiber-bb143/proof/FiberLogic.lean)

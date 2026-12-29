@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f90714e8f3c5b150ffb8fb0234bbdc5b6f230cf3`
 - **Formal Proof Files:** `4,643` (out of `4,776` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JadeXie1205__FMC.jsonl.gz` (54.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `17.43 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-07-16T02:10:01Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

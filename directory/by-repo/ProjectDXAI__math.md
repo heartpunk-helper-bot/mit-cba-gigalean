@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ProjectDXAI/math
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `606354db541ace136a7a037a8bf54792108f9d57`
-- **Formal Proof Files:** `252` (out of `554` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `1934ac1dc2ea7e5c482eb2f7193a45426bc56d9e`
+- **Formal Proof Files:** `254` (out of `561` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ProjectDXAI__math.jsonl.gz` (6.8 KB)
-- **Upstream Git Size:** `55.74 MB` | **Stars:** `9` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T00:31:28Z`
+- **Upstream Git Size:** `56.94 MB` | **Stars:** `16` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T12:01:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -19,7 +19,7 @@ python3 scripts/gigalean.py fetch ProjectDXAI/math --dest .cache/checkouts
 | Domain | Files |
 |---|---:|
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 85 |
-| [`number-theory`](../by-domain/number-theory.md) | 80 |
+| [`number-theory`](../by-domain/number-theory.md) | 82 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 32 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 27 |
 | [`analysis`](../by-domain/analysis.md) | 12 |
@@ -36,7 +36,7 @@ python3 scripts/gigalean.py fetch ProjectDXAI/math --dest .cache/checkouts
 | Domain | Subarea | Files |
 |---|---|---:|
 | `computer-science-verification` | `lean_bundle` | 85 |
-| `number-theory` | `lean_bundle` | 80 |
+| `number-theory` | `lean_bundle` | 82 |
 | `combinatorics` | `lean_bundle` | 32 |
 | `geometry-topology` | `lean_bundle` | 27 |
 | `analysis` | `lean_bundle` | 12 |
@@ -51,21 +51,21 @@ python3 scripts/gigalean.py fetch ProjectDXAI/math --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`lean_bundle/coalescence_tomography/ToeplitzFrontierRing.lean`](https://github.com/ProjectDXAI/math/blob/606354db541ace136a7a037a8bf54792108f9d57/lean_bundle/coalescence_tomography/ToeplitzFrontierRing.lean)
-- `algebra`: [`lean_bundle/holonomic_paterson_stockmeyer_lattes/WronskianLattesDiffRing.lean`](https://github.com/ProjectDXAI/math/blob/606354db541ace136a7a037a8bf54792108f9d57/lean_bundle/holonomic_paterson_stockmeyer_lattes/WronskianLattesDiffRing.lean)
-- `algebra`: [`lean_bundle/secant_vpips_projective_walsh_solinas_carry/CrandallRingIdeal.lean`](https://github.com/ProjectDXAI/math/blob/606354db541ace136a7a037a8bf54792108f9d57/lean_bundle/secant_vpips_projective_walsh_solinas_carry/CrandallRingIdeal.lean)
-- `algebraic-geometry`: [`lean_bundle/sparse_carry_mq_projective_rns/RTSQSLPTaylorAndEtale.lean`](https://github.com/ProjectDXAI/math/blob/606354db541ace136a7a037a8bf54792108f9d57/lean_bundle/sparse_carry_mq_projective_rns/RTSQSLPTaylorAndEtale.lean)
-- `analysis`: [`lean_bundle/above_depth2_tc03_division_dags_roabp/TC03HolderAndMaskCore.lean`](https://github.com/ProjectDXAI/math/blob/606354db541ace136a7a037a8bf54792108f9d57/lean_bundle/above_depth2_tc03_division_dags_roabp/TC03HolderAndMaskCore.lean)
-- `analysis`: [`lean_bundle/antipodal_bl_quotient_towers/WaterFillAndDualFourierBL.lean`](https://github.com/ProjectDXAI/math/blob/606354db541ace136a7a037a8bf54792108f9d57/lean_bundle/antipodal_bl_quotient_towers/WaterFillAndDualFourierBL.lean)
-- `analysis`: [`lean_bundle/coalescence_tomography/HarmonicCoalescence.lean`](https://github.com/ProjectDXAI/math/blob/606354db541ace136a7a037a8bf54792108f9d57/lean_bundle/coalescence_tomography/HarmonicCoalescence.lean)
-- `combinatorics`: [`lean_bundle/closed_independent_quotient_matroids/FiberJacobianSpanning.lean`](https://github.com/ProjectDXAI/math/blob/606354db541ace136a7a037a8bf54792108f9d57/lean_bundle/closed_independent_quotient_matroids/FiberJacobianSpanning.lean)
-- `combinatorics`: [`lean_bundle/closed_independent_quotient_matroids/MatroidContraction.lean`](https://github.com/ProjectDXAI/math/blob/606354db541ace136a7a037a8bf54792108f9d57/lean_bundle/closed_independent_quotient_matroids/MatroidContraction.lean)
-- `combinatorics`: [`lean_bundle/curve_fiber_cohomology_tower/GeneralMatroidSchmidtAndCoupledCornersCore.lean`](https://github.com/ProjectDXAI/math/blob/606354db541ace136a7a037a8bf54792108f9d57/lean_bundle/curve_fiber_cohomology_tower/GeneralMatroidSchmidtAndCoupledCornersCore.lean)
-- `computer-science-verification`: [`lean_bundle/CurveSections.lean`](https://github.com/ProjectDXAI/math/blob/606354db541ace136a7a037a8bf54792108f9d57/lean_bundle/CurveSections.lean)
-- `computer-science-verification`: [`lean_bundle/DXRG_Flagship_ZeroAxiom_Core.lean`](https://github.com/ProjectDXAI/math/blob/606354db541ace136a7a037a8bf54792108f9d57/lean_bundle/DXRG_Flagship_ZeroAxiom_Core.lean)
-- `computer-science-verification`: [`lean_bundle/FoldCertificates.lean`](https://github.com/ProjectDXAI/math/blob/606354db541ace136a7a037a8bf54792108f9d57/lean_bundle/FoldCertificates.lean)
-- `geometry-topology`: [`lean_bundle/curve_fiber_cohomology_tower/AllRInfinityP14EpsAndLiveR20ToR25Core.lean`](https://github.com/ProjectDXAI/math/blob/606354db541ace136a7a037a8bf54792108f9d57/lean_bundle/curve_fiber_cohomology_tower/AllRInfinityP14EpsAndLiveR20ToR25Core.lean)
-- `geometry-topology`: [`lean_bundle/curve_fiber_cohomology_tower/AllRUnconditionalTowerAndLiveR18R19Core.lean`](https://github.com/ProjectDXAI/math/blob/606354db541ace136a7a037a8bf54792108f9d57/lean_bundle/curve_fiber_cohomology_tower/AllRUnconditionalTowerAndLiveR18R19Core.lean)
-- `geometry-topology`: [`lean_bundle/curve_fiber_cohomology_tower/MultiLimbFiberTower.lean`](https://github.com/ProjectDXAI/math/blob/606354db541ace136a7a037a8bf54792108f9d57/lean_bundle/curve_fiber_cohomology_tower/MultiLimbFiberTower.lean)
-- `hardware-circuits-zk`: [`lean_bundle/Wave14AdditiveCircuitSynthesisBeforeDivisors20261216.lean`](https://github.com/ProjectDXAI/math/blob/606354db541ace136a7a037a8bf54792108f9d57/lean_bundle/Wave14AdditiveCircuitSynthesisBeforeDivisors20261216.lean)
-- `hardware-circuits-zk`: [`lean_bundle/curve_fiber_cohomology_tower/UnconditionalR7AndCircuitFibrationCore.lean`](https://github.com/ProjectDXAI/math/blob/606354db541ace136a7a037a8bf54792108f9d57/lean_bundle/curve_fiber_cohomology_tower/UnconditionalR7AndCircuitFibrationCore.lean)
+- `algebra`: [`lean_bundle/coalescence_tomography/ToeplitzFrontierRing.lean`](https://github.com/ProjectDXAI/math/blob/1934ac1dc2ea7e5c482eb2f7193a45426bc56d9e/lean_bundle/coalescence_tomography/ToeplitzFrontierRing.lean)
+- `algebra`: [`lean_bundle/holonomic_paterson_stockmeyer_lattes/WronskianLattesDiffRing.lean`](https://github.com/ProjectDXAI/math/blob/1934ac1dc2ea7e5c482eb2f7193a45426bc56d9e/lean_bundle/holonomic_paterson_stockmeyer_lattes/WronskianLattesDiffRing.lean)
+- `algebra`: [`lean_bundle/secant_vpips_projective_walsh_solinas_carry/CrandallRingIdeal.lean`](https://github.com/ProjectDXAI/math/blob/1934ac1dc2ea7e5c482eb2f7193a45426bc56d9e/lean_bundle/secant_vpips_projective_walsh_solinas_carry/CrandallRingIdeal.lean)
+- `algebraic-geometry`: [`lean_bundle/sparse_carry_mq_projective_rns/RTSQSLPTaylorAndEtale.lean`](https://github.com/ProjectDXAI/math/blob/1934ac1dc2ea7e5c482eb2f7193a45426bc56d9e/lean_bundle/sparse_carry_mq_projective_rns/RTSQSLPTaylorAndEtale.lean)
+- `analysis`: [`lean_bundle/above_depth2_tc03_division_dags_roabp/TC03HolderAndMaskCore.lean`](https://github.com/ProjectDXAI/math/blob/1934ac1dc2ea7e5c482eb2f7193a45426bc56d9e/lean_bundle/above_depth2_tc03_division_dags_roabp/TC03HolderAndMaskCore.lean)
+- `analysis`: [`lean_bundle/antipodal_bl_quotient_towers/WaterFillAndDualFourierBL.lean`](https://github.com/ProjectDXAI/math/blob/1934ac1dc2ea7e5c482eb2f7193a45426bc56d9e/lean_bundle/antipodal_bl_quotient_towers/WaterFillAndDualFourierBL.lean)
+- `analysis`: [`lean_bundle/coalescence_tomography/HarmonicCoalescence.lean`](https://github.com/ProjectDXAI/math/blob/1934ac1dc2ea7e5c482eb2f7193a45426bc56d9e/lean_bundle/coalescence_tomography/HarmonicCoalescence.lean)
+- `combinatorics`: [`lean_bundle/closed_independent_quotient_matroids/FiberJacobianSpanning.lean`](https://github.com/ProjectDXAI/math/blob/1934ac1dc2ea7e5c482eb2f7193a45426bc56d9e/lean_bundle/closed_independent_quotient_matroids/FiberJacobianSpanning.lean)
+- `combinatorics`: [`lean_bundle/closed_independent_quotient_matroids/MatroidContraction.lean`](https://github.com/ProjectDXAI/math/blob/1934ac1dc2ea7e5c482eb2f7193a45426bc56d9e/lean_bundle/closed_independent_quotient_matroids/MatroidContraction.lean)
+- `combinatorics`: [`lean_bundle/curve_fiber_cohomology_tower/GeneralMatroidSchmidtAndCoupledCornersCore.lean`](https://github.com/ProjectDXAI/math/blob/1934ac1dc2ea7e5c482eb2f7193a45426bc56d9e/lean_bundle/curve_fiber_cohomology_tower/GeneralMatroidSchmidtAndCoupledCornersCore.lean)
+- `computer-science-verification`: [`lean_bundle/CurveSections.lean`](https://github.com/ProjectDXAI/math/blob/1934ac1dc2ea7e5c482eb2f7193a45426bc56d9e/lean_bundle/CurveSections.lean)
+- `computer-science-verification`: [`lean_bundle/DXRG_Flagship_ZeroAxiom_Core.lean`](https://github.com/ProjectDXAI/math/blob/1934ac1dc2ea7e5c482eb2f7193a45426bc56d9e/lean_bundle/DXRG_Flagship_ZeroAxiom_Core.lean)
+- `computer-science-verification`: [`lean_bundle/FoldCertificates.lean`](https://github.com/ProjectDXAI/math/blob/1934ac1dc2ea7e5c482eb2f7193a45426bc56d9e/lean_bundle/FoldCertificates.lean)
+- `geometry-topology`: [`lean_bundle/curve_fiber_cohomology_tower/AllRInfinityP14EpsAndLiveR20ToR25Core.lean`](https://github.com/ProjectDXAI/math/blob/1934ac1dc2ea7e5c482eb2f7193a45426bc56d9e/lean_bundle/curve_fiber_cohomology_tower/AllRInfinityP14EpsAndLiveR20ToR25Core.lean)
+- `geometry-topology`: [`lean_bundle/curve_fiber_cohomology_tower/AllRUnconditionalTowerAndLiveR18R19Core.lean`](https://github.com/ProjectDXAI/math/blob/1934ac1dc2ea7e5c482eb2f7193a45426bc56d9e/lean_bundle/curve_fiber_cohomology_tower/AllRUnconditionalTowerAndLiveR18R19Core.lean)
+- `geometry-topology`: [`lean_bundle/curve_fiber_cohomology_tower/MultiLimbFiberTower.lean`](https://github.com/ProjectDXAI/math/blob/1934ac1dc2ea7e5c482eb2f7193a45426bc56d9e/lean_bundle/curve_fiber_cohomology_tower/MultiLimbFiberTower.lean)
+- `hardware-circuits-zk`: [`lean_bundle/Wave14AdditiveCircuitSynthesisBeforeDivisors20261216.lean`](https://github.com/ProjectDXAI/math/blob/1934ac1dc2ea7e5c482eb2f7193a45426bc56d9e/lean_bundle/Wave14AdditiveCircuitSynthesisBeforeDivisors20261216.lean)
+- `hardware-circuits-zk`: [`lean_bundle/curve_fiber_cohomology_tower/UnconditionalR7AndCircuitFibrationCore.lean`](https://github.com/ProjectDXAI/math/blob/1934ac1dc2ea7e5c482eb2f7193a45426bc56d9e/lean_bundle/curve_fiber_cohomology_tower/UnconditionalR7AndCircuitFibrationCore.lean)

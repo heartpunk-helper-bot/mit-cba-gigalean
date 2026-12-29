@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/hzyhhzy/laver-table-results
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0083b86b64d1a6a4b9c11aa3cacbd03c2548fafd`
-- **Formal Proof Files:** `3,528` (out of `4,374` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `2da3d8e77b681c8a9163d33f98f1b0396587e4c2`
+- **Formal Proof Files:** `3,528` (out of `4,386` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hzyhhzy__laver-table-results.jsonl.gz` (38.8 KB)
-- **Upstream Git Size:** `19.78 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T16:34:01Z`
+- **Upstream Git Size:** `19.86 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T07:00:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch hzyhhzy/laver-table-results --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`lty-i3/YarnI3/TableFields.lean`](https://github.com/hzyhhzy/laver-table-results/blob/0083b86b64d1a6a4b9c11aa3cacbd03c2548fafd/lty-i3/YarnI3/TableFields.lean)
-- `algebra`: [`lty-i3/inputs/v30/F1PA/AlgebraIteration.lean`](https://github.com/hzyhhzy/laver-table-results/blob/0083b86b64d1a6a4b9c11aa3cacbd03c2548fafd/lty-i3/inputs/v30/F1PA/AlgebraIteration.lean)
-- `algebra`: [`lty-i3/inputs/v30/F1PA/AlgebraReturn.lean`](https://github.com/hzyhhzy/laver-table-results/blob/0083b86b64d1a6a4b9c11aa3cacbd03c2548fafd/lty-i3/inputs/v30/F1PA/AlgebraReturn.lean)
-- `algebraic-geometry`: [`lty-i3/YarnI3/TapeSchemes.lean`](https://github.com/hzyhhzy/laver-table-results/blob/0083b86b64d1a6a4b9c11aa3cacbd03c2548fafd/lty-i3/YarnI3/TapeSchemes.lean)
-- `algebraic-geometry`: [`lty-i3/YarnI3/WideScheme.lean`](https://github.com/hzyhhzy/laver-table-results/blob/0083b86b64d1a6a4b9c11aa3cacbd03c2548fafd/lty-i3/YarnI3/WideScheme.lean)
-- `algebraic-geometry`: [`lty-i3/bridge/YarnBridge/BothSchemes.lean`](https://github.com/hzyhhzy/laver-table-results/blob/0083b86b64d1a6a4b9c11aa3cacbd03c2548fafd/lty-i3/bridge/YarnBridge/BothSchemes.lean)
-- `combinatorics`: [`lty-i3/YarnI3/FullGraph.lean`](https://github.com/hzyhhzy/laver-table-results/blob/0083b86b64d1a6a4b9c11aa3cacbd03c2548fafd/lty-i3/YarnI3/FullGraph.lean)
-- `combinatorics`: [`lty-i3/YarnI3/GraphFamily.lean`](https://github.com/hzyhhzy/laver-table-results/blob/0083b86b64d1a6a4b9c11aa3cacbd03c2548fafd/lty-i3/YarnI3/GraphFamily.lean)
-- `combinatorics`: [`lty-i3/YarnI3/GraphList.lean`](https://github.com/hzyhhzy/laver-table-results/blob/0083b86b64d1a6a4b9c11aa3cacbd03c2548fafd/lty-i3/YarnI3/GraphList.lean)
-- `computer-science-verification`: [`laver_table_lower_bounds/lower_endpoint_lean/K11/Bootstrap.lean`](https://github.com/hzyhhzy/laver-table-results/blob/0083b86b64d1a6a4b9c11aa3cacbd03c2548fafd/laver_table_lower_bounds/lower_endpoint_lean/K11/Bootstrap.lean)
-- `computer-science-verification`: [`laver_table_lower_bounds/lower_endpoint_lean/K11/Core.lean`](https://github.com/hzyhhzy/laver-table-results/blob/0083b86b64d1a6a4b9c11aa3cacbd03c2548fafd/laver_table_lower_bounds/lower_endpoint_lean/K11/Core.lean)
-- `computer-science-verification`: [`laver_table_lower_bounds/lower_endpoint_lean/K11/Counting.lean`](https://github.com/hzyhhzy/laver-table-results/blob/0083b86b64d1a6a4b9c11aa3cacbd03c2548fafd/laver_table_lower_bounds/lower_endpoint_lean/K11/Counting.lean)
-- `hardware-circuits-zk`: [`lty-i3/YarnI3/Lookup.lean`](https://github.com/hzyhhzy/laver-table-results/blob/0083b86b64d1a6a4b9c11aa3cacbd03c2548fafd/lty-i3/YarnI3/Lookup.lean)
-- `linear-representation`: [`lty-i3/YarnI3/RowMatrices.lean`](https://github.com/hzyhhzy/laver-table-results/blob/0083b86b64d1a6a4b9c11aa3cacbd03c2548fafd/lty-i3/YarnI3/RowMatrices.lean)
-- `linear-representation`: [`lty-i3/inputs/v30/F1PA/ComprehendMatrices.lean`](https://github.com/hzyhhzy/laver-table-results/blob/0083b86b64d1a6a4b9c11aa3cacbd03c2548fafd/lty-i3/inputs/v30/F1PA/ComprehendMatrices.lean)
-- `linear-representation`: [`lty-i3/inputs/v30/F1PA/MatrixDP.lean`](https://github.com/hzyhhzy/laver-table-results/blob/0083b86b64d1a6a4b9c11aa3cacbd03c2548fafd/lty-i3/inputs/v30/F1PA/MatrixDP.lean)
-- `logic-foundations`: [`lty-i3/YarnI3/LabelLogic.lean`](https://github.com/hzyhhzy/laver-table-results/blob/0083b86b64d1a6a4b9c11aa3cacbd03c2548fafd/lty-i3/YarnI3/LabelLogic.lean)
-- `logic-foundations`: [`lty-i3/YarnI3/Logic.lean`](https://github.com/hzyhhzy/laver-table-results/blob/0083b86b64d1a6a4b9c11aa3cacbd03c2548fafd/lty-i3/YarnI3/Logic.lean)
+- `algebra`: [`lty-i3/YarnI3/TableFields.lean`](https://github.com/hzyhhzy/laver-table-results/blob/2da3d8e77b681c8a9163d33f98f1b0396587e4c2/lty-i3/YarnI3/TableFields.lean)
+- `algebra`: [`lty-i3/inputs/v30/F1PA/AlgebraIteration.lean`](https://github.com/hzyhhzy/laver-table-results/blob/2da3d8e77b681c8a9163d33f98f1b0396587e4c2/lty-i3/inputs/v30/F1PA/AlgebraIteration.lean)
+- `algebra`: [`lty-i3/inputs/v30/F1PA/AlgebraReturn.lean`](https://github.com/hzyhhzy/laver-table-results/blob/2da3d8e77b681c8a9163d33f98f1b0396587e4c2/lty-i3/inputs/v30/F1PA/AlgebraReturn.lean)
+- `algebraic-geometry`: [`lty-i3/YarnI3/TapeSchemes.lean`](https://github.com/hzyhhzy/laver-table-results/blob/2da3d8e77b681c8a9163d33f98f1b0396587e4c2/lty-i3/YarnI3/TapeSchemes.lean)
+- `algebraic-geometry`: [`lty-i3/YarnI3/WideScheme.lean`](https://github.com/hzyhhzy/laver-table-results/blob/2da3d8e77b681c8a9163d33f98f1b0396587e4c2/lty-i3/YarnI3/WideScheme.lean)
+- `algebraic-geometry`: [`lty-i3/bridge/YarnBridge/BothSchemes.lean`](https://github.com/hzyhhzy/laver-table-results/blob/2da3d8e77b681c8a9163d33f98f1b0396587e4c2/lty-i3/bridge/YarnBridge/BothSchemes.lean)
+- `combinatorics`: [`lty-i3/YarnI3/FullGraph.lean`](https://github.com/hzyhhzy/laver-table-results/blob/2da3d8e77b681c8a9163d33f98f1b0396587e4c2/lty-i3/YarnI3/FullGraph.lean)
+- `combinatorics`: [`lty-i3/YarnI3/GraphFamily.lean`](https://github.com/hzyhhzy/laver-table-results/blob/2da3d8e77b681c8a9163d33f98f1b0396587e4c2/lty-i3/YarnI3/GraphFamily.lean)
+- `combinatorics`: [`lty-i3/YarnI3/GraphList.lean`](https://github.com/hzyhhzy/laver-table-results/blob/2da3d8e77b681c8a9163d33f98f1b0396587e4c2/lty-i3/YarnI3/GraphList.lean)
+- `computer-science-verification`: [`laver_table_lower_bounds/lower_endpoint_lean/K11/Bootstrap.lean`](https://github.com/hzyhhzy/laver-table-results/blob/2da3d8e77b681c8a9163d33f98f1b0396587e4c2/laver_table_lower_bounds/lower_endpoint_lean/K11/Bootstrap.lean)
+- `computer-science-verification`: [`laver_table_lower_bounds/lower_endpoint_lean/K11/Core.lean`](https://github.com/hzyhhzy/laver-table-results/blob/2da3d8e77b681c8a9163d33f98f1b0396587e4c2/laver_table_lower_bounds/lower_endpoint_lean/K11/Core.lean)
+- `computer-science-verification`: [`laver_table_lower_bounds/lower_endpoint_lean/K11/Counting.lean`](https://github.com/hzyhhzy/laver-table-results/blob/2da3d8e77b681c8a9163d33f98f1b0396587e4c2/laver_table_lower_bounds/lower_endpoint_lean/K11/Counting.lean)
+- `hardware-circuits-zk`: [`lty-i3/YarnI3/Lookup.lean`](https://github.com/hzyhhzy/laver-table-results/blob/2da3d8e77b681c8a9163d33f98f1b0396587e4c2/lty-i3/YarnI3/Lookup.lean)
+- `linear-representation`: [`lty-i3/YarnI3/RowMatrices.lean`](https://github.com/hzyhhzy/laver-table-results/blob/2da3d8e77b681c8a9163d33f98f1b0396587e4c2/lty-i3/YarnI3/RowMatrices.lean)
+- `linear-representation`: [`lty-i3/inputs/v30/F1PA/ComprehendMatrices.lean`](https://github.com/hzyhhzy/laver-table-results/blob/2da3d8e77b681c8a9163d33f98f1b0396587e4c2/lty-i3/inputs/v30/F1PA/ComprehendMatrices.lean)
+- `linear-representation`: [`lty-i3/inputs/v30/F1PA/MatrixDP.lean`](https://github.com/hzyhhzy/laver-table-results/blob/2da3d8e77b681c8a9163d33f98f1b0396587e4c2/lty-i3/inputs/v30/F1PA/MatrixDP.lean)
+- `logic-foundations`: [`lty-i3/YarnI3/LabelLogic.lean`](https://github.com/hzyhhzy/laver-table-results/blob/2da3d8e77b681c8a9163d33f98f1b0396587e4c2/lty-i3/YarnI3/LabelLogic.lean)
+- `logic-foundations`: [`lty-i3/YarnI3/Logic.lean`](https://github.com/hzyhhzy/laver-table-results/blob/2da3d8e77b681c8a9163d33f98f1b0396587e4c2/lty-i3/YarnI3/Logic.lean)

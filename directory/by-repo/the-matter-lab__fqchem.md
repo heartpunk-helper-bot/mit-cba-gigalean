@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a4e0da36f74e29b52dd3681a57dc1938bb3d0b36`
 - **Formal Proof Files:** `292` (out of `382` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/the-matter-lab__fqchem.jsonl.gz` (4.6 KB)
-- **Upstream Git Size:** `3.53 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.53 MB` | **Stars:** `7` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-17T17:09:35Z`
 - **Notes:** Matter Lab Lean 4 theorems and proofs for quantum chemistry and quantum simulation.
 

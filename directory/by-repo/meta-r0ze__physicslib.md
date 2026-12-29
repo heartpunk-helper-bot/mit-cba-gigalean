@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/meta-r0ze/physicslib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7b9a2f79f2ac8b4dc13c175fdb5f4e1da720f148`
-- **Formal Proof Files:** `1,496` (out of `1,656` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/meta-r0ze__physicslib.jsonl.gz` (19.2 KB)
-- **Upstream Git Size:** `19.78 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-28T16:50:53Z`
+- **Pinned Commit (`main`):** `c5fdcb9d5371f37b19efb52fd2d39c42c15b8320`
+- **Formal Proof Files:** `1,524` (out of `1,689` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/meta-r0ze__physicslib.jsonl.gz` (19.5 KB)
+- **Upstream Git Size:** `20.18 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-29T02:35:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,12 +18,12 @@ python3 scripts/gigalean.py fetch meta-r0ze/physicslib --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 1,351 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 1,378 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 24 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 24 |
 | [`number-theory`](../by-domain/number-theory.md) | 22 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 19 |
-| [`analysis`](../by-domain/analysis.md) | 13 |
+| [`analysis`](../by-domain/analysis.md) | 14 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 13 |
 | [`algebra`](../by-domain/algebra.md) | 11 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 6 |
@@ -37,44 +37,44 @@ python3 scripts/gigalean.py fetch meta-r0ze/physicslib --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `theoretical-physics-quantum-gravity` | `E8Action` | 406 |
+| `theoretical-physics-quantum-gravity` | `E8Action` | 407 |
 | `theoretical-physics-quantum-gravity` | `E8Constants` | 178 |
 | `theoretical-physics-quantum-gravity` | `ParticleAction` | 99 |
-| `theoretical-physics-quantum-gravity` | `E8Transitions` | 74 |
+| `theoretical-physics-quantum-gravity` | `E8Transitions` | 96 |
 | `theoretical-physics-quantum-gravity` | `ParticleTransfer` | 71 |
 | `theoretical-physics-quantum-gravity` | `PMAtoms` | 68 |
-| `theoretical-physics-quantum-gravity` | `ParticleSubstrate` | 67 |
+| `theoretical-physics-quantum-gravity` | `ParticleSubstrate` | 68 |
 | `theoretical-physics-quantum-gravity` | `PersistenceMechanics` | 67 |
 | `theoretical-physics-quantum-gravity` | `E8Substrate` | 57 |
 | `theoretical-physics-quantum-gravity` | `ParticleTransitions` | 47 |
 | `theoretical-physics-quantum-gravity` | `ParticleConstants` | 46 |
 | `theoretical-physics-quantum-gravity` | `classification` | 38 |
 | `theoretical-physics-quantum-gravity` | `tools` | 34 |
+| `theoretical-physics-quantum-gravity` | `HadronAction` | 25 |
 | `theoretical-physics-quantum-gravity` | `HadronTransitions` | 25 |
-| `theoretical-physics-quantum-gravity` | `HadronAction` | 24 |
 | `number-theory` | `classification` | 19 |
 | `theoretical-physics-quantum-gravity` | `HadronConstants` | 12 |
+| `theoretical-physics-quantum-gravity` | `HadronSubstrate` | 10 |
 | `linear-representation` | `E8Action` | 9 |
-| `theoretical-physics-quantum-gravity` | `HadronSubstrate` | 9 |
 | `combinatorics` | `E8Action` | 8 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`src/E8Action/ContinuumFields.lean`](https://github.com/meta-r0ze/physicslib/blob/7b9a2f79f2ac8b4dc13c175fdb5f4e1da720f148/src/E8Action/ContinuumFields.lean)
-- `algebra`: [`src/E8Action/FieldMoves.lean`](https://github.com/meta-r0ze/physicslib/blob/7b9a2f79f2ac8b4dc13c175fdb5f4e1da720f148/src/E8Action/FieldMoves.lean)
-- `algebra`: [`src/E8Action/Machine/ClockRing.lean`](https://github.com/meta-r0ze/physicslib/blob/7b9a2f79f2ac8b4dc13c175fdb5f4e1da720f148/src/E8Action/Machine/ClockRing.lean)
-- `analysis`: [`src/E8Action/InvolutionSpectral.lean`](https://github.com/meta-r0ze/physicslib/blob/7b9a2f79f2ac8b4dc13c175fdb5f4e1da720f148/src/E8Action/InvolutionSpectral.lean)
-- `analysis`: [`src/E8Action/MassGap/SpectralBounds.lean`](https://github.com/meta-r0ze/physicslib/blob/7b9a2f79f2ac8b4dc13c175fdb5f4e1da720f148/src/E8Action/MassGap/SpectralBounds.lean)
-- `analysis`: [`src/E8Action/ShortestWave.lean`](https://github.com/meta-r0ze/physicslib/blob/7b9a2f79f2ac8b4dc13c175fdb5f4e1da720f148/src/E8Action/ShortestWave.lean)
-- `combinatorics`: [`src/E8Action/ContactMatching.lean`](https://github.com/meta-r0ze/physicslib/blob/7b9a2f79f2ac8b4dc13c175fdb5f4e1da720f148/src/E8Action/ContactMatching.lean)
-- `combinatorics`: [`src/E8Action/LatticeGibbs.lean`](https://github.com/meta-r0ze/physicslib/blob/7b9a2f79f2ac8b4dc13c175fdb5f4e1da720f148/src/E8Action/LatticeGibbs.lean)
-- `combinatorics`: [`src/E8Action/LatticeGibbsU1.lean`](https://github.com/meta-r0ze/physicslib/blob/7b9a2f79f2ac8b4dc13c175fdb5f4e1da720f148/src/E8Action/LatticeGibbsU1.lean)
-- `computer-science-verification`: [`src/E8Action/Execution/RestProtocol.lean`](https://github.com/meta-r0ze/physicslib/blob/7b9a2f79f2ac8b4dc13c175fdb5f4e1da720f148/src/E8Action/Execution/RestProtocol.lean)
-- `computer-science-verification`: [`src/E8Action/Machine/NativeCarrierProtocol.lean`](https://github.com/meta-r0ze/physicslib/blob/7b9a2f79f2ac8b4dc13c175fdb5f4e1da720f148/src/E8Action/Machine/NativeCarrierProtocol.lean)
-- `computer-science-verification`: [`src/E8Action/Machine/WalkReferenceProtocol.lean`](https://github.com/meta-r0ze/physicslib/blob/7b9a2f79f2ac8b4dc13c175fdb5f4e1da720f148/src/E8Action/Machine/WalkReferenceProtocol.lean)
-- `hardware-circuits-zk`: [`src/E8Action/Machine/ParityReadoutCircuit.lean`](https://github.com/meta-r0ze/physicslib/blob/7b9a2f79f2ac8b4dc13c175fdb5f4e1da720f148/src/E8Action/Machine/ParityReadoutCircuit.lean)
-- `information-game-theory`: [`src/E8Action/CapacityMetric.lean`](https://github.com/meta-r0ze/physicslib/blob/7b9a2f79f2ac8b4dc13c175fdb5f4e1da720f148/src/E8Action/CapacityMetric.lean)
-- `information-game-theory`: [`src/E8Constants/ChannelDirectionLoad.lean`](https://github.com/meta-r0ze/physicslib/blob/7b9a2f79f2ac8b4dc13c175fdb5f4e1da720f148/src/E8Constants/ChannelDirectionLoad.lean)
-- `information-game-theory`: [`src/E8Constants/ChannelOccupancy.lean`](https://github.com/meta-r0ze/physicslib/blob/7b9a2f79f2ac8b4dc13c175fdb5f4e1da720f148/src/E8Constants/ChannelOccupancy.lean)
-- `linear-representation`: [`src/E8Action/FiniteMatrixTransport.lean`](https://github.com/meta-r0ze/physicslib/blob/7b9a2f79f2ac8b4dc13c175fdb5f4e1da720f148/src/E8Action/FiniteMatrixTransport.lean)
-- `linear-representation`: [`src/E8Action/FinitePolarizationTensor.lean`](https://github.com/meta-r0ze/physicslib/blob/7b9a2f79f2ac8b4dc13c175fdb5f4e1da720f148/src/E8Action/FinitePolarizationTensor.lean)
+- `algebra`: [`src/E8Action/ContinuumFields.lean`](https://github.com/meta-r0ze/physicslib/blob/c5fdcb9d5371f37b19efb52fd2d39c42c15b8320/src/E8Action/ContinuumFields.lean)
+- `algebra`: [`src/E8Action/FieldMoves.lean`](https://github.com/meta-r0ze/physicslib/blob/c5fdcb9d5371f37b19efb52fd2d39c42c15b8320/src/E8Action/FieldMoves.lean)
+- `algebra`: [`src/E8Action/Machine/ClockRing.lean`](https://github.com/meta-r0ze/physicslib/blob/c5fdcb9d5371f37b19efb52fd2d39c42c15b8320/src/E8Action/Machine/ClockRing.lean)
+- `analysis`: [`src/E8Action/InvolutionSpectral.lean`](https://github.com/meta-r0ze/physicslib/blob/c5fdcb9d5371f37b19efb52fd2d39c42c15b8320/src/E8Action/InvolutionSpectral.lean)
+- `analysis`: [`src/E8Action/MassGap/SpectralBounds.lean`](https://github.com/meta-r0ze/physicslib/blob/c5fdcb9d5371f37b19efb52fd2d39c42c15b8320/src/E8Action/MassGap/SpectralBounds.lean)
+- `analysis`: [`src/E8Action/ShortestWave.lean`](https://github.com/meta-r0ze/physicslib/blob/c5fdcb9d5371f37b19efb52fd2d39c42c15b8320/src/E8Action/ShortestWave.lean)
+- `combinatorics`: [`src/E8Action/ContactMatching.lean`](https://github.com/meta-r0ze/physicslib/blob/c5fdcb9d5371f37b19efb52fd2d39c42c15b8320/src/E8Action/ContactMatching.lean)
+- `combinatorics`: [`src/E8Action/LatticeGibbs.lean`](https://github.com/meta-r0ze/physicslib/blob/c5fdcb9d5371f37b19efb52fd2d39c42c15b8320/src/E8Action/LatticeGibbs.lean)
+- `combinatorics`: [`src/E8Action/LatticeGibbsU1.lean`](https://github.com/meta-r0ze/physicslib/blob/c5fdcb9d5371f37b19efb52fd2d39c42c15b8320/src/E8Action/LatticeGibbsU1.lean)
+- `computer-science-verification`: [`src/E8Action/Execution/RestProtocol.lean`](https://github.com/meta-r0ze/physicslib/blob/c5fdcb9d5371f37b19efb52fd2d39c42c15b8320/src/E8Action/Execution/RestProtocol.lean)
+- `computer-science-verification`: [`src/E8Action/Machine/NativeCarrierProtocol.lean`](https://github.com/meta-r0ze/physicslib/blob/c5fdcb9d5371f37b19efb52fd2d39c42c15b8320/src/E8Action/Machine/NativeCarrierProtocol.lean)
+- `computer-science-verification`: [`src/E8Action/Machine/WalkReferenceProtocol.lean`](https://github.com/meta-r0ze/physicslib/blob/c5fdcb9d5371f37b19efb52fd2d39c42c15b8320/src/E8Action/Machine/WalkReferenceProtocol.lean)
+- `hardware-circuits-zk`: [`src/E8Action/Machine/ParityReadoutCircuit.lean`](https://github.com/meta-r0ze/physicslib/blob/c5fdcb9d5371f37b19efb52fd2d39c42c15b8320/src/E8Action/Machine/ParityReadoutCircuit.lean)
+- `information-game-theory`: [`src/E8Action/CapacityMetric.lean`](https://github.com/meta-r0ze/physicslib/blob/c5fdcb9d5371f37b19efb52fd2d39c42c15b8320/src/E8Action/CapacityMetric.lean)
+- `information-game-theory`: [`src/E8Constants/ChannelDirectionLoad.lean`](https://github.com/meta-r0ze/physicslib/blob/c5fdcb9d5371f37b19efb52fd2d39c42c15b8320/src/E8Constants/ChannelDirectionLoad.lean)
+- `information-game-theory`: [`src/E8Constants/ChannelOccupancy.lean`](https://github.com/meta-r0ze/physicslib/blob/c5fdcb9d5371f37b19efb52fd2d39c42c15b8320/src/E8Constants/ChannelOccupancy.lean)
+- `linear-representation`: [`src/E8Action/FiniteMatrixTransport.lean`](https://github.com/meta-r0ze/physicslib/blob/c5fdcb9d5371f37b19efb52fd2d39c42c15b8320/src/E8Action/FiniteMatrixTransport.lean)
+- `linear-representation`: [`src/E8Action/FinitePolarizationTensor.lean`](https://github.com/meta-r0ze/physicslib/blob/c5fdcb9d5371f37b19efb52fd2d39c42c15b8320/src/E8Action/FinitePolarizationTensor.lean)
