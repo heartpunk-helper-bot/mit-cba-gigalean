@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/yingqi-z20/congruent-polygon-dissections
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6`
-- **Formal Proof Files:** `4,526` (out of `6,197` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `20c253e6f6d43e15033f322436378116d00da147`
+- **Formal Proof Files:** `4,526` (out of `6,417` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yingqi-z20__congruent-polygon-dissections.jsonl.gz` (32.4 KB)
-- **Upstream Git Size:** `381.76 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:15:25Z`
+- **Upstream Git Size:** `545.70 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T08:48:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -44,21 +44,21 @@ python3 scripts/gigalean.py fetch yingqi-z20/congruent-polygon-dissections --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`heptagon5/formal/Hepta/PolynomialHeight.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/heptagon5/formal/Hepta/PolynomialHeight.lean)
-- `algebra`: [`heptagon5/formal/Hepta/WingPolynomial.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/heptagon5/formal/Hepta/WingPolynomial.lean)
-- `analysis`: [`heptagon5/formal/Hepta/Fourier.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/heptagon5/formal/Hepta/Fourier.lean)
-- `analysis`: [`heptagon5/formal/Hepta/IntegerWave.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/heptagon5/formal/Hepta/IntegerWave.lean)
-- `combinatorics`: [`five/positive/formal/Orbit.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/five/positive/formal/Orbit.lean)
-- `combinatorics`: [`heptagon5/checkpoint/Similar.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/heptagon5/checkpoint/Similar.lean)
-- `combinatorics`: [`heptagon5/checkpoint/TraceProof.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/heptagon5/checkpoint/TraceProof.lean)
-- `geometry-topology`: [`heptagon5/formal/Hepta/AffineSlices.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/heptagon5/formal/Hepta/AffineSlices.lean)
-- `linear-representation`: [`heptagon5/formal/Hepta/Frobenius.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/heptagon5/formal/Hepta/Frobenius.lean)
-- `linear-representation`: [`heptagon5/formal/Hepta/MatrixTerm.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/heptagon5/formal/Hepta/MatrixTerm.lean)
-- `logic-foundations`: [`heptagon5/formal/Hepta/PetalLogic.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/heptagon5/formal/Hepta/PetalLogic.lean)
-- `measure-dynamics`: [`heptagon5/formal/Hepta/PetalFlow.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/heptagon5/formal/Hepta/PetalFlow.lean)
-- `number-theory`: [`heptagon5/formal/Hepta/Cyclotomic.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/heptagon5/formal/Hepta/Cyclotomic.lean)
-- `number-theory`: [`heptagon5/formal/Hepta/Galois.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/heptagon5/formal/Hepta/Galois.lean)
-- `number-theory`: [`heptagon5/formal/Hepta/PrimeChain.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/heptagon5/formal/Hepta/PrimeChain.lean)
-- `tensors-ml-gpu`: [`heptagon5/formal/Hepta/Kernel.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/heptagon5/formal/Hepta/Kernel.lean)
-- `tensors-ml-gpu`: [`heptagon5/formal/Hepta/LiftKernel.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/heptagon5/formal/Hepta/LiftKernel.lean)
-- `tensors-ml-gpu`: [`heptagon5/formal/Hepta/OffsetKernel.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/706a0e41fb699c7ae0c5bdb9d69d36f3089e98c6/heptagon5/formal/Hepta/OffsetKernel.lean)
+- `algebra`: [`heptagon5/formal/Hepta/PolynomialHeight.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/heptagon5/formal/Hepta/PolynomialHeight.lean)
+- `algebra`: [`heptagon5/formal/Hepta/WingPolynomial.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/heptagon5/formal/Hepta/WingPolynomial.lean)
+- `analysis`: [`heptagon5/formal/Hepta/Fourier.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/heptagon5/formal/Hepta/Fourier.lean)
+- `analysis`: [`heptagon5/formal/Hepta/IntegerWave.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/heptagon5/formal/Hepta/IntegerWave.lean)
+- `combinatorics`: [`five/positive/formal/Orbit.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/five/positive/formal/Orbit.lean)
+- `combinatorics`: [`heptagon5/checkpoint/Similar.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/heptagon5/checkpoint/Similar.lean)
+- `combinatorics`: [`heptagon5/checkpoint/TraceProof.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/heptagon5/checkpoint/TraceProof.lean)
+- `geometry-topology`: [`heptagon5/formal/Hepta/AffineSlices.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/heptagon5/formal/Hepta/AffineSlices.lean)
+- `linear-representation`: [`heptagon5/formal/Hepta/Frobenius.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/heptagon5/formal/Hepta/Frobenius.lean)
+- `linear-representation`: [`heptagon5/formal/Hepta/MatrixTerm.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/heptagon5/formal/Hepta/MatrixTerm.lean)
+- `logic-foundations`: [`heptagon5/formal/Hepta/PetalLogic.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/heptagon5/formal/Hepta/PetalLogic.lean)
+- `measure-dynamics`: [`heptagon5/formal/Hepta/PetalFlow.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/heptagon5/formal/Hepta/PetalFlow.lean)
+- `number-theory`: [`heptagon5/formal/Hepta/Cyclotomic.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/heptagon5/formal/Hepta/Cyclotomic.lean)
+- `number-theory`: [`heptagon5/formal/Hepta/Galois.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/heptagon5/formal/Hepta/Galois.lean)
+- `number-theory`: [`heptagon5/formal/Hepta/PrimeChain.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/heptagon5/formal/Hepta/PrimeChain.lean)
+- `tensors-ml-gpu`: [`heptagon5/formal/Hepta/Kernel.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/heptagon5/formal/Hepta/Kernel.lean)
+- `tensors-ml-gpu`: [`heptagon5/formal/Hepta/LiftKernel.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/heptagon5/formal/Hepta/LiftKernel.lean)
+- `tensors-ml-gpu`: [`heptagon5/formal/Hepta/OffsetKernel.lean`](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/heptagon5/formal/Hepta/OffsetKernel.lean)

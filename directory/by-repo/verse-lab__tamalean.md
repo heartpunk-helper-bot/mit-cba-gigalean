@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/verse-lab/tamalean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f764356309d7162aec2234d89c219342a27279bb`
-- **Formal Proof Files:** `935` (out of `1,090` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `274d308399763c89ce08f66e3cf2dc6742b86560`
+- **Formal Proof Files:** `923` (out of `1,079` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/verse-lab__tamalean.jsonl.gz` (11.6 KB)
-- **Upstream Git Size:** `22.33 MB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-28T20:35:08Z`
+- **Upstream Git Size:** `22.75 MB` | **Stars:** `12` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-29T12:05:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,9 +18,9 @@ python3 scripts/gigalean.py fetch verse-lab/tamalean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 770 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 757 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 49 |
-| [`algebra`](../by-domain/algebra.md) | 43 |
+| [`algebra`](../by-domain/algebra.md) | 44 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 39 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 20 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 7 |
@@ -31,9 +31,9 @@ python3 scripts/gigalean.py fetch verse-lab/tamalean --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `Tamalean` | 765 |
+| `computer-science-verification` | `Tamalean` | 752 |
 | `formalized-papers-general` | `Tamalean` | 49 |
-| `algebra` | `Tamalean` | 43 |
+| `algebra` | `Tamalean` | 44 |
 | `tactics-meta-infrastructure` | `Tamalean` | 39 |
 | `combinatorics` | `Tamalean` | 20 |
 | `tensors-ml-gpu` | `Tamalean` | 7 |
@@ -45,21 +45,21 @@ python3 scripts/gigalean.py fetch verse-lab/tamalean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Tamalean/Engine/Proof/Checker/GroupAtoms.lean`](https://github.com/verse-lab/tamalean/blob/f764356309d7162aec2234d89c219342a27279bb/Tamalean/Engine/Proof/Checker/GroupAtoms.lean)
-- `algebra`: [`Tamalean/Engine/Proof/Checker/GroupMoves.lean`](https://github.com/verse-lab/tamalean/blob/f764356309d7162aec2234d89c219342a27279bb/Tamalean/Engine/Proof/Checker/GroupMoves.lean)
-- `algebra`: [`Tamalean/Engine/Proof/Constraints/GroupConflict.lean`](https://github.com/verse-lab/tamalean/blob/f764356309d7162aec2234d89c219342a27279bb/Tamalean/Engine/Proof/Constraints/GroupConflict.lean)
-- `combinatorics`: [`Tamalean/Engine/Proof/Matching/CertCheck.lean`](https://github.com/verse-lab/tamalean/blob/f764356309d7162aec2234d89c219342a27279bb/Tamalean/Engine/Proof/Matching/CertCheck.lean)
-- `combinatorics`: [`Tamalean/Engine/Proof/Matching/Match.lean`](https://github.com/verse-lab/tamalean/blob/f764356309d7162aec2234d89c219342a27279bb/Tamalean/Engine/Proof/Matching/Match.lean)
-- `combinatorics`: [`Tamalean/Engine/Proof/Matching/MatchSound.lean`](https://github.com/verse-lab/tamalean/blob/f764356309d7162aec2234d89c219342a27279bb/Tamalean/Engine/Proof/Matching/MatchSound.lean)
-- `computer-science-verification`: [`Tamalean.lean`](https://github.com/verse-lab/tamalean/blob/f764356309d7162aec2234d89c219342a27279bb/Tamalean.lean)
-- `computer-science-verification`: [`Tamalean/Engine.lean`](https://github.com/verse-lab/tamalean/blob/f764356309d7162aec2234d89c219342a27279bb/Tamalean/Engine.lean)
-- `computer-science-verification`: [`Tamalean/Engine/Frontend/CertifyTheory.lean`](https://github.com/verse-lab/tamalean/blob/f764356309d7162aec2234d89c219342a27279bb/Tamalean/Engine/Frontend/CertifyTheory.lean)
-- `formalized-papers-general`: [`Tamalean/Examples/DH.lean`](https://github.com/verse-lab/tamalean/blob/f764356309d7162aec2234d89c219342a27279bb/Tamalean/Examples/DH.lean)
-- `formalized-papers-general`: [`Tamalean/Examples/DH/Completeness.lean`](https://github.com/verse-lab/tamalean/blob/f764356309d7162aec2234d89c219342a27279bb/Tamalean/Examples/DH/Completeness.lean)
-- `formalized-papers-general`: [`Tamalean/Examples/DH/CompletenessCarrier.lean`](https://github.com/verse-lab/tamalean/blob/f764356309d7162aec2234d89c219342a27279bb/Tamalean/Examples/DH/CompletenessCarrier.lean)
-- `linear-representation`: [`Tamalean/Engine/Proof/Constraints/Irreducible.lean`](https://github.com/verse-lab/tamalean/blob/f764356309d7162aec2234d89c219342a27279bb/Tamalean/Engine/Proof/Constraints/Irreducible.lean)
-- `linear-representation`: [`Tamalean/Metatheory/Proof/Constraints/IrreducibleClashSound.lean`](https://github.com/verse-lab/tamalean/blob/f764356309d7162aec2234d89c219342a27279bb/Tamalean/Metatheory/Proof/Constraints/IrreducibleClashSound.lean)
-- `linear-representation`: [`Tamalean/Metatheory/Proof/Constraints/IrreducibleSound.lean`](https://github.com/verse-lab/tamalean/blob/f764356309d7162aec2234d89c219342a27279bb/Tamalean/Metatheory/Proof/Constraints/IrreducibleSound.lean)
-- `number-theory`: [`Tamalean/Engine/Proof/Constraints/AtomPartition.lean`](https://github.com/verse-lab/tamalean/blob/f764356309d7162aec2234d89c219342a27279bb/Tamalean/Engine/Proof/Constraints/AtomPartition.lean)
-- `number-theory`: [`Tamalean/Metatheory/Proof/Constraints/AtomPartitionSound.lean`](https://github.com/verse-lab/tamalean/blob/f764356309d7162aec2234d89c219342a27279bb/Tamalean/Metatheory/Proof/Constraints/AtomPartitionSound.lean)
-- `probability-statistics`: [`Tamalean/Test/Checker/ClosureRegression.lean`](https://github.com/verse-lab/tamalean/blob/f764356309d7162aec2234d89c219342a27279bb/Tamalean/Test/Checker/ClosureRegression.lean)
+- `algebra`: [`Tamalean/Engine/Proof/Checker/GroupAtoms.lean`](https://github.com/verse-lab/tamalean/blob/274d308399763c89ce08f66e3cf2dc6742b86560/Tamalean/Engine/Proof/Checker/GroupAtoms.lean)
+- `algebra`: [`Tamalean/Engine/Proof/Checker/GroupMoves.lean`](https://github.com/verse-lab/tamalean/blob/274d308399763c89ce08f66e3cf2dc6742b86560/Tamalean/Engine/Proof/Checker/GroupMoves.lean)
+- `algebra`: [`Tamalean/Engine/Proof/Constraints/GroupConflict.lean`](https://github.com/verse-lab/tamalean/blob/274d308399763c89ce08f66e3cf2dc6742b86560/Tamalean/Engine/Proof/Constraints/GroupConflict.lean)
+- `combinatorics`: [`Tamalean/Engine/Proof/Matching/CertCheck.lean`](https://github.com/verse-lab/tamalean/blob/274d308399763c89ce08f66e3cf2dc6742b86560/Tamalean/Engine/Proof/Matching/CertCheck.lean)
+- `combinatorics`: [`Tamalean/Engine/Proof/Matching/Match.lean`](https://github.com/verse-lab/tamalean/blob/274d308399763c89ce08f66e3cf2dc6742b86560/Tamalean/Engine/Proof/Matching/Match.lean)
+- `combinatorics`: [`Tamalean/Engine/Proof/Matching/MatchSound.lean`](https://github.com/verse-lab/tamalean/blob/274d308399763c89ce08f66e3cf2dc6742b86560/Tamalean/Engine/Proof/Matching/MatchSound.lean)
+- `computer-science-verification`: [`Tamalean.lean`](https://github.com/verse-lab/tamalean/blob/274d308399763c89ce08f66e3cf2dc6742b86560/Tamalean.lean)
+- `computer-science-verification`: [`Tamalean/Engine.lean`](https://github.com/verse-lab/tamalean/blob/274d308399763c89ce08f66e3cf2dc6742b86560/Tamalean/Engine.lean)
+- `computer-science-verification`: [`Tamalean/Engine/Frontend/CertifyTheory.lean`](https://github.com/verse-lab/tamalean/blob/274d308399763c89ce08f66e3cf2dc6742b86560/Tamalean/Engine/Frontend/CertifyTheory.lean)
+- `formalized-papers-general`: [`Tamalean/Examples/DH.lean`](https://github.com/verse-lab/tamalean/blob/274d308399763c89ce08f66e3cf2dc6742b86560/Tamalean/Examples/DH.lean)
+- `formalized-papers-general`: [`Tamalean/Examples/DH/Completeness.lean`](https://github.com/verse-lab/tamalean/blob/274d308399763c89ce08f66e3cf2dc6742b86560/Tamalean/Examples/DH/Completeness.lean)
+- `formalized-papers-general`: [`Tamalean/Examples/DH/CompletenessCarrier.lean`](https://github.com/verse-lab/tamalean/blob/274d308399763c89ce08f66e3cf2dc6742b86560/Tamalean/Examples/DH/CompletenessCarrier.lean)
+- `linear-representation`: [`Tamalean/Engine/Proof/Constraints/Irreducible.lean`](https://github.com/verse-lab/tamalean/blob/274d308399763c89ce08f66e3cf2dc6742b86560/Tamalean/Engine/Proof/Constraints/Irreducible.lean)
+- `linear-representation`: [`Tamalean/Metatheory/Proof/Constraints/IrreducibleClashSound.lean`](https://github.com/verse-lab/tamalean/blob/274d308399763c89ce08f66e3cf2dc6742b86560/Tamalean/Metatheory/Proof/Constraints/IrreducibleClashSound.lean)
+- `linear-representation`: [`Tamalean/Metatheory/Proof/Constraints/IrreducibleSound.lean`](https://github.com/verse-lab/tamalean/blob/274d308399763c89ce08f66e3cf2dc6742b86560/Tamalean/Metatheory/Proof/Constraints/IrreducibleSound.lean)
+- `number-theory`: [`Tamalean/Engine/Proof/Constraints/AtomPartition.lean`](https://github.com/verse-lab/tamalean/blob/274d308399763c89ce08f66e3cf2dc6742b86560/Tamalean/Engine/Proof/Constraints/AtomPartition.lean)
+- `number-theory`: [`Tamalean/Metatheory/Proof/Constraints/AtomPartitionSound.lean`](https://github.com/verse-lab/tamalean/blob/274d308399763c89ce08f66e3cf2dc6742b86560/Tamalean/Metatheory/Proof/Constraints/AtomPartitionSound.lean)
+- `probability-statistics`: [`Tamalean/Test/Checker/ClosureRegression.lean`](https://github.com/verse-lab/tamalean/blob/274d308399763c89ce08f66e3cf2dc6742b86560/Tamalean/Test/Checker/ClosureRegression.lean)

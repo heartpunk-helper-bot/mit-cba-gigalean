@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c00dadb95c7e30dd608078078ba13f70b47d6170`
 - **Formal Proof Files:** `346` (out of `793` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yamafaktory__formal.jsonl.gz` (5.4 KB)
-- **Upstream Git Size:** `4.47 MB` | **Stars:** `44` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T12:59:19Z`
+- **Upstream Git Size:** `6.22 MB` | **Stars:** `44` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:19:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

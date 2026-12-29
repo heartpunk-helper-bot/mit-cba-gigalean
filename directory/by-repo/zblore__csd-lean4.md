@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/zblore/csd-lean4
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `de785fc9a96a78fb4feb1f13702ef6111a7d0154`
-- **Formal Proof Files:** `1,600` (out of `1,942` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/zblore__csd-lean4.jsonl.gz` (20.6 KB)
-- **Upstream Git Size:** `61.77 MB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-28T14:28:50Z`
+- **Pinned Commit (`main`):** `e44ce1f6e66359ed7e1b790b6723db2695eed18f`
+- **Formal Proof Files:** `1,603` (out of `1,945` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/zblore__csd-lean4.jsonl.gz` (20.7 KB)
+- **Upstream Git Size:** `34.44 MB` | **Stars:** `12` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-29T11:06:11Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -18,12 +18,12 @@ python3 scripts/gigalean.py fetch zblore/csd-lean4 --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 1,021 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 1,022 |
 | [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 174 |
 | [`analysis`](../by-domain/analysis.md) | 121 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 82 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 74 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 34 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 35 |
 | [`algebra`](../by-domain/algebra.md) | 23 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 18 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 14 |
@@ -31,18 +31,18 @@ python3 scripts/gigalean.py fetch zblore/csd-lean4 --dest .cache/checkouts
 | [`combinatorics`](../by-domain/combinatorics.md) | 10 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 9 |
 | [`number-theory`](../by-domain/number-theory.md) | 4 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 2 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 1 |
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `theoretical-physics-quantum-gravity` | `CsdLean4` | 1,009 |
+| `theoretical-physics-quantum-gravity` | `CsdLean4` | 1,010 |
 | `quantum-computation-info` | `CsdLean4` | 174 |
 | `analysis` | `CsdLean4` | 121 |
 | `geometry-topology` | `CsdLean4` | 82 |
 | `measure-dynamics` | `CsdLean4` | 74 |
-| `linear-representation` | `CsdLean4` | 34 |
+| `linear-representation` | `CsdLean4` | 35 |
 | `algebra` | `CsdLean4` | 23 |
 | `probability-statistics` | `CsdLean4` | 18 |
 | `information-game-theory` | `CsdLean4` | 14 |
@@ -53,26 +53,26 @@ python3 scripts/gigalean.py fetch zblore/csd-lean4 --dest .cache/checkouts
 | `theoretical-physics-quantum-gravity` | `specs` | 5 |
 | `number-theory` | `CsdLean4` | 4 |
 | `theoretical-physics-quantum-gravity` | `Root` | 2 |
-| `tensors-ml-gpu` | `CsdLean4` | 1 |
+| `tensors-ml-gpu` | `CsdLean4` | 2 |
 | `logic-foundations` | `CsdLean4` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`CsdLean4/CV/FieldModes.lean`](https://github.com/zblore/csd-lean4/blob/de785fc9a96a78fb4feb1f13702ef6111a7d0154/CsdLean4/CV/FieldModes.lean)
-- `algebra`: [`CsdLean4/CV/FreeFieldFloquet.lean`](https://github.com/zblore/csd-lean4/blob/de785fc9a96a78fb4feb1f13702ef6111a7d0154/CsdLean4/CV/FreeFieldFloquet.lean)
-- `algebra`: [`CsdLean4/CV/LocalAlgebra.lean`](https://github.com/zblore/csd-lean4/blob/de785fc9a96a78fb4feb1f13702ef6111a7d0154/CsdLean4/CV/LocalAlgebra.lean)
-- `analysis`: [`CsdLean4/Empirical/CSD/Hardy.lean`](https://github.com/zblore/csd-lean4/blob/de785fc9a96a78fb4feb1f13702ef6111a7d0154/CsdLean4/Empirical/CSD/Hardy.lean)
-- `analysis`: [`CsdLean4/Empirical/CSD/HardyVolume.lean`](https://github.com/zblore/csd-lean4/blob/de785fc9a96a78fb4feb1f13702ef6111a7d0154/CsdLean4/Empirical/CSD/HardyVolume.lean)
-- `analysis`: [`CsdLean4/Empirical/QM/Hardy.lean`](https://github.com/zblore/csd-lean4/blob/de785fc9a96a78fb4feb1f13702ef6111a7d0154/CsdLean4/Empirical/QM/Hardy.lean)
-- `combinatorics`: [`CsdLean4/Empirical/Metrology/Ramsey.lean`](https://github.com/zblore/csd-lean4/blob/de785fc9a96a78fb4feb1f13702ef6111a7d0154/CsdLean4/Empirical/Metrology/Ramsey.lean)
-- `combinatorics`: [`CsdLean4/Mathlib/Combinatorics/PairingSum.lean`](https://github.com/zblore/csd-lean4/blob/de785fc9a96a78fb4feb1f13702ef6111a7d0154/CsdLean4/Mathlib/Combinatorics/PairingSum.lean)
-- `combinatorics`: [`CsdLean4/RecordLayer/ConeLattice.lean`](https://github.com/zblore/csd-lean4/blob/de785fc9a96a78fb4feb1f13702ef6111a7d0154/CsdLean4/RecordLayer/ConeLattice.lean)
-- `computer-science-verification`: [`CsdLean4/Empirical/CSD/Crypto/B92Sequential.lean`](https://github.com/zblore/csd-lean4/blob/de785fc9a96a78fb4feb1f13702ef6111a7d0154/CsdLean4/Empirical/CSD/Crypto/B92Sequential.lean)
-- `computer-science-verification`: [`CsdLean4/Empirical/CSD/Crypto/BB84Sequential.lean`](https://github.com/zblore/csd-lean4/blob/de785fc9a96a78fb4feb1f13702ef6111a7d0154/CsdLean4/Empirical/CSD/Crypto/BB84Sequential.lean)
-- `computer-science-verification`: [`CsdLean4/Empirical/CSD/Crypto/E91.lean`](https://github.com/zblore/csd-lean4/blob/de785fc9a96a78fb4feb1f13702ef6111a7d0154/CsdLean4/Empirical/CSD/Crypto/E91.lean)
-- `geometry-topology`: [`CsdLean4/Empirical/QM/BerryPhaseCurvature.lean`](https://github.com/zblore/csd-lean4/blob/de785fc9a96a78fb4feb1f13702ef6111a7d0154/CsdLean4/Empirical/QM/BerryPhaseCurvature.lean)
-- `geometry-topology`: [`CsdLean4/LF3/SingletProjective.lean`](https://github.com/zblore/csd-lean4/blob/de785fc9a96a78fb4feb1f13702ef6111a7d0154/CsdLean4/LF3/SingletProjective.lean)
-- `geometry-topology`: [`CsdLean4/LF4/ArenaSymplectic.lean`](https://github.com/zblore/csd-lean4/blob/de785fc9a96a78fb4feb1f13702ef6111a7d0154/CsdLean4/LF4/ArenaSymplectic.lean)
-- `hardware-circuits-zk`: [`CsdLean4/Empirical/CSD/Algorithms/CircuitFlow.lean`](https://github.com/zblore/csd-lean4/blob/de785fc9a96a78fb4feb1f13702ef6111a7d0154/CsdLean4/Empirical/CSD/Algorithms/CircuitFlow.lean)
-- `hardware-circuits-zk`: [`CsdLean4/Empirical/QM/MeasurementAdder.lean`](https://github.com/zblore/csd-lean4/blob/de785fc9a96a78fb4feb1f13702ef6111a7d0154/CsdLean4/Empirical/QM/MeasurementAdder.lean)
-- `hardware-circuits-zk`: [`CsdLean4/Empirical/QM/MeasurementAdderHierarchy.lean`](https://github.com/zblore/csd-lean4/blob/de785fc9a96a78fb4feb1f13702ef6111a7d0154/CsdLean4/Empirical/QM/MeasurementAdderHierarchy.lean)
+- `algebra`: [`CsdLean4/CV/FieldModes.lean`](https://github.com/zblore/csd-lean4/blob/e44ce1f6e66359ed7e1b790b6723db2695eed18f/CsdLean4/CV/FieldModes.lean)
+- `algebra`: [`CsdLean4/CV/FreeFieldFloquet.lean`](https://github.com/zblore/csd-lean4/blob/e44ce1f6e66359ed7e1b790b6723db2695eed18f/CsdLean4/CV/FreeFieldFloquet.lean)
+- `algebra`: [`CsdLean4/CV/LocalAlgebra.lean`](https://github.com/zblore/csd-lean4/blob/e44ce1f6e66359ed7e1b790b6723db2695eed18f/CsdLean4/CV/LocalAlgebra.lean)
+- `analysis`: [`CsdLean4/Empirical/CSD/Hardy.lean`](https://github.com/zblore/csd-lean4/blob/e44ce1f6e66359ed7e1b790b6723db2695eed18f/CsdLean4/Empirical/CSD/Hardy.lean)
+- `analysis`: [`CsdLean4/Empirical/CSD/HardyVolume.lean`](https://github.com/zblore/csd-lean4/blob/e44ce1f6e66359ed7e1b790b6723db2695eed18f/CsdLean4/Empirical/CSD/HardyVolume.lean)
+- `analysis`: [`CsdLean4/Empirical/QM/Hardy.lean`](https://github.com/zblore/csd-lean4/blob/e44ce1f6e66359ed7e1b790b6723db2695eed18f/CsdLean4/Empirical/QM/Hardy.lean)
+- `combinatorics`: [`CsdLean4/Empirical/Metrology/Ramsey.lean`](https://github.com/zblore/csd-lean4/blob/e44ce1f6e66359ed7e1b790b6723db2695eed18f/CsdLean4/Empirical/Metrology/Ramsey.lean)
+- `combinatorics`: [`CsdLean4/Mathlib/Combinatorics/PairingSum.lean`](https://github.com/zblore/csd-lean4/blob/e44ce1f6e66359ed7e1b790b6723db2695eed18f/CsdLean4/Mathlib/Combinatorics/PairingSum.lean)
+- `combinatorics`: [`CsdLean4/RecordLayer/ConeLattice.lean`](https://github.com/zblore/csd-lean4/blob/e44ce1f6e66359ed7e1b790b6723db2695eed18f/CsdLean4/RecordLayer/ConeLattice.lean)
+- `computer-science-verification`: [`CsdLean4/Empirical/CSD/Crypto/B92Sequential.lean`](https://github.com/zblore/csd-lean4/blob/e44ce1f6e66359ed7e1b790b6723db2695eed18f/CsdLean4/Empirical/CSD/Crypto/B92Sequential.lean)
+- `computer-science-verification`: [`CsdLean4/Empirical/CSD/Crypto/BB84Sequential.lean`](https://github.com/zblore/csd-lean4/blob/e44ce1f6e66359ed7e1b790b6723db2695eed18f/CsdLean4/Empirical/CSD/Crypto/BB84Sequential.lean)
+- `computer-science-verification`: [`CsdLean4/Empirical/CSD/Crypto/E91.lean`](https://github.com/zblore/csd-lean4/blob/e44ce1f6e66359ed7e1b790b6723db2695eed18f/CsdLean4/Empirical/CSD/Crypto/E91.lean)
+- `geometry-topology`: [`CsdLean4/Empirical/QM/BerryPhaseCurvature.lean`](https://github.com/zblore/csd-lean4/blob/e44ce1f6e66359ed7e1b790b6723db2695eed18f/CsdLean4/Empirical/QM/BerryPhaseCurvature.lean)
+- `geometry-topology`: [`CsdLean4/LF3/SingletProjective.lean`](https://github.com/zblore/csd-lean4/blob/e44ce1f6e66359ed7e1b790b6723db2695eed18f/CsdLean4/LF3/SingletProjective.lean)
+- `geometry-topology`: [`CsdLean4/LF4/ArenaSymplectic.lean`](https://github.com/zblore/csd-lean4/blob/e44ce1f6e66359ed7e1b790b6723db2695eed18f/CsdLean4/LF4/ArenaSymplectic.lean)
+- `hardware-circuits-zk`: [`CsdLean4/Empirical/CSD/Algorithms/CircuitFlow.lean`](https://github.com/zblore/csd-lean4/blob/e44ce1f6e66359ed7e1b790b6723db2695eed18f/CsdLean4/Empirical/CSD/Algorithms/CircuitFlow.lean)
+- `hardware-circuits-zk`: [`CsdLean4/Empirical/QM/MeasurementAdder.lean`](https://github.com/zblore/csd-lean4/blob/e44ce1f6e66359ed7e1b790b6723db2695eed18f/CsdLean4/Empirical/QM/MeasurementAdder.lean)
+- `hardware-circuits-zk`: [`CsdLean4/Empirical/QM/MeasurementAdderHierarchy.lean`](https://github.com/zblore/csd-lean4/blob/e44ce1f6e66359ed7e1b790b6723db2695eed18f/CsdLean4/Empirical/QM/MeasurementAdderHierarchy.lean)

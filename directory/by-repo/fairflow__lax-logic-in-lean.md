@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `053e0ca19e9a80913579df8cd5db61556b113058`
 - **Formal Proof Files:** `1,423` (out of `2,376` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fairflow__lax-logic-in-lean.jsonl.gz` (14.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `19.11 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-19T22:07:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

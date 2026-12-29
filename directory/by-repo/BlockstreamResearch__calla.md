@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b0a47bd82327ff69850a1be3604ef70163bf859c`
 - **Formal Proof Files:** `147` (out of `164` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BlockstreamResearch__calla.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `1.70 MB` | **Stars:** `13` | **License:** `MIT`
+- **Upstream Git Size:** `1.70 MB` | **Stars:** `14` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T11:34:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

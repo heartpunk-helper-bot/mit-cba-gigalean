@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/anaxia-research/liouville-energy-rh
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `142694dae0fb9639a33689e279c533d6fc0a9d8d`
+- **Pinned Commit (`main`):** `4b02c0170e75f458e40a962e54f8792d3fdef2b8`
 - **Formal Proof Files:** `5,871` (out of `6,142` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anaxia-research__liouville-energy-rh.jsonl.gz` (65.1 KB)
-- **Upstream Git Size:** `33.42 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-27T16:27:38Z`
+- **Upstream Git Size:** `33.43 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-29T08:01:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch anaxia-research/liouville-energy-rh --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ReadableRH/Host/CardExtendedGaloisGroup.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/142694dae0fb9639a33689e279c533d6fc0a9d8d/ReadableRH/Host/CardExtendedGaloisGroup.lean)
-- `algebra`: [`ReadableRH/Host/FinalGroup.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/142694dae0fb9639a33689e279c533d6fc0a9d8d/ReadableRH/Host/FinalGroup.lean)
-- `algebra`: [`ReadableRH/Host/Groups.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/142694dae0fb9639a33689e279c533d6fc0a9d8d/ReadableRH/Host/Groups.lean)
-- `analysis`: [`ReadableRH/Host/Analytic.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/142694dae0fb9639a33689e279c533d6fc0a9d8d/ReadableRH/Host/Analytic.lean)
-- `analysis`: [`ReadableRH/Window/IteratedDerivLaplace.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/142694dae0fb9639a33689e279c533d6fc0a9d8d/ReadableRH/Window/IteratedDerivLaplace.lean)
-- `analysis`: [`ReadableRH/Window/LandauCauchy.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/142694dae0fb9639a33689e279c533d6fc0a9d8d/ReadableRH/Window/LandauCauchy.lean)
-- `combinatorics`: [`ReadableRH/DoubleStarRamsey.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/142694dae0fb9639a33689e279c533d6fc0a9d8d/ReadableRH/DoubleStarRamsey.lean)
-- `formalized-papers-general`: [`Axioms.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/142694dae0fb9639a33689e279c533d6fc0a9d8d/Axioms.lean)
-- `formalized-papers-general`: [`ReadableRH.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/142694dae0fb9639a33689e279c533d6fc0a9d8d/ReadableRH.lean)
-- `formalized-papers-general`: [`ReadableRH/CMClassNumber.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/142694dae0fb9639a33689e279c533d6fc0a9d8d/ReadableRH/CMClassNumber.lean)
-- `hardware-circuits-zk`: [`ReadableRH/BrumerStarkTwo.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/142694dae0fb9639a33689e279c533d6fc0a9d8d/ReadableRH/BrumerStarkTwo.lean)
-- `linear-representation`: [`ReadableRH/Host/FrobeniusOrbits_Statement.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/142694dae0fb9639a33689e279c533d6fc0a9d8d/ReadableRH/Host/FrobeniusOrbits_Statement.lean)
-- `linear-representation`: [`ReadableRH/Host/StronglyIrreducible.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/142694dae0fb9639a33689e279c533d6fc0a9d8d/ReadableRH/Host/StronglyIrreducible.lean)
-- `linear-representation`: [`corollaries/Vinogradov/CharacterSums.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/142694dae0fb9639a33689e279c533d6fc0a9d8d/corollaries/Vinogradov/CharacterSums.lean)
-- `measure-dynamics`: [`ReadableRH/Host/MeasurableGchi.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/142694dae0fb9639a33689e279c533d6fc0a9d8d/ReadableRH/Host/MeasurableGchi.lean)
-- `measure-dynamics`: [`ReadableRH/Window/MeasurableGchi.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/142694dae0fb9639a33689e279c533d6fc0a9d8d/ReadableRH/Window/MeasurableGchi.lean)
-- `measure-dynamics`: [`corollaries/RellichKondrachov/MeasureTheory/Function/LpSpace/Restrict.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/142694dae0fb9639a33689e279c533d6fc0a9d8d/corollaries/RellichKondrachov/MeasureTheory/Function/LpSpace/Restrict.lean)
-- `number-theory`: [`ReadableRH/GoldbachFamilies.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/142694dae0fb9639a33689e279c533d6fc0a9d8d/ReadableRH/GoldbachFamilies.lean)
+- `algebra`: [`ReadableRH/Host/CardExtendedGaloisGroup.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/4b02c0170e75f458e40a962e54f8792d3fdef2b8/ReadableRH/Host/CardExtendedGaloisGroup.lean)
+- `algebra`: [`ReadableRH/Host/FinalGroup.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/4b02c0170e75f458e40a962e54f8792d3fdef2b8/ReadableRH/Host/FinalGroup.lean)
+- `algebra`: [`ReadableRH/Host/Groups.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/4b02c0170e75f458e40a962e54f8792d3fdef2b8/ReadableRH/Host/Groups.lean)
+- `analysis`: [`ReadableRH/Host/Analytic.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/4b02c0170e75f458e40a962e54f8792d3fdef2b8/ReadableRH/Host/Analytic.lean)
+- `analysis`: [`ReadableRH/Window/IteratedDerivLaplace.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/4b02c0170e75f458e40a962e54f8792d3fdef2b8/ReadableRH/Window/IteratedDerivLaplace.lean)
+- `analysis`: [`ReadableRH/Window/LandauCauchy.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/4b02c0170e75f458e40a962e54f8792d3fdef2b8/ReadableRH/Window/LandauCauchy.lean)
+- `combinatorics`: [`ReadableRH/DoubleStarRamsey.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/4b02c0170e75f458e40a962e54f8792d3fdef2b8/ReadableRH/DoubleStarRamsey.lean)
+- `formalized-papers-general`: [`Axioms.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/4b02c0170e75f458e40a962e54f8792d3fdef2b8/Axioms.lean)
+- `formalized-papers-general`: [`ReadableRH.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/4b02c0170e75f458e40a962e54f8792d3fdef2b8/ReadableRH.lean)
+- `formalized-papers-general`: [`ReadableRH/CMClassNumber.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/4b02c0170e75f458e40a962e54f8792d3fdef2b8/ReadableRH/CMClassNumber.lean)
+- `hardware-circuits-zk`: [`ReadableRH/BrumerStarkTwo.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/4b02c0170e75f458e40a962e54f8792d3fdef2b8/ReadableRH/BrumerStarkTwo.lean)
+- `linear-representation`: [`ReadableRH/Host/FrobeniusOrbits_Statement.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/4b02c0170e75f458e40a962e54f8792d3fdef2b8/ReadableRH/Host/FrobeniusOrbits_Statement.lean)
+- `linear-representation`: [`ReadableRH/Host/StronglyIrreducible.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/4b02c0170e75f458e40a962e54f8792d3fdef2b8/ReadableRH/Host/StronglyIrreducible.lean)
+- `linear-representation`: [`corollaries/Vinogradov/CharacterSums.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/4b02c0170e75f458e40a962e54f8792d3fdef2b8/corollaries/Vinogradov/CharacterSums.lean)
+- `measure-dynamics`: [`ReadableRH/Host/MeasurableGchi.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/4b02c0170e75f458e40a962e54f8792d3fdef2b8/ReadableRH/Host/MeasurableGchi.lean)
+- `measure-dynamics`: [`ReadableRH/Window/MeasurableGchi.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/4b02c0170e75f458e40a962e54f8792d3fdef2b8/ReadableRH/Window/MeasurableGchi.lean)
+- `measure-dynamics`: [`corollaries/RellichKondrachov/MeasureTheory/Function/LpSpace/Restrict.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/4b02c0170e75f458e40a962e54f8792d3fdef2b8/corollaries/RellichKondrachov/MeasureTheory/Function/LpSpace/Restrict.lean)
+- `number-theory`: [`ReadableRH/GoldbachFamilies.lean`](https://github.com/anaxia-research/liouville-energy-rh/blob/4b02c0170e75f458e40a962e54f8792d3fdef2b8/ReadableRH/GoldbachFamilies.lean)

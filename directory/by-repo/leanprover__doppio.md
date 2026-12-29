@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `519cff12133ef034313107a7b46c8822be52f905`
 - **Formal Proof Files:** `10,205` (out of `11,030` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__doppio.jsonl.gz` (92.0 KB)
-- **Upstream Git Size:** `62.54 MB` | **Stars:** `57` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `62.54 MB` | **Stars:** `65` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-25T00:31:58Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Ming-Research/Whitefoot
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3900b190c58f32754b3be1863e91b4fcbef9223c`
-- **Formal Proof Files:** `2,573` (out of `14,980` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/Ming-Research__Whitefoot.jsonl.gz` (25.7 KB)
-- **Upstream Git Size:** `452.16 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:32:04Z`
+- **Pinned Commit (`main`):** `2a7ec5b1c691debc3fb49bd22cbb7d11f4b7f3fa`
+- **Formal Proof Files:** `2,967` (out of `15,462` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/Ming-Research__Whitefoot.jsonl.gz` (29.6 KB)
+- **Upstream Git Size:** `456.82 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:17:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,10 +18,10 @@ python3 scripts/gigalean.py fetch Ming-Research/Whitefoot --dest .cache/checkout
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 2,497 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 2,881 |
 | [`algebra`](../by-domain/algebra.md) | 24 |
+| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 24 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 14 |
-| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 14 |
 | [`analysis`](../by-domain/analysis.md) | 9 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 4 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 4 |
@@ -33,10 +33,10 @@ python3 scripts/gigalean.py fetch Ming-Research/Whitefoot --dest .cache/checkout
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `proof` | 2,474 |
+| `formalized-papers-general` | `proof` | 2,858 |
+| `measure-dynamics` | `proof` | 24 |
 | `algebra` | `proof` | 24 |
 | `formalized-papers-general` | `research` | 22 |
-| `measure-dynamics` | `proof` | 14 |
 | `combinatorics` | `proof` | 14 |
 | `analysis` | `proof` | 9 |
 | `computer-science-verification` | `proof` | 4 |
@@ -50,21 +50,21 @@ python3 scripts/gigalean.py fetch Ming-Research/Whitefoot --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proof/Fixtures/ModuleLocality.lean`](https://github.com/Ming-Research/Whitefoot/blob/3900b190c58f32754b3be1863e91b4fcbef9223c/proof/Fixtures/ModuleLocality.lean)
-- `algebra`: [`proof/Fixtures/ModuleStatements.lean`](https://github.com/Ming-Research/Whitefoot/blob/3900b190c58f32754b3be1863e91b4fcbef9223c/proof/Fixtures/ModuleStatements.lean)
-- `algebra`: [`proof/Fixtures/ModuleVerdicts.lean`](https://github.com/Ming-Research/Whitefoot/blob/3900b190c58f32754b3be1863e91b4fcbef9223c/proof/Fixtures/ModuleVerdicts.lean)
-- `algebraic-geometry`: [`proof/Whitefoot/FirstCaseProof/DivisorRead.lean`](https://github.com/Ming-Research/Whitefoot/blob/3900b190c58f32754b3be1863e91b4fcbef9223c/proof/Whitefoot/FirstCaseProof/DivisorRead.lean)
-- `analysis`: [`proof/Whitefoot/CallProof/MemberHolderAccess.lean`](https://github.com/Ming-Research/Whitefoot/blob/3900b190c58f32754b3be1863e91b4fcbef9223c/proof/Whitefoot/CallProof/MemberHolderAccess.lean)
-- `analysis`: [`proof/Whitefoot/CallProof/MemberHolderLayers.lean`](https://github.com/Ming-Research/Whitefoot/blob/3900b190c58f32754b3be1863e91b4fcbef9223c/proof/Whitefoot/CallProof/MemberHolderLayers.lean)
-- `analysis`: [`proof/Whitefoot/CallProof/MemberHolderStates.lean`](https://github.com/Ming-Research/Whitefoot/blob/3900b190c58f32754b3be1863e91b4fcbef9223c/proof/Whitefoot/CallProof/MemberHolderStates.lean)
-- `combinatorics`: [`proof/Fixtures/GraphReader.lean`](https://github.com/Ming-Research/Whitefoot/blob/3900b190c58f32754b3be1863e91b4fcbef9223c/proof/Fixtures/GraphReader.lean)
-- `combinatorics`: [`proof/Whitefoot/CallProof/Graph.lean`](https://github.com/Ming-Research/Whitefoot/blob/3900b190c58f32754b3be1863e91b4fcbef9223c/proof/Whitefoot/CallProof/Graph.lean)
-- `combinatorics`: [`proof/Whitefoot/CarriedLimitGraph.lean`](https://github.com/Ming-Research/Whitefoot/blob/3900b190c58f32754b3be1863e91b4fcbef9223c/proof/Whitefoot/CarriedLimitGraph.lean)
-- `computer-science-verification`: [`proof/Fixtures/Fragment/Lexer.lean`](https://github.com/Ming-Research/Whitefoot/blob/3900b190c58f32754b3be1863e91b4fcbef9223c/proof/Fixtures/Fragment/Lexer.lean)
-- `computer-science-verification`: [`proof/Fixtures/Fragment/Parser.lean`](https://github.com/Ming-Research/Whitefoot/blob/3900b190c58f32754b3be1863e91b4fcbef9223c/proof/Fixtures/Fragment/Parser.lean)
-- `computer-science-verification`: [`proof/Whitefoot/Lexer.lean`](https://github.com/Ming-Research/Whitefoot/blob/3900b190c58f32754b3be1863e91b4fcbef9223c/proof/Whitefoot/Lexer.lean)
-- `formalized-papers-general`: [`.github/proof-cache-modules.lean`](https://github.com/Ming-Research/Whitefoot/blob/3900b190c58f32754b3be1863e91b4fcbef9223c/.github/proof-cache-modules.lean)
-- `formalized-papers-general`: [`proof/Cases.lean`](https://github.com/Ming-Research/Whitefoot/blob/3900b190c58f32754b3be1863e91b4fcbef9223c/proof/Cases.lean)
-- `formalized-papers-general`: [`proof/Coverage.lean`](https://github.com/Ming-Research/Whitefoot/blob/3900b190c58f32754b3be1863e91b4fcbef9223c/proof/Coverage.lean)
-- `geometry-topology`: [`proof/Whitefoot/DerivationProof/Affine.lean`](https://github.com/Ming-Research/Whitefoot/blob/3900b190c58f32754b3be1863e91b4fcbef9223c/proof/Whitefoot/DerivationProof/Affine.lean)
-- `hardware-circuits-zk`: [`proof/Whitefoot/ConcurrencyProof/MemberLineage/Lookup.lean`](https://github.com/Ming-Research/Whitefoot/blob/3900b190c58f32754b3be1863e91b4fcbef9223c/proof/Whitefoot/ConcurrencyProof/MemberLineage/Lookup.lean)
+- `algebra`: [`proof/Fixtures/ModuleLocality.lean`](https://github.com/Ming-Research/Whitefoot/blob/2a7ec5b1c691debc3fb49bd22cbb7d11f4b7f3fa/proof/Fixtures/ModuleLocality.lean)
+- `algebra`: [`proof/Fixtures/ModuleStatements.lean`](https://github.com/Ming-Research/Whitefoot/blob/2a7ec5b1c691debc3fb49bd22cbb7d11f4b7f3fa/proof/Fixtures/ModuleStatements.lean)
+- `algebra`: [`proof/Fixtures/ModuleVerdicts.lean`](https://github.com/Ming-Research/Whitefoot/blob/2a7ec5b1c691debc3fb49bd22cbb7d11f4b7f3fa/proof/Fixtures/ModuleVerdicts.lean)
+- `algebraic-geometry`: [`proof/Whitefoot/FirstCaseProof/DivisorRead.lean`](https://github.com/Ming-Research/Whitefoot/blob/2a7ec5b1c691debc3fb49bd22cbb7d11f4b7f3fa/proof/Whitefoot/FirstCaseProof/DivisorRead.lean)
+- `analysis`: [`proof/Whitefoot/CallProof/MemberHolderAccess.lean`](https://github.com/Ming-Research/Whitefoot/blob/2a7ec5b1c691debc3fb49bd22cbb7d11f4b7f3fa/proof/Whitefoot/CallProof/MemberHolderAccess.lean)
+- `analysis`: [`proof/Whitefoot/CallProof/MemberHolderLayers.lean`](https://github.com/Ming-Research/Whitefoot/blob/2a7ec5b1c691debc3fb49bd22cbb7d11f4b7f3fa/proof/Whitefoot/CallProof/MemberHolderLayers.lean)
+- `analysis`: [`proof/Whitefoot/CallProof/MemberHolderStates.lean`](https://github.com/Ming-Research/Whitefoot/blob/2a7ec5b1c691debc3fb49bd22cbb7d11f4b7f3fa/proof/Whitefoot/CallProof/MemberHolderStates.lean)
+- `combinatorics`: [`proof/Fixtures/GraphReader.lean`](https://github.com/Ming-Research/Whitefoot/blob/2a7ec5b1c691debc3fb49bd22cbb7d11f4b7f3fa/proof/Fixtures/GraphReader.lean)
+- `combinatorics`: [`proof/Whitefoot/CallProof/Graph.lean`](https://github.com/Ming-Research/Whitefoot/blob/2a7ec5b1c691debc3fb49bd22cbb7d11f4b7f3fa/proof/Whitefoot/CallProof/Graph.lean)
+- `combinatorics`: [`proof/Whitefoot/CarriedLimitGraph.lean`](https://github.com/Ming-Research/Whitefoot/blob/2a7ec5b1c691debc3fb49bd22cbb7d11f4b7f3fa/proof/Whitefoot/CarriedLimitGraph.lean)
+- `computer-science-verification`: [`proof/Fixtures/Fragment/Lexer.lean`](https://github.com/Ming-Research/Whitefoot/blob/2a7ec5b1c691debc3fb49bd22cbb7d11f4b7f3fa/proof/Fixtures/Fragment/Lexer.lean)
+- `computer-science-verification`: [`proof/Fixtures/Fragment/Parser.lean`](https://github.com/Ming-Research/Whitefoot/blob/2a7ec5b1c691debc3fb49bd22cbb7d11f4b7f3fa/proof/Fixtures/Fragment/Parser.lean)
+- `computer-science-verification`: [`proof/Whitefoot/Lexer.lean`](https://github.com/Ming-Research/Whitefoot/blob/2a7ec5b1c691debc3fb49bd22cbb7d11f4b7f3fa/proof/Whitefoot/Lexer.lean)
+- `formalized-papers-general`: [`.github/proof-cache-modules.lean`](https://github.com/Ming-Research/Whitefoot/blob/2a7ec5b1c691debc3fb49bd22cbb7d11f4b7f3fa/.github/proof-cache-modules.lean)
+- `formalized-papers-general`: [`proof/Cases.lean`](https://github.com/Ming-Research/Whitefoot/blob/2a7ec5b1c691debc3fb49bd22cbb7d11f4b7f3fa/proof/Cases.lean)
+- `formalized-papers-general`: [`proof/Coverage.lean`](https://github.com/Ming-Research/Whitefoot/blob/2a7ec5b1c691debc3fb49bd22cbb7d11f4b7f3fa/proof/Coverage.lean)
+- `geometry-topology`: [`proof/Whitefoot/DerivationProof/Affine.lean`](https://github.com/Ming-Research/Whitefoot/blob/2a7ec5b1c691debc3fb49bd22cbb7d11f4b7f3fa/proof/Whitefoot/DerivationProof/Affine.lean)
+- `hardware-circuits-zk`: [`proof/Whitefoot/ConcurrencyProof/MemberLineage/Lookup.lean`](https://github.com/Ming-Research/Whitefoot/blob/2a7ec5b1c691debc3fb49bd22cbb7d11f4b7f3fa/proof/Whitefoot/ConcurrencyProof/MemberLineage/Lookup.lean)
