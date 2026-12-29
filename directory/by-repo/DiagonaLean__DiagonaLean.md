@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DiagonaLean/DiagonaLean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e80a7007aea8cb2c791b0281dc338a22c5a1ea6c`
+- **Pinned Commit (`main`):** `082d1fb083ff67c4825206ced3dd9218c5d74719`
 - **Formal Proof Files:** `343` (out of `432` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DiagonaLean__DiagonaLean.jsonl.gz` (4.4 KB)
-- **Upstream Git Size:** `889.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T01:29:09Z`
+- **Upstream Git Size:** `891.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T06:24:58Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -52,21 +52,21 @@ python3 scripts/gigalean.py fetch DiagonaLean/DiagonaLean --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`DiagonaLean/Foundations/KleeneAlgebra/Between.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/e80a7007aea8cb2c791b0281dc338a22c5a1ea6c/DiagonaLean/Foundations/KleeneAlgebra/Between.lean)
-- `algebra`: [`DiagonaLean/Foundations/KleeneAlgebra/BinarySubst.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/e80a7007aea8cb2c791b0281dc338a22c5a1ea6c/DiagonaLean/Foundations/KleeneAlgebra/BinarySubst.lean)
-- `algebra`: [`DiagonaLean/Foundations/KleeneAlgebra/BoolCode.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/e80a7007aea8cb2c791b0281dc338a22c5a1ea6c/DiagonaLean/Foundations/KleeneAlgebra/BoolCode.lean)
-- `category-theory`: [`DiagonaLean/Foundations/Codes/Functor.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/e80a7007aea8cb2c791b0281dc338a22c5a1ea6c/DiagonaLean/Foundations/Codes/Functor.lean)
-- `computer-science-verification`: [`DiagonaLean/Foundations/Computability/CanonRace.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/e80a7007aea8cb2c791b0281dc338a22c5a1ea6c/DiagonaLean/Foundations/Computability/CanonRace.lean)
-- `computer-science-verification`: [`DiagonaLean/Foundations/Computability/CoHalt.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/e80a7007aea8cb2c791b0281dc338a22c5a1ea6c/DiagonaLean/Foundations/Computability/CoHalt.lean)
-- `computer-science-verification`: [`DiagonaLean/Foundations/Computability/CodeSim.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/e80a7007aea8cb2c791b0281dc338a22c5a1ea6c/DiagonaLean/Foundations/Computability/CodeSim.lean)
-- `formalized-papers-general`: [`DiagonaLean.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/e80a7007aea8cb2c791b0281dc338a22c5a1ea6c/DiagonaLean.lean)
-- `formalized-papers-general`: [`DiagonaLean/Correspondence/MPCP/AlphabetLift.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/e80a7007aea8cb2c791b0281dc338a22c5a1ea6c/DiagonaLean/Correspondence/MPCP/AlphabetLift.lean)
-- `formalized-papers-general`: [`DiagonaLean/Correspondence/MPCP/Basic.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/e80a7007aea8cb2c791b0281dc338a22c5a1ea6c/DiagonaLean/Correspondence/MPCP/Basic.lean)
-- `information-game-theory`: [`DiagonaLean/Games/MatrixGame/Basic.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/e80a7007aea8cb2c791b0281dc338a22c5a1ea6c/DiagonaLean/Games/MatrixGame/Basic.lean)
-- `information-game-theory`: [`DiagonaLean/Games/MatrixGame/RE.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/e80a7007aea8cb2c791b0281dc338a22c5a1ea6c/DiagonaLean/Games/MatrixGame/RE.lean)
-- `information-game-theory`: [`DiagonaLean/Games/MatrixGame/Reductions/MatMort_to_MatrixGame.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/e80a7007aea8cb2c791b0281dc338a22c5a1ea6c/DiagonaLean/Games/MatrixGame/Reductions/MatMort_to_MatrixGame.lean)
-- `linear-representation`: [`DiagonaLean/Degrees/Matrices.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/e80a7007aea8cb2c791b0281dc338a22c5a1ea6c/DiagonaLean/Degrees/Matrices.lean)
-- `linear-representation`: [`DiagonaLean/Matrices/MatMort/Basic.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/e80a7007aea8cb2c791b0281dc338a22c5a1ea6c/DiagonaLean/Matrices/MatMort/Basic.lean)
-- `linear-representation`: [`DiagonaLean/Matrices/MatMort/Primrec.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/e80a7007aea8cb2c791b0281dc338a22c5a1ea6c/DiagonaLean/Matrices/MatMort/Primrec.lean)
-- `logic-foundations`: [`DiagonaLean/Foundations/CombinatoryLogic/Code.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/e80a7007aea8cb2c791b0281dc338a22c5a1ea6c/DiagonaLean/Foundations/CombinatoryLogic/Code.lean)
-- `logic-foundations`: [`DiagonaLean/Foundations/CombinatoryLogic/Conv.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/e80a7007aea8cb2c791b0281dc338a22c5a1ea6c/DiagonaLean/Foundations/CombinatoryLogic/Conv.lean)
+- `algebra`: [`DiagonaLean/Foundations/KleeneAlgebra/Between.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/082d1fb083ff67c4825206ced3dd9218c5d74719/DiagonaLean/Foundations/KleeneAlgebra/Between.lean)
+- `algebra`: [`DiagonaLean/Foundations/KleeneAlgebra/BinarySubst.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/082d1fb083ff67c4825206ced3dd9218c5d74719/DiagonaLean/Foundations/KleeneAlgebra/BinarySubst.lean)
+- `algebra`: [`DiagonaLean/Foundations/KleeneAlgebra/BoolCode.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/082d1fb083ff67c4825206ced3dd9218c5d74719/DiagonaLean/Foundations/KleeneAlgebra/BoolCode.lean)
+- `category-theory`: [`DiagonaLean/Foundations/Codes/Functor.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/082d1fb083ff67c4825206ced3dd9218c5d74719/DiagonaLean/Foundations/Codes/Functor.lean)
+- `computer-science-verification`: [`DiagonaLean/Foundations/Computability/CanonRace.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/082d1fb083ff67c4825206ced3dd9218c5d74719/DiagonaLean/Foundations/Computability/CanonRace.lean)
+- `computer-science-verification`: [`DiagonaLean/Foundations/Computability/CoHalt.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/082d1fb083ff67c4825206ced3dd9218c5d74719/DiagonaLean/Foundations/Computability/CoHalt.lean)
+- `computer-science-verification`: [`DiagonaLean/Foundations/Computability/CodeSim.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/082d1fb083ff67c4825206ced3dd9218c5d74719/DiagonaLean/Foundations/Computability/CodeSim.lean)
+- `formalized-papers-general`: [`DiagonaLean.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/082d1fb083ff67c4825206ced3dd9218c5d74719/DiagonaLean.lean)
+- `formalized-papers-general`: [`DiagonaLean/Correspondence/MPCP/AlphabetLift.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/082d1fb083ff67c4825206ced3dd9218c5d74719/DiagonaLean/Correspondence/MPCP/AlphabetLift.lean)
+- `formalized-papers-general`: [`DiagonaLean/Correspondence/MPCP/Basic.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/082d1fb083ff67c4825206ced3dd9218c5d74719/DiagonaLean/Correspondence/MPCP/Basic.lean)
+- `information-game-theory`: [`DiagonaLean/Games/MatrixGame/Basic.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/082d1fb083ff67c4825206ced3dd9218c5d74719/DiagonaLean/Games/MatrixGame/Basic.lean)
+- `information-game-theory`: [`DiagonaLean/Games/MatrixGame/RE.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/082d1fb083ff67c4825206ced3dd9218c5d74719/DiagonaLean/Games/MatrixGame/RE.lean)
+- `information-game-theory`: [`DiagonaLean/Games/MatrixGame/Reductions/MatMort_to_MatrixGame.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/082d1fb083ff67c4825206ced3dd9218c5d74719/DiagonaLean/Games/MatrixGame/Reductions/MatMort_to_MatrixGame.lean)
+- `linear-representation`: [`DiagonaLean/Degrees/Matrices.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/082d1fb083ff67c4825206ced3dd9218c5d74719/DiagonaLean/Degrees/Matrices.lean)
+- `linear-representation`: [`DiagonaLean/Matrices/MatMort/Basic.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/082d1fb083ff67c4825206ced3dd9218c5d74719/DiagonaLean/Matrices/MatMort/Basic.lean)
+- `linear-representation`: [`DiagonaLean/Matrices/MatMort/Primrec.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/082d1fb083ff67c4825206ced3dd9218c5d74719/DiagonaLean/Matrices/MatMort/Primrec.lean)
+- `logic-foundations`: [`DiagonaLean/Foundations/CombinatoryLogic/Code.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/082d1fb083ff67c4825206ced3dd9218c5d74719/DiagonaLean/Foundations/CombinatoryLogic/Code.lean)
+- `logic-foundations`: [`DiagonaLean/Foundations/CombinatoryLogic/Conv.lean`](https://github.com/DiagonaLean/DiagonaLean/blob/082d1fb083ff67c4825206ced3dd9218c5d74719/DiagonaLean/Foundations/CombinatoryLogic/Conv.lean)
