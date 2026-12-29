@@ -1,6 +1,6 @@
 {
-  "checked_at_utc": "2026-12-28T18:40:56Z",
-  "reference_count": 3163,
+  "checked_at_utc": "2026-12-29T01:04:08Z",
+  "reference_count": 3218,
   "repositories": [
     {
       "full_name": "0thernes/erdos-142-atlas",
@@ -61,6 +61,19 @@
       "overlaps": "nil-commits/maynardlean4",
       "reference_sha": "565f83c8c37013a4d52bad28b596e5f30123e0a3",
       "estimated_jaccard": 0.890625
+    },
+    {
+      "full_name": "BenFrohman/ns-tether-conditional-regularity-lean",
+      "head_sha": "fd84e350fe6a083dd2958e0b7e972f0317dcb8e1",
+      "status": "duplicate",
+      "default_branch": "main",
+      "stars": 1,
+      "pushed_at": "2026-12-28T22:06:55Z",
+      "formal_files": 115,
+      "distinct_files": 104,
+      "source_files": 104,
+      "duplicate_of": "BenFrohman/NS_Millennium_Proof",
+      "reference_sha": "fd84e350fe6a083dd2958e0b7e972f0317dcb8e1"
     },
     {
       "full_name": "Beneficial-AI-Foundation/grh-compact",
@@ -136,17 +149,6 @@
       "formal_files": 1613,
       "distinct_files": 1002,
       "source_files": 988
-    },
-    {
-      "full_name": "DreamingOfClouds/collatz-ray40-witness",
-      "head_sha": "52ac81a9609ff04811c9f9866d06b0b26560fe8f",
-      "status": "below_threshold",
-      "default_branch": "main",
-      "stars": 0,
-      "pushed_at": "2026-12-14T00:01:33Z",
-      "formal_files": 296,
-      "distinct_files": 294,
-      "source_files": 294
     },
     {
       "full_name": "FilSid/LeanGeometry",
@@ -232,17 +234,17 @@
     },
     {
       "full_name": "Layr-Labs/ecdsafail-lean",
-      "head_sha": "78b7a2d1cc9bd61b60b5e8c979f12f54840200f6",
+      "head_sha": "716cb14d5afb41d39b8739c2c36689b638cbeb26",
       "status": "review_overlap",
       "default_branch": "master",
       "stars": 1,
-      "pushed_at": "2026-12-28T17:53:24Z",
+      "pushed_at": "2026-12-28T23:05:30Z",
       "formal_files": 1588,
       "distinct_files": 1588,
       "source_files": 1588,
       "overlaps": "VerifiedQC/ECDSAAdd",
       "reference_sha": "bea18783e4274c82631606edcaac969477907715",
-      "estimated_jaccard": 0.984375
+      "estimated_jaccard": 1.0
     },
     {
       "full_name": "LucDuponcheelAtGitHub/formal-conjectures",
@@ -397,17 +399,6 @@
       "formal_files": 61125,
       "distinct_files": 7169,
       "source_files": 7004
-    },
-    {
-      "full_name": "SofiaSL/ellipsoid_CLT",
-      "head_sha": "4730c1230c23c3c0d2b0d5e6f2ccaf3c96c2ec9d",
-      "status": "below_threshold",
-      "default_branch": "main",
-      "stars": 1,
-      "pushed_at": "2026-12-21T02:44:18Z",
-      "formal_files": 550,
-      "distinct_files": 550,
-      "source_files": 550
     },
     {
       "full_name": "The-UOR-Foundation-Archive/f1",
@@ -753,16 +744,16 @@
     },
     {
       "full_name": "dtq1997/polygon-dissection",
-      "head_sha": "90d3b09226c2cd14642e6bd63b04531fb8e2acf4",
+      "head_sha": "a9b9c12abca36a8688124c58022606ac1e5c1341",
       "status": "duplicate",
       "default_branch": "main",
-      "stars": 7,
-      "pushed_at": "2026-12-28T15:42:04Z",
+      "stars": 15,
+      "pushed_at": "2026-12-28T23:09:34Z",
       "formal_files": 660,
       "distinct_files": 660,
       "source_files": 660,
       "duplicate_of": "dtq1997/regular-polygons-in-four",
-      "reference_sha": "90d3b09226c2cd14642e6bd63b04531fb8e2acf4"
+      "reference_sha": "a9b9c12abca36a8688124c58022606ac1e5c1341"
     },
     {
       "full_name": "edemaine/lean-rubik",
@@ -774,17 +765,6 @@
       "formal_files": 1349,
       "distinct_files": 1349,
       "source_files": 1349
-    },
-    {
-      "full_name": "elihu3tz/ring_of_alefbet",
-      "head_sha": "c420b000e588524a2e0ff571a54aaa16915aac4e",
-      "status": "below_threshold",
-      "default_branch": "@elihu3tz",
-      "stars": 1,
-      "pushed_at": "2026-12-22T11:36:13Z",
-      "formal_files": 82,
-      "distinct_files": 15,
-      "source_files": 15
     },
     {
       "full_name": "ethereum/lean-sphincs-specs",
@@ -871,7 +851,7 @@
       "status": "duplicate",
       "default_branch": "main",
       "stars": 71,
-      "pushed_at": "2026-12-28T17:22:46Z",
+      "pushed_at": "2026-12-28T21:07:06Z",
       "formal_files": 2224,
       "distinct_files": 2224,
       "source_files": 2224,
@@ -900,7 +880,7 @@
       "distinct_files": 8683,
       "source_files": 8649,
       "overlaps": "leanprover/lean4",
-      "reference_sha": "73156decf42ed8d1ebb74cc5bdba1f60f9cbcd8b",
+      "reference_sha": "d3bf6e3a6a61e33e21410842edd62918cc5b4741",
       "estimated_jaccard": 1.0
     },
     {
@@ -914,7 +894,7 @@
       "distinct_files": 8683,
       "source_files": 8649,
       "overlaps": "leanprover/lean4",
-      "reference_sha": "73156decf42ed8d1ebb74cc5bdba1f60f9cbcd8b",
+      "reference_sha": "d3bf6e3a6a61e33e21410842edd62918cc5b4741",
       "estimated_jaccard": 1.0
     },
     {
@@ -965,7 +945,7 @@
       "formal_files": 27952,
       "distinct_files": 27025,
       "source_files": 27025,
-      "failed_rechecks": 55
+      "failed_rechecks": 56
     },
     {
       "full_name": "huaxiin/huaxin_math_lab",
@@ -994,17 +974,17 @@
     },
     {
       "full_name": "idrees2516/binary-jolt-standalone",
-      "head_sha": "c514f9149e15be56dff7fb40cbd741c03c737c30",
+      "head_sha": "b8da761088d2f2493abd8a7f072eb4b3ce782178",
       "status": "review_overlap",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-28T06:40:00Z",
+      "pushed_at": "2026-12-28T22:29:58Z",
       "formal_files": 3091,
       "distinct_files": 3091,
       "source_files": 2976,
       "overlaps": "a16z/binary-jolt",
-      "reference_sha": "7be08c8b047ab9a5495ee3fb35e0339cb7cffcb9",
-      "estimated_jaccard": 0.921875
+      "reference_sha": "ccbd827b1d53a8a88b830e36886ff0c5baeeaf9d",
+      "estimated_jaccard": 0.953125
     },
     {
       "full_name": "jamesyc/OpenTuring",
@@ -1079,16 +1059,16 @@
     },
     {
       "full_name": "latticedefect/unified-field-lean",
-      "head_sha": "2c4d1f646ac7b1c434b47ccde9f798cdfec7529d",
+      "head_sha": "9962652a98f8980cf7eb31a92042fc0c61a9ad7f",
       "status": "duplicate",
       "default_branch": "main",
-      "stars": 2,
-      "pushed_at": "2026-12-28T18:12:35Z",
-      "formal_files": 101504,
-      "distinct_files": 86262,
-      "source_files": 70583,
+      "stars": 3,
+      "pushed_at": "2026-12-28T18:57:14Z",
+      "formal_files": 122168,
+      "distinct_files": 106871,
+      "source_files": 91177,
       "duplicate_of": "latticedefect/rh-lean",
-      "reference_sha": "f67a493d7e558c6df59b457a3e9e0aa003bd9e8f"
+      "reference_sha": "9962652a98f8980cf7eb31a92042fc0c61a9ad7f"
     },
     {
       "full_name": "lfglabs-dev/lean-ui",
@@ -1113,17 +1093,6 @@
       "formal_files": 1195,
       "distinct_files": 1190,
       "source_files": 1188
-    },
-    {
-      "full_name": "lukasliehr/Thomson-16-Points",
-      "head_sha": "094168ed9815742b62607a49b38f8a9c9fc9f3be",
-      "status": "below_threshold",
-      "default_branch": "main",
-      "stars": 0,
-      "pushed_at": "2026-12-14T22:04:16Z",
-      "formal_files": 9015,
-      "distinct_files": 9015,
-      "source_files": 9015
     },
     {
       "full_name": "lukasliehr/Thomson-18-Points",
@@ -1244,16 +1213,17 @@
     },
     {
       "full_name": "momota1029/yuami",
-      "head_sha": "ad24ad375922f3259576b1bdf9e277ab47bdc492",
-      "status": "duplicate",
+      "head_sha": "1bc8a976fdc1a2d93c1b26cc44b4a96f1f55bed5",
+      "status": "review_overlap",
       "default_branch": "main",
       "stars": 7,
-      "pushed_at": "2026-12-28T18:13:40Z",
-      "formal_files": 3339,
-      "distinct_files": 3339,
-      "source_files": 3339,
-      "duplicate_of": "momota1029/yulang",
-      "reference_sha": "ad24ad375922f3259576b1bdf9e277ab47bdc492"
+      "pushed_at": "2026-12-29T00:28:23Z",
+      "formal_files": 3378,
+      "distinct_files": 3378,
+      "source_files": 3378,
+      "overlaps": "momota1029/yulang",
+      "reference_sha": "2b6e0a0cfd8c77b6629f68b9ef1cbbccc3c0fdb6",
+      "estimated_jaccard": 1.0
     },
     {
       "full_name": "pawelmalmyga-ai/EndpointCoordinate",
@@ -1366,16 +1336,16 @@
     },
     {
       "full_name": "signal-y-observatory/affinity-affine-mapper",
-      "head_sha": "3a6e10116fc005dddfe327a29b8e31102f2893d1",
+      "head_sha": "2a6374f0d2642c43390f43f3ecdcc645470f8b07",
       "status": "duplicate",
       "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-28T18:12:34Z",
+      "pushed_at": "2026-12-28T18:41:46Z",
       "formal_files": 796,
       "distinct_files": 796,
       "source_files": 689,
       "duplicate_of": "signal-y-observatory/signal-y-observatory",
-      "reference_sha": "3a6e10116fc005dddfe327a29b8e31102f2893d1"
+      "reference_sha": "2a6374f0d2642c43390f43f3ecdcc645470f8b07"
     },
     {
       "full_name": "sortforge/sortforge",
@@ -1498,16 +1468,16 @@
     },
     {
       "full_name": "swva-technologies/seLe4n",
-      "head_sha": "89a721544fb7f9507cc6c0aaad39cd793a6c63c6",
+      "head_sha": "041a16f92017ec703a86d91cf476c454ce8c2f2a",
       "status": "duplicate",
       "default_branch": "main",
       "stars": 26,
-      "pushed_at": "2026-12-28T18:08:49Z",
-      "formal_files": 862,
-      "distinct_files": 862,
-      "source_files": 862,
+      "pushed_at": "2026-12-29T00:19:26Z",
+      "formal_files": 897,
+      "distinct_files": 897,
+      "source_files": 897,
       "duplicate_of": "hatter6822/seLe4n",
-      "reference_sha": "89a721544fb7f9507cc6c0aaad39cd793a6c63c6"
+      "reference_sha": "041a16f92017ec703a86d91cf476c454ce8c2f2a"
     },
     {
       "full_name": "tavisrudd/othello",
@@ -1553,7 +1523,7 @@
       "distinct_files": 1737,
       "source_files": 1737,
       "duplicate_of": "73is37backwards/loose-ends",
-      "reference_sha": "46abde9653866ed8dfa286dabbb4c304a957921f"
+      "reference_sha": "94419c829668672cef6ab34722eac417fb774c72"
     },
     {
       "full_name": "vonoetall/hrsbf-bent-verification",
@@ -1581,16 +1551,17 @@
     },
     {
       "full_name": "wyve-lang/wyve",
-      "head_sha": "21ae1d4414e3b55a6302a8bff79ca3f180a2fd4d",
-      "status": "duplicate",
+      "head_sha": "5c66c1e94218112c35e6dd8a770c8a548f04520b",
+      "status": "review_overlap",
       "default_branch": "develop",
       "stars": 1,
-      "pushed_at": "2026-12-28T16:47:39Z",
-      "formal_files": 65,
-      "distinct_files": 65,
-      "source_files": 65,
-      "duplicate_of": "O6lvl4/wyve",
-      "reference_sha": "21ae1d4414e3b55a6302a8bff79ca3f180a2fd4d"
+      "pushed_at": "2026-12-29T00:33:14Z",
+      "formal_files": 71,
+      "distinct_files": 71,
+      "source_files": 71,
+      "overlaps": "O6lvl4/wyve",
+      "reference_sha": "73f167c64214486c41fccf5c1950cdbcb680ac70",
+      "estimated_jaccard": 0.875
     },
     {
       "full_name": "yang-mills-group/YM",

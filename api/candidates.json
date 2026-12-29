@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-28T18:46:32Z",
+  "checked_at_utc": "2026-12-29T01:10:11Z",
   "lookback_days": 14,
-  "candidate_count": 53,
+  "candidate_count": 54,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -190,6 +190,31 @@
       "head_sha": "77f33c76d9acd8169c3033f65edb323342866af5"
     },
     {
+      "full_name": "momota1029/yuami",
+      "html_url": "https://github.com/momota1029/yuami",
+      "default_branch": "main",
+      "stars": 7,
+      "pushed_at": "2026-12-29T00:28:23Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "content_screen": {
+        "full_name": "momota1029/yuami",
+        "head_sha": "1bc8a976fdc1a2d93c1b26cc44b4a96f1f55bed5",
+        "status": "review_overlap",
+        "default_branch": "main",
+        "stars": 7,
+        "pushed_at": "2026-12-29T00:28:23Z",
+        "formal_files": 3378,
+        "distinct_files": 3378,
+        "source_files": 3378,
+        "overlaps": "momota1029/yulang",
+        "reference_sha": "2b6e0a0cfd8c77b6629f68b9ef1cbbccc3c0fdb6",
+        "estimated_jaccard": 1.0
+      },
+      "head_sha": "1bc8a976fdc1a2d93c1b26cc44b4a96f1f55bed5"
+    },
+    {
       "full_name": "leaf-qlang/Alef",
       "html_url": "https://github.com/leaf-qlang/Alef",
       "stars": 3,
@@ -256,6 +281,17 @@
       "head_sha": "963485704e0087ddb1d3c99ca18cd7293ff8f0c1"
     },
     {
+      "full_name": "leochlon/full-distance-bb-lean",
+      "html_url": "https://github.com/leochlon/full-distance-bb-lean",
+      "stars": 2,
+      "default_branch": "main",
+      "pushed_at": "2026-12-16T15:53:32Z",
+      "description": "Lean theorems: full circuit-level distance for gross and two-gross code syndrome extraction",
+      "suggested_domain": "hardware-circuits-zk",
+      "discovery_source": "github_search",
+      "head_sha": "7583c7b356fb837e9d3c5e14358b39ad2acf2207"
+    },
+    {
       "full_name": "vitornegromonte/LeanJAX",
       "html_url": "https://github.com/vitornegromonte/LeanJAX",
       "stars": 2,
@@ -311,17 +347,6 @@
       "head_sha": "2d00d8aa83821fcf94eec3d35f0a96bf6e33b595"
     },
     {
-      "full_name": "lilalittle/asymmetric-tensor",
-      "html_url": "https://github.com/lilalittle/asymmetric-tensor",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-27T15:17:15Z",
-      "description": "Lean 4 formalization of the asymmetric metric-tensor and the thermodynamic equation of state, by Binyamin Tsadik Bair-Mosheh",
-      "suggested_domain": "geometry-topology",
-      "discovery_source": "github_search",
-      "head_sha": "1e07bee2e765b237301ef8e69491dc4f3957f010"
-    },
-    {
       "full_name": "FilSid/LeanGeometry",
       "html_url": "https://github.com/FilSid/LeanGeometry",
       "default_branch": "main",
@@ -345,31 +370,6 @@
         "estimated_jaccard": 0.890625
       },
       "head_sha": "9e547bf38b6d9bc983cf9afde51b6927f2e76054"
-    },
-    {
-      "full_name": "rainwangphy/aftd",
-      "html_url": "https://github.com/rainwangphy/aftd",
-      "default_branch": "master",
-      "stars": 2,
-      "pushed_at": "2026-12-28T15:41:09Z",
-      "description": "",
-      "suggested_domain": "formalized-papers-general",
-      "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "rainwangphy/aftd",
-        "head_sha": "53604a0391a0850308b0ef19993174723a8f6b86",
-        "status": "review_overlap",
-        "default_branch": "master",
-        "stars": 2,
-        "pushed_at": "2026-12-28T15:41:09Z",
-        "formal_files": 29264,
-        "distinct_files": 29264,
-        "source_files": 29264,
-        "overlaps": "rainwangphy/aftd-platform",
-        "reference_sha": "3454a4ffc2f9cc6eac7ee63d3d0c8f2bb91eb443",
-        "estimated_jaccard": 1.0
-      },
-      "head_sha": "53604a0391a0850308b0ef19993174723a8f6b86"
     },
     {
       "full_name": "LucDuponcheelAtGitHub/formal-conjectures",
@@ -447,54 +447,65 @@
       "head_sha": "cc4c08cf352415665141ad4763d84bc5c533d69e"
     },
     {
-      "full_name": "Beneficial-AI-Foundation/grh-compact",
-      "html_url": "https://github.com/Beneficial-AI-Foundation/grh-compact",
-      "default_branch": "master",
+      "full_name": "idrees2516/binary-jolt-standalone",
+      "html_url": "https://github.com/idrees2516/binary-jolt-standalone",
+      "default_branch": "main",
       "stars": 1,
-      "pushed_at": "2026-12-28T09:43:05Z",
+      "pushed_at": "2026-12-28T22:29:58Z",
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
       "content_screen": {
-        "full_name": "Beneficial-AI-Foundation/grh-compact",
-        "head_sha": "7f576335a91e7cf4c13ed04ef6a928f6ad2a3127",
+        "full_name": "idrees2516/binary-jolt-standalone",
+        "head_sha": "b8da761088d2f2493abd8a7f072eb4b3ce782178",
         "status": "review_overlap",
-        "default_branch": "master",
+        "default_branch": "main",
         "stars": 1,
-        "pushed_at": "2026-12-28T09:43:05Z",
-        "formal_files": 798,
-        "distinct_files": 798,
-        "source_files": 798,
-        "overlaps": "gormb/www.aigap.no",
-        "reference_sha": "fc8580a256434db842c47cacb6581a750d228011",
-        "estimated_jaccard": 1.0
+        "pushed_at": "2026-12-28T22:29:58Z",
+        "formal_files": 3091,
+        "distinct_files": 3091,
+        "source_files": 2976,
+        "overlaps": "a16z/binary-jolt",
+        "reference_sha": "ccbd827b1d53a8a88b830e36886ff0c5baeeaf9d",
+        "estimated_jaccard": 0.953125
       },
-      "head_sha": "7f576335a91e7cf4c13ed04ef6a928f6ad2a3127"
+      "head_sha": "b8da761088d2f2493abd8a7f072eb4b3ce782178"
     },
     {
       "full_name": "Layr-Labs/ecdsafail-lean",
       "html_url": "https://github.com/Layr-Labs/ecdsafail-lean",
       "default_branch": "master",
       "stars": 1,
-      "pushed_at": "2026-12-28T17:53:24Z",
+      "pushed_at": "2026-12-28T23:05:30Z",
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
       "content_screen": {
         "full_name": "Layr-Labs/ecdsafail-lean",
-        "head_sha": "78b7a2d1cc9bd61b60b5e8c979f12f54840200f6",
+        "head_sha": "716cb14d5afb41d39b8739c2c36689b638cbeb26",
         "status": "review_overlap",
         "default_branch": "master",
         "stars": 1,
-        "pushed_at": "2026-12-28T17:53:24Z",
+        "pushed_at": "2026-12-28T23:05:30Z",
         "formal_files": 1588,
         "distinct_files": 1588,
         "source_files": 1588,
         "overlaps": "VerifiedQC/ECDSAAdd",
         "reference_sha": "bea18783e4274c82631606edcaac969477907715",
-        "estimated_jaccard": 0.984375
+        "estimated_jaccard": 1.0
       },
-      "head_sha": "78b7a2d1cc9bd61b60b5e8c979f12f54840200f6"
+      "head_sha": "716cb14d5afb41d39b8739c2c36689b638cbeb26"
+    },
+    {
+      "full_name": "wyve-lang/wyve",
+      "html_url": "https://github.com/wyve-lang/wyve",
+      "default_branch": "develop",
+      "stars": 1,
+      "pushed_at": "2026-12-29T00:33:14Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "active_lean",
+      "head_sha": "d6d48d4ff44e4307b2c44f6cfa641732e5768c3a"
     },
     {
       "full_name": "RBarish-UTokyo/PlanarMaxFlow-WordRAM-Lean4",

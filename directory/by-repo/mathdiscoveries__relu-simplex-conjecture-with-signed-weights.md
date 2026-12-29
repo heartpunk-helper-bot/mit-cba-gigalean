@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c79f6d793e47e037df5d77cbe7e0b2d55fbda294`
 - **Formal Proof Files:** `64` (out of `89` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__relu-simplex-conjecture-with-signed-weights.jsonl.gz` (959 B)
-- **Upstream Git Size:** `281.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `467.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T18:01:36Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A sharp simplex bound counting only positive weights in ReLU network compression.
 
