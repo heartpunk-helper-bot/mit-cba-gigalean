@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/formal-math-library/quantum-topology
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf`
-- **Formal Proof Files:** `356,344` (out of `372,922` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `650d67a3ea484c279e568a7a2cb9931f2122419e`
+- **Formal Proof Files:** `356,344` (out of `372,929` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/formal-math-library__quantum-topology__part01.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part02.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part03.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part04.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part05.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part06.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part07.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part08.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part09.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part10.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part11.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part12.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part13.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part14.jsonl.gz`, `index/repos/formal-math-library__quantum-topology__part15.jsonl.gz` (4.16 MB)
-- **Upstream Git Size:** `1.28 GB` | **Stars:** `143` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T18:45:22Z`
+- **Upstream Git Size:** `1.28 GB` | **Stars:** `145` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:03:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch formal-math-library/quantum-topology --dest .c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`library/Canon/AffineGroup/LieAlgebra.lean`](https://github.com/formal-math-library/quantum-topology/blob/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf/library/Canon/AffineGroup/LieAlgebra.lean)
-- `algebra`: [`library/Canon/AffineGroup/LieAlgebra/Sanity.lean`](https://github.com/formal-math-library/quantum-topology/blob/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf/library/Canon/AffineGroup/LieAlgebra/Sanity.lean)
-- `algebra`: [`library/Canon/Alexander/ConwayPolynomial.lean`](https://github.com/formal-math-library/quantum-topology/blob/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf/library/Canon/Alexander/ConwayPolynomial.lean)
-- `algebraic-geometry`: [`library/Canon/AGS/ModuliAlgebra.lean`](https://github.com/formal-math-library/quantum-topology/blob/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf/library/Canon/AGS/ModuliAlgebra.lean)
-- `algebraic-geometry`: [`library/Canon/AGS/ModuliAlgebra/Sanity.lean`](https://github.com/formal-math-library/quantum-topology/blob/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf/library/Canon/AGS/ModuliAlgebra/Sanity.lean)
-- `algebraic-geometry`: [`library/Canon/AffineVariety/AlgebraicSet.lean`](https://github.com/formal-math-library/quantum-topology/blob/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf/library/Canon/AffineVariety/AlgebraicSet.lean)
-- `analysis`: [`library/Canon/Agreement/Hopf/Cauchy/Statements.lean`](https://github.com/formal-math-library/quantum-topology/blob/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf/library/Canon/Agreement/Hopf/Cauchy/Statements.lean)
-- `analysis`: [`library/Canon/Analysis/Asymptotics/Elementary.lean`](https://github.com/formal-math-library/quantum-topology/blob/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf/library/Canon/Analysis/Asymptotics/Elementary.lean)
-- `analysis`: [`library/Canon/Analysis/Asymptotics/Elementary/Sanity.lean`](https://github.com/formal-math-library/quantum-topology/blob/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf/library/Canon/Analysis/Asymptotics/Elementary/Sanity.lean)
-- `category-theory`: [`library/Canon/Agreement/Morita/DoubleDual/Monoidal.lean`](https://github.com/formal-math-library/quantum-topology/blob/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf/library/Canon/Agreement/Morita/DoubleDual/Monoidal.lean)
-- `category-theory`: [`library/Canon/Agreement/Morita/DoubleDual/Monoidal/Sanity.lean`](https://github.com/formal-math-library/quantum-topology/blob/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf/library/Canon/Agreement/Morita/DoubleDual/Monoidal/Sanity.lean)
-- `category-theory`: [`library/Canon/Aliases/CategoryB.lean`](https://github.com/formal-math-library/quantum-topology/blob/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf/library/Canon/Aliases/CategoryB.lean)
-- `combinatorics`: [`library/Canon/Aarhus/Proofs/GraphValue.lean`](https://github.com/formal-math-library/quantum-topology/blob/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf/library/Canon/Aarhus/Proofs/GraphValue.lean)
-- `combinatorics`: [`library/Canon/BarNatan/DottedPlanar.lean`](https://github.com/formal-math-library/quantum-topology/blob/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf/library/Canon/BarNatan/DottedPlanar.lean)
-- `combinatorics`: [`library/Canon/BarNatan/DottedPlanar/Sanity.lean`](https://github.com/formal-math-library/quantum-topology/blob/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf/library/Canon/BarNatan/DottedPlanar/Sanity.lean)
-- `computer-science-verification`: [`library/Canon/Anyon/LineProtocol.lean`](https://github.com/formal-math-library/quantum-topology/blob/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf/library/Canon/Anyon/LineProtocol.lean)
-- `computer-science-verification`: [`library/Canon/Anyon/LineProtocol/Sanity.lean`](https://github.com/formal-math-library/quantum-topology/blob/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf/library/Canon/Anyon/LineProtocol/Sanity.lean)
-- `computer-science-verification`: [`library/Canon/Bordism/Higher/StructureGroup/Proofs/Compression.lean`](https://github.com/formal-math-library/quantum-topology/blob/4934c65b02a1a91fbdcd7ddc4a69bfd1e335ccbf/library/Canon/Bordism/Higher/StructureGroup/Proofs/Compression.lean)
+- `algebra`: [`library/Canon/AffineGroup/LieAlgebra.lean`](https://github.com/formal-math-library/quantum-topology/blob/650d67a3ea484c279e568a7a2cb9931f2122419e/library/Canon/AffineGroup/LieAlgebra.lean)
+- `algebra`: [`library/Canon/AffineGroup/LieAlgebra/Sanity.lean`](https://github.com/formal-math-library/quantum-topology/blob/650d67a3ea484c279e568a7a2cb9931f2122419e/library/Canon/AffineGroup/LieAlgebra/Sanity.lean)
+- `algebra`: [`library/Canon/Alexander/ConwayPolynomial.lean`](https://github.com/formal-math-library/quantum-topology/blob/650d67a3ea484c279e568a7a2cb9931f2122419e/library/Canon/Alexander/ConwayPolynomial.lean)
+- `algebraic-geometry`: [`library/Canon/AGS/ModuliAlgebra.lean`](https://github.com/formal-math-library/quantum-topology/blob/650d67a3ea484c279e568a7a2cb9931f2122419e/library/Canon/AGS/ModuliAlgebra.lean)
+- `algebraic-geometry`: [`library/Canon/AGS/ModuliAlgebra/Sanity.lean`](https://github.com/formal-math-library/quantum-topology/blob/650d67a3ea484c279e568a7a2cb9931f2122419e/library/Canon/AGS/ModuliAlgebra/Sanity.lean)
+- `algebraic-geometry`: [`library/Canon/AffineVariety/AlgebraicSet.lean`](https://github.com/formal-math-library/quantum-topology/blob/650d67a3ea484c279e568a7a2cb9931f2122419e/library/Canon/AffineVariety/AlgebraicSet.lean)
+- `analysis`: [`library/Canon/Agreement/Hopf/Cauchy/Statements.lean`](https://github.com/formal-math-library/quantum-topology/blob/650d67a3ea484c279e568a7a2cb9931f2122419e/library/Canon/Agreement/Hopf/Cauchy/Statements.lean)
+- `analysis`: [`library/Canon/Analysis/Asymptotics/Elementary.lean`](https://github.com/formal-math-library/quantum-topology/blob/650d67a3ea484c279e568a7a2cb9931f2122419e/library/Canon/Analysis/Asymptotics/Elementary.lean)
+- `analysis`: [`library/Canon/Analysis/Asymptotics/Elementary/Sanity.lean`](https://github.com/formal-math-library/quantum-topology/blob/650d67a3ea484c279e568a7a2cb9931f2122419e/library/Canon/Analysis/Asymptotics/Elementary/Sanity.lean)
+- `category-theory`: [`library/Canon/Agreement/Morita/DoubleDual/Monoidal.lean`](https://github.com/formal-math-library/quantum-topology/blob/650d67a3ea484c279e568a7a2cb9931f2122419e/library/Canon/Agreement/Morita/DoubleDual/Monoidal.lean)
+- `category-theory`: [`library/Canon/Agreement/Morita/DoubleDual/Monoidal/Sanity.lean`](https://github.com/formal-math-library/quantum-topology/blob/650d67a3ea484c279e568a7a2cb9931f2122419e/library/Canon/Agreement/Morita/DoubleDual/Monoidal/Sanity.lean)
+- `category-theory`: [`library/Canon/Aliases/CategoryB.lean`](https://github.com/formal-math-library/quantum-topology/blob/650d67a3ea484c279e568a7a2cb9931f2122419e/library/Canon/Aliases/CategoryB.lean)
+- `combinatorics`: [`library/Canon/Aarhus/Proofs/GraphValue.lean`](https://github.com/formal-math-library/quantum-topology/blob/650d67a3ea484c279e568a7a2cb9931f2122419e/library/Canon/Aarhus/Proofs/GraphValue.lean)
+- `combinatorics`: [`library/Canon/BarNatan/DottedPlanar.lean`](https://github.com/formal-math-library/quantum-topology/blob/650d67a3ea484c279e568a7a2cb9931f2122419e/library/Canon/BarNatan/DottedPlanar.lean)
+- `combinatorics`: [`library/Canon/BarNatan/DottedPlanar/Sanity.lean`](https://github.com/formal-math-library/quantum-topology/blob/650d67a3ea484c279e568a7a2cb9931f2122419e/library/Canon/BarNatan/DottedPlanar/Sanity.lean)
+- `computer-science-verification`: [`library/Canon/Anyon/LineProtocol.lean`](https://github.com/formal-math-library/quantum-topology/blob/650d67a3ea484c279e568a7a2cb9931f2122419e/library/Canon/Anyon/LineProtocol.lean)
+- `computer-science-verification`: [`library/Canon/Anyon/LineProtocol/Sanity.lean`](https://github.com/formal-math-library/quantum-topology/blob/650d67a3ea484c279e568a7a2cb9931f2122419e/library/Canon/Anyon/LineProtocol/Sanity.lean)
+- `computer-science-verification`: [`library/Canon/Bordism/Higher/StructureGroup/Proofs/Compression.lean`](https://github.com/formal-math-library/quantum-topology/blob/650d67a3ea484c279e568a7a2cb9931f2122419e/library/Canon/Bordism/Higher/StructureGroup/Proofs/Compression.lean)
