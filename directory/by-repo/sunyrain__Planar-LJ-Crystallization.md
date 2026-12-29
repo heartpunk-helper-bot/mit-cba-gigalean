@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sunyrain/Planar-LJ-Crystallization
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8c212e83c7874fdc3148c57fba0805b7ff8a0972`
-- **Formal Proof Files:** `696` (out of `989` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `27f32ff0c750cc472c68c88d9d0fd3556c7c77d7`
+- **Formal Proof Files:** `696` (out of `1,004` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sunyrain__Planar-LJ-Crystallization.jsonl.gz` (6.5 KB)
-- **Upstream Git Size:** `74.54 MB` | **Stars:** `1` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T11:37:28Z`
+- **Upstream Git Size:** `75.24 MB` | **Stars:** `1` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T02:10:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -49,21 +49,21 @@ python3 scripts/gigalean.py fetch sunyrain/Planar-LJ-Crystallization --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`checks/CapEarsField.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/8c212e83c7874fdc3148c57fba0805b7ff8a0972/checks/CapEarsField.lean)
-- `algebra`: [`checks/CapField.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/8c212e83c7874fdc3148c57fba0805b7ff8a0972/checks/CapField.lean)
-- `algebra`: [`checks/CapFieldLimit.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/8c212e83c7874fdc3148c57fba0805b7ff8a0972/checks/CapFieldLimit.lean)
-- `analysis`: [`checks/CapPushStokes.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/8c212e83c7874fdc3148c57fba0805b7ff8a0972/checks/CapPushStokes.lean)
-- `analysis`: [`checks/CapStokes.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/8c212e83c7874fdc3148c57fba0805b7ff8a0972/checks/CapStokes.lean)
-- `analysis`: [`checks/CapStokesChart.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/8c212e83c7874fdc3148c57fba0805b7ff8a0972/checks/CapStokesChart.lean)
-- `combinatorics`: [`checks/CapActualFaces.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/8c212e83c7874fdc3148c57fba0805b7ff8a0972/checks/CapActualFaces.lean)
-- `combinatorics`: [`checks/CapAlign.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/8c212e83c7874fdc3148c57fba0805b7ff8a0972/checks/CapAlign.lean)
-- `combinatorics`: [`checks/CapAnchor.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/8c212e83c7874fdc3148c57fba0805b7ff8a0972/checks/CapAnchor.lean)
-- `geometry-topology`: [`checks/CapKnot.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/8c212e83c7874fdc3148c57fba0805b7ff8a0972/checks/CapKnot.lean)
-- `geometry-topology`: [`checks/CapKnotAxis.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/8c212e83c7874fdc3148c57fba0805b7ff8a0972/checks/CapKnotAxis.lean)
-- `geometry-topology`: [`checks/CapKnotBase.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/8c212e83c7874fdc3148c57fba0805b7ff8a0972/checks/CapKnotBase.lean)
-- `linear-representation`: [`checks/InterpMatrix.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/8c212e83c7874fdc3148c57fba0805b7ff8a0972/checks/InterpMatrix.lean)
-- `linear-representation`: [`checks/NumMatrix.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/8c212e83c7874fdc3148c57fba0805b7ff8a0972/checks/NumMatrix.lean)
-- `linear-representation`: [`checks/SignGram.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/8c212e83c7874fdc3148c57fba0805b7ff8a0972/checks/SignGram.lean)
-- `measure-dynamics`: [`checks/CapBoundaryFluxMeasure.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/8c212e83c7874fdc3148c57fba0805b7ff8a0972/checks/CapBoundaryFluxMeasure.lean)
-- `number-theory`: [`checks/NumArithmetic.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/8c212e83c7874fdc3148c57fba0805b7ff8a0972/checks/NumArithmetic.lean)
-- `number-theory`: [`checks/SignBendPartition.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/8c212e83c7874fdc3148c57fba0805b7ff8a0972/checks/SignBendPartition.lean)
+- `algebra`: [`checks/CapEarsField.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/27f32ff0c750cc472c68c88d9d0fd3556c7c77d7/checks/CapEarsField.lean)
+- `algebra`: [`checks/CapField.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/27f32ff0c750cc472c68c88d9d0fd3556c7c77d7/checks/CapField.lean)
+- `algebra`: [`checks/CapFieldLimit.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/27f32ff0c750cc472c68c88d9d0fd3556c7c77d7/checks/CapFieldLimit.lean)
+- `analysis`: [`checks/CapPushStokes.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/27f32ff0c750cc472c68c88d9d0fd3556c7c77d7/checks/CapPushStokes.lean)
+- `analysis`: [`checks/CapStokes.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/27f32ff0c750cc472c68c88d9d0fd3556c7c77d7/checks/CapStokes.lean)
+- `analysis`: [`checks/CapStokesChart.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/27f32ff0c750cc472c68c88d9d0fd3556c7c77d7/checks/CapStokesChart.lean)
+- `combinatorics`: [`checks/CapActualFaces.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/27f32ff0c750cc472c68c88d9d0fd3556c7c77d7/checks/CapActualFaces.lean)
+- `combinatorics`: [`checks/CapAlign.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/27f32ff0c750cc472c68c88d9d0fd3556c7c77d7/checks/CapAlign.lean)
+- `combinatorics`: [`checks/CapAnchor.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/27f32ff0c750cc472c68c88d9d0fd3556c7c77d7/checks/CapAnchor.lean)
+- `geometry-topology`: [`checks/CapKnot.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/27f32ff0c750cc472c68c88d9d0fd3556c7c77d7/checks/CapKnot.lean)
+- `geometry-topology`: [`checks/CapKnotAxis.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/27f32ff0c750cc472c68c88d9d0fd3556c7c77d7/checks/CapKnotAxis.lean)
+- `geometry-topology`: [`checks/CapKnotBase.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/27f32ff0c750cc472c68c88d9d0fd3556c7c77d7/checks/CapKnotBase.lean)
+- `linear-representation`: [`checks/InterpMatrix.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/27f32ff0c750cc472c68c88d9d0fd3556c7c77d7/checks/InterpMatrix.lean)
+- `linear-representation`: [`checks/NumMatrix.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/27f32ff0c750cc472c68c88d9d0fd3556c7c77d7/checks/NumMatrix.lean)
+- `linear-representation`: [`checks/SignGram.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/27f32ff0c750cc472c68c88d9d0fd3556c7c77d7/checks/SignGram.lean)
+- `measure-dynamics`: [`checks/CapBoundaryFluxMeasure.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/27f32ff0c750cc472c68c88d9d0fd3556c7c77d7/checks/CapBoundaryFluxMeasure.lean)
+- `number-theory`: [`checks/NumArithmetic.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/27f32ff0c750cc472c68c88d9d0fd3556c7c77d7/checks/NumArithmetic.lean)
+- `number-theory`: [`checks/SignBendPartition.lean`](https://github.com/sunyrain/Planar-LJ-Crystallization/blob/27f32ff0c750cc472c68c88d9d0fd3556c7c77d7/checks/SignBendPartition.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2ecece2f0d565de2ac8e07408ecb1d8e7c4cde7a`
 - **Formal Proof Files:** `151` (out of `291` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gmcninch-prof__VERSEIM-2025.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.64 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-08-12T13:54:17Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

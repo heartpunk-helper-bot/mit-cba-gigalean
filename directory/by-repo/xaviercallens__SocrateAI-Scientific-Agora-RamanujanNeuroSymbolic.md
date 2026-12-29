@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4df6a5bc56ac8cd5070a5f0be622037ae0f6657a`
-- **Formal Proof Files:** `289` (out of `4,020` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `7791dc5cad7d43e3eb3de6f03e993f624786b432`
+- **Formal Proof Files:** `289` (out of `4,156` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xaviercallens__SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic.jsonl.gz` (4.5 KB)
-- **Upstream Git Size:** `109.32 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:07:02Z`
+- **Upstream Git Size:** `109.66 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:05:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -38,15 +38,15 @@ python3 scripts/gigalean.py fetch xaviercallens/SocrateAI-Scientific-Agora-Raman
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/BigOperators/Group/Finset/Basic.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/4df6a5bc56ac8cd5070a5f0be622037ae0f6657a/docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/BigOperators/Group/Finset/Basic.lean)
-- `algebra`: [`docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/Group/Commute/Units.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/4df6a5bc56ac8cd5070a5f0be622037ae0f6657a/docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/Group/Commute/Units.lean)
-- `algebra`: [`docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/Group/Pointwise/Set/Basic.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/4df6a5bc56ac8cd5070a5f0be622037ae0f6657a/docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/Group/Pointwise/Set/Basic.lean)
-- `number-theory`: [`docs/lean_foundations/RogersRamanujan/RogersRamanujan.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/4df6a5bc56ac8cd5070a5f0be622037ae0f6657a/docs/lean_foundations/RogersRamanujan/RogersRamanujan.lean)
-- `number-theory`: [`docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/BigOperators/Finsupp/Basic.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/4df6a5bc56ac8cd5070a5f0be622037ae0f6657a/docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/BigOperators/Finsupp/Basic.lean)
-- `number-theory`: [`docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/BigOperators/Intervals.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/4df6a5bc56ac8cd5070a5f0be622037ae0f6657a/docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/BigOperators/Intervals.lean)
-- `optimization-numerical`: [`NAMAGIRI.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/4df6a5bc56ac8cd5070a5f0be622037ae0f6657a/NAMAGIRI.lean)
-- `optimization-numerical`: [`docs/elenchus/autoresearch/deep/H04_scratch.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/4df6a5bc56ac8cd5070a5f0be622037ae0f6657a/docs/elenchus/autoresearch/deep/H04_scratch.lean)
-- `optimization-numerical`: [`docs/elenchus/autoresearch/deep/H11_scratch.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/4df6a5bc56ac8cd5070a5f0be622037ae0f6657a/docs/elenchus/autoresearch/deep/H11_scratch.lean)
-- `tactics-meta-infrastructure`: [`dualscale/lean/DualScale.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/4df6a5bc56ac8cd5070a5f0be622037ae0f6657a/dualscale/lean/DualScale.lean)
-- `tactics-meta-infrastructure`: [`dualscale/lean/DualScale/Asymptotics/BPSEntropy.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/4df6a5bc56ac8cd5070a5f0be622037ae0f6657a/dualscale/lean/DualScale/Asymptotics/BPSEntropy.lean)
-- `tactics-meta-infrastructure`: [`dualscale/lean/DualScale/Asymptotics/Batch547.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/4df6a5bc56ac8cd5070a5f0be622037ae0f6657a/dualscale/lean/DualScale/Asymptotics/Batch547.lean)
+- `algebra`: [`docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/BigOperators/Group/Finset/Basic.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/7791dc5cad7d43e3eb3de6f03e993f624786b432/docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/BigOperators/Group/Finset/Basic.lean)
+- `algebra`: [`docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/Group/Commute/Units.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/7791dc5cad7d43e3eb3de6f03e993f624786b432/docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/Group/Commute/Units.lean)
+- `algebra`: [`docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/Group/Pointwise/Set/Basic.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/7791dc5cad7d43e3eb3de6f03e993f624786b432/docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/Group/Pointwise/Set/Basic.lean)
+- `number-theory`: [`docs/lean_foundations/RogersRamanujan/RogersRamanujan.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/7791dc5cad7d43e3eb3de6f03e993f624786b432/docs/lean_foundations/RogersRamanujan/RogersRamanujan.lean)
+- `number-theory`: [`docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/BigOperators/Finsupp/Basic.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/7791dc5cad7d43e3eb3de6f03e993f624786b432/docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/BigOperators/Finsupp/Basic.lean)
+- `number-theory`: [`docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/BigOperators/Intervals.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/7791dc5cad7d43e3eb3de6f03e993f624786b432/docs/lean_foundations/RogersRamanujan/RogersRamanujan/Algebra/BigOperators/Intervals.lean)
+- `optimization-numerical`: [`NAMAGIRI.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/7791dc5cad7d43e3eb3de6f03e993f624786b432/NAMAGIRI.lean)
+- `optimization-numerical`: [`docs/elenchus/autoresearch/deep/H04_scratch.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/7791dc5cad7d43e3eb3de6f03e993f624786b432/docs/elenchus/autoresearch/deep/H04_scratch.lean)
+- `optimization-numerical`: [`docs/elenchus/autoresearch/deep/H11_scratch.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/7791dc5cad7d43e3eb3de6f03e993f624786b432/docs/elenchus/autoresearch/deep/H11_scratch.lean)
+- `tactics-meta-infrastructure`: [`dualscale/lean/DualScale.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/7791dc5cad7d43e3eb3de6f03e993f624786b432/dualscale/lean/DualScale.lean)
+- `tactics-meta-infrastructure`: [`dualscale/lean/DualScale/Asymptotics/BPSEntropy.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/7791dc5cad7d43e3eb3de6f03e993f624786b432/dualscale/lean/DualScale/Asymptotics/BPSEntropy.lean)
+- `tactics-meta-infrastructure`: [`dualscale/lean/DualScale/Asymptotics/Batch547.lean`](https://github.com/xaviercallens/SocrateAI-Scientific-Agora-RamanujanNeuroSymbolic/blob/7791dc5cad7d43e3eb3de6f03e993f624786b432/dualscale/lean/DualScale/Asymptotics/Batch547.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `03b9c3f8b6a9b7fecf0f5dc784c50c8632400a7e`
 - **Formal Proof Files:** `1,160` (out of `1,402` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/awkronos__navier.jsonl.gz` (14.2 KB)
-- **Upstream Git Size:** `16.61 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-29T00:29:48Z`
+- **Upstream Git Size:** `16.65 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-29T08:47:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

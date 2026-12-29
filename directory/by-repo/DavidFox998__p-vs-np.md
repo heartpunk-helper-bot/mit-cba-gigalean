@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DavidFox998/p-vs-np
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0af496067c69612652bfbf2347549d8348193185`
-- **Formal Proof Files:** `340` (out of `818` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `fb7b592b25ae6b3b701111283e31bc09be16ccd2`
+- **Formal Proof Files:** `340` (out of `820` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DavidFox998__p-vs-np.jsonl.gz` (3.7 KB)
 - **Upstream Git Size:** `21.04 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `2026-12-28T15:10:04Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `2026-12-29T11:54:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -49,16 +49,16 @@ python3 scripts/gigalean.py fetch DavidFox998/p-vs-np --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Towers/PvsNP/PolynomialHierarchy.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Towers/PvsNP/PolynomialHierarchy.lean)
-- `computer-science-verification`: [`Quarantine/ConductorHash.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Quarantine/ConductorHash.lean)
-- `computer-science-verification`: [`Towers/Computability/ArithmeticalHierarchy.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Towers/Computability/ArithmeticalHierarchy.lean)
-- `computer-science-verification`: [`Towers/Computability/Computability.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Towers/Computability/Computability.lean)
-- `hardware-circuits-zk`: [`Quarantine/CircuitComplexity.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Quarantine/CircuitComplexity.lean)
-- `hardware-circuits-zk`: [`Towers/PvsNP/CircuitComplexity.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Towers/PvsNP/CircuitComplexity.lean)
-- `logic-foundations`: [`Towers/Continuum/CardinalBounds.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Towers/Continuum/CardinalBounds.lean)
-- `logic-foundations`: [`Towers/ZFC/IndependenceFramework.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Towers/ZFC/IndependenceFramework.lean)
-- `logic-foundations`: [`Towers/ZFC/ZFCCollection.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Towers/ZFC/ZFCCollection.lean)
-- `probability-statistics`: [`Towers/Probabilistic/ProbabilisticComplexity.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Towers/Probabilistic/ProbabilisticComplexity.lean)
-- `tactics-meta-infrastructure`: [`Quarantine/ApproximationComplexity.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Quarantine/ApproximationComplexity.lean)
-- `tactics-meta-infrastructure`: [`Quarantine/ArithmeticalHierarchy.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Quarantine/ArithmeticalHierarchy.lean)
-- `tactics-meta-infrastructure`: [`Quarantine/Barriers.lean`](https://github.com/DavidFox998/p-vs-np/blob/0af496067c69612652bfbf2347549d8348193185/Quarantine/Barriers.lean)
+- `algebra`: [`Towers/PvsNP/PolynomialHierarchy.lean`](https://github.com/DavidFox998/p-vs-np/blob/fb7b592b25ae6b3b701111283e31bc09be16ccd2/Towers/PvsNP/PolynomialHierarchy.lean)
+- `computer-science-verification`: [`Quarantine/ConductorHash.lean`](https://github.com/DavidFox998/p-vs-np/blob/fb7b592b25ae6b3b701111283e31bc09be16ccd2/Quarantine/ConductorHash.lean)
+- `computer-science-verification`: [`Towers/Computability/ArithmeticalHierarchy.lean`](https://github.com/DavidFox998/p-vs-np/blob/fb7b592b25ae6b3b701111283e31bc09be16ccd2/Towers/Computability/ArithmeticalHierarchy.lean)
+- `computer-science-verification`: [`Towers/Computability/Computability.lean`](https://github.com/DavidFox998/p-vs-np/blob/fb7b592b25ae6b3b701111283e31bc09be16ccd2/Towers/Computability/Computability.lean)
+- `hardware-circuits-zk`: [`Quarantine/CircuitComplexity.lean`](https://github.com/DavidFox998/p-vs-np/blob/fb7b592b25ae6b3b701111283e31bc09be16ccd2/Quarantine/CircuitComplexity.lean)
+- `hardware-circuits-zk`: [`Towers/PvsNP/CircuitComplexity.lean`](https://github.com/DavidFox998/p-vs-np/blob/fb7b592b25ae6b3b701111283e31bc09be16ccd2/Towers/PvsNP/CircuitComplexity.lean)
+- `logic-foundations`: [`Towers/Continuum/CardinalBounds.lean`](https://github.com/DavidFox998/p-vs-np/blob/fb7b592b25ae6b3b701111283e31bc09be16ccd2/Towers/Continuum/CardinalBounds.lean)
+- `logic-foundations`: [`Towers/ZFC/IndependenceFramework.lean`](https://github.com/DavidFox998/p-vs-np/blob/fb7b592b25ae6b3b701111283e31bc09be16ccd2/Towers/ZFC/IndependenceFramework.lean)
+- `logic-foundations`: [`Towers/ZFC/ZFCCollection.lean`](https://github.com/DavidFox998/p-vs-np/blob/fb7b592b25ae6b3b701111283e31bc09be16ccd2/Towers/ZFC/ZFCCollection.lean)
+- `probability-statistics`: [`Towers/Probabilistic/ProbabilisticComplexity.lean`](https://github.com/DavidFox998/p-vs-np/blob/fb7b592b25ae6b3b701111283e31bc09be16ccd2/Towers/Probabilistic/ProbabilisticComplexity.lean)
+- `tactics-meta-infrastructure`: [`Quarantine/ApproximationComplexity.lean`](https://github.com/DavidFox998/p-vs-np/blob/fb7b592b25ae6b3b701111283e31bc09be16ccd2/Quarantine/ApproximationComplexity.lean)
+- `tactics-meta-infrastructure`: [`Quarantine/ArithmeticalHierarchy.lean`](https://github.com/DavidFox998/p-vs-np/blob/fb7b592b25ae6b3b701111283e31bc09be16ccd2/Quarantine/ArithmeticalHierarchy.lean)
+- `tactics-meta-infrastructure`: [`Quarantine/Barriers.lean`](https://github.com/DavidFox998/p-vs-np/blob/fb7b592b25ae6b3b701111283e31bc09be16ccd2/Quarantine/Barriers.lean)

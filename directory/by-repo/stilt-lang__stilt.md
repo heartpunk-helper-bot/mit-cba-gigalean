@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/stilt-lang/stilt
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `71ee6855c54bcca8616a1a53d2705e1068d3c89b`
+- **Pinned Commit (`main`):** `baa96d4f491a0acb5afe6a5ee71d738dd81954bc`
 - **Formal Proof Files:** `1,212` (out of `7,653` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/stilt-lang__stilt.jsonl.gz` (12.1 KB)
 - **Upstream Git Size:** `13.17 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T22:20:39Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T08:02:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -45,21 +45,21 @@ python3 scripts/gigalean.py fetch stilt-lang/stilt --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/Stilt/Coverage/FieldPatterns.lean`](https://github.com/stilt-lang/stilt/blob/71ee6855c54bcca8616a1a53d2705e1068d3c89b/formal/Stilt/Coverage/FieldPatterns.lean)
-- `algebra`: [`formal/Stilt/Declarations/Groups.lean`](https://github.com/stilt-lang/stilt/blob/71ee6855c54bcca8616a1a53d2705e1068d3c89b/formal/Stilt/Declarations/Groups.lean)
-- `algebra`: [`formal/Stilt/Inference/Fields.lean`](https://github.com/stilt-lang/stilt/blob/71ee6855c54bcca8616a1a53d2705e1068d3c89b/formal/Stilt/Inference/Fields.lean)
-- `analysis`: [`formal/Stilt/Analysis/Agree/Basic.lean`](https://github.com/stilt-lang/stilt/blob/71ee6855c54bcca8616a1a53d2705e1068d3c89b/formal/Stilt/Analysis/Agree/Basic.lean)
-- `analysis`: [`formal/Stilt/Analysis/Agree/Coarse.lean`](https://github.com/stilt-lang/stilt/blob/71ee6855c54bcca8616a1a53d2705e1068d3c89b/formal/Stilt/Analysis/Agree/Coarse.lean)
-- `analysis`: [`formal/Stilt/Analysis/Agree/Flow.lean`](https://github.com/stilt-lang/stilt/blob/71ee6855c54bcca8616a1a53d2705e1068d3c89b/formal/Stilt/Analysis/Agree/Flow.lean)
-- `combinatorics`: [`formal/Stilt/Matching.lean`](https://github.com/stilt-lang/stilt/blob/71ee6855c54bcca8616a1a53d2705e1068d3c89b/formal/Stilt/Matching.lean)
-- `combinatorics`: [`formal/Stilt/Modes/Lattice.lean`](https://github.com/stilt-lang/stilt/blob/71ee6855c54bcca8616a1a53d2705e1068d3c89b/formal/Stilt/Modes/Lattice.lean)
-- `combinatorics`: [`formal/Stilt/Moves/Matching.lean`](https://github.com/stilt-lang/stilt/blob/71ee6855c54bcca8616a1a53d2705e1068d3c89b/formal/Stilt/Moves/Matching.lean)
-- `computer-science-verification`: [`formal/Stilt/Builds/Wasm.lean`](https://github.com/stilt-lang/stilt/blob/71ee6855c54bcca8616a1a53d2705e1068d3c89b/formal/Stilt/Builds/Wasm.lean)
-- `computer-science-verification`: [`formal/Stilt/Builds/WasmTasks.lean`](https://github.com/stilt-lang/stilt/blob/71ee6855c54bcca8616a1a53d2705e1068d3c89b/formal/Stilt/Builds/WasmTasks.lean)
-- `computer-science-verification`: [`formal/Stilt/Grammar/Parser.lean`](https://github.com/stilt-lang/stilt/blob/71ee6855c54bcca8616a1a53d2705e1068d3c89b/formal/Stilt/Grammar/Parser.lean)
-- `formalized-papers-general`: [`formal/Main.lean`](https://github.com/stilt-lang/stilt/blob/71ee6855c54bcca8616a1a53d2705e1068d3c89b/formal/Main.lean)
-- `formalized-papers-general`: [`formal/MutantsMain.lean`](https://github.com/stilt-lang/stilt/blob/71ee6855c54bcca8616a1a53d2705e1068d3c89b/formal/MutantsMain.lean)
-- `formalized-papers-general`: [`formal/SharingMain.lean`](https://github.com/stilt-lang/stilt/blob/71ee6855c54bcca8616a1a53d2705e1068d3c89b/formal/SharingMain.lean)
-- `measure-dynamics`: [`formal/Stilt/Guards/Measure.lean`](https://github.com/stilt-lang/stilt/blob/71ee6855c54bcca8616a1a53d2705e1068d3c89b/formal/Stilt/Guards/Measure.lean)
-- `number-theory`: [`formal/Stilt/Builds/Arithmetic.lean`](https://github.com/stilt-lang/stilt/blob/71ee6855c54bcca8616a1a53d2705e1068d3c89b/formal/Stilt/Builds/Arithmetic.lean)
-- `number-theory`: [`formal/Stilt/Declarations/ConstantArithmetic.lean`](https://github.com/stilt-lang/stilt/blob/71ee6855c54bcca8616a1a53d2705e1068d3c89b/formal/Stilt/Declarations/ConstantArithmetic.lean)
+- `algebra`: [`formal/Stilt/Coverage/FieldPatterns.lean`](https://github.com/stilt-lang/stilt/blob/baa96d4f491a0acb5afe6a5ee71d738dd81954bc/formal/Stilt/Coverage/FieldPatterns.lean)
+- `algebra`: [`formal/Stilt/Declarations/Groups.lean`](https://github.com/stilt-lang/stilt/blob/baa96d4f491a0acb5afe6a5ee71d738dd81954bc/formal/Stilt/Declarations/Groups.lean)
+- `algebra`: [`formal/Stilt/Inference/Fields.lean`](https://github.com/stilt-lang/stilt/blob/baa96d4f491a0acb5afe6a5ee71d738dd81954bc/formal/Stilt/Inference/Fields.lean)
+- `analysis`: [`formal/Stilt/Analysis/Agree/Basic.lean`](https://github.com/stilt-lang/stilt/blob/baa96d4f491a0acb5afe6a5ee71d738dd81954bc/formal/Stilt/Analysis/Agree/Basic.lean)
+- `analysis`: [`formal/Stilt/Analysis/Agree/Coarse.lean`](https://github.com/stilt-lang/stilt/blob/baa96d4f491a0acb5afe6a5ee71d738dd81954bc/formal/Stilt/Analysis/Agree/Coarse.lean)
+- `analysis`: [`formal/Stilt/Analysis/Agree/Flow.lean`](https://github.com/stilt-lang/stilt/blob/baa96d4f491a0acb5afe6a5ee71d738dd81954bc/formal/Stilt/Analysis/Agree/Flow.lean)
+- `combinatorics`: [`formal/Stilt/Matching.lean`](https://github.com/stilt-lang/stilt/blob/baa96d4f491a0acb5afe6a5ee71d738dd81954bc/formal/Stilt/Matching.lean)
+- `combinatorics`: [`formal/Stilt/Modes/Lattice.lean`](https://github.com/stilt-lang/stilt/blob/baa96d4f491a0acb5afe6a5ee71d738dd81954bc/formal/Stilt/Modes/Lattice.lean)
+- `combinatorics`: [`formal/Stilt/Moves/Matching.lean`](https://github.com/stilt-lang/stilt/blob/baa96d4f491a0acb5afe6a5ee71d738dd81954bc/formal/Stilt/Moves/Matching.lean)
+- `computer-science-verification`: [`formal/Stilt/Builds/Wasm.lean`](https://github.com/stilt-lang/stilt/blob/baa96d4f491a0acb5afe6a5ee71d738dd81954bc/formal/Stilt/Builds/Wasm.lean)
+- `computer-science-verification`: [`formal/Stilt/Builds/WasmTasks.lean`](https://github.com/stilt-lang/stilt/blob/baa96d4f491a0acb5afe6a5ee71d738dd81954bc/formal/Stilt/Builds/WasmTasks.lean)
+- `computer-science-verification`: [`formal/Stilt/Grammar/Parser.lean`](https://github.com/stilt-lang/stilt/blob/baa96d4f491a0acb5afe6a5ee71d738dd81954bc/formal/Stilt/Grammar/Parser.lean)
+- `formalized-papers-general`: [`formal/Main.lean`](https://github.com/stilt-lang/stilt/blob/baa96d4f491a0acb5afe6a5ee71d738dd81954bc/formal/Main.lean)
+- `formalized-papers-general`: [`formal/MutantsMain.lean`](https://github.com/stilt-lang/stilt/blob/baa96d4f491a0acb5afe6a5ee71d738dd81954bc/formal/MutantsMain.lean)
+- `formalized-papers-general`: [`formal/SharingMain.lean`](https://github.com/stilt-lang/stilt/blob/baa96d4f491a0acb5afe6a5ee71d738dd81954bc/formal/SharingMain.lean)
+- `measure-dynamics`: [`formal/Stilt/Guards/Measure.lean`](https://github.com/stilt-lang/stilt/blob/baa96d4f491a0acb5afe6a5ee71d738dd81954bc/formal/Stilt/Guards/Measure.lean)
+- `number-theory`: [`formal/Stilt/Builds/Arithmetic.lean`](https://github.com/stilt-lang/stilt/blob/baa96d4f491a0acb5afe6a5ee71d738dd81954bc/formal/Stilt/Builds/Arithmetic.lean)
+- `number-theory`: [`formal/Stilt/Declarations/ConstantArithmetic.lean`](https://github.com/stilt-lang/stilt/blob/baa96d4f491a0acb5afe6a5ee71d738dd81954bc/formal/Stilt/Declarations/ConstantArithmetic.lean)

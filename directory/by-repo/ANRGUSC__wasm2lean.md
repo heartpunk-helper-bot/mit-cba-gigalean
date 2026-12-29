@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ANRGUSC/wasm2lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b25a3e062ece0620d8705d0589533f1f5f6e5622`
+- **Pinned Commit (`main`):** `dcc55451859da36fc254bc8479abf9c200e5a23f`
 - **Formal Proof Files:** `260` (out of `2,894` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ANRGUSC__wasm2lean.jsonl.gz` (3.0 KB)
-- **Upstream Git Size:** `6.79 MB` | **Stars:** `1` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:13:21Z`
+- **Upstream Git Size:** `6.78 MB` | **Stars:** `1` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T05:41:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -38,15 +38,15 @@ python3 scripts/gigalean.py fetch ANRGUSC/wasm2lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`bench/adopt-cat/CatAppletParserBridge.lean`](https://github.com/ANRGUSC/wasm2lean/blob/b25a3e062ece0620d8705d0589533f1f5f6e5622/bench/adopt-cat/CatAppletParserBridge.lean)
-- `computer-science-verification`: [`bench/adopt-cat/CatCommandParserEntry.lean`](https://github.com/ANRGUSC/wasm2lean/blob/b25a3e062ece0620d8705d0589533f1f5f6e5622/bench/adopt-cat/CatCommandParserEntry.lean)
-- `computer-science-verification`: [`bench/adopt-cat/CatCommandParserSeed.lean`](https://github.com/ANRGUSC/wasm2lean/blob/b25a3e062ece0620d8705d0589533f1f5f6e5622/bench/adopt-cat/CatCommandParserSeed.lean)
-- `formalized-papers-general`: [`bench/ExportNamespaces.lean`](https://github.com/ANRGUSC/wasm2lean/blob/b25a3e062ece0620d8705d0589533f1f5f6e5622/bench/ExportNamespaces.lean)
-- `formalized-papers-general`: [`bench/adopt-cat/CatAppletAlloc.lean`](https://github.com/ANRGUSC/wasm2lean/blob/b25a3e062ece0620d8705d0589533f1f5f6e5622/bench/adopt-cat/CatAppletAlloc.lean)
-- `formalized-papers-general`: [`bench/adopt-cat/CatAppletCommandFacts.lean`](https://github.com/ANRGUSC/wasm2lean/blob/b25a3e062ece0620d8705d0589533f1f5f6e5622/bench/adopt-cat/CatAppletCommandFacts.lean)
-- `hardware-circuits-zk`: [`bench/adopt-cat/CatLookup.lean`](https://github.com/ANRGUSC/wasm2lean/blob/b25a3e062ece0620d8705d0589533f1f5f6e5622/bench/adopt-cat/CatLookup.lean)
-- `measure-dynamics`: [`bench/adopt-cat/CatDefaultFlow.lean`](https://github.com/ANRGUSC/wasm2lean/blob/b25a3e062ece0620d8705d0589533f1f5f6e5622/bench/adopt-cat/CatDefaultFlow.lean)
-- `number-theory`: [`bench/rust-frozen/EvenArithmetic.lean`](https://github.com/ANRGUSC/wasm2lean/blob/b25a3e062ece0620d8705d0589533f1f5f6e5622/bench/rust-frozen/EvenArithmetic.lean)
-- `tactics-meta-infrastructure`: [`lean/LinkMain.lean`](https://github.com/ANRGUSC/wasm2lean/blob/b25a3e062ece0620d8705d0589533f1f5f6e5622/lean/LinkMain.lean)
-- `tactics-meta-infrastructure`: [`lean/Main.lean`](https://github.com/ANRGUSC/wasm2lean/blob/b25a3e062ece0620d8705d0589533f1f5f6e5622/lean/Main.lean)
-- `tactics-meta-infrastructure`: [`lean/Showcase/AbstractCalls.lean`](https://github.com/ANRGUSC/wasm2lean/blob/b25a3e062ece0620d8705d0589533f1f5f6e5622/lean/Showcase/AbstractCalls.lean)
+- `computer-science-verification`: [`bench/adopt-cat/CatAppletParserBridge.lean`](https://github.com/ANRGUSC/wasm2lean/blob/dcc55451859da36fc254bc8479abf9c200e5a23f/bench/adopt-cat/CatAppletParserBridge.lean)
+- `computer-science-verification`: [`bench/adopt-cat/CatCommandParserEntry.lean`](https://github.com/ANRGUSC/wasm2lean/blob/dcc55451859da36fc254bc8479abf9c200e5a23f/bench/adopt-cat/CatCommandParserEntry.lean)
+- `computer-science-verification`: [`bench/adopt-cat/CatCommandParserSeed.lean`](https://github.com/ANRGUSC/wasm2lean/blob/dcc55451859da36fc254bc8479abf9c200e5a23f/bench/adopt-cat/CatCommandParserSeed.lean)
+- `formalized-papers-general`: [`bench/ExportNamespaces.lean`](https://github.com/ANRGUSC/wasm2lean/blob/dcc55451859da36fc254bc8479abf9c200e5a23f/bench/ExportNamespaces.lean)
+- `formalized-papers-general`: [`bench/adopt-cat/CatAppletAlloc.lean`](https://github.com/ANRGUSC/wasm2lean/blob/dcc55451859da36fc254bc8479abf9c200e5a23f/bench/adopt-cat/CatAppletAlloc.lean)
+- `formalized-papers-general`: [`bench/adopt-cat/CatAppletCommandFacts.lean`](https://github.com/ANRGUSC/wasm2lean/blob/dcc55451859da36fc254bc8479abf9c200e5a23f/bench/adopt-cat/CatAppletCommandFacts.lean)
+- `hardware-circuits-zk`: [`bench/adopt-cat/CatLookup.lean`](https://github.com/ANRGUSC/wasm2lean/blob/dcc55451859da36fc254bc8479abf9c200e5a23f/bench/adopt-cat/CatLookup.lean)
+- `measure-dynamics`: [`bench/adopt-cat/CatDefaultFlow.lean`](https://github.com/ANRGUSC/wasm2lean/blob/dcc55451859da36fc254bc8479abf9c200e5a23f/bench/adopt-cat/CatDefaultFlow.lean)
+- `number-theory`: [`bench/rust-frozen/EvenArithmetic.lean`](https://github.com/ANRGUSC/wasm2lean/blob/dcc55451859da36fc254bc8479abf9c200e5a23f/bench/rust-frozen/EvenArithmetic.lean)
+- `tactics-meta-infrastructure`: [`lean/LinkMain.lean`](https://github.com/ANRGUSC/wasm2lean/blob/dcc55451859da36fc254bc8479abf9c200e5a23f/lean/LinkMain.lean)
+- `tactics-meta-infrastructure`: [`lean/Main.lean`](https://github.com/ANRGUSC/wasm2lean/blob/dcc55451859da36fc254bc8479abf9c200e5a23f/lean/Main.lean)
+- `tactics-meta-infrastructure`: [`lean/Showcase/AbstractCalls.lean`](https://github.com/ANRGUSC/wasm2lean/blob/dcc55451859da36fc254bc8479abf9c200e5a23f/lean/Showcase/AbstractCalls.lean)

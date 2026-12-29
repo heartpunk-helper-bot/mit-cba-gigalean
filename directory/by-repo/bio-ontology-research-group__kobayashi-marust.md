@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/bio-ontology-research-group/kobayashi-marust
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d9ca3f74ca7ebcae8a31059c90131e31a79a6107`
-- **Formal Proof Files:** `1,446` (out of `33,148` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `a16101a5c65bc32a576d3578a18ce0073d0ae316`
+- **Formal Proof Files:** `1,446` (out of `33,166` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bio-ontology-research-group__kobayashi-marust.jsonl.gz` (15.2 KB)
 - **Upstream Git Size:** `168.18 MB` | **Stars:** `20` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T16:32:56Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T09:56:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -43,16 +43,16 @@ python3 scripts/gigalean.py fetch bio-ontology-research-group/kobayashi-marust -
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`results/goal-audit/boolean-pattern-cells/BooleanPatternRuntime.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/d9ca3f74ca7ebcae8a31059c90131e31a79a6107/results/goal-audit/boolean-pattern-cells/BooleanPatternRuntime.lean)
-- `computer-science-verification`: [`lean-aeneas/FlatCore/SparseSat.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/d9ca3f74ca7ebcae8a31059c90131e31a79a6107/lean-aeneas/FlatCore/SparseSat.lean)
-- `linear-representation`: [`lean-aeneas/ELCore/Abstract.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/d9ca3f74ca7ebcae8a31059c90131e31a79a6107/lean-aeneas/ELCore/Abstract.lean)
-- `linear-representation`: [`lean-aeneas/ELCore/Arms.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/d9ca3f74ca7ebcae8a31059c90131e31a79a6107/lean-aeneas/ELCore/Arms.lean)
-- `linear-representation`: [`lean-aeneas/ELCore/Axioms.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/d9ca3f74ca7ebcae8a31059c90131e31a79a6107/lean-aeneas/ELCore/Axioms.lean)
-- `measure-dynamics`: [`lean-aeneas/ELCore/Measure.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/d9ca3f74ca7ebcae8a31059c90131e31a79a6107/lean-aeneas/ELCore/Measure.lean)
-- `number-theory`: [`results/goal-audit/core-support-partition/ForcedDiagnostic.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/d9ca3f74ca7ebcae8a31059c90131e31a79a6107/results/goal-audit/core-support-partition/ForcedDiagnostic.lean)
-- `number-theory`: [`results/goal-audit/core-support-partition/OwnedSelfDiagnostic.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/d9ca3f74ca7ebcae8a31059c90131e31a79a6107/results/goal-audit/core-support-partition/OwnedSelfDiagnostic.lean)
-- `probability-statistics`: [`results/agents/2026-11-01/data-coverage-regression/lean/print-axioms.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/d9ca3f74ca7ebcae8a31059c90131e31a79a6107/results/agents/2026-11-01/data-coverage-regression/lean/print-axioms.lean)
-- `tactics-meta-infrastructure`: [`lean/AuditProjectAxioms.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/d9ca3f74ca7ebcae8a31059c90131e31a79a6107/lean/AuditProjectAxioms.lean)
-- `tactics-meta-infrastructure`: [`lean/CBAlgCertCheck.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/d9ca3f74ca7ebcae8a31059c90131e31a79a6107/lean/CBAlgCertCheck.lean)
-- `tactics-meta-infrastructure`: [`lean/CBBlockedCarrierCheck.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/d9ca3f74ca7ebcae8a31059c90131e31a79a6107/lean/CBBlockedCarrierCheck.lean)
-- `tensors-ml-gpu`: [`results/goal-audit/cfg-source-controls/KernelTextEqualityAttempt.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/d9ca3f74ca7ebcae8a31059c90131e31a79a6107/results/goal-audit/cfg-source-controls/KernelTextEqualityAttempt.lean)
+- `algebra`: [`results/goal-audit/boolean-pattern-cells/BooleanPatternRuntime.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/a16101a5c65bc32a576d3578a18ce0073d0ae316/results/goal-audit/boolean-pattern-cells/BooleanPatternRuntime.lean)
+- `computer-science-verification`: [`lean-aeneas/FlatCore/SparseSat.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/a16101a5c65bc32a576d3578a18ce0073d0ae316/lean-aeneas/FlatCore/SparseSat.lean)
+- `linear-representation`: [`lean-aeneas/ELCore/Abstract.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/a16101a5c65bc32a576d3578a18ce0073d0ae316/lean-aeneas/ELCore/Abstract.lean)
+- `linear-representation`: [`lean-aeneas/ELCore/Arms.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/a16101a5c65bc32a576d3578a18ce0073d0ae316/lean-aeneas/ELCore/Arms.lean)
+- `linear-representation`: [`lean-aeneas/ELCore/Axioms.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/a16101a5c65bc32a576d3578a18ce0073d0ae316/lean-aeneas/ELCore/Axioms.lean)
+- `measure-dynamics`: [`lean-aeneas/ELCore/Measure.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/a16101a5c65bc32a576d3578a18ce0073d0ae316/lean-aeneas/ELCore/Measure.lean)
+- `number-theory`: [`results/goal-audit/core-support-partition/ForcedDiagnostic.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/a16101a5c65bc32a576d3578a18ce0073d0ae316/results/goal-audit/core-support-partition/ForcedDiagnostic.lean)
+- `number-theory`: [`results/goal-audit/core-support-partition/OwnedSelfDiagnostic.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/a16101a5c65bc32a576d3578a18ce0073d0ae316/results/goal-audit/core-support-partition/OwnedSelfDiagnostic.lean)
+- `probability-statistics`: [`results/agents/2026-11-01/data-coverage-regression/lean/print-axioms.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/a16101a5c65bc32a576d3578a18ce0073d0ae316/results/agents/2026-11-01/data-coverage-regression/lean/print-axioms.lean)
+- `tactics-meta-infrastructure`: [`lean/AuditProjectAxioms.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/a16101a5c65bc32a576d3578a18ce0073d0ae316/lean/AuditProjectAxioms.lean)
+- `tactics-meta-infrastructure`: [`lean/CBAlgCertCheck.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/a16101a5c65bc32a576d3578a18ce0073d0ae316/lean/CBAlgCertCheck.lean)
+- `tactics-meta-infrastructure`: [`lean/CBBlockedCarrierCheck.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/a16101a5c65bc32a576d3578a18ce0073d0ae316/lean/CBBlockedCarrierCheck.lean)
+- `tensors-ml-gpu`: [`results/goal-audit/cfg-source-controls/KernelTextEqualityAttempt.lean`](https://github.com/bio-ontology-research-group/kobayashi-marust/blob/a16101a5c65bc32a576d3578a18ce0073d0ae316/results/goal-audit/cfg-source-controls/KernelTextEqualityAttempt.lean)

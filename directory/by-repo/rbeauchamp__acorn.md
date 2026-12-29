@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `90d351597bd7e96df49d14b6cfb8f0c27c288967`
 - **Formal Proof Files:** `689` (out of `1,056` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rbeauchamp__acorn.jsonl.gz` (7.6 KB)
-- **Upstream Git Size:** `19.78 MB` | **Stars:** `4` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:19:08Z`
+- **Upstream Git Size:** `19.91 MB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:40:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

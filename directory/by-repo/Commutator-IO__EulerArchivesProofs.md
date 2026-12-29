@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `86565b4e0d1cc077ff5c708f9693710cb11503f4`
 - **Formal Proof Files:** `315` (out of `322` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Commutator-IO__EulerArchivesProofs.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.39 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T21:47:56Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands

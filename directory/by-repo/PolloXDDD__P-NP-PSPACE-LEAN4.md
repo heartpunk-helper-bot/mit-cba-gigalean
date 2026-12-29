@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `b8121d5bf8f6646d8ff461a63b51fe8cf049a6b1`
 - **Formal Proof Files:** `217` (out of `276` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PolloXDDD__P-NP-PSPACE-LEAN4.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `2.01 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Upstream Git Size:** `2.01 MB` | **Stars:** `4` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-27T22:39:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

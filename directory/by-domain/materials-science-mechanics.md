@@ -2,14 +2,14 @@
 
 Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase transitions, thermodynamics, transport, and computational design of composites and multiscale materials.
 
-- **Total Formal Files:** `17,036`
+- **Total Formal Files:** `20,051`
 - **Contributing Repositories:** `8`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain materials-science-mechanics`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`sherrylixuecheng/atlas-coelestis`](../by-repo/sherrylixuecheng__atlas-coelestis.md) | 15,808 | 15,808 | `6960ba25` |
+| [`sherrylixuecheng/atlas-coelestis`](../by-repo/sherrylixuecheng__atlas-coelestis.md) | 18,823 | 18,823 | `973006e6` |
 | [`lamm-mit/multiscale-fracture-lean`](../by-repo/lamm-mit__multiscale-fracture-lean.md) | 1,074 | 1,074 | `6f32aaf1` |
 | [`lamm-mit/FormalGen`](../by-repo/lamm-mit__FormalGen.md) | 66 | 66 | `270a0992` |
 | [`openai/math`](../by-repo/openai__math.md) | 42 | 256,818 | `0364b3e0` |
@@ -21,15 +21,15 @@ Fracture, elasticity, atomistic and molecular mechanics, crystallography, phase 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `vendor` | 8,962 |
-| `Coelestis` | 2,243 |
-| `CoelestisStatements` | 2,235 |
-| `CoelestisTest` | 2,211 |
+| `vendor` | 8,961 |
+| `Coelestis` | 3,406 |
+| `CoelestisStatements` | 3,375 |
+| `CoelestisTest` | 2,889 |
 | `LatticeFracture` | 1,063 |
-| `CoelestisImports` | 125 |
+| `CoelestisImports` | 127 |
+| `CoelestisShared` | 59 |
 | `data` | 54 |
 | `lean` | 51 |
-| `CoelestisShared` | 26 |
 | `CondensedMatter` | 16 |
 | `Analysis` | 14 |
 | `sim` | 9 |

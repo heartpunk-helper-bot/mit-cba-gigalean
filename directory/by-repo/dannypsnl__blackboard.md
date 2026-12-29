@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e30d0809ff5bd9079e0e556e2636428ac673ebc6`
 - **Formal Proof Files:** `54` (out of `129` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dannypsnl__blackboard.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `783.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-02-08T00:31:52Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

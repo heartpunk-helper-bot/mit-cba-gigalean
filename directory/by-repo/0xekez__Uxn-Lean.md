@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0040278c3b289619d868f89ef4ab7aae1f152ceb`
 - **Formal Proof Files:** `997` (out of `1,102` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/0xekez__Uxn-Lean.jsonl.gz` (10.5 KB)
-- **Upstream Git Size:** `1.42 MB` | **Stars:** `5` | **License:** `BSD-3-Clause`
+- **Upstream Git Size:** `1.42 MB` | **Stars:** `6` | **License:** `BSD-3-Clause`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-26T23:56:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

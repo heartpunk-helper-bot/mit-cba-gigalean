@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nitromannitol/FPP-variance
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `95ee324efc21343ba0149ef092418dffaf728ace`
+- **Pinned Commit (`main`):** `7565234d1e88cd555e8e0dc9bf6ec28172c30c42`
 - **Formal Proof Files:** `1,007` (out of `1,032` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nitromannitol__FPP-variance.jsonl.gz` (12.0 KB)
 - **Upstream Git Size:** `3.42 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-09T23:45:27Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-29T11:28:57Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Fluctuation bounds for first-passage percolation.
 
 ## Agent Commands
@@ -42,16 +42,16 @@ python3 scripts/gigalean.py fetch nitromannitol/FPP-variance --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`CurvatureVariance/Statements/Lattice/LatticeGraph.lean`](https://github.com/nitromannitol/FPP-variance/blob/95ee324efc21343ba0149ef092418dffaf728ace/CurvatureVariance/Statements/Lattice/LatticeGraph.lean)
-- `geometry-topology`: [`Audit/IsotropicMetric/Challenge.lean`](https://github.com/nitromannitol/FPP-variance/blob/95ee324efc21343ba0149ef092418dffaf728ace/Audit/IsotropicMetric/Challenge.lean)
-- `geometry-topology`: [`Audit/IsotropicMetric/Solution.lean`](https://github.com/nitromannitol/FPP-variance/blob/95ee324efc21343ba0149ef092418dffaf728ace/Audit/IsotropicMetric/Solution.lean)
-- `geometry-topology`: [`Audit/IsotropicMetric/SolutionDefs.lean`](https://github.com/nitromannitol/FPP-variance/blob/95ee324efc21343ba0149ef092418dffaf728ace/Audit/IsotropicMetric/SolutionDefs.lean)
-- `number-theory`: [`CurvatureVariance/Paper/Proofs/Geometry/SupportQuadratic.lean`](https://github.com/nitromannitol/FPP-variance/blob/95ee324efc21343ba0149ef092418dffaf728ace/CurvatureVariance/Paper/Proofs/Geometry/SupportQuadratic.lean)
-- `number-theory`: [`IsotropicVariance/Infra/WhiteNoise/Partition.lean`](https://github.com/nitromannitol/FPP-variance/blob/95ee324efc21343ba0149ef092418dffaf728ace/IsotropicVariance/Infra/WhiteNoise/Partition.lean)
-- `number-theory`: [`IsotropicVariance/Infra/WhiteNoiseProps/PartitionApprox.lean`](https://github.com/nitromannitol/FPP-variance/blob/95ee324efc21343ba0149ef092418dffaf728ace/IsotropicVariance/Infra/WhiteNoiseProps/PartitionApprox.lean)
-- `probability-statistics`: [`Audit/LatticeVariance/Challenge.lean`](https://github.com/nitromannitol/FPP-variance/blob/95ee324efc21343ba0149ef092418dffaf728ace/Audit/LatticeVariance/Challenge.lean)
-- `probability-statistics`: [`Audit/LatticeVariance/Solution.lean`](https://github.com/nitromannitol/FPP-variance/blob/95ee324efc21343ba0149ef092418dffaf728ace/Audit/LatticeVariance/Solution.lean)
-- `probability-statistics`: [`Audit/LatticeVariance/SolutionDefs.lean`](https://github.com/nitromannitol/FPP-variance/blob/95ee324efc21343ba0149ef092418dffaf728ace/Audit/LatticeVariance/SolutionDefs.lean)
-- `tensors-ml-gpu`: [`IsotropicVariance/Infra/Measurability/ArcKernel.lean`](https://github.com/nitromannitol/FPP-variance/blob/95ee324efc21343ba0149ef092418dffaf728ace/IsotropicVariance/Infra/Measurability/ArcKernel.lean)
-- `tensors-ml-gpu`: [`IsotropicVariance/Infra/Resampling/KernelProduct.lean`](https://github.com/nitromannitol/FPP-variance/blob/95ee324efc21343ba0149ef092418dffaf728ace/IsotropicVariance/Infra/Resampling/KernelProduct.lean)
-- `tensors-ml-gpu`: [`IsotropicVariance/Paper/Proofs/Gain/BridgeKernel.lean`](https://github.com/nitromannitol/FPP-variance/blob/95ee324efc21343ba0149ef092418dffaf728ace/IsotropicVariance/Paper/Proofs/Gain/BridgeKernel.lean)
+- `combinatorics`: [`CurvatureVariance/Statements/Lattice/LatticeGraph.lean`](https://github.com/nitromannitol/FPP-variance/blob/7565234d1e88cd555e8e0dc9bf6ec28172c30c42/CurvatureVariance/Statements/Lattice/LatticeGraph.lean)
+- `geometry-topology`: [`Audit/IsotropicMetric/Challenge.lean`](https://github.com/nitromannitol/FPP-variance/blob/7565234d1e88cd555e8e0dc9bf6ec28172c30c42/Audit/IsotropicMetric/Challenge.lean)
+- `geometry-topology`: [`Audit/IsotropicMetric/Solution.lean`](https://github.com/nitromannitol/FPP-variance/blob/7565234d1e88cd555e8e0dc9bf6ec28172c30c42/Audit/IsotropicMetric/Solution.lean)
+- `geometry-topology`: [`Audit/IsotropicMetric/SolutionDefs.lean`](https://github.com/nitromannitol/FPP-variance/blob/7565234d1e88cd555e8e0dc9bf6ec28172c30c42/Audit/IsotropicMetric/SolutionDefs.lean)
+- `number-theory`: [`CurvatureVariance/Paper/Proofs/Geometry/SupportQuadratic.lean`](https://github.com/nitromannitol/FPP-variance/blob/7565234d1e88cd555e8e0dc9bf6ec28172c30c42/CurvatureVariance/Paper/Proofs/Geometry/SupportQuadratic.lean)
+- `number-theory`: [`IsotropicVariance/Infra/WhiteNoise/Partition.lean`](https://github.com/nitromannitol/FPP-variance/blob/7565234d1e88cd555e8e0dc9bf6ec28172c30c42/IsotropicVariance/Infra/WhiteNoise/Partition.lean)
+- `number-theory`: [`IsotropicVariance/Infra/WhiteNoiseProps/PartitionApprox.lean`](https://github.com/nitromannitol/FPP-variance/blob/7565234d1e88cd555e8e0dc9bf6ec28172c30c42/IsotropicVariance/Infra/WhiteNoiseProps/PartitionApprox.lean)
+- `probability-statistics`: [`Audit/LatticeVariance/Challenge.lean`](https://github.com/nitromannitol/FPP-variance/blob/7565234d1e88cd555e8e0dc9bf6ec28172c30c42/Audit/LatticeVariance/Challenge.lean)
+- `probability-statistics`: [`Audit/LatticeVariance/Solution.lean`](https://github.com/nitromannitol/FPP-variance/blob/7565234d1e88cd555e8e0dc9bf6ec28172c30c42/Audit/LatticeVariance/Solution.lean)
+- `probability-statistics`: [`Audit/LatticeVariance/SolutionDefs.lean`](https://github.com/nitromannitol/FPP-variance/blob/7565234d1e88cd555e8e0dc9bf6ec28172c30c42/Audit/LatticeVariance/SolutionDefs.lean)
+- `tensors-ml-gpu`: [`IsotropicVariance/Infra/Measurability/ArcKernel.lean`](https://github.com/nitromannitol/FPP-variance/blob/7565234d1e88cd555e8e0dc9bf6ec28172c30c42/IsotropicVariance/Infra/Measurability/ArcKernel.lean)
+- `tensors-ml-gpu`: [`IsotropicVariance/Infra/Resampling/KernelProduct.lean`](https://github.com/nitromannitol/FPP-variance/blob/7565234d1e88cd555e8e0dc9bf6ec28172c30c42/IsotropicVariance/Infra/Resampling/KernelProduct.lean)
+- `tensors-ml-gpu`: [`IsotropicVariance/Paper/Proofs/Gain/BridgeKernel.lean`](https://github.com/nitromannitol/FPP-variance/blob/7565234d1e88cd555e8e0dc9bf6ec28172c30c42/IsotropicVariance/Paper/Proofs/Gain/BridgeKernel.lean)

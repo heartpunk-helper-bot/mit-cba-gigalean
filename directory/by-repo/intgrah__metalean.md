@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `29afca3df26fa348409de46b96bc93dd9bfe3ea6`
 - **Formal Proof Files:** `237` (out of `579` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/intgrah__metalean.jsonl.gz` (3.0 KB)
-- **Upstream Git Size:** `8.65 MB` | **Stars:** `23` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `8.95 MB` | **Stars:** `23` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-29T00:23:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

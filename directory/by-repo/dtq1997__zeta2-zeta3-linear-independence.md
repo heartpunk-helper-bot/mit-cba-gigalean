@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `669c92bf7a3728e0de9ad80c373bc29fb5ca3d58`
 - **Formal Proof Files:** `122` (out of `137` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dtq1997__zeta2-zeta3-linear-independence.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `390.0 KB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `390.0 KB` | **Stars:** `7` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-09-30T07:27:02Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Linear independence of 1, ζ(2), ζ(3) over ℚ.
 

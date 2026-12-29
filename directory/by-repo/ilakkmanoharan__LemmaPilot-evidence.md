@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ilakkmanoharan/LemmaPilot-evidence
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `05f48c3cb47125fac13cec341cde7a80f1959b06`
-- **Formal Proof Files:** `116` (out of `872` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `da6289ccf01acfdd322b4a1f35f1b4b18deb1fee`
+- **Formal Proof Files:** `116` (out of `897` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ilakkmanoharan__LemmaPilot-evidence.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `21.49 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-28T14:18:48Z`
+- **Upstream Git Size:** `22.38 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-29T11:51:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -39,18 +39,18 @@ python3 scripts/gigalean.py fetch ilakkmanoharan/LemmaPilot-evidence --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`pieces/pnp-nae-tm2/support/SignedUnarySatMachine.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/05f48c3cb47125fac13cec341cde7a80f1959b06/pieces/pnp-nae-tm2/support/SignedUnarySatMachine.lean)
-- `computer-science-verification`: [`research/pnp-resolution-replay/SatAdaptiveCache.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/05f48c3cb47125fac13cec341cde7a80f1959b06/research/pnp-resolution-replay/SatAdaptiveCache.lean)
-- `computer-science-verification`: [`research/pnp-resolution-replay/SatBitMachine.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/05f48c3cb47125fac13cec341cde7a80f1959b06/research/pnp-resolution-replay/SatBitMachine.lean)
-- `formalized-papers-general`: [`activity/lonely-runner/adaptive_endpoint_grid.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/05f48c3cb47125fac13cec341cde7a80f1959b06/activity/lonely-runner/adaptive_endpoint_grid.lean)
-- `formalized-papers-general`: [`activity/lonely-runner/bounded_extras_certificates.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/05f48c3cb47125fac13cec341cde7a80f1959b06/activity/lonely-runner/bounded_extras_certificates.lean)
-- `formalized-papers-general`: [`activity/lonely-runner/consecutive-core.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/05f48c3cb47125fac13cec341cde7a80f1959b06/activity/lonely-runner/consecutive-core.lean)
-- `number-theory`: [`activity/collatz-four-blocks/CollatzFourBlocks.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/05f48c3cb47125fac13cec341cde7a80f1959b06/activity/collatz-four-blocks/CollatzFourBlocks.lean)
-- `number-theory`: [`activity/collatz-four-blocks/CollatzFourBlocksCertificates.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/05f48c3cb47125fac13cec341cde7a80f1959b06/activity/collatz-four-blocks/CollatzFourBlocksCertificates.lean)
-- `number-theory`: [`activity/lonely-runner/collapsed_prime_shell.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/05f48c3cb47125fac13cec341cde7a80f1959b06/activity/lonely-runner/collapsed_prime_shell.lean)
-- `tactics-meta-infrastructure`: [`theory/CSBAD-B/lean/CSBAD03B.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/05f48c3cb47125fac13cec341cde7a80f1959b06/theory/CSBAD-B/lean/CSBAD03B.lean)
-- `tactics-meta-infrastructure`: [`theory/CSBAD-B/lean/CSBAD04B.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/05f48c3cb47125fac13cec341cde7a80f1959b06/theory/CSBAD-B/lean/CSBAD04B.lean)
-- `tactics-meta-infrastructure`: [`theory/CSBAD-B/lean/CSBAD07B.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/05f48c3cb47125fac13cec341cde7a80f1959b06/theory/CSBAD-B/lean/CSBAD07B.lean)
-- `tensors-ml-gpu`: [`research/pnp-gpu-harness/AsymmetricScan.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/05f48c3cb47125fac13cec341cde7a80f1959b06/research/pnp-gpu-harness/AsymmetricScan.lean)
-- `tensors-ml-gpu`: [`research/pnp-gpu-harness/CacheWork.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/05f48c3cb47125fac13cec341cde7a80f1959b06/research/pnp-gpu-harness/CacheWork.lean)
-- `tensors-ml-gpu`: [`research/pnp-gpu-harness/CoreReplacement.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/05f48c3cb47125fac13cec341cde7a80f1959b06/research/pnp-gpu-harness/CoreReplacement.lean)
+- `computer-science-verification`: [`pieces/pnp-nae-tm2/support/SignedUnarySatMachine.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/da6289ccf01acfdd322b4a1f35f1b4b18deb1fee/pieces/pnp-nae-tm2/support/SignedUnarySatMachine.lean)
+- `computer-science-verification`: [`research/pnp-resolution-replay/SatAdaptiveCache.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/da6289ccf01acfdd322b4a1f35f1b4b18deb1fee/research/pnp-resolution-replay/SatAdaptiveCache.lean)
+- `computer-science-verification`: [`research/pnp-resolution-replay/SatBitMachine.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/da6289ccf01acfdd322b4a1f35f1b4b18deb1fee/research/pnp-resolution-replay/SatBitMachine.lean)
+- `formalized-papers-general`: [`activity/lonely-runner/adaptive_endpoint_grid.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/da6289ccf01acfdd322b4a1f35f1b4b18deb1fee/activity/lonely-runner/adaptive_endpoint_grid.lean)
+- `formalized-papers-general`: [`activity/lonely-runner/bounded_extras_certificates.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/da6289ccf01acfdd322b4a1f35f1b4b18deb1fee/activity/lonely-runner/bounded_extras_certificates.lean)
+- `formalized-papers-general`: [`activity/lonely-runner/consecutive-core.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/da6289ccf01acfdd322b4a1f35f1b4b18deb1fee/activity/lonely-runner/consecutive-core.lean)
+- `number-theory`: [`activity/collatz-four-blocks/CollatzFourBlocks.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/da6289ccf01acfdd322b4a1f35f1b4b18deb1fee/activity/collatz-four-blocks/CollatzFourBlocks.lean)
+- `number-theory`: [`activity/collatz-four-blocks/CollatzFourBlocksCertificates.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/da6289ccf01acfdd322b4a1f35f1b4b18deb1fee/activity/collatz-four-blocks/CollatzFourBlocksCertificates.lean)
+- `number-theory`: [`activity/lonely-runner/collapsed_prime_shell.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/da6289ccf01acfdd322b4a1f35f1b4b18deb1fee/activity/lonely-runner/collapsed_prime_shell.lean)
+- `tactics-meta-infrastructure`: [`theory/CSBAD-B/lean/CSBAD03B.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/da6289ccf01acfdd322b4a1f35f1b4b18deb1fee/theory/CSBAD-B/lean/CSBAD03B.lean)
+- `tactics-meta-infrastructure`: [`theory/CSBAD-B/lean/CSBAD04B.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/da6289ccf01acfdd322b4a1f35f1b4b18deb1fee/theory/CSBAD-B/lean/CSBAD04B.lean)
+- `tactics-meta-infrastructure`: [`theory/CSBAD-B/lean/CSBAD07B.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/da6289ccf01acfdd322b4a1f35f1b4b18deb1fee/theory/CSBAD-B/lean/CSBAD07B.lean)
+- `tensors-ml-gpu`: [`research/pnp-gpu-harness/AsymmetricScan.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/da6289ccf01acfdd322b4a1f35f1b4b18deb1fee/research/pnp-gpu-harness/AsymmetricScan.lean)
+- `tensors-ml-gpu`: [`research/pnp-gpu-harness/CacheWork.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/da6289ccf01acfdd322b4a1f35f1b4b18deb1fee/research/pnp-gpu-harness/CacheWork.lean)
+- `tensors-ml-gpu`: [`research/pnp-gpu-harness/CoreReplacement.lean`](https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/da6289ccf01acfdd322b4a1f35f1b4b18deb1fee/research/pnp-gpu-harness/CoreReplacement.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `02942c34d9be493ac64037d2104dae9d5d09d0a3`
 - **Formal Proof Files:** `47` (out of `57` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Communication-Complexity-Group-Project__communication-complexity-lean.jsonl.gz` (893 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `631.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-05-08T19:25:12Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

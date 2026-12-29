@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fd84e350fe6a083dd2958e0b7e972f0317dcb8e1`
 - **Formal Proof Files:** `115` (out of `413` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__NS_Millennium_Proof.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `76.16 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-12-28T22:06:55Z`
+- **Upstream Git Size:** `76.17 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-12-29T04:37:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
