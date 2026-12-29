@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/bobikenobi12/koigonapisa
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3360149e253bba1a72f00237e6a46ba34273ac99`
-- **Formal Proof Files:** `16` (out of `2,612` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `1a4f906758d2b2e06b5410ea797554110529f92b`
+- **Formal Proof Files:** `16` (out of `2,613` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bobikenobi12__koigonapisa.jsonl.gz` (342 B)
-- **Upstream Git Size:** `305.58 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:18:49Z`
+- **Upstream Git Size:** `306.62 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T10:55:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch bobikenobi12/koigonapisa --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `tensors-ml-gpu`: [`kernel/Murtvi.lean`](https://github.com/bobikenobi12/koigonapisa/blob/3360149e253bba1a72f00237e6a46ba34273ac99/kernel/Murtvi.lean)
-- `tensors-ml-gpu`: [`kernel/Murtvi/Core/Corpus.lean`](https://github.com/bobikenobi12/koigonapisa/blob/3360149e253bba1a72f00237e6a46ba34273ac99/kernel/Murtvi/Core/Corpus.lean)
-- `tensors-ml-gpu`: [`kernel/Murtvi/Core/Date.lean`](https://github.com/bobikenobi12/koigonapisa/blob/3360149e253bba1a72f00237e6a46ba34273ac99/kernel/Murtvi/Core/Date.lean)
+- `tensors-ml-gpu`: [`kernel/Murtvi.lean`](https://github.com/bobikenobi12/koigonapisa/blob/1a4f906758d2b2e06b5410ea797554110529f92b/kernel/Murtvi.lean)
+- `tensors-ml-gpu`: [`kernel/Murtvi/Core/Corpus.lean`](https://github.com/bobikenobi12/koigonapisa/blob/1a4f906758d2b2e06b5410ea797554110529f92b/kernel/Murtvi/Core/Corpus.lean)
+- `tensors-ml-gpu`: [`kernel/Murtvi/Core/Date.lean`](https://github.com/bobikenobi12/koigonapisa/blob/1a4f906758d2b2e06b5410ea797554110529f92b/kernel/Murtvi/Core/Date.lean)

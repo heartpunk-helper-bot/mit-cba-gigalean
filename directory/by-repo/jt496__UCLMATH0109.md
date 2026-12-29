@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6b43f753da2424dc183ea1f0968b87abfcdfb44f`
 - **Formal Proof Files:** `61` (out of `69` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jt496__UCLMATH0109.jsonl.gz` (916 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `943.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-10T12:43:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

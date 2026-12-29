@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7a1eb1a9cdfa11e91da541d46ba0a84043a787c6`
 - **Formal Proof Files:** `16` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hugh-fox__lean4beginners.jsonl.gz` (269 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.17.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `21.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.17.0` | **Last Pushed:** `2025-05-15T21:02:47Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

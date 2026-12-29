@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6e91a191199a33fe9cc221168450942d0c41eb7e`
 - **Formal Proof Files:** `81` (out of `187` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cypl0x__slender.jsonl.gz` (1007 B)
-- **Upstream Git Size:** `7.06 MB` | **Stars:** `2` | **License:** `MIT`
+- **Upstream Git Size:** `7.06 MB` | **Stars:** `3` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T13:07:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `888f6aff649c69367243d254877fd38f4fd349df`
 - **Formal Proof Files:** `6` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fraware__lean-containers.jsonl.gz` (224 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `169.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-10-12T13:38:55Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

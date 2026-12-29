@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d2179eec1fe2cdc17e34ac536c8732907b5b2843`
 - **Formal Proof Files:** `15` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/finegeometer__lean-circuits.jsonl.gz` (347 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.10.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `34.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.10.0` | **Last Pushed:** `2024-09-08T17:12:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

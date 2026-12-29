@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `10fef662281a7e0676ae82bf48d2286b5f391f19`
 - **Formal Proof Files:** `15` (out of `1,280` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xuyanwen2012__wmma-verify.jsonl.gz` (302 B)
-- **Upstream Git Size:** `6.89 MB` | **Stars:** `1` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T00:28:26Z`
+- **Upstream Git Size:** `7.14 MB` | **Stars:** `1` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T08:55:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

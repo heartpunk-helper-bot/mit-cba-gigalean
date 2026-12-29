@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `522702354bc7d9e81298a25cff83099b86117da9`
 - **Formal Proof Files:** `8` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/edusporto__lambda-lean.jsonl.gz` (244 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.6.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.6.0-rc1` | **Last Pushed:** `2024-02-25T02:55:32Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

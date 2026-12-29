@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/NousResearch/hermes-agent-self-evolution
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`transitive_lake`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `dd4883ff7ce44082244befda8897108f16343e2f`
-- **Formal Proof Files:** `1` (out of `436` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `576d66452913de22a5fae50978bd38a80ae03bd8`
+- **Formal Proof Files:** `1` (out of `438` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NousResearch__hermes-agent-self-evolution.jsonl.gz` (167 B)
 - **Upstream Git Size:** `2.26 MB` | **Stars:** `6,163` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:09:47Z`
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch NousResearch/hermes-agent-self-evolution --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`evolution/code/Cap.lean`](https://github.com/NousResearch/hermes-agent-self-evolution/blob/dd4883ff7ce44082244befda8897108f16343e2f/evolution/code/Cap.lean)
+- `formalized-papers-general`: [`evolution/code/Cap.lean`](https://github.com/NousResearch/hermes-agent-self-evolution/blob/576d66452913de22a5fae50978bd38a80ae03bd8/evolution/code/Cap.lean)

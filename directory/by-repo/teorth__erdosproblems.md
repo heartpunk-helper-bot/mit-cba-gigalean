@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/teorth/erdosproblems
 - **Tier:** [`conjectures-blueprints`](../by-tier/conjectures-blueprints.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9c09064096492e8d02dd03cc5cb7240816b99094`
+- **Pinned Commit (`main`):** `073bfd0c6221723d7a54c361f07ce0b8e32ec97c`
 - **Formal Proof Files:** `0` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/teorth__erdosproblems.jsonl.gz` (20 B)
-- **Upstream Git Size:** `23.51 MB` | **Stars:** `909` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T20:41:02Z`
+- **Upstream Git Size:** `23.88 MB` | **Stars:** `909` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T05:19:56Z`
 - **Notes:** Collaborative tracking and Lean 4 formalization helpers for Erdos problems.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `49b77cb3609525dcc31a0090fd12a1385a7fc470`
 - **Formal Proof Files:** `21` (out of `121` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/KentBeck__BPlusTree5.jsonl.gz` (360 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `573.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-10T22:28:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

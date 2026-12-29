@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `12eb275d69f18b092d7a2bb895b4aff37ac705ba`
 - **Formal Proof Files:** `5` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jhetchan__godel-mirror.jsonl.gz` (221 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.20.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `565.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.20.1` | **Last Pushed:** `2025-10-04T02:35:36Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

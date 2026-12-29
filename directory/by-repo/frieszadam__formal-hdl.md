@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3fa55e4cb47312fe6e9ad2cd00ae2932fef0cdac`
 - **Formal Proof Files:** `7` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/frieszadam__formal-hdl.jsonl.gz` (222 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `100.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc1` | **Last Pushed:** `2026-03-19T04:22:44Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

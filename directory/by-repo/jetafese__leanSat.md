@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7ff89c940aa0c0067262997a8337e3d96fb84fd8`
 - **Formal Proof Files:** `12` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jetafese__leanSat.jsonl.gz` (310 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:stable` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:stable` | **Last Pushed:** `2026-03-07T11:32:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

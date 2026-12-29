@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/August-Alm/optimal
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ecfc37bc904d0babdf3df2e7d7a7968f8ad7fcac`
-- **Formal Proof Files:** `53` (out of `223` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ac525baa51094e0f305280f052757b0fcfdb2216`
+- **Formal Proof Files:** `53` (out of `227` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/August-Alm__optimal.jsonl.gz` (674 B)
-- **Upstream Git Size:** `785.0 KB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T22:35:07Z`
+- **Upstream Git Size:** `878.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:07:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch August-Alm/optimal --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`formalization/Optimal.lean`](https://github.com/August-Alm/optimal/blob/ecfc37bc904d0babdf3df2e7d7a7968f8ad7fcac/formalization/Optimal.lean)
-- `formalized-papers-general`: [`formalization/Optimal/BetaSim.lean`](https://github.com/August-Alm/optimal/blob/ecfc37bc904d0babdf3df2e7d7a7968f8ad7fcac/formalization/Optimal/BetaSim.lean)
-- `formalized-papers-general`: [`formalization/Optimal/BetaStep.lean`](https://github.com/August-Alm/optimal/blob/ecfc37bc904d0babdf3df2e7d7a7968f8ad7fcac/formalization/Optimal/BetaStep.lean)
+- `formalized-papers-general`: [`formalization/Optimal.lean`](https://github.com/August-Alm/optimal/blob/ac525baa51094e0f305280f052757b0fcfdb2216/formalization/Optimal.lean)
+- `formalized-papers-general`: [`formalization/Optimal/BetaSim.lean`](https://github.com/August-Alm/optimal/blob/ac525baa51094e0f305280f052757b0fcfdb2216/formalization/Optimal/BetaSim.lean)
+- `formalized-papers-general`: [`formalization/Optimal/BetaStep.lean`](https://github.com/August-Alm/optimal/blob/ac525baa51094e0f305280f052757b0fcfdb2216/formalization/Optimal/BetaStep.lean)

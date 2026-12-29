@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d3801261f1d49a760476256f51d6011059f4d9e5`
 - **Formal Proof Files:** `12` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/intgrah__ct.jsonl.gz` (253 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `71.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-10-03T11:17:59Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

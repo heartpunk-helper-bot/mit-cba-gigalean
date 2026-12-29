@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a373ed1306741726fa93951faa64e717942f8e08`
 - **Formal Proof Files:** `15` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gmntl__kenosis.jsonl.gz` (299 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `78.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-05-13T21:13:28Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4788a81294aa277960bf2d45db5eb99d4bfa91e5`
 - **Formal Proof Files:** `8` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/d-xo__stack-lean.jsonl.gz` (233 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `65.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-11-08T19:36:52Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bc1d138f77a26bdb3ec0d18908bb73805aa13e89`
 - **Formal Proof Files:** `6` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gregorycoppola__godel.jsonl.gz` (238 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `94.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-03-15T22:36:01Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
