@@ -22,6 +22,7 @@ from .classifier import (
     module_name_from_path,
 )
 from .common import github_blob_url, github_tree_url, read_json, repo_slug, sha256_file, write_json
+from .formalization_manifest import canonical_paper_url
 
 SHARD_MAX_ROWS = 25_000
 SHARD_MAX_GZ_BYTES = 650_000
@@ -240,8 +241,14 @@ def _reconcile_all_shards(
                     entry = paper_acc.get(key)
                     if entry is None:
                         parts = rec["p"].split("/")
-                        manifest_dirs = repo.get("manifest_paper_dirs") or []
+                        manifest_papers = repo.get("manifest_papers") if isinstance(repo.get("manifest_papers"), dict) else {}
+                        manifest_dirs = repo.get("manifest_paper_dirs") or [k for k in manifest_papers.keys() if k]
                         matched_mdir = match_manifest_paper_dir(manifest_dirs, rec["p"]) if manifest_dirs else None
+                        m_meta = (
+                            manifest_papers.get(matched_mdir)
+                            if matched_mdir is not None
+                            else manifest_papers.get("")
+                        )
                         if matched_mdir:
                             paper_url = github_tree_url(fn, head_sha, matched_mdir)
                         elif fn.startswith("google-deepmind/formal-papers-") and len(parts) >= 2:
@@ -258,6 +265,10 @@ def _reconcile_all_shards(
                             paper_url = github_blob_url(fn, head_sha, rec["p"])
                         else:
                             paper_url = github_tree_url(fn, head_sha, "")
+                        source_url = (
+                            (m_meta or {}).get("source_url")
+                            or canonical_paper_url(pid)
+                        )
                         entry = {
                             "paper_id": pid,
                             "repo": fn,
@@ -268,6 +279,8 @@ def _reconcile_all_shards(
                             "file_count": 0,
                             "sample_path": rec["p"],
                             "url": paper_url,
+                            "source_url": source_url,
+                            "manifest_meta": m_meta if isinstance(m_meta, dict) else None,
                         }
                         paper_acc[key] = entry
                     entry["domain_counts"][dom] += 1
@@ -288,6 +301,11 @@ def _reconcile_all_shards(
                             first_sample = str(plist[0])
                             break
                 repo_url = str(repo.get("html_url") or github_tree_url(fn, head_sha, ""))
+                root_manifest = (
+                    (repo.get("manifest_papers") or {}).get("")
+                    if isinstance(repo.get("manifest_papers"), dict)
+                    else None
+                )
                 for rpid in repo_pids:
                     key = (fn, rpid)
                     if key not in paper_acc:
@@ -301,6 +319,8 @@ def _reconcile_all_shards(
                             "file_count": formal_files,
                             "sample_path": first_sample,
                             "url": repo_url,
+                            "source_url": (root_manifest or {}).get("source_url") or canonical_paper_url(rpid),
+                            "manifest_meta": root_manifest if isinstance(root_manifest, dict) else None,
                         }
             repo_distinct_papers = sum(1 for (rfn, _) in paper_acc if rfn == fn)
             if repo_distinct_papers > int(repo.get("paper_count") or 0):
@@ -309,19 +329,37 @@ def _reconcile_all_shards(
     papers_list: list[dict[str, Any]] = []
     for (_, _), info in sorted(paper_acc.items(), key=lambda kv: (kv[0][1], kv[0][0])):
         primary_domain = info["domain_counts"].most_common(1)[0][0]
-        papers_list.append(
-            {
-                "paper_id": info["paper_id"],
-                "repo": info["repo"],
-                "tier": info["tier"],
-                "assistant": info["assistant"],
-                "primary_domain": primary_domain,
-                "subarea": info["subarea"],
-                "file_count": info["file_count"],
-                "sample_path": info["sample_path"],
-                "url": info["url"],
-            }
-        )
+        m_meta = info.get("manifest_meta") if isinstance(info.get("manifest_meta"), dict) else {}
+        p_out: dict[str, Any] = {
+            "paper_id": info["paper_id"],
+            "repo": info["repo"],
+            "tier": info["tier"],
+            "assistant": info["assistant"],
+            "primary_domain": primary_domain,
+            "subarea": info["subarea"],
+            "file_count": info["file_count"],
+            "sample_path": info["sample_path"],
+            "url": info["url"],
+        }
+        if info.get("source_url"):
+            p_out["source_url"] = info["source_url"]
+        if m_meta.get("title"):
+            p_out["title"] = m_meta["title"]
+        if m_meta.get("authors"):
+            p_out["authors"] = m_meta["authors"]
+        if m_meta.get("year") is not None:
+            p_out["year"] = m_meta["year"]
+        if m_meta.get("arxiv_id"):
+            p_out["arxiv_id"] = m_meta["arxiv_id"]
+        if m_meta.get("doi"):
+            p_out["doi"] = m_meta["doi"]
+        if m_meta.get("axioms"):
+            p_out["axioms"] = m_meta["axioms"]
+        if m_meta.get("review_status"):
+            p_out["review_status"] = m_meta["review_status"]
+        if m_meta.get("manifest_path"):
+            p_out["manifest_path"] = m_meta["manifest_path"]
+        papers_list.append(p_out)
 
     # Write index/papers.jsonl.gz deterministically.
     papers_path = repo_root / "index" / "papers.jsonl.gz"
@@ -634,6 +672,7 @@ def build_sqlite_fts(repo_root: Path, db_path: Path | None = None, force: bool =
             """
             CREATE VIRTUAL TABLE papers_fts USING fts5(
                 paper_id, repo, primary_domain, subarea, file_count UNINDEXED, sample_path, url UNINDEXED,
+                title, authors, source_url UNINDEXED,
                 tokenize='unicode61'
             )
             """
@@ -682,10 +721,13 @@ def build_sqlite_fts(repo_root: Path, db_path: Path | None = None, force: bool =
                     str(p.get("file_count", 0)),
                     p.get("sample_path", ""),
                     p.get("url", ""),
+                    p.get("title", ""),
+                    ", ".join(p.get("authors") or []) if isinstance(p.get("authors"), list) else str(p.get("authors") or ""),
+                    p.get("source_url", ""),
                 )
                 for p in iter_shard_records(papers_gz)
             ]
-            conn.executemany("INSERT INTO papers_fts VALUES (?, ?, ?, ?, ?, ?, ?)", pbatch)
+            conn.executemany("INSERT INTO papers_fts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", pbatch)
 
         conn.execute("INSERT INTO meta VALUES ('manifest_sha256', ?)", (manifest_sig,))
         conn.commit()

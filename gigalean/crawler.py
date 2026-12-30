@@ -22,6 +22,7 @@ from typing import Any
 from .classifier import REVIEWED_DOMAINS, extract_repo_paper_ids, infer_repo_default_domain
 from .common import raw_github_url, read_json, utcnow_iso, write_json
 from .decl_identity import is_commit, valid_location
+from .formalization_manifest import parse_formalization_yaml
 from .discovery_global import (
     discover_arxiv_lean,
     discover_codeberg_lean,
@@ -104,6 +105,25 @@ def fetch_raw_text(full_name: str, head_sha: str, rel_path: str) -> str | None:
             return resp.read().decode("utf-8", errors="replace").strip()
     except Exception:
         return None
+
+
+def _fetch_manifest_papers(
+    full_name: str,
+    head_sha: str,
+    manifest_paths: list[str],
+    *,
+    max_manifests: int = 64,
+) -> dict[str, dict[str, Any]]:
+    """Fetch and parse up to ``max_manifests`` formalization.yaml files at ``head_sha``."""
+    out: dict[str, dict[str, Any]] = {}
+    for mpath in manifest_paths[:max_manifests]:
+        raw = fetch_raw_text(full_name, head_sha, mpath)
+        if not raw:
+            continue
+        parsed = parse_formalization_yaml(raw, manifest_path=mpath)
+        if parsed:
+            out[str(parsed.get("manifest_dir") or "")] = parsed
+    return out
 
 
 def _resolve_head_sha_via_api(full_name: str, default_branch: str) -> str | None:
@@ -1509,6 +1529,10 @@ def _scan_and_shard_one(
             has_formalization_yaml = bool(prev_repo.get("has_formalization_yaml", False))
             has_diffo_config = bool(prev_repo.get("has_diffo_config", False))
             manifest_paper_dirs = list(prev_repo.get("manifest_paper_dirs") or [])
+            manifest_papers = dict(prev_repo.get("manifest_papers") or {})
+            if has_formalization_yaml and not manifest_papers and not is_external_forge:
+                mpaths = [f"{d}/formalization.yaml" for d in manifest_paper_dirs] or ["formalization.yaml"]
+                manifest_papers = _fetch_manifest_papers(full_name, head_sha, mpaths)
             status = "reclassified"
         else:
             # Case 3: GitHub Trees API (explicit strategy) or blobless partial clone with Git Trees fallback.
@@ -1550,13 +1574,23 @@ def _scan_and_shard_one(
                 for p in all_paths
             )
             has_formalization_yaml = any(p == "formalization.yaml" or p.endswith("/formalization.yaml") for p in all_paths)
+            manifest_paths = sorted(
+                p
+                for p in all_paths
+                if (p == "formalization.yaml" or p.endswith("/formalization.yaml"))
+                and not any(seg.startswith(".") for seg in p.split("/"))
+            )
             manifest_paper_dirs = sorted(
                 {
                     p.rsplit("/formalization.yaml", 1)[0]
-                    for p in all_paths
+                    for p in manifest_paths
                     if p.endswith("/formalization.yaml")
-                    and not any(seg.startswith(".") for seg in p.split("/"))
                 }
+            )
+            manifest_papers = (
+                _fetch_manifest_papers(full_name, head_sha, manifest_paths)
+                if (manifest_paths and not is_external_forge)
+                else {}
             )
             has_diffo_config = any(p == "diffo.toml" or p.endswith("/diffo.toml") for p in all_paths)
             lean_toolchain = (
@@ -1610,6 +1644,7 @@ def _scan_and_shard_one(
             "has_lakefile": has_lakefile,
             "has_formalization_yaml": has_formalization_yaml,
             **({"manifest_paper_dirs": manifest_paper_dirs} if manifest_paper_dirs else {}),
+            **({"manifest_papers": manifest_papers} if manifest_papers else {}),
             "has_diffo_config": has_diffo_config,
             "upstream_size_kb": upstream_size_kb,
             "total_repo_files": total_repo_files,

@@ -33,6 +33,7 @@ from typing import Any
 from .classifier import REVIEWED_DOMAINS, contextual_domain
 from .common import github_blob_url, read_json, repo_slug, utcnow_iso
 from .decl_identity import DeclKey, module_info
+from .formalization_manifest import PaperLinkResolver
 from .lean_source import DECL_START, SCOPE_COMMAND, LeanScopes
 from .snapshot import (
     SnapshotHandle,
@@ -1946,6 +1947,7 @@ class GigaLeanLoogleEngine:
         self._repo_sorry_cache: tuple[str, dict[str, dict[str, Any]]] | None = None
         self._db_ensured_sig: tuple[int, int, int] | None = None
         self._ensure_lock = threading.Lock()
+        self.paper_resolver = PaperLinkResolver(self.repo_root)
         self.snapshots = snapshot_manager or SnapshotManager(
             self.repo_root,
             decls_db_path=self.db_path,
@@ -2683,6 +2685,14 @@ class GigaLeanLoogleEngine:
                 hit["pinned"] = hit["decl_id"] is not None
                 hit["sorry_scan_scope"] = "indexed_syntax_window"
                 hit["transitive_status"] = "unknown"
+                paper_link = self.paper_resolver.resolve(
+                    hit["repo"],
+                    hit["path"],
+                    repo_map.get(hit["repo"]),
+                    decl_name=hit["name"],
+                )
+                if paper_link:
+                    hit.update(paper_link)
             return hits
 
     def search(

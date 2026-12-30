@@ -1658,6 +1658,7 @@
         ${renderIntegrityBadge(repoRec)}
         ${h.kind && h.kind !== "declaration" ? `<span class="tag mono">${esc(h.kind)}</span>` : ""}
         <span class="tag mono">${esc(h.repo)}${esc(shaShort)}${esc(lineTag)}</span>
+        ${h.paper_id ? (h.paper_url ? `<a class="tag good" href="${esc(h.paper_url)}" target="_blank" rel="noopener" title="${esc(h.paper_title || h.paper_id)}">Paper: ${esc(h.paper_id)}${h.paper_ref ? ` · ${esc(h.paper_ref)}` : ""} ↗</a>` : `<span class="tag good">Paper: ${esc(h.paper_id)}</span>`) : ""}
         ${h.sorry_free === false ? `<span class="tag warn">contains sorry</span>` : ""}
         ${(h.attributes || []).slice(0, 3).map((a) => `<span class="tag mono">@[${esc(a)}]</span>`).join("")}
       </div>

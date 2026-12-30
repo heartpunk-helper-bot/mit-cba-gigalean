@@ -17,6 +17,7 @@ from urllib.parse import quote
 
 from .common import github_blob_url, raw_github_url, read_json, repo_slug
 from .decl_identity import DeclKey, is_commit, module_info, page_cursor, read_error, valid_location
+from .formalization_manifest import canonical_paper_url
 from .indexer import build_sqlite_fts, iter_shard_records
 from .lean_source import declarations, import_statements, uncomment
 from .loogle_engine import GigaLeanLoogleEngine, StaleSnapshotError
@@ -325,16 +326,30 @@ class GigaLeanRLMEnv:
                     timing_out["db_ms"] = 0.0
                 return []
             with handle.files_pool.acquire() as conn:
-                rows = conn.execute(
-                    f"SELECT paper_id, repo, primary_domain, subarea, CAST(file_count AS INTEGER), sample_path, url "
-                    f"FROM papers_fts {where} ORDER BY CAST(file_count AS INTEGER) DESC LIMIT ?",
-                    params,
-                ).fetchall()
+                cols = {r[1] for r in conn.execute("PRAGMA table_info(papers_fts)").fetchall()}
+                has_rich = {"title", "authors", "source_url"}.issubset(cols)
+                if has_rich:
+                    rows = conn.execute(
+                        f"SELECT paper_id, repo, primary_domain, subarea, CAST(file_count AS INTEGER), sample_path, url, title, authors, source_url "
+                        f"FROM papers_fts {where} ORDER BY CAST(file_count AS INTEGER) DESC LIMIT ?",
+                        params,
+                    ).fetchall()
+                else:
+                    rows = conn.execute(
+                        f"SELECT paper_id, repo, primary_domain, subarea, CAST(file_count AS INTEGER), sample_path, url "
+                        f"FROM papers_fts {where} ORDER BY CAST(file_count AS INTEGER) DESC LIMIT ?",
+                        params,
+                    ).fetchall()
         if timing_out is not None:
             timing_out["db_ms"] = round((time.monotonic() - t_db) * 1000.0, 2)
 
-        return [
-            {
+        out_papers: list[dict[str, Any]] = []
+        for row in rows:
+            pid, repo, dom, sub, fc, sp, url = row[:7]
+            title = row[7] if len(row) > 7 else ""
+            authors_str = row[8] if len(row) > 8 else ""
+            source_url = row[9] if len(row) > 9 else ""
+            item: dict[str, Any] = {
                 "paper_id": pid,
                 "repo": repo,
                 "primary_domain": dom,
@@ -343,8 +358,15 @@ class GigaLeanRLMEnv:
                 "sample_path": sp,
                 "url": url,
             }
-            for pid, repo, dom, sub, fc, sp, url in rows
-        ]
+            resolved_src = source_url or canonical_paper_url(pid)
+            if resolved_src:
+                item["source_url"] = resolved_src
+            if title:
+                item["title"] = title
+            if authors_str:
+                item["authors"] = [a.strip() for a in authors_str.split(",") if a.strip()]
+            out_papers.append(item)
+        return out_papers
 
     def domain_slice(self, domain_slug: str, limit: int = 100) -> list[dict[str, Any]]:
         """Stream up to `limit` records belonging to one auto-classified domain without building SQLite."""
@@ -508,6 +530,12 @@ class GigaLeanRLMEnv:
         if item["header_status"] != "complete":
             return {**read_error("uncertain_header"), "header_status": "uncertain"}
         handle = self.snapshots.get_active()
+        paper_link = self.loogle.paper_resolver.resolve(
+            key.repo,
+            key.path,
+            self.repo_info(key.repo),
+            decl_name=key.name,
+        )
         return {
             "ok": True, "decl_id": decl_id, "pinned": True,
             "repo": key.repo, "path": key.path, "head_sha": key.sha, "commit_sha": key.sha,
@@ -520,6 +548,7 @@ class GigaLeanRLMEnv:
             "source_header": item["signature"], "header_status": "complete", "elaborated_type": None,
             "sorry_free": sorry_free, "sorry_scan_scope": "indexed_syntax_window",
             "transitive_status": "unknown",
+            **(paper_link or {}),
         }
 
     def _read_source(self, repo: str, path: str, text: str | None) -> dict[str, Any]:
@@ -578,6 +607,11 @@ class GigaLeanRLMEnv:
         slice_chars = sum(len(d["signature"]) + len(",".join(d["attributes"])) for d in decls)
         audit = audit_lean_code(text, cleaned_lines=lines) if rel_path.endswith(".lean") else None
         handle = self.snapshots.get_active()
+        paper_link = self.loogle.paper_resolver.resolve(
+            full_name,
+            rel_path,
+            self.repo_info(full_name),
+        )
         return {
             "repo": full_name,
             "path": rel_path,
@@ -586,6 +620,7 @@ class GigaLeanRLMEnv:
             "lean_toolchain": handle.toolchain_for(full_name),
             "snapshot_id": handle.snapshot_id,
             "url": src["url"],
+            **(paper_link or {}),
             "raw_chars": len(text),
             "raw_lines": len(lines),
             "decl_count": len(decls),
