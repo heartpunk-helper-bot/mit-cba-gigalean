@@ -2688,6 +2688,62 @@
       "proof_assistant": "lean4",
       "default_domain": "ai-provers-benchmarks",
       "notes": "Benchmark suite for Verity-based Lean 4 smart contract verification research."
+    },
+    {
+      "full_name": "jjtripodo-lgtm/erdos-670-r5",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "geometry-topology",
+      "notes": "John Tripodo (hexagon:2612.00034v1): Separated Euclidean distances in five dimensions — Erdős Problem 670 fixed-grid bounds in Lean 4 (MIT)."
+    },
+    {
+      "full_name": "jjtripodo-lgtm/symconf93-lean",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics",
+      "notes": "John Tripodo (hexagon:2611.01132v1): Nonexistence of the unrestricted symmetric configuration 93_10 in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "jjtripodo-lgtm/symconf59-checker",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics",
+      "notes": "John Tripodo (hexagon:2611.00901v1): Nonexistence of the unrestricted symmetric configuration 59_8 in Lean 4 (MIT)."
+    },
+    {
+      "full_name": "jjtripodo-lgtm/sparse-binary-determinant-bounds-lean",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "linear-representation",
+      "notes": "John Tripodo (hexagon:2610.00457v1): Projective-plane determinant bounds for sparse zero-one matrices in Lean 4 (MIT)."
+    },
+    {
+      "full_name": "jjtripodo-lgtm/proof-complexity-companions",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "John Tripodo (hexagon:2611.01187v1): Pigeonhole refutations and coefficient mass — proof complexity companions in Lean 4 (MIT)."
+    },
+    {
+      "full_name": "jjtripodo-lgtm/erdos-708-g4-g5",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "John Tripodo (hexagon:2611.00694v1): Erdős–Surányi interval-product problem — exact g(4)=5 and g(5)=6 in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "jjtripodo-lgtm/erdos-708-sharp-blocks",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "John Tripodo (PALOMAR-2026-12-05-000036): Sharp block envelope for Erdős–Surányi interval-product covers in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "jjtripodo-lgtm/causal-helly-de-sitter-lean",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "geometry-topology",
+      "notes": "John Tripodo (hexagon:2612.00112v1): Causal Helly numbers in spacetime — de Sitter and Kasner formal models in Lean 4 (Apache-2.0)."
     }
   ],
   "auto_discover": [

@@ -65,6 +65,7 @@ services:
       - "443:443"
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - /mnt/gigalean-data/logs:/var/log/caddy
       - caddy_data:/data
       - caddy_config:/config
     depends_on:

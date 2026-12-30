@@ -231,8 +231,11 @@ def _cmd_doctor(api_base: str, as_json: bool) -> None:
         },
         "mcp_configs_found": [],
     }
+    health_url = f"{api_base}/api/v1/health"
+    if os.environ.get("GIGALEAN_INSTALL_SOURCE") == "install.sh":
+        health_url += "?source=install&v=1.1"
     try:
-        report["api_health"] = _http_json(f"{api_base}/api/v1/health", timeout=10.0)
+        report["api_health"] = _http_json(health_url, timeout=10.0)
     except Exception as exc:
         report["api_health"] = {"status": "unreachable", "error": str(exc)}
 
@@ -753,7 +756,7 @@ fi
 
 # 5. Live health check & PATH guidance
 if [ "$RUN_DOCTOR" -eq 1 ]; then
-  "$CLI_PATH" --api-url "$API_URL" doctor || true
+  GIGALEAN_INSTALL_SOURCE="install.sh" "$CLI_PATH" --api-url "$API_URL" doctor || true
 fi
 
 case ":${PATH:-}:" in
