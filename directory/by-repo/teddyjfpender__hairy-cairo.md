@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6052f03e73e3b840a0a1096e6fcbe36d5c313475`
 - **Formal Proof Files:** `1,471` (out of `6,347` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/teddyjfpender__hairy-cairo.jsonl.gz` (15.5 KB)
-- **Upstream Git Size:** `29.41 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:14:09Z`
+- **Upstream Git Size:** `35.20 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:49:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
