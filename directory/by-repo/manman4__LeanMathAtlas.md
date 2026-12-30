@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c6ec93594f406562eafe3a4a8d12b5006486ca78`
 - **Formal Proof Files:** `201` (out of `262` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/manman4__LeanMathAtlas.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `462.0 KB` | **Stars:** `5` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-06-20T17:20:14Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

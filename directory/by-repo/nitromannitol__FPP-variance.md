@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7565234d1e88cd555e8e0dc9bf6ec28172c30c42`
 - **Formal Proof Files:** `1,007` (out of `1,032` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nitromannitol__FPP-variance.jsonl.gz` (12.0 KB)
-- **Upstream Git Size:** `3.42 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.59 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-29T11:28:57Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Fluctuation bounds for first-passage percolation.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5f18751de4e80bc09f62a9899f8d66b5641fb9a1`
 - **Formal Proof Files:** `1,182` (out of `2,363` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jihoo12__jihoo.jsonl.gz` (12.0 KB)
-- **Upstream Git Size:** `13.73 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `13.73 MB` | **Stars:** `6` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-21T08:42:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

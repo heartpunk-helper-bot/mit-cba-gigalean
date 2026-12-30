@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `6b150b741299521e4f45c855b77f091c46e89401`
 - **Formal Proof Files:** `622` (out of `659` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cgarryZA__LevyStochCalc.jsonl.gz` (7.4 KB)
-- **Upstream Git Size:** `6.05 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-29T05:01:46Z`
+- **Upstream Git Size:** `6.53 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-29T16:08:23Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

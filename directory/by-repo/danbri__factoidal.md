@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/danbri/factoidal
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`claude/main`):** `5503f4ca18b47a58e31b206a48c025b424002d46`
+- **Pinned Commit (`claude/main`):** `185cad4c3a6d040ca3924fb9f376f744e7adb907`
 - **Formal Proof Files:** `674` (out of `9,137` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/danbri__factoidal.jsonl.gz` (7.6 KB)
 - **Upstream Git Size:** `19.72 GB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T13:35:47Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:54:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -37,20 +37,20 @@ python3 scripts/gigalean.py fetch danbri/factoidal --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/lean4/L4Factoidal/Fn/Boolean.lean`](https://github.com/danbri/factoidal/blob/5503f4ca18b47a58e31b206a48c025b424002d46/formal/lean4/L4Factoidal/Fn/Boolean.lean)
-- `algebra`: [`formal/lean4/L4Factoidal/SPARQL/Algebra.lean`](https://github.com/danbri/factoidal/blob/5503f4ca18b47a58e31b206a48c025b424002d46/formal/lean4/L4Factoidal/SPARQL/Algebra.lean)
-- `algebra`: [`formal/lean4/L4Factoidal/SPARQL/AlgebraRefinement.lean`](https://github.com/danbri/factoidal/blob/5503f4ca18b47a58e31b206a48c025b424002d46/formal/lean4/L4Factoidal/SPARQL/AlgebraRefinement.lean)
-- `combinatorics`: [`formal/lean4/L4Factoidal/RDF/DatasetGraphs.lean`](https://github.com/danbri/factoidal/blob/5503f4ca18b47a58e31b206a48c025b424002d46/formal/lean4/L4Factoidal/RDF/DatasetGraphs.lean)
-- `combinatorics`: [`formal/lean4/L4Factoidal/RDF/Graph.lean`](https://github.com/danbri/factoidal/blob/5503f4ca18b47a58e31b206a48c025b424002d46/formal/lean4/L4Factoidal/RDF/Graph.lean)
-- `combinatorics`: [`formal/lean4/L4Factoidal/RDF/GraphPatterns.lean`](https://github.com/danbri/factoidal/blob/5503f4ca18b47a58e31b206a48c025b424002d46/formal/lean4/L4Factoidal/RDF/GraphPatterns.lean)
-- `computer-science-verification`: [`formal/lean4/Harness/CryptoProbe.lean`](https://github.com/danbri/factoidal/blob/5503f4ca18b47a58e31b206a48c025b424002d46/formal/lean4/Harness/CryptoProbe.lean)
-- `computer-science-verification`: [`formal/lean4/Harness/IndexedBlockV3MerkleScan.lean`](https://github.com/danbri/factoidal/blob/5503f4ca18b47a58e31b206a48c025b424002d46/formal/lean4/Harness/IndexedBlockV3MerkleScan.lean)
-- `computer-science-verification`: [`formal/lean4/Harness/ProtocolRun.lean`](https://github.com/danbri/factoidal/blob/5503f4ca18b47a58e31b206a48c025b424002d46/formal/lean4/Harness/ProtocolRun.lean)
-- `formalized-papers-general`: [`formal/lean4/Bench/SparqlJoinBench.lean`](https://github.com/danbri/factoidal/blob/5503f4ca18b47a58e31b206a48c025b424002d46/formal/lean4/Bench/SparqlJoinBench.lean)
-- `formalized-papers-general`: [`formal/lean4/Demo.lean`](https://github.com/danbri/factoidal/blob/5503f4ca18b47a58e31b206a48c025b424002d46/formal/lean4/Demo.lean)
-- `formalized-papers-general`: [`formal/lean4/Harness/BlockCorpus.lean`](https://github.com/danbri/factoidal/blob/5503f4ca18b47a58e31b206a48c025b424002d46/formal/lean4/Harness/BlockCorpus.lean)
-- `hardware-circuits-zk`: [`formal/lean4/L4Factoidal/CSVW/Pipeline.lean`](https://github.com/danbri/factoidal/blob/5503f4ca18b47a58e31b206a48c025b424002d46/formal/lean4/L4Factoidal/CSVW/Pipeline.lean)
-- `hardware-circuits-zk`: [`formal/lean4/L4Factoidal/CSVW/PipelineTests.lean`](https://github.com/danbri/factoidal/blob/5503f4ca18b47a58e31b206a48c025b424002d46/formal/lean4/L4Factoidal/CSVW/PipelineTests.lean)
-- `linear-representation`: [`formal/lean4/Harness/LiteralGramProbe.lean`](https://github.com/danbri/factoidal/blob/5503f4ca18b47a58e31b206a48c025b424002d46/formal/lean4/Harness/LiteralGramProbe.lean)
-- `linear-representation`: [`formal/lean4/L4Factoidal/Math/Matrix.lean`](https://github.com/danbri/factoidal/blob/5503f4ca18b47a58e31b206a48c025b424002d46/formal/lean4/L4Factoidal/Math/Matrix.lean)
-- `linear-representation`: [`formal/lean4/L4Factoidal/Storage/LiteralGramIndex.lean`](https://github.com/danbri/factoidal/blob/5503f4ca18b47a58e31b206a48c025b424002d46/formal/lean4/L4Factoidal/Storage/LiteralGramIndex.lean)
+- `algebra`: [`formal/lean4/L4Factoidal/Fn/Boolean.lean`](https://github.com/danbri/factoidal/blob/185cad4c3a6d040ca3924fb9f376f744e7adb907/formal/lean4/L4Factoidal/Fn/Boolean.lean)
+- `algebra`: [`formal/lean4/L4Factoidal/SPARQL/Algebra.lean`](https://github.com/danbri/factoidal/blob/185cad4c3a6d040ca3924fb9f376f744e7adb907/formal/lean4/L4Factoidal/SPARQL/Algebra.lean)
+- `algebra`: [`formal/lean4/L4Factoidal/SPARQL/AlgebraRefinement.lean`](https://github.com/danbri/factoidal/blob/185cad4c3a6d040ca3924fb9f376f744e7adb907/formal/lean4/L4Factoidal/SPARQL/AlgebraRefinement.lean)
+- `combinatorics`: [`formal/lean4/L4Factoidal/RDF/DatasetGraphs.lean`](https://github.com/danbri/factoidal/blob/185cad4c3a6d040ca3924fb9f376f744e7adb907/formal/lean4/L4Factoidal/RDF/DatasetGraphs.lean)
+- `combinatorics`: [`formal/lean4/L4Factoidal/RDF/Graph.lean`](https://github.com/danbri/factoidal/blob/185cad4c3a6d040ca3924fb9f376f744e7adb907/formal/lean4/L4Factoidal/RDF/Graph.lean)
+- `combinatorics`: [`formal/lean4/L4Factoidal/RDF/GraphPatterns.lean`](https://github.com/danbri/factoidal/blob/185cad4c3a6d040ca3924fb9f376f744e7adb907/formal/lean4/L4Factoidal/RDF/GraphPatterns.lean)
+- `computer-science-verification`: [`formal/lean4/Harness/CryptoProbe.lean`](https://github.com/danbri/factoidal/blob/185cad4c3a6d040ca3924fb9f376f744e7adb907/formal/lean4/Harness/CryptoProbe.lean)
+- `computer-science-verification`: [`formal/lean4/Harness/IndexedBlockV3MerkleScan.lean`](https://github.com/danbri/factoidal/blob/185cad4c3a6d040ca3924fb9f376f744e7adb907/formal/lean4/Harness/IndexedBlockV3MerkleScan.lean)
+- `computer-science-verification`: [`formal/lean4/Harness/ProtocolRun.lean`](https://github.com/danbri/factoidal/blob/185cad4c3a6d040ca3924fb9f376f744e7adb907/formal/lean4/Harness/ProtocolRun.lean)
+- `formalized-papers-general`: [`formal/lean4/Bench/SparqlJoinBench.lean`](https://github.com/danbri/factoidal/blob/185cad4c3a6d040ca3924fb9f376f744e7adb907/formal/lean4/Bench/SparqlJoinBench.lean)
+- `formalized-papers-general`: [`formal/lean4/Demo.lean`](https://github.com/danbri/factoidal/blob/185cad4c3a6d040ca3924fb9f376f744e7adb907/formal/lean4/Demo.lean)
+- `formalized-papers-general`: [`formal/lean4/Harness/BlockCorpus.lean`](https://github.com/danbri/factoidal/blob/185cad4c3a6d040ca3924fb9f376f744e7adb907/formal/lean4/Harness/BlockCorpus.lean)
+- `hardware-circuits-zk`: [`formal/lean4/L4Factoidal/CSVW/Pipeline.lean`](https://github.com/danbri/factoidal/blob/185cad4c3a6d040ca3924fb9f376f744e7adb907/formal/lean4/L4Factoidal/CSVW/Pipeline.lean)
+- `hardware-circuits-zk`: [`formal/lean4/L4Factoidal/CSVW/PipelineTests.lean`](https://github.com/danbri/factoidal/blob/185cad4c3a6d040ca3924fb9f376f744e7adb907/formal/lean4/L4Factoidal/CSVW/PipelineTests.lean)
+- `linear-representation`: [`formal/lean4/Harness/LiteralGramProbe.lean`](https://github.com/danbri/factoidal/blob/185cad4c3a6d040ca3924fb9f376f744e7adb907/formal/lean4/Harness/LiteralGramProbe.lean)
+- `linear-representation`: [`formal/lean4/L4Factoidal/Math/Matrix.lean`](https://github.com/danbri/factoidal/blob/185cad4c3a6d040ca3924fb9f376f744e7adb907/formal/lean4/L4Factoidal/Math/Matrix.lean)
+- `linear-representation`: [`formal/lean4/L4Factoidal/Storage/LiteralGramIndex.lean`](https://github.com/danbri/factoidal/blob/185cad4c3a6d040ca3924fb9f376f744e7adb907/formal/lean4/L4Factoidal/Storage/LiteralGramIndex.lean)

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `386` (out of `634` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cajal-technologies__talos.jsonl.gz` (4.5 KB)
 - **Upstream Git Size:** `10.80 MB` | **Stars:** `207` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-11-28T19:04:14Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T17:29:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

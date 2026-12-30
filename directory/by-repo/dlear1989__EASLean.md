@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8e9037943a81aa699812ed973ba84c23546b3c2c`
 - **Formal Proof Files:** `951` (out of `966` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dlear1989__EASLean.jsonl.gz` (9.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.29 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T14:43:38Z`
 - **Notes:** Auto-discovered from arXiv:2612.44987 — Finite-Time Breakdown for the Multidimensional Euler-Alignment System with Weakly Singular Kernels
 
 ## Agent Commands

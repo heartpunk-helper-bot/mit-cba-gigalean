@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `95a6520ce578b30a80b4c36e36ab2d559a842690`
 - **Formal Proof Files:** `66` (out of `91` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__lean-perfectoid-spaces.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `11.99 MB` | **Stars:** `135` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `11.99 MB` | **Stars:** `136` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2024-07-09T11:17:21Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

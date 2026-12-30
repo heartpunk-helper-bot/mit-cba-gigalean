@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3dea71575fa49fe61e6b41d253059307ab1cdb9e`
 - **Formal Proof Files:** `1,810` (out of `2,187` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/robobryce__cpp-lean.jsonl.gz` (18.9 KB)
-- **Upstream Git Size:** `20.12 MB` | **Stars:** `4` | **License:** `Unknown`
+- **Upstream Git Size:** `20.12 MB` | **Stars:** `5` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T08:04:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

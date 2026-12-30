@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `331d4a4b72d3255759246a111bc6b0654e980a31`
 - **Formal Proof Files:** `284` (out of `521` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/plankevm__sir-lean.jsonl.gz` (3.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.76 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-09-24T17:13:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

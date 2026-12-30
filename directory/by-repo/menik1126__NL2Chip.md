@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5f068aa54182642d5b2d7d89226ae2b37a795708`
 - **Formal Proof Files:** `286` (out of `720` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/menik1126__NL2Chip.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `14.66 MB` | **Stars:** `12` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2026-10-10T13:43:54Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
