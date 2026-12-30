@@ -1,0 +1,11 @@
+[Unit]
+Description=Roll up GigaLean Caddy access logs into permanent analytics.db every 5 minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=5min
+Persistent=true
+AccuracySec=15s
+
+[Install]
+WantedBy=timers.target

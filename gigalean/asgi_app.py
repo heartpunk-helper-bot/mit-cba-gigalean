@@ -50,6 +50,7 @@ from .submissions import (
     render_formalization_yaml,
     save_submission,
 )
+from .analytics import query_analytics_summary, record_site_event, resolve_analytics_db_path
 from .t0_verifier import read_verifier_status, resolve_t0_state_dir
 
 REPO_ROOT = Path(os.environ.get("GIGALEAN_ROOT", Path(__file__).resolve().parent.parent)).resolve()
@@ -126,6 +127,7 @@ class TieredRateLimiter:
             "/api/v1/loogle/batch",
             "/api/v1/search/hybrid",
             "/api/v1/subgoal-retrieve",
+            "/api/v1/analytics/event",
         }:
             return "read"
         if method in {"POST", "DELETE", "PUT", "PATCH"} and norm.startswith("/api/v1/"):
@@ -1409,6 +1411,22 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 await _send_bytes(send, 200, runtime._encode_json({"ok": True, "audit": audit_lean_code(code)}))
                 return
 
+            if norm_path == "/api/v1/analytics/event":
+                ev_payload = payload if isinstance(payload, dict) else {}
+                await asyncio.to_thread(
+                    record_site_event,
+                    resolve_analytics_db_path(runtime.repo_root),
+                    event_type=str(ev_payload.get("event") or "pageview"),
+                    path=str(ev_payload.get("path") or "/"),
+                    referrer=str(ev_payload.get("ref") or header_val(b"referer")),
+                    source=str(ev_payload.get("source") or ""),
+                    client_ip=client_ip,
+                    user_agent=header_val(b"user-agent"),
+                    country=header_val(b"cf-ipcountry"),
+                )
+                await _send_bytes(send, 204, b"", b"text/plain", b"no-store", head_only=True)
+                return
+
             if norm_path == "/api/v1/translate":
                 reg = str(payload.get("register") or "est")
                 md = str(payload.get("mode") or "declaration")
@@ -1604,6 +1622,29 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 200,
                 runtime._encode_json(t0_stat),
                 cache_control=b"no-store",
+                head_only=head_only,
+            )
+            return
+
+        if path == "/api/v1/analytics/summary":
+            raw_days = (q1("days") or "30").strip().lower()
+            days_arg: int | None
+            if raw_days == "all":
+                days_arg = None
+            else:
+                days_arg = _clamp_int(raw_days, 30, 1, 3650)
+            include_monitors = (q1("include_monitors") or "0").strip().lower() in {"1", "true", "yes"}
+            summary = await asyncio.to_thread(
+                query_analytics_summary,
+                resolve_analytics_db_path(runtime.repo_root),
+                days=days_arg,
+                include_monitors=include_monitors,
+            )
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json(summary),
+                cache_control=b"public, max-age=60, s-maxage=60",
                 head_only=head_only,
             )
             return

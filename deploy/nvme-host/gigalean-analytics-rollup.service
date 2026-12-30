@@ -1,0 +1,13 @@
+[Unit]
+Description=GigaLean permanent SQLite analytics rollup (Caddy JSON access.log -> analytics.db)
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=ricfulop
+Group=ricfulop
+WorkingDirectory=/opt/gigalean
+Environment=PYTHONUNBUFFERED=1
+Environment=GIGALEAN_ANALYTICS_DB=/mnt/gigalean-data/analytics.db
+ExecStart=/usr/bin/python3 -m gigalean.analytics --ingest --db /mnt/gigalean-data/analytics.db --log-glob /mnt/gigalean-data/logs/access.log*
+Nice=15
