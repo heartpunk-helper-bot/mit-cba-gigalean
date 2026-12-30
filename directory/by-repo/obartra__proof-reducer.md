@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/obartra/proof-reducer
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d3312364d647b004c0ce2dafddbac1e917022126`
-- **Formal Proof Files:** `13` (out of `197` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c6152cacbc485d5403c29d4462ba422032fad276`
+- **Formal Proof Files:** `13` (out of `206` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/obartra__proof-reducer.jsonl.gz` (361 B)
-- **Upstream Git Size:** `135.92 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:12:21Z`
+- **Upstream Git Size:** `135.90 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:36:29Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch obartra/proof-reducer --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tensors-ml-gpu`: [`certificates/fixture/Original.lean`](https://github.com/obartra/proof-reducer/blob/d3312364d647b004c0ce2dafddbac1e917022126/certificates/fixture/Original.lean)
-- `tensors-ml-gpu`: [`certificates/lean436/Challenge.lean`](https://github.com/obartra/proof-reducer/blob/d3312364d647b004c0ce2dafddbac1e917022126/certificates/lean436/Challenge.lean)
-- `tensors-ml-gpu`: [`certificates/lean436/original/Original.lean`](https://github.com/obartra/proof-reducer/blob/d3312364d647b004c0ce2dafddbac1e917022126/certificates/lean436/original/Original.lean)
+- `tensors-ml-gpu`: [`certificates/fixture/Original.lean`](https://github.com/obartra/proof-reducer/blob/c6152cacbc485d5403c29d4462ba422032fad276/certificates/fixture/Original.lean)
+- `tensors-ml-gpu`: [`certificates/lean436/Challenge.lean`](https://github.com/obartra/proof-reducer/blob/c6152cacbc485d5403c29d4462ba422032fad276/certificates/lean436/Challenge.lean)
+- `tensors-ml-gpu`: [`certificates/lean436/original/Original.lean`](https://github.com/obartra/proof-reducer/blob/c6152cacbc485d5403c29d4462ba422032fad276/certificates/lean436/original/Original.lean)

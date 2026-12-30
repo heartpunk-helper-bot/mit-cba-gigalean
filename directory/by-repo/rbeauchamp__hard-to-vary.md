@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/rbeauchamp/hard-to-vary
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2eaa19334f28d3accbdd84a472bfdfe285520f7a`
+- **Pinned Commit (`main`):** `29e9a5eb23b7f80fb56aa545cd00ff34ab1730d4`
 - **Formal Proof Files:** `23` (out of `67` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rbeauchamp__hard-to-vary.jsonl.gz` (468 B)
-- **Upstream Git Size:** `800.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T15:02:41Z`
+- **Upstream Git Size:** `801.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-30T00:16:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch rbeauchamp/hard-to-vary --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `optimization-numerical`: [`HardToVary.lean`](https://github.com/rbeauchamp/hard-to-vary/blob/2eaa19334f28d3accbdd84a472bfdfe285520f7a/HardToVary.lean)
-- `optimization-numerical`: [`HardToVary/CLI.lean`](https://github.com/rbeauchamp/hard-to-vary/blob/2eaa19334f28d3accbdd84a472bfdfe285520f7a/HardToVary/CLI.lean)
-- `optimization-numerical`: [`HardToVary/Header.lean`](https://github.com/rbeauchamp/hard-to-vary/blob/2eaa19334f28d3accbdd84a472bfdfe285520f7a/HardToVary/Header.lean)
+- `optimization-numerical`: [`HardToVary.lean`](https://github.com/rbeauchamp/hard-to-vary/blob/29e9a5eb23b7f80fb56aa545cd00ff34ab1730d4/HardToVary.lean)
+- `optimization-numerical`: [`HardToVary/CLI.lean`](https://github.com/rbeauchamp/hard-to-vary/blob/29e9a5eb23b7f80fb56aa545cd00ff34ab1730d4/HardToVary/CLI.lean)
+- `optimization-numerical`: [`HardToVary/Header.lean`](https://github.com/rbeauchamp/hard-to-vary/blob/29e9a5eb23b7f80fb56aa545cd00ff34ab1730d4/HardToVary/Header.lean)

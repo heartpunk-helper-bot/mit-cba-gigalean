@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/pk2008uno-jpg/erdos-1088-polynomial-bound
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2630cfd8750e2f8b1b9e16499efa206fe06f1bfa`
+- **Pinned Commit (`main`):** `313394521acb5208a9f8bec28d50f8018e9f4ff7`
 - **Formal Proof Files:** `2` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pk2008uno-jpg__erdos-1088-polynomial-bound.jsonl.gz` (180 B)
-- **Upstream Git Size:** `126.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-20T02:34:43Z`
+- **Upstream Git Size:** `218.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T22:09:16Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A polynomial bound for distinct-distance subsets in high dimension.
 
 ## Agent Commands
@@ -27,5 +27,5 @@ python3 scripts/gigalean.py fetch pk2008uno-jpg/erdos-1088-polynomial-bound --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `open-conjectures`: [`Challenge.lean`](https://github.com/pk2008uno-jpg/erdos-1088-polynomial-bound/blob/2630cfd8750e2f8b1b9e16499efa206fe06f1bfa/Challenge.lean)
-- `open-conjectures`: [`Solution.lean`](https://github.com/pk2008uno-jpg/erdos-1088-polynomial-bound/blob/2630cfd8750e2f8b1b9e16499efa206fe06f1bfa/Solution.lean)
+- `open-conjectures`: [`Challenge.lean`](https://github.com/pk2008uno-jpg/erdos-1088-polynomial-bound/blob/313394521acb5208a9f8bec28d50f8018e9f4ff7/Challenge.lean)
+- `open-conjectures`: [`Solution.lean`](https://github.com/pk2008uno-jpg/erdos-1088-polynomial-bound/blob/313394521acb5208a9f8bec28d50f8018e9f4ff7/Solution.lean)

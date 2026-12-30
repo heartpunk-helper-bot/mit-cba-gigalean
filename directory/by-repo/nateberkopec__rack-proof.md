@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `28` (out of `205` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nateberkopec__rack-proof.jsonl.gz` (471 B)
 - **Upstream Git Size:** `8.63 MB` | **Stars:** `24` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T16:38:22Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T15:04:51Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

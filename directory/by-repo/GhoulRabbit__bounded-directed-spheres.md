@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e032e00bef7d77711088dc1209eb5092c540724a`
 - **Formal Proof Files:** `20` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GhoulRabbit__bounded-directed-spheres.jsonl.gz` (340 B)
-- **Upstream Git Size:** `525.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `536.0 KB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:03:12Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

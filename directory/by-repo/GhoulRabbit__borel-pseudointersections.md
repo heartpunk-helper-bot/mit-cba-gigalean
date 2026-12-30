@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `dcb706e29eaa2e254706af5a8ccfcb08c930ee82`
 - **Formal Proof Files:** `15` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GhoulRabbit__borel-pseudointersections.jsonl.gz` (308 B)
-- **Upstream Git Size:** `561.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `575.0 KB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:40:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

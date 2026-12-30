@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `158f83062ced47e2665780f2811c825f8b9fae0b`
 - **Formal Proof Files:** `6` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Tomodovodoo__Erdos_1197.jsonl.gz` (235 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `675.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-04-15T09:58:37Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `aea203c281c102c9e7aeb0358125745cf712bbd3`
 - **Formal Proof Files:** `11` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bergmannjg__lean4-parser-lemmas.jsonl.gz` (285 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `86.0 KB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-08-04T14:42:06Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

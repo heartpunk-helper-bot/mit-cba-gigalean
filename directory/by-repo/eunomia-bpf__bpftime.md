@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/eunomia-bpf/bpftime
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `1b441a73de2270b73084011e8ecd298649dc1366`
+- **Pinned Commit (`master`):** `048d0a9401146a5cf450b67bfbc51ee42e862b37`
 - **Formal Proof Files:** `14` (out of `964` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/eunomia-bpf__bpftime.jsonl.gz` (332 B)
-- **Upstream Git Size:** `36.92 MB` | **Stars:** `1,655` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:04:13Z`
+- **Upstream Git Size:** `36.94 MB` | **Stars:** `1,654` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T22:11:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch eunomia-bpf/bpftime --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`tools/verification/BpftimeRuntime.lean`](https://github.com/eunomia-bpf/bpftime/blob/1b441a73de2270b73084011e8ecd298649dc1366/tools/verification/BpftimeRuntime.lean)
-- `computer-science-verification`: [`tools/verification/BpftimeRuntime/External.lean`](https://github.com/eunomia-bpf/bpftime/blob/1b441a73de2270b73084011e8ecd298649dc1366/tools/verification/BpftimeRuntime/External.lean)
-- `computer-science-verification`: [`tools/verification/BpftimeRuntime/Extraction/Funs.lean`](https://github.com/eunomia-bpf/bpftime/blob/1b441a73de2270b73084011e8ecd298649dc1366/tools/verification/BpftimeRuntime/Extraction/Funs.lean)
+- `computer-science-verification`: [`tools/verification/BpftimeRuntime.lean`](https://github.com/eunomia-bpf/bpftime/blob/048d0a9401146a5cf450b67bfbc51ee42e862b37/tools/verification/BpftimeRuntime.lean)
+- `computer-science-verification`: [`tools/verification/BpftimeRuntime/External.lean`](https://github.com/eunomia-bpf/bpftime/blob/048d0a9401146a5cf450b67bfbc51ee42e862b37/tools/verification/BpftimeRuntime/External.lean)
+- `computer-science-verification`: [`tools/verification/BpftimeRuntime/Extraction/Funs.lean`](https://github.com/eunomia-bpf/bpftime/blob/048d0a9401146a5cf450b67bfbc51ee42e862b37/tools/verification/BpftimeRuntime/Extraction/Funs.lean)

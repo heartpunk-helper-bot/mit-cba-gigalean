@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `346b614b8d78e0afcba5c2b2b858b7f8dabe253b`
 - **Formal Proof Files:** `25` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GhoulRabbit__coanalytic-tree-separators.jsonl.gz` (397 B)
-- **Upstream Git Size:** `594.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `606.0 KB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:58:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

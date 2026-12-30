@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d1a9b9c7292d8f50d06d943f98c1edb11a5db30a`
 - **Formal Proof Files:** `53` (out of `289` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/competemath__tenro.jsonl.gz` (863 B)
-- **Upstream Git Size:** `1002.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-27T09:00:50Z`
+- **Upstream Git Size:** `1021.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-29T19:30:29Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

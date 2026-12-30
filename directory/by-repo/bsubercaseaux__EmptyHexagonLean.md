@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3073981d2aa5aa1e399b382e605c0ed12a0b69af`
 - **Formal Proof Files:** `59` (out of `107` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bsubercaseaux__EmptyHexagonLean.jsonl.gz` (869 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `31.56 MB` | **Stars:** `12` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-12-01T19:21:54Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lean-toolchain leanprover/lean4).
 
 ## Agent Commands

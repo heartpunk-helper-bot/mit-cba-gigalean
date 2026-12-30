@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2c2e71b3342e9fc821ecd2ee286aa95c27f3c9ad`
 - **Formal Proof Files:** `10` (out of `42` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BuildCoherence__bfo-to-lean.jsonl.gz` (269 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `83.0 KB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-11-03T15:56:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

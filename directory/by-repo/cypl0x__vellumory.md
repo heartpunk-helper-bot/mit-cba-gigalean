@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/cypl0x/vellumory
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9325c5304067d88acfbdc366210862c3a83c1056`
-- **Formal Proof Files:** `25` (out of `130` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `479cd24cd9fd7ac7fc1af98987e11766b752f490`
+- **Formal Proof Files:** `25` (out of `131` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cypl0x__vellumory.jsonl.gz` (437 B)
-- **Upstream Git Size:** `18.60 MB` | **Stars:** `32` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-27T15:24:57Z`
+- **Upstream Git Size:** `19.02 MB` | **Stars:** `33` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-30T00:07:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch cypl0x/vellumory --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Main.lean`](https://github.com/cypl0x/vellumory/blob/9325c5304067d88acfbdc366210862c3a83c1056/Main.lean)
-- `formalized-papers-general`: [`ProofAudit.lean`](https://github.com/cypl0x/vellumory/blob/9325c5304067d88acfbdc366210862c3a83c1056/ProofAudit.lean)
-- `formalized-papers-general`: [`Tests.lean`](https://github.com/cypl0x/vellumory/blob/9325c5304067d88acfbdc366210862c3a83c1056/Tests.lean)
+- `formalized-papers-general`: [`Main.lean`](https://github.com/cypl0x/vellumory/blob/479cd24cd9fd7ac7fc1af98987e11766b752f490/Main.lean)
+- `formalized-papers-general`: [`ProofAudit.lean`](https://github.com/cypl0x/vellumory/blob/479cd24cd9fd7ac7fc1af98987e11766b752f490/ProofAudit.lean)
+- `formalized-papers-general`: [`Tests.lean`](https://github.com/cypl0x/vellumory/blob/479cd24cd9fd7ac7fc1af98987e11766b752f490/Tests.lean)

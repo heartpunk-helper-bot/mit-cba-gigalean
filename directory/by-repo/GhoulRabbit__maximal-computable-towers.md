@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `aae5fda815c4ba63ec6c9d6ea63f9d447af42608`
 - **Formal Proof Files:** `14` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GhoulRabbit__maximal-computable-towers.jsonl.gz` (302 B)
-- **Upstream Git Size:** `463.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `472.0 KB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:01:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

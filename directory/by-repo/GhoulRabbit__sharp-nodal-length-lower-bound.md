@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/GhoulRabbit/sharp-nodal-length-lower-bound
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b6a11312397eca292f58a7a1f64c297887315f7d`
-- **Formal Proof Files:** `116` (out of `132` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `5f1fc2e2d4f392f2eedbea5b234d9e8a1030b0e2`
+- **Formal Proof Files:** `116` (out of `136` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GhoulRabbit__sharp-nodal-length-lower-bound.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `754.0 KB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T10:14:40Z`
+- **Upstream Git Size:** `792.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T15:33:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch GhoulRabbit/sharp-nodal-length-lower-bound --d
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Angle148.lean`](https://github.com/GhoulRabbit/sharp-nodal-length-lower-bound/blob/b6a11312397eca292f58a7a1f64c297887315f7d/lean/Angle148.lean)
-- `tactics-meta-infrastructure`: [`lean/Annular148.lean`](https://github.com/GhoulRabbit/sharp-nodal-length-lower-bound/blob/b6a11312397eca292f58a7a1f64c297887315f7d/lean/Annular148.lean)
-- `tactics-meta-infrastructure`: [`lean/Arc148.lean`](https://github.com/GhoulRabbit/sharp-nodal-length-lower-bound/blob/b6a11312397eca292f58a7a1f64c297887315f7d/lean/Arc148.lean)
+- `tactics-meta-infrastructure`: [`lean/Angle148.lean`](https://github.com/GhoulRabbit/sharp-nodal-length-lower-bound/blob/5f1fc2e2d4f392f2eedbea5b234d9e8a1030b0e2/lean/Angle148.lean)
+- `tactics-meta-infrastructure`: [`lean/Annular148.lean`](https://github.com/GhoulRabbit/sharp-nodal-length-lower-bound/blob/5f1fc2e2d4f392f2eedbea5b234d9e8a1030b0e2/lean/Annular148.lean)
+- `tactics-meta-infrastructure`: [`lean/Arc148.lean`](https://github.com/GhoulRabbit/sharp-nodal-length-lower-bound/blob/5f1fc2e2d4f392f2eedbea5b234d9e8a1030b0e2/lean/Arc148.lean)

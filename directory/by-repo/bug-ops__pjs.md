@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `6a7cabe1d184a48cd4269f3d679112db802f5cff`
 - **Formal Proof Files:** `35` (out of `994` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bug-ops__pjs.jsonl.gz` (561 B)
-- **Upstream Git Size:** `6.74 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `6.74 MB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T22:06:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

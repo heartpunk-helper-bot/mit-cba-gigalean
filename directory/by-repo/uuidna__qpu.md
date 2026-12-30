@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/uuidna/qpu
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `95b3ba84eef6ee66bc322cf65e8b0d0c4268182e`
+- **Pinned Commit (`main`):** `7c01ca92723802cba1f062038333863d4333d3a3`
 - **Formal Proof Files:** `247` (out of `3,098` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/uuidna__qpu.jsonl.gz` (3.1 KB)
-- **Upstream Git Size:** `162.10 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-29T12:12:06Z`
+- **Upstream Git Size:** `162.52 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-29T21:35:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch uuidna/qpu --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/AuthorClaims.lean`](https://github.com/uuidna/qpu/blob/95b3ba84eef6ee66bc322cf65e8b0d0c4268182e/lean/AuthorClaims.lean)
-- `tactics-meta-infrastructure`: [`lean/GateBaseline.lean`](https://github.com/uuidna/qpu/blob/95b3ba84eef6ee66bc322cf65e8b0d0c4268182e/lean/GateBaseline.lean)
-- `tactics-meta-infrastructure`: [`lean/Qpu.lean`](https://github.com/uuidna/qpu/blob/95b3ba84eef6ee66bc322cf65e8b0d0c4268182e/lean/Qpu.lean)
-- `theoretical-physics-quantum-gravity`: [`lakefile.lean`](https://github.com/uuidna/qpu/blob/95b3ba84eef6ee66bc322cf65e8b0d0c4268182e/lakefile.lean)
+- `tactics-meta-infrastructure`: [`lean/AuthorClaims.lean`](https://github.com/uuidna/qpu/blob/7c01ca92723802cba1f062038333863d4333d3a3/lean/AuthorClaims.lean)
+- `tactics-meta-infrastructure`: [`lean/GateBaseline.lean`](https://github.com/uuidna/qpu/blob/7c01ca92723802cba1f062038333863d4333d3a3/lean/GateBaseline.lean)
+- `tactics-meta-infrastructure`: [`lean/Qpu.lean`](https://github.com/uuidna/qpu/blob/7c01ca92723802cba1f062038333863d4333d3a3/lean/Qpu.lean)
+- `theoretical-physics-quantum-gravity`: [`lakefile.lean`](https://github.com/uuidna/qpu/blob/7c01ca92723802cba1f062038333863d4333d3a3/lakefile.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fa31f077e17e47073a0a130c7857eeef5e97569a`
 - **Formal Proof Files:** `25` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GhoulRabbit__profinite-integer-dimensions.jsonl.gz` (400 B)
-- **Upstream Git Size:** `561.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `571.0 KB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:58:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

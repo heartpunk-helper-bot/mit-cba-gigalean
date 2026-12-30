@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `da826f391551a99399b3ab49bda4a54e2f74cfbc`
 - **Formal Proof Files:** `16` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kiranandcode__cleango.jsonl.gz` (332 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.7.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `108.0 KB` | **Stars:** `23` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.7.0-rc2` | **Last Pushed:** `2024-11-27T06:07:15Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lean-toolchain leanprover/lean4).
 
 ## Agent Commands

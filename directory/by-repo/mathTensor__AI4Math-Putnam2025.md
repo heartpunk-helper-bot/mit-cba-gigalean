@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `35279ef7f469f002aa2cbe90e8b3f7e5a849567b`
 - **Formal Proof Files:** `25` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathTensor__AI4Math-Putnam2025.jsonl.gz` (347 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `64.0 KB` | **Stars:** `15` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-05-21T15:44:17Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d4c24f21a2edc79d239f5fe52d01edc745b975ca`
 - **Formal Proof Files:** `16` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GhoulRabbit__co-hopfian-abelian-groups.jsonl.gz` (327 B)
-- **Upstream Git Size:** `466.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `479.0 KB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:56:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

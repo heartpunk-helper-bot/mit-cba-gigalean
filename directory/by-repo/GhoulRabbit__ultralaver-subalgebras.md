@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `bd4a1c731ff4c87f9425bfc87beba843a7774b85`
 - **Formal Proof Files:** `81` (out of `95` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GhoulRabbit__ultralaver-subalgebras.jsonl.gz` (1000 B)
-- **Upstream Git Size:** `1.08 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `1.11 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:14:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

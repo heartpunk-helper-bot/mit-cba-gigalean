@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8acf28fdf49664cd301739dfe5d6b31d1c8e987c`
 - **Formal Proof Files:** `12` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sebthedoc__risk-sharing-nonuniqueness.jsonl.gz` (326 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `465.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-27T17:08:23Z`
 - **Notes:** Auto-discovered from arXiv:2612.43874 — Multiplicity and Uniqueness of Nash Equilibria in Strategic Risk Sharing
 
 ## Agent Commands

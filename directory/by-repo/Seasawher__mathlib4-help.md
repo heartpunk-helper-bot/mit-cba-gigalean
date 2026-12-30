@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Seasawher/mathlib4-help
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b2d510c592ae9dd60d03237dd9c95a1ca21a0489`
+- **Pinned Commit (`main`):** `a9e2177fc169ffe8f2ef02eefd9007cb7320227a`
 - **Formal Proof Files:** `5` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Seasawher__mathlib4-help.jsonl.gz` (222 B)
 - **Upstream Git Size:** `6.48 MB` | **Stars:** `26` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-28T20:19:43Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-30T00:36:05Z`
 - **Notes:** List of the output of #help command of mathlib4, including list of all tactics, commands...etc
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch Seasawher/mathlib4-help --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`Lean/Attribute.lean`](https://github.com/Seasawher/mathlib4-help/blob/b2d510c592ae9dd60d03237dd9c95a1ca21a0489/Lean/Attribute.lean)
-- `tactics-meta-infrastructure`: [`Lean/Command.lean`](https://github.com/Seasawher/mathlib4-help/blob/b2d510c592ae9dd60d03237dd9c95a1ca21a0489/Lean/Command.lean)
-- `tactics-meta-infrastructure`: [`Lean/Option.lean`](https://github.com/Seasawher/mathlib4-help/blob/b2d510c592ae9dd60d03237dd9c95a1ca21a0489/Lean/Option.lean)
+- `tactics-meta-infrastructure`: [`Lean/Attribute.lean`](https://github.com/Seasawher/mathlib4-help/blob/a9e2177fc169ffe8f2ef02eefd9007cb7320227a/Lean/Attribute.lean)
+- `tactics-meta-infrastructure`: [`Lean/Command.lean`](https://github.com/Seasawher/mathlib4-help/blob/a9e2177fc169ffe8f2ef02eefd9007cb7320227a/Lean/Command.lean)
+- `tactics-meta-infrastructure`: [`Lean/Option.lean`](https://github.com/Seasawher/mathlib4-help/blob/a9e2177fc169ffe8f2ef02eefd9007cb7320227a/Lean/Option.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `65e00284c581653f45bcf2c22d9b16c8c6e91aab`
 - **Formal Proof Files:** `31` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GhoulRabbit__positive-dimensional-tree-choice.jsonl.gz` (443 B)
-- **Upstream Git Size:** `799.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `811.0 KB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:12:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

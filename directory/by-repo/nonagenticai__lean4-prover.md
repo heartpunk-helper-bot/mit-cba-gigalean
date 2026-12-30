@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nonagenticai/lean4-prover
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `bff6b9f7e109da0fa9adfa2cc57aedd3c4235cbc`
+- **Pinned Commit (`main`):** `3f8e1250945082055fd511c8e5704118597eb498`
 - **Formal Proof Files:** `1` (out of `75` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nonagenticai__lean4-prover.jsonl.gz` (148 B)
-- **Upstream Git Size:** `236.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:31:39Z`
+- **Upstream Git Size:** `240.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T19:19:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch nonagenticai/lean4-prover --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/lakefile.lean`](https://github.com/nonagenticai/lean4-prover/blob/bff6b9f7e109da0fa9adfa2cc57aedd3c4235cbc/lean/lakefile.lean)
+- `tactics-meta-infrastructure`: [`lean/lakefile.lean`](https://github.com/nonagenticai/lean4-prover/blob/3f8e1250945082055fd511c8e5704118597eb498/lean/lakefile.lean)

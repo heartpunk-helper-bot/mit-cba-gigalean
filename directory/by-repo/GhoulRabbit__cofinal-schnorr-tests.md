@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9d9139af0f72886c1b0d544e559fefa3f5551a10`
 - **Formal Proof Files:** `22` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GhoulRabbit__cofinal-schnorr-tests.jsonl.gz` (369 B)
-- **Upstream Git Size:** `642.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `652.0 KB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:02:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

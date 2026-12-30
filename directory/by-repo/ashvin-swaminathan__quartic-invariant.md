@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d11afe74c2cb688c48aa490a57efe7910c3eb5a7`
 - **Formal Proof Files:** `26` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ashvin-swaminathan__quartic-invariant.jsonl.gz` (463 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.05 MB` | **Stars:** `18` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-04-16T18:11:13Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

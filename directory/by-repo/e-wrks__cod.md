@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/e-wrks/cod
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7bd3c2e76715ec4ca8ef9784a67ab4308a8d3d99`
-- **Formal Proof Files:** `11` (out of `729` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3e24aead5e68e1bc3f90ce85e593ab8ac777e25e`
+- **Formal Proof Files:** `11` (out of `813` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/e-wrks__cod.jsonl.gz` (257 B)
-- **Upstream Git Size:** `5.74 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T12:13:58Z`
+- **Upstream Git Size:** `12.59 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-30T00:49:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch e-wrks/cod --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`Main.lean`](https://github.com/e-wrks/cod/blob/7bd3c2e76715ec4ca8ef9784a67ab4308a8d3d99/Main.lean)
-- `computer-science-verification`: [`Seed/Code.lean`](https://github.com/e-wrks/cod/blob/7bd3c2e76715ec4ca8ef9784a67ab4308a8d3d99/Seed/Code.lean)
-- `computer-science-verification`: [`Seed/Emit.lean`](https://github.com/e-wrks/cod/blob/7bd3c2e76715ec4ca8ef9784a67ab4308a8d3d99/Seed/Emit.lean)
+- `computer-science-verification`: [`Main.lean`](https://github.com/e-wrks/cod/blob/3e24aead5e68e1bc3f90ce85e593ab8ac777e25e/Main.lean)
+- `computer-science-verification`: [`Seed/Code.lean`](https://github.com/e-wrks/cod/blob/3e24aead5e68e1bc3f90ce85e593ab8ac777e25e/Seed/Code.lean)
+- `computer-science-verification`: [`Seed/Emit.lean`](https://github.com/e-wrks/cod/blob/3e24aead5e68e1bc3f90ce85e593ab8ac777e25e/Seed/Emit.lean)

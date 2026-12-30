@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `10895ccbbcf4de1a9429509f343eaf086c031d10`
 - **Formal Proof Files:** `8` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/opencompl__riscv-lean.jsonl.gz` (243 B)
-- **Upstream Git Size:** `127.0 KB` | **Stars:** `22` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `127.0 KB` | **Stars:** `23` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-12-22T10:58:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/betalyra/haus-fmt
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b9488e36c498b2a6681847fe1512361c296dfa51`
-- **Formal Proof Files:** `266` (out of `3,448` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `036bfc849f57ef35e2f9a694985e347641e82ec4`
+- **Formal Proof Files:** `266` (out of `3,506` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/betalyra__haus-fmt.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `23.19 MB` | **Stars:** `5` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T10:43:54Z`
+- **Upstream Git Size:** `23.94 MB` | **Stars:** `7` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T16:55:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch betalyra/haus-fmt --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`spec/lean/Axioms.lean`](https://github.com/betalyra/haus-fmt/blob/b9488e36c498b2a6681847fe1512361c296dfa51/spec/lean/Axioms.lean)
-- `tactics-meta-infrastructure`: [`spec/lean/Haus.lean`](https://github.com/betalyra/haus-fmt/blob/b9488e36c498b2a6681847fe1512361c296dfa51/spec/lean/Haus.lean)
-- `tactics-meta-infrastructure`: [`spec/lean/Haus/Built.lean`](https://github.com/betalyra/haus-fmt/blob/b9488e36c498b2a6681847fe1512361c296dfa51/spec/lean/Haus/Built.lean)
+- `tactics-meta-infrastructure`: [`spec/lean/Axioms.lean`](https://github.com/betalyra/haus-fmt/blob/036bfc849f57ef35e2f9a694985e347641e82ec4/spec/lean/Axioms.lean)
+- `tactics-meta-infrastructure`: [`spec/lean/Haus.lean`](https://github.com/betalyra/haus-fmt/blob/036bfc849f57ef35e2f9a694985e347641e82ec4/spec/lean/Haus.lean)
+- `tactics-meta-infrastructure`: [`spec/lean/Haus/Built.lean`](https://github.com/betalyra/haus-fmt/blob/036bfc849f57ef35e2f9a694985e347641e82ec4/spec/lean/Haus/Built.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Weittgenstein/efx-three-types-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `71c05fad017f89f46e20eb3a01ea92c9045bfaf5`
+- **Pinned Commit (`main`):** `37975a7ea95008b7d051a95da086c9e6a4951126`
 - **Formal Proof Files:** `28` (out of `63` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/Weittgenstein__efx-three-types-lean.jsonl.gz` (413 B)
-- **Upstream Git Size:** `288.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T09:38:52Z`
+- **Compressed Shard(s):** `index/repos/Weittgenstein__efx-three-types-lean.jsonl.gz` (434 B)
+- **Upstream Git Size:** `290.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:52:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch Weittgenstein/efx-three-types-lean --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `information-game-theory`: [`formal/Challenge.lean`](https://github.com/Weittgenstein/efx-three-types-lean/blob/71c05fad017f89f46e20eb3a01ea92c9045bfaf5/formal/Challenge.lean)
-- `information-game-theory`: [`formal/Formal/Bridge.lean`](https://github.com/Weittgenstein/efx-three-types-lean/blob/71c05fad017f89f46e20eb3a01ea92c9045bfaf5/formal/Formal/Bridge.lean)
-- `information-game-theory`: [`formal/Formal/Cheapest.lean`](https://github.com/Weittgenstein/efx-three-types-lean/blob/71c05fad017f89f46e20eb3a01ea92c9045bfaf5/formal/Formal/Cheapest.lean)
+- `information-game-theory`: [`formal/Challenge.lean`](https://github.com/Weittgenstein/efx-three-types-lean/blob/37975a7ea95008b7d051a95da086c9e6a4951126/formal/Challenge.lean)
+- `information-game-theory`: [`formal/Formal/Bridge.lean`](https://github.com/Weittgenstein/efx-three-types-lean/blob/37975a7ea95008b7d051a95da086c9e6a4951126/formal/Formal/Bridge.lean)
+- `information-game-theory`: [`formal/Formal/Cheapest.lean`](https://github.com/Weittgenstein/efx-three-types-lean/blob/37975a7ea95008b7d051a95da086c9e6a4951126/formal/Formal/Cheapest.lean)

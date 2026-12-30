@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4e8de0534047b465330a78de6cae234756705bc6`
 - **Formal Proof Files:** `5` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Infinitespacemechanic__Laakkonen-Paradox.jsonl.gz` (215 B)
-- **Upstream Git Size:** `749.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Upstream Git Size:** `749.0 KB` | **Stars:** `3` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T17:21:12Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.lean mathlib).
 

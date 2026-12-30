@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `64daf93ad02a6bb3d8db1421f8e921a88d938ea2`
 - **Formal Proof Files:** `21` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GhoulRabbit__eulerian-cycle-rank.jsonl.gz` (355 B)
-- **Upstream Git Size:** `536.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `545.0 KB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:53:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

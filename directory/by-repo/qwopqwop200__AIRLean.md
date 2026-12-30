@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `fde9b8d5d1df899e3330e9e57ca15ba951db3217`
 - **Formal Proof Files:** `399` (out of `516` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/qwopqwop200__AIRLean.jsonl.gz` (4.1 KB)
-- **Upstream Git Size:** `24.69 MB` | **Stars:** `8` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `24.69 MB` | **Stars:** `9` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:06:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

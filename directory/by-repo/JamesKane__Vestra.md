@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/JamesKane/Vestra
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2b66f333fc82a5df210aef9b208b3d4af2460828`
-- **Formal Proof Files:** `27` (out of `656` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `aa4d182c4b7ed1f207d2efd341534d7e05be83b6`
+- **Formal Proof Files:** `27` (out of `709` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/JamesKane__Vestra.jsonl.gz` (413 B)
-- **Upstream Git Size:** `4.69 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:43:36Z`
+- **Upstream Git Size:** `6.21 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:44:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch JamesKane/Vestra --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `measure-dynamics`: [`proofs/Vestra/JoinedFlow.lean`](https://github.com/JamesKane/Vestra/blob/2b66f333fc82a5df210aef9b208b3d4af2460828/proofs/Vestra/JoinedFlow.lean)
-- `tensors-ml-gpu`: [`proofs/Vestra.lean`](https://github.com/JamesKane/Vestra/blob/2b66f333fc82a5df210aef9b208b3d4af2460828/proofs/Vestra.lean)
-- `tensors-ml-gpu`: [`proofs/Vestra/Arrays.lean`](https://github.com/JamesKane/Vestra/blob/2b66f333fc82a5df210aef9b208b3d4af2460828/proofs/Vestra/Arrays.lean)
-- `tensors-ml-gpu`: [`proofs/Vestra/Calls.lean`](https://github.com/JamesKane/Vestra/blob/2b66f333fc82a5df210aef9b208b3d4af2460828/proofs/Vestra/Calls.lean)
+- `measure-dynamics`: [`proofs/Vestra/JoinedFlow.lean`](https://github.com/JamesKane/Vestra/blob/aa4d182c4b7ed1f207d2efd341534d7e05be83b6/proofs/Vestra/JoinedFlow.lean)
+- `tensors-ml-gpu`: [`proofs/Vestra.lean`](https://github.com/JamesKane/Vestra/blob/aa4d182c4b7ed1f207d2efd341534d7e05be83b6/proofs/Vestra.lean)
+- `tensors-ml-gpu`: [`proofs/Vestra/Arrays.lean`](https://github.com/JamesKane/Vestra/blob/aa4d182c4b7ed1f207d2efd341534d7e05be83b6/proofs/Vestra/Arrays.lean)
+- `tensors-ml-gpu`: [`proofs/Vestra/Calls.lean`](https://github.com/JamesKane/Vestra/blob/aa4d182c4b7ed1f207d2efd341534d7e05be83b6/proofs/Vestra/Calls.lean)

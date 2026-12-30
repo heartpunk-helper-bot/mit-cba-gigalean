@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `efabc7128dd4afbe42550205c17520c86e5b3249`
 - **Formal Proof Files:** `74` (out of `90` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bksaiki__mpfx-lean.jsonl.gz` (969 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `883.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-12-09T19:52:13Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0496f6d7b650cb03c9ffc61089ffd400dfd98564`
 - **Formal Proof Files:** `17` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathlib-initiative__semantic_hash.jsonl.gz` (363 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `107.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-08-07T14:53:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

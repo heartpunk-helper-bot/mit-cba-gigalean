@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `31bab4c78fd1b0c464e767d62e9202163d1e9029`
 - **Formal Proof Files:** `200` (out of `224` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OpenBMB__MA-ProofBench.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.77 MB` | **Stars:** `8` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-08-26T12:22:45Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

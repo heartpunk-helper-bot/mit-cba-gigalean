@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/zuhalsicim/sql-rewrite-scorecard
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5e50c026521c4213e5ec02615cf773a14135c7cf`
-- **Formal Proof Files:** `4` (out of `147` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `121bbd5b2709b4b84559a5ab1e5929db95ada371`
+- **Formal Proof Files:** `4` (out of `152` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zuhalsicim__sql-rewrite-scorecard.jsonl.gz` (223 B)
-- **Upstream Git Size:** `1.04 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T12:16:41Z`
+- **Upstream Git Size:** `1.06 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T19:47:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch zuhalsicim/sql-rewrite-scorecard --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`SqlScorecard.lean`](https://github.com/zuhalsicim/sql-rewrite-scorecard/blob/5e50c026521c4213e5ec02615cf773a14135c7cf/SqlScorecard.lean)
-- `theoretical-physics-quantum-gravity`: [`SqlScorecard/AxiomsCheck.lean`](https://github.com/zuhalsicim/sql-rewrite-scorecard/blob/5e50c026521c4213e5ec02615cf773a14135c7cf/SqlScorecard/AxiomsCheck.lean)
-- `theoretical-physics-quantum-gravity`: [`SqlScorecard/Rules.lean`](https://github.com/zuhalsicim/sql-rewrite-scorecard/blob/5e50c026521c4213e5ec02615cf773a14135c7cf/SqlScorecard/Rules.lean)
+- `theoretical-physics-quantum-gravity`: [`SqlScorecard.lean`](https://github.com/zuhalsicim/sql-rewrite-scorecard/blob/121bbd5b2709b4b84559a5ab1e5929db95ada371/SqlScorecard.lean)
+- `theoretical-physics-quantum-gravity`: [`SqlScorecard/AxiomsCheck.lean`](https://github.com/zuhalsicim/sql-rewrite-scorecard/blob/121bbd5b2709b4b84559a5ab1e5929db95ada371/SqlScorecard/AxiomsCheck.lean)
+- `theoretical-physics-quantum-gravity`: [`SqlScorecard/Rules.lean`](https://github.com/zuhalsicim/sql-rewrite-scorecard/blob/121bbd5b2709b4b84559a5ab1e5929db95ada371/SqlScorecard/Rules.lean)

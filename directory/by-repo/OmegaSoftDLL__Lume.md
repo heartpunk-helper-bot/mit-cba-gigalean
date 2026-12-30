@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `70bd05c8adff6cdbcc32ffb507468688a220726a`
 - **Formal Proof Files:** `12` (out of `2,883` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OmegaSoftDLL__Lume.jsonl.gz` (263 B)
-- **Upstream Git Size:** `37.59 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:15:40Z`
+- **Upstream Git Size:** `30.58 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T22:19:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

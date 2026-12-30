@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1777b7801562c8a734f675f60e387dc375d37439`
 - **Formal Proof Files:** `24` (out of `60` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Bacon-labs__tamaswap.jsonl.gz` (466 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.80 MB` | **Stars:** `16` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2026-05-28T20:17:12Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

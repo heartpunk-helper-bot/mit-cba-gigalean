@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6390ca8c9aabe2c2b143ddaf4cf12a38689f3f06`
 - **Formal Proof Files:** `13` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leodemoura__ETAPSTutorial2026.jsonl.gz` (330 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `11.37 MB` | **Stars:** `9` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-04-11T14:38:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

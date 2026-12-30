@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7a1bc5c7e100215b3772b851a37f1a85bcc90677`
 - **Formal Proof Files:** `152` (out of `576` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/himkt__cafleet.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `34.24 MB` | **Stars:** `57` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T09:00:30Z`
+- **Upstream Git Size:** `34.25 MB` | **Stars:** `57` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T21:08:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

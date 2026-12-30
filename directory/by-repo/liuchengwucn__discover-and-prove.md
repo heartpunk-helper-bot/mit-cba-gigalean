@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6dd99de41d837426f67967cea5b667143414afc9`
 - **Formal Proof Files:** `760` (out of `784` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/liuchengwucn__discover-and-prove.jsonl.gz` (5.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `591.0 KB` | **Stars:** `9` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-06-29T10:41:05Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

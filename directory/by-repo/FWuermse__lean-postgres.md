@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `f48537f1e229f9efd969dd3ac756d1f184cb8589`
 - **Formal Proof Files:** `19` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FWuermse__lean-postgres.jsonl.gz` (371 B)
-- **Upstream Git Size:** `192.0 KB` | **Stars:** `19` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `192.0 KB` | **Stars:** `20` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-07-06T19:26:51Z`
 - **Notes:** Lean 4 repository admitted from GigaLean reservoir_index discovery watchlist.
 

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4c619b69cea078b231ebee307bb4a72d68a58709`
 - **Formal Proof Files:** `3` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Infinitespacemechanic__BSD-earth-analog.jsonl.gz` (195 B)
-- **Upstream Git Size:** `1.86 MB` | **Stars:** `3` | **License:** `MIT`
+- **Upstream Git Size:** `1.86 MB` | **Stars:** `5` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T03:53:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

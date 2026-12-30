@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1781eb6771ee4bcd2333c744d4c3faeeb34fd8fe`
 - **Formal Proof Files:** `9` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Svyable__erdos-1115.jsonl.gz` (279 B)
-- **Upstream Git Size:** `189.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-28T20:22:38Z`
+- **Upstream Git Size:** `193.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-29T15:28:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

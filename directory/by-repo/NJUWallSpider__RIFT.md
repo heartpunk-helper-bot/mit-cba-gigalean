@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/NJUWallSpider/RIFT
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `88ac78c9990397c2523bcd9b0b885e760dd2ab60`
+- **Pinned Commit (`main`):** `05223f1f0a2283dc23f2c71e5969126b49eab954`
 - **Formal Proof Files:** `28` (out of `262` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NJUWallSpider__RIFT.jsonl.gz` (469 B)
 - **Upstream Git Size:** `5.06 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T11:29:08Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:37:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch NJUWallSpider/RIFT --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Export.lean`](https://github.com/NJUWallSpider/RIFT/blob/88ac78c9990397c2523bcd9b0b885e760dd2ab60/lean/Export.lean)
-- `tactics-meta-infrastructure`: [`lean/RIFT.lean`](https://github.com/NJUWallSpider/RIFT/blob/88ac78c9990397c2523bcd9b0b885e760dd2ab60/lean/RIFT.lean)
-- `tactics-meta-infrastructure`: [`lean/RIFT/Flatten.lean`](https://github.com/NJUWallSpider/RIFT/blob/88ac78c9990397c2523bcd9b0b885e760dd2ab60/lean/RIFT/Flatten.lean)
+- `tactics-meta-infrastructure`: [`lean/Export.lean`](https://github.com/NJUWallSpider/RIFT/blob/05223f1f0a2283dc23f2c71e5969126b49eab954/lean/Export.lean)
+- `tactics-meta-infrastructure`: [`lean/RIFT.lean`](https://github.com/NJUWallSpider/RIFT/blob/05223f1f0a2283dc23f2c71e5969126b49eab954/lean/RIFT.lean)
+- `tactics-meta-infrastructure`: [`lean/RIFT/Flatten.lean`](https://github.com/NJUWallSpider/RIFT/blob/05223f1f0a2283dc23f2c71e5969126b49eab954/lean/RIFT/Flatten.lean)

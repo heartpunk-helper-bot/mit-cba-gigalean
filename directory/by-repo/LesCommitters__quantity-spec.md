@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `11` (out of `123` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LesCommitters__quantity-spec.jsonl.gz` (274 B)
 - **Upstream Git Size:** `2.59 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T09:54:50Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T12:34:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

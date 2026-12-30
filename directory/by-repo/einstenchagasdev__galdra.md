@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/einstenchagasdev/galdra
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `00e052067c50de60f8f2092372abf0e69906a444`
-- **Formal Proof Files:** `1` (out of `364` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `fa8c3fe93a963e53fc058b880defef71698b3601`
+- **Formal Proof Files:** `1` (out of `367` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/einstenchagasdev__galdra.jsonl.gz` (156 B)
-- **Upstream Git Size:** `1.38 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T02:03:10Z`
+- **Upstream Git Size:** `1.39 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T18:01:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch einstenchagasdev/galdra --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`proofs/GaldraCore.lean`](https://github.com/einstenchagasdev/galdra/blob/00e052067c50de60f8f2092372abf0e69906a444/proofs/GaldraCore.lean)
+- `formalized-papers-general`: [`proofs/GaldraCore.lean`](https://github.com/einstenchagasdev/galdra/blob/fa8c3fe93a963e53fc058b880defef71698b3601/proofs/GaldraCore.lean)

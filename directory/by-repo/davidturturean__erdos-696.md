@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4fa1bf2c6ff6f2e0c7024f814614c7455404fdd3`
 - **Formal Proof Files:** `12` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/davidturturean__erdos-696.jsonl.gz` (321 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.37 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-05-01T20:26:32Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

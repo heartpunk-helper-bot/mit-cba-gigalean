@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6d326a6a5ec0dc2d3dda0fcac46c8b72f062cf98`
 - **Formal Proof Files:** `14` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kiranandcode__lean-fuzz.jsonl.gz` (297 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `275.0 KB` | **Stars:** `8` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-04-24T21:33:08Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

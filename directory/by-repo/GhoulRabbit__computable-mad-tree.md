@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f608ad301cd04c499ab628288e3ec574c43f3fc7`
 - **Formal Proof Files:** `16` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GhoulRabbit__computable-mad-tree.jsonl.gz` (328 B)
-- **Upstream Git Size:** `861.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `873.0 KB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:52:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

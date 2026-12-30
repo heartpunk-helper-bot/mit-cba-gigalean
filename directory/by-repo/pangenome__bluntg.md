@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `21ed8bf76d9b26322adfb9a5ad24589a2c60cb23`
 - **Formal Proof Files:** `13` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pangenome__bluntg.jsonl.gz` (283 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.31 MB` | **Stars:** `7` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-05-15T17:46:06Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

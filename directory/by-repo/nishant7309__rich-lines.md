@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d007bb4a42d2ad2940bee53d7dbf1bebff004e71`
 - **Formal Proof Files:** `75` (out of `100` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nishant7309__rich-lines.jsonl.gz` (922 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `439.0 KB` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T02:25:52Z`
 - **Notes:** Auto-discovered from arXiv:2612.44130 — More than $3n+3$ rich lines on $n^2$ points
 
 ## Agent Commands

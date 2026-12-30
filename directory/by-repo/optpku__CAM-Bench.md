@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a36ff77720e2f5f149bed756d4dd5370ba1b43ef`
 - **Formal Proof Files:** `780` (out of `789` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/optpku__CAM-Bench.jsonl.gz` (4.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.53 MB` | **Stars:** `4` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-05-21T09:57:44Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f6adf19979fb1357e1d87facd337825bb95123b3`
 - **Formal Proof Files:** `921` (out of `1,236` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MoGuanlin__ramulux.jsonl.gz` (12.0 KB)
-- **Upstream Git Size:** `13.50 MB` | **Stars:** `19` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `13.50 MB` | **Stars:** `20` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:11:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

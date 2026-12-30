@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/vaportown/vaportown
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `835c23aae7b8e74d806cf5b7a7ac30cab56a3509`
+- **Pinned Commit (`main`):** `f4f72d9b6c28eccfc0ece4e5e74e722a9b9af275`
 - **Formal Proof Files:** `3` (out of `907` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vaportown__vaportown.jsonl.gz` (181 B)
-- **Upstream Git Size:** `300.19 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:55:10Z`
+- **Upstream Git Size:** `300.20 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T16:54:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch vaportown/vaportown --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`specs/lean/Main.lean`](https://github.com/vaportown/vaportown/blob/835c23aae7b8e74d806cf5b7a7ac30cab56a3509/specs/lean/Main.lean)
-- `tactics-meta-infrastructure`: [`specs/lean/VaporTown.lean`](https://github.com/vaportown/vaportown/blob/835c23aae7b8e74d806cf5b7a7ac30cab56a3509/specs/lean/VaporTown.lean)
-- `tactics-meta-infrastructure`: [`specs/lean/VaporTown/Auth.lean`](https://github.com/vaportown/vaportown/blob/835c23aae7b8e74d806cf5b7a7ac30cab56a3509/specs/lean/VaporTown/Auth.lean)
+- `tactics-meta-infrastructure`: [`specs/lean/Main.lean`](https://github.com/vaportown/vaportown/blob/f4f72d9b6c28eccfc0ece4e5e74e722a9b9af275/specs/lean/Main.lean)
+- `tactics-meta-infrastructure`: [`specs/lean/VaporTown.lean`](https://github.com/vaportown/vaportown/blob/f4f72d9b6c28eccfc0ece4e5e74e722a9b9af275/specs/lean/VaporTown.lean)
+- `tactics-meta-infrastructure`: [`specs/lean/VaporTown/Auth.lean`](https://github.com/vaportown/vaportown/blob/f4f72d9b6c28eccfc0ece4e5e74e722a9b9af275/specs/lean/VaporTown/Auth.lean)

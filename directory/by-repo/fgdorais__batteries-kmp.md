@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d2e0dbe02918f3cdd2c4e7fa13bbbdf966c95fc2`
 - **Formal Proof Files:** `15` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__batteries-kmp.jsonl.gz` (332 B)
-- **Upstream Git Size:** `219.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-29T03:51:50Z`
+- **Upstream Git Size:** `220.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-29T13:49:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `217` (out of `4,509` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sirdarckcat__sirdarckcat.github.io.jsonl.gz` (2.2 KB)
 - **Upstream Git Size:** `70.01 MB` | **Stars:** `32` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T02:09:10Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:15:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
