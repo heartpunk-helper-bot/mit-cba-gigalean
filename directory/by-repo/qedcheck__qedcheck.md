@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/qedcheck/qedcheck
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8cd6db0b2db571ee6bfbbea6eb76118f39fde1ae`
-- **Formal Proof Files:** `1` (out of `76` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `afc99ff8631c3ff77146671c472af3f0a064f88f`
+- **Formal Proof Files:** `1` (out of `83` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/qedcheck__qedcheck.jsonl.gz` (159 B)
-- **Upstream Git Size:** `318.0 KB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:47:08Z`
+- **Upstream Git Size:** `505.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T15:46:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch qedcheck/qedcheck --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `optimization-numerical`: [`src/qedcheck/core/QEDCheckCore.lean`](https://github.com/qedcheck/qedcheck/blob/8cd6db0b2db571ee6bfbbea6eb76118f39fde1ae/src/qedcheck/core/QEDCheckCore.lean)
+- `optimization-numerical`: [`src/qedcheck/core/QEDCheckCore.lean`](https://github.com/qedcheck/qedcheck/blob/afc99ff8631c3ff77146671c472af3f0a064f88f/src/qedcheck/core/QEDCheckCore.lean)
