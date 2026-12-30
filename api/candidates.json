@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-30T01:28:17Z",
+  "checked_at_utc": "2026-12-30T04:11:15Z",
   "lookback_days": 14,
-  "candidate_count": 53,
+  "candidate_count": 60,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -52,6 +52,17 @@
         "estimated_jaccard": 0.90625
       },
       "head_sha": "30008a56323ef7cd138ce4d291ec86d2920cfc46"
+    },
+    {
+      "full_name": "formal-applied-math/mathfinlib",
+      "html_url": "https://github.com/formal-applied-math/mathfinlib",
+      "stars": 71,
+      "default_branch": "main",
+      "pushed_at": "2026-12-29T19:42:55Z",
+      "description": "The Lean Financial Mathematics Library",
+      "suggested_domain": "probability-statistics",
+      "discovery_source": "reservoir_index",
+      "head_sha": "dc8e6eedbc4e3862a1040cdee8b82df1e4264633"
     },
     {
       "full_name": "agenticsnz/unsorry",
@@ -190,6 +201,17 @@
       "head_sha": "77f33c76d9acd8169c3033f65edb323342866af5"
     },
     {
+      "full_name": "latticedefect/unified-field-lean",
+      "html_url": "https://github.com/latticedefect/unified-field-lean",
+      "stars": 4,
+      "default_branch": "main",
+      "pushed_at": "2026-12-30T04:08:25Z",
+      "description": "Toward one theory of number theory and physics in kernel-checked Lean 4: RH and GRH (ported proofs, standard axioms), quantum gravity near a singularity, and the Yang–Mills mass gap",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "github_search",
+      "head_sha": "ef52a905040fa418acb1313c0f80703ff6ba7dc9"
+    },
+    {
       "full_name": "leaf-qlang/Alef",
       "html_url": "https://github.com/leaf-qlang/Alef",
       "stars": 3,
@@ -308,21 +330,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "FilSid/LeanGeometry",
-        "head_sha": "2e4104a2b37a8fa16acb36db51415509f4c81f9d",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 2,
-        "pushed_at": "2026-12-29T18:07:17Z",
-        "formal_files": 29541,
-        "distinct_files": 29541,
-        "source_files": 2341,
-        "overlaps": "qinz1yang/differential-geometry",
-        "reference_sha": "260d78bde1734eea2c25ed8b015c254d680f481f",
-        "estimated_jaccard": 0.890625
-      },
-      "head_sha": "2e4104a2b37a8fa16acb36db51415509f4c81f9d"
+      "head_sha": "6f33a433c289883081a1d0fffd70e1f523e49430"
     },
     {
       "full_name": "rainwangphy/aftd",
@@ -348,6 +356,34 @@
         "estimated_jaccard": 1.0
       },
       "head_sha": "6c8c181675e7841d897a1604affbea890425fafd"
+    },
+    {
+      "full_name": "acemoglu/dhtt-tricategories-lean4",
+      "html_url": "https://github.com/acemoglu/dhtt-tricategories-lean4",
+      "stars": 1,
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T14:31:18Z",
+      "description": "Constructive Lean 4 formalisation of weak tricategories, Gray categories, converse GPS coherence, and dependent directed homotopy type theory without Mathlib.",
+      "suggested_domain": "category-theory",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "AI authored projects",
+      "zulip_topic": "Formalisation of DHTT on tricategories and Crans 4-tas",
+      "zulip_mentions": 1,
+      "head_sha": "44fc310b4e1a71c5c298dcb59b32f12cd9e72ec6"
+    },
+    {
+      "full_name": "acemoglu/crans-4tas-dichotomy-lean4",
+      "html_url": "https://github.com/acemoglu/crans-4tas-dichotomy-lean4",
+      "stars": 1,
+      "default_branch": "main",
+      "pushed_at": "2026-12-29T13:18:50Z",
+      "description": "Lean 4 formalisation of Crans's semistrictification dichotomy for braided monoidal bicategories / doubly-degenerate 4-tas, built on TriDHTT.",
+      "suggested_domain": "category-theory",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "AI authored projects",
+      "zulip_topic": "Formalisation of DHTT on tricategories and Crans 4-tas",
+      "zulip_mentions": 1,
+      "head_sha": "888031ff83a2326500b82b848354ba50b64f1468"
     },
     {
       "full_name": "LucDuponcheelAtGitHub/formal-conjectures",
@@ -433,21 +469,49 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "Layr-Labs/ecdsafail-lean",
-        "head_sha": "32d2b67ebfe5ffb891c4abda1b781f86a18b1f5b",
-        "status": "review_overlap",
-        "default_branch": "master",
-        "stars": 1,
-        "pushed_at": "2026-12-29T22:29:14Z",
-        "formal_files": 1588,
-        "distinct_files": 1588,
-        "source_files": 1588,
-        "overlaps": "VerifiedQC/ECDSAAdd",
-        "reference_sha": "bea18783e4274c82631606edcaac969477907715",
-        "estimated_jaccard": 0.984375
-      },
-      "head_sha": "32d2b67ebfe5ffb891c4abda1b781f86a18b1f5b"
+      "head_sha": "184e1338c8ae06163ebfe923c4f8702989b4ee5b"
+    },
+    {
+      "full_name": "schlafly1/mathsearch",
+      "html_url": "https://github.com/schlafly1/mathsearch",
+      "stars": 0,
+      "default_branch": "master",
+      "pushed_at": "2026-12-12T07:23:39Z",
+      "description": "verdict: is this theorem proved in Lean? Searches PaperLib, Mathlib and formal-papers; reports PROVED / CONDITIONAL / FALSE / UNKNOWN with axiom checks",
+      "suggested_domain": "tactics-meta-infrastructure",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Machine Learning for Theorem Proving",
+      "zulip_topic": "tool for searching lean theorems",
+      "zulip_mentions": 1,
+      "head_sha": "436279cad03bbe999408beae88e777c136195779"
+    },
+    {
+      "full_name": "MichaelDevine/mathematics",
+      "html_url": "https://github.com/MichaelDevine/mathematics",
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-25T18:34:27Z",
+      "description": "Papers and formally verified proofs by Michael Devine, one directory per paper. Every push requires Michael Devine's explicit permission.",
+      "suggested_domain": "tactics-meta-infrastructure",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Machine Learning for Theorem Proving",
+      "zulip_topic": "Erdős–Gyárfás conjecture (Erdős problem #64)",
+      "zulip_mentions": 1,
+      "head_sha": "b239c400a5b0587b2a935d8c8d8b86235512c0ed"
+    },
+    {
+      "full_name": "physlib-community/physlib-website",
+      "html_url": "https://github.com/physlib-community/physlib-website",
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-29T12:16:09Z",
+      "description": "A prototype of a new website for Physlib, the library of formalized physics in Lean 4",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Physlib",
+      "zulip_topic": "Trying to get money for Physlib",
+      "zulip_mentions": 1,
+      "head_sha": "f201c0605af80a114f48c608749aa443f228338f"
     },
     {
       "full_name": "RBarish-UTokyo/PlanarMaxFlow-WordRAM-Lean4",
@@ -683,7 +747,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "head_sha": "f8f54d8f50f0678c3ff0924d2107a1fadcc3cb44"
+      "head_sha": "50e82fd304bc1201238a5f88761c0d34cb81a1bb"
     },
     {
       "full_name": "dawncx0825/jsp-000146-lean",
