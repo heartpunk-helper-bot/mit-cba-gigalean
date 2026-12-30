@@ -1499,6 +1499,7 @@ def _scan_and_shard_one(
                     "description": description or rec.get("description", ""),
                     **({"homepage": homepage} if homepage else {}),
                     **({"paper_ids": merged_paper_ids} if merged_paper_ids else {}),
+                    "notes": repo_cfg.get("notes") or rec.get("notes", ""),
                     "trust_level": trust_level,
                     "discovery_source": discovery_source,
                     "has_lean_toolchain": bool(rec.get("has_lean_toolchain", bool(rec.get("lean_toolchain")))),

@@ -7,7 +7,7 @@
 - **Compressed Shard(s):** `index/repos/carlok__openai-math-v436-four-exp.jsonl.gz` (62.3 KB)
 - **Upstream Git Size:** `17.85 MB` | **Stars:** `0` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T19:39:30Z`
-- **Notes:** Auto-discovered via Lean Zulip (#Machine Learning for Theorem Proving).
+- **Notes:** Port of openai/math (OpenAI, Apache-2.0) to Lean v4.36.0. The files under `OAI/` are OpenAI's; `OAIDiazBridge/` is by carlok.
 
 ## Agent Commands
 ```bash

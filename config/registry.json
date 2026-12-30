@@ -2821,6 +2821,88 @@
       "notes": "Carlo Perassi: One-generated (1518+3862)-magmas and an obstruction for constant-coefficient magma cohomology (ETP laws) in Lean 4 (Apache-2.0)."
     },
     {
+      "full_name": "carlok/leaf-connectedness",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics",
+      "paper_ids": [
+        "arXiv:2612.38278"
+      ],
+      "notes": "Carlo Perassi: The smallest 3-leaf-connected graph that is not Hamilton-connected has 20 vertices (Lean 4 structure theorem; orders 13–19 SAT-checked outside Lean; 20-vertex example and general k construction due to de Azevedo, Colucci & Wakabayashi, arXiv:2612.38278; lean/LeafConnectedness/FFactor is Juan Pablo Traverso Gianini's Lean proof of Tutte's f-factor theorem; Apache-2.0)."
+    },
+    {
+      "full_name": "carlok/escaping-set-measure",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "measure-dynamics",
+      "paper_ids": [
+        "arXiv:2507.11370"
+      ],
+      "notes": "Carlo Perassi: The escaping set of a Zorich map has measure zero (Question 10.4 of Bergweiler & Rempe, arXiv:2507.11370, plus results for sums of exponentials; Apache-2.0)."
+    },
+    {
+      "full_name": "carlok/exponential-escape-speed",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "measure-dynamics",
+      "paper_ids": [
+        "hexagon:2612.06509",
+        "arXiv:2609.03610"
+      ],
+      "notes": "Carlo Perassi (hexagon:2612.06509): Escape speed of the exponential map: recurrence and ergodicity, including an ergodic dynamically non-recurrent map with escaping singular value (Question 2 of Cui, Huang & Wang, arXiv:2609.03610). lean/Solutions/ExpEscape_Koebe.lean adapts OpenAI's Apache-2.0 proof of Koebe's theorems (Apache-2.0)."
+    },
+    {
+      "full_name": "carlok/e-values-lean",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Carlo Perassi & Hatsuwr: Factorisation in the ring of values of E-functions (Apache-2.0). StrictEUnit/ (983 of 1,083 Lean files) is Hatsuwr's library https://github.com/Hatsuwr/strict-e-unit-classification (Apache-2.0), carried over to Lean 4.37; EValues/ (99 files) was written for this project by Carlo Perassi."
+    },
+    {
+      "full_name": "carlok/cyclic-flats-lean",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics",
+      "notes": "Carlo Perassi: The interval [0,1] is the lattice of cyclic flats of a matroid (one case of Question 16 of Afzali Borujeni, Elm, Law & Müller, E-JC 33(2) (2026) #P2.16, against a conjecture of Nathan Bowler; incorporates ideas from OpenAI's Lean proof on self-dual uniform matroids; Apache-2.0)."
+    },
+    {
+      "full_name": "carlok/circulant-mixing-lean",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics",
+      "paper_ids": [
+        "arXiv:2612.38598"
+      ],
+      "notes": "Carlo Perassi: Instantaneous uniform mixing on circulant graphs (theorem and proof due to Xiwang Cao & Gaojun Luo, arXiv:2612.38598; unconditional version applies OpenAI's Lean proof of Schanuel's conjecture; Apache-2.0)."
+    },
+    {
+      "full_name": "carlok/quantum-walk-unconditional",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics",
+      "paper_ids": [
+        "arXiv:2612.33602"
+      ],
+      "notes": "Carlo Perassi: No cycle with five or more vertices has uniform mixing. Joins the conditional Lean proofs of Rohan Balani (arXiv:2612.33602) and Zhaoting Ye to OpenAI's Lean proof of Schanuel's conjecture as pinned dependencies (Apache-2.0)."
+    },
+    {
+      "full_name": "carlok/exp-dust",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "paper_ids": [
+        "arXiv:2606.01668"
+      ],
+      "notes": "Carlo Perassi: Two dense sets of transcendental numbers around the fixed point of exp (some theorems take Schanuel's conjecture as an explicit hypothesis; related to Michael Bickford, arXiv:2606.01668; Apache-2.0)."
+    },
+    {
+      "full_name": "carlok/openai-math-v436-four-exp",
+      "tier": "community-discovered",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Port of openai/math (OpenAI, Apache-2.0) to Lean v4.36.0. The files under OAI/ are OpenAI's; OAIDiazBridge/ is by carlok."
+    },
+    {
       "full_name": "heartpunk/formalized-papers",
       "tier": "formalized-papers",
       "proof_assistant": "lean4",
