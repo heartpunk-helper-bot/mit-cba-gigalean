@@ -2814,6 +2814,111 @@
       "proof_assistant": "lean4",
       "default_domain": "computer-science-verification",
       "notes": "Sophie Smithburg (heartpunk): Multi-paper Lean 4 formalizations of symbolic execution and verification papers (9 nested formalization.yaml packages under arxiv/, journals/, other/) plus cross-paper Comparison/ modules (MIT OR Apache-2.0)."
+    },
+    {
+      "full_name": "0thernes/erdos-142-atlas",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics-graph",
+      "notes": "Alexander Stephen Donahue: Erdős #142 Atlas — Lean 4 proofs of cyclic Lasserre gaps, interval gaps, quarter bounds, and affine 3-space line-free upper bounds (Apache-2.0)."
+    },
+    {
+      "full_name": "0thernes/erdos-142-odd-cycle-infinite-family",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics-graph",
+      "notes": "Alexander Stephen Donahue: Shannon capacity lower bounds for odd cycles C_(16j+9) in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "0thernes/erdos142-mrst-all-prime",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics-graph",
+      "notes": "Alexander Stephen Donahue: Pure-kernel zero-Mathlib Lean 4.36.0 proof of MRST all-prime bounds for Erdős #142 (Apache-2.0)."
+    },
+    {
+      "full_name": "0thernes/erdos142-nilpotent-slice-rank-eg",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics-graph",
+      "notes": "Alexander Stephen Donahue: Graded slice-rank bounds for unitriangular groups and Ellenberg–Gijswijt in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "0thernes/erdos-142-all-order-lasserre",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics-graph",
+      "notes": "Alexander Stephen Donahue: Lasserre and sum-of-squares relaxations for arithmetic progressions in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "0thernes/erdos-142-behrend-4c-world-record",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics-graph",
+      "notes": "Alexander Stephen Donahue: Behrend 4c construction formalization for Erdős #142 in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "0thernes/erdos-142-planar-notch-obstruction",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics-graph",
+      "notes": "Alexander Stephen Donahue: Planar notch obstruction formalization for Erdős #142 in Lean 4 + Mathlib (Apache-2.0)."
+    },
+    {
+      "full_name": "0thernes/erdos142-erdos160-upper-direct4ap",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics-graph",
+      "notes": "Alexander Stephen Donahue: Four-term progression-free shells and explicit colorings for Erdős #142/#160 in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "0thernes/erdos142-subquarter-ghost-erdos160",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics-graph",
+      "notes": "Alexander Stephen Donahue: Lean 4 formalization of Rankin's lower bound for k = 17 and Erdős #160 (Apache-2.0)."
+    },
+    {
+      "full_name": "0thernes/erdos142-pentagon198-torus-packing",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics-graph",
+      "notes": "Alexander Stephen Donahue: Order-three pentagon torus packing for Erdős #142 (archived, superseded by 0thernes/erdos-142-atlas; Apache-2.0)."
+    },
+    {
+      "full_name": "0thernes/erdos-142-uniform-doubling-k",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics-graph",
+      "notes": "Alexander Stephen Donahue: Uniform doubling of progression-free sets as k grows in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "0thernes/erdos142-torus-reducibility-v3",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics-graph",
+      "notes": "Alexander Stephen Donahue: Unconditional pure-kernel Lean 4.36.0 proof of torus reducibility for Erdős #142 (Apache-2.0)."
+    },
+    {
+      "full_name": "0thernes/erdos142-sherali-adams-hierarchy",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "combinatorics-graph",
+      "notes": "Alexander Stephen Donahue: Sherali–Adams hierarchy bounds for Erdős #142 (archived, superseded by 0thernes/erdos-142-all-order-lasserre; Apache-2.0)."
+    },
+    {
+      "full_name": "rwilliamspbg-ops/Sovereign-Mohawk-Proto",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Ryan Williams (rwilliamspbg-ops): Sovereign Mohawk federated learning BFT, communication, liveness, and zk-SNARK formalizations in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "rwilliamspbg-ops/CausalMohawkBridge",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Ryan Williams (rwilliamspbg-ops): Lean 4 formalization bridging causal lattice space and Mohawk epoch rotations with preserved safety properties (Apache-2.0)."
     }
   ],
   "auto_discover": [
