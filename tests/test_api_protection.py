@@ -69,7 +69,7 @@ def test_tiered_rate_limiter_enforces_tiers_and_api_key_bypass(monkeypatch: Any)
     monkeypatch.setenv("GIGALEAN_RATE_LIMIT_APIKEY_BURST", "50")
     monkeypatch.setenv("GIGALEAN_API_KEYS", "glk_openresearch_test_secret")
 
-    rl = TieredRateLimiter()
+    rl = TieredRateLimiter(clock=lambda: 0.0)
 
     # Health is always exempt
     for _ in range(10):
@@ -96,10 +96,36 @@ def test_tiered_rate_limiter_enforces_tiers_and_api_key_bypass(monkeypatch: Any)
     assert meta_key["limit"] == 1200
 
 
+def test_rate_limiter_refills_with_elapsed_time(monkeypatch: Any):
+    monkeypatch.setenv("GIGALEAN_RATE_LIMIT_ENABLED", "1")
+    monkeypatch.setenv("GIGALEAN_RATE_LIMIT_READ_RPM", "60")
+    monkeypatch.setenv("GIGALEAN_RATE_LIMIT_READ_BURST", "2")
+    monkeypatch.setenv("GIGALEAN_ALLOWLIST_IPS", "")
+    now = [0.0]
+    rl = TieredRateLimiter(clock=lambda: now[0])
+
+    def check() -> bool:
+        return rl.check(client_ip="203.0.113.42", method="GET", path="/api/v1/domains")[0]
+
+    assert check() is True
+    assert check() is True
+    assert check() is False
+    now[0] += 0.5
+    assert check() is False
+    now[0] += 0.5
+    assert check() is True
+    assert check() is False
+
+
 def test_asgi_rate_limit_429_mcp_batch_cap_and_query_length_guard(monkeypatch: Any):
     monkeypatch.setenv("GIGALEAN_RATE_LIMIT_ENABLED", "1")
     monkeypatch.setenv("GIGALEAN_RATE_LIMIT_READ_BURST", "4")
     monkeypatch.setenv("GIGALEAN_MCP_MAX_BATCH", "3")
+    # Exhaust a fixed burst, regardless of how long ASGI dispatch takes.
+    monkeypatch.setattr(
+        "gigalean.asgi_app.TieredRateLimiter",
+        lambda: TieredRateLimiter(clock=lambda: 0.0),
+    )
 
     app = create_asgi_app(REPO_ROOT)
 
