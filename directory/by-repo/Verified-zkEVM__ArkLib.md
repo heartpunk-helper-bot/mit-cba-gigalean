@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Verified-zkEVM/ArkLib
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5ef00c63169a9e5a51afcc72930b8eefc8a1a5cc`
+- **Pinned Commit (`main`):** `8da4ebc873ed4851c620833ebf1aec727ceead78`
 - **Formal Proof Files:** `2,168` (out of `2,583` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verified-zkEVM__ArkLib.jsonl.gz` (28.5 KB)
-- **Upstream Git Size:** `96.42 MB` | **Stars:** `371` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T18:58:55Z`
+- **Upstream Git Size:** `100.06 MB` | **Stars:** `371` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-29T16:30:59Z`
 - **Notes:** Formally verified arguments of knowledge (IOP/SNARK/STARK) in Lean 4.
 
 ## Agent Commands
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch Verified-zkEVM/ArkLib --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ArkLibTest/ProofSystem/RingSwitching/Conformance/Binius.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/5ef00c63169a9e5a51afcc72930b8eefc8a1a5cc/ArkLibTest/ProofSystem/RingSwitching/Conformance/Binius.lean)
-- `algebra`: [`ArkLibTest/ProofSystem/RingSwitching/Conformance/BiniusComposition.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/5ef00c63169a9e5a51afcc72930b8eefc8a1a5cc/ArkLibTest/ProofSystem/RingSwitching/Conformance/BiniusComposition.lean)
-- `algebra`: [`ArkLibTest/ProofSystem/RingSwitching/Conformance/DirectOpening.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/5ef00c63169a9e5a51afcc72930b8eefc8a1a5cc/ArkLibTest/ProofSystem/RingSwitching/Conformance/DirectOpening.lean)
-- `analysis`: [`ArkLibTest/ToMathlib/Analysis/Simplex.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/5ef00c63169a9e5a51afcc72930b8eefc8a1a5cc/ArkLibTest/ToMathlib/Analysis/Simplex.lean)
-- `analysis`: [`ArkLibTest/ToMathlib/Analysis/SpecialFunctions.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/5ef00c63169a9e5a51afcc72930b8eefc8a1a5cc/ArkLibTest/ToMathlib/Analysis/SpecialFunctions.lean)
-- `analysis`: [`ArkLibTest/ToMathlib/Analysis/SpecificLimits.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/5ef00c63169a9e5a51afcc72930b8eefc8a1a5cc/ArkLibTest/ToMathlib/Analysis/SpecificLimits.lean)
-- `combinatorics`: [`ArkLibTest/OracleReduction/NARG/FiatShamir/DuplexPermutationComputability.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/5ef00c63169a9e5a51afcc72930b8eefc8a1a5cc/ArkLibTest/OracleReduction/NARG/FiatShamir/DuplexPermutationComputability.lean)
-- `combinatorics`: [`ArkLibTest/ToMathlib/Combinatorics.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/5ef00c63169a9e5a51afcc72930b8eefc8a1a5cc/ArkLibTest/ToMathlib/Combinatorics.lean)
-- `combinatorics`: [`ArkLibTest/ToMathlib/Combinatorics/Enumerative.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/5ef00c63169a9e5a51afcc72930b8eefc8a1a5cc/ArkLibTest/ToMathlib/Combinatorics/Enumerative.lean)
-- `computer-science-verification`: [`ArkLibTest/Commitments/Functional/Hachi/TraceHead/Protocol.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/5ef00c63169a9e5a51afcc72930b8eefc8a1a5cc/ArkLibTest/Commitments/Functional/Hachi/TraceHead/Protocol.lean)
-- `computer-science-verification`: [`ArkLibTest/Commitments/FunctionalCommitmentMerkleBinding.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/5ef00c63169a9e5a51afcc72930b8eefc8a1a5cc/ArkLibTest/Commitments/FunctionalCommitmentMerkleBinding.lean)
-- `computer-science-verification`: [`ArkLibTest/Interactive/Legacy/Protocol.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/5ef00c63169a9e5a51afcc72930b8eefc8a1a5cc/ArkLibTest/Interactive/Legacy/Protocol.lean)
-- `geometry-topology`: [`ArkLibTest/ProofSystem/Whir/Instances/BinaryAffine.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/5ef00c63169a9e5a51afcc72930b8eefc8a1a5cc/ArkLibTest/ProofSystem/Whir/Instances/BinaryAffine.lean)
-- `hardware-circuits-zk`: [`ArkLib.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/5ef00c63169a9e5a51afcc72930b8eefc8a1a5cc/ArkLib.lean)
-- `hardware-circuits-zk`: [`ArkLib/Commitments/Functional/Basic.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/5ef00c63169a9e5a51afcc72930b8eefc8a1a5cc/ArkLib/Commitments/Functional/Basic.lean)
-- `hardware-circuits-zk`: [`ArkLib/Commitments/Functional/BitZ/Bitification.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/5ef00c63169a9e5a51afcc72930b8eefc8a1a5cc/ArkLib/Commitments/Functional/BitZ/Bitification.lean)
-- `information-game-theory`: [`ArkLibTest/Interactive/StateRestoration/Game.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/5ef00c63169a9e5a51afcc72930b8eefc8a1a5cc/ArkLibTest/Interactive/StateRestoration/Game.lean)
-- `information-game-theory`: [`scripts/AxiomSweepTestFixtures/Tainted/Mutual.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/5ef00c63169a9e5a51afcc72930b8eefc8a1a5cc/scripts/AxiomSweepTestFixtures/Tainted/Mutual.lean)
+- `algebra`: [`ArkLibTest/ProofSystem/RingSwitching/Conformance/Binius.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/ArkLibTest/ProofSystem/RingSwitching/Conformance/Binius.lean)
+- `algebra`: [`ArkLibTest/ProofSystem/RingSwitching/Conformance/BiniusComposition.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/ArkLibTest/ProofSystem/RingSwitching/Conformance/BiniusComposition.lean)
+- `algebra`: [`ArkLibTest/ProofSystem/RingSwitching/Conformance/DirectOpening.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/ArkLibTest/ProofSystem/RingSwitching/Conformance/DirectOpening.lean)
+- `analysis`: [`ArkLibTest/ToMathlib/Analysis/Simplex.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/ArkLibTest/ToMathlib/Analysis/Simplex.lean)
+- `analysis`: [`ArkLibTest/ToMathlib/Analysis/SpecialFunctions.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/ArkLibTest/ToMathlib/Analysis/SpecialFunctions.lean)
+- `analysis`: [`ArkLibTest/ToMathlib/Analysis/SpecificLimits.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/ArkLibTest/ToMathlib/Analysis/SpecificLimits.lean)
+- `combinatorics`: [`ArkLibTest/OracleReduction/NARG/FiatShamir/DuplexPermutationComputability.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/ArkLibTest/OracleReduction/NARG/FiatShamir/DuplexPermutationComputability.lean)
+- `combinatorics`: [`ArkLibTest/ToMathlib/Combinatorics.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/ArkLibTest/ToMathlib/Combinatorics.lean)
+- `combinatorics`: [`ArkLibTest/ToMathlib/Combinatorics/Enumerative.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/ArkLibTest/ToMathlib/Combinatorics/Enumerative.lean)
+- `computer-science-verification`: [`ArkLibTest/Commitments/Functional/Hachi/TraceHead/Protocol.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/ArkLibTest/Commitments/Functional/Hachi/TraceHead/Protocol.lean)
+- `computer-science-verification`: [`ArkLibTest/Commitments/FunctionalCommitmentMerkleBinding.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/ArkLibTest/Commitments/FunctionalCommitmentMerkleBinding.lean)
+- `computer-science-verification`: [`ArkLibTest/Interactive/Legacy/Protocol.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/ArkLibTest/Interactive/Legacy/Protocol.lean)
+- `geometry-topology`: [`ArkLibTest/ProofSystem/Whir/Instances/BinaryAffine.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/ArkLibTest/ProofSystem/Whir/Instances/BinaryAffine.lean)
+- `hardware-circuits-zk`: [`ArkLib.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/ArkLib.lean)
+- `hardware-circuits-zk`: [`ArkLib/Commitments/Functional/Basic.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/ArkLib/Commitments/Functional/Basic.lean)
+- `hardware-circuits-zk`: [`ArkLib/Commitments/Functional/BitZ/Bitification.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/ArkLib/Commitments/Functional/BitZ/Bitification.lean)
+- `information-game-theory`: [`ArkLibTest/Interactive/StateRestoration/Game.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/ArkLibTest/Interactive/StateRestoration/Game.lean)
+- `information-game-theory`: [`scripts/AxiomSweepTestFixtures/Tainted/Mutual.lean`](https://github.com/Verified-zkEVM/ArkLib/blob/8da4ebc873ed4851c620833ebf1aec727ceead78/scripts/AxiomSweepTestFixtures/Tainted/Mutual.lean)

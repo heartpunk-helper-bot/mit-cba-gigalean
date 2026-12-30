@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/djalilchafai/cutoff-rigidity-diffusions
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8d77411bc4d78212a32a102728146e07c8e74298`
+- **Pinned Commit (`main`):** `d3bc98f29ca341aa565a4dab629899dd71ac26b3`
 - **Formal Proof Files:** `910` (out of `1,132` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/djalilchafai__cutoff-rigidity-diffusions.jsonl.gz` (10.8 KB)
-- **Upstream Git Size:** `5.09 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-12T05:44:06Z`
+- **Upstream Git Size:** `5.12 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-29T14:58:01Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Cutoff via rigidity for curved diffusions.
 
 ## Agent Commands
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch djalilchafai/cutoff-rigidity-diffusions --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`CutoffRigidity/BGLInterpolationAlgebra.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/8d77411bc4d78212a32a102728146e07c8e74298/CutoffRigidity/BGLInterpolationAlgebra.lean)
-- `algebra`: [`CutoffRigidity/CompleteBoundedVectorField.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/8d77411bc4d78212a32a102728146e07c8e74298/CutoffRigidity/CompleteBoundedVectorField.lean)
-- `algebra`: [`CutoffRigidity/L2BoundedField.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/8d77411bc4d78212a32a102728146e07c8e74298/CutoffRigidity/L2BoundedField.lean)
-- `analysis`: [`CutoffRigidity/BarycenterLpCutoffs.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/8d77411bc4d78212a32a102728146e07c8e74298/CutoffRigidity/BarycenterLpCutoffs.lean)
-- `analysis`: [`CutoffRigidity/BarycenterLpHarnackCutoffs.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/8d77411bc4d78212a32a102728146e07c8e74298/CutoffRigidity/BarycenterLpHarnackCutoffs.lean)
-- `analysis`: [`CutoffRigidity/BarycenterLpLowerCutoffs.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/8d77411bc4d78212a32a102728146e07c8e74298/CutoffRigidity/BarycenterLpLowerCutoffs.lean)
-- `combinatorics`: [`CutoffRigidity/GibbsOperatorGraphMollification.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/8d77411bc4d78212a32a102728146e07c8e74298/CutoffRigidity/GibbsOperatorGraphMollification.lean)
-- `combinatorics`: [`CutoffRigidity/GibbsVolumeGraphLimit.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/8d77411bc4d78212a32a102728146e07c8e74298/CutoffRigidity/GibbsVolumeGraphLimit.lean)
-- `combinatorics`: [`CutoffRigidity/LocalPoincareGraphLimit.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/8d77411bc4d78212a32a102728146e07c8e74298/CutoffRigidity/LocalPoincareGraphLimit.lean)
-- `computer-science-verification`: [`verification/Alignment.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/8d77411bc4d78212a32a102728146e07c8e74298/verification/Alignment.lean)
-- `computer-science-verification`: [`verification/Audit.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/8d77411bc4d78212a32a102728146e07c8e74298/verification/Audit.lean)
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/8d77411bc4d78212a32a102728146e07c8e74298/Challenge.lean)
-- `formalized-papers-general`: [`CutoffRigidity.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/8d77411bc4d78212a32a102728146e07c8e74298/CutoffRigidity.lean)
-- `formalized-papers-general`: [`CutoffRigidity/Asymptotics.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/8d77411bc4d78212a32a102728146e07c8e74298/CutoffRigidity/Asymptotics.lean)
-- `geometry-topology`: [`CutoffRigidity/AffineComplementCurvature.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/8d77411bc4d78212a32a102728146e07c8e74298/CutoffRigidity/AffineComplementCurvature.lean)
-- `geometry-topology`: [`CutoffRigidity/AffineEigenfunctionMoments.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/8d77411bc4d78212a32a102728146e07c8e74298/CutoffRigidity/AffineEigenfunctionMoments.lean)
-- `geometry-topology`: [`CutoffRigidity/AffineEigenfunctionOrthogonality.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/8d77411bc4d78212a32a102728146e07c8e74298/CutoffRigidity/AffineEigenfunctionOrthogonality.lean)
-- `information-game-theory`: [`CutoffRigidity/C1EntropyPairing.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/8d77411bc4d78212a32a102728146e07c8e74298/CutoffRigidity/C1EntropyPairing.lean)
+- `algebra`: [`CutoffRigidity/BGLInterpolationAlgebra.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/d3bc98f29ca341aa565a4dab629899dd71ac26b3/CutoffRigidity/BGLInterpolationAlgebra.lean)
+- `algebra`: [`CutoffRigidity/CompleteBoundedVectorField.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/d3bc98f29ca341aa565a4dab629899dd71ac26b3/CutoffRigidity/CompleteBoundedVectorField.lean)
+- `algebra`: [`CutoffRigidity/L2BoundedField.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/d3bc98f29ca341aa565a4dab629899dd71ac26b3/CutoffRigidity/L2BoundedField.lean)
+- `analysis`: [`CutoffRigidity/BarycenterLpCutoffs.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/d3bc98f29ca341aa565a4dab629899dd71ac26b3/CutoffRigidity/BarycenterLpCutoffs.lean)
+- `analysis`: [`CutoffRigidity/BarycenterLpHarnackCutoffs.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/d3bc98f29ca341aa565a4dab629899dd71ac26b3/CutoffRigidity/BarycenterLpHarnackCutoffs.lean)
+- `analysis`: [`CutoffRigidity/BarycenterLpLowerCutoffs.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/d3bc98f29ca341aa565a4dab629899dd71ac26b3/CutoffRigidity/BarycenterLpLowerCutoffs.lean)
+- `combinatorics`: [`CutoffRigidity/GibbsOperatorGraphMollification.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/d3bc98f29ca341aa565a4dab629899dd71ac26b3/CutoffRigidity/GibbsOperatorGraphMollification.lean)
+- `combinatorics`: [`CutoffRigidity/GibbsVolumeGraphLimit.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/d3bc98f29ca341aa565a4dab629899dd71ac26b3/CutoffRigidity/GibbsVolumeGraphLimit.lean)
+- `combinatorics`: [`CutoffRigidity/LocalPoincareGraphLimit.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/d3bc98f29ca341aa565a4dab629899dd71ac26b3/CutoffRigidity/LocalPoincareGraphLimit.lean)
+- `computer-science-verification`: [`verification/Alignment.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/d3bc98f29ca341aa565a4dab629899dd71ac26b3/verification/Alignment.lean)
+- `computer-science-verification`: [`verification/Audit.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/d3bc98f29ca341aa565a4dab629899dd71ac26b3/verification/Audit.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/d3bc98f29ca341aa565a4dab629899dd71ac26b3/Challenge.lean)
+- `formalized-papers-general`: [`CutoffRigidity.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/d3bc98f29ca341aa565a4dab629899dd71ac26b3/CutoffRigidity.lean)
+- `formalized-papers-general`: [`CutoffRigidity/Asymptotics.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/d3bc98f29ca341aa565a4dab629899dd71ac26b3/CutoffRigidity/Asymptotics.lean)
+- `geometry-topology`: [`CutoffRigidity/AffineComplementCurvature.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/d3bc98f29ca341aa565a4dab629899dd71ac26b3/CutoffRigidity/AffineComplementCurvature.lean)
+- `geometry-topology`: [`CutoffRigidity/AffineEigenfunctionMoments.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/d3bc98f29ca341aa565a4dab629899dd71ac26b3/CutoffRigidity/AffineEigenfunctionMoments.lean)
+- `geometry-topology`: [`CutoffRigidity/AffineEigenfunctionOrthogonality.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/d3bc98f29ca341aa565a4dab629899dd71ac26b3/CutoffRigidity/AffineEigenfunctionOrthogonality.lean)
+- `information-game-theory`: [`CutoffRigidity/C1EntropyPairing.lean`](https://github.com/djalilchafai/cutoff-rigidity-diffusions/blob/d3bc98f29ca341aa565a4dab629899dd71ac26b3/CutoffRigidity/C1EntropyPairing.lean)

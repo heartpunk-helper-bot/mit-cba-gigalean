@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/scottnarmstrong/Critical2DKPZ
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f1c98dacb2a83737096bd976019dfa2c5986ee5a`
+- **Pinned Commit (`main`):** `d855a6f0fc9bebfb95ab13d98c98eb73133423a2`
 - **Formal Proof Files:** `2,310` (out of `2,362` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/scottnarmstrong__Critical2DKPZ.jsonl.gz` (29.1 KB)
-- **Upstream Git Size:** `4.24 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-10-25T18:26:30Z`
+- **Upstream Git Size:** `4.27 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-29T14:21:06Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Critical 2D KPZ Process.
 
 ## Agent Commands
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch scottnarmstrong/Critical2DKPZ --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Critical2DKPZ/Extensions/GffTangent/Fields.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/f1c98dacb2a83737096bd976019dfa2c5986ee5a/Critical2DKPZ/Extensions/GffTangent/Fields.lean)
-- `algebra`: [`Critical2DKPZ/Extensions/ScaleLimit/BandFieldDerivatives.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/f1c98dacb2a83737096bd976019dfa2c5986ee5a/Critical2DKPZ/Extensions/ScaleLimit/BandFieldDerivatives.lean)
-- `algebra`: [`Critical2DKPZ/Extensions/ScaleLimit/CheckFieldRegularization.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/f1c98dacb2a83737096bd976019dfa2c5986ee5a/Critical2DKPZ/Extensions/ScaleLimit/CheckFieldRegularization.lean)
-- `analysis`: [`Critical2DKPZ/Analysis/Checks/MilestoneAxioms.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/f1c98dacb2a83737096bd976019dfa2c5986ee5a/Critical2DKPZ/Analysis/Checks/MilestoneAxioms.lean)
-- `analysis`: [`Critical2DKPZ/Analysis/DoubleLaplaceUniqueness.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/f1c98dacb2a83737096bd976019dfa2c5986ee5a/Critical2DKPZ/Analysis/DoubleLaplaceUniqueness.lean)
-- `analysis`: [`Critical2DKPZ/Analysis/DoubleLaplaceUniquenessOnBoxes.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/f1c98dacb2a83737096bd976019dfa2c5986ee5a/Critical2DKPZ/Analysis/DoubleLaplaceUniquenessOnBoxes.lean)
-- `combinatorics`: [`Critical2DKPZ/Assembly/LatticeCentring.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/f1c98dacb2a83737096bd976019dfa2c5986ee5a/Critical2DKPZ/Assembly/LatticeCentring.lean)
-- `combinatorics`: [`Critical2DKPZ/Definitions/EvenLattice.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/f1c98dacb2a83737096bd976019dfa2c5986ee5a/Critical2DKPZ/Definitions/EvenLattice.lean)
-- `combinatorics`: [`Critical2DKPZ/Definitions/KpzLattice.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/f1c98dacb2a83737096bd976019dfa2c5986ee5a/Critical2DKPZ/Definitions/KpzLattice.lean)
-- `computer-science-verification`: [`Critical2DKPZ/MomentBounds/CCR25ActivePathCompression.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/f1c98dacb2a83737096bd976019dfa2c5986ee5a/Critical2DKPZ/MomentBounds/CCR25ActivePathCompression.lean)
-- `computer-science-verification`: [`Critical2DKPZ/MomentBounds/CCR25SequenceRunCompression.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/f1c98dacb2a83737096bd976019dfa2c5986ee5a/Critical2DKPZ/MomentBounds/CCR25SequenceRunCompression.lean)
-- `geometry-topology`: [`Critical2DKPZ/Definitions/TestFnCompAffine.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/f1c98dacb2a83737096bd976019dfa2c5986ee5a/Critical2DKPZ/Definitions/TestFnCompAffine.lean)
-- `geometry-topology`: [`Critical2DKPZ/Extensions/ScaleLimit/ModulusCompactness.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/f1c98dacb2a83737096bd976019dfa2c5986ee5a/Critical2DKPZ/Extensions/ScaleLimit/ModulusCompactness.lean)
-- `geometry-topology`: [`Critical2DKPZ/SHF/Existence/ProjectiveFiniteLaws.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/f1c98dacb2a83737096bd976019dfa2c5986ee5a/Critical2DKPZ/SHF/Existence/ProjectiveFiniteLaws.lean)
-- `linear-representation`: [`Critical2DKPZ/Ehrhard/ShiftedMatrixCondition.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/f1c98dacb2a83737096bd976019dfa2c5986ee5a/Critical2DKPZ/Ehrhard/ShiftedMatrixCondition.lean)
-- `linear-representation`: [`Critical2DKPZ/SHF/Flow/PiTensorApproximation.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/f1c98dacb2a83737096bd976019dfa2c5986ee5a/Critical2DKPZ/SHF/Flow/PiTensorApproximation.lean)
-- `linear-representation`: [`Critical2DKPZ/SHF/Flow/ThinSlabPositiveFormTensor.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/f1c98dacb2a83737096bd976019dfa2c5986ee5a/Critical2DKPZ/SHF/Flow/ThinSlabPositiveFormTensor.lean)
-- `measure-dynamics`: [`Critical2DKPZ/Extensions/GffTangent/FixedHorizonLyapunov.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/f1c98dacb2a83737096bd976019dfa2c5986ee5a/Critical2DKPZ/Extensions/GffTangent/FixedHorizonLyapunov.lean)
+- `algebra`: [`Critical2DKPZ/Extensions/GffTangent/Fields.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/d855a6f0fc9bebfb95ab13d98c98eb73133423a2/Critical2DKPZ/Extensions/GffTangent/Fields.lean)
+- `algebra`: [`Critical2DKPZ/Extensions/ScaleLimit/BandFieldDerivatives.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/d855a6f0fc9bebfb95ab13d98c98eb73133423a2/Critical2DKPZ/Extensions/ScaleLimit/BandFieldDerivatives.lean)
+- `algebra`: [`Critical2DKPZ/Extensions/ScaleLimit/CheckFieldRegularization.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/d855a6f0fc9bebfb95ab13d98c98eb73133423a2/Critical2DKPZ/Extensions/ScaleLimit/CheckFieldRegularization.lean)
+- `analysis`: [`Critical2DKPZ/Analysis/Checks/MilestoneAxioms.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/d855a6f0fc9bebfb95ab13d98c98eb73133423a2/Critical2DKPZ/Analysis/Checks/MilestoneAxioms.lean)
+- `analysis`: [`Critical2DKPZ/Analysis/DoubleLaplaceUniqueness.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/d855a6f0fc9bebfb95ab13d98c98eb73133423a2/Critical2DKPZ/Analysis/DoubleLaplaceUniqueness.lean)
+- `analysis`: [`Critical2DKPZ/Analysis/DoubleLaplaceUniquenessOnBoxes.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/d855a6f0fc9bebfb95ab13d98c98eb73133423a2/Critical2DKPZ/Analysis/DoubleLaplaceUniquenessOnBoxes.lean)
+- `combinatorics`: [`Critical2DKPZ/Assembly/LatticeCentring.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/d855a6f0fc9bebfb95ab13d98c98eb73133423a2/Critical2DKPZ/Assembly/LatticeCentring.lean)
+- `combinatorics`: [`Critical2DKPZ/Definitions/EvenLattice.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/d855a6f0fc9bebfb95ab13d98c98eb73133423a2/Critical2DKPZ/Definitions/EvenLattice.lean)
+- `combinatorics`: [`Critical2DKPZ/Definitions/KpzLattice.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/d855a6f0fc9bebfb95ab13d98c98eb73133423a2/Critical2DKPZ/Definitions/KpzLattice.lean)
+- `computer-science-verification`: [`Critical2DKPZ/MomentBounds/CCR25ActivePathCompression.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/d855a6f0fc9bebfb95ab13d98c98eb73133423a2/Critical2DKPZ/MomentBounds/CCR25ActivePathCompression.lean)
+- `computer-science-verification`: [`Critical2DKPZ/MomentBounds/CCR25SequenceRunCompression.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/d855a6f0fc9bebfb95ab13d98c98eb73133423a2/Critical2DKPZ/MomentBounds/CCR25SequenceRunCompression.lean)
+- `geometry-topology`: [`Critical2DKPZ/Definitions/TestFnCompAffine.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/d855a6f0fc9bebfb95ab13d98c98eb73133423a2/Critical2DKPZ/Definitions/TestFnCompAffine.lean)
+- `geometry-topology`: [`Critical2DKPZ/Extensions/ScaleLimit/ModulusCompactness.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/d855a6f0fc9bebfb95ab13d98c98eb73133423a2/Critical2DKPZ/Extensions/ScaleLimit/ModulusCompactness.lean)
+- `geometry-topology`: [`Critical2DKPZ/SHF/Existence/ProjectiveFiniteLaws.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/d855a6f0fc9bebfb95ab13d98c98eb73133423a2/Critical2DKPZ/SHF/Existence/ProjectiveFiniteLaws.lean)
+- `linear-representation`: [`Critical2DKPZ/Ehrhard/ShiftedMatrixCondition.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/d855a6f0fc9bebfb95ab13d98c98eb73133423a2/Critical2DKPZ/Ehrhard/ShiftedMatrixCondition.lean)
+- `linear-representation`: [`Critical2DKPZ/SHF/Flow/PiTensorApproximation.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/d855a6f0fc9bebfb95ab13d98c98eb73133423a2/Critical2DKPZ/SHF/Flow/PiTensorApproximation.lean)
+- `linear-representation`: [`Critical2DKPZ/SHF/Flow/ThinSlabPositiveFormTensor.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/d855a6f0fc9bebfb95ab13d98c98eb73133423a2/Critical2DKPZ/SHF/Flow/ThinSlabPositiveFormTensor.lean)
+- `measure-dynamics`: [`Critical2DKPZ/Extensions/GffTangent/FixedHorizonLyapunov.lean`](https://github.com/scottnarmstrong/Critical2DKPZ/blob/d855a6f0fc9bebfb95ab13d98c98eb73133423a2/Critical2DKPZ/Extensions/GffTangent/FixedHorizonLyapunov.lean)

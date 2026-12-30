@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/exercism/lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2a031216736682b665df63788d4bd66ba3b9305d`
+- **Pinned Commit (`main`):** `b5c21fe7acd36a1318692918d39919719d47936a`
 - **Formal Proof Files:** `1,490` (out of `2,982` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/exercism__lean.jsonl.gz` (15.0 KB)
 - **Upstream Git Size:** `1.58 MB` | **Stars:** `5` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:17:12Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T13:11:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -51,21 +51,21 @@ python3 scripts/gigalean.py fetch exercism/lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`exercises/practice/matching-brackets/.meta/Example.lean`](https://github.com/exercism/lean/blob/2a031216736682b665df63788d4bd66ba3b9305d/exercises/practice/matching-brackets/.meta/Example.lean)
-- `combinatorics`: [`exercises/practice/matching-brackets/MatchingBrackets.lean`](https://github.com/exercism/lean/blob/2a031216736682b665df63788d4bd66ba3b9305d/exercises/practice/matching-brackets/MatchingBrackets.lean)
-- `combinatorics`: [`exercises/practice/matching-brackets/MatchingBracketsTest.lean`](https://github.com/exercism/lean/blob/2a031216736682b665df63788d4bd66ba3b9305d/exercises/practice/matching-brackets/MatchingBracketsTest.lean)
-- `computer-science-verification`: [`exercises/concept/arbiters-door/vendor/LeanTest/LeanTest/SourceParser.lean`](https://github.com/exercism/lean/blob/2a031216736682b665df63788d4bd66ba3b9305d/exercises/concept/arbiters-door/vendor/LeanTest/LeanTest/SourceParser.lean)
-- `computer-science-verification`: [`exercises/concept/archive-pass/vendor/LeanTest/LeanTest/SourceParser.lean`](https://github.com/exercism/lean/blob/2a031216736682b665df63788d4bd66ba3b9305d/exercises/concept/archive-pass/vendor/LeanTest/LeanTest/SourceParser.lean)
-- `computer-science-verification`: [`exercises/concept/archive-wardens/vendor/LeanTest/LeanTest/SourceParser.lean`](https://github.com/exercism/lean/blob/2a031216736682b665df63788d4bd66ba3b9305d/exercises/concept/archive-wardens/vendor/LeanTest/LeanTest/SourceParser.lean)
-- `geometry-topology`: [`exercises/practice/affine-cipher/.meta/Example.lean`](https://github.com/exercism/lean/blob/2a031216736682b665df63788d4bd66ba3b9305d/exercises/practice/affine-cipher/.meta/Example.lean)
-- `geometry-topology`: [`exercises/practice/affine-cipher/AffineCipher.lean`](https://github.com/exercism/lean/blob/2a031216736682b665df63788d4bd66ba3b9305d/exercises/practice/affine-cipher/AffineCipher.lean)
-- `geometry-topology`: [`exercises/practice/affine-cipher/AffineCipherTest.lean`](https://github.com/exercism/lean/blob/2a031216736682b665df63788d4bd66ba3b9305d/exercises/practice/affine-cipher/AffineCipherTest.lean)
-- `information-game-theory`: [`exercises/practice/game-of-life/.meta/Example.lean`](https://github.com/exercism/lean/blob/2a031216736682b665df63788d4bd66ba3b9305d/exercises/practice/game-of-life/.meta/Example.lean)
-- `information-game-theory`: [`exercises/practice/game-of-life/GameOfLife.lean`](https://github.com/exercism/lean/blob/2a031216736682b665df63788d4bd66ba3b9305d/exercises/practice/game-of-life/GameOfLife.lean)
-- `information-game-theory`: [`exercises/practice/game-of-life/GameOfLifeTest.lean`](https://github.com/exercism/lean/blob/2a031216736682b665df63788d4bd66ba3b9305d/exercises/practice/game-of-life/GameOfLifeTest.lean)
-- `linear-representation`: [`exercises/practice/dnd-character/.meta/Example.lean`](https://github.com/exercism/lean/blob/2a031216736682b665df63788d4bd66ba3b9305d/exercises/practice/dnd-character/.meta/Example.lean)
-- `linear-representation`: [`exercises/practice/dnd-character/DndCharacter.lean`](https://github.com/exercism/lean/blob/2a031216736682b665df63788d4bd66ba3b9305d/exercises/practice/dnd-character/DndCharacter.lean)
-- `linear-representation`: [`exercises/practice/dnd-character/DndCharacterTest.lean`](https://github.com/exercism/lean/blob/2a031216736682b665df63788d4bd66ba3b9305d/exercises/practice/dnd-character/DndCharacterTest.lean)
-- `number-theory`: [`exercises/practice/collatz-conjecture/.meta/Example.lean`](https://github.com/exercism/lean/blob/2a031216736682b665df63788d4bd66ba3b9305d/exercises/practice/collatz-conjecture/.meta/Example.lean)
-- `number-theory`: [`exercises/practice/collatz-conjecture/CollatzConjecture.lean`](https://github.com/exercism/lean/blob/2a031216736682b665df63788d4bd66ba3b9305d/exercises/practice/collatz-conjecture/CollatzConjecture.lean)
-- `number-theory`: [`exercises/practice/collatz-conjecture/CollatzConjectureTest.lean`](https://github.com/exercism/lean/blob/2a031216736682b665df63788d4bd66ba3b9305d/exercises/practice/collatz-conjecture/CollatzConjectureTest.lean)
+- `combinatorics`: [`exercises/practice/matching-brackets/.meta/Example.lean`](https://github.com/exercism/lean/blob/b5c21fe7acd36a1318692918d39919719d47936a/exercises/practice/matching-brackets/.meta/Example.lean)
+- `combinatorics`: [`exercises/practice/matching-brackets/MatchingBrackets.lean`](https://github.com/exercism/lean/blob/b5c21fe7acd36a1318692918d39919719d47936a/exercises/practice/matching-brackets/MatchingBrackets.lean)
+- `combinatorics`: [`exercises/practice/matching-brackets/MatchingBracketsTest.lean`](https://github.com/exercism/lean/blob/b5c21fe7acd36a1318692918d39919719d47936a/exercises/practice/matching-brackets/MatchingBracketsTest.lean)
+- `computer-science-verification`: [`exercises/concept/arbiters-door/vendor/LeanTest/LeanTest/SourceParser.lean`](https://github.com/exercism/lean/blob/b5c21fe7acd36a1318692918d39919719d47936a/exercises/concept/arbiters-door/vendor/LeanTest/LeanTest/SourceParser.lean)
+- `computer-science-verification`: [`exercises/concept/archive-pass/vendor/LeanTest/LeanTest/SourceParser.lean`](https://github.com/exercism/lean/blob/b5c21fe7acd36a1318692918d39919719d47936a/exercises/concept/archive-pass/vendor/LeanTest/LeanTest/SourceParser.lean)
+- `computer-science-verification`: [`exercises/concept/archive-wardens/vendor/LeanTest/LeanTest/SourceParser.lean`](https://github.com/exercism/lean/blob/b5c21fe7acd36a1318692918d39919719d47936a/exercises/concept/archive-wardens/vendor/LeanTest/LeanTest/SourceParser.lean)
+- `geometry-topology`: [`exercises/practice/affine-cipher/.meta/Example.lean`](https://github.com/exercism/lean/blob/b5c21fe7acd36a1318692918d39919719d47936a/exercises/practice/affine-cipher/.meta/Example.lean)
+- `geometry-topology`: [`exercises/practice/affine-cipher/AffineCipher.lean`](https://github.com/exercism/lean/blob/b5c21fe7acd36a1318692918d39919719d47936a/exercises/practice/affine-cipher/AffineCipher.lean)
+- `geometry-topology`: [`exercises/practice/affine-cipher/AffineCipherTest.lean`](https://github.com/exercism/lean/blob/b5c21fe7acd36a1318692918d39919719d47936a/exercises/practice/affine-cipher/AffineCipherTest.lean)
+- `information-game-theory`: [`exercises/practice/game-of-life/.meta/Example.lean`](https://github.com/exercism/lean/blob/b5c21fe7acd36a1318692918d39919719d47936a/exercises/practice/game-of-life/.meta/Example.lean)
+- `information-game-theory`: [`exercises/practice/game-of-life/GameOfLife.lean`](https://github.com/exercism/lean/blob/b5c21fe7acd36a1318692918d39919719d47936a/exercises/practice/game-of-life/GameOfLife.lean)
+- `information-game-theory`: [`exercises/practice/game-of-life/GameOfLifeTest.lean`](https://github.com/exercism/lean/blob/b5c21fe7acd36a1318692918d39919719d47936a/exercises/practice/game-of-life/GameOfLifeTest.lean)
+- `linear-representation`: [`exercises/practice/dnd-character/.meta/Example.lean`](https://github.com/exercism/lean/blob/b5c21fe7acd36a1318692918d39919719d47936a/exercises/practice/dnd-character/.meta/Example.lean)
+- `linear-representation`: [`exercises/practice/dnd-character/DndCharacter.lean`](https://github.com/exercism/lean/blob/b5c21fe7acd36a1318692918d39919719d47936a/exercises/practice/dnd-character/DndCharacter.lean)
+- `linear-representation`: [`exercises/practice/dnd-character/DndCharacterTest.lean`](https://github.com/exercism/lean/blob/b5c21fe7acd36a1318692918d39919719d47936a/exercises/practice/dnd-character/DndCharacterTest.lean)
+- `number-theory`: [`exercises/practice/collatz-conjecture/.meta/Example.lean`](https://github.com/exercism/lean/blob/b5c21fe7acd36a1318692918d39919719d47936a/exercises/practice/collatz-conjecture/.meta/Example.lean)
+- `number-theory`: [`exercises/practice/collatz-conjecture/CollatzConjecture.lean`](https://github.com/exercism/lean/blob/b5c21fe7acd36a1318692918d39919719d47936a/exercises/practice/collatz-conjecture/CollatzConjecture.lean)
+- `number-theory`: [`exercises/practice/collatz-conjecture/CollatzConjectureTest.lean`](https://github.com/exercism/lean/blob/b5c21fe7acd36a1318692918d39919719d47936a/exercises/practice/collatz-conjecture/CollatzConjectureTest.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/AI4Solid/LeanSolid
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `17119596fa79b79375c6de5e29320ebee7db566a`
-- **Formal Proof Files:** `696` (out of `807` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `24de1e0b7493155d1d414b257873282f04e8168b`
+- **Formal Proof Files:** `696` (out of `815` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AI4Solid__LeanSolid.jsonl.gz` (8.7 KB)
-- **Upstream Git Size:** `7.80 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T07:09:11Z`
+- **Upstream Git Size:** `8.77 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T13:50:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch AI4Solid/LeanSolid --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LeanSolid/Elastostatics/Eshelby/FarField.lean`](https://github.com/AI4Solid/LeanSolid/blob/17119596fa79b79375c6de5e29320ebee7db566a/LeanSolid/Elastostatics/Eshelby/FarField.lean)
-- `algebra`: [`LeanSolid/Elastostatics/Eshelby/InhomogeneousFields.lean`](https://github.com/AI4Solid/LeanSolid/blob/17119596fa79b79375c6de5e29320ebee7db566a/LeanSolid/Elastostatics/Eshelby/InhomogeneousFields.lean)
-- `algebra`: [`LeanSolid/Elastostatics/Eshelby/KelvinFarField.lean`](https://github.com/AI4Solid/LeanSolid/blob/17119596fa79b79375c6de5e29320ebee7db566a/LeanSolid/Elastostatics/Eshelby/KelvinFarField.lean)
-- `analysis`: [`LeanSolid/Constitutive/Hyperelasticity/Ericksen/C2Deformation/HarmonicStretch.lean`](https://github.com/AI4Solid/LeanSolid/blob/17119596fa79b79375c6de5e29320ebee7db566a/LeanSolid/Constitutive/Hyperelasticity/Ericksen/C2Deformation/HarmonicStretch.lean)
-- `analysis`: [`LeanSolid/Constitutive/Hyperelasticity/Ericksen/Sobolev.lean`](https://github.com/AI4Solid/LeanSolid/blob/17119596fa79b79375c6de5e29320ebee7db566a/LeanSolid/Constitutive/Hyperelasticity/Ericksen/Sobolev.lean)
-- `analysis`: [`LeanSolid/Constitutive/Hyperelasticity/Ericksen/Sobolev/Charts.lean`](https://github.com/AI4Solid/LeanSolid/blob/17119596fa79b79375c6de5e29320ebee7db566a/LeanSolid/Constitutive/Hyperelasticity/Ericksen/Sobolev/Charts.lean)
-- `combinatorics`: [`Adapters/PDEAtlas/CheckGraph.lean`](https://github.com/AI4Solid/LeanSolid/blob/17119596fa79b79375c6de5e29320ebee7db566a/Adapters/PDEAtlas/CheckGraph.lean)
-- `combinatorics`: [`Adapters/PDEAtlas/CheckGraphEnergy.lean`](https://github.com/AI4Solid/LeanSolid/blob/17119596fa79b79375c6de5e29320ebee7db566a/Adapters/PDEAtlas/CheckGraphEnergy.lean)
-- `combinatorics`: [`Adapters/PDEAtlas/Graph.lean`](https://github.com/AI4Solid/LeanSolid/blob/17119596fa79b79375c6de5e29320ebee7db566a/Adapters/PDEAtlas/Graph.lean)
-- `formalized-papers-general`: [`LeanSolid/Examples/Uniaxial.lean`](https://github.com/AI4Solid/LeanSolid/blob/17119596fa79b79375c6de5e29320ebee7db566a/LeanSolid/Examples/Uniaxial.lean)
-- `formalized-papers-general`: [`examples/ExplorerClient/UseBetti.lean`](https://github.com/AI4Solid/LeanSolid/blob/17119596fa79b79375c6de5e29320ebee7db566a/examples/ExplorerClient/UseBetti.lean)
-- `geometry-topology`: [`LeanSolid/Constitutive/Hyperelasticity/Ericksen/Affine.lean`](https://github.com/AI4Solid/LeanSolid/blob/17119596fa79b79375c6de5e29320ebee7db566a/LeanSolid/Constitutive/Hyperelasticity/Ericksen/Affine.lean)
-- `geometry-topology`: [`LeanSolid/Constitutive/Hyperelasticity/Ericksen/C2Deformation/MetricBalance.lean`](https://github.com/AI4Solid/LeanSolid/blob/17119596fa79b79375c6de5e29320ebee7db566a/LeanSolid/Constitutive/Hyperelasticity/Ericksen/C2Deformation/MetricBalance.lean)
-- `geometry-topology`: [`LeanSolid/Constitutive/Hyperelasticity/Ericksen/C2Deformation/MetricExample.lean`](https://github.com/AI4Solid/LeanSolid/blob/17119596fa79b79375c6de5e29320ebee7db566a/LeanSolid/Constitutive/Hyperelasticity/Ericksen/C2Deformation/MetricExample.lean)
-- `information-game-theory`: [`LeanSolid/Elastostatics/Eshelby/FourierEquilibrium.lean`](https://github.com/AI4Solid/LeanSolid/blob/17119596fa79b79375c6de5e29320ebee7db566a/LeanSolid/Elastostatics/Eshelby/FourierEquilibrium.lean)
-- `information-game-theory`: [`LeanSolid/Elastostatics/MixedEquilibrium.lean`](https://github.com/AI4Solid/LeanSolid/blob/17119596fa79b79375c6de5e29320ebee7db566a/LeanSolid/Elastostatics/MixedEquilibrium.lean)
-- `information-game-theory`: [`LeanSolid/Elastostatics/StrongEquilibrium.lean`](https://github.com/AI4Solid/LeanSolid/blob/17119596fa79b79375c6de5e29320ebee7db566a/LeanSolid/Elastostatics/StrongEquilibrium.lean)
-- `linear-representation`: [`LeanSolid/Constitutive/Hyperelasticity/Ericksen/Spatial/Representation/Cubic.lean`](https://github.com/AI4Solid/LeanSolid/blob/17119596fa79b79375c6de5e29320ebee7db566a/LeanSolid/Constitutive/Hyperelasticity/Ericksen/Spatial/Representation/Cubic.lean)
+- `algebra`: [`LeanSolid/Elastostatics/Eshelby/FarField.lean`](https://github.com/AI4Solid/LeanSolid/blob/24de1e0b7493155d1d414b257873282f04e8168b/LeanSolid/Elastostatics/Eshelby/FarField.lean)
+- `algebra`: [`LeanSolid/Elastostatics/Eshelby/InhomogeneousFields.lean`](https://github.com/AI4Solid/LeanSolid/blob/24de1e0b7493155d1d414b257873282f04e8168b/LeanSolid/Elastostatics/Eshelby/InhomogeneousFields.lean)
+- `algebra`: [`LeanSolid/Elastostatics/Eshelby/KelvinFarField.lean`](https://github.com/AI4Solid/LeanSolid/blob/24de1e0b7493155d1d414b257873282f04e8168b/LeanSolid/Elastostatics/Eshelby/KelvinFarField.lean)
+- `analysis`: [`LeanSolid/Constitutive/Hyperelasticity/Ericksen/C2Deformation/HarmonicStretch.lean`](https://github.com/AI4Solid/LeanSolid/blob/24de1e0b7493155d1d414b257873282f04e8168b/LeanSolid/Constitutive/Hyperelasticity/Ericksen/C2Deformation/HarmonicStretch.lean)
+- `analysis`: [`LeanSolid/Constitutive/Hyperelasticity/Ericksen/Sobolev.lean`](https://github.com/AI4Solid/LeanSolid/blob/24de1e0b7493155d1d414b257873282f04e8168b/LeanSolid/Constitutive/Hyperelasticity/Ericksen/Sobolev.lean)
+- `analysis`: [`LeanSolid/Constitutive/Hyperelasticity/Ericksen/Sobolev/Charts.lean`](https://github.com/AI4Solid/LeanSolid/blob/24de1e0b7493155d1d414b257873282f04e8168b/LeanSolid/Constitutive/Hyperelasticity/Ericksen/Sobolev/Charts.lean)
+- `combinatorics`: [`Adapters/PDEAtlas/CheckGraph.lean`](https://github.com/AI4Solid/LeanSolid/blob/24de1e0b7493155d1d414b257873282f04e8168b/Adapters/PDEAtlas/CheckGraph.lean)
+- `combinatorics`: [`Adapters/PDEAtlas/CheckGraphEnergy.lean`](https://github.com/AI4Solid/LeanSolid/blob/24de1e0b7493155d1d414b257873282f04e8168b/Adapters/PDEAtlas/CheckGraphEnergy.lean)
+- `combinatorics`: [`Adapters/PDEAtlas/Graph.lean`](https://github.com/AI4Solid/LeanSolid/blob/24de1e0b7493155d1d414b257873282f04e8168b/Adapters/PDEAtlas/Graph.lean)
+- `formalized-papers-general`: [`LeanSolid/Examples/Uniaxial.lean`](https://github.com/AI4Solid/LeanSolid/blob/24de1e0b7493155d1d414b257873282f04e8168b/LeanSolid/Examples/Uniaxial.lean)
+- `formalized-papers-general`: [`examples/ExplorerClient/UseBetti.lean`](https://github.com/AI4Solid/LeanSolid/blob/24de1e0b7493155d1d414b257873282f04e8168b/examples/ExplorerClient/UseBetti.lean)
+- `geometry-topology`: [`LeanSolid/Constitutive/Hyperelasticity/Ericksen/Affine.lean`](https://github.com/AI4Solid/LeanSolid/blob/24de1e0b7493155d1d414b257873282f04e8168b/LeanSolid/Constitutive/Hyperelasticity/Ericksen/Affine.lean)
+- `geometry-topology`: [`LeanSolid/Constitutive/Hyperelasticity/Ericksen/C2Deformation/MetricBalance.lean`](https://github.com/AI4Solid/LeanSolid/blob/24de1e0b7493155d1d414b257873282f04e8168b/LeanSolid/Constitutive/Hyperelasticity/Ericksen/C2Deformation/MetricBalance.lean)
+- `geometry-topology`: [`LeanSolid/Constitutive/Hyperelasticity/Ericksen/C2Deformation/MetricExample.lean`](https://github.com/AI4Solid/LeanSolid/blob/24de1e0b7493155d1d414b257873282f04e8168b/LeanSolid/Constitutive/Hyperelasticity/Ericksen/C2Deformation/MetricExample.lean)
+- `information-game-theory`: [`LeanSolid/Elastostatics/Eshelby/FourierEquilibrium.lean`](https://github.com/AI4Solid/LeanSolid/blob/24de1e0b7493155d1d414b257873282f04e8168b/LeanSolid/Elastostatics/Eshelby/FourierEquilibrium.lean)
+- `information-game-theory`: [`LeanSolid/Elastostatics/MixedEquilibrium.lean`](https://github.com/AI4Solid/LeanSolid/blob/24de1e0b7493155d1d414b257873282f04e8168b/LeanSolid/Elastostatics/MixedEquilibrium.lean)
+- `information-game-theory`: [`LeanSolid/Elastostatics/StrongEquilibrium.lean`](https://github.com/AI4Solid/LeanSolid/blob/24de1e0b7493155d1d414b257873282f04e8168b/LeanSolid/Elastostatics/StrongEquilibrium.lean)
+- `linear-representation`: [`LeanSolid/Constitutive/Hyperelasticity/Ericksen/Spatial/Representation/Cubic.lean`](https://github.com/AI4Solid/LeanSolid/blob/24de1e0b7493155d1d414b257873282f04e8168b/LeanSolid/Constitutive/Hyperelasticity/Ericksen/Spatial/Representation/Cubic.lean)

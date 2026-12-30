@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/kim-em/lean-verified-c-compiler
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `38c984a801fbf0bb8acc1d62efc8fc5ffaadd771`
+- **Pinned Commit (`main`):** `60c1eb12f4e21902eb8e8b677200d25f6000303f`
 - **Formal Proof Files:** `1,803` (out of `3,230` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kim-em__lean-verified-c-compiler.jsonl.gz` (17.8 KB)
-- **Upstream Git Size:** `191.22 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-29T11:50:14Z`
+- **Upstream Git Size:** `192.00 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-29T19:02:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch kim-em/lean-verified-c-compiler --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`VerifiedCC/Bridge/BitField.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/38c984a801fbf0bb8acc1d62efc8fc5ffaadd771/VerifiedCC/Bridge/BitField.lean)
-- `algebra`: [`VerifiedCC/Proof/Emit/SymFields.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/38c984a801fbf0bb8acc1d62efc8fc5ffaadd771/VerifiedCC/Proof/Emit/SymFields.lean)
-- `algebra`: [`VerifiedCC/Proof/Select/BitField.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/38c984a801fbf0bb8acc1d62efc8fc5ffaadd771/VerifiedCC/Proof/Select/BitField.lean)
-- `category-theory`: [`VerifiedCC/Proof/Lower/Monad.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/38c984a801fbf0bb8acc1d62efc8fc5ffaadd771/VerifiedCC/Proof/Lower/Monad.lean)
-- `combinatorics`: [`TrackerTheorems/Graphs.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/38c984a801fbf0bb8acc1d62efc8fc5ffaadd771/TrackerTheorems/Graphs.lean)
-- `combinatorics`: [`TrackerTheorems/GraphsTests.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/38c984a801fbf0bb8acc1d62efc8fc5ffaadd771/TrackerTheorems/GraphsTests.lean)
-- `computer-science-verification`: [`Driver.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/38c984a801fbf0bb8acc1d62efc8fc5ffaadd771/Driver.lean)
-- `computer-science-verification`: [`Driver/AlignofComma.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/38c984a801fbf0bb8acc1d62efc8fc5ffaadd771/Driver/AlignofComma.lean)
-- `computer-science-verification`: [`Driver/Args.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/38c984a801fbf0bb8acc1d62efc8fc5ffaadd771/Driver/Args.lean)
-- `formalized-papers-general`: [`TrackerTheorems/VCG/Examples/AmbNull.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/38c984a801fbf0bb8acc1d62efc8fc5ffaadd771/TrackerTheorems/VCG/Examples/AmbNull.lean)
-- `formalized-papers-general`: [`TrackerTheorems/VCG/Examples/AmbSeg.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/38c984a801fbf0bb8acc1d62efc8fc5ffaadd771/TrackerTheorems/VCG/Examples/AmbSeg.lean)
-- `formalized-papers-general`: [`TrackerTheorems/VCG/Examples/AmbStatics.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/38c984a801fbf0bb8acc1d62efc8fc5ffaadd771/TrackerTheorems/VCG/Examples/AmbStatics.lean)
-- `hardware-circuits-zk`: [`VerifiedCC/Compile/LinkPipelineTests.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/38c984a801fbf0bb8acc1d62efc8fc5ffaadd771/VerifiedCC/Compile/LinkPipelineTests.lean)
-- `hardware-circuits-zk`: [`VerifiedCC/Compile/Pipeline.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/38c984a801fbf0bb8acc1d62efc8fc5ffaadd771/VerifiedCC/Compile/Pipeline.lean)
-- `hardware-circuits-zk`: [`VerifiedCC/Compile/PipelineTests.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/38c984a801fbf0bb8acc1d62efc8fc5ffaadd771/VerifiedCC/Compile/PipelineTests.lean)
-- `logic-foundations`: [`TrackerTheorems/Logic/AsgCond.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/38c984a801fbf0bb8acc1d62efc8fc5ffaadd771/TrackerTheorems/Logic/AsgCond.lean)
-- `logic-foundations`: [`TrackerTheorems/Logic/Bits.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/38c984a801fbf0bb8acc1d62efc8fc5ffaadd771/TrackerTheorems/Logic/Bits.lean)
-- `logic-foundations`: [`TrackerTheorems/Logic/Call.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/38c984a801fbf0bb8acc1d62efc8fc5ffaadd771/TrackerTheorems/Logic/Call.lean)
+- `algebra`: [`VerifiedCC/Bridge/BitField.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/60c1eb12f4e21902eb8e8b677200d25f6000303f/VerifiedCC/Bridge/BitField.lean)
+- `algebra`: [`VerifiedCC/Proof/Emit/SymFields.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/60c1eb12f4e21902eb8e8b677200d25f6000303f/VerifiedCC/Proof/Emit/SymFields.lean)
+- `algebra`: [`VerifiedCC/Proof/Select/BitField.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/60c1eb12f4e21902eb8e8b677200d25f6000303f/VerifiedCC/Proof/Select/BitField.lean)
+- `category-theory`: [`VerifiedCC/Proof/Lower/Monad.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/60c1eb12f4e21902eb8e8b677200d25f6000303f/VerifiedCC/Proof/Lower/Monad.lean)
+- `combinatorics`: [`TrackerTheorems/Graphs.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/60c1eb12f4e21902eb8e8b677200d25f6000303f/TrackerTheorems/Graphs.lean)
+- `combinatorics`: [`TrackerTheorems/GraphsTests.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/60c1eb12f4e21902eb8e8b677200d25f6000303f/TrackerTheorems/GraphsTests.lean)
+- `computer-science-verification`: [`Driver.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/60c1eb12f4e21902eb8e8b677200d25f6000303f/Driver.lean)
+- `computer-science-verification`: [`Driver/AlignofComma.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/60c1eb12f4e21902eb8e8b677200d25f6000303f/Driver/AlignofComma.lean)
+- `computer-science-verification`: [`Driver/Args.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/60c1eb12f4e21902eb8e8b677200d25f6000303f/Driver/Args.lean)
+- `formalized-papers-general`: [`TrackerTheorems/VCG/Examples/AmbNull.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/60c1eb12f4e21902eb8e8b677200d25f6000303f/TrackerTheorems/VCG/Examples/AmbNull.lean)
+- `formalized-papers-general`: [`TrackerTheorems/VCG/Examples/AmbSeg.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/60c1eb12f4e21902eb8e8b677200d25f6000303f/TrackerTheorems/VCG/Examples/AmbSeg.lean)
+- `formalized-papers-general`: [`TrackerTheorems/VCG/Examples/AmbStatics.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/60c1eb12f4e21902eb8e8b677200d25f6000303f/TrackerTheorems/VCG/Examples/AmbStatics.lean)
+- `hardware-circuits-zk`: [`VerifiedCC/Compile/LinkPipelineTests.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/60c1eb12f4e21902eb8e8b677200d25f6000303f/VerifiedCC/Compile/LinkPipelineTests.lean)
+- `hardware-circuits-zk`: [`VerifiedCC/Compile/Pipeline.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/60c1eb12f4e21902eb8e8b677200d25f6000303f/VerifiedCC/Compile/Pipeline.lean)
+- `hardware-circuits-zk`: [`VerifiedCC/Compile/PipelineTests.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/60c1eb12f4e21902eb8e8b677200d25f6000303f/VerifiedCC/Compile/PipelineTests.lean)
+- `logic-foundations`: [`TrackerTheorems/Logic/AsgCond.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/60c1eb12f4e21902eb8e8b677200d25f6000303f/TrackerTheorems/Logic/AsgCond.lean)
+- `logic-foundations`: [`TrackerTheorems/Logic/Bits.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/60c1eb12f4e21902eb8e8b677200d25f6000303f/TrackerTheorems/Logic/Bits.lean)
+- `logic-foundations`: [`TrackerTheorems/Logic/Call.lean`](https://github.com/kim-em/lean-verified-c-compiler/blob/60c1eb12f4e21902eb8e8b677200d25f6000303f/TrackerTheorems/Logic/Call.lean)

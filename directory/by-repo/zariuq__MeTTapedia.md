@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/zariuq/MeTTapedia
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e88138a2eb9871dce5c03c14583132fcf80283fd`
-- **Formal Proof Files:** `42,399` (out of `49,181` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/zariuq__MeTTapedia__part01.jsonl.gz`, `index/repos/zariuq__MeTTapedia__part02.jsonl.gz` (499.4 KB)
-- **Upstream Git Size:** `371.95 MB` | **Stars:** `6` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T10:19:00Z`
+- **Pinned Commit (`main`):** `7dd93dbcecbd8990472d0472dddd3f518fd04f35`
+- **Formal Proof Files:** `44,589` (out of `51,439` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/zariuq__MeTTapedia__part01.jsonl.gz`, `index/repos/zariuq__MeTTapedia__part02.jsonl.gz` (522.7 KB)
+- **Upstream Git Size:** `387.83 MB` | **Stars:** `6` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T22:26:04Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch zariuq/MeTTapedia --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 42,014 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 44,204 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 239 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 90 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 38 |
@@ -32,7 +32,7 @@ python3 scripts/gigalean.py fetch zariuq/MeTTapedia --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `lean` | 41,984 |
+| `tactics-meta-infrastructure` | `lean` | 44,174 |
 | `formalized-papers-general` | `examples` | 102 |
 | `formalized-papers-general` | `metta` | 99 |
 | `computer-science-verification` | `lean` | 85 |
@@ -54,21 +54,21 @@ python3 scripts/gigalean.py fetch zariuq/MeTTapedia --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`metta/gslt/tools/check_datalog_module_reader.lean`](https://github.com/zariuq/MeTTapedia/blob/e88138a2eb9871dce5c03c14583132fcf80283fd/metta/gslt/tools/check_datalog_module_reader.lean)
-- `algebra`: [`metta/gslt/tools/check_indexed_module_reader.lean`](https://github.com/zariuq/MeTTapedia/blob/e88138a2eb9871dce5c03c14583132fcf80283fd/metta/gslt/tools/check_indexed_module_reader.lean)
-- `algebra`: [`metta/gslt/tools/check_module_corpus.lean`](https://github.com/zariuq/MeTTapedia/blob/e88138a2eb9871dce5c03c14583132fcf80283fd/metta/gslt/tools/check_module_corpus.lean)
-- `category-theory`: [`CategoryTheory/FiniteActionTreeAssays.lean`](https://github.com/zariuq/MeTTapedia/blob/e88138a2eb9871dce5c03c14583132fcf80283fd/CategoryTheory/FiniteActionTreeAssays.lean)
-- `combinatorics`: [`tools/lean_import_graph.lean`](https://github.com/zariuq/MeTTapedia/blob/e88138a2eb9871dce5c03c14583132fcf80283fd/tools/lean_import_graph.lean)
-- `computer-science-verification`: [`Languages/ProcessCalculi/RhoCalculus/CostHereditaryVariableLeafRoutes.lean`](https://github.com/zariuq/MeTTapedia/blob/e88138a2eb9871dce5c03c14583132fcf80283fd/Languages/ProcessCalculi/RhoCalculus/CostHereditaryVariableLeafRoutes.lean)
-- `computer-science-verification`: [`Languages/ProcessCalculi/RhoCalculus/CostPlanStopScratch.lean`](https://github.com/zariuq/MeTTapedia/blob/e88138a2eb9871dce5c03c14583132fcf80283fd/Languages/ProcessCalculi/RhoCalculus/CostPlanStopScratch.lean)
-- `computer-science-verification`: [`MettaKernel/Curriculum/VibeITP/emit_protocol_v2.lean`](https://github.com/zariuq/MeTTapedia/blob/e88138a2eb9871dce5c03c14583132fcf80283fd/MettaKernel/Curriculum/VibeITP/emit_protocol_v2.lean)
-- `formalized-papers-general`: [`MettaKernel/Examples/ContextualDerivedForms/CollectionReadoutModel.lean`](https://github.com/zariuq/MeTTapedia/blob/e88138a2eb9871dce5c03c14583132fcf80283fd/MettaKernel/Examples/ContextualDerivedForms/CollectionReadoutModel.lean)
-- `formalized-papers-general`: [`MettaKernel/Examples/ContextualDerivedForms/ConstraintPresentationModel.lean`](https://github.com/zariuq/MeTTapedia/blob/e88138a2eb9871dce5c03c14583132fcf80283fd/MettaKernel/Examples/ContextualDerivedForms/ConstraintPresentationModel.lean)
-- `formalized-papers-general`: [`MettaKernel/Examples/ContextualDerivedForms/ConstraintReadoutModel.lean`](https://github.com/zariuq/MeTTapedia/blob/e88138a2eb9871dce5c03c14583132fcf80283fd/MettaKernel/Examples/ContextualDerivedForms/ConstraintReadoutModel.lean)
-- `information-game-theory`: [`metta/gslt/tools/generate_erlang_channel_controls.lean`](https://github.com/zariuq/MeTTapedia/blob/e88138a2eb9871dce5c03c14583132fcf80283fd/metta/gslt/tools/generate_erlang_channel_controls.lean)
-- `logic-foundations`: [`metta/gslt/tools/emit_maude_peano_source.lean`](https://github.com/zariuq/MeTTapedia/blob/e88138a2eb9871dce5c03c14583132fcf80283fd/metta/gslt/tools/emit_maude_peano_source.lean)
-- `optimization-numerical`: [`metta/gslt/tools/generate_descent_controls.lean`](https://github.com/zariuq/MeTTapedia/blob/e88138a2eb9871dce5c03c14583132fcf80283fd/metta/gslt/tools/generate_descent_controls.lean)
-- `optimization-numerical`: [`metta/gslt/tools/generate_descent_state_controls.lean`](https://github.com/zariuq/MeTTapedia/blob/e88138a2eb9871dce5c03c14583132fcf80283fd/metta/gslt/tools/generate_descent_state_controls.lean)
-- `tactics-meta-infrastructure`: [`MettaKernel/Curriculum/Lean/01_basics.lean`](https://github.com/zariuq/MeTTapedia/blob/e88138a2eb9871dce5c03c14583132fcf80283fd/MettaKernel/Curriculum/Lean/01_basics.lean)
-- `tactics-meta-infrastructure`: [`MettaKernel/Curriculum/Lean/02_induction.lean`](https://github.com/zariuq/MeTTapedia/blob/e88138a2eb9871dce5c03c14583132fcf80283fd/MettaKernel/Curriculum/Lean/02_induction.lean)
-- `tactics-meta-infrastructure`: [`MettaKernel/Curriculum/Lean/03_propositions.lean`](https://github.com/zariuq/MeTTapedia/blob/e88138a2eb9871dce5c03c14583132fcf80283fd/MettaKernel/Curriculum/Lean/03_propositions.lean)
+- `algebra`: [`metta/gslt/tools/check_datalog_module_reader.lean`](https://github.com/zariuq/MeTTapedia/blob/7dd93dbcecbd8990472d0472dddd3f518fd04f35/metta/gslt/tools/check_datalog_module_reader.lean)
+- `algebra`: [`metta/gslt/tools/check_indexed_module_reader.lean`](https://github.com/zariuq/MeTTapedia/blob/7dd93dbcecbd8990472d0472dddd3f518fd04f35/metta/gslt/tools/check_indexed_module_reader.lean)
+- `algebra`: [`metta/gslt/tools/check_module_corpus.lean`](https://github.com/zariuq/MeTTapedia/blob/7dd93dbcecbd8990472d0472dddd3f518fd04f35/metta/gslt/tools/check_module_corpus.lean)
+- `category-theory`: [`CategoryTheory/FiniteActionTreeAssays.lean`](https://github.com/zariuq/MeTTapedia/blob/7dd93dbcecbd8990472d0472dddd3f518fd04f35/CategoryTheory/FiniteActionTreeAssays.lean)
+- `combinatorics`: [`tools/lean_import_graph.lean`](https://github.com/zariuq/MeTTapedia/blob/7dd93dbcecbd8990472d0472dddd3f518fd04f35/tools/lean_import_graph.lean)
+- `computer-science-verification`: [`Languages/ProcessCalculi/RhoCalculus/CostHereditaryVariableLeafRoutes.lean`](https://github.com/zariuq/MeTTapedia/blob/7dd93dbcecbd8990472d0472dddd3f518fd04f35/Languages/ProcessCalculi/RhoCalculus/CostHereditaryVariableLeafRoutes.lean)
+- `computer-science-verification`: [`Languages/ProcessCalculi/RhoCalculus/CostPlanStopScratch.lean`](https://github.com/zariuq/MeTTapedia/blob/7dd93dbcecbd8990472d0472dddd3f518fd04f35/Languages/ProcessCalculi/RhoCalculus/CostPlanStopScratch.lean)
+- `computer-science-verification`: [`MettaKernel/Curriculum/VibeITP/emit_protocol_v2.lean`](https://github.com/zariuq/MeTTapedia/blob/7dd93dbcecbd8990472d0472dddd3f518fd04f35/MettaKernel/Curriculum/VibeITP/emit_protocol_v2.lean)
+- `formalized-papers-general`: [`MettaKernel/Examples/ContextualDerivedForms/CollectionReadoutModel.lean`](https://github.com/zariuq/MeTTapedia/blob/7dd93dbcecbd8990472d0472dddd3f518fd04f35/MettaKernel/Examples/ContextualDerivedForms/CollectionReadoutModel.lean)
+- `formalized-papers-general`: [`MettaKernel/Examples/ContextualDerivedForms/ConstraintPresentationModel.lean`](https://github.com/zariuq/MeTTapedia/blob/7dd93dbcecbd8990472d0472dddd3f518fd04f35/MettaKernel/Examples/ContextualDerivedForms/ConstraintPresentationModel.lean)
+- `formalized-papers-general`: [`MettaKernel/Examples/ContextualDerivedForms/ConstraintReadoutModel.lean`](https://github.com/zariuq/MeTTapedia/blob/7dd93dbcecbd8990472d0472dddd3f518fd04f35/MettaKernel/Examples/ContextualDerivedForms/ConstraintReadoutModel.lean)
+- `information-game-theory`: [`metta/gslt/tools/generate_erlang_channel_controls.lean`](https://github.com/zariuq/MeTTapedia/blob/7dd93dbcecbd8990472d0472dddd3f518fd04f35/metta/gslt/tools/generate_erlang_channel_controls.lean)
+- `logic-foundations`: [`metta/gslt/tools/emit_maude_peano_source.lean`](https://github.com/zariuq/MeTTapedia/blob/7dd93dbcecbd8990472d0472dddd3f518fd04f35/metta/gslt/tools/emit_maude_peano_source.lean)
+- `optimization-numerical`: [`metta/gslt/tools/generate_descent_controls.lean`](https://github.com/zariuq/MeTTapedia/blob/7dd93dbcecbd8990472d0472dddd3f518fd04f35/metta/gslt/tools/generate_descent_controls.lean)
+- `optimization-numerical`: [`metta/gslt/tools/generate_descent_state_controls.lean`](https://github.com/zariuq/MeTTapedia/blob/7dd93dbcecbd8990472d0472dddd3f518fd04f35/metta/gslt/tools/generate_descent_state_controls.lean)
+- `tactics-meta-infrastructure`: [`MettaKernel/Curriculum/Lean/01_basics.lean`](https://github.com/zariuq/MeTTapedia/blob/7dd93dbcecbd8990472d0472dddd3f518fd04f35/MettaKernel/Curriculum/Lean/01_basics.lean)
+- `tactics-meta-infrastructure`: [`MettaKernel/Curriculum/Lean/02_induction.lean`](https://github.com/zariuq/MeTTapedia/blob/7dd93dbcecbd8990472d0472dddd3f518fd04f35/MettaKernel/Curriculum/Lean/02_induction.lean)
+- `tactics-meta-infrastructure`: [`MettaKernel/Curriculum/Lean/03_propositions.lean`](https://github.com/zariuq/MeTTapedia/blob/7dd93dbcecbd8990472d0472dddd3f518fd04f35/MettaKernel/Curriculum/Lean/03_propositions.lean)

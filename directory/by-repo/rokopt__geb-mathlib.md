@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/rokopt/geb-mathlib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3577f812680c9e7c12eb2fc76dc485370707511d`
+- **Pinned Commit (`main`):** `fa36f4237bf812ecd45e521b219c9b3a20f32dd3`
 - **Formal Proof Files:** `1,370` (out of `1,983` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rokopt__geb-mathlib.jsonl.gz` (15.5 KB)
 - **Upstream Git Size:** `91.78 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-28T23:28:26Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-29T22:42:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch rokopt/geb-mathlib --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Geb/Prototypes/BitStream/Oitavem/Fields.lean`](https://github.com/rokopt/geb-mathlib/blob/3577f812680c9e7c12eb2fc76dc485370707511d/Geb/Prototypes/BitStream/Oitavem/Fields.lean)
-- `algebra`: [`Geb/Prototypes/PHOAS/Algebra.lean`](https://github.com/rokopt/geb-mathlib/blob/3577f812680c9e7c12eb2fc76dc485370707511d/Geb/Prototypes/PHOAS/Algebra.lean)
-- `algebra`: [`GebTests/Prototypes/Definition/Presentation/FreeMonoid.lean`](https://github.com/rokopt/geb-mathlib/blob/3577f812680c9e7c12eb2fc76dc485370707511d/GebTests/Prototypes/Definition/Presentation/FreeMonoid.lean)
-- `algebraic-geometry`: [`Geb/Prototypes/LargeIR/Grothendieck.lean`](https://github.com/rokopt/geb-mathlib/blob/3577f812680c9e7c12eb2fc76dc485370707511d/Geb/Prototypes/LargeIR/Grothendieck.lean)
-- `algebraic-geometry`: [`GebTests/Prototypes/LargeIR/Grothendieck.lean`](https://github.com/rokopt/geb-mathlib/blob/3577f812680c9e7c12eb2fc76dc485370707511d/GebTests/Prototypes/LargeIR/Grothendieck.lean)
-- `category-theory`: [`Geb/Mathlib/CategoryTheory.lean`](https://github.com/rokopt/geb-mathlib/blob/3577f812680c9e7c12eb2fc76dc485370707511d/Geb/Mathlib/CategoryTheory.lean)
-- `category-theory`: [`Geb/Mathlib/CategoryTheory/DiscreteFibration.lean`](https://github.com/rokopt/geb-mathlib/blob/3577f812680c9e7c12eb2fc76dc485370707511d/Geb/Mathlib/CategoryTheory/DiscreteFibration.lean)
-- `category-theory`: [`Geb/Mathlib/CategoryTheory/DiscreteFibration/Basic.lean`](https://github.com/rokopt/geb-mathlib/blob/3577f812680c9e7c12eb2fc76dc485370707511d/Geb/Mathlib/CategoryTheory/DiscreteFibration/Basic.lean)
-- `combinatorics`: [`Geb/Prototypes/FreeTopos/Graphs.lean`](https://github.com/rokopt/geb-mathlib/blob/3577f812680c9e7c12eb2fc76dc485370707511d/Geb/Prototypes/FreeTopos/Graphs.lean)
-- `combinatorics`: [`Geb/Prototypes/InteractionNet/CalculusGraphSimulation.lean`](https://github.com/rokopt/geb-mathlib/blob/3577f812680c9e7c12eb2fc76dc485370707511d/Geb/Prototypes/InteractionNet/CalculusGraphSimulation.lean)
-- `combinatorics`: [`Geb/Prototypes/InteractionNet/ConfigGraph.lean`](https://github.com/rokopt/geb-mathlib/blob/3577f812680c9e7c12eb2fc76dc485370707511d/Geb/Prototypes/InteractionNet/ConfigGraph.lean)
-- `computer-science-verification`: [`Geb/Mathlib/Computability/BellantoniCook.lean`](https://github.com/rokopt/geb-mathlib/blob/3577f812680c9e7c12eb2fc76dc485370707511d/Geb/Mathlib/Computability/BellantoniCook.lean)
-- `computer-science-verification`: [`Geb/Mathlib/Computability/BellantoniCook/Basic.lean`](https://github.com/rokopt/geb-mathlib/blob/3577f812680c9e7c12eb2fc76dc485370707511d/Geb/Mathlib/Computability/BellantoniCook/Basic.lean)
-- `computer-science-verification`: [`Geb/Mathlib/Computability/BellantoniCook/Tree.lean`](https://github.com/rokopt/geb-mathlib/blob/3577f812680c9e7c12eb2fc76dc485370707511d/Geb/Mathlib/Computability/BellantoniCook/Tree.lean)
-- `geometry-topology`: [`Geb/Prototypes/Affine.lean`](https://github.com/rokopt/geb-mathlib/blob/3577f812680c9e7c12eb2fc76dc485370707511d/Geb/Prototypes/Affine.lean)
-- `geometry-topology`: [`Geb/Prototypes/Affine/Decoration.lean`](https://github.com/rokopt/geb-mathlib/blob/3577f812680c9e7c12eb2fc76dc485370707511d/Geb/Prototypes/Affine/Decoration.lean)
-- `geometry-topology`: [`GebTests/Prototypes/Affine/Decoration.lean`](https://github.com/rokopt/geb-mathlib/blob/3577f812680c9e7c12eb2fc76dc485370707511d/GebTests/Prototypes/Affine/Decoration.lean)
-- `information-game-theory`: [`Geb/Prototypes/FreeTopos/ArrowValue.lean`](https://github.com/rokopt/geb-mathlib/blob/3577f812680c9e7c12eb2fc76dc485370707511d/Geb/Prototypes/FreeTopos/ArrowValue.lean)
+- `algebra`: [`Geb/Prototypes/BitStream/Oitavem/Fields.lean`](https://github.com/rokopt/geb-mathlib/blob/fa36f4237bf812ecd45e521b219c9b3a20f32dd3/Geb/Prototypes/BitStream/Oitavem/Fields.lean)
+- `algebra`: [`Geb/Prototypes/PHOAS/Algebra.lean`](https://github.com/rokopt/geb-mathlib/blob/fa36f4237bf812ecd45e521b219c9b3a20f32dd3/Geb/Prototypes/PHOAS/Algebra.lean)
+- `algebra`: [`GebTests/Prototypes/Definition/Presentation/FreeMonoid.lean`](https://github.com/rokopt/geb-mathlib/blob/fa36f4237bf812ecd45e521b219c9b3a20f32dd3/GebTests/Prototypes/Definition/Presentation/FreeMonoid.lean)
+- `algebraic-geometry`: [`Geb/Prototypes/LargeIR/Grothendieck.lean`](https://github.com/rokopt/geb-mathlib/blob/fa36f4237bf812ecd45e521b219c9b3a20f32dd3/Geb/Prototypes/LargeIR/Grothendieck.lean)
+- `algebraic-geometry`: [`GebTests/Prototypes/LargeIR/Grothendieck.lean`](https://github.com/rokopt/geb-mathlib/blob/fa36f4237bf812ecd45e521b219c9b3a20f32dd3/GebTests/Prototypes/LargeIR/Grothendieck.lean)
+- `category-theory`: [`Geb/Mathlib/CategoryTheory.lean`](https://github.com/rokopt/geb-mathlib/blob/fa36f4237bf812ecd45e521b219c9b3a20f32dd3/Geb/Mathlib/CategoryTheory.lean)
+- `category-theory`: [`Geb/Mathlib/CategoryTheory/DiscreteFibration.lean`](https://github.com/rokopt/geb-mathlib/blob/fa36f4237bf812ecd45e521b219c9b3a20f32dd3/Geb/Mathlib/CategoryTheory/DiscreteFibration.lean)
+- `category-theory`: [`Geb/Mathlib/CategoryTheory/DiscreteFibration/Basic.lean`](https://github.com/rokopt/geb-mathlib/blob/fa36f4237bf812ecd45e521b219c9b3a20f32dd3/Geb/Mathlib/CategoryTheory/DiscreteFibration/Basic.lean)
+- `combinatorics`: [`Geb/Prototypes/FreeTopos/Graphs.lean`](https://github.com/rokopt/geb-mathlib/blob/fa36f4237bf812ecd45e521b219c9b3a20f32dd3/Geb/Prototypes/FreeTopos/Graphs.lean)
+- `combinatorics`: [`Geb/Prototypes/InteractionNet/CalculusGraphSimulation.lean`](https://github.com/rokopt/geb-mathlib/blob/fa36f4237bf812ecd45e521b219c9b3a20f32dd3/Geb/Prototypes/InteractionNet/CalculusGraphSimulation.lean)
+- `combinatorics`: [`Geb/Prototypes/InteractionNet/ConfigGraph.lean`](https://github.com/rokopt/geb-mathlib/blob/fa36f4237bf812ecd45e521b219c9b3a20f32dd3/Geb/Prototypes/InteractionNet/ConfigGraph.lean)
+- `computer-science-verification`: [`Geb/Mathlib/Computability/BellantoniCook.lean`](https://github.com/rokopt/geb-mathlib/blob/fa36f4237bf812ecd45e521b219c9b3a20f32dd3/Geb/Mathlib/Computability/BellantoniCook.lean)
+- `computer-science-verification`: [`Geb/Mathlib/Computability/BellantoniCook/Basic.lean`](https://github.com/rokopt/geb-mathlib/blob/fa36f4237bf812ecd45e521b219c9b3a20f32dd3/Geb/Mathlib/Computability/BellantoniCook/Basic.lean)
+- `computer-science-verification`: [`Geb/Mathlib/Computability/BellantoniCook/Tree.lean`](https://github.com/rokopt/geb-mathlib/blob/fa36f4237bf812ecd45e521b219c9b3a20f32dd3/Geb/Mathlib/Computability/BellantoniCook/Tree.lean)
+- `geometry-topology`: [`Geb/Prototypes/Affine.lean`](https://github.com/rokopt/geb-mathlib/blob/fa36f4237bf812ecd45e521b219c9b3a20f32dd3/Geb/Prototypes/Affine.lean)
+- `geometry-topology`: [`Geb/Prototypes/Affine/Decoration.lean`](https://github.com/rokopt/geb-mathlib/blob/fa36f4237bf812ecd45e521b219c9b3a20f32dd3/Geb/Prototypes/Affine/Decoration.lean)
+- `geometry-topology`: [`GebTests/Prototypes/Affine/Decoration.lean`](https://github.com/rokopt/geb-mathlib/blob/fa36f4237bf812ecd45e521b219c9b3a20f32dd3/GebTests/Prototypes/Affine/Decoration.lean)
+- `information-game-theory`: [`Geb/Prototypes/FreeTopos/ArrowValue.lean`](https://github.com/rokopt/geb-mathlib/blob/fa36f4237bf812ecd45e521b219c9b3a20f32dd3/Geb/Prototypes/FreeTopos/ArrowValue.lean)

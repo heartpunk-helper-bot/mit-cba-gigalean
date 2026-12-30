@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `857e901dccf0021a7a0db9515caab76f3828c8f3`
 - **Formal Proof Files:** `349` (out of `465` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/A-M-Berns__Formalized-Agent-Foundations.jsonl.gz` (5.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `14.12 MB` | **Stars:** `8` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-02T01:17:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

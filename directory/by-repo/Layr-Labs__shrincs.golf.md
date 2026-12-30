@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Layr-Labs/shrincs.golf
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3`
-- **Formal Proof Files:** `991` (out of `1,019` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `658ea49d4eb305820aa588a023acfe2de0ab5ecb`
+- **Formal Proof Files:** `993` (out of `1,021` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Layr-Labs__shrincs.golf.jsonl.gz` (9.3 KB)
-- **Upstream Git Size:** `216.43 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-29T11:42:51Z`
+- **Upstream Git Size:** `205.00 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-30T00:47:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch Layr-Labs/shrincs.golf --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 938 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 940 |
 | [`algebra`](../by-domain/algebra.md) | 19 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 10 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 6 |
@@ -33,7 +33,7 @@ python3 scripts/gigalean.py fetch Layr-Labs/shrincs.golf --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `theoretical-physics-quantum-gravity` | `submission` | 930 |
+| `theoretical-physics-quantum-gravity` | `submission` | 932 |
 | `algebra` | `submission` | 19 |
 | `computer-science-verification` | `submission` | 8 |
 | `information-game-theory` | `submission` | 6 |
@@ -51,21 +51,21 @@ python3 scripts/gigalean.py fetch Layr-Labs/shrincs.golf --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`submission/ShrincsGolfCandidate/Match/Machine/DpGroups.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3/submission/ShrincsGolfCandidate/Match/Machine/DpGroups.lean)
-- `algebra`: [`submission/ShrincsGolfCandidate/Match/Machine/RvsFields.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3/submission/ShrincsGolfCandidate/Match/Machine/RvsFields.lean)
-- `algebra`: [`submission/ShrincsGolfCandidate/Match/Machine/TreeLeafField.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3/submission/ShrincsGolfCandidate/Match/Machine/TreeLeafField.lean)
-- `algebraic-geometry`: [`submission/ShrincsGolfCandidate/Match/SkelScheme.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3/submission/ShrincsGolfCandidate/Match/SkelScheme.lean)
-- `algebraic-geometry`: [`submission/ShrincsGolfCandidate/S2795/Scheme.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3/submission/ShrincsGolfCandidate/S2795/Scheme.lean)
-- `computer-science-verification`: [`ShrincsGolf/Riscv.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3/ShrincsGolf/Riscv.lean)
-- `computer-science-verification`: [`ShrincsGolf/Security.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3/ShrincsGolf/Security.lean)
-- `computer-science-verification`: [`submission/ShrincsGolfCandidate/Bgs4/Security/WaveD/HitMult.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3/submission/ShrincsGolfCandidate/Bgs4/Security/WaveD/HitMult.lean)
-- `geometry-topology`: [`submission/ShrincsGolfCandidate/Match/Machine/DigCw.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3/submission/ShrincsGolfCandidate/Match/Machine/DigCw.lean)
-- `geometry-topology`: [`submission/ShrincsGolfCandidate/Match/Machine/DigCwModel.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3/submission/ShrincsGolfCandidate/Match/Machine/DigCwModel.lean)
-- `geometry-topology`: [`submission/ShrincsGolfCandidate/Match/Machine/RankCwBlocks.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3/submission/ShrincsGolfCandidate/Match/Machine/RankCwBlocks.lean)
-- `hardware-circuits-zk`: [`submission/ShrincsGolfCandidate/S2795/RedCircuit.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3/submission/ShrincsGolfCandidate/S2795/RedCircuit.lean)
-- `hardware-circuits-zk`: [`submission/ShrincsGolfCandidate/S2795/RedCircuitEval.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3/submission/ShrincsGolfCandidate/S2795/RedCircuitEval.lean)
-- `hardware-circuits-zk`: [`submission/ShrincsGolfCandidate/S2795/RedCircuitFts.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3/submission/ShrincsGolfCandidate/S2795/RedCircuitFts.lean)
-- `information-game-theory`: [`submission/ShrincsGolfCandidate/Bgs4/Ext2899/BlindGameR97.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3/submission/ShrincsGolfCandidate/Bgs4/Ext2899/BlindGameR97.lean)
-- `information-game-theory`: [`submission/ShrincsGolfCandidate/Bgs4/Ext2899/BlindGameR97Inv.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3/submission/ShrincsGolfCandidate/Bgs4/Ext2899/BlindGameR97Inv.lean)
-- `information-game-theory`: [`submission/ShrincsGolfCandidate/Bgs4/Ext2899/DetachedGameR97.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3/submission/ShrincsGolfCandidate/Bgs4/Ext2899/DetachedGameR97.lean)
-- `measure-dynamics`: [`submission/ShrincsGolfCandidate/S54W/Flow.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/aa14e7dbe5d65c786c25a1cea5df7a815a0dc4f3/submission/ShrincsGolfCandidate/S54W/Flow.lean)
+- `algebra`: [`submission/ShrincsGolfCandidate/Match/Machine/DpGroups.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/submission/ShrincsGolfCandidate/Match/Machine/DpGroups.lean)
+- `algebra`: [`submission/ShrincsGolfCandidate/Match/Machine/RvsFields.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/submission/ShrincsGolfCandidate/Match/Machine/RvsFields.lean)
+- `algebra`: [`submission/ShrincsGolfCandidate/Match/Machine/TreeLeafField.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/submission/ShrincsGolfCandidate/Match/Machine/TreeLeafField.lean)
+- `algebraic-geometry`: [`submission/ShrincsGolfCandidate/Match/SkelScheme.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/submission/ShrincsGolfCandidate/Match/SkelScheme.lean)
+- `algebraic-geometry`: [`submission/ShrincsGolfCandidate/S2795/Scheme.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/submission/ShrincsGolfCandidate/S2795/Scheme.lean)
+- `computer-science-verification`: [`ShrincsGolf/Riscv.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/ShrincsGolf/Riscv.lean)
+- `computer-science-verification`: [`ShrincsGolf/Security.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/ShrincsGolf/Security.lean)
+- `computer-science-verification`: [`submission/ShrincsGolfCandidate/Bgs4/Security/WaveD/HitMult.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/submission/ShrincsGolfCandidate/Bgs4/Security/WaveD/HitMult.lean)
+- `geometry-topology`: [`submission/ShrincsGolfCandidate/Match/Machine/DigCw.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/submission/ShrincsGolfCandidate/Match/Machine/DigCw.lean)
+- `geometry-topology`: [`submission/ShrincsGolfCandidate/Match/Machine/DigCwModel.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/submission/ShrincsGolfCandidate/Match/Machine/DigCwModel.lean)
+- `geometry-topology`: [`submission/ShrincsGolfCandidate/Match/Machine/RankCwBlocks.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/submission/ShrincsGolfCandidate/Match/Machine/RankCwBlocks.lean)
+- `hardware-circuits-zk`: [`submission/ShrincsGolfCandidate/S2795/RedCircuit.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/submission/ShrincsGolfCandidate/S2795/RedCircuit.lean)
+- `hardware-circuits-zk`: [`submission/ShrincsGolfCandidate/S2795/RedCircuitEval.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/submission/ShrincsGolfCandidate/S2795/RedCircuitEval.lean)
+- `hardware-circuits-zk`: [`submission/ShrincsGolfCandidate/S2795/RedCircuitFts.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/submission/ShrincsGolfCandidate/S2795/RedCircuitFts.lean)
+- `information-game-theory`: [`submission/ShrincsGolfCandidate/Bgs4/Ext2899/BlindGameR97.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/submission/ShrincsGolfCandidate/Bgs4/Ext2899/BlindGameR97.lean)
+- `information-game-theory`: [`submission/ShrincsGolfCandidate/Bgs4/Ext2899/BlindGameR97Inv.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/submission/ShrincsGolfCandidate/Bgs4/Ext2899/BlindGameR97Inv.lean)
+- `information-game-theory`: [`submission/ShrincsGolfCandidate/Bgs4/Ext2899/DetachedGameR97.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/submission/ShrincsGolfCandidate/Bgs4/Ext2899/DetachedGameR97.lean)
+- `measure-dynamics`: [`submission/ShrincsGolfCandidate/S54W/Flow.lean`](https://github.com/Layr-Labs/shrincs.golf/blob/658ea49d4eb305820aa588a023acfe2de0ab5ecb/submission/ShrincsGolfCandidate/S54W/Flow.lean)

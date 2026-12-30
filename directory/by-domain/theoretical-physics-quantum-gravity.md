@@ -2,23 +2,23 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `441,529`
-- **Contributing Repositories:** `1175`
+- **Total Formal Files:** `444,990`
+- **Contributing Repositories:** `1198`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
 | [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 206,789 | 356,344 | `650d67a3` |
-| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 30,658 | 72,780 | `78409ec2` |
+| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 30,592 | 72,889 | `25875ce4` |
 | [`ethanwsussman/Yang--Mills-LLM-experiment`](../by-repo/ethanwsussman__Yang--Mills-LLM-experiment.md) | 12,570 | 12,591 | `0507d38d` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 11,258 | 337,495 | `aabc7405` |
 | [`MettaMazza/SFT-v4-LEAN-VERIFIED`](../by-repo/MettaMazza__SFT-v4-LEAN-VERIFIED.md) | 7,918 | 25,897 | `966f5c3f` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,762 | 41,669 | `2e5364ac` |
 | [`xishan2024/lean-formalizations-5`](../by-repo/xishan2024__lean-formalizations-5.md) | 7,739 | 7,740 | `963d2a3d` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,718 | 41,509 | `22368a34` |
 | [`yang-mills-group/OpenAI-YM-20261028`](../by-repo/yang-mills-group__OpenAI-YM-20261028.md) | 7,618 | 9,477 | `3456e5e7` |
-| [`mischa-thisness/PhysProof`](../by-repo/mischa-thisness__PhysProof.md) | 7,185 | 11,954 | `d1f660fe` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 5,128 | 348,278 | `610dc203` |
+| [`mischa-thisness/PhysProof`](../by-repo/mischa-thisness__PhysProof.md) | 7,185 | 11,954 | `09a639f3` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 6,146 | 456,414 | `92cce024` |
 | [`Jiyuan-Tan/CausalSmith`](../by-repo/Jiyuan-Tan__CausalSmith.md) | 5,026 | 6,635 | `cf971ab5` |
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 4,890 | 74,398 | `1bfed6b6` |
 | [`yimeng2026/TOE-SYLVA`](../by-repo/yimeng2026__TOE-SYLVA.md) | 4,052 | 22,453 | `a8d4ae82` |
@@ -26,9 +26,9 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | [`ad-he-nx/anderson-combined-lean`](../by-repo/ad-he-nx__anderson-combined-lean.md) | 3,435 | 3,824 | `ddeae9b9` |
 | [`nickgou-nuke/info-geometry-lean`](../by-repo/nickgou-nuke__info-geometry-lean.md) | 3,244 | 58,522 | `73513a3e` |
 | [`leobon12/lean-formalizations`](../by-repo/leobon12__lean-formalizations.md) | 3,076 | 29,888 | `bd7b80b5` |
-| [`EgoFakeFantasy/InfinitaryCombinatorics`](../by-repo/EgoFakeFantasy__InfinitaryCombinatorics.md) | 2,717 | 9,034 | `1a32facd` |
+| [`misakaw/landau-maxwell-lean`](../by-repo/misakaw__landau-maxwell-lean.md) | 2,867 | 3,470 | `efe7faa9` |
+| [`EgoFakeFantasy/InfinitaryCombinatorics`](../by-repo/EgoFakeFantasy__InfinitaryCombinatorics.md) | 2,717 | 9,451 | `235f9fc6` |
 | [`Chris4081/MAAT-SO10-Lean`](../by-repo/Chris4081__MAAT-SO10-Lean.md) | 2,701 | 2,961 | `aca96241` |
-| [`LightLikeProject/lightlike`](../by-repo/LightLikeProject__lightlike.md) | 2,589 | 3,902 | `0c175f53` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -42,17 +42,17 @@ Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, an
 | `QuantumFormalizations` | 7,736 |
 | `YM` | 7,602 |
 | `openai` | 7,240 |
-| `vendor` | 6,517 |
-| `D5` | 5,787 |
+| `vendor` | 6,515 |
+| `D5` | 5,824 |
 | `sylva_formalization` | 4,046 |
-| `research` | 3,943 |
+| `research` | 3,957 |
 | `CausalSmith` | 3,793 |
 | `openai-math` | 3,186 |
 | `_ports` | 2,816 |
 | `QuantumZipper` | 2,784 |
+| `Sharp` | 2,757 |
 | `Papers` | 2,673 |
 | `InfoGeometry` | 2,658 |
-| `Lightlike` | 2,509 |
 
 ## Sample Indexed Modules
 

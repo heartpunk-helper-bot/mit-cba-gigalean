@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/WolframInstitute/Rule30PrizeKit
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `25aa283cab9429482e5f1ddb0496d3d5941c673e`
-- **Formal Proof Files:** `1,239` (out of `1,265` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/WolframInstitute__Rule30PrizeKit.jsonl.gz` (14.8 KB)
-- **Upstream Git Size:** `21.75 MB` | **Stars:** `8` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T11:12:36Z`
+- **Pinned Commit (`main`):** `c02113235fd20f0b3626c16ab66b08ff22fec6cb`
+- **Formal Proof Files:** `1,282` (out of `1,308` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/WolframInstitute__Rule30PrizeKit.jsonl.gz` (15.3 KB)
+- **Upstream Git Size:** `24.01 MB` | **Stars:** `8` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T23:40:29Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch WolframInstitute/Rule30PrizeKit --dest .cache/
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1,104 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1,147 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 113 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 4 |
 | [`number-theory`](../by-domain/number-theory.md) | 4 |
@@ -36,7 +36,7 @@ python3 scripts/gigalean.py fetch WolframInstitute/Rule30PrizeKit --dest .cache/
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `lean` | 1,104 |
+| `tactics-meta-infrastructure` | `lean` | 1,147 |
 | `formalized-papers-general` | `equivalents` | 103 |
 | `formalized-papers-general` | `tests` | 6 |
 | `computer-science-verification` | `equivalents` | 4 |
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch WolframInstitute/Rule30PrizeKit --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`equivalents/Rule30Equivalents/FiniteRings.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/25aa283cab9429482e5f1ddb0496d3d5941c673e/equivalents/Rule30Equivalents/FiniteRings.lean)
-- `algebra`: [`equivalents/Rule30Equivalents/SzegoPolynomial.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/25aa283cab9429482e5f1ddb0496d3d5941c673e/equivalents/Rule30Equivalents/SzegoPolynomial.lean)
-- `analysis`: [`equivalents/Rule30Equivalents/HolderMeans.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/25aa283cab9429482e5f1ddb0496d3d5941c673e/equivalents/Rule30Equivalents/HolderMeans.lean)
-- `analysis`: [`equivalents/Rule30Equivalents/MeromorphicExtension.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/25aa283cab9429482e5f1ddb0496d3d5941c673e/equivalents/Rule30Equivalents/MeromorphicExtension.lean)
-- `analysis`: [`equivalents/Rule30Equivalents/Tauberian.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/25aa283cab9429482e5f1ddb0496d3d5941c673e/equivalents/Rule30Equivalents/Tauberian.lean)
-- `combinatorics`: [`equivalents/Rule30Equivalents/ErdosRenyi.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/25aa283cab9429482e5f1ddb0496d3d5941c673e/equivalents/Rule30Equivalents/ErdosRenyi.lean)
-- `computer-science-verification`: [`equivalents/Rule30Equivalents/AutomatonGroup.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/25aa283cab9429482e5f1ddb0496d3d5941c673e/equivalents/Rule30Equivalents/AutomatonGroup.lean)
-- `computer-science-verification`: [`equivalents/Rule30Equivalents/LogicAutomata.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/25aa283cab9429482e5f1ddb0496d3d5941c673e/equivalents/Rule30Equivalents/LogicAutomata.lean)
-- `computer-science-verification`: [`equivalents/Rule30Equivalents/PositiveAutomaton.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/25aa283cab9429482e5f1ddb0496d3d5941c673e/equivalents/Rule30Equivalents/PositiveAutomaton.lean)
-- `formalized-papers-general`: [`Check.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/25aa283cab9429482e5f1ddb0496d3d5941c673e/Check.lean)
-- `formalized-papers-general`: [`Rule30PrizeKit.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/25aa283cab9429482e5f1ddb0496d3d5941c673e/Rule30PrizeKit.lean)
-- `formalized-papers-general`: [`Rule30Submission.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/25aa283cab9429482e5f1ddb0496d3d5941c673e/Rule30Submission.lean)
-- `hardware-circuits-zk`: [`equivalents/Rule30Equivalents/Circuits.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/25aa283cab9429482e5f1ddb0496d3d5941c673e/equivalents/Rule30Equivalents/Circuits.lean)
-- `information-game-theory`: [`equivalents/Rule30Equivalents/PairTraceEntropy.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/25aa283cab9429482e5f1ddb0496d3d5941c673e/equivalents/Rule30Equivalents/PairTraceEntropy.lean)
-- `linear-representation`: [`equivalents/Rule30Equivalents/PerronFrobenius.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/25aa283cab9429482e5f1ddb0496d3d5941c673e/equivalents/Rule30Equivalents/PerronFrobenius.lean)
-- `logic-foundations`: [`equivalents/Rule30Equivalents/MonadicLogic.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/25aa283cab9429482e5f1ddb0496d3d5941c673e/equivalents/Rule30Equivalents/MonadicLogic.lean)
-- `number-theory`: [`equivalents/Rule30Equivalents/BuchiArithmetic.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/25aa283cab9429482e5f1ddb0496d3d5941c673e/equivalents/Rule30Equivalents/BuchiArithmetic.lean)
-- `number-theory`: [`equivalents/Rule30Equivalents/DiophantineGraph.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/25aa283cab9429482e5f1ddb0496d3d5941c673e/equivalents/Rule30Equivalents/DiophantineGraph.lean)
+- `algebra`: [`equivalents/Rule30Equivalents/FiniteRings.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/c02113235fd20f0b3626c16ab66b08ff22fec6cb/equivalents/Rule30Equivalents/FiniteRings.lean)
+- `algebra`: [`equivalents/Rule30Equivalents/SzegoPolynomial.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/c02113235fd20f0b3626c16ab66b08ff22fec6cb/equivalents/Rule30Equivalents/SzegoPolynomial.lean)
+- `analysis`: [`equivalents/Rule30Equivalents/HolderMeans.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/c02113235fd20f0b3626c16ab66b08ff22fec6cb/equivalents/Rule30Equivalents/HolderMeans.lean)
+- `analysis`: [`equivalents/Rule30Equivalents/MeromorphicExtension.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/c02113235fd20f0b3626c16ab66b08ff22fec6cb/equivalents/Rule30Equivalents/MeromorphicExtension.lean)
+- `analysis`: [`equivalents/Rule30Equivalents/Tauberian.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/c02113235fd20f0b3626c16ab66b08ff22fec6cb/equivalents/Rule30Equivalents/Tauberian.lean)
+- `combinatorics`: [`equivalents/Rule30Equivalents/ErdosRenyi.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/c02113235fd20f0b3626c16ab66b08ff22fec6cb/equivalents/Rule30Equivalents/ErdosRenyi.lean)
+- `computer-science-verification`: [`equivalents/Rule30Equivalents/AutomatonGroup.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/c02113235fd20f0b3626c16ab66b08ff22fec6cb/equivalents/Rule30Equivalents/AutomatonGroup.lean)
+- `computer-science-verification`: [`equivalents/Rule30Equivalents/LogicAutomata.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/c02113235fd20f0b3626c16ab66b08ff22fec6cb/equivalents/Rule30Equivalents/LogicAutomata.lean)
+- `computer-science-verification`: [`equivalents/Rule30Equivalents/PositiveAutomaton.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/c02113235fd20f0b3626c16ab66b08ff22fec6cb/equivalents/Rule30Equivalents/PositiveAutomaton.lean)
+- `formalized-papers-general`: [`Check.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/c02113235fd20f0b3626c16ab66b08ff22fec6cb/Check.lean)
+- `formalized-papers-general`: [`Rule30PrizeKit.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/c02113235fd20f0b3626c16ab66b08ff22fec6cb/Rule30PrizeKit.lean)
+- `formalized-papers-general`: [`Rule30Submission.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/c02113235fd20f0b3626c16ab66b08ff22fec6cb/Rule30Submission.lean)
+- `hardware-circuits-zk`: [`equivalents/Rule30Equivalents/Circuits.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/c02113235fd20f0b3626c16ab66b08ff22fec6cb/equivalents/Rule30Equivalents/Circuits.lean)
+- `information-game-theory`: [`equivalents/Rule30Equivalents/PairTraceEntropy.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/c02113235fd20f0b3626c16ab66b08ff22fec6cb/equivalents/Rule30Equivalents/PairTraceEntropy.lean)
+- `linear-representation`: [`equivalents/Rule30Equivalents/PerronFrobenius.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/c02113235fd20f0b3626c16ab66b08ff22fec6cb/equivalents/Rule30Equivalents/PerronFrobenius.lean)
+- `logic-foundations`: [`equivalents/Rule30Equivalents/MonadicLogic.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/c02113235fd20f0b3626c16ab66b08ff22fec6cb/equivalents/Rule30Equivalents/MonadicLogic.lean)
+- `number-theory`: [`equivalents/Rule30Equivalents/BuchiArithmetic.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/c02113235fd20f0b3626c16ab66b08ff22fec6cb/equivalents/Rule30Equivalents/BuchiArithmetic.lean)
+- `number-theory`: [`equivalents/Rule30Equivalents/DiophantineGraph.lean`](https://github.com/WolframInstitute/Rule30PrizeKit/blob/c02113235fd20f0b3626c16ab66b08ff22fec6cb/equivalents/Rule30Equivalents/DiophantineGraph.lean)

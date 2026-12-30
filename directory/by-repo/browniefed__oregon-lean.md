@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2ca956a35a0ffda0354fc7e39649cfa14e4bdec7`
 - **Formal Proof Files:** `7,292` (out of `11,434` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/browniefed__oregon-lean.jsonl.gz` (54.9 KB)
-- **Upstream Git Size:** `745.20 MB` | **Stars:** `4` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T12:10:16Z`
+- **Upstream Git Size:** `749.71 MB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T12:20:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

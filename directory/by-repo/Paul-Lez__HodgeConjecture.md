@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2ead713179628a3c738197d5996f51c8a9c886ac`
 - **Formal Proof Files:** `461` (out of `473` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Paul-Lez__HodgeConjecture.jsonl.gz` (6.7 KB)
-- **Upstream Git Size:** `16.83 MB` | **Stars:** `17` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `16.83 MB` | **Stars:** `18` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc4` | **Last Pushed:** `2026-12-07T16:42:57Z`
 - **Notes:** Lean 4 formalization project around the Hodge Conjecture.
 

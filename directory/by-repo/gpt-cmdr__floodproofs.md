@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `87a3844229e68730323a4e5036a915930e17f7b5`
 - **Formal Proof Files:** `388` (out of `940` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gpt-cmdr__floodproofs.jsonl.gz` (5.6 KB)
-- **Upstream Git Size:** `14.45 MB` | **Stars:** `2` | **License:** `MIT`
+- **Upstream Git Size:** `14.45 MB` | **Stars:** `4` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T15:05:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
