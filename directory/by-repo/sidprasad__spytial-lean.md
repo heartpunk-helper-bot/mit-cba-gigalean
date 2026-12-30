@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sidprasad/spytial-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `425ea864100146481fd3b737e0d6b7b646ceedd8`
+- **Pinned Commit (`main`):** `ee98400fdaa232ac6b29acf0b756f09ec2a92349`
 - **Formal Proof Files:** `103` (out of `149` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sidprasad__spytial-lean.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `4.39 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-29T00:01:36Z`
+- **Upstream Git Size:** `4.64 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-29T22:42:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -35,9 +35,9 @@ python3 scripts/gigalean.py fetch sidprasad/spytial-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Demos/FunctionFields.lean`](https://github.com/sidprasad/spytial-lean/blob/425ea864100146481fd3b737e0d6b7b646ceedd8/Demos/FunctionFields.lean)
-- `algebra`: [`Demos/ProofFieldFiltering.lean`](https://github.com/sidprasad/spytial-lean/blob/425ea864100146481fd3b737e0d6b7b646ceedd8/Demos/ProofFieldFiltering.lean)
-- `computer-science-verification`: [`Demos/Automata.lean`](https://github.com/sidprasad/spytial-lean/blob/425ea864100146481fd3b737e0d6b7b646ceedd8/Demos/Automata.lean)
-- `formalized-papers-general`: [`Demos/AVL.lean`](https://github.com/sidprasad/spytial-lean/blob/425ea864100146481fd3b737e0d6b7b646ceedd8/Demos/AVL.lean)
-- `formalized-papers-general`: [`Demos/BDD.lean`](https://github.com/sidprasad/spytial-lean/blob/425ea864100146481fd3b737e0d6b7b646ceedd8/Demos/BDD.lean)
-- `formalized-papers-general`: [`Demos/Confluence.lean`](https://github.com/sidprasad/spytial-lean/blob/425ea864100146481fd3b737e0d6b7b646ceedd8/Demos/Confluence.lean)
+- `algebra`: [`Demos/FunctionFields.lean`](https://github.com/sidprasad/spytial-lean/blob/ee98400fdaa232ac6b29acf0b756f09ec2a92349/Demos/FunctionFields.lean)
+- `algebra`: [`Demos/ProofFieldFiltering.lean`](https://github.com/sidprasad/spytial-lean/blob/ee98400fdaa232ac6b29acf0b756f09ec2a92349/Demos/ProofFieldFiltering.lean)
+- `computer-science-verification`: [`Demos/Automata.lean`](https://github.com/sidprasad/spytial-lean/blob/ee98400fdaa232ac6b29acf0b756f09ec2a92349/Demos/Automata.lean)
+- `formalized-papers-general`: [`Demos/AVL.lean`](https://github.com/sidprasad/spytial-lean/blob/ee98400fdaa232ac6b29acf0b756f09ec2a92349/Demos/AVL.lean)
+- `formalized-papers-general`: [`Demos/BDD.lean`](https://github.com/sidprasad/spytial-lean/blob/ee98400fdaa232ac6b29acf0b756f09ec2a92349/Demos/BDD.lean)
+- `formalized-papers-general`: [`Demos/Confluence.lean`](https://github.com/sidprasad/spytial-lean/blob/ee98400fdaa232ac6b29acf0b756f09ec2a92349/Demos/Confluence.lean)
