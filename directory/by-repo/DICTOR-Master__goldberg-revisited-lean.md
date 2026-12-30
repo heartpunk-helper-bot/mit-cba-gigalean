@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DICTOR-Master/goldberg-revisited-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `77ca5acbcf0065c3afd234f526382422fd0c87f1`
-- **Formal Proof Files:** `32` (out of `55` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/DICTOR-Master__goldberg-revisited-lean.jsonl.gz` (531 B)
-- **Upstream Git Size:** `322.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-23T06:31:28Z`
+- **Pinned Commit (`main`):** `70588cf3202d223eef2540ddc847f7e55285688b`
+- **Formal Proof Files:** `67` (out of `95` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/DICTOR-Master__goldberg-revisited-lean.jsonl.gz` (870 B)
+- **Upstream Git Size:** `410.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-29T13:41:16Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Goldberg's space-filling pentahedra: all nineteen entries of his Table II fill space, every member of each family.
 
 ## Agent Commands
@@ -18,20 +18,21 @@ python3 scripts/gigalean.py fetch DICTOR-Master/goldberg-revisited-lean --dest .
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 31 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 66 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `optimization-numerical` | `GoldbergRevisited` | 25 |
+| `optimization-numerical` | `GoldbergRevisited` | 42 |
+| `optimization-numerical` | `DehnCanon` | 14 |
+| `optimization-numerical` | `checks` | 7 |
 | `optimization-numerical` | `Root` | 3 |
-| `optimization-numerical` | `checks` | 3 |
 | `combinatorics` | `GoldbergRevisited` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`GoldbergRevisited/Tiling.lean`](https://github.com/DICTOR-Master/goldberg-revisited-lean/blob/77ca5acbcf0065c3afd234f526382422fd0c87f1/GoldbergRevisited/Tiling.lean)
-- `optimization-numerical`: [`Challenge.lean`](https://github.com/DICTOR-Master/goldberg-revisited-lean/blob/77ca5acbcf0065c3afd234f526382422fd0c87f1/Challenge.lean)
-- `optimization-numerical`: [`GoldbergRevisited.lean`](https://github.com/DICTOR-Master/goldberg-revisited-lean/blob/77ca5acbcf0065c3afd234f526382422fd0c87f1/GoldbergRevisited.lean)
-- `optimization-numerical`: [`GoldbergRevisited/Basic.lean`](https://github.com/DICTOR-Master/goldberg-revisited-lean/blob/77ca5acbcf0065c3afd234f526382422fd0c87f1/GoldbergRevisited/Basic.lean)
+- `combinatorics`: [`GoldbergRevisited/Tiling.lean`](https://github.com/DICTOR-Master/goldberg-revisited-lean/blob/70588cf3202d223eef2540ddc847f7e55285688b/GoldbergRevisited/Tiling.lean)
+- `optimization-numerical`: [`Challenge.lean`](https://github.com/DICTOR-Master/goldberg-revisited-lean/blob/70588cf3202d223eef2540ddc847f7e55285688b/Challenge.lean)
+- `optimization-numerical`: [`DehnCanon/Dehn2Cut.lean`](https://github.com/DICTOR-Master/goldberg-revisited-lean/blob/70588cf3202d223eef2540ddc847f7e55285688b/DehnCanon/Dehn2Cut.lean)
+- `optimization-numerical`: [`DehnCanon/Dehn2Edges.lean`](https://github.com/DICTOR-Master/goldberg-revisited-lean/blob/70588cf3202d223eef2540ddc847f7e55285688b/DehnCanon/Dehn2Edges.lean)

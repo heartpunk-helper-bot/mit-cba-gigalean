@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a2ae16e95be256f209ba58496fc51a5ddf38bb1a`
 - **Formal Proof Files:** `41` (out of `418` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/oe-parks__Blossom.jsonl.gz` (754 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `119.57 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-05-10T22:27:58Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

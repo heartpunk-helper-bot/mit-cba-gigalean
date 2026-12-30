@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1e50d96fa397964c5a401ad636539488c99be690`
 - **Formal Proof Files:** `174` (out of `1,558` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mr-zwets__zk-verifier-bench.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `148.46 MB` | **Stars:** `7` | **License:** `Unknown`
+- **Upstream Git Size:** `149.47 MB` | **Stars:** `7` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:07:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

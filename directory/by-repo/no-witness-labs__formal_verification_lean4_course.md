@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `185c84665674bb49eba10291d55e27183c7fd42a`
 - **Formal Proof Files:** `9` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/no-witness-labs__formal_verification_lean4_course.jsonl.gz` (321 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `101.0 KB` | **Stars:** `9` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-06-10T13:31:56Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

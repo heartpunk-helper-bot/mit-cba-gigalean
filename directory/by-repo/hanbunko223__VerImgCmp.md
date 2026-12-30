@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9cf8656bdf4cbaecc596c21ef7caa3c9061feee8`
 - **Formal Proof Files:** `299` (out of `1,180` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hanbunko223__VerImgCmp.jsonl.gz` (2.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `29.12 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-04T06:46:37Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

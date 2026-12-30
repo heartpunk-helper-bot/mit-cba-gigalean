@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `54a134b55779d2e36c0e0e8d82de2e3c7cbac715`
 - **Formal Proof Files:** `18` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tjmurff__palette-orders.jsonl.gz` (432 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `107.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T18:16:03Z`
 - **Notes:** Auto-discovered from arXiv:2612.39835 — Palette orders, a local Reed-type inequality, and the Berge-Füredi bound
 
 ## Agent Commands

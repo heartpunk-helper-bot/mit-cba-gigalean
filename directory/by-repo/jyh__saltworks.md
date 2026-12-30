@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `78c1f8dc3baefc45ec75abc93c75c312753094ec`
 - **Formal Proof Files:** `225` (out of `1,182` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jyh__saltworks.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `14.15 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `14.15 MB` | **Stars:** `6` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:31:31Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

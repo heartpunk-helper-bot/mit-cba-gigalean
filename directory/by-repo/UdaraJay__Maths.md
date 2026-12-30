@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `458114d93fe27892eecdb372addc77af22e4a6d0`
 - **Formal Proof Files:** `9` (out of `192` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/UdaraJay__Maths.jsonl.gz` (305 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `148.0 KB` | **Stars:** `13` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-05-26T20:54:29Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

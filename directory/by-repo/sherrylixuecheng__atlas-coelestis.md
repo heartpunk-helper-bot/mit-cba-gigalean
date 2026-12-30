@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sherrylixuecheng/atlas-coelestis
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `973006e6c604f1da543ea5c812d22d9e0ad65036`
+- **Pinned Commit (`main`):** `77dd4db330094c0447ced1841254576b3ed886ff`
 - **Formal Proof Files:** `18,823` (out of `20,897` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sherrylixuecheng__atlas-coelestis.jsonl.gz` (267.2 KB)
 - **Upstream Git Size:** `161.69 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-29T10:36:10Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-29T14:36:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -35,6 +35,6 @@ python3 scripts/gigalean.py fetch sherrylixuecheng/atlas-coelestis --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `materials-science-mechanics`: [`Coelestis.lean`](https://github.com/sherrylixuecheng/atlas-coelestis/blob/973006e6c604f1da543ea5c812d22d9e0ad65036/Coelestis.lean)
-- `materials-science-mechanics`: [`Coelestis/AMOPhysics/AutlerTownes.lean`](https://github.com/sherrylixuecheng/atlas-coelestis/blob/973006e6c604f1da543ea5c812d22d9e0ad65036/Coelestis/AMOPhysics/AutlerTownes.lean)
-- `materials-science-mechanics`: [`Coelestis/AMOPhysics/BetheLambShift.lean`](https://github.com/sherrylixuecheng/atlas-coelestis/blob/973006e6c604f1da543ea5c812d22d9e0ad65036/Coelestis/AMOPhysics/BetheLambShift.lean)
+- `materials-science-mechanics`: [`Coelestis.lean`](https://github.com/sherrylixuecheng/atlas-coelestis/blob/77dd4db330094c0447ced1841254576b3ed886ff/Coelestis.lean)
+- `materials-science-mechanics`: [`Coelestis/AMOPhysics/AutlerTownes.lean`](https://github.com/sherrylixuecheng/atlas-coelestis/blob/77dd4db330094c0447ced1841254576b3ed886ff/Coelestis/AMOPhysics/AutlerTownes.lean)
+- `materials-science-mechanics`: [`Coelestis/AMOPhysics/BetheLambShift.lean`](https://github.com/sherrylixuecheng/atlas-coelestis/blob/77dd4db330094c0447ced1841254576b3ed886ff/Coelestis/AMOPhysics/BetheLambShift.lean)

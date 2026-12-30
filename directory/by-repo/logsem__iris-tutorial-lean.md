@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0b01b32632ece457dbe530672c2ea5cdff642103`
 - **Formal Proof Files:** `25` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/logsem__iris-tutorial-lean.jsonl.gz` (521 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `89.0 KB` | **Stars:** `4` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-09-05T20:31:43Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

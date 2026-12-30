@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `06730114b82a5f9f375dd3df1b390d5414441fbe`
 - **Formal Proof Files:** `11` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rsms__soft-mechanics.jsonl.gz` (316 B)
-- **Upstream Git Size:** `31.0 KB` | **Stars:** `1` | **License:** `BSD-3-Clause`
+- **Upstream Git Size:** `31.0 KB` | **Stars:** `2` | **License:** `BSD-3-Clause`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:26:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

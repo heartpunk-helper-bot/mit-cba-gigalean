@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nik190799/math-proofs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c3b35cf705f131b34aae9d6f864246c834ed07c7`
-- **Formal Proof Files:** `18` (out of `2,245` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `50cfef5854ec24ad59f77616bf690fbe4741c78c`
+- **Formal Proof Files:** `18` (out of `2,279` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nik190799__math-proofs.jsonl.gz` (365 B)
-- **Upstream Git Size:** `280.99 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T04:35:27Z`
+- **Upstream Git Size:** `281.35 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T22:47:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,8 +29,8 @@ python3 scripts/gigalean.py fetch nik190799/math-proofs --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`erdos-336/H10.lean`](https://github.com/nik190799/math-proofs/blob/c3b35cf705f131b34aae9d6f864246c834ed07c7/erdos-336/H10.lean)
-- `combinatorics`: [`erdos-336/H11.lean`](https://github.com/nik190799/math-proofs/blob/c3b35cf705f131b34aae9d6f864246c834ed07c7/erdos-336/H11.lean)
-- `combinatorics`: [`erdos-336/H4.lean`](https://github.com/nik190799/math-proofs/blob/c3b35cf705f131b34aae9d6f864246c834ed07c7/erdos-336/H4.lean)
-- `tactics-meta-infrastructure`: [`erdos-629/lists-2-b/lean/Check.lean`](https://github.com/nik190799/math-proofs/blob/c3b35cf705f131b34aae9d6f864246c834ed07c7/erdos-629/lists-2-b/lean/Check.lean)
-- `tactics-meta-infrastructure`: [`erdos-629/lists-2-b/lean/TwoLists.lean`](https://github.com/nik190799/math-proofs/blob/c3b35cf705f131b34aae9d6f864246c834ed07c7/erdos-629/lists-2-b/lean/TwoLists.lean)
+- `combinatorics`: [`erdos-336/H10.lean`](https://github.com/nik190799/math-proofs/blob/50cfef5854ec24ad59f77616bf690fbe4741c78c/erdos-336/H10.lean)
+- `combinatorics`: [`erdos-336/H11.lean`](https://github.com/nik190799/math-proofs/blob/50cfef5854ec24ad59f77616bf690fbe4741c78c/erdos-336/H11.lean)
+- `combinatorics`: [`erdos-336/H4.lean`](https://github.com/nik190799/math-proofs/blob/50cfef5854ec24ad59f77616bf690fbe4741c78c/erdos-336/H4.lean)
+- `tactics-meta-infrastructure`: [`erdos-629/lists-2-b/lean/Check.lean`](https://github.com/nik190799/math-proofs/blob/50cfef5854ec24ad59f77616bf690fbe4741c78c/erdos-629/lists-2-b/lean/Check.lean)
+- `tactics-meta-infrastructure`: [`erdos-629/lists-2-b/lean/TwoLists.lean`](https://github.com/nik190799/math-proofs/blob/50cfef5854ec24ad59f77616bf690fbe4741c78c/erdos-629/lists-2-b/lean/TwoLists.lean)

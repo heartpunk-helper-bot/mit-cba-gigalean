@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/gijzelaerr/s7-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0b9913801bda9822376af26d96b558b607540fbc`
-- **Formal Proof Files:** `137` (out of `328` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `919743b5c7b8c4715f170775058383c160ff5fcf`
+- **Formal Proof Files:** `137` (out of `330` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gijzelaerr__s7-lean.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `3.38 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-28T17:53:52Z`
+- **Upstream Git Size:** `3.45 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-29T19:32:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,7 +31,7 @@ python3 scripts/gigalean.py fetch gijzelaerr/s7-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`LeanS7/Protocol.lean`](https://github.com/gijzelaerr/s7-lean/blob/0b9913801bda9822376af26d96b558b607540fbc/LeanS7/Protocol.lean)
-- `formalized-papers-general`: [`AxiomAuditMain.lean`](https://github.com/gijzelaerr/s7-lean/blob/0b9913801bda9822376af26d96b558b607540fbc/AxiomAuditMain.lean)
-- `formalized-papers-general`: [`CliMain.lean`](https://github.com/gijzelaerr/s7-lean/blob/0b9913801bda9822376af26d96b558b607540fbc/CliMain.lean)
-- `formalized-papers-general`: [`ConformanceMain.lean`](https://github.com/gijzelaerr/s7-lean/blob/0b9913801bda9822376af26d96b558b607540fbc/ConformanceMain.lean)
+- `computer-science-verification`: [`LeanS7/Protocol.lean`](https://github.com/gijzelaerr/s7-lean/blob/919743b5c7b8c4715f170775058383c160ff5fcf/LeanS7/Protocol.lean)
+- `formalized-papers-general`: [`AxiomAuditMain.lean`](https://github.com/gijzelaerr/s7-lean/blob/919743b5c7b8c4715f170775058383c160ff5fcf/AxiomAuditMain.lean)
+- `formalized-papers-general`: [`CliMain.lean`](https://github.com/gijzelaerr/s7-lean/blob/919743b5c7b8c4715f170775058383c160ff5fcf/CliMain.lean)
+- `formalized-papers-general`: [`ConformanceMain.lean`](https://github.com/gijzelaerr/s7-lean/blob/919743b5c7b8c4715f170775058383c160ff5fcf/ConformanceMain.lean)

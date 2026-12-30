@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/structural-explainability/se-theory-identity-regimes
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f66271c484effecf8b69ab4c02b19c02048caf62`
+- **Pinned Commit (`main`):** `088050052be5e7a093304a6d72861d7b784d9c8c`
 - **Formal Proof Files:** `34` (out of `125` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/structural-explainability__se-theory-identity-regimes.jsonl.gz` (669 B)
-- **Upstream Git Size:** `982.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T16:43:01Z`
+- **Upstream Git Size:** `1.04 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T23:12:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,8 +32,8 @@ python3 scripts/gigalean.py fetch structural-explainability/se-theory-identity-r
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`SE.lean`](https://github.com/structural-explainability/se-theory-identity-regimes/blob/f66271c484effecf8b69ab4c02b19c02048caf62/SE.lean)
-- `formalized-papers-general`: [`SE/IdentityRegimes.lean`](https://github.com/structural-explainability/se-theory-identity-regimes/blob/f66271c484effecf8b69ab4c02b19c02048caf62/SE/IdentityRegimes.lean)
-- `formalized-papers-general`: [`SE/IdentityRegimes/Embedding.lean`](https://github.com/structural-explainability/se-theory-identity-regimes/blob/f66271c484effecf8b69ab4c02b19c02048caf62/SE/IdentityRegimes/Embedding.lean)
-- `linear-representation`: [`SE/IdentityRegimes/Reference/ClassificationMatrix.lean`](https://github.com/structural-explainability/se-theory-identity-regimes/blob/f66271c484effecf8b69ab4c02b19c02048caf62/SE/IdentityRegimes/Reference/ClassificationMatrix.lean)
-- `linear-representation`: [`SE/IdentityRegimes/Reference/DerivedMatrix.lean`](https://github.com/structural-explainability/se-theory-identity-regimes/blob/f66271c484effecf8b69ab4c02b19c02048caf62/SE/IdentityRegimes/Reference/DerivedMatrix.lean)
+- `formalized-papers-general`: [`SE.lean`](https://github.com/structural-explainability/se-theory-identity-regimes/blob/088050052be5e7a093304a6d72861d7b784d9c8c/SE.lean)
+- `formalized-papers-general`: [`SE/IdentityRegimes.lean`](https://github.com/structural-explainability/se-theory-identity-regimes/blob/088050052be5e7a093304a6d72861d7b784d9c8c/SE/IdentityRegimes.lean)
+- `formalized-papers-general`: [`SE/IdentityRegimes/Embedding.lean`](https://github.com/structural-explainability/se-theory-identity-regimes/blob/088050052be5e7a093304a6d72861d7b784d9c8c/SE/IdentityRegimes/Embedding.lean)
+- `linear-representation`: [`SE/IdentityRegimes/Reference/ClassificationMatrix.lean`](https://github.com/structural-explainability/se-theory-identity-regimes/blob/088050052be5e7a093304a6d72861d7b784d9c8c/SE/IdentityRegimes/Reference/ClassificationMatrix.lean)
+- `linear-representation`: [`SE/IdentityRegimes/Reference/DerivedMatrix.lean`](https://github.com/structural-explainability/se-theory-identity-regimes/blob/088050052be5e7a093304a6d72861d7b784d9c8c/SE/IdentityRegimes/Reference/DerivedMatrix.lean)

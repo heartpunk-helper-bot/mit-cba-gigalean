@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `523c01d798b5fdd559ee8fc945162d65402e3b5b`
 - **Formal Proof Files:** `313` (out of `325` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/philipphungerlaender-coder__crossing-lemma.jsonl.gz` (3.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.19 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-29T07:46:11Z`
 - **Notes:** Auto-discovered from arXiv:2612.44886 — A crossing lemma with constant 2/27
 
 ## Agent Commands

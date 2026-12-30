@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `18b5d9fef4b1962d5a04ef4d77ddcea88ee376ac`
 - **Formal Proof Files:** `76` (out of `85` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/isadofschi__relative-andrews-curtis.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `220.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc1` | **Last Pushed:** `2026-12-29T10:25:52Z`
 - **Notes:** Auto-discovered from arXiv:2612.45227 — Counterexamples to the relative Andrews-Curtis conjecture
 
 ## Agent Commands

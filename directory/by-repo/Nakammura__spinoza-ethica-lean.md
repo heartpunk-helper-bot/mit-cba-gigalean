@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6d4c0461265e50a3bbedb640fe60d9ad292b50a7`
 - **Formal Proof Files:** `10` (out of `58` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Nakammura__spinoza-ethica-lean.jsonl.gz` (328 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.13.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.19 MB` | **Stars:** `14` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.13.0` | **Last Pushed:** `2026-05-29T08:13:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

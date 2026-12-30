@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ddc54fa3001e21bc35a2743e026a22d7b876d38b`
 - **Formal Proof Files:** `16` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Filipp-Druan__ftorlisp.lean.jsonl.gz` (356 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `819.0 KB` | **Stars:** `9` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-07-21T18:33:06Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

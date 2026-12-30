@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ae20df01d15939f20f9972b4a640690eb1a1eb87`
 - **Formal Proof Files:** `135` (out of `155` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/philipphungerlaender-coder__k-page-crossing-number.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `7.58 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T11:02:24Z`
 - **Notes:** Auto-discovered from arXiv:2612.44632 — The k-page crossing number of the complete graph
 
 ## Agent Commands

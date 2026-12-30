@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jshunia/autoresearch
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `516ec779b2c7716b3d6fb1d13d65266789c5e448`
-- **Formal Proof Files:** `141` (out of `390` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `60c09b65bdb418f93509b6b952b78a98e8c2780b`
+- **Formal Proof Files:** `141` (out of `420` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jshunia__autoresearch.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `21.98 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T22:35:39Z`
+- **Upstream Git Size:** `25.52 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T16:27:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -39,7 +39,7 @@ python3 scripts/gigalean.py fetch jshunia/autoresearch --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`BealConjecture/iut-free/HeightInterface.lean`](https://github.com/jshunia/autoresearch/blob/516ec779b2c7716b3d6fb1d13d65266789c5e448/BealConjecture/iut-free/HeightInterface.lean)
-- `tactics-meta-infrastructure`: [`Boolean-Slice-Minimum-Support/lean/JohnsonMatchingCubes.lean`](https://github.com/jshunia/autoresearch/blob/516ec779b2c7716b3d6fb1d13d65266789c5e448/Boolean-Slice-Minimum-Support/lean/JohnsonMatchingCubes.lean)
-- `tactics-meta-infrastructure`: [`Carry-Free-Topology/lean/CarryFreeTopology.lean`](https://github.com/jshunia/autoresearch/blob/516ec779b2c7716b3d6fb1d13d65266789c5e448/Carry-Free-Topology/lean/CarryFreeTopology.lean)
-- `tactics-meta-infrastructure`: [`Carry-Free-Topology/lean/CarryFreeWitnesses.lean`](https://github.com/jshunia/autoresearch/blob/516ec779b2c7716b3d6fb1d13d65266789c5e448/Carry-Free-Topology/lean/CarryFreeWitnesses.lean)
+- `formalized-papers-general`: [`BealConjecture/iut-free/HeightInterface.lean`](https://github.com/jshunia/autoresearch/blob/60c09b65bdb418f93509b6b952b78a98e8c2780b/BealConjecture/iut-free/HeightInterface.lean)
+- `tactics-meta-infrastructure`: [`Boolean-Slice-Minimum-Support/lean/JohnsonMatchingCubes.lean`](https://github.com/jshunia/autoresearch/blob/60c09b65bdb418f93509b6b952b78a98e8c2780b/Boolean-Slice-Minimum-Support/lean/JohnsonMatchingCubes.lean)
+- `tactics-meta-infrastructure`: [`Carry-Free-Topology/lean/CarryFreeTopology.lean`](https://github.com/jshunia/autoresearch/blob/60c09b65bdb418f93509b6b952b78a98e8c2780b/Carry-Free-Topology/lean/CarryFreeTopology.lean)
+- `tactics-meta-infrastructure`: [`Carry-Free-Topology/lean/CarryFreeWitnesses.lean`](https://github.com/jshunia/autoresearch/blob/60c09b65bdb418f93509b6b952b78a98e8c2780b/Carry-Free-Topology/lean/CarryFreeWitnesses.lean)

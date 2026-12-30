@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2143451e74928cf0d7ae716fc026520e30bdb4b1`
 - **Formal Proof Files:** `27` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pandaman64__Tables.jsonl.gz` (503 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `122.0 KB` | **Stars:** `8` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-05-01T06:01:15Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

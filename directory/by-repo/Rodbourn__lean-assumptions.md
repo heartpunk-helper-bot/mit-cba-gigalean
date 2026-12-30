@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e77f5f6549937a1cf1cd9de4991454eaddd4417d`
 - **Formal Proof Files:** `45` (out of `120` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Rodbourn__lean-assumptions.jsonl.gz` (775 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `762.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-22T17:08:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

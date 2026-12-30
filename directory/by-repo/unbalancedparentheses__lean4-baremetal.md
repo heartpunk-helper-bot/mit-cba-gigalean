@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `61082fb575ed7f81441479ee8ad2d74e3ff50d2c`
 - **Formal Proof Files:** `13` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/unbalancedparentheses__lean4-baremetal.jsonl.gz` (333 B)
-- **Upstream Git Size:** `265.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Upstream Git Size:** `265.0 KB` | **Stars:** `6` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-03-09T19:29:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

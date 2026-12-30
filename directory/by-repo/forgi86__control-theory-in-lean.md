@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2b2c807622764d467009e7acca49a47093543fa4`
 - **Formal Proof Files:** `7` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/forgi86__control-theory-in-lean.jsonl.gz` (319 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `61.0 KB` | **Stars:** `7` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-10-14T12:57:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

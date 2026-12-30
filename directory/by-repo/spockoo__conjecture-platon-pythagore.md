@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `79c233fd86480938593da948097002cea35b6ce3`
 - **Formal Proof Files:** `12` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/spockoo__conjecture-platon-pythagore.jsonl.gz` (467 B)
-- **Upstream Git Size:** `942.0 KB` | **Stars:** `1` | **License:** `CC-BY-4.0`
+- **Upstream Git Size:** `1.92 MB` | **Stars:** `1` | **License:** `CC-BY-4.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:29:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

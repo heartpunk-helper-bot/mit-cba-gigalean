@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e442525a662e9e3beb8205b9fa1fc99509076ded`
 - **Formal Proof Files:** `53` (out of `602` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/epfl-lara__jordan-curve-theorem.jsonl.gz` (975 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `7.37 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-06-26T09:33:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

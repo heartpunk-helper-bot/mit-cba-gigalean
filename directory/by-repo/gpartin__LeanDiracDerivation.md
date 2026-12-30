@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `99` (out of `133` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gpartin__LeanDiracDerivation.jsonl.gz` (1.5 KB)
 - **Upstream Git Size:** `22.89 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T06:02:25Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-30T00:28:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

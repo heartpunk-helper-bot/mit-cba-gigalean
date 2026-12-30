@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `769d06cdbd891dc3111c296262e1f9a3a8c133d5`
 - **Formal Proof Files:** `434` (out of `4,977` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cristianoc__TScert.jsonl.gz` (5.0 KB)
-- **Upstream Git Size:** `72.26 MB` | **Stars:** `169` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:36:42Z`
+- **Upstream Git Size:** `75.54 MB` | **Stars:** `171` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T23:07:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

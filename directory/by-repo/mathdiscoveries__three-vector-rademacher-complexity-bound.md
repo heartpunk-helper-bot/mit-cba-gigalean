@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/three-vector-rademacher-complexity-bound
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a3cd6ade30db1ff135e1aba03e4ccb55ba71fccb`
+- **Pinned Commit (`main`):** `35c492114e411fb787941f818872520636ccc300`
 - **Formal Proof Files:** `7` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__three-vector-rademacher-complexity-bound.jsonl.gz` (251 B)
-- **Upstream Git Size:** `130.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T07:10:47Z`
+- **Upstream Git Size:** `144.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T23:30:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Sharp (1 + sqrt(2))/2 Three-Vector Finite-Class Rademacher Complexity Bound.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/three-vector-rademacher-comple
 
 ## Sample Module Links (Pinned SHA)
 
-- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/three-vector-rademacher-complexity-bound/blob/a3cd6ade30db1ff135e1aba03e4ccb55ba71fccb/Challenge.lean)
-- `tensors-ml-gpu`: [`Solution.lean`](https://github.com/mathdiscoveries/three-vector-rademacher-complexity-bound/blob/a3cd6ade30db1ff135e1aba03e4ccb55ba71fccb/Solution.lean)
-- `tensors-ml-gpu`: [`ThreeVectorRademacher.lean`](https://github.com/mathdiscoveries/three-vector-rademacher-complexity-bound/blob/a3cd6ade30db1ff135e1aba03e4ccb55ba71fccb/ThreeVectorRademacher.lean)
+- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/three-vector-rademacher-complexity-bound/blob/35c492114e411fb787941f818872520636ccc300/Challenge.lean)
+- `tensors-ml-gpu`: [`Solution.lean`](https://github.com/mathdiscoveries/three-vector-rademacher-complexity-bound/blob/35c492114e411fb787941f818872520636ccc300/Solution.lean)
+- `tensors-ml-gpu`: [`ThreeVectorRademacher.lean`](https://github.com/mathdiscoveries/three-vector-rademacher-complexity-bound/blob/35c492114e411fb787941f818872520636ccc300/ThreeVectorRademacher.lean)

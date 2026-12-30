@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5f69e6481ac7d34174ee1f0b918e445f25105df7`
 - **Formal Proof Files:** `60` (out of `72` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zksecurity__leanPython.jsonl.gz` (830 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `418.0 KB` | **Stars:** `13` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-04-01T19:43:22Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

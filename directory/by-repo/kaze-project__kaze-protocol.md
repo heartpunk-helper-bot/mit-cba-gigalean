@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7691da3724f855c503748d7110950529d354c819`
 - **Formal Proof Files:** `236` (out of `350` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kaze-project__kaze-protocol.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `4.00 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T12:11:49Z`
+- **Upstream Git Size:** `4.02 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T12:36:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

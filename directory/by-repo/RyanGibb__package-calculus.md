@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `16de14f9cca6d483af835c1b3d273cad5678afcd`
 - **Formal Proof Files:** `79` (out of `87` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RyanGibb__package-calculus.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `394.0 KB` | **Stars:** `16` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-08-05T17:11:49Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

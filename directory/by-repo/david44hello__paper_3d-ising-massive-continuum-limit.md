@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_3d-ising-massive-continuum-limit
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `39c7f09c57dbbcc684607911bd4e04651828fcb2`
-- **Formal Proof Files:** `377` (out of `413` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `fb72685b3c6cc9c6414c4fde8007f74327d7c87e`
+- **Formal Proof Files:** `377` (out of `422` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_3d-ising-massive-continuum-limit.jsonl.gz` (4.1 KB)
-- **Upstream Git Size:** `3.43 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T16:56:03Z`
+- **Upstream Git Size:** `4.55 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T22:31:06Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Massive scaling limit, mass gap and nonlinear response of the three-dimensional Ising model above the Curie point.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch david44hello/paper_3d-ising-massive-continuum-
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/IsingMag.lean`](https://github.com/david44hello/paper_3d-ising-massive-continuum-limit/blob/39c7f09c57dbbcc684607911bd4e04651828fcb2/lean/IsingMag.lean)
-- `tactics-meta-infrastructure`: [`lean/IsingMag/Definitions.lean`](https://github.com/david44hello/paper_3d-ising-massive-continuum-limit/blob/39c7f09c57dbbcc684607911bd4e04651828fcb2/lean/IsingMag/Definitions.lean)
-- `tactics-meta-infrastructure`: [`lean/IsingMag/Lattice/Amplitude.lean`](https://github.com/david44hello/paper_3d-ising-massive-continuum-limit/blob/39c7f09c57dbbcc684607911bd4e04651828fcb2/lean/IsingMag/Lattice/Amplitude.lean)
+- `tactics-meta-infrastructure`: [`lean/IsingMag.lean`](https://github.com/david44hello/paper_3d-ising-massive-continuum-limit/blob/fb72685b3c6cc9c6414c4fde8007f74327d7c87e/lean/IsingMag.lean)
+- `tactics-meta-infrastructure`: [`lean/IsingMag/Definitions.lean`](https://github.com/david44hello/paper_3d-ising-massive-continuum-limit/blob/fb72685b3c6cc9c6414c4fde8007f74327d7c87e/lean/IsingMag/Definitions.lean)
+- `tactics-meta-infrastructure`: [`lean/IsingMag/Lattice/Amplitude.lean`](https://github.com/david44hello/paper_3d-ising-massive-continuum-limit/blob/fb72685b3c6cc9c6414c4fde8007f74327d7c87e/lean/IsingMag/Lattice/Amplitude.lean)

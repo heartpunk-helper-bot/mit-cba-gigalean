@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7d2e3acc7ea6187fde152efc42d8760db546205d`
 - **Formal Proof Files:** `5,308` (out of `11,732` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CodeBBakGoSu__krlaw.jsonl.gz` (33.7 KB)
-- **Upstream Git Size:** `237.32 MB` | **Stars:** `64` | **License:** `MIT`
+- **Upstream Git Size:** `237.32 MB` | **Stars:** `65` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T04:37:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

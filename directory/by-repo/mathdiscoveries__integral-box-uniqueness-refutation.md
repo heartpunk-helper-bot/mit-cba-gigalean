@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/integral-box-uniqueness-refutation
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b5ce0d46f8a1f8f3490c096226d497abcd71a716`
-- **Formal Proof Files:** `9` (out of `29` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `5a746b3654611f794b6b8f7010457d41291f6355`
+- **Formal Proof Files:** `9` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__integral-box-uniqueness-refutation.jsonl.gz` (278 B)
-- **Upstream Git Size:** `165.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T04:56:53Z`
+- **Upstream Git Size:** `210.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T15:58:11Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Independent Lean 4 Disproof of Uniqueness of Minimum-Surface Integral Boxes.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/integral-box-uniqueness-refuta
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/mathdiscoveries/integral-box-uniqueness-refutation/blob/b5ce0d46f8a1f8f3490c096226d497abcd71a716/Challenge.lean)
-- `formalized-papers-general`: [`IntegralBoxUniqueness.lean`](https://github.com/mathdiscoveries/integral-box-uniqueness-refutation/blob/b5ce0d46f8a1f8f3490c096226d497abcd71a716/IntegralBoxUniqueness.lean)
-- `formalized-papers-general`: [`IntegralBoxUniqueness/AllDims.lean`](https://github.com/mathdiscoveries/integral-box-uniqueness-refutation/blob/b5ce0d46f8a1f8f3490c096226d497abcd71a716/IntegralBoxUniqueness/AllDims.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/mathdiscoveries/integral-box-uniqueness-refutation/blob/5a746b3654611f794b6b8f7010457d41291f6355/Challenge.lean)
+- `formalized-papers-general`: [`IntegralBoxUniqueness.lean`](https://github.com/mathdiscoveries/integral-box-uniqueness-refutation/blob/5a746b3654611f794b6b8f7010457d41291f6355/IntegralBoxUniqueness.lean)
+- `formalized-papers-general`: [`IntegralBoxUniqueness/AllDims.lean`](https://github.com/mathdiscoveries/integral-box-uniqueness-refutation/blob/5a746b3654611f794b6b8f7010457d41291f6355/IntegralBoxUniqueness/AllDims.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `113c4db363d360f4aa93a586fd69effd068a1e43`
 - **Formal Proof Files:** `158` (out of `822` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ganjathang__perpup-protocol.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `7.37 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T05:27:48Z`
+- **Upstream Git Size:** `8.65 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T16:40:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

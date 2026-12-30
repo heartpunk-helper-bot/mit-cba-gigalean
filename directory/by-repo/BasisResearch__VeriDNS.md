@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `74bb5f3f1454a8de2744e69f8af18fe48e0e9f2e`
 - **Formal Proof Files:** `128` (out of `178` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BasisResearch__VeriDNS.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.78 MB` | **Stars:** `13` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc2` | **Last Pushed:** `2026-07-17T17:47:08Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

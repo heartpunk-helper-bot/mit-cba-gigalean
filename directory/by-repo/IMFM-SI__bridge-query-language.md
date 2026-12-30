@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `076d95459b3b3fae239d182190706fcbc922c991`
 - **Formal Proof Files:** `39` (out of `68` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/IMFM-SI__bridge-query-language.jsonl.gz` (630 B)
-- **Upstream Git Size:** `400.0 KB` | **Stars:** `3` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T11:04:13Z`
+- **Upstream Git Size:** `455.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T15:39:17Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

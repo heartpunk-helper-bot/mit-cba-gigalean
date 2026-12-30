@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4503bbd1c9660b62765d746ece5189cc58cd161b`
 - **Formal Proof Files:** `50` (out of `65` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chantakan__verified-mbse.jsonl.gz` (834 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `258.0 KB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-04-23T08:13:56Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

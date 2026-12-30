@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/structural-explainability/se-theory-structural-explainability
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `aa7ef1bb2917560ec56a18c8afb75a319fdd56bb`
-- **Formal Proof Files:** `9` (out of `57` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `2d6150454c7aa0bcb978239cd679eb5145cf9df1`
+- **Formal Proof Files:** `9` (out of `63` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/structural-explainability__se-theory-structural-explainability.jsonl.gz` (303 B)
-- **Upstream Git Size:** `373.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T18:43:57Z`
+- **Upstream Git Size:** `444.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T23:12:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,6 +30,6 @@ python3 scripts/gigalean.py fetch structural-explainability/se-theory-structural
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`SE.lean`](https://github.com/structural-explainability/se-theory-structural-explainability/blob/aa7ef1bb2917560ec56a18c8afb75a319fdd56bb/SE.lean)
-- `formalized-papers-general`: [`SE/StructuralExplainability.lean`](https://github.com/structural-explainability/se-theory-structural-explainability/blob/aa7ef1bb2917560ec56a18c8afb75a319fdd56bb/SE/StructuralExplainability.lean)
-- `formalized-papers-general`: [`SE/StructuralExplainability/OperationalIdentityAssurability.lean`](https://github.com/structural-explainability/se-theory-structural-explainability/blob/aa7ef1bb2917560ec56a18c8afb75a319fdd56bb/SE/StructuralExplainability/OperationalIdentityAssurability.lean)
+- `formalized-papers-general`: [`SE.lean`](https://github.com/structural-explainability/se-theory-structural-explainability/blob/2d6150454c7aa0bcb978239cd679eb5145cf9df1/SE.lean)
+- `formalized-papers-general`: [`SE/StructuralExplainability.lean`](https://github.com/structural-explainability/se-theory-structural-explainability/blob/2d6150454c7aa0bcb978239cd679eb5145cf9df1/SE/StructuralExplainability.lean)
+- `formalized-papers-general`: [`SE/StructuralExplainability/OperationalIdentityAssurability.lean`](https://github.com/structural-explainability/se-theory-structural-explainability/blob/2d6150454c7aa0bcb978239cd679eb5145cf9df1/SE/StructuralExplainability/OperationalIdentityAssurability.lean)

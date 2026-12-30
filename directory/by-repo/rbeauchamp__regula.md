@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/rbeauchamp/regula
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f915772af6ddeb3c2262fbdb597d33c4bd166c3e`
+- **Pinned Commit (`main`):** `0d5dfd55a7bddd9decbe0c85f2737a2e0ce8b83c`
 - **Formal Proof Files:** `99` (out of `133` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rbeauchamp__regula.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `15.99 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-18T03:00:30Z`
+- **Upstream Git Size:** `16.02 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-30T00:42:07Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -31,10 +31,10 @@ python3 scripts/gigalean.py fetch rbeauchamp/regula --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`specification/RegulaSpecification.lean`](https://github.com/rbeauchamp/regula/blob/f915772af6ddeb3c2262fbdb597d33c4bd166c3e/specification/RegulaSpecification.lean)
-- `algebra`: [`specification/RegulaSpecification/Assumptions.lean`](https://github.com/rbeauchamp/regula/blob/f915772af6ddeb3c2262fbdb597d33c4bd166c3e/specification/RegulaSpecification/Assumptions.lean)
-- `algebra`: [`specification/RegulaSpecification/CasesGate.lean`](https://github.com/rbeauchamp/regula/blob/f915772af6ddeb3c2262fbdb597d33c4bd166c3e/specification/RegulaSpecification/CasesGate.lean)
-- `number-theory`: [`specification/RegulaSpecification/Proofs/ReplayPartition.lean`](https://github.com/rbeauchamp/regula/blob/f915772af6ddeb3c2262fbdb597d33c4bd166c3e/specification/RegulaSpecification/Proofs/ReplayPartition.lean)
-- `tactics-meta-infrastructure`: [`lean/Regula/Allowlist.lean`](https://github.com/rbeauchamp/regula/blob/f915772af6ddeb3c2262fbdb597d33c4bd166c3e/lean/Regula/Allowlist.lean)
-- `tactics-meta-infrastructure`: [`lean/Regula/Contract.lean`](https://github.com/rbeauchamp/regula/blob/f915772af6ddeb3c2262fbdb597d33c4bd166c3e/lean/Regula/Contract.lean)
-- `tactics-meta-infrastructure`: [`lean/Regula/Decision.lean`](https://github.com/rbeauchamp/regula/blob/f915772af6ddeb3c2262fbdb597d33c4bd166c3e/lean/Regula/Decision.lean)
+- `algebra`: [`specification/RegulaSpecification.lean`](https://github.com/rbeauchamp/regula/blob/0d5dfd55a7bddd9decbe0c85f2737a2e0ce8b83c/specification/RegulaSpecification.lean)
+- `algebra`: [`specification/RegulaSpecification/Assumptions.lean`](https://github.com/rbeauchamp/regula/blob/0d5dfd55a7bddd9decbe0c85f2737a2e0ce8b83c/specification/RegulaSpecification/Assumptions.lean)
+- `algebra`: [`specification/RegulaSpecification/CasesGate.lean`](https://github.com/rbeauchamp/regula/blob/0d5dfd55a7bddd9decbe0c85f2737a2e0ce8b83c/specification/RegulaSpecification/CasesGate.lean)
+- `number-theory`: [`specification/RegulaSpecification/Proofs/ReplayPartition.lean`](https://github.com/rbeauchamp/regula/blob/0d5dfd55a7bddd9decbe0c85f2737a2e0ce8b83c/specification/RegulaSpecification/Proofs/ReplayPartition.lean)
+- `tactics-meta-infrastructure`: [`lean/Regula/Allowlist.lean`](https://github.com/rbeauchamp/regula/blob/0d5dfd55a7bddd9decbe0c85f2737a2e0ce8b83c/lean/Regula/Allowlist.lean)
+- `tactics-meta-infrastructure`: [`lean/Regula/Contract.lean`](https://github.com/rbeauchamp/regula/blob/0d5dfd55a7bddd9decbe0c85f2737a2e0ce8b83c/lean/Regula/Contract.lean)
+- `tactics-meta-infrastructure`: [`lean/Regula/Decision.lean`](https://github.com/rbeauchamp/regula/blob/0d5dfd55a7bddd9decbe0c85f2737a2e0ce8b83c/lean/Regula/Decision.lean)

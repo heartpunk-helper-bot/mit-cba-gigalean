@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Vortx-AI/emem
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `30b8be6ce3c61c5a2834a85e0d8a3d8d24efc70a`
-- **Formal Proof Files:** `10` (out of `1,489` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `a66df875fe4c55c74c92ef066ca68f5ada3ddca5`
+- **Formal Proof Files:** `10` (out of `1,548` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Vortx-AI__emem.jsonl.gz` (269 B)
-- **Upstream Git Size:** `279.13 MB` | **Stars:** `94` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:14:32Z`
+- **Upstream Git Size:** `259.21 MB` | **Stars:** `94` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T21:32:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,8 +29,8 @@ python3 scripts/gigalean.py fetch Vortx-AI/emem --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`proofs/Emem.lean`](https://github.com/Vortx-AI/emem/blob/30b8be6ce3c61c5a2834a85e0d8a3d8d24efc70a/proofs/Emem.lean)
-- `computer-science-verification`: [`proofs/Emem/Ask.lean`](https://github.com/Vortx-AI/emem/blob/30b8be6ce3c61c5a2834a85e0d8a3d8d24efc70a/proofs/Emem/Ask.lean)
-- `computer-science-verification`: [`proofs/Emem/AskTable.lean`](https://github.com/Vortx-AI/emem/blob/30b8be6ce3c61c5a2834a85e0d8a3d8d24efc70a/proofs/Emem/AskTable.lean)
-- `measure-dynamics`: [`proofs/Emem/Measure.lean`](https://github.com/Vortx-AI/emem/blob/30b8be6ce3c61c5a2834a85e0d8a3d8d24efc70a/proofs/Emem/Measure.lean)
-- `measure-dynamics`: [`proofs/Emem/MeasureTable.lean`](https://github.com/Vortx-AI/emem/blob/30b8be6ce3c61c5a2834a85e0d8a3d8d24efc70a/proofs/Emem/MeasureTable.lean)
+- `computer-science-verification`: [`proofs/Emem.lean`](https://github.com/Vortx-AI/emem/blob/a66df875fe4c55c74c92ef066ca68f5ada3ddca5/proofs/Emem.lean)
+- `computer-science-verification`: [`proofs/Emem/Ask.lean`](https://github.com/Vortx-AI/emem/blob/a66df875fe4c55c74c92ef066ca68f5ada3ddca5/proofs/Emem/Ask.lean)
+- `computer-science-verification`: [`proofs/Emem/AskTable.lean`](https://github.com/Vortx-AI/emem/blob/a66df875fe4c55c74c92ef066ca68f5ada3ddca5/proofs/Emem/AskTable.lean)
+- `measure-dynamics`: [`proofs/Emem/Measure.lean`](https://github.com/Vortx-AI/emem/blob/a66df875fe4c55c74c92ef066ca68f5ada3ddca5/proofs/Emem/Measure.lean)
+- `measure-dynamics`: [`proofs/Emem/MeasureTable.lean`](https://github.com/Vortx-AI/emem/blob/a66df875fe4c55c74c92ef066ca68f5ada3ddca5/proofs/Emem/MeasureTable.lean)

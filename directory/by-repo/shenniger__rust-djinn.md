@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `5cf583017433c58c0b0177acca67506752e0e1a3`
 - **Formal Proof Files:** `222` (out of `502` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shenniger__rust-djinn.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `2.45 MB` | **Stars:** `45` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T04:25:19Z`
+- **Upstream Git Size:** `2.54 MB` | **Stars:** `45` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T20:51:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

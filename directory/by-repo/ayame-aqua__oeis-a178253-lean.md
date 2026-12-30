@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ayame-aqua/oeis-a178253-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9f60bd5a5477974435c7be5031e6d8fa7af02e27`
-- **Formal Proof Files:** `15` (out of `37` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `a37ec3f92161ed4da9d733be8c482a863ac64150`
+- **Formal Proof Files:** `15` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ayame-aqua__oeis-a178253-lean.jsonl.gz` (400 B)
-- **Upstream Git Size:** `997.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-29T06:16:39Z`
+- **Upstream Git Size:** `1.13 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-30T00:25:45Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,9 +30,9 @@ python3 scripts/gigalean.py fetch ayame-aqua/oeis-a178253-lean --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`OeisA178253.lean`](https://github.com/ayame-aqua/oeis-a178253-lean/blob/9f60bd5a5477974435c7be5031e6d8fa7af02e27/OeisA178253.lean)
-- `formalized-papers-general`: [`OeisA178253/FirstExponent.lean`](https://github.com/ayame-aqua/oeis-a178253-lean/blob/9f60bd5a5477974435c7be5031e6d8fa7af02e27/OeisA178253/FirstExponent.lean)
-- `formalized-papers-general`: [`OeisA178253/FirstExponent/AutoGaps.lean`](https://github.com/ayame-aqua/oeis-a178253-lean/blob/9f60bd5a5477974435c7be5031e6d8fa7af02e27/OeisA178253/FirstExponent/AutoGaps.lean)
-- `geometry-topology`: [`OeisA178253/FirstExponent/AffineBlock.lean`](https://github.com/ayame-aqua/oeis-a178253-lean/blob/9f60bd5a5477974435c7be5031e6d8fa7af02e27/OeisA178253/FirstExponent/AffineBlock.lean)
-- `geometry-topology`: [`OeisA178253/FirstExponent/AffineGapBridge.lean`](https://github.com/ayame-aqua/oeis-a178253-lean/blob/9f60bd5a5477974435c7be5031e6d8fa7af02e27/OeisA178253/FirstExponent/AffineGapBridge.lean)
-- `geometry-topology`: [`OeisA178253/FirstExponent/SparseAffine.lean`](https://github.com/ayame-aqua/oeis-a178253-lean/blob/9f60bd5a5477974435c7be5031e6d8fa7af02e27/OeisA178253/FirstExponent/SparseAffine.lean)
+- `formalized-papers-general`: [`OeisA178253.lean`](https://github.com/ayame-aqua/oeis-a178253-lean/blob/a37ec3f92161ed4da9d733be8c482a863ac64150/OeisA178253.lean)
+- `formalized-papers-general`: [`OeisA178253/FirstExponent.lean`](https://github.com/ayame-aqua/oeis-a178253-lean/blob/a37ec3f92161ed4da9d733be8c482a863ac64150/OeisA178253/FirstExponent.lean)
+- `formalized-papers-general`: [`OeisA178253/FirstExponent/AutoGaps.lean`](https://github.com/ayame-aqua/oeis-a178253-lean/blob/a37ec3f92161ed4da9d733be8c482a863ac64150/OeisA178253/FirstExponent/AutoGaps.lean)
+- `geometry-topology`: [`OeisA178253/FirstExponent/AffineBlock.lean`](https://github.com/ayame-aqua/oeis-a178253-lean/blob/a37ec3f92161ed4da9d733be8c482a863ac64150/OeisA178253/FirstExponent/AffineBlock.lean)
+- `geometry-topology`: [`OeisA178253/FirstExponent/AffineGapBridge.lean`](https://github.com/ayame-aqua/oeis-a178253-lean/blob/a37ec3f92161ed4da9d733be8c482a863ac64150/OeisA178253/FirstExponent/AffineGapBridge.lean)
+- `geometry-topology`: [`OeisA178253/FirstExponent/SparseAffine.lean`](https://github.com/ayame-aqua/oeis-a178253-lean/blob/a37ec3f92161ed4da9d733be8c482a863ac64150/OeisA178253/FirstExponent/SparseAffine.lean)

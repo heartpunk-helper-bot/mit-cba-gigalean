@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/xThreeh/math
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `56e4fe463c0c355b6d344f88c838f3fd3bf9ff7b`
+- **Pinned Commit (`main`):** `78535d1980b07bd63341ba08eb0756ea552a39dd`
 - **Formal Proof Files:** `536` (out of `820` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xThreeh__math.jsonl.gz` (7.0 KB)
-- **Upstream Git Size:** `17.67 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T21:35:08Z`
+- **Upstream Git Size:** `23.35 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-30T00:48:48Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch xThreeh/math --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`preprints/three-congruences-of-detlefs/verification/search/Run.lean`](https://github.com/xThreeh/math/blob/56e4fe463c0c355b6d344f88c838f3fd3bf9ff7b/preprints/three-congruences-of-detlefs/verification/search/Run.lean)
-- `tactics-meta-infrastructure`: [`lean/PartitionLists/Lists.lean`](https://github.com/xThreeh/math/blob/56e4fe463c0c355b6d344f88c838f3fd3bf9ff7b/lean/PartitionLists/Lists.lean)
-- `tactics-meta-infrastructure`: [`lean/PartitionLists/Main.lean`](https://github.com/xThreeh/math/blob/56e4fe463c0c355b6d344f88c838f3fd3bf9ff7b/lean/PartitionLists/Main.lean)
-- `tactics-meta-infrastructure`: [`lean/PartitionLists/Program.lean`](https://github.com/xThreeh/math/blob/56e4fe463c0c355b6d344f88c838f3fd3bf9ff7b/lean/PartitionLists/Program.lean)
+- `computer-science-verification`: [`preprints/three-congruences-of-detlefs/verification/search/Run.lean`](https://github.com/xThreeh/math/blob/78535d1980b07bd63341ba08eb0756ea552a39dd/preprints/three-congruences-of-detlefs/verification/search/Run.lean)
+- `tactics-meta-infrastructure`: [`lean/PartitionLists/Lists.lean`](https://github.com/xThreeh/math/blob/78535d1980b07bd63341ba08eb0756ea552a39dd/lean/PartitionLists/Lists.lean)
+- `tactics-meta-infrastructure`: [`lean/PartitionLists/Main.lean`](https://github.com/xThreeh/math/blob/78535d1980b07bd63341ba08eb0756ea552a39dd/lean/PartitionLists/Main.lean)
+- `tactics-meta-infrastructure`: [`lean/PartitionLists/Program.lean`](https://github.com/xThreeh/math/blob/78535d1980b07bd63341ba08eb0756ea552a39dd/lean/PartitionLists/Program.lean)

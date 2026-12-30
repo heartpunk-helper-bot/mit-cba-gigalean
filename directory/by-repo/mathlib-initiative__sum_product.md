@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `80e4127a67742659d521466204c6d2d7e0ca2b3f`
 - **Formal Proof Files:** `26` (out of `42` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathlib-initiative__sum_product.jsonl.gz` (547 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `356.0 KB` | **Stars:** `16` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0-rc1` | **Last Pushed:** `2026-12-16T01:39:17Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

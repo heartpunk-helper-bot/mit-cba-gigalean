@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/sendov-critical-gap
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6792241774741ac7caa6d8ecbf1b288c7a80098f`
+- **Pinned Commit (`main`):** `3324fa148907a2abe86577d1735cc9bfdb750bb3`
 - **Formal Proof Files:** `20` (out of `57` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__sendov-critical-gap.jsonl.gz` (422 B)
-- **Upstream Git Size:** `1.92 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T06:48:58Z`
+- **Upstream Git Size:** `1.95 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T16:18:20Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Quantitative Sendov Critical-Gap Bounds: Complex Quartic Lower Bound 31/100, Certified Refutation of the 3/10 Conjecture.
 
 ## Agent Commands
@@ -32,8 +32,8 @@ python3 scripts/gigalean.py fetch mathdiscoveries/sendov-critical-gap --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Challenge.lean`](https://github.com/mathdiscoveries/sendov-critical-gap/blob/6792241774741ac7caa6d8ecbf1b288c7a80098f/Challenge.lean)
-- `algebra`: [`SendovGap.lean`](https://github.com/mathdiscoveries/sendov-critical-gap/blob/6792241774741ac7caa6d8ecbf1b288c7a80098f/SendovGap.lean)
-- `algebra`: [`SendovGap/Basic.lean`](https://github.com/mathdiscoveries/sendov-critical-gap/blob/6792241774741ac7caa6d8ecbf1b288c7a80098f/SendovGap/Basic.lean)
-- `analysis`: [`SendovGap/CompanionAnalytic.lean`](https://github.com/mathdiscoveries/sendov-critical-gap/blob/6792241774741ac7caa6d8ecbf1b288c7a80098f/SendovGap/CompanionAnalytic.lean)
-- `information-game-theory`: [`SendovGap/CompanionTwoChannel.lean`](https://github.com/mathdiscoveries/sendov-critical-gap/blob/6792241774741ac7caa6d8ecbf1b288c7a80098f/SendovGap/CompanionTwoChannel.lean)
+- `algebra`: [`Challenge.lean`](https://github.com/mathdiscoveries/sendov-critical-gap/blob/3324fa148907a2abe86577d1735cc9bfdb750bb3/Challenge.lean)
+- `algebra`: [`SendovGap.lean`](https://github.com/mathdiscoveries/sendov-critical-gap/blob/3324fa148907a2abe86577d1735cc9bfdb750bb3/SendovGap.lean)
+- `algebra`: [`SendovGap/Basic.lean`](https://github.com/mathdiscoveries/sendov-critical-gap/blob/3324fa148907a2abe86577d1735cc9bfdb750bb3/SendovGap/Basic.lean)
+- `analysis`: [`SendovGap/CompanionAnalytic.lean`](https://github.com/mathdiscoveries/sendov-critical-gap/blob/3324fa148907a2abe86577d1735cc9bfdb750bb3/SendovGap/CompanionAnalytic.lean)
+- `information-game-theory`: [`SendovGap/CompanionTwoChannel.lean`](https://github.com/mathdiscoveries/sendov-critical-gap/blob/3324fa148907a2abe86577d1735cc9bfdb750bb3/SendovGap/CompanionTwoChannel.lean)

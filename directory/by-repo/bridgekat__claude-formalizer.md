@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1f2f5c60a277a4861e447676eb97c2c35083c811`
 - **Formal Proof Files:** `9` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bridgekat__claude-formalizer.jsonl.gz` (283 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc8` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `71.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc8` | **Last Pushed:** `2026-03-28T20:01:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6d71225ff2a3793a48d85b46c8c329d6046c473d`
 - **Formal Proof Files:** `1,425` (out of `1,569` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/epoch-research__LeanOpenProblems.jsonl.gz` (17.7 KB)
-- **Upstream Git Size:** `27.35 MB` | **Stars:** `25` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T06:25:53Z`
+- **Upstream Git Size:** `27.46 MB` | **Stars:** `25` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T14:47:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

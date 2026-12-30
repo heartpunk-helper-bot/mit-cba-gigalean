@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/libdither/disp
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `930b0c2ac71697240e71e22ceb13103ec07081de`
+- **Pinned Commit (`main`):** `7d5b1cb9353997c4fa447eb6f253c9640e6a40de`
 - **Formal Proof Files:** `80` (out of `3,885` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/libdither__disp.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `45.32 MB` | **Stars:** `43` | **License:** `Unlicense`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T07:56:57Z`
+- **Upstream Git Size:** `46.15 MB` | **Stars:** `43` | **License:** `Unlicense`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T16:53:41Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,11 +32,11 @@ python3 scripts/gigalean.py fetch libdither/disp --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`archive/research/linear-ic-net/ideal/dump_old.lean`](https://github.com/libdither/disp/blob/930b0c2ac71697240e71e22ceb13103ec07081de/archive/research/linear-ic-net/ideal/dump_old.lean)
-- `algebra`: [`archive/research/linear-ic-net/lean/Ideal.lean`](https://github.com/libdither/disp/blob/930b0c2ac71697240e71e22ceb13103ec07081de/archive/research/linear-ic-net/lean/Ideal.lean)
-- `hardware-circuits-zk`: [`archive/research/linear-ic-net/lean/Basic.lean`](https://github.com/libdither/disp/blob/930b0c2ac71697240e71e22ceb13103ec07081de/archive/research/linear-ic-net/lean/Basic.lean)
-- `hardware-circuits-zk`: [`archive/research/linear-ic-net/lean/Check.lean`](https://github.com/libdither/disp/blob/930b0c2ac71697240e71e22ceb13103ec07081de/archive/research/linear-ic-net/lean/Check.lean)
-- `hardware-circuits-zk`: [`archive/research/linear-ic-net/lean/Checked.lean`](https://github.com/libdither/disp/blob/930b0c2ac71697240e71e22ceb13103ec07081de/archive/research/linear-ic-net/lean/Checked.lean)
-- `tactics-meta-infrastructure`: [`core/lean/Equivalence.lean`](https://github.com/libdither/disp/blob/930b0c2ac71697240e71e22ceb13103ec07081de/core/lean/Equivalence.lean)
-- `tactics-meta-infrastructure`: [`core/lean/ExtProofs.lean`](https://github.com/libdither/disp/blob/930b0c2ac71697240e71e22ceb13103ec07081de/core/lean/ExtProofs.lean)
-- `tactics-meta-infrastructure`: [`core/lean/ExtSpec.lean`](https://github.com/libdither/disp/blob/930b0c2ac71697240e71e22ceb13103ec07081de/core/lean/ExtSpec.lean)
+- `algebra`: [`archive/research/linear-ic-net/ideal/dump_old.lean`](https://github.com/libdither/disp/blob/7d5b1cb9353997c4fa447eb6f253c9640e6a40de/archive/research/linear-ic-net/ideal/dump_old.lean)
+- `algebra`: [`archive/research/linear-ic-net/lean/Ideal.lean`](https://github.com/libdither/disp/blob/7d5b1cb9353997c4fa447eb6f253c9640e6a40de/archive/research/linear-ic-net/lean/Ideal.lean)
+- `hardware-circuits-zk`: [`archive/research/linear-ic-net/lean/Basic.lean`](https://github.com/libdither/disp/blob/7d5b1cb9353997c4fa447eb6f253c9640e6a40de/archive/research/linear-ic-net/lean/Basic.lean)
+- `hardware-circuits-zk`: [`archive/research/linear-ic-net/lean/Check.lean`](https://github.com/libdither/disp/blob/7d5b1cb9353997c4fa447eb6f253c9640e6a40de/archive/research/linear-ic-net/lean/Check.lean)
+- `hardware-circuits-zk`: [`archive/research/linear-ic-net/lean/Checked.lean`](https://github.com/libdither/disp/blob/7d5b1cb9353997c4fa447eb6f253c9640e6a40de/archive/research/linear-ic-net/lean/Checked.lean)
+- `tactics-meta-infrastructure`: [`core/lean/Equivalence.lean`](https://github.com/libdither/disp/blob/7d5b1cb9353997c4fa447eb6f253c9640e6a40de/core/lean/Equivalence.lean)
+- `tactics-meta-infrastructure`: [`core/lean/ExtProofs.lean`](https://github.com/libdither/disp/blob/7d5b1cb9353997c4fa447eb6f253c9640e6a40de/core/lean/ExtProofs.lean)
+- `tactics-meta-infrastructure`: [`core/lean/ExtSpec.lean`](https://github.com/libdither/disp/blob/7d5b1cb9353997c4fa447eb6f253c9640e6a40de/core/lean/ExtSpec.lean)

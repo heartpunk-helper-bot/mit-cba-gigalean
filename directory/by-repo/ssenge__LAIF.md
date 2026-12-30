@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ssenge/LAIF
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `05a72b1c9d577c17210488c7577be8c7187153b1`
-- **Formal Proof Files:** `3,625` (out of `8,970` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ca3d4eb23415586c0408703d08af75856567618a`
+- **Formal Proof Files:** `3,625` (out of `9,018` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ssenge__LAIF.jsonl.gz` (40.6 KB)
-- **Upstream Git Size:** `73.14 MB` | **Stars:** `5` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:14:17Z`
+- **Upstream Git Size:** `70.13 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T20:59:40Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,9 +29,9 @@ python3 scripts/gigalean.py fetch ssenge/LAIF --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`laif/minimum-dominating-set-on-planar-graphs/op4/lean/Axioms.lean`](https://github.com/ssenge/LAIF/blob/05a72b1c9d577c17210488c7577be8c7187153b1/laif/minimum-dominating-set-on-planar-graphs/op4/lean/Axioms.lean)
-- `combinatorics`: [`laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4.lean`](https://github.com/ssenge/LAIF/blob/05a72b1c9d577c17210488c7577be8c7187153b1/laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4.lean)
-- `combinatorics`: [`laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4/Apollonian.lean`](https://github.com/ssenge/LAIF/blob/05a72b1c9d577c17210488c7577be8c7187153b1/laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4/Apollonian.lean)
-- `tactics-meta-infrastructure`: [`laif/adaptive-depolarizing-channel-certification/lean/ChanCert.lean`](https://github.com/ssenge/LAIF/blob/05a72b1c9d577c17210488c7577be8c7187153b1/laif/adaptive-depolarizing-channel-certification/lean/ChanCert.lean)
-- `tactics-meta-infrastructure`: [`laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Axioms.lean`](https://github.com/ssenge/LAIF/blob/05a72b1c9d577c17210488c7577be8c7187153b1/laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Axioms.lean)
-- `tactics-meta-infrastructure`: [`laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Basic.lean`](https://github.com/ssenge/LAIF/blob/05a72b1c9d577c17210488c7577be8c7187153b1/laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Basic.lean)
+- `combinatorics`: [`laif/minimum-dominating-set-on-planar-graphs/op4/lean/Axioms.lean`](https://github.com/ssenge/LAIF/blob/ca3d4eb23415586c0408703d08af75856567618a/laif/minimum-dominating-set-on-planar-graphs/op4/lean/Axioms.lean)
+- `combinatorics`: [`laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4.lean`](https://github.com/ssenge/LAIF/blob/ca3d4eb23415586c0408703d08af75856567618a/laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4.lean)
+- `combinatorics`: [`laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4/Apollonian.lean`](https://github.com/ssenge/LAIF/blob/ca3d4eb23415586c0408703d08af75856567618a/laif/minimum-dominating-set-on-planar-graphs/op4/lean/Op4/Apollonian.lean)
+- `tactics-meta-infrastructure`: [`laif/adaptive-depolarizing-channel-certification/lean/ChanCert.lean`](https://github.com/ssenge/LAIF/blob/ca3d4eb23415586c0408703d08af75856567618a/laif/adaptive-depolarizing-channel-certification/lean/ChanCert.lean)
+- `tactics-meta-infrastructure`: [`laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Axioms.lean`](https://github.com/ssenge/LAIF/blob/ca3d4eb23415586c0408703d08af75856567618a/laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Axioms.lean)
+- `tactics-meta-infrastructure`: [`laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Basic.lean`](https://github.com/ssenge/LAIF/blob/ca3d4eb23415586c0408703d08af75856567618a/laif/adaptive-depolarizing-channel-certification/lean/ChanCert/Basic.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `041097ee0e1bbd1c264dbf8a2e3908b883e51d15`
 - **Formal Proof Files:** `49` (out of `420` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nconsigny__SPHINCS-.jsonl.gz` (813 B)
-- **Upstream Git Size:** `4.07 MB` | **Stars:** `20` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `4.07 MB` | **Stars:** `21` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T22:50:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

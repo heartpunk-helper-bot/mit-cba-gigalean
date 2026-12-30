@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6f8f28ae1abb799aa82026ff3b036bd1abc1c911`
 - **Formal Proof Files:** `63` (out of `1,894` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SentinelOps-CI__provability-fabric.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `198.40 MB` | **Stars:** `15` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T09:21:25Z`
+- **Upstream Git Size:** `199.27 MB` | **Stars:** `15` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T23:05:28Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.lean mathlib).
 
 ## Agent Commands

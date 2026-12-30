@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dak2/lydite
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3321b6d754643851c94c6d4216511b820ac6a676`
+- **Pinned Commit (`main`):** `f127fe9f05f6787e6a31a2e1812dfeaee2dc36a0`
 - **Formal Proof Files:** `31` (out of `74` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dak2__lydite.jsonl.gz` (566 B)
-- **Upstream Git Size:** `1.59 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T06:43:29Z`
+- **Upstream Git Size:** `1.67 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-30T00:43:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,11 +32,11 @@ python3 scripts/gigalean.py fetch dak2/lydite --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`Lydite.lean`](https://github.com/dak2/lydite/blob/3321b6d754643851c94c6d4216511b820ac6a676/Lydite.lean)
-- `computer-science-verification`: [`Lydite/Collect.lean`](https://github.com/dak2/lydite/blob/3321b6d754643851c94c6d4216511b820ac6a676/Lydite/Collect.lean)
-- `computer-science-verification`: [`Lydite/Emit.lean`](https://github.com/dak2/lydite/blob/3321b6d754643851c94c6d4216511b820ac6a676/Lydite/Emit.lean)
-- `formalized-papers-general`: [`examples/booking/Booking.lean`](https://github.com/dak2/lydite/blob/3321b6d754643851c94c6d4216511b820ac6a676/examples/booking/Booking.lean)
-- `formalized-papers-general`: [`examples/shop/Shop.lean`](https://github.com/dak2/lydite/blob/3321b6d754643851c94c6d4216511b820ac6a676/examples/shop/Shop.lean)
-- `tactics-meta-infrastructure`: [`test/lean/Cases.lean`](https://github.com/dak2/lydite/blob/3321b6d754643851c94c6d4216511b820ac6a676/test/lean/Cases.lean)
-- `tactics-meta-infrastructure`: [`test/lean/Fixture.lean`](https://github.com/dak2/lydite/blob/3321b6d754643851c94c6d4216511b820ac6a676/test/lean/Fixture.lean)
-- `tactics-meta-infrastructure`: [`test/lean/Fixture/Nested.lean`](https://github.com/dak2/lydite/blob/3321b6d754643851c94c6d4216511b820ac6a676/test/lean/Fixture/Nested.lean)
+- `computer-science-verification`: [`Lydite.lean`](https://github.com/dak2/lydite/blob/f127fe9f05f6787e6a31a2e1812dfeaee2dc36a0/Lydite.lean)
+- `computer-science-verification`: [`Lydite/Collect.lean`](https://github.com/dak2/lydite/blob/f127fe9f05f6787e6a31a2e1812dfeaee2dc36a0/Lydite/Collect.lean)
+- `computer-science-verification`: [`Lydite/Emit.lean`](https://github.com/dak2/lydite/blob/f127fe9f05f6787e6a31a2e1812dfeaee2dc36a0/Lydite/Emit.lean)
+- `formalized-papers-general`: [`examples/booking/Booking.lean`](https://github.com/dak2/lydite/blob/f127fe9f05f6787e6a31a2e1812dfeaee2dc36a0/examples/booking/Booking.lean)
+- `formalized-papers-general`: [`examples/shop/Shop.lean`](https://github.com/dak2/lydite/blob/f127fe9f05f6787e6a31a2e1812dfeaee2dc36a0/examples/shop/Shop.lean)
+- `tactics-meta-infrastructure`: [`test/lean/Cases.lean`](https://github.com/dak2/lydite/blob/f127fe9f05f6787e6a31a2e1812dfeaee2dc36a0/test/lean/Cases.lean)
+- `tactics-meta-infrastructure`: [`test/lean/Fixture.lean`](https://github.com/dak2/lydite/blob/f127fe9f05f6787e6a31a2e1812dfeaee2dc36a0/test/lean/Fixture.lean)
+- `tactics-meta-infrastructure`: [`test/lean/Fixture/Nested.lean`](https://github.com/dak2/lydite/blob/f127fe9f05f6787e6a31a2e1812dfeaee2dc36a0/test/lean/Fixture/Nested.lean)

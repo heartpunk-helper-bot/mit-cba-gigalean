@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `8974ca94661fdea948f06a5c047e36eae214546a`
 - **Formal Proof Files:** `96` (out of `202` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Th0rgal__lean-ui.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `2.30 MB` | **Stars:** `17` | **License:** `MIT`
+- **Upstream Git Size:** `2.30 MB` | **Stars:** `18` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T18:12:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

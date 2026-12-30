@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6aa77d71c35fde410a2d556d94ff992f9da5097c`
 - **Formal Proof Files:** `8` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/poteat__lean-bytes.jsonl.gz` (281 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `35.0 KB` | **Stars:** `8` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-08-21T18:10:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

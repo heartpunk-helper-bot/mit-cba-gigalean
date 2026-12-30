@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sw1sh/vibe-proof
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `caff3d569b3938d7305b098a0b2608e0be01c41b`
+- **Pinned Commit (`main`):** `6bcbc1795dc98f5b1a0999e18ef9eaaf55434436`
 - **Formal Proof Files:** `11` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sw1sh__vibe-proof.jsonl.gz` (359 B)
-- **Upstream Git Size:** `4.90 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:12:48Z`
+- **Upstream Git Size:** `4.91 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T23:40:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,9 +29,9 @@ python3 scripts/gigalean.py fetch sw1sh/vibe-proof --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`VibeProof/HofstadterQ/experiments/QDefinition.lean`](https://github.com/sw1sh/vibe-proof/blob/caff3d569b3938d7305b098a0b2608e0be01c41b/VibeProof/HofstadterQ/experiments/QDefinition.lean)
-- `formalized-papers-general`: [`VibeProof/HofstadterQ/experiments/QKernelDecide.lean`](https://github.com/sw1sh/vibe-proof/blob/caff3d569b3938d7305b098a0b2608e0be01c41b/VibeProof/HofstadterQ/experiments/QKernelDecide.lean)
-- `formalized-papers-general`: [`VibeProof/HofstadterQ/experiments/QNativeDecide.lean`](https://github.com/sw1sh/vibe-proof/blob/caff3d569b3938d7305b098a0b2608e0be01c41b/VibeProof/HofstadterQ/experiments/QNativeDecide.lean)
-- `tactics-meta-infrastructure`: [`VibeProof/HofstadterQ/lean/QTilde.lean`](https://github.com/sw1sh/vibe-proof/blob/caff3d569b3938d7305b098a0b2608e0be01c41b/VibeProof/HofstadterQ/lean/QTilde.lean)
-- `tactics-meta-infrastructure`: [`VibeProof/HofstadterQ/lean/QTilde/Arches.lean`](https://github.com/sw1sh/vibe-proof/blob/caff3d569b3938d7305b098a0b2608e0be01c41b/VibeProof/HofstadterQ/lean/QTilde/Arches.lean)
-- `tactics-meta-infrastructure`: [`VibeProof/HofstadterQ/lean/QTilde/Basic.lean`](https://github.com/sw1sh/vibe-proof/blob/caff3d569b3938d7305b098a0b2608e0be01c41b/VibeProof/HofstadterQ/lean/QTilde/Basic.lean)
+- `formalized-papers-general`: [`VibeProof/HofstadterQ/experiments/QDefinition.lean`](https://github.com/sw1sh/vibe-proof/blob/6bcbc1795dc98f5b1a0999e18ef9eaaf55434436/VibeProof/HofstadterQ/experiments/QDefinition.lean)
+- `formalized-papers-general`: [`VibeProof/HofstadterQ/experiments/QKernelDecide.lean`](https://github.com/sw1sh/vibe-proof/blob/6bcbc1795dc98f5b1a0999e18ef9eaaf55434436/VibeProof/HofstadterQ/experiments/QKernelDecide.lean)
+- `formalized-papers-general`: [`VibeProof/HofstadterQ/experiments/QNativeDecide.lean`](https://github.com/sw1sh/vibe-proof/blob/6bcbc1795dc98f5b1a0999e18ef9eaaf55434436/VibeProof/HofstadterQ/experiments/QNativeDecide.lean)
+- `tactics-meta-infrastructure`: [`VibeProof/HofstadterQ/lean/QTilde.lean`](https://github.com/sw1sh/vibe-proof/blob/6bcbc1795dc98f5b1a0999e18ef9eaaf55434436/VibeProof/HofstadterQ/lean/QTilde.lean)
+- `tactics-meta-infrastructure`: [`VibeProof/HofstadterQ/lean/QTilde/Arches.lean`](https://github.com/sw1sh/vibe-proof/blob/6bcbc1795dc98f5b1a0999e18ef9eaaf55434436/VibeProof/HofstadterQ/lean/QTilde/Arches.lean)
+- `tactics-meta-infrastructure`: [`VibeProof/HofstadterQ/lean/QTilde/Basic.lean`](https://github.com/sw1sh/vibe-proof/blob/6bcbc1795dc98f5b1a0999e18ef9eaaf55434436/VibeProof/HofstadterQ/lean/QTilde/Basic.lean)

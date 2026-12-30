@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a8039680f51cf7eecd673609d6e0c103afb20201`
 - **Formal Proof Files:** `9` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/droidsaw__droidsaw-lean.jsonl.gz` (301 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `21.0 KB` | **Stars:** `4` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-05-25T22:40:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

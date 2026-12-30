@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `833c1d58cca54f47a0f7aa4e74bb0b1da0d2a516d27f4fbb690ba7b009e99352`
 - **Formal Proof Files:** `1,061` (out of `1,236` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lambek-lang__lambek.jsonl.gz` (9.7 KB)
-- **Upstream Git Size:** `6.28 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-25T10:03:24Z`
+- **Upstream Git Size:** `10.51 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-29T19:55:30Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Project announcements).
 
 ## Agent Commands

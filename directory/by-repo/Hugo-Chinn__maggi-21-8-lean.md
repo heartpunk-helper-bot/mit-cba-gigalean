@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Hugo-Chinn/maggi-21-8-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d5ccd20d194c1c40fc4bc32d83aa78e0de70315f`
-- **Formal Proof Files:** `84` (out of `187` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `21f4d8ba21cf0aaa79a7687adccbd7b641f6b647`
+- **Formal Proof Files:** `84` (out of `226` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Hugo-Chinn__maggi-21-8-lean.jsonl.gz` (1023 B)
-- **Upstream Git Size:** `12.66 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-12-29T12:13:31Z`
+- **Upstream Git Size:** `36.04 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-12-29T12:53:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -35,9 +35,9 @@ python3 scripts/gigalean.py fetch Hugo-Chinn/maggi-21-8-lean --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Maggi/TestField.lean`](https://github.com/Hugo-Chinn/maggi-21-8-lean/blob/d5ccd20d194c1c40fc4bc32d83aa78e0de70315f/Maggi/TestField.lean)
-- `combinatorics`: [`Maggi/Graph.lean`](https://github.com/Hugo-Chinn/maggi-21-8-lean/blob/d5ccd20d194c1c40fc4bc32d83aa78e0de70315f/Maggi/Graph.lean)
-- `measure-dynamics`: [`Audit.lean`](https://github.com/Hugo-Chinn/maggi-21-8-lean/blob/d5ccd20d194c1c40fc4bc32d83aa78e0de70315f/Audit.lean)
-- `measure-dynamics`: [`Maggi.lean`](https://github.com/Hugo-Chinn/maggi-21-8-lean/blob/d5ccd20d194c1c40fc4bc32d83aa78e0de70315f/Maggi.lean)
-- `measure-dynamics`: [`Maggi/AreaPath.lean`](https://github.com/Hugo-Chinn/maggi-21-8-lean/blob/d5ccd20d194c1c40fc4bc32d83aa78e0de70315f/Maggi/AreaPath.lean)
-- `tensors-ml-gpu`: [`Maggi/Kernel.lean`](https://github.com/Hugo-Chinn/maggi-21-8-lean/blob/d5ccd20d194c1c40fc4bc32d83aa78e0de70315f/Maggi/Kernel.lean)
+- `algebra`: [`Maggi/TestField.lean`](https://github.com/Hugo-Chinn/maggi-21-8-lean/blob/21f4d8ba21cf0aaa79a7687adccbd7b641f6b647/Maggi/TestField.lean)
+- `combinatorics`: [`Maggi/Graph.lean`](https://github.com/Hugo-Chinn/maggi-21-8-lean/blob/21f4d8ba21cf0aaa79a7687adccbd7b641f6b647/Maggi/Graph.lean)
+- `measure-dynamics`: [`Audit.lean`](https://github.com/Hugo-Chinn/maggi-21-8-lean/blob/21f4d8ba21cf0aaa79a7687adccbd7b641f6b647/Audit.lean)
+- `measure-dynamics`: [`Maggi.lean`](https://github.com/Hugo-Chinn/maggi-21-8-lean/blob/21f4d8ba21cf0aaa79a7687adccbd7b641f6b647/Maggi.lean)
+- `measure-dynamics`: [`Maggi/AreaPath.lean`](https://github.com/Hugo-Chinn/maggi-21-8-lean/blob/21f4d8ba21cf0aaa79a7687adccbd7b641f6b647/Maggi/AreaPath.lean)
+- `tensors-ml-gpu`: [`Maggi/Kernel.lean`](https://github.com/Hugo-Chinn/maggi-21-8-lean/blob/21f4d8ba21cf0aaa79a7687adccbd7b641f6b647/Maggi/Kernel.lean)

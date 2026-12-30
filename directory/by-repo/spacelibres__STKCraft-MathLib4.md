@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/spacelibres/STKCraft-MathLib4
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b67fa7d71c3d9affbc12aee6155659f6317b1977`
-- **Formal Proof Files:** `11` (out of `25` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/spacelibres__STKCraft-MathLib4.jsonl.gz` (324 B)
-- **Upstream Git Size:** `148.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T10:44:48Z`
+- **Pinned Commit (`main`):** `98e4d3a6730adff2608dee5c23701f6da65f6e12`
+- **Formal Proof Files:** `15` (out of `33` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/spacelibres__STKCraft-MathLib4.jsonl.gz` (370 B)
+- **Upstream Git Size:** `210.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T23:57:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,18 +18,18 @@ python3 scripts/gigalean.py fetch spacelibres/STKCraft-MathLib4 --dest .cache/ch
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 10 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 14 |
 | [`algebra`](../by-domain/algebra.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `formal` | 10 |
+| `tactics-meta-infrastructure` | `formal` | 14 |
 | `algebra` | `formal` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/GeoCalc/Quaternion.lean`](https://github.com/spacelibres/STKCraft-MathLib4/blob/b67fa7d71c3d9affbc12aee6155659f6317b1977/formal/GeoCalc/Quaternion.lean)
-- `tactics-meta-infrastructure`: [`formal/GeoCalc/CkHistory.lean`](https://github.com/spacelibres/STKCraft-MathLib4/blob/b67fa7d71c3d9affbc12aee6155659f6317b1977/formal/GeoCalc/CkHistory.lean)
-- `tactics-meta-infrastructure`: [`formal/GeoCalc/CkLayout.lean`](https://github.com/spacelibres/STKCraft-MathLib4/blob/b67fa7d71c3d9affbc12aee6155659f6317b1977/formal/GeoCalc/CkLayout.lean)
-- `tactics-meta-infrastructure`: [`formal/GeoCalc/CkWindow.lean`](https://github.com/spacelibres/STKCraft-MathLib4/blob/b67fa7d71c3d9affbc12aee6155659f6317b1977/formal/GeoCalc/CkWindow.lean)
+- `algebra`: [`formal/GeoCalc/Quaternion.lean`](https://github.com/spacelibres/STKCraft-MathLib4/blob/98e4d3a6730adff2608dee5c23701f6da65f6e12/formal/GeoCalc/Quaternion.lean)
+- `tactics-meta-infrastructure`: [`formal/GeoCalc/Binary64.lean`](https://github.com/spacelibres/STKCraft-MathLib4/blob/98e4d3a6730adff2608dee5c23701f6da65f6e12/formal/GeoCalc/Binary64.lean)
+- `tactics-meta-infrastructure`: [`formal/GeoCalc/CkHistory.lean`](https://github.com/spacelibres/STKCraft-MathLib4/blob/98e4d3a6730adff2608dee5c23701f6da65f6e12/formal/GeoCalc/CkHistory.lean)
+- `tactics-meta-infrastructure`: [`formal/GeoCalc/CkLayout.lean`](https://github.com/spacelibres/STKCraft-MathLib4/blob/98e4d3a6730adff2608dee5c23701f6da65f6e12/formal/GeoCalc/CkLayout.lean)

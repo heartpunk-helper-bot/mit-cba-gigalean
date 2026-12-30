@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5b8ef1bf686d0c77fa6d7fb6548d31d09f95c846`
 - **Formal Proof Files:** `122` (out of `148` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PieroBorgatta__CollatzShadowing.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `698.0 KB` | **Stars:** `4` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-02T16:12:52Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

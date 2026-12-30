@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d7e26bb42feb80a1d96f904d3c14f85786751513`
 - **Formal Proof Files:** `7` (out of `84` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tobias-rothmann__AeneasCompPoly.jsonl.gz` (271 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `741.0 KB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-09-15T15:12:01Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

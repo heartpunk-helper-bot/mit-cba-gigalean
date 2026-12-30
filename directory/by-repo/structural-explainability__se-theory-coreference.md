@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/structural-explainability/se-theory-coreference
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c5537923dd545682a85ee26da5e7c5bf8e8815c9`
+- **Pinned Commit (`main`):** `f547eb2a39c86c09b071537fd88d72e2a0d05f64`
 - **Formal Proof Files:** `9` (out of `72` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/structural-explainability__se-theory-coreference.jsonl.gz` (293 B)
-- **Upstream Git Size:** `387.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T16:42:44Z`
+- **Upstream Git Size:** `463.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T23:12:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,6 +30,6 @@ python3 scripts/gigalean.py fetch structural-explainability/se-theory-coreferenc
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`SE.lean`](https://github.com/structural-explainability/se-theory-coreference/blob/c5537923dd545682a85ee26da5e7c5bf8e8815c9/SE.lean)
-- `formalized-papers-general`: [`SE/Coreference.lean`](https://github.com/structural-explainability/se-theory-coreference/blob/c5537923dd545682a85ee26da5e7c5bf8e8815c9/SE/Coreference.lean)
-- `formalized-papers-general`: [`SE/Coreference/ContextualCommitments.lean`](https://github.com/structural-explainability/se-theory-coreference/blob/c5537923dd545682a85ee26da5e7c5bf8e8815c9/SE/Coreference/ContextualCommitments.lean)
+- `formalized-papers-general`: [`SE.lean`](https://github.com/structural-explainability/se-theory-coreference/blob/f547eb2a39c86c09b071537fd88d72e2a0d05f64/SE.lean)
+- `formalized-papers-general`: [`SE/Coreference.lean`](https://github.com/structural-explainability/se-theory-coreference/blob/f547eb2a39c86c09b071537fd88d72e2a0d05f64/SE/Coreference.lean)
+- `formalized-papers-general`: [`SE/Coreference/ContextualCommitments.lean`](https://github.com/structural-explainability/se-theory-coreference/blob/f547eb2a39c86c09b071537fd88d72e2a0d05f64/SE/Coreference/ContextualCommitments.lean)
