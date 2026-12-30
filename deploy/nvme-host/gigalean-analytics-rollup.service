@@ -4,8 +4,8 @@ After=network-online.target
 
 [Service]
 Type=oneshot
-User=ricfulop
-Group=ricfulop
+User=root
+Group=root
 WorkingDirectory=/opt/gigalean
 Environment=PYTHONUNBUFFERED=1
 Environment=GIGALEAN_ANALYTICS_DB=/mnt/gigalean-data/analytics.db
