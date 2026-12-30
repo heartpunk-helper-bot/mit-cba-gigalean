@@ -2744,6 +2744,69 @@
       "proof_assistant": "lean4",
       "default_domain": "geometry-topology",
       "notes": "John Tripodo (hexagon:2612.00112v1): Causal Helly numbers in spacetime — de Sitter and Kasner formal models in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "carlok/six-exponentials-lean",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Carlo Perassi (PALOMAR-2026-11-22-000020): The six exponentials theorem (Lang 1966, Ramachandra 1968) in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "carlok/baker-linear-forms-lean",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Carlo Perassi (PALOMAR-2026-12-04-000041): Baker's theorem on linear forms in logarithms (via Bertrand–Masser 1980) in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "carlok/four-exponentials-trdeg-one-lean",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Carlo Perassi (PALOMAR-2026-11-28-000054): The four exponentials theorem in transcendence degree one (Waldschmidt 1973, Brownawell 1974) in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "carlok/roy-rank-bound-lean",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "number-theory",
+      "notes": "Carlo Perassi: Roy's rank bound for matrices of logarithms, with the strong six and five exponentials theorems in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "carlok/small-square-configurations-palomar",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "algebra",
+      "notes": "Carlo Perassi: Polynomial spaces with small square contain a 2x3 configuration (n-dim spaces of degree 2n-4 with dim F^2 <= 3n-3) in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "carlok/curve-symmetry-lean",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "algebraic-geometry",
+      "notes": "Carlo Perassi: Sharp symmetry bounds for real algebraic curves (Theorem 1 registered with Palomar) in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "carlok/sharp-symmetry-bounds-lean",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "algebraic-geometry",
+      "notes": "Carlo Perassi: Sharp symmetry bounds for real plane algebraic curves (Theorem 1) in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "carlok/moebius-transcendental-lean",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "algebraic-geometry",
+      "notes": "Carlo Perassi: The conjugation degree on the transcendental locus (archived Lean 4 repository, Apache-2.0)."
+    },
+    {
+      "full_name": "carlok/magma-1518-obstruction-lean",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "algebra",
+      "notes": "Carlo Perassi: One-generated (1518+3862)-magmas and an obstruction for constant-coefficient magma cohomology (ETP laws) in Lean 4 (Apache-2.0)."
     }
   ],
   "auto_discover": [
