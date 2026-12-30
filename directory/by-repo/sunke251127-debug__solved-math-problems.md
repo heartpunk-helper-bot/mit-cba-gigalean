@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e226c2e95f380e206cdf9f3807c6ef190f7c3fd8`
 - **Formal Proof Files:** `5,209` (out of `5,750` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sunke251127-debug__solved-math-problems.jsonl.gz` (38.2 KB)
-- **Upstream Git Size:** `112.77 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:13:26Z`
+- **Upstream Git Size:** `111.73 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T20:54:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

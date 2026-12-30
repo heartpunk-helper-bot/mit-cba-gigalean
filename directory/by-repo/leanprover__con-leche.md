@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanprover/con-leche
 - **Tier:** [`core-foundation`](../by-tier/core-foundation.md) | **Trust:** `verified_core` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `2899d8c104009e09bc8eca475e1e6467fdf9aa24`
+- **Pinned Commit (`master`):** `80cb2127a8f3c8682cf2e6df4715a0b0052b3506`
 - **Formal Proof Files:** `1,398` (out of `2,874` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__con-leche.jsonl.gz` (14.5 KB)
-- **Upstream Git Size:** `108.50 MB` | **Stars:** `239` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-27T17:26:39Z`
+- **Upstream Git Size:** `99.14 MB` | **Stars:** `239` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-29T15:40:36Z`
 - **Notes:** Official Lean FRO external Lean kernel checker with a formal proof of consistency.
 
 ## Agent Commands
@@ -54,21 +54,21 @@ python3 scripts/gigalean.py fetch leanprover/con-leche --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ConLeche/Driver/CompareModule.lean`](https://github.com/leanprover/con-leche/blob/2899d8c104009e09bc8eca475e1e6467fdf9aa24/ConLeche/Driver/CompareModule.lean)
-- `algebra`: [`ConLeche/Frontend/Olean/Group.lean`](https://github.com/leanprover/con-leche/blob/2899d8c104009e09bc8eca475e1e6467fdf9aa24/ConLeche/Frontend/Olean/Group.lean)
-- `algebra`: [`ConLeche/Frontend/Olean/Module.lean`](https://github.com/leanprover/con-leche/blob/2899d8c104009e09bc8eca475e1e6467fdf9aa24/ConLeche/Frontend/Olean/Module.lean)
-- `combinatorics`: [`ConLeche/Driver/Graph.lean`](https://github.com/leanprover/con-leche/blob/2899d8c104009e09bc8eca475e1e6467fdf9aa24/ConLeche/Driver/Graph.lean)
-- `combinatorics`: [`ConLeche/Verify/Driver/Graph.lean`](https://github.com/leanprover/con-leche/blob/2899d8c104009e09bc8eca475e1e6467fdf9aa24/ConLeche/Verify/Driver/Graph.lean)
-- `computer-science-verification`: [`ConLeche/Semantics/BasisRules.lean`](https://github.com/leanprover/con-leche/blob/2899d8c104009e09bc8eca475e1e6467fdf9aa24/ConLeche/Semantics/BasisRules.lean)
-- `computer-science-verification`: [`ConLeche/Semantics/BasisTypes.lean`](https://github.com/leanprover/con-leche/blob/2899d8c104009e09bc8eca475e1e6467fdf9aa24/ConLeche/Semantics/BasisTypes.lean)
-- `computer-science-verification`: [`ConLeche/Semantics/BasisTypesEq.lean`](https://github.com/leanprover/con-leche/blob/2899d8c104009e09bc8eca475e1e6467fdf9aa24/ConLeche/Semantics/BasisTypesEq.lean)
-- `geometry-topology`: [`ConLeche/Verify/Cached/KnotC.lean`](https://github.com/leanprover/con-leche/blob/2899d8c104009e09bc8eca475e1e6467fdf9aa24/ConLeche/Verify/Cached/KnotC.lean)
-- `geometry-topology`: [`ConLeche/Verify/Cached/KnotCongr.lean`](https://github.com/leanprover/con-leche/blob/2899d8c104009e09bc8eca475e1e6467fdf9aa24/ConLeche/Verify/Cached/KnotCongr.lean)
-- `geometry-topology`: [`ConLeche/Verify/Knot.lean`](https://github.com/leanprover/con-leche/blob/2899d8c104009e09bc8eca475e1e6467fdf9aa24/ConLeche/Verify/Knot.lean)
-- `information-game-theory`: [`tests/e2e/src/corner_mutual_redex_other.lean`](https://github.com/leanprover/con-leche/blob/2899d8c104009e09bc8eca475e1e6467fdf9aa24/tests/e2e/src/corner_mutual_redex_other.lean)
-- `information-game-theory`: [`tests/e2e/src/corner_mutual_redex_other_refl.lean`](https://github.com/leanprover/con-leche/blob/2899d8c104009e09bc8eca475e1e6467fdf9aa24/tests/e2e/src/corner_mutual_redex_other_refl.lean)
-- `information-game-theory`: [`tests/e2e/src/corner_mutual_redex_other_vanish.lean`](https://github.com/leanprover/con-leche/blob/2899d8c104009e09bc8eca475e1e6467fdf9aa24/tests/e2e/src/corner_mutual_redex_other_vanish.lean)
-- `logic-foundations`: [`ConLeche/SetTheory/Basic.lean`](https://github.com/leanprover/con-leche/blob/2899d8c104009e09bc8eca475e1e6467fdf9aa24/ConLeche/SetTheory/Basic.lean)
-- `logic-foundations`: [`ConLeche/SetTheory/Core.lean`](https://github.com/leanprover/con-leche/blob/2899d8c104009e09bc8eca475e1e6467fdf9aa24/ConLeche/SetTheory/Core.lean)
-- `logic-foundations`: [`ConLeche/SetTheory/Derive/Choice.lean`](https://github.com/leanprover/con-leche/blob/2899d8c104009e09bc8eca475e1e6467fdf9aa24/ConLeche/SetTheory/Derive/Choice.lean)
-- `number-theory`: [`ConLeche/Driver/Modular.lean`](https://github.com/leanprover/con-leche/blob/2899d8c104009e09bc8eca475e1e6467fdf9aa24/ConLeche/Driver/Modular.lean)
+- `algebra`: [`ConLeche/Driver/CompareModule.lean`](https://github.com/leanprover/con-leche/blob/80cb2127a8f3c8682cf2e6df4715a0b0052b3506/ConLeche/Driver/CompareModule.lean)
+- `algebra`: [`ConLeche/Frontend/Olean/Group.lean`](https://github.com/leanprover/con-leche/blob/80cb2127a8f3c8682cf2e6df4715a0b0052b3506/ConLeche/Frontend/Olean/Group.lean)
+- `algebra`: [`ConLeche/Frontend/Olean/Module.lean`](https://github.com/leanprover/con-leche/blob/80cb2127a8f3c8682cf2e6df4715a0b0052b3506/ConLeche/Frontend/Olean/Module.lean)
+- `combinatorics`: [`ConLeche/Driver/Graph.lean`](https://github.com/leanprover/con-leche/blob/80cb2127a8f3c8682cf2e6df4715a0b0052b3506/ConLeche/Driver/Graph.lean)
+- `combinatorics`: [`ConLeche/Verify/Driver/Graph.lean`](https://github.com/leanprover/con-leche/blob/80cb2127a8f3c8682cf2e6df4715a0b0052b3506/ConLeche/Verify/Driver/Graph.lean)
+- `computer-science-verification`: [`ConLeche/Semantics/BasisRules.lean`](https://github.com/leanprover/con-leche/blob/80cb2127a8f3c8682cf2e6df4715a0b0052b3506/ConLeche/Semantics/BasisRules.lean)
+- `computer-science-verification`: [`ConLeche/Semantics/BasisTypes.lean`](https://github.com/leanprover/con-leche/blob/80cb2127a8f3c8682cf2e6df4715a0b0052b3506/ConLeche/Semantics/BasisTypes.lean)
+- `computer-science-verification`: [`ConLeche/Semantics/BasisTypesEq.lean`](https://github.com/leanprover/con-leche/blob/80cb2127a8f3c8682cf2e6df4715a0b0052b3506/ConLeche/Semantics/BasisTypesEq.lean)
+- `geometry-topology`: [`ConLeche/Verify/Cached/KnotC.lean`](https://github.com/leanprover/con-leche/blob/80cb2127a8f3c8682cf2e6df4715a0b0052b3506/ConLeche/Verify/Cached/KnotC.lean)
+- `geometry-topology`: [`ConLeche/Verify/Cached/KnotCongr.lean`](https://github.com/leanprover/con-leche/blob/80cb2127a8f3c8682cf2e6df4715a0b0052b3506/ConLeche/Verify/Cached/KnotCongr.lean)
+- `geometry-topology`: [`ConLeche/Verify/Knot.lean`](https://github.com/leanprover/con-leche/blob/80cb2127a8f3c8682cf2e6df4715a0b0052b3506/ConLeche/Verify/Knot.lean)
+- `information-game-theory`: [`tests/e2e/src/corner_mutual_redex_other.lean`](https://github.com/leanprover/con-leche/blob/80cb2127a8f3c8682cf2e6df4715a0b0052b3506/tests/e2e/src/corner_mutual_redex_other.lean)
+- `information-game-theory`: [`tests/e2e/src/corner_mutual_redex_other_refl.lean`](https://github.com/leanprover/con-leche/blob/80cb2127a8f3c8682cf2e6df4715a0b0052b3506/tests/e2e/src/corner_mutual_redex_other_refl.lean)
+- `information-game-theory`: [`tests/e2e/src/corner_mutual_redex_other_vanish.lean`](https://github.com/leanprover/con-leche/blob/80cb2127a8f3c8682cf2e6df4715a0b0052b3506/tests/e2e/src/corner_mutual_redex_other_vanish.lean)
+- `logic-foundations`: [`ConLeche/SetTheory/Basic.lean`](https://github.com/leanprover/con-leche/blob/80cb2127a8f3c8682cf2e6df4715a0b0052b3506/ConLeche/SetTheory/Basic.lean)
+- `logic-foundations`: [`ConLeche/SetTheory/Core.lean`](https://github.com/leanprover/con-leche/blob/80cb2127a8f3c8682cf2e6df4715a0b0052b3506/ConLeche/SetTheory/Core.lean)
+- `logic-foundations`: [`ConLeche/SetTheory/Derive/Choice.lean`](https://github.com/leanprover/con-leche/blob/80cb2127a8f3c8682cf2e6df4715a0b0052b3506/ConLeche/SetTheory/Derive/Choice.lean)
+- `number-theory`: [`ConLeche/Driver/Modular.lean`](https://github.com/leanprover/con-leche/blob/80cb2127a8f3c8682cf2e6df4715a0b0052b3506/ConLeche/Driver/Modular.lean)

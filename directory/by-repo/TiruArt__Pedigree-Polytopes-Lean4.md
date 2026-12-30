@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c50be42874ed70f6b0230cab6211ac0a93567f51`
 - **Formal Proof Files:** `215` (out of `273` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TiruArt__Pedigree-Polytopes-Lean4.jsonl.gz` (3.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.87 MB` | **Stars:** `10` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-11-02T05:25:37Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

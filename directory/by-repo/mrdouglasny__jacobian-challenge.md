@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8ce1ec28aed1c78b3b39d0bae26e2858c82f5143`
 - **Formal Proof Files:** `870` (out of `1,337` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mrdouglasny__jacobian-challenge.jsonl.gz` (11.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `9.18 MB` | **Stars:** `16` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-10-30T12:52:28Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

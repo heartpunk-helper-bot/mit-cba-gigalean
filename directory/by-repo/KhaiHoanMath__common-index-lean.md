@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `393e5869dab529d4d6247335fefa873271140fe4`
 - **Formal Proof Files:** `1,214` (out of `1,223` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/KhaiHoanMath__common-index-lean.jsonl.gz` (11.3 KB)
-- **Upstream Git Size:** `10.38 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-29T12:11:04Z`
+- **Upstream Git Size:** `10.89 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-29T12:44:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

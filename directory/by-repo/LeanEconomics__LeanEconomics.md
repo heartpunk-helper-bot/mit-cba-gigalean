@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `08d482c46da7b4df57713fe3be6dfd68b247886d`
 - **Formal Proof Files:** `293` (out of `531` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LeanEconomics__LeanEconomics.jsonl.gz` (3.9 KB)
-- **Upstream Git Size:** `23.85 MB` | **Stars:** `55` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `23.85 MB` | **Stars:** `56` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-26T03:53:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

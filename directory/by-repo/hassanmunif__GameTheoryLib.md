@@ -1,12 +1,12 @@
 # hassanmunif/GameTheoryLib
 
-- **Upstream URL:** https://github.com/hassanmunif/GameTheoryLib
+- **Upstream URL:** https://github.com/GameTheoryLib/GameTheoryLib
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `14e5ef2ae340ed3217f4f0ebd57174c91c68904d`
-- **Formal Proof Files:** `401` (out of `555` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/hassanmunif__GameTheoryLib.jsonl.gz` (5.3 KB)
-- **Upstream Git Size:** `3.98 MB` | **Stars:** `14` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T11:49:50Z`
+- **Pinned Commit (`main`):** `6842d6d551bcee8bd7a607273cf5f84940603153`
+- **Formal Proof Files:** `402` (out of `575` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/hassanmunif__GameTheoryLib.jsonl.gz` (5.4 KB)
+- **Upstream Git Size:** `4.75 MB` | **Stars:** `19` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T23:10:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch hassanmunif/GameTheoryLib --dest .cache/checko
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`information-game-theory`](../by-domain/information-game-theory.md) | 235 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 236 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 99 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 30 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 30 |
@@ -42,26 +42,27 @@ python3 scripts/gigalean.py fetch hassanmunif/GameTheoryLib --dest .cache/checko
 | `computer-science-verification` | `GameTheoryLib` | 2 |
 | `combinatorics` | `GameTheoryLib` | 1 |
 | `information-game-theory` | `docbuild` | 1 |
+| `information-game-theory` | `scripts` | 1 |
 | `algebra` | `tests` | 1 |
 | `information-game-theory` | `website` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`tests/MeanFieldConsumer.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/14e5ef2ae340ed3217f4f0ebd57174c91c68904d/tests/MeanFieldConsumer.lean)
-- `combinatorics`: [`GameTheoryLib/NormalForm/Decomposition/FlowGraph.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/14e5ef2ae340ed3217f4f0ebd57174c91c68904d/GameTheoryLib/NormalForm/Decomposition/FlowGraph.lean)
-- `computer-science-verification`: [`GameTheoryLib/Repeated/Discounted/Automaton.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/14e5ef2ae340ed3217f4f0ebd57174c91c68904d/GameTheoryLib/Repeated/Discounted/Automaton.lean)
-- `computer-science-verification`: [`GameTheoryLib/Repeated/PrivateMonitoring/Automaton.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/14e5ef2ae340ed3217f4f0ebd57174c91c68904d/GameTheoryLib/Repeated/PrivateMonitoring/Automaton.lean)
-- `formalized-papers-general`: [`GameTheoryLib/Examples/Coalitional.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/14e5ef2ae340ed3217f4f0ebd57174c91c68904d/GameTheoryLib/Examples/Coalitional.lean)
-- `formalized-papers-general`: [`GameTheoryLib/Examples/Coalitional/Glove.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/14e5ef2ae340ed3217f4f0ebd57174c91c68904d/GameTheoryLib/Examples/Coalitional/Glove.lean)
-- `formalized-papers-general`: [`GameTheoryLib/Examples/Coalitional/Investment.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/14e5ef2ae340ed3217f4f0ebd57174c91c68904d/GameTheoryLib/Examples/Coalitional/Investment.lean)
-- `information-game-theory`: [`Audit.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/14e5ef2ae340ed3217f4f0ebd57174c91c68904d/Audit.lean)
-- `information-game-theory`: [`GameTheoryLib.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/14e5ef2ae340ed3217f4f0ebd57174c91c68904d/GameTheoryLib.lean)
-- `information-game-theory`: [`GameTheoryLib/Coalitional.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/14e5ef2ae340ed3217f4f0ebd57174c91c68904d/GameTheoryLib/Coalitional.lean)
-- `number-theory`: [`GameTheoryLib/MathlibExtras/QuadraticOptimization.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/14e5ef2ae340ed3217f4f0ebd57174c91c68904d/GameTheoryLib/MathlibExtras/QuadraticOptimization.lean)
-- `number-theory`: [`GameTheoryLib/NormalForm/ZeroSum/Quadratic.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/14e5ef2ae340ed3217f4f0ebd57174c91c68904d/GameTheoryLib/NormalForm/ZeroSum/Quadratic.lean)
-- `number-theory`: [`GameTheoryLib/NormalForm/ZeroSum/StateQuadratic.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/14e5ef2ae340ed3217f4f0ebd57174c91c68904d/GameTheoryLib/NormalForm/ZeroSum/StateQuadratic.lean)
-- `optimization-numerical`: [`GameTheoryLib/Coalitional/Convex.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/14e5ef2ae340ed3217f4f0ebd57174c91c68904d/GameTheoryLib/Coalitional/Convex.lean)
-- `optimization-numerical`: [`GameTheoryLib/Dynamic/FeedbackNash.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/14e5ef2ae340ed3217f4f0ebd57174c91c68904d/GameTheoryLib/Dynamic/FeedbackNash.lean)
-- `optimization-numerical`: [`GameTheoryLib/Dynamic/LQ/Nash.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/14e5ef2ae340ed3217f4f0ebd57174c91c68904d/GameTheoryLib/Dynamic/LQ/Nash.lean)
-- `probability-statistics`: [`GameTheoryLib/MathlibExtras/Hoeffding.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/14e5ef2ae340ed3217f4f0ebd57174c91c68904d/GameTheoryLib/MathlibExtras/Hoeffding.lean)
-- `probability-statistics`: [`GameTheoryLib/MathlibExtras/MarkovLimit.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/14e5ef2ae340ed3217f4f0ebd57174c91c68904d/GameTheoryLib/MathlibExtras/MarkovLimit.lean)
+- `algebra`: [`tests/MeanFieldConsumer.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/6842d6d551bcee8bd7a607273cf5f84940603153/tests/MeanFieldConsumer.lean)
+- `combinatorics`: [`GameTheoryLib/NormalForm/Decomposition/FlowGraph.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/6842d6d551bcee8bd7a607273cf5f84940603153/GameTheoryLib/NormalForm/Decomposition/FlowGraph.lean)
+- `computer-science-verification`: [`GameTheoryLib/Repeated/Discounted/Automaton.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/6842d6d551bcee8bd7a607273cf5f84940603153/GameTheoryLib/Repeated/Discounted/Automaton.lean)
+- `computer-science-verification`: [`GameTheoryLib/Repeated/PrivateMonitoring/Automaton.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/6842d6d551bcee8bd7a607273cf5f84940603153/GameTheoryLib/Repeated/PrivateMonitoring/Automaton.lean)
+- `formalized-papers-general`: [`GameTheoryLib/Examples/Coalitional.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/6842d6d551bcee8bd7a607273cf5f84940603153/GameTheoryLib/Examples/Coalitional.lean)
+- `formalized-papers-general`: [`GameTheoryLib/Examples/Coalitional/Glove.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/6842d6d551bcee8bd7a607273cf5f84940603153/GameTheoryLib/Examples/Coalitional/Glove.lean)
+- `formalized-papers-general`: [`GameTheoryLib/Examples/Coalitional/Investment.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/6842d6d551bcee8bd7a607273cf5f84940603153/GameTheoryLib/Examples/Coalitional/Investment.lean)
+- `information-game-theory`: [`Audit.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/6842d6d551bcee8bd7a607273cf5f84940603153/Audit.lean)
+- `information-game-theory`: [`GameTheoryLib.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/6842d6d551bcee8bd7a607273cf5f84940603153/GameTheoryLib.lean)
+- `information-game-theory`: [`GameTheoryLib/Coalitional.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/6842d6d551bcee8bd7a607273cf5f84940603153/GameTheoryLib/Coalitional.lean)
+- `number-theory`: [`GameTheoryLib/MathlibExtras/QuadraticOptimization.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/6842d6d551bcee8bd7a607273cf5f84940603153/GameTheoryLib/MathlibExtras/QuadraticOptimization.lean)
+- `number-theory`: [`GameTheoryLib/NormalForm/ZeroSum/Quadratic.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/6842d6d551bcee8bd7a607273cf5f84940603153/GameTheoryLib/NormalForm/ZeroSum/Quadratic.lean)
+- `number-theory`: [`GameTheoryLib/NormalForm/ZeroSum/StateQuadratic.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/6842d6d551bcee8bd7a607273cf5f84940603153/GameTheoryLib/NormalForm/ZeroSum/StateQuadratic.lean)
+- `optimization-numerical`: [`GameTheoryLib/Coalitional/Convex.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/6842d6d551bcee8bd7a607273cf5f84940603153/GameTheoryLib/Coalitional/Convex.lean)
+- `optimization-numerical`: [`GameTheoryLib/Dynamic/FeedbackNash.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/6842d6d551bcee8bd7a607273cf5f84940603153/GameTheoryLib/Dynamic/FeedbackNash.lean)
+- `optimization-numerical`: [`GameTheoryLib/Dynamic/LQ/Nash.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/6842d6d551bcee8bd7a607273cf5f84940603153/GameTheoryLib/Dynamic/LQ/Nash.lean)
+- `probability-statistics`: [`GameTheoryLib/MathlibExtras/Hoeffding.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/6842d6d551bcee8bd7a607273cf5f84940603153/GameTheoryLib/MathlibExtras/Hoeffding.lean)
+- `probability-statistics`: [`GameTheoryLib/MathlibExtras/MarkovLimit.lean`](https://github.com/hassanmunif/GameTheoryLib/blob/6842d6d551bcee8bd7a607273cf5f84940603153/GameTheoryLib/MathlibExtras/MarkovLimit.lean)

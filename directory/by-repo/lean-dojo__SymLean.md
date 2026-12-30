@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7cf58b8f07d1ecc87f8a13dc2e25d1b1deb05d47`
 - **Formal Proof Files:** `818` (out of `1,193` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-dojo__SymLean.jsonl.gz` (10.2 KB)
-- **Upstream Git Size:** `6.05 MB` | **Stars:** `33` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `6.05 MB` | **Stars:** `34` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-23T02:23:04Z`
 - **Notes:** LeanDojo LeanPDE companion repository for symbolic PDE reasoning and formalization in Lean 4 (leandojo.org/leanpde.html).
 

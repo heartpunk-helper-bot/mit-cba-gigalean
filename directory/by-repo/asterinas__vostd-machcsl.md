@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ba776473adf2d34fa4640548908ceea4c81ac4b5`
 - **Formal Proof Files:** `1,637` (out of `1,662` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/asterinas__vostd-machcsl.jsonl.gz` (16.1 KB)
-- **Upstream Git Size:** `5.46 MB` | **Stars:** `2` | **License:** `MPL-2.0`
-- **Lean Toolchain:** `leanprover/lean4:stable` | **Last Pushed:** `2026-12-29T07:02:35Z`
+- **Upstream Git Size:** `6.04 MB` | **Stars:** `2` | **License:** `MPL-2.0`
+- **Lean Toolchain:** `leanprover/lean4:stable` | **Last Pushed:** `2026-12-29T15:35:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

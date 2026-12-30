@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c9ae47f650d70fb0b5f43de01e9025e45279cd71`
 - **Formal Proof Files:** `849` (out of `3,384` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tao3k__agent-semantic-protocols.jsonl.gz` (13.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `11.22 MB` | **Stars:** `5` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-27T10:53:59Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,27 +2,27 @@
 
 GPU/PTX kernel verification, verified neural networks, autograd, tensor compilers, and tensor networks.
 
-- **Total Formal Files:** `295,520`
-- **Contributing Repositories:** `1489`
+- **Total Formal Files:** `296,061`
+- **Contributing Repositories:** `1523`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain tensors-ml-gpu`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 59,558 | 122,168 | `9962652a` |
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 26,915 | 83,435 | `7b33b777` |
+| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 59,846 | 122,853 | `30a6e437` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 26,915 | 83,435 | `fa286995` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 26,860 | 228,491 | `a41915e0` |
 | [`joangorting/lean-danish-law`](../by-repo/joangorting__lean-danish-law.md) | 16,479 | 16,611 | `da4d744d` |
-| [`kumori-ai/sparebrains`](../by-repo/kumori-ai__sparebrains.md) | 9,735 | 12,710 | `46d5e87f` |
+| [`kumori-ai/sparebrains`](../by-repo/kumori-ai__sparebrains.md) | 9,735 | 12,710 | `3aa062ba` |
 | [`opencompl/lean-mlir`](../by-repo/opencompl__lean-mlir.md) | 9,446 | 9,449 | `b8c4a771` |
 | [`tejasvi/romanoff-constant`](../by-repo/tejasvi__romanoff-constant.md) | 8,567 | 8,567 | `f3615de1` |
-| [`builtin-pb/Lachesis`](../by-repo/builtin-pb__Lachesis.md) | 7,975 | 8,650 | `c21280b0` |
+| [`builtin-pb/Lachesis`](../by-repo/builtin-pb__Lachesis.md) | 7,975 | 8,650 | `1da3c375` |
 | [`lexifina/lean-tax-models`](../by-repo/lexifina__lean-tax-models.md) | 6,370 | 6,515 | `a72b5136` |
 | [`TensorLean/TensorLean.proof`](../by-repo/TensorLean__TensorLean.proof.md) | 6,347 | 6,349 | `948dc9e9` |
 | [`kaminskypavel/lean-israeli-law`](../by-repo/kaminskypavel__lean-israeli-law.md) | 6,248 | 6,248 | `f2595bb0` |
 | [`qinz1yang/PaperLean`](../by-repo/qinz1yang__PaperLean.md) | 5,053 | 7,775 | `3caabda9` |
-| [`umpolungfish/p4rakernel`](../by-repo/umpolungfish__p4rakernel.md) | 4,005 | 11,211 | `2eae5b8b` |
-| [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 3,883 | 3,935 | `3c6aa89a` |
+| [`umpolungfish/p4rakernel`](../by-repo/umpolungfish__p4rakernel.md) | 4,013 | 11,233 | `dace587d` |
+| [`LionSR/TNLean`](../by-repo/LionSR__TNLean.md) | 3,919 | 3,971 | `7714bf88` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 3,745 | 93,940 | `0c663552` |
 | [`pmaronow/sk-mean-bias-palomar`](../by-repo/pmaronow__sk-mean-bias-palomar.md) | 3,263 | 4,634 | `7601a9d5` |
 | [`eth-sri/leanlean-october`](../by-repo/eth-sri__leanlean-october.md) | 3,180 | 245,521 | `70697f20` |
@@ -34,8 +34,8 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | Subarea / Package | Files |
 |---|---:|
 | `Silmaril` | 26,195 |
-| `Ports` | 25,247 |
-| `intake` | 21,542 |
+| `Ports` | 25,118 |
+| `intake` | 21,532 |
 | `Certificates` | 17,348 |
 | `DkLaw` | 16,389 |
 | `CFSG` | 11,082 |
@@ -43,16 +43,16 @@ GPU/PTX kernel verification, verified neural networks, autograd, tensor compiler
 | `SSA` | 9,253 |
 | `lean_u3g_kernel` | 8,567 |
 | `Lachesis` | 7,975 |
-| `tests` | 7,692 |
+| `tests` | 7,696 |
 | `global` | 6,288 |
 | `Book` | 6,245 |
-| `formal` | 5,574 |
-| `Theorems` | 4,544 |
-| `Solutions` | 4,191 |
-| `Vendor` | 4,019 |
-| `TNLean` | 3,882 |
-| `proofs` | 3,639 |
-| `p4ramill` | 2,887 |
+| `formal` | 5,607 |
+| `Theorems` | 4,543 |
+| `Vendor` | 4,448 |
+| `Solutions` | 4,190 |
+| `TNLean` | 3,918 |
+| `proofs` | 3,693 |
+| `p4ramill` | 2,895 |
 
 ## Sample Indexed Modules
 

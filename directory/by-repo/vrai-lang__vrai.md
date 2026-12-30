@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/vrai-lang/vrai
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f7b0d05fa351060f241ccf087facc7955e9cd5f6`
-- **Formal Proof Files:** `2,292` (out of `8,001` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `2ecde444c4433ff89ae30300d783926f29c7fa11`
+- **Formal Proof Files:** `2,292` (out of `8,115` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/vrai-lang__vrai.jsonl.gz` (23.9 KB)
-- **Upstream Git Size:** `75.03 MB` | **Stars:** `4` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:12:03Z`
+- **Upstream Git Size:** `75.59 MB` | **Stars:** `4` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T23:55:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -52,21 +52,21 @@ python3 scripts/gigalean.py fetch vrai-lang/vrai --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/Composed/Composed/Examples/TokenRing.lean`](https://github.com/vrai-lang/vrai/blob/f7b0d05fa351060f241ccf087facc7955e9cd5f6/formal/Composed/Composed/Examples/TokenRing.lean)
-- `algebra`: [`formal/Composed/Composed/Examples/TokenRingDrivers.lean`](https://github.com/vrai-lang/vrai/blob/f7b0d05fa351060f241ccf087facc7955e9cd5f6/formal/Composed/Composed/Examples/TokenRingDrivers.lean)
-- `algebra`: [`formal/Discipline/Discipline/BridgeTokenRing.lean`](https://github.com/vrai-lang/vrai/blob/f7b0d05fa351060f241ccf087facc7955e9cd5f6/formal/Discipline/Discipline/BridgeTokenRing.lean)
-- `combinatorics`: [`formal/Composed/Composed/DecideGraph.lean`](https://github.com/vrai-lang/vrai/blob/f7b0d05fa351060f241ccf087facc7955e9cd5f6/formal/Composed/Composed/DecideGraph.lean)
-- `combinatorics`: [`formal/experimental/f0/F0Graph.lean`](https://github.com/vrai-lang/vrai/blob/f7b0d05fa351060f241ccf087facc7955e9cd5f6/formal/experimental/f0/F0Graph.lean)
-- `combinatorics`: [`formal/experimental/f0029/InstanceRustGraph.lean`](https://github.com/vrai-lang/vrai/blob/f7b0d05fa351060f241ccf087facc7955e9cd5f6/formal/experimental/f0029/InstanceRustGraph.lean)
-- `computer-science-verification`: [`formal/experimental/semantics/SemCheck.lean`](https://github.com/vrai-lang/vrai/blob/f7b0d05fa351060f241ccf087facc7955e9cd5f6/formal/experimental/semantics/SemCheck.lean)
-- `computer-science-verification`: [`formal/experimental/semantics/SemCorrupt.lean`](https://github.com/vrai-lang/vrai/blob/f7b0d05fa351060f241ccf087facc7955e9cd5f6/formal/experimental/semantics/SemCorrupt.lean)
-- `computer-science-verification`: [`formal/experimental/semantics/SemDomain.lean`](https://github.com/vrai-lang/vrai/blob/f7b0d05fa351060f241ccf087facc7955e9cd5f6/formal/experimental/semantics/SemDomain.lean)
-- `formalized-papers-general`: [`ci/rules/translator_terms.lean`](https://github.com/vrai-lang/vrai/blob/f7b0d05fa351060f241ccf087facc7955e9cd5f6/ci/rules/translator_terms.lean)
-- `formalized-papers-general`: [`formal/Cert/Cert.lean`](https://github.com/vrai-lang/vrai/blob/f7b0d05fa351060f241ccf087facc7955e9cd5f6/formal/Cert/Cert.lean)
-- `formalized-papers-general`: [`formal/Cert/Cert/Backward.lean`](https://github.com/vrai-lang/vrai/blob/f7b0d05fa351060f241ccf087facc7955e9cd5f6/formal/Cert/Cert/Backward.lean)
-- `hardware-circuits-zk`: [`formal/Pipeline/ChoiceAgreement.lean`](https://github.com/vrai-lang/vrai/blob/f7b0d05fa351060f241ccf087facc7955e9cd5f6/formal/Pipeline/ChoiceAgreement.lean)
-- `hardware-circuits-zk`: [`formal/Pipeline/Main.lean`](https://github.com/vrai-lang/vrai/blob/f7b0d05fa351060f241ccf087facc7955e9cd5f6/formal/Pipeline/Main.lean)
-- `hardware-circuits-zk`: [`formal/Pipeline/Pipeline.lean`](https://github.com/vrai-lang/vrai/blob/f7b0d05fa351060f241ccf087facc7955e9cd5f6/formal/Pipeline/Pipeline.lean)
-- `information-game-theory`: [`formal/experimental/independence/SpecializationGeneralCapacity.lean`](https://github.com/vrai-lang/vrai/blob/f7b0d05fa351060f241ccf087facc7955e9cd5f6/formal/experimental/independence/SpecializationGeneralCapacity.lean)
-- `linear-representation`: [`formal/experimental/independence/SpecializationDiscoveryMatrix.lean`](https://github.com/vrai-lang/vrai/blob/f7b0d05fa351060f241ccf087facc7955e9cd5f6/formal/experimental/independence/SpecializationDiscoveryMatrix.lean)
-- `logic-foundations`: [`formal/experimental/f0029/FamilyLogic.lean`](https://github.com/vrai-lang/vrai/blob/f7b0d05fa351060f241ccf087facc7955e9cd5f6/formal/experimental/f0029/FamilyLogic.lean)
+- `algebra`: [`formal/Composed/Composed/Examples/TokenRing.lean`](https://github.com/vrai-lang/vrai/blob/2ecde444c4433ff89ae30300d783926f29c7fa11/formal/Composed/Composed/Examples/TokenRing.lean)
+- `algebra`: [`formal/Composed/Composed/Examples/TokenRingDrivers.lean`](https://github.com/vrai-lang/vrai/blob/2ecde444c4433ff89ae30300d783926f29c7fa11/formal/Composed/Composed/Examples/TokenRingDrivers.lean)
+- `algebra`: [`formal/Discipline/Discipline/BridgeTokenRing.lean`](https://github.com/vrai-lang/vrai/blob/2ecde444c4433ff89ae30300d783926f29c7fa11/formal/Discipline/Discipline/BridgeTokenRing.lean)
+- `combinatorics`: [`formal/Composed/Composed/DecideGraph.lean`](https://github.com/vrai-lang/vrai/blob/2ecde444c4433ff89ae30300d783926f29c7fa11/formal/Composed/Composed/DecideGraph.lean)
+- `combinatorics`: [`formal/experimental/f0/F0Graph.lean`](https://github.com/vrai-lang/vrai/blob/2ecde444c4433ff89ae30300d783926f29c7fa11/formal/experimental/f0/F0Graph.lean)
+- `combinatorics`: [`formal/experimental/f0029/InstanceRustGraph.lean`](https://github.com/vrai-lang/vrai/blob/2ecde444c4433ff89ae30300d783926f29c7fa11/formal/experimental/f0029/InstanceRustGraph.lean)
+- `computer-science-verification`: [`formal/experimental/semantics/SemCheck.lean`](https://github.com/vrai-lang/vrai/blob/2ecde444c4433ff89ae30300d783926f29c7fa11/formal/experimental/semantics/SemCheck.lean)
+- `computer-science-verification`: [`formal/experimental/semantics/SemCorrupt.lean`](https://github.com/vrai-lang/vrai/blob/2ecde444c4433ff89ae30300d783926f29c7fa11/formal/experimental/semantics/SemCorrupt.lean)
+- `computer-science-verification`: [`formal/experimental/semantics/SemDomain.lean`](https://github.com/vrai-lang/vrai/blob/2ecde444c4433ff89ae30300d783926f29c7fa11/formal/experimental/semantics/SemDomain.lean)
+- `formalized-papers-general`: [`ci/rules/translator_terms.lean`](https://github.com/vrai-lang/vrai/blob/2ecde444c4433ff89ae30300d783926f29c7fa11/ci/rules/translator_terms.lean)
+- `formalized-papers-general`: [`formal/Cert/Cert.lean`](https://github.com/vrai-lang/vrai/blob/2ecde444c4433ff89ae30300d783926f29c7fa11/formal/Cert/Cert.lean)
+- `formalized-papers-general`: [`formal/Cert/Cert/Backward.lean`](https://github.com/vrai-lang/vrai/blob/2ecde444c4433ff89ae30300d783926f29c7fa11/formal/Cert/Cert/Backward.lean)
+- `hardware-circuits-zk`: [`formal/Pipeline/ChoiceAgreement.lean`](https://github.com/vrai-lang/vrai/blob/2ecde444c4433ff89ae30300d783926f29c7fa11/formal/Pipeline/ChoiceAgreement.lean)
+- `hardware-circuits-zk`: [`formal/Pipeline/Main.lean`](https://github.com/vrai-lang/vrai/blob/2ecde444c4433ff89ae30300d783926f29c7fa11/formal/Pipeline/Main.lean)
+- `hardware-circuits-zk`: [`formal/Pipeline/Pipeline.lean`](https://github.com/vrai-lang/vrai/blob/2ecde444c4433ff89ae30300d783926f29c7fa11/formal/Pipeline/Pipeline.lean)
+- `information-game-theory`: [`formal/experimental/independence/SpecializationGeneralCapacity.lean`](https://github.com/vrai-lang/vrai/blob/2ecde444c4433ff89ae30300d783926f29c7fa11/formal/experimental/independence/SpecializationGeneralCapacity.lean)
+- `linear-representation`: [`formal/experimental/independence/SpecializationDiscoveryMatrix.lean`](https://github.com/vrai-lang/vrai/blob/2ecde444c4433ff89ae30300d783926f29c7fa11/formal/experimental/independence/SpecializationDiscoveryMatrix.lean)
+- `logic-foundations`: [`formal/experimental/f0029/FamilyLogic.lean`](https://github.com/vrai-lang/vrai/blob/2ecde444c4433ff89ae30300d783926f29c7fa11/formal/experimental/f0029/FamilyLogic.lean)

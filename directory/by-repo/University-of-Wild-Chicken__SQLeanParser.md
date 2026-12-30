@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb`
 - **Formal Proof Files:** `1,696` (out of `7,710` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/University-of-Wild-Chicken__SQLeanParser.jsonl.gz` (18.1 KB)
-- **Upstream Git Size:** `45.65 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `31.24 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-29T12:07:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

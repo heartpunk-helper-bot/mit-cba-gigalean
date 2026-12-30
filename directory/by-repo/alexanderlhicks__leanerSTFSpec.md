@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/alexanderlhicks/leanerSTFSpec
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f3578a90bef0e94ffb11ac60eb397e2d034b4a71`
+- **Pinned Commit (`main`):** `5197c3668bcc80cbacd53754efae3ebaf86b607d`
 - **Formal Proof Files:** `976` (out of `1,251` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alexanderlhicks__leanerSTFSpec.jsonl.gz` (11.3 KB)
-- **Upstream Git Size:** `18.85 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T09:10:19Z`
+- **Upstream Git Size:** `19.38 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-30T00:22:55Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -50,21 +50,21 @@ python3 scripts/gigalean.py fetch alexanderlhicks/leanerSTFSpec --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`STFSpec/Codec/SszMixInActiveFields.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/f3578a90bef0e94ffb11ac60eb397e2d034b4a71/STFSpec/Codec/SszMixInActiveFields.lean)
-- `algebra`: [`STFSpec/Conformance/Codec/SszMixInActiveFieldsCallerProofs.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/f3578a90bef0e94ffb11ac60eb397e2d034b4a71/STFSpec/Conformance/Codec/SszMixInActiveFieldsCallerProofs.lean)
-- `algebra`: [`STFSpec/Conformance/Codec/SszMixInActiveFieldsControls.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/f3578a90bef0e94ffb11ac60eb397e2d034b4a71/STFSpec/Conformance/Codec/SszMixInActiveFieldsControls.lean)
-- `combinatorics`: [`STFSpec/Conformance/Hash/KeccakPermutationCallerProofs.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/f3578a90bef0e94ffb11ac60eb397e2d034b4a71/STFSpec/Conformance/Hash/KeccakPermutationCallerProofs.lean)
-- `combinatorics`: [`STFSpec/Conformance/Hash/KeccakPermutationGuards.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/f3578a90bef0e94ffb11ac60eb397e2d034b4a71/STFSpec/Conformance/Hash/KeccakPermutationGuards.lean)
-- `combinatorics`: [`STFSpec/Hash/KeccakPermutation.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/f3578a90bef0e94ffb11ac60eb397e2d034b4a71/STFSpec/Hash/KeccakPermutation.lean)
-- `computer-science-verification`: [`STFSpec/Block/BlockAccessListHash.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/f3578a90bef0e94ffb11ac60eb397e2d034b4a71/STFSpec/Block/BlockAccessListHash.lean)
-- `computer-science-verification`: [`STFSpec/Block/RequestsHash.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/f3578a90bef0e94ffb11ac60eb397e2d034b4a71/STFSpec/Block/RequestsHash.lean)
-- `computer-science-verification`: [`STFSpec/Codec/SszZeroHash.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/f3578a90bef0e94ffb11ac60eb397e2d034b4a71/STFSpec/Codec/SszZeroHash.lean)
-- `formalized-papers-general`: [`STFSpec/Base.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/f3578a90bef0e94ffb11ac60eb397e2d034b4a71/STFSpec/Base.lean)
-- `formalized-papers-general`: [`STFSpec/Base/Bytes.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/f3578a90bef0e94ffb11ac60eb397e2d034b4a71/STFSpec/Base/Bytes.lean)
-- `formalized-papers-general`: [`STFSpec/Base/BytesOrder.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/f3578a90bef0e94ffb11ac60eb397e2d034b4a71/STFSpec/Base/BytesOrder.lean)
-- `hardware-circuits-zk`: [`STFSpec/Commit/Lookup.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/f3578a90bef0e94ffb11ac60eb397e2d034b4a71/STFSpec/Commit/Lookup.lean)
-- `hardware-circuits-zk`: [`STFSpec/Conformance/Commit/LookupCallerProofs.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/f3578a90bef0e94ffb11ac60eb397e2d034b4a71/STFSpec/Conformance/Commit/LookupCallerProofs.lean)
-- `hardware-circuits-zk`: [`STFSpec/Conformance/Commit/LookupGuards.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/f3578a90bef0e94ffb11ac60eb397e2d034b4a71/STFSpec/Conformance/Commit/LookupGuards.lean)
-- `information-game-theory`: [`STFSpec/Conformance/Vm/Core/BlockGasCapacityControls.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/f3578a90bef0e94ffb11ac60eb397e2d034b4a71/STFSpec/Conformance/Vm/Core/BlockGasCapacityControls.lean)
-- `information-game-theory`: [`STFSpec/Vm/Core/BlockGasCapacity.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/f3578a90bef0e94ffb11ac60eb397e2d034b4a71/STFSpec/Vm/Core/BlockGasCapacity.lean)
-- `measure-dynamics`: [`STFSpec/Vm/Instructions/ControlFlow.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/f3578a90bef0e94ffb11ac60eb397e2d034b4a71/STFSpec/Vm/Instructions/ControlFlow.lean)
+- `algebra`: [`STFSpec/Codec/SszMixInActiveFields.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/5197c3668bcc80cbacd53754efae3ebaf86b607d/STFSpec/Codec/SszMixInActiveFields.lean)
+- `algebra`: [`STFSpec/Conformance/Codec/SszMixInActiveFieldsCallerProofs.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/5197c3668bcc80cbacd53754efae3ebaf86b607d/STFSpec/Conformance/Codec/SszMixInActiveFieldsCallerProofs.lean)
+- `algebra`: [`STFSpec/Conformance/Codec/SszMixInActiveFieldsControls.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/5197c3668bcc80cbacd53754efae3ebaf86b607d/STFSpec/Conformance/Codec/SszMixInActiveFieldsControls.lean)
+- `combinatorics`: [`STFSpec/Conformance/Hash/KeccakPermutationCallerProofs.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/5197c3668bcc80cbacd53754efae3ebaf86b607d/STFSpec/Conformance/Hash/KeccakPermutationCallerProofs.lean)
+- `combinatorics`: [`STFSpec/Conformance/Hash/KeccakPermutationGuards.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/5197c3668bcc80cbacd53754efae3ebaf86b607d/STFSpec/Conformance/Hash/KeccakPermutationGuards.lean)
+- `combinatorics`: [`STFSpec/Hash/KeccakPermutation.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/5197c3668bcc80cbacd53754efae3ebaf86b607d/STFSpec/Hash/KeccakPermutation.lean)
+- `computer-science-verification`: [`STFSpec/Block/BlockAccessListHash.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/5197c3668bcc80cbacd53754efae3ebaf86b607d/STFSpec/Block/BlockAccessListHash.lean)
+- `computer-science-verification`: [`STFSpec/Block/RequestsHash.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/5197c3668bcc80cbacd53754efae3ebaf86b607d/STFSpec/Block/RequestsHash.lean)
+- `computer-science-verification`: [`STFSpec/Codec/SszZeroHash.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/5197c3668bcc80cbacd53754efae3ebaf86b607d/STFSpec/Codec/SszZeroHash.lean)
+- `formalized-papers-general`: [`STFSpec/Base.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/5197c3668bcc80cbacd53754efae3ebaf86b607d/STFSpec/Base.lean)
+- `formalized-papers-general`: [`STFSpec/Base/Bytes.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/5197c3668bcc80cbacd53754efae3ebaf86b607d/STFSpec/Base/Bytes.lean)
+- `formalized-papers-general`: [`STFSpec/Base/BytesOrder.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/5197c3668bcc80cbacd53754efae3ebaf86b607d/STFSpec/Base/BytesOrder.lean)
+- `hardware-circuits-zk`: [`STFSpec/Commit/Lookup.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/5197c3668bcc80cbacd53754efae3ebaf86b607d/STFSpec/Commit/Lookup.lean)
+- `hardware-circuits-zk`: [`STFSpec/Conformance/Commit/LookupCallerProofs.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/5197c3668bcc80cbacd53754efae3ebaf86b607d/STFSpec/Conformance/Commit/LookupCallerProofs.lean)
+- `hardware-circuits-zk`: [`STFSpec/Conformance/Commit/LookupGuards.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/5197c3668bcc80cbacd53754efae3ebaf86b607d/STFSpec/Conformance/Commit/LookupGuards.lean)
+- `information-game-theory`: [`STFSpec/Conformance/Vm/Core/BlockGasCapacityControls.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/5197c3668bcc80cbacd53754efae3ebaf86b607d/STFSpec/Conformance/Vm/Core/BlockGasCapacityControls.lean)
+- `information-game-theory`: [`STFSpec/Vm/Core/BlockGasCapacity.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/5197c3668bcc80cbacd53754efae3ebaf86b607d/STFSpec/Vm/Core/BlockGasCapacity.lean)
+- `measure-dynamics`: [`STFSpec/Vm/Instructions/ControlFlow.lean`](https://github.com/alexanderlhicks/leanerSTFSpec/blob/5197c3668bcc80cbacd53754efae3ebaf86b607d/STFSpec/Vm/Instructions/ControlFlow.lean)

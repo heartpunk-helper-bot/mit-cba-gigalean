@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1f18584874b4cd5256baf3263b8eeef5383c4d37`
 - **Formal Proof Files:** `1,408` (out of `11,463` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bio-ontology-research-group__lean-semantic-web.jsonl.gz` (14.4 KB)
-- **Upstream Git Size:** `22.00 MB` | **Stars:** `5` | **License:** `BSD-3-Clause`
+- **Upstream Git Size:** `22.00 MB` | **Stars:** `7` | **License:** `BSD-3-Clause`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T08:44:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

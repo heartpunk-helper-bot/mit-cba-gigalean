@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `9a1b8963da1e9669ce60034a7fa761ea9593bc2c`
 - **Formal Proof Files:** `340` (out of `385` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FormalizedFormalLogic__Foundation.jsonl.gz` (4.4 KB)
-- **Upstream Git Size:** `12.00 MB` | **Stars:** `309` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T02:25:12Z`
+- **Upstream Git Size:** `11.88 MB` | **Stars:** `309` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T22:09:17Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

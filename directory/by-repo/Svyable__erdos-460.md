@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b8239c46c9c78dba60356739499300e62af9ea51`
 - **Formal Proof Files:** `347` (out of `1,163` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Svyable__erdos-460.jsonl.gz` (5.6 KB)
-- **Upstream Git Size:** `12.75 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T21:39:54Z`
+- **Upstream Git Size:** `12.89 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T17:24:18Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős 460(ii): Nondivergence of the proper-only reciprocal sum.
 
 ## Agent Commands

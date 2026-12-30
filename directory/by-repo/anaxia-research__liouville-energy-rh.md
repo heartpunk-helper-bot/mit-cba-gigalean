@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `4b02c0170e75f458e40a962e54f8792d3fdef2b8`
 - **Formal Proof Files:** `5,871` (out of `6,142` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anaxia-research__liouville-energy-rh.jsonl.gz` (65.1 KB)
-- **Upstream Git Size:** `33.43 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `33.43 MB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-29T08:01:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

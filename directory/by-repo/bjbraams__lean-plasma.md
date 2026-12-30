@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3135e068696ce82073ad10ccc38c8893dd79f6a9`
 - **Formal Proof Files:** `368` (out of `440` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bjbraams__lean-plasma.jsonl.gz` (6.1 KB)
-- **Upstream Git Size:** `6.32 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `6.39 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T12:00:53Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Physlib).
 

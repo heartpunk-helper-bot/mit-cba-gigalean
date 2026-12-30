@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/scottnarmstrong/QED-dev
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1f0e2348918f1e4508462617dfe7503103e874d5`
-- **Formal Proof Files:** `15,915` (out of `16,675` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/scottnarmstrong__QED-dev.jsonl.gz` (139.1 KB)
-- **Upstream Git Size:** `188.17 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T12:15:26Z`
+- **Pinned Commit (`main`):** `f4c8f167e036dfa9bfe5002f1fe06c925c59d0d3`
+- **Formal Proof Files:** `15,944` (out of `16,705` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/scottnarmstrong__QED-dev.jsonl.gz` (139.4 KB)
+- **Upstream Git Size:** `1.77 GB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T20:03:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,11 +18,11 @@ python3 scripts/gigalean.py fetch scottnarmstrong/QED-dev --dest .cache/checkout
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 13,345 |
-| [`algebra`](../by-domain/algebra.md) | 1,760 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 13,354 |
+| [`algebra`](../by-domain/algebra.md) | 1,779 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 232 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 119 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 87 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 88 |
 | [`analysis`](../by-domain/analysis.md) | 68 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 66 |
 | [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 62 |
@@ -38,11 +38,11 @@ python3 scripts/gigalean.py fetch scottnarmstrong/QED-dev --dest .cache/checkout
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `QED` | 13,339 |
-| `algebra` | `QED` | 1,760 |
+| `formalized-papers-general` | `QED` | 13,348 |
+| `algebra` | `QED` | 1,779 |
 | `optimization-numerical` | `QED` | 232 |
 | `linear-representation` | `QED` | 119 |
-| `combinatorics` | `QED` | 87 |
+| `combinatorics` | `QED` | 88 |
 | `analysis` | `QED` | 68 |
 | `measure-dynamics` | `QED` | 66 |
 | `quantum-computation-info` | `QED` | 62 |
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch scottnarmstrong/QED-dev --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`QED/Algebra/BreitFrame.lean`](https://github.com/scottnarmstrong/QED-dev/blob/1f0e2348918f1e4508462617dfe7503103e874d5/QED/Algebra/BreitFrame.lean)
-- `algebra`: [`QED/Algebra/ChargeConjugation.lean`](https://github.com/scottnarmstrong/QED-dev/blob/1f0e2348918f1e4508462617dfe7503103e874d5/QED/Algebra/ChargeConjugation.lean)
-- `algebra`: [`QED/Algebra/CompactCert/Arith.lean`](https://github.com/scottnarmstrong/QED-dev/blob/1f0e2348918f1e4508462617dfe7503103e874d5/QED/Algebra/CompactCert/Arith.lean)
-- `analysis`: [`QED/ChainProof/SetCRegBndSpectral.lean`](https://github.com/scottnarmstrong/QED-dev/blob/1f0e2348918f1e4508462617dfe7503103e874d5/QED/ChainProof/SetCRegBndSpectral.lean)
-- `analysis`: [`QED/ChainProof/SetDDomCauchy.lean`](https://github.com/scottnarmstrong/QED-dev/blob/1f0e2348918f1e4508462617dfe7503103e874d5/QED/ChainProof/SetDDomCauchy.lean)
-- `analysis`: [`QED/ChainProof/SetDDomOperator.lean`](https://github.com/scottnarmstrong/QED-dev/blob/1f0e2348918f1e4508462617dfe7503103e874d5/QED/ChainProof/SetDDomOperator.lean)
-- `combinatorics`: [`QED/ChainProof/GradedMirrorGraph.lean`](https://github.com/scottnarmstrong/QED-dev/blob/1f0e2348918f1e4508462617dfe7503103e874d5/QED/ChainProof/GradedMirrorGraph.lean)
-- `combinatorics`: [`QED/ChainProof/SetDModelCopiesPermutation.lean`](https://github.com/scottnarmstrong/QED-dev/blob/1f0e2348918f1e4508462617dfe7503103e874d5/QED/ChainProof/SetDModelCopiesPermutation.lean)
-- `combinatorics`: [`QED/ChainProof/SetDModelPermutation.lean`](https://github.com/scottnarmstrong/QED-dev/blob/1f0e2348918f1e4508462617dfe7503103e874d5/QED/ChainProof/SetDModelPermutation.lean)
-- `computer-science-verification`: [`QED/FourLoop/Quadrature/CornerLambda.lean`](https://github.com/scottnarmstrong/QED-dev/blob/1f0e2348918f1e4508462617dfe7503103e874d5/QED/FourLoop/Quadrature/CornerLambda.lean)
-- `formalized-papers-general`: [`QED.lean`](https://github.com/scottnarmstrong/QED-dev/blob/1f0e2348918f1e4508462617dfe7503103e874d5/QED.lean)
-- `formalized-papers-general`: [`QED/Chain/ChainBLimit.lean`](https://github.com/scottnarmstrong/QED-dev/blob/1f0e2348918f1e4508462617dfe7503103e874d5/QED/Chain/ChainBLimit.lean)
-- `formalized-papers-general`: [`QED/Chain/ChainBOuter.lean`](https://github.com/scottnarmstrong/QED-dev/blob/1f0e2348918f1e4508462617dfe7503103e874d5/QED/Chain/ChainBOuter.lean)
-- `geometry-topology`: [`QED/ChainProof/SetCKScOutCW.lean`](https://github.com/scottnarmstrong/QED-dev/blob/1f0e2348918f1e4508462617dfe7503103e874d5/QED/ChainProof/SetCKScOutCW.lean)
-- `geometry-topology`: [`QED/ChainProof/SetDPhotonLimAffine.lean`](https://github.com/scottnarmstrong/QED-dev/blob/1f0e2348918f1e4508462617dfe7503103e874d5/QED/ChainProof/SetDPhotonLimAffine.lean)
-- `geometry-topology`: [`QED/ChainProof/SetDWardParamEuclidean.lean`](https://github.com/scottnarmstrong/QED-dev/blob/1f0e2348918f1e4508462617dfe7503103e874d5/QED/ChainProof/SetDWardParamEuclidean.lean)
-- `hardware-circuits-zk`: [`QED/FourLoop/Ends/Circuits.lean`](https://github.com/scottnarmstrong/QED-dev/blob/1f0e2348918f1e4508462617dfe7503103e874d5/QED/FourLoop/Ends/Circuits.lean)
-- `hardware-circuits-zk`: [`QED/FourLoop/Quadrature/CornerLookup.lean`](https://github.com/scottnarmstrong/QED-dev/blob/1f0e2348918f1e4508462617dfe7503103e874d5/QED/FourLoop/Quadrature/CornerLookup.lean)
+- `algebra`: [`QED/Algebra/BreitFrame.lean`](https://github.com/scottnarmstrong/QED-dev/blob/f4c8f167e036dfa9bfe5002f1fe06c925c59d0d3/QED/Algebra/BreitFrame.lean)
+- `algebra`: [`QED/Algebra/ChargeConjugation.lean`](https://github.com/scottnarmstrong/QED-dev/blob/f4c8f167e036dfa9bfe5002f1fe06c925c59d0d3/QED/Algebra/ChargeConjugation.lean)
+- `algebra`: [`QED/Algebra/CompactCert/Arith.lean`](https://github.com/scottnarmstrong/QED-dev/blob/f4c8f167e036dfa9bfe5002f1fe06c925c59d0d3/QED/Algebra/CompactCert/Arith.lean)
+- `analysis`: [`QED/ChainProof/SetCRegBndSpectral.lean`](https://github.com/scottnarmstrong/QED-dev/blob/f4c8f167e036dfa9bfe5002f1fe06c925c59d0d3/QED/ChainProof/SetCRegBndSpectral.lean)
+- `analysis`: [`QED/ChainProof/SetDDomCauchy.lean`](https://github.com/scottnarmstrong/QED-dev/blob/f4c8f167e036dfa9bfe5002f1fe06c925c59d0d3/QED/ChainProof/SetDDomCauchy.lean)
+- `analysis`: [`QED/ChainProof/SetDDomOperator.lean`](https://github.com/scottnarmstrong/QED-dev/blob/f4c8f167e036dfa9bfe5002f1fe06c925c59d0d3/QED/ChainProof/SetDDomOperator.lean)
+- `combinatorics`: [`QED/ChainProof/GradedMirrorGraph.lean`](https://github.com/scottnarmstrong/QED-dev/blob/f4c8f167e036dfa9bfe5002f1fe06c925c59d0d3/QED/ChainProof/GradedMirrorGraph.lean)
+- `combinatorics`: [`QED/ChainProof/SetDModelCopiesPermutation.lean`](https://github.com/scottnarmstrong/QED-dev/blob/f4c8f167e036dfa9bfe5002f1fe06c925c59d0d3/QED/ChainProof/SetDModelCopiesPermutation.lean)
+- `combinatorics`: [`QED/ChainProof/SetDModelPermutation.lean`](https://github.com/scottnarmstrong/QED-dev/blob/f4c8f167e036dfa9bfe5002f1fe06c925c59d0d3/QED/ChainProof/SetDModelPermutation.lean)
+- `computer-science-verification`: [`QED/FourLoop/Quadrature/CornerLambda.lean`](https://github.com/scottnarmstrong/QED-dev/blob/f4c8f167e036dfa9bfe5002f1fe06c925c59d0d3/QED/FourLoop/Quadrature/CornerLambda.lean)
+- `formalized-papers-general`: [`QED.lean`](https://github.com/scottnarmstrong/QED-dev/blob/f4c8f167e036dfa9bfe5002f1fe06c925c59d0d3/QED.lean)
+- `formalized-papers-general`: [`QED/Chain/ChainBLimit.lean`](https://github.com/scottnarmstrong/QED-dev/blob/f4c8f167e036dfa9bfe5002f1fe06c925c59d0d3/QED/Chain/ChainBLimit.lean)
+- `formalized-papers-general`: [`QED/Chain/ChainBOuter.lean`](https://github.com/scottnarmstrong/QED-dev/blob/f4c8f167e036dfa9bfe5002f1fe06c925c59d0d3/QED/Chain/ChainBOuter.lean)
+- `geometry-topology`: [`QED/ChainProof/SetCKScOutCW.lean`](https://github.com/scottnarmstrong/QED-dev/blob/f4c8f167e036dfa9bfe5002f1fe06c925c59d0d3/QED/ChainProof/SetCKScOutCW.lean)
+- `geometry-topology`: [`QED/ChainProof/SetDPhotonLimAffine.lean`](https://github.com/scottnarmstrong/QED-dev/blob/f4c8f167e036dfa9bfe5002f1fe06c925c59d0d3/QED/ChainProof/SetDPhotonLimAffine.lean)
+- `geometry-topology`: [`QED/ChainProof/SetDWardParamEuclidean.lean`](https://github.com/scottnarmstrong/QED-dev/blob/f4c8f167e036dfa9bfe5002f1fe06c925c59d0d3/QED/ChainProof/SetDWardParamEuclidean.lean)
+- `hardware-circuits-zk`: [`QED/FourLoop/Ends/Circuits.lean`](https://github.com/scottnarmstrong/QED-dev/blob/f4c8f167e036dfa9bfe5002f1fe06c925c59d0d3/QED/FourLoop/Ends/Circuits.lean)
+- `hardware-circuits-zk`: [`QED/FourLoop/Quadrature/CornerLookup.lean`](https://github.com/scottnarmstrong/QED-dev/blob/f4c8f167e036dfa9bfe5002f1fe06c925c59d0d3/QED/FourLoop/Quadrature/CornerLookup.lean)

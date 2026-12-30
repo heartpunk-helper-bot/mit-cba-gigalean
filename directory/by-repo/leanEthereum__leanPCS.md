@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/leanEthereum/leanPCS
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `67e63be30398cc1df4e22c23dea1b7b01f6a5ade`
+- **Pinned Commit (`main`):** `e131450988f1316953ba8cbaac65634039145252`
 - **Formal Proof Files:** `1,660` (out of `2,218` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanEthereum__leanPCS.jsonl.gz` (18.6 KB)
-- **Upstream Git Size:** `35.75 MB` | **Stars:** `12` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:49:06Z`
+- **Upstream Git Size:** `36.23 MB` | **Stars:** `12` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T23:11:33Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands
@@ -45,21 +45,21 @@ python3 scripts/gigalean.py fetch leanEthereum/leanPCS --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/Proofs/all/Test/Fast/Field.lean`](https://github.com/leanEthereum/leanPCS/blob/67e63be30398cc1df4e22c23dea1b7b01f6a5ade/formal/Proofs/all/Test/Fast/Field.lean)
-- `algebra`: [`formal/Proofs/base/Base/Field/F64.lean`](https://github.com/leanEthereum/leanPCS/blob/67e63be30398cc1df4e22c23dea1b7b01f6a5ade/formal/Proofs/base/Base/Field/F64.lean)
-- `algebra`: [`formal/Proofs/fast/Fast/Field.lean`](https://github.com/leanEthereum/leanPCS/blob/67e63be30398cc1df4e22c23dea1b7b01f6a5ade/formal/Proofs/fast/Fast/Field.lean)
-- `category-theory`: [`formal/Proofs/leanpcs/LeanPcs/Common/MonadMorphism.lean`](https://github.com/leanEthereum/leanPCS/blob/67e63be30398cc1df4e22c23dea1b7b01f6a5ade/formal/Proofs/leanpcs/LeanPcs/Common/MonadMorphism.lean)
-- `combinatorics`: [`formal/Proofs/all/Test/EvmGraph.lean`](https://github.com/leanEthereum/leanPCS/blob/67e63be30398cc1df4e22c23dea1b7b01f6a5ade/formal/Proofs/all/Test/EvmGraph.lean)
-- `combinatorics`: [`formal/Proofs/pi1/Pi1/Graph/Basic.lean`](https://github.com/leanEthereum/leanPCS/blob/67e63be30398cc1df4e22c23dea1b7b01f6a5ade/formal/Proofs/pi1/Pi1/Graph/Basic.lean)
-- `combinatorics`: [`formal/Proofs/pi1/Pi1/Graph/Batch.lean`](https://github.com/leanEthereum/leanPCS/blob/67e63be30398cc1df4e22c23dea1b7b01f6a5ade/formal/Proofs/pi1/Pi1/Graph/Batch.lean)
-- `computer-science-verification`: [`formal/Proofs/base/Base/Chi/Protocol.lean`](https://github.com/leanEthereum/leanPCS/blob/67e63be30398cc1df4e22c23dea1b7b01f6a5ade/formal/Proofs/base/Base/Chi/Protocol.lean)
-- `computer-science-verification`: [`formal/Proofs/base/Base/QuotientSecurity/Cantor.lean`](https://github.com/leanEthereum/leanPCS/blob/67e63be30398cc1df4e22c23dea1b7b01f6a5ade/formal/Proofs/base/Base/QuotientSecurity/Cantor.lean)
-- `computer-science-verification`: [`formal/Proofs/base/Base/QuotientSecurity/Concrete.lean`](https://github.com/leanEthereum/leanPCS/blob/67e63be30398cc1df4e22c23dea1b7b01f6a5ade/formal/Proofs/base/Base/QuotientSecurity/Concrete.lean)
-- `formalized-papers-general`: [`formal/Proofs/all/EipFormal.lean`](https://github.com/leanEthereum/leanPCS/blob/67e63be30398cc1df4e22c23dea1b7b01f6a5ade/formal/Proofs/all/EipFormal.lean)
-- `formalized-papers-general`: [`formal/Proofs/all/EipFormal/Axioms.lean`](https://github.com/leanEthereum/leanPCS/blob/67e63be30398cc1df4e22c23dea1b7b01f6a5ade/formal/Proofs/all/EipFormal/Axioms.lean)
-- `formalized-papers-general`: [`formal/Proofs/all/Test/Chacha/Data.lean`](https://github.com/leanEthereum/leanPCS/blob/67e63be30398cc1df4e22c23dea1b7b01f6a5ade/formal/Proofs/all/Test/Chacha/Data.lean)
-- `hardware-circuits-zk`: [`formal/Proofs/all/Test/MldsaCircuit.lean`](https://github.com/leanEthereum/leanPCS/blob/67e63be30398cc1df4e22c23dea1b7b01f6a5ade/formal/Proofs/all/Test/MldsaCircuit.lean)
-- `hardware-circuits-zk`: [`formal/Proofs/all/Test/MldsaCircuitFast.lean`](https://github.com/leanEthereum/leanPCS/blob/67e63be30398cc1df4e22c23dea1b7b01f6a5ade/formal/Proofs/all/Test/MldsaCircuitFast.lean)
-- `hardware-circuits-zk`: [`formal/Proofs/all/Test/Pi2CircuitDiff.lean`](https://github.com/leanEthereum/leanPCS/blob/67e63be30398cc1df4e22c23dea1b7b01f6a5ade/formal/Proofs/all/Test/Pi2CircuitDiff.lean)
-- `information-game-theory`: [`formal/Proofs/keccak_vm/KeccakVmProofs/KeccakArith/SBcChannel.lean`](https://github.com/leanEthereum/leanPCS/blob/67e63be30398cc1df4e22c23dea1b7b01f6a5ade/formal/Proofs/keccak_vm/KeccakVmProofs/KeccakArith/SBcChannel.lean)
-- `information-game-theory`: [`formal/Proofs/keccak_vm/KeccakVmProofs/KeccakArith/SMemChannel.lean`](https://github.com/leanEthereum/leanPCS/blob/67e63be30398cc1df4e22c23dea1b7b01f6a5ade/formal/Proofs/keccak_vm/KeccakVmProofs/KeccakArith/SMemChannel.lean)
+- `algebra`: [`formal/Proofs/all/Test/Fast/Field.lean`](https://github.com/leanEthereum/leanPCS/blob/e131450988f1316953ba8cbaac65634039145252/formal/Proofs/all/Test/Fast/Field.lean)
+- `algebra`: [`formal/Proofs/base/Base/Field/F64.lean`](https://github.com/leanEthereum/leanPCS/blob/e131450988f1316953ba8cbaac65634039145252/formal/Proofs/base/Base/Field/F64.lean)
+- `algebra`: [`formal/Proofs/fast/Fast/Field.lean`](https://github.com/leanEthereum/leanPCS/blob/e131450988f1316953ba8cbaac65634039145252/formal/Proofs/fast/Fast/Field.lean)
+- `category-theory`: [`formal/Proofs/leanpcs/LeanPcs/Common/MonadMorphism.lean`](https://github.com/leanEthereum/leanPCS/blob/e131450988f1316953ba8cbaac65634039145252/formal/Proofs/leanpcs/LeanPcs/Common/MonadMorphism.lean)
+- `combinatorics`: [`formal/Proofs/all/Test/EvmGraph.lean`](https://github.com/leanEthereum/leanPCS/blob/e131450988f1316953ba8cbaac65634039145252/formal/Proofs/all/Test/EvmGraph.lean)
+- `combinatorics`: [`formal/Proofs/pi1/Pi1/Graph/Basic.lean`](https://github.com/leanEthereum/leanPCS/blob/e131450988f1316953ba8cbaac65634039145252/formal/Proofs/pi1/Pi1/Graph/Basic.lean)
+- `combinatorics`: [`formal/Proofs/pi1/Pi1/Graph/Batch.lean`](https://github.com/leanEthereum/leanPCS/blob/e131450988f1316953ba8cbaac65634039145252/formal/Proofs/pi1/Pi1/Graph/Batch.lean)
+- `computer-science-verification`: [`formal/Proofs/base/Base/Chi/Protocol.lean`](https://github.com/leanEthereum/leanPCS/blob/e131450988f1316953ba8cbaac65634039145252/formal/Proofs/base/Base/Chi/Protocol.lean)
+- `computer-science-verification`: [`formal/Proofs/base/Base/QuotientSecurity/Cantor.lean`](https://github.com/leanEthereum/leanPCS/blob/e131450988f1316953ba8cbaac65634039145252/formal/Proofs/base/Base/QuotientSecurity/Cantor.lean)
+- `computer-science-verification`: [`formal/Proofs/base/Base/QuotientSecurity/Concrete.lean`](https://github.com/leanEthereum/leanPCS/blob/e131450988f1316953ba8cbaac65634039145252/formal/Proofs/base/Base/QuotientSecurity/Concrete.lean)
+- `formalized-papers-general`: [`formal/Proofs/all/EipFormal.lean`](https://github.com/leanEthereum/leanPCS/blob/e131450988f1316953ba8cbaac65634039145252/formal/Proofs/all/EipFormal.lean)
+- `formalized-papers-general`: [`formal/Proofs/all/EipFormal/Axioms.lean`](https://github.com/leanEthereum/leanPCS/blob/e131450988f1316953ba8cbaac65634039145252/formal/Proofs/all/EipFormal/Axioms.lean)
+- `formalized-papers-general`: [`formal/Proofs/all/Test/Chacha/Data.lean`](https://github.com/leanEthereum/leanPCS/blob/e131450988f1316953ba8cbaac65634039145252/formal/Proofs/all/Test/Chacha/Data.lean)
+- `hardware-circuits-zk`: [`formal/Proofs/all/Test/MldsaCircuit.lean`](https://github.com/leanEthereum/leanPCS/blob/e131450988f1316953ba8cbaac65634039145252/formal/Proofs/all/Test/MldsaCircuit.lean)
+- `hardware-circuits-zk`: [`formal/Proofs/all/Test/MldsaCircuitFast.lean`](https://github.com/leanEthereum/leanPCS/blob/e131450988f1316953ba8cbaac65634039145252/formal/Proofs/all/Test/MldsaCircuitFast.lean)
+- `hardware-circuits-zk`: [`formal/Proofs/all/Test/Pi2CircuitDiff.lean`](https://github.com/leanEthereum/leanPCS/blob/e131450988f1316953ba8cbaac65634039145252/formal/Proofs/all/Test/Pi2CircuitDiff.lean)
+- `information-game-theory`: [`formal/Proofs/keccak_vm/KeccakVmProofs/KeccakArith/SBcChannel.lean`](https://github.com/leanEthereum/leanPCS/blob/e131450988f1316953ba8cbaac65634039145252/formal/Proofs/keccak_vm/KeccakVmProofs/KeccakArith/SBcChannel.lean)
+- `information-game-theory`: [`formal/Proofs/keccak_vm/KeccakVmProofs/KeccakArith/SMemChannel.lean`](https://github.com/leanEthereum/leanPCS/blob/e131450988f1316953ba8cbaac65634039145252/formal/Proofs/keccak_vm/KeccakVmProofs/KeccakArith/SMemChannel.lean)

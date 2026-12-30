@@ -2,8 +2,8 @@
 
 Quantum circuits, quantum information theory, quantum error correction, and quantum algorithms.
 
-- **Total Formal Files:** `49,804`
-- **Contributing Repositories:** `343`
+- **Total Formal Files:** `50,767`
+- **Contributing Repositories:** `350`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain quantum-computation-info`
 
 ## Contributing Repositories
@@ -11,8 +11,8 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 |---|---:|---:|---|
 | [`quantum-atlas-ai/qatlib`](../by-repo/quantum-atlas-ai__qatlib.md) | 11,039 | 11,039 | `98d8f86b` |
 | [`QudeLeap/Lean-QuantumAlg`](../by-repo/QudeLeap__Lean-QuantumAlg.md) | 9,026 | 9,026 | `0ba5afae` |
-| [`LionSR/FTQCLean`](../by-repo/LionSR__FTQCLean.md) | 4,550 | 6,376 | `96698833` |
-| [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 2,500 | 2,500 | `b4ce2370` |
+| [`LionSR/FTQCLean`](../by-repo/LionSR__FTQCLean.md) | 5,601 | 7,837 | `a609fc08` |
+| [`LionSR/QICLean`](../by-repo/LionSR__QICLean.md) | 2,605 | 2,605 | `9faf3174` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 1,921 | 337,495 | `aabc7405` |
 | [`VerifiedQC/ForShor`](../by-repo/VerifiedQC__ForShor.md) | 1,688 | 1,963 | `1c34d96e` |
 | [`AmiyaRabbit123/bloch-constant-458`](../by-repo/AmiyaRabbit123__bloch-constant-458.md) | 1,598 | 1,602 | `00f1e918` |
@@ -21,22 +21,22 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | [`primaryhosting/brockian-mathematics`](../by-repo/primaryhosting__brockian-mathematics.md) | 815 | 43,150 | `fd774550` |
 | [`xishan2024/lean-formalizations-8`](../by-repo/xishan2024__lean-formalizations-8.md) | 792 | 885 | `727c2d69` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | 650 | 93,940 | `0c663552` |
-| [`Layr-Labs/shor-ecdlp-lean`](../by-repo/Layr-Labs__shor-ecdlp-lean.md) | 601 | 653 | `b470b5d0` |
-| [`LucaBlanchi/lean-formalizations`](../by-repo/LucaBlanchi__lean-formalizations.md) | 562 | 5,051 | `02a92031` |
+| [`Layr-Labs/shor-ecdlp-lean`](../by-repo/Layr-Labs__shor-ecdlp-lean.md) | 606 | 658 | `65cb6d30` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 573 | 456,414 | `92cce024` |
+| [`LucaBlanchi/lean-formalizations`](../by-repo/LucaBlanchi__lean-formalizations.md) | 561 | 5,051 | `b90ec396` |
 | [`DakeBU/QuantumComputinglib-QuantumComputingBench`](../by-repo/DakeBU__QuantumComputinglib-QuantumComputingBench.md) | 516 | 516 | `287dfb7a` |
 | [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 469 | 74,398 | `1bfed6b6` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 440 | 126,602 | `a3e4cc57` |
 | [`Timeroot/Lean-QuantumInfo`](../by-repo/Timeroot__Lean-QuantumInfo.md) | 410 | 410 | `94d3fdd8` |
 | [`tejasvi/surface-code-matching-threshold-theorem-1-1-lean`](../by-repo/tejasvi__surface-code-matching-threshold-theorem-1-1-lean.md) | 400 | 435 | `0013b580` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 378 | 348,278 | `610dc203` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 385 | 124,178 | `2687f618` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
 | `Qatlib` | 11,033 |
 | `QuantumAlg` | 9,025 |
-| `FTQCLean` | 4,324 |
-| `QICLean` | 2,487 |
+| `FTQCLean` | 5,333 |
+| `QICLean` | 2,592 |
 | `_ports` | 1,826 |
 | `Bloch` | 1,630 |
 | `ForShor` | 1,444 |
@@ -45,13 +45,13 @@ Quantum circuits, quantum information theory, quantum error correction, and quan
 | `MIPRE` | 757 |
 | `Vienna35` | 655 |
 | `QEC` | 632 |
-| `ShorECDLP` | 598 |
+| `ShorECDLP` | 603 |
 | `Development` | 595 |
 | `formal` | 589 |
 | `Root` | 541 |
 | `CFSG` | 462 |
-| `LeanPool` | 444 |
 | `QuantumLib` | 408 |
+| `LeanPool` | 389 |
 | `Theory` | 355 |
 
 ## Sample Indexed Modules

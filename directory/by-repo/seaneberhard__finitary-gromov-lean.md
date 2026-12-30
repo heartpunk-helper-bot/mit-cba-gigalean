@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `611c4f294055034aa5809372280baa459969198e`
 - **Formal Proof Files:** `11,288` (out of `11,302` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/seaneberhard__finitary-gromov-lean.jsonl.gz` (99.5 KB)
-- **Upstream Git Size:** `62.58 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:25:39Z`
+- **Upstream Git Size:** `62.59 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:26:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

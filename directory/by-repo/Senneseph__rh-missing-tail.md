@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `c99c03d5d2b9795d7b0ca98c11f436b14752ad78`
 - **Formal Proof Files:** `1,706` (out of `3,510` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Senneseph__rh-missing-tail.jsonl.gz` (14.8 KB)
-- **Upstream Git Size:** `198.51 MB` | **Stars:** `3` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T06:46:38Z`
+- **Upstream Git Size:** `198.64 MB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:28:09Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

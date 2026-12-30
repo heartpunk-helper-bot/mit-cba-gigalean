@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/llvqm/llvqm-project
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b094887792c1d73f343b64ec1c7542aeefdcaf51`
-- **Formal Proof Files:** `273` (out of `633` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `a858a878159dfe402cadfce1dac851281cd0578f`
+- **Formal Proof Files:** `273` (out of `647` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/llvqm__llvqm-project.jsonl.gz` (3.2 KB)
-- **Upstream Git Size:** `3.40 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T09:47:38Z`
+- **Upstream Git Size:** `3.52 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-30T00:29:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch llvqm/llvqm-project --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`proofs/LLVQMProofs/Algebra.lean`](https://github.com/llvqm/llvqm-project/blob/b094887792c1d73f343b64ec1c7542aeefdcaf51/proofs/LLVQMProofs/Algebra.lean)
-- `algebra`: [`proofs/LLVQMProofs/FieldImports.lean`](https://github.com/llvqm/llvqm-project/blob/b094887792c1d73f343b64ec1c7542aeefdcaf51/proofs/LLVQMProofs/FieldImports.lean)
-- `algebra`: [`proofs/LLVQMProofs/FiniteField.lean`](https://github.com/llvqm/llvqm-project/blob/b094887792c1d73f343b64ec1c7542aeefdcaf51/proofs/LLVQMProofs/FiniteField.lean)
-- `category-theory`: [`proofs/LLVQMProofs/Category.lean`](https://github.com/llvqm/llvqm-project/blob/b094887792c1d73f343b64ec1c7542aeefdcaf51/proofs/LLVQMProofs/Category.lean)
-- `combinatorics`: [`Driver/AdaptiveGraph.lean`](https://github.com/llvqm/llvqm-project/blob/b094887792c1d73f343b64ec1c7542aeefdcaf51/Driver/AdaptiveGraph.lean)
-- `computer-science-verification`: [`Driver/Hash.lean`](https://github.com/llvqm/llvqm-project/blob/b094887792c1d73f343b64ec1c7542aeefdcaf51/Driver/Hash.lean)
-- `formalized-papers-general`: [`examples/Linked.lean`](https://github.com/llvqm/llvqm-project/blob/b094887792c1d73f343b64ec1c7542aeefdcaf51/examples/Linked.lean)
-- `formalized-papers-general`: [`examples/qlink/host/Decide.lean`](https://github.com/llvqm/llvqm-project/blob/b094887792c1d73f343b64ec1c7542aeefdcaf51/examples/qlink/host/Decide.lean)
-- `formalized-papers-general`: [`examples/qlink/matrix/Decision.lean`](https://github.com/llvqm/llvqm-project/blob/b094887792c1d73f343b64ec1c7542aeefdcaf51/examples/qlink/matrix/Decision.lean)
-- `geometry-topology`: [`LLVQM/Target/Projective.lean`](https://github.com/llvqm/llvqm-project/blob/b094887792c1d73f343b64ec1c7542aeefdcaf51/LLVQM/Target/Projective.lean)
-- `geometry-topology`: [`proofs/LLVQMProofs/Projective.lean`](https://github.com/llvqm/llvqm-project/blob/b094887792c1d73f343b64ec1c7542aeefdcaf51/proofs/LLVQMProofs/Projective.lean)
-- `geometry-topology`: [`proofs/LLVQMProofs/ProjectiveExpand.lean`](https://github.com/llvqm/llvqm-project/blob/b094887792c1d73f343b64ec1c7542aeefdcaf51/proofs/LLVQMProofs/ProjectiveExpand.lean)
-- `hardware-circuits-zk`: [`Driver/Circuit.lean`](https://github.com/llvqm/llvqm-project/blob/b094887792c1d73f343b64ec1c7542aeefdcaf51/Driver/Circuit.lean)
-- `hardware-circuits-zk`: [`proofs/LLVQMProofs/ControlPipeline.lean`](https://github.com/llvqm/llvqm-project/blob/b094887792c1d73f343b64ec1c7542aeefdcaf51/proofs/LLVQMProofs/ControlPipeline.lean)
-- `hardware-circuits-zk`: [`proofs/LLVQMProofs/Pipeline.lean`](https://github.com/llvqm/llvqm-project/blob/b094887792c1d73f343b64ec1c7542aeefdcaf51/proofs/LLVQMProofs/Pipeline.lean)
-- `measure-dynamics`: [`LLVQM/Flow.lean`](https://github.com/llvqm/llvqm-project/blob/b094887792c1d73f343b64ec1c7542aeefdcaf51/LLVQM/Flow.lean)
-- `measure-dynamics`: [`proofs/LLVQMProofs/FlowSemantics.lean`](https://github.com/llvqm/llvqm-project/blob/b094887792c1d73f343b64ec1c7542aeefdcaf51/proofs/LLVQMProofs/FlowSemantics.lean)
-- `measure-dynamics`: [`proofs/LLVQMProofs/Kingston/Flow.lean`](https://github.com/llvqm/llvqm-project/blob/b094887792c1d73f343b64ec1c7542aeefdcaf51/proofs/LLVQMProofs/Kingston/Flow.lean)
+- `algebra`: [`proofs/LLVQMProofs/Algebra.lean`](https://github.com/llvqm/llvqm-project/blob/a858a878159dfe402cadfce1dac851281cd0578f/proofs/LLVQMProofs/Algebra.lean)
+- `algebra`: [`proofs/LLVQMProofs/FieldImports.lean`](https://github.com/llvqm/llvqm-project/blob/a858a878159dfe402cadfce1dac851281cd0578f/proofs/LLVQMProofs/FieldImports.lean)
+- `algebra`: [`proofs/LLVQMProofs/FiniteField.lean`](https://github.com/llvqm/llvqm-project/blob/a858a878159dfe402cadfce1dac851281cd0578f/proofs/LLVQMProofs/FiniteField.lean)
+- `category-theory`: [`proofs/LLVQMProofs/Category.lean`](https://github.com/llvqm/llvqm-project/blob/a858a878159dfe402cadfce1dac851281cd0578f/proofs/LLVQMProofs/Category.lean)
+- `combinatorics`: [`Driver/AdaptiveGraph.lean`](https://github.com/llvqm/llvqm-project/blob/a858a878159dfe402cadfce1dac851281cd0578f/Driver/AdaptiveGraph.lean)
+- `computer-science-verification`: [`Driver/Hash.lean`](https://github.com/llvqm/llvqm-project/blob/a858a878159dfe402cadfce1dac851281cd0578f/Driver/Hash.lean)
+- `formalized-papers-general`: [`examples/Linked.lean`](https://github.com/llvqm/llvqm-project/blob/a858a878159dfe402cadfce1dac851281cd0578f/examples/Linked.lean)
+- `formalized-papers-general`: [`examples/qlink/host/Decide.lean`](https://github.com/llvqm/llvqm-project/blob/a858a878159dfe402cadfce1dac851281cd0578f/examples/qlink/host/Decide.lean)
+- `formalized-papers-general`: [`examples/qlink/matrix/Decision.lean`](https://github.com/llvqm/llvqm-project/blob/a858a878159dfe402cadfce1dac851281cd0578f/examples/qlink/matrix/Decision.lean)
+- `geometry-topology`: [`LLVQM/Target/Projective.lean`](https://github.com/llvqm/llvqm-project/blob/a858a878159dfe402cadfce1dac851281cd0578f/LLVQM/Target/Projective.lean)
+- `geometry-topology`: [`proofs/LLVQMProofs/Projective.lean`](https://github.com/llvqm/llvqm-project/blob/a858a878159dfe402cadfce1dac851281cd0578f/proofs/LLVQMProofs/Projective.lean)
+- `geometry-topology`: [`proofs/LLVQMProofs/ProjectiveExpand.lean`](https://github.com/llvqm/llvqm-project/blob/a858a878159dfe402cadfce1dac851281cd0578f/proofs/LLVQMProofs/ProjectiveExpand.lean)
+- `hardware-circuits-zk`: [`Driver/Circuit.lean`](https://github.com/llvqm/llvqm-project/blob/a858a878159dfe402cadfce1dac851281cd0578f/Driver/Circuit.lean)
+- `hardware-circuits-zk`: [`proofs/LLVQMProofs/ControlPipeline.lean`](https://github.com/llvqm/llvqm-project/blob/a858a878159dfe402cadfce1dac851281cd0578f/proofs/LLVQMProofs/ControlPipeline.lean)
+- `hardware-circuits-zk`: [`proofs/LLVQMProofs/Pipeline.lean`](https://github.com/llvqm/llvqm-project/blob/a858a878159dfe402cadfce1dac851281cd0578f/proofs/LLVQMProofs/Pipeline.lean)
+- `measure-dynamics`: [`LLVQM/Flow.lean`](https://github.com/llvqm/llvqm-project/blob/a858a878159dfe402cadfce1dac851281cd0578f/LLVQM/Flow.lean)
+- `measure-dynamics`: [`proofs/LLVQMProofs/FlowSemantics.lean`](https://github.com/llvqm/llvqm-project/blob/a858a878159dfe402cadfce1dac851281cd0578f/proofs/LLVQMProofs/FlowSemantics.lean)
+- `measure-dynamics`: [`proofs/LLVQMProofs/Kingston/Flow.lean`](https://github.com/llvqm/llvqm-project/blob/a858a878159dfe402cadfce1dac851281cd0578f/proofs/LLVQMProofs/Kingston/Flow.lean)

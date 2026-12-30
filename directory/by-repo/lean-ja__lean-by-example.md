@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a25203de5a8f875bbc995628200dfefe896fec7e`
 - **Formal Proof Files:** `409` (out of `478` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-ja__lean-by-example.jsonl.gz` (4.8 KB)
-- **Upstream Git Size:** `4.79 MB` | **Stars:** `208` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `4.79 MB` | **Stars:** `209` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-29T01:40:29Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

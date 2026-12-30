@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f8770912fbb08bfc6e961e11c98dedabd235f70f`
 - **Formal Proof Files:** `533` (out of `599` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/scottnarmstrong__AVAnomalousRegularization.jsonl.gz` (7.0 KB)
-- **Upstream Git Size:** `27.22 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `27.30 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-29T11:23:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Anomalous regularization of passive scalars up to the Obukhov–Corrsin exponent.
 
