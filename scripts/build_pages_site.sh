@@ -91,6 +91,16 @@ print(
     f"[build_pages_site] Packed {len(bucket_map)} repos into {len(bucket_files)} buckets "
     f"({len(direct_repos)} direct mega-repos)."
 )
+
+# Minify large _site/api/*.json files so repos.json stays well under Cloudflare Workers'
+# 25 MiB per-asset limit (26.3 MiB pretty-printed -> ~19.1 MiB minified, 100% lossless).
+for api_json in sorted((out / "api").glob("*.json")):
+    if api_json.stat().st_size >= 1_000_000:
+        data = json.loads(api_json.read_text(encoding="utf-8"))
+        before = api_json.stat().st_size
+        api_json.write_text(json.dumps(data, separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
+        after = api_json.stat().st_size
+        print(f"[build_pages_site] Minified {api_json.name}: {before / 1048576:.2f} MiB -> {after / 1048576:.2f} MiB")
 PY_PACK
 
 # Automatically sync all fallback KPIs/badges from api/*.json and append content-hash cache-busters (?v=<sha10>)
