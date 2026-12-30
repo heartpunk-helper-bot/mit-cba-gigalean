@@ -32,8 +32,8 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install pytest
-        run: python3 -m pip install --quiet pytest
+      - name: Install sync and test dependencies
+        run: python3 -m pip install --quiet pytest PyYAML
 
       - name: Run incremental GigaLean sync & candidate refresh
         env:
