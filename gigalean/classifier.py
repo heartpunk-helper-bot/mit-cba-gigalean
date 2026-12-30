@@ -680,6 +680,34 @@ def _extract_repo_level_paper_id(repo_cfg: dict[str, Any]) -> str | None:
     return pids[0] if pids else None
 
 
+def manifest_paper_id_for_dir(manifest_dir: str) -> str:
+    """Derive a canonical paper_id from a nested formalization.yaml parent directory."""
+    clean = manifest_dir.strip("/")
+    parts = [p for p in clean.split("/") if p]
+    if len(parts) >= 2:
+        kind, ident = parts[0].lower(), parts[1]
+        if kind == "arxiv":
+            return f"arXiv:{ident}"
+        if kind == "journals":
+            return f"journal:{ident}"
+        if kind == "other":
+            return f"other:{ident}"
+    return f"paper:{clean}"
+
+
+def match_manifest_paper_dir(manifest_dirs: list[str] | tuple[str, ...], rel_path: str) -> str | None:
+    """Return the most specific nested formalization.yaml directory prefix containing rel_path."""
+    best: str | None = None
+    for raw in manifest_dirs:
+        mdir = str(raw or "").strip("/")
+        if not mdir:
+            continue
+        if rel_path.startswith(mdir + "/"):
+            if best is None or len(mdir) > len(best):
+                best = mdir
+    return best
+
+
 def _extract_paper_id_and_raw_subarea(repo_cfg: dict[str, Any], rel_path: str) -> tuple[str | None, str]:
     style = repo_cfg.get("paper_style", "")
     parts = rel_path.split("/")
@@ -709,6 +737,18 @@ def _extract_paper_id_and_raw_subarea(repo_cfg: dict[str, Any], rel_path: str) -
                 return f"journal:{ident}", f"journal:{ident}"
             if kind == "other":
                 return f"other:{ident}", f"other:{ident}"
+        return None, parts[0] if len(parts) > 1 else "Root"
+
+    # Multi-paper repositories with nested package-level formalization.yaml manifests
+    # (e.g. arxiv/<id>/formalization.yaml, journals/<slug>/formalization.yaml, other/<slug>/formalization.yaml).
+    # Files outside any manifest directory (such as Comparison/ or shared utilities) stay searchable
+    # Lean declarations without generating synthetic paper entries.
+    manifest_dirs = repo_cfg.get("manifest_paper_dirs") or []
+    if manifest_dirs:
+        matched_dir = match_manifest_paper_dir(manifest_dirs, rel_path)
+        if matched_dir is not None:
+            pid = manifest_paper_id_for_dir(matched_dir)
+            return pid, pid
         return None, parts[0] if len(parts) > 1 else "Root"
 
     # Generic cross-repo paper ID extraction from structured paths:

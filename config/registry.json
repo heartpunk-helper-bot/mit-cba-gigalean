@@ -2807,6 +2807,13 @@
       "proof_assistant": "lean4",
       "default_domain": "algebra",
       "notes": "Carlo Perassi: One-generated (1518+3862)-magmas and an obstruction for constant-coefficient magma cohomology (ETP laws) in Lean 4 (Apache-2.0)."
+    },
+    {
+      "full_name": "heartpunk/formalized-papers",
+      "tier": "formalized-papers",
+      "proof_assistant": "lean4",
+      "default_domain": "computer-science-verification",
+      "notes": "Sophie Smithburg (heartpunk): Multi-paper Lean 4 formalizations of symbolic execution and verification papers (9 nested formalization.yaml packages under arxiv/, journals/, other/) plus cross-paper Comparison/ modules (MIT OR Apache-2.0)."
     }
   ],
   "auto_discover": [

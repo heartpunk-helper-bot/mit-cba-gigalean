@@ -812,6 +812,63 @@ def test_mit_cba_vbm_registered_and_classified() -> None:
     assert pid3 == "mit-cba:vbm-kernel-v10"
 
 
+def test_nested_formalization_yaml_multi_paper_catalog(tmp_path: Path) -> None:
+    import gzip
+    from gigalean.indexer import _reconcile_all_shards, write_repo_shards
+
+    manifest_dirs = [
+        "arxiv/2606.21698",
+        "arxiv/2611.28916",
+        "journals/katamaran",
+        "other/compositional-symbolic-por",
+    ]
+    repo_cfg = {
+        "full_name": "heartpunk/formalized-papers",
+        "tier": "formalized-papers",
+        "proof_assistant": "lean4",
+        "default_domain": "computer-science-verification",
+        "manifest_paper_dirs": manifest_dirs,
+    }
+    paths = [
+        "arxiv/2606.21698/SymEx/Basic.lean",
+        "arxiv/2611.28916/Core/SMT.lean",
+        "journals/katamaran/Katamaran/Monad.lean",
+        "other/compositional-symbolic-por/Por/Soundness.lean",
+        "Comparison/Boundaries.lean",
+    ]
+    shard_info = write_repo_shards(tmp_path, repo_cfg, paths)
+    assert shard_info["paper_count"] == 4
+
+    repo_rec = {
+        **repo_cfg,
+        "head_sha": "2ba2861401472e4b244721f1b3814d409e166860",
+        "default_branch": "main",
+        "formal_files": len(paths),
+        **shard_info,
+    }
+    _reconcile_all_shards(tmp_path, [repo_rec])
+    papers = [
+        json.loads(line)
+        for line in gzip.open(tmp_path / "index" / "papers.jsonl.gz", "rt", encoding="utf-8")
+        if line.strip()
+    ]
+    by_pid = {p["paper_id"]: p for p in papers}
+    assert set(by_pid.keys()) == {
+        "arXiv:2606.21698",
+        "arXiv:2611.28916",
+        "journal:katamaran",
+        "other:compositional-symbolic-por",
+    }
+    assert by_pid["arXiv:2606.21698"]["url"].endswith("/tree/2ba2861401472e4b244721f1b3814d409e166860/arxiv/2606.21698")
+    assert by_pid["journal:katamaran"]["url"].endswith("/tree/2ba2861401472e4b244721f1b3814d409e166860/journals/katamaran")
+    assert by_pid["other:compositional-symbolic-por"]["url"].endswith("/tree/2ba2861401472e4b244721f1b3814d409e166860/other/compositional-symbolic-por")
+    # Comparison/ stays searchable as Lean declarations, not a separate paper entry
+    _, sub_cmp, pid_cmp, _ = classify_file(repo_cfg, "Comparison/Boundaries.lean")
+    assert pid_cmp is None
+    assert sub_cmp == "Comparison"
+
+
+
 
 
 

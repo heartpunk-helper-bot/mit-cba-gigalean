@@ -18,6 +18,7 @@ from .classifier import (
     REVIEWED_DOMAINS,
     classify_file,
     extract_repo_paper_ids,
+    match_manifest_paper_dir,
     module_name_from_path,
 )
 from .common import github_blob_url, github_tree_url, read_json, repo_slug, sha256_file, write_json
@@ -239,7 +240,11 @@ def _reconcile_all_shards(
                     entry = paper_acc.get(key)
                     if entry is None:
                         parts = rec["p"].split("/")
-                        if fn.startswith("google-deepmind/formal-papers-") and len(parts) >= 2:
+                        manifest_dirs = repo.get("manifest_paper_dirs") or []
+                        matched_mdir = match_manifest_paper_dir(manifest_dirs, rec["p"]) if manifest_dirs else None
+                        if matched_mdir:
+                            paper_url = github_tree_url(fn, head_sha, matched_mdir)
+                        elif fn.startswith("google-deepmind/formal-papers-") and len(parts) >= 2:
                             paper_url = github_tree_url(fn, head_sha, f"{parts[0]}/{parts[1]}")
                         elif fn == "isabelle-prover/mirror-afp-devel" and len(parts) >= 2:
                             paper_url = github_tree_url(fn, head_sha, f"{parts[0]}/{parts[1]}")

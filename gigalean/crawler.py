@@ -1508,6 +1508,7 @@ def _scan_and_shard_one(
             has_lakefile = bool(prev_repo.get("has_lakefile", False))
             has_formalization_yaml = bool(prev_repo.get("has_formalization_yaml", False))
             has_diffo_config = bool(prev_repo.get("has_diffo_config", False))
+            manifest_paper_dirs = list(prev_repo.get("manifest_paper_dirs") or [])
             status = "reclassified"
         else:
             # Case 3: GitHub Trees API (explicit strategy) or blobless partial clone with Git Trees fallback.
@@ -1549,6 +1550,14 @@ def _scan_and_shard_one(
                 for p in all_paths
             )
             has_formalization_yaml = any(p == "formalization.yaml" or p.endswith("/formalization.yaml") for p in all_paths)
+            manifest_paper_dirs = sorted(
+                {
+                    p.rsplit("/formalization.yaml", 1)[0]
+                    for p in all_paths
+                    if p.endswith("/formalization.yaml")
+                    and not any(seg.startswith(".") for seg in p.split("/"))
+                }
+            )
             has_diffo_config = any(p == "diffo.toml" or p.endswith("/diffo.toml") for p in all_paths)
             lean_toolchain = (
                 fetch_raw_text(full_name, head_sha, "lean-toolchain")
@@ -1556,7 +1565,12 @@ def _scan_and_shard_one(
                 else None
             )
 
-        classify_cfg = {**repo_cfg, "description": description, "homepage": homepage}
+        classify_cfg = {
+            **repo_cfg,
+            "description": description,
+            "homepage": homepage,
+            **({"manifest_paper_dirs": manifest_paper_dirs} if manifest_paper_dirs else {}),
+        }
         pending = repo_cfg.get("auto_discovered") and not prev_repo
         if pending:
             shard_info = {"formal_files": len(formal_paths), "domain_counts": {}, "_pending": (classify_cfg, formal_paths)}
@@ -1595,6 +1609,7 @@ def _scan_and_shard_one(
             "has_lean_toolchain": has_lean_toolchain,
             "has_lakefile": has_lakefile,
             "has_formalization_yaml": has_formalization_yaml,
+            **({"manifest_paper_dirs": manifest_paper_dirs} if manifest_paper_dirs else {}),
             "has_diffo_config": has_diffo_config,
             "upstream_size_kb": upstream_size_kb,
             "total_repo_files": total_repo_files,
