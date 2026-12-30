@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/FractalDevTeam/Principia-Fractalis
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`active_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `90d86c109089bc4b99878e900fdb481310a04035`
-- **Formal Proof Files:** `11,205` (out of `13,832` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/FractalDevTeam__Principia-Fractalis.jsonl.gz` (97.5 KB)
-- **Upstream Git Size:** `455.18 MB` | **Stars:** `7` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T03:38:09Z`
+- **Pinned Commit (`master`):** `49b3d0f13acf48d3e5551614b055cfac94258736`
+- **Formal Proof Files:** `11,205` (out of `13,833` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/FractalDevTeam__Principia-Fractalis.jsonl.gz` (97.6 KB)
+- **Upstream Git Size:** `481.04 MB` | **Stars:** `7` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T20:31:18Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands
@@ -19,7 +19,7 @@ python3 scripts/gigalean.py fetch FractalDevTeam/Principia-Fractalis --dest .cac
 | Domain | Files |
 |---|---:|
 | [`number-theory`](../by-domain/number-theory.md) | 4,526 |
-| [`analysis`](../by-domain/analysis.md) | 4,457 |
+| [`analysis`](../by-domain/analysis.md) | 4,456 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1,066 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 781 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 172 |
@@ -34,13 +34,14 @@ python3 scripts/gigalean.py fetch FractalDevTeam/Principia-Fractalis --dest .cac
 | [`combinatorics`](../by-domain/combinatorics.md) | 3 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 2 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 1 |
+| [`langlands-automorphic`](../by-domain/langlands-automorphic.md) | 1 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
 | `number-theory` | `PF_Lean4_Code` | 4,509 |
-| `analysis` | `PF_Lean4_Code` | 4,437 |
+| `analysis` | `PF_Lean4_Code` | 4,436 |
 | `tactics-meta-infrastructure` | `PF_Lean4_Code` | 850 |
 | `optimization-numerical` | `PF_Lean4_Code` | 780 |
 | `theoretical-physics-quantum-gravity` | `PF_Lean4_Code` | 171 |
@@ -62,21 +63,21 @@ python3 scripts/gigalean.py fetch FractalDevTeam/Principia-Fractalis --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ARCHIVE/2026-06-16-orphans/PF/Chapter2_TimelessField_ATTACK.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/90d86c109089bc4b99878e900fdb481310a04035/ARCHIVE/2026-06-16-orphans/PF/Chapter2_TimelessField_ATTACK.lean)
-- `algebra`: [`PF_Lean4_Code/PF/AlphaComplexUnitAlgebraBundle.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/90d86c109089bc4b99878e900fdb481310a04035/PF_Lean4_Code/PF/AlphaComplexUnitAlgebraBundle.lean)
-- `algebra`: [`PF_Lean4_Code/PF/Consciousness/PhaseFactorAlgebra.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/90d86c109089bc4b99878e900fdb481310a04035/PF_Lean4_Code/PF/Consciousness/PhaseFactorAlgebra.lean)
-- `algebraic-geometry`: [`PF_Lean4Lean/PF_L4L/AlgebraicGeometry/Cohen2025_HodgeConjecture_NamedAnchors_2026_06_19_Reverification.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/90d86c109089bc4b99878e900fdb481310a04035/PF_Lean4Lean/PF_L4L/AlgebraicGeometry/Cohen2025_HodgeConjecture_NamedAnchors_2026_06_19_Reverification.lean)
-- `algebraic-geometry`: [`PF_Lean4_Code/PF/AlgebraicGeometry/Bridge4_Hodge_SubstrateDischarge.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/90d86c109089bc4b99878e900fdb481310a04035/PF_Lean4_Code/PF/AlgebraicGeometry/Bridge4_Hodge_SubstrateDischarge.lean)
-- `algebraic-geometry`: [`PF_Lean4_Code/PF/AlgebraicGeometry/Cohen2025_HodgeConjecture_NamedAnchors_2026_06_19.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/90d86c109089bc4b99878e900fdb481310a04035/PF_Lean4_Code/PF/AlgebraicGeometry/Cohen2025_HodgeConjecture_NamedAnchors_2026_06_19.lean)
-- `analysis`: [`ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_docs/PF_AXIOM_FREE_TEST/SpectralEmbedding_PROVEN.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/90d86c109089bc4b99878e900fdb481310a04035/ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_docs/PF_AXIOM_FREE_TEST/SpectralEmbedding_PROVEN.lean)
-- `analysis`: [`ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_docs/mathlib_pr_drafts/BanachAlaoglu_HilbertUnitBall.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/90d86c109089bc4b99878e900fdb481310a04035/ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_docs/mathlib_pr_drafts/BanachAlaoglu_HilbertUnitBall.lean)
-- `analysis`: [`ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_orphans/Chapter21_Operator_Proof.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/90d86c109089bc4b99878e900fdb481310a04035/ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_orphans/Chapter21_Operator_Proof.lean)
-- `category-theory`: [`PF_Lean4_Code/PF/HodgeAbelianSurfaceDim2Substrate.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/90d86c109089bc4b99878e900fdb481310a04035/PF_Lean4_Code/PF/HodgeAbelianSurfaceDim2Substrate.lean)
-- `category-theory`: [`PF_Lean4_Code/PF/HodgeCodim2AbelianThreefoldEscapeAttempt.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/90d86c109089bc4b99878e900fdb481310a04035/PF_Lean4_Code/PF/HodgeCodim2AbelianThreefoldEscapeAttempt.lean)
-- `category-theory`: [`PF_Lean4_Code/PF/HodgeMumfordAbelianFirstPrinciplesInventory.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/90d86c109089bc4b99878e900fdb481310a04035/PF_Lean4_Code/PF/HodgeMumfordAbelianFirstPrinciplesInventory.lean)
-- `combinatorics`: [`PF_Lean4_Code/PF/AlphaStirlingFormulaBundle.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/90d86c109089bc4b99878e900fdb481310a04035/PF_Lean4_Code/PF/AlphaStirlingFormulaBundle.lean)
-- `combinatorics`: [`PF_Lean4_Code/PF/Referee/MinimalRigidityForcesGraphIsomorphismPrediction.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/90d86c109089bc4b99878e900fdb481310a04035/PF_Lean4_Code/PF/Referee/MinimalRigidityForcesGraphIsomorphismPrediction.lean)
-- `combinatorics`: [`PF_Lean4_Code/PF/Referee/MinimalRigidityForcesH3CombinatorialStructure.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/90d86c109089bc4b99878e900fdb481310a04035/PF_Lean4_Code/PF/Referee/MinimalRigidityForcesH3CombinatorialStructure.lean)
-- `computer-science-verification`: [`ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_docs/PF_AXIOM_FREE_TEST/TuringEncoding/Operators_PROVEN.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/90d86c109089bc4b99878e900fdb481310a04035/ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_docs/PF_AXIOM_FREE_TEST/TuringEncoding/Operators_PROVEN.lean)
-- `computer-science-verification`: [`ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_orphans/TuringEncoding.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/90d86c109089bc4b99878e900fdb481310a04035/ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_orphans/TuringEncoding.lean)
-- `computer-science-verification`: [`ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_orphans/TuringToOperator_PROOFS.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/90d86c109089bc4b99878e900fdb481310a04035/ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_orphans/TuringToOperator_PROOFS.lean)
+- `algebra`: [`ARCHIVE/2026-06-16-orphans/PF/Chapter2_TimelessField_ATTACK.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/49b3d0f13acf48d3e5551614b055cfac94258736/ARCHIVE/2026-06-16-orphans/PF/Chapter2_TimelessField_ATTACK.lean)
+- `algebra`: [`PF_Lean4_Code/PF/AlphaComplexUnitAlgebraBundle.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/49b3d0f13acf48d3e5551614b055cfac94258736/PF_Lean4_Code/PF/AlphaComplexUnitAlgebraBundle.lean)
+- `algebra`: [`PF_Lean4_Code/PF/Consciousness/PhaseFactorAlgebra.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/49b3d0f13acf48d3e5551614b055cfac94258736/PF_Lean4_Code/PF/Consciousness/PhaseFactorAlgebra.lean)
+- `algebraic-geometry`: [`PF_Lean4Lean/PF_L4L/AlgebraicGeometry/Cohen2025_HodgeConjecture_NamedAnchors_2026_06_19_Reverification.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/49b3d0f13acf48d3e5551614b055cfac94258736/PF_Lean4Lean/PF_L4L/AlgebraicGeometry/Cohen2025_HodgeConjecture_NamedAnchors_2026_06_19_Reverification.lean)
+- `algebraic-geometry`: [`PF_Lean4_Code/PF/AlgebraicGeometry/Bridge4_Hodge_SubstrateDischarge.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/49b3d0f13acf48d3e5551614b055cfac94258736/PF_Lean4_Code/PF/AlgebraicGeometry/Bridge4_Hodge_SubstrateDischarge.lean)
+- `algebraic-geometry`: [`PF_Lean4_Code/PF/AlgebraicGeometry/Cohen2025_HodgeConjecture_NamedAnchors_2026_06_19.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/49b3d0f13acf48d3e5551614b055cfac94258736/PF_Lean4_Code/PF/AlgebraicGeometry/Cohen2025_HodgeConjecture_NamedAnchors_2026_06_19.lean)
+- `analysis`: [`ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_docs/PF_AXIOM_FREE_TEST/SpectralEmbedding_PROVEN.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/49b3d0f13acf48d3e5551614b055cfac94258736/ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_docs/PF_AXIOM_FREE_TEST/SpectralEmbedding_PROVEN.lean)
+- `analysis`: [`ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_docs/mathlib_pr_drafts/BanachAlaoglu_HilbertUnitBall.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/49b3d0f13acf48d3e5551614b055cfac94258736/ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_docs/mathlib_pr_drafts/BanachAlaoglu_HilbertUnitBall.lean)
+- `analysis`: [`ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_orphans/Chapter21_Operator_Proof.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/49b3d0f13acf48d3e5551614b055cfac94258736/ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_orphans/Chapter21_Operator_Proof.lean)
+- `category-theory`: [`PF_Lean4_Code/PF/HodgeAbelianSurfaceDim2Substrate.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/49b3d0f13acf48d3e5551614b055cfac94258736/PF_Lean4_Code/PF/HodgeAbelianSurfaceDim2Substrate.lean)
+- `category-theory`: [`PF_Lean4_Code/PF/HodgeCodim2AbelianThreefoldEscapeAttempt.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/49b3d0f13acf48d3e5551614b055cfac94258736/PF_Lean4_Code/PF/HodgeCodim2AbelianThreefoldEscapeAttempt.lean)
+- `category-theory`: [`PF_Lean4_Code/PF/HodgeMumfordAbelianFirstPrinciplesInventory.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/49b3d0f13acf48d3e5551614b055cfac94258736/PF_Lean4_Code/PF/HodgeMumfordAbelianFirstPrinciplesInventory.lean)
+- `combinatorics`: [`PF_Lean4_Code/PF/AlphaStirlingFormulaBundle.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/49b3d0f13acf48d3e5551614b055cfac94258736/PF_Lean4_Code/PF/AlphaStirlingFormulaBundle.lean)
+- `combinatorics`: [`PF_Lean4_Code/PF/Referee/MinimalRigidityForcesGraphIsomorphismPrediction.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/49b3d0f13acf48d3e5551614b055cfac94258736/PF_Lean4_Code/PF/Referee/MinimalRigidityForcesGraphIsomorphismPrediction.lean)
+- `combinatorics`: [`PF_Lean4_Code/PF/Referee/MinimalRigidityForcesH3CombinatorialStructure.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/49b3d0f13acf48d3e5551614b055cfac94258736/PF_Lean4_Code/PF/Referee/MinimalRigidityForcesH3CombinatorialStructure.lean)
+- `computer-science-verification`: [`ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_docs/PF_AXIOM_FREE_TEST/TuringEncoding/Operators_PROVEN.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/49b3d0f13acf48d3e5551614b055cfac94258736/ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_docs/PF_AXIOM_FREE_TEST/TuringEncoding/Operators_PROVEN.lean)
+- `computer-science-verification`: [`ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_orphans/TuringEncoding.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/49b3d0f13acf48d3e5551614b055cfac94258736/ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_orphans/TuringEncoding.lean)
+- `computer-science-verification`: [`ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_orphans/TuringToOperator_PROOFS.lean`](https://github.com/FractalDevTeam/Principia-Fractalis/blob/49b3d0f13acf48d3e5551614b055cfac94258736/ARCHIVE/2026-06-08-cleanup/PF_Lean4_Code_orphans/TuringToOperator_PROOFS.lean)
