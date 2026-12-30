@@ -2298,6 +2298,18 @@
       "notes": "Machine-verified non-perturbative Quantum Gravity S-matrix bootstrap in Lean 4."
     },
     {
+      "full_name": "DavetheSlayer/3d-ising-formalization-evidence",
+      "tier": "conjectures-blueprints",
+      "proof_assistant": "lean4",
+      "default_domain": "theoretical-physics-quantum-gravity",
+      "paper_id": "arXiv:2612.31314",
+      "paper_ids": [
+        "arXiv:2612.31314",
+        "arXiv:2612.02396"
+      ],
+      "notes": "Li, Li, Qi, and Sun (arXiv:2612.31314, arXiv:2612.02396): Lean 4 formalization (~2,058 files, 30,339 decls) and sandboxed comparator evidence for the exact arithmetic solution and differential transcendence of the 3D Ising model."
+    },
+    {
       "full_name": "tribrach-dev/specpack-http",
       "tier": "systems-hardware-physics",
       "proof_assistant": "lean4",
