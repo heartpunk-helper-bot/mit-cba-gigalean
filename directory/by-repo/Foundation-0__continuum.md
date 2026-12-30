@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `681c2b2fd35661b6f62709000be18d32d069f6c0`
 - **Formal Proof Files:** `243` (out of `956` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Foundation-0__continuum.jsonl.gz` (4.5 KB)
-- **Upstream Git Size:** `9.44 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:02:50Z`
+- **Upstream Git Size:** `9.90 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T23:58:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

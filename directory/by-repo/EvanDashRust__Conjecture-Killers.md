@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/EvanDashRust/Conjecture-Killers
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0cfe1ec40a2548df6ee02b355fad99dbd735be00`
-- **Formal Proof Files:** `486` (out of `4,143` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `b8d6b6ac21c3b1cf82613140af4db982d00826cf`
+- **Formal Proof Files:** `486` (out of `4,292` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/EvanDashRust__Conjecture-Killers.jsonl.gz` (6.9 KB)
-- **Upstream Git Size:** `250.67 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-29T12:10:17Z`
+- **Upstream Git Size:** `225.80 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-30T00:41:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -53,21 +53,21 @@ python3 scripts/gigalean.py fetch EvanDashRust/Conjecture-Killers --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean254/VivianLinkedModule.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/0cfe1ec40a2548df6ee02b355fad99dbd735be00/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean254/VivianLinkedModule.lean)
-- `algebra`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean254/VivianModulePrices.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/0cfe1ec40a2548df6ee02b355fad99dbd735be00/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean254/VivianModulePrices.lean)
-- `algebra`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean254/VivianModuleSupply.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/0cfe1ec40a2548df6ee02b355fad99dbd735be00/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean254/VivianModuleSupply.lean)
-- `category-theory`: [`Research/Erdos64/work/parity/AbelianG78Checks.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/0cfe1ec40a2548df6ee02b355fad99dbd735be00/Research/Erdos64/work/parity/AbelianG78Checks.lean)
-- `category-theory`: [`Research/Erdos64/work/parity/AbelianVoltageWalk.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/0cfe1ec40a2548df6ee02b355fad99dbd735be00/Research/Erdos64/work/parity/AbelianVoltageWalk.lean)
-- `combinatorics`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean255/VivianApexGraph.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/0cfe1ec40a2548df6ee02b355fad99dbd735be00/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean255/VivianApexGraph.lean)
-- `combinatorics`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean260/VivianHighDegreeIncidence.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/0cfe1ec40a2548df6ee02b355fad99dbd735be00/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean260/VivianHighDegreeIncidence.lean)
-- `combinatorics`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean261/VivianHighIncidenceDescent.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/0cfe1ec40a2548df6ee02b355fad99dbd735be00/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean261/VivianHighIncidenceDescent.lean)
-- `computer-science-verification`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean261/VivianPairCompression.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/0cfe1ec40a2548df6ee02b355fad99dbd735be00/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean261/VivianPairCompression.lean)
-- `computer-science-verification`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean263/VivianPairCompression.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/0cfe1ec40a2548df6ee02b355fad99dbd735be00/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean263/VivianPairCompression.lean)
-- `geometry-topology`: [`Research/Erdos64/work/structural/2026-11-28_AffineMatch.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/0cfe1ec40a2548df6ee02b355fad99dbd735be00/Research/Erdos64/work/structural/2026-11-28_AffineMatch.lean)
-- `hardware-circuits-zk`: [`Research/Erdos64/work/constructions/WidthThreeLookup.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/0cfe1ec40a2548df6ee02b355fad99dbd735be00/Research/Erdos64/work/constructions/WidthThreeLookup.lean)
-- `hardware-circuits-zk`: [`Research/Erdos64/work/constructions/WidthThreeLookupMicro.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/0cfe1ec40a2548df6ee02b355fad99dbd735be00/Research/Erdos64/work/constructions/WidthThreeLookupMicro.lean)
-- `measure-dynamics`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean254/VivianParametricFlow.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/0cfe1ec40a2548df6ee02b355fad99dbd735be00/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean254/VivianParametricFlow.lean)
-- `measure-dynamics`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean255/VivianApexFanFlow.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/0cfe1ec40a2548df6ee02b355fad99dbd735be00/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean255/VivianApexFanFlow.lean)
-- `measure-dynamics`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean255/VivianSharedFlow.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/0cfe1ec40a2548df6ee02b355fad99dbd735be00/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean255/VivianSharedFlow.lean)
-- `number-theory`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean262/VivianModularLedger262.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/0cfe1ec40a2548df6ee02b355fad99dbd735be00/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean262/VivianModularLedger262.lean)
-- `number-theory`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/VivianShoreArithmetic.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/0cfe1ec40a2548df6ee02b355fad99dbd735be00/Research/Erdos64/Vivian_Campaign_2026-12-25/VivianShoreArithmetic.lean)
+- `algebra`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean254/VivianLinkedModule.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8d6b6ac21c3b1cf82613140af4db982d00826cf/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean254/VivianLinkedModule.lean)
+- `algebra`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean254/VivianModulePrices.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8d6b6ac21c3b1cf82613140af4db982d00826cf/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean254/VivianModulePrices.lean)
+- `algebra`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean254/VivianModuleSupply.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8d6b6ac21c3b1cf82613140af4db982d00826cf/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean254/VivianModuleSupply.lean)
+- `category-theory`: [`Research/Erdos64/work/parity/AbelianG78Checks.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8d6b6ac21c3b1cf82613140af4db982d00826cf/Research/Erdos64/work/parity/AbelianG78Checks.lean)
+- `category-theory`: [`Research/Erdos64/work/parity/AbelianVoltageWalk.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8d6b6ac21c3b1cf82613140af4db982d00826cf/Research/Erdos64/work/parity/AbelianVoltageWalk.lean)
+- `combinatorics`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean255/VivianApexGraph.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8d6b6ac21c3b1cf82613140af4db982d00826cf/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean255/VivianApexGraph.lean)
+- `combinatorics`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean260/VivianHighDegreeIncidence.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8d6b6ac21c3b1cf82613140af4db982d00826cf/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean260/VivianHighDegreeIncidence.lean)
+- `combinatorics`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean261/VivianHighIncidenceDescent.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8d6b6ac21c3b1cf82613140af4db982d00826cf/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean261/VivianHighIncidenceDescent.lean)
+- `computer-science-verification`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean261/VivianPairCompression.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8d6b6ac21c3b1cf82613140af4db982d00826cf/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean261/VivianPairCompression.lean)
+- `computer-science-verification`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean263/VivianPairCompression.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8d6b6ac21c3b1cf82613140af4db982d00826cf/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean263/VivianPairCompression.lean)
+- `geometry-topology`: [`Research/Erdos64/work/structural/2026-11-28_AffineMatch.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8d6b6ac21c3b1cf82613140af4db982d00826cf/Research/Erdos64/work/structural/2026-11-28_AffineMatch.lean)
+- `hardware-circuits-zk`: [`Research/Erdos64/work/constructions/WidthThreeLookup.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8d6b6ac21c3b1cf82613140af4db982d00826cf/Research/Erdos64/work/constructions/WidthThreeLookup.lean)
+- `hardware-circuits-zk`: [`Research/Erdos64/work/constructions/WidthThreeLookupMicro.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8d6b6ac21c3b1cf82613140af4db982d00826cf/Research/Erdos64/work/constructions/WidthThreeLookupMicro.lean)
+- `measure-dynamics`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean254/VivianParametricFlow.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8d6b6ac21c3b1cf82613140af4db982d00826cf/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean254/VivianParametricFlow.lean)
+- `measure-dynamics`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean255/VivianApexFanFlow.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8d6b6ac21c3b1cf82613140af4db982d00826cf/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean255/VivianApexFanFlow.lean)
+- `measure-dynamics`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean255/VivianSharedFlow.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8d6b6ac21c3b1cf82613140af4db982d00826cf/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean255/VivianSharedFlow.lean)
+- `number-theory`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/Lean262/VivianModularLedger262.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8d6b6ac21c3b1cf82613140af4db982d00826cf/Research/Erdos64/Vivian_Campaign_2026-12-25/Lean262/VivianModularLedger262.lean)
+- `number-theory`: [`Research/Erdos64/Vivian_Campaign_2026-12-25/VivianShoreArithmetic.lean`](https://github.com/EvanDashRust/Conjecture-Killers/blob/b8d6b6ac21c3b1cf82613140af4db982d00826cf/Research/Erdos64/Vivian_Campaign_2026-12-25/VivianShoreArithmetic.lean)

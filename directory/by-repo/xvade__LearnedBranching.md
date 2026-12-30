@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f60862768103b4ea2154e9dfa5d7fa289c93f7a9`
 - **Formal Proof Files:** `906` (out of `1,015` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xvade__LearnedBranching.jsonl.gz` (12.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.41 MB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-05-25T15:08:26Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

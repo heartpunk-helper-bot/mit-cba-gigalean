@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e64f6c9362629dacbf28e7ceff177891c02a0b98`
 - **Formal Proof Files:** `1,092` (out of `1,210` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jiangxioabai__matrix-multiplication-complexity.jsonl.gz` (11.5 KB)
-- **Upstream Git Size:** `9.24 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Upstream Git Size:** `10.60 MB` | **Stars:** `2` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:42:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

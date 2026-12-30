@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e1b4f220daaa9cf67076b3b51f465a9dd7a10e48`
 - **Formal Proof Files:** `2,353` (out of `2,409` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nitromannitol__FPP-Geodesics.jsonl.gz` (26.9 KB)
-- **Upstream Git Size:** `10.88 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `12.96 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-29T11:28:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Geodesics and the limit shape in planar first-passage percolation.
 

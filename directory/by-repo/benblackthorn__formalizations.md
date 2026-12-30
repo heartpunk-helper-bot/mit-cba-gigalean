@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/benblackthorn/formalizations
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4dab4c7f74ba519fc8f593688ec2374187a97e23`
-- **Formal Proof Files:** `6,190` (out of `6,291` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/benblackthorn__formalizations.jsonl.gz` (64.0 KB)
-- **Upstream Git Size:** `10.52 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T12:47:44Z`
+- **Pinned Commit (`main`):** `8153daab45c0d25560f20140251815013f5c895b`
+- **Formal Proof Files:** `15,309` (out of `15,497` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/benblackthorn__formalizations.jsonl.gz` (151.9 KB)
+- **Upstream Git Size:** `21.65 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T23:36:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (3 entries) — Integral complements of cyclic ternary Legendre words.
 
 ## Agent Commands
@@ -18,63 +18,64 @@ python3 scripts/gigalean.py fetch benblackthorn/formalizations --dest .cache/che
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`number-theory`](../by-domain/number-theory.md) | 4,607 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 831 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 285 |
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 219 |
-| [`algebra`](../by-domain/algebra.md) | 177 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 27 |
-| [`analysis`](../by-domain/analysis.md) | 11 |
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 8 |
-| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 6 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 6 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 5 |
-| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 5 |
-| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 1 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 1 |
-| [`information-game-theory`](../by-domain/information-game-theory.md) | 1 |
+| [`analysis`](../by-domain/analysis.md) | 6,788 |
+| [`number-theory`](../by-domain/number-theory.md) | 4,717 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 2,817 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 318 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 222 |
+| [`algebra`](../by-domain/algebra.md) | 186 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 89 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 49 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 42 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 30 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 16 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 9 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 9 |
+| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 8 |
+| [`quantum-computation-info`](../by-domain/quantum-computation-info.md) | 7 |
+| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 2 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
+| `analysis` | `reciprocal-fourier-cyclic-roots` | 6,737 |
 | `number-theory` | `prime-cycle-conductor-descent` | 4,594 |
+| `linear-representation` | `butson-fixed-level-defects` | 1,492 |
+| `linear-representation` | `order-25-fifth-root-census` | 494 |
 | `linear-representation` | `polylogarithmic-extractors` | 477 |
 | `theoretical-physics-quantum-gravity` | `hadamard-counting` | 283 |
 | `linear-representation` | `hadamard-counting` | 231 |
 | `probability-statistics` | `inner-product-probabilistic-rank` | 185 |
 | `algebra` | `polynomial-sumset-extractors` | 171 |
 | `linear-representation` | `approximate-duality` | 79 |
+| `number-theory` | `reciprocal-fourier-cyclic-roots` | 74 |
+| `combinatorics` | `reciprocal-fourier-cyclic-roots` | 49 |
 | `linear-representation` | `cyclic-ternary-census` | 44 |
+| `optimization-numerical` | `reciprocal-fourier-cyclic-roots` | 39 |
+| `number-theory` | `butson-fixed-level-defects` | 36 |
 | `probability-statistics` | `hadamard-counting` | 32 |
+| `analysis` | `butson-fixed-level-defects` | 29 |
+| `geometry-topology` | `order-25-fifth-root-census` | 28 |
 | `combinatorics` | `hadamard-counting` | 27 |
-| `number-theory` | `hadamard-counting` | 8 |
-| `measure-dynamics` | `hadamard-counting` | 6 |
-| `algebra` | `hadamard-counting` | 5 |
-| `analysis` | `polylogarithmic-extractors` | 5 |
-| `hardware-circuits-zk` | `prime-cycle-conductor-descent` | 5 |
-| `optimization-numerical` | `hadamard-counting` | 4 |
-| `analysis` | `hadamard-counting` | 4 |
-| `computer-science-verification` | `polylogarithmic-extractors` | 4 |
-| `tensors-ml-gpu` | `prime-cycle-conductor-descent` | 4 |
-| `tensors-ml-gpu` | `polylogarithmic-extractors` | 3 |
+| `tensors-ml-gpu` | `reciprocal-fourier-cyclic-roots` | 22 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`cyclic-ternary-census/palomar/formal/BooleanParity.lean`](https://github.com/benblackthorn/formalizations/blob/4dab4c7f74ba519fc8f593688ec2374187a97e23/cyclic-ternary-census/palomar/formal/BooleanParity.lean)
-- `algebra`: [`hadamard-counting/HadamardCount/Listing/Meter/SizePolynomial.lean`](https://github.com/benblackthorn/formalizations/blob/4dab4c7f74ba519fc8f593688ec2374187a97e23/hadamard-counting/HadamardCount/Listing/Meter/SizePolynomial.lean)
-- `algebra`: [`hadamard-counting/vendor/annals_reverse_minkowski/Submission/Commons/Lattice/Module/basis_extension_pure.lean`](https://github.com/benblackthorn/formalizations/blob/4dab4c7f74ba519fc8f593688ec2374187a97e23/hadamard-counting/vendor/annals_reverse_minkowski/Submission/Commons/Lattice/Module/basis_extension_pure.lean)
-- `algebraic-geometry`: [`polylogarithmic-extractors/OAISharedZariskiCurve.lean`](https://github.com/benblackthorn/formalizations/blob/4dab4c7f74ba519fc8f593688ec2374187a97e23/polylogarithmic-extractors/OAISharedZariskiCurve.lean)
-- `analysis`: [`cyclic-ternary-census/palomar/formal/SpectralBoundary.lean`](https://github.com/benblackthorn/formalizations/blob/4dab4c7f74ba519fc8f593688ec2374187a97e23/cyclic-ternary-census/palomar/formal/SpectralBoundary.lean)
-- `analysis`: [`hadamard-counting/HadamardCount/PartialHadamard/Extension/FourierDetection.lean`](https://github.com/benblackthorn/formalizations/blob/4dab4c7f74ba519fc8f593688ec2374187a97e23/hadamard-counting/HadamardCount/PartialHadamard/Extension/FourierDetection.lean)
-- `analysis`: [`hadamard-counting/HadamardCount/PartialHadamard/Extension/FourierFold.lean`](https://github.com/benblackthorn/formalizations/blob/4dab4c7f74ba519fc8f593688ec2374187a97e23/hadamard-counting/HadamardCount/PartialHadamard/Extension/FourierFold.lean)
-- `combinatorics`: [`hadamard-counting/HadamardCount/Counting/Applications/DesignIncidence.lean`](https://github.com/benblackthorn/formalizations/blob/4dab4c7f74ba519fc8f593688ec2374187a97e23/hadamard-counting/HadamardCount/Counting/Applications/DesignIncidence.lean)
-- `combinatorics`: [`hadamard-counting/HadamardCount/Counting/Applications/DesignIncidenceBound.lean`](https://github.com/benblackthorn/formalizations/blob/4dab4c7f74ba519fc8f593688ec2374187a97e23/hadamard-counting/HadamardCount/Counting/Applications/DesignIncidenceBound.lean)
-- `combinatorics`: [`hadamard-counting/HadamardCount/Counting/Multiscale/StableLatticeDeterminants.lean`](https://github.com/benblackthorn/formalizations/blob/4dab4c7f74ba519fc8f593688ec2374187a97e23/hadamard-counting/HadamardCount/Counting/Multiscale/StableLatticeDeterminants.lean)
-- `computer-science-verification`: [`hadamard-counting/HadamardCount/Listing/Program/RankCompression.lean`](https://github.com/benblackthorn/formalizations/blob/4dab4c7f74ba519fc8f593688ec2374187a97e23/hadamard-counting/HadamardCount/Listing/Program/RankCompression.lean)
-- `computer-science-verification`: [`polylogarithmic-extractors/PECodecHash.lean`](https://github.com/benblackthorn/formalizations/blob/4dab4c7f74ba519fc8f593688ec2374187a97e23/polylogarithmic-extractors/PECodecHash.lean)
-- `computer-science-verification`: [`polylogarithmic-extractors/PEDenseHashEstimate.lean`](https://github.com/benblackthorn/formalizations/blob/4dab4c7f74ba519fc8f593688ec2374187a97e23/polylogarithmic-extractors/PEDenseHashEstimate.lean)
-- `geometry-topology`: [`hadamard-counting/HadamardCount/PartialHadamard/Survival/NearEuclidean.lean`](https://github.com/benblackthorn/formalizations/blob/4dab4c7f74ba519fc8f593688ec2374187a97e23/hadamard-counting/HadamardCount/PartialHadamard/Survival/NearEuclidean.lean)
-- `hardware-circuits-zk`: [`prime-cycle-conductor-descent/formal/ConductorDescent/Applications/EighthLookup.lean`](https://github.com/benblackthorn/formalizations/blob/4dab4c7f74ba519fc8f593688ec2374187a97e23/prime-cycle-conductor-descent/formal/ConductorDescent/Applications/EighthLookup.lean)
-- `hardware-circuits-zk`: [`prime-cycle-conductor-descent/formal/ConductorDescent/Applications/FourCircuit.lean`](https://github.com/benblackthorn/formalizations/blob/4dab4c7f74ba519fc8f593688ec2374187a97e23/prime-cycle-conductor-descent/formal/ConductorDescent/Applications/FourCircuit.lean)
-- `hardware-circuits-zk`: [`prime-cycle-conductor-descent/formal/ConductorDescent/Applications/UnequalLookup.lean`](https://github.com/benblackthorn/formalizations/blob/4dab4c7f74ba519fc8f593688ec2374187a97e23/prime-cycle-conductor-descent/formal/ConductorDescent/Applications/UnequalLookup.lean)
-- `information-game-theory`: [`hadamard-counting/HadamardCount/PartialHadamard/Entropy.lean`](https://github.com/benblackthorn/formalizations/blob/4dab4c7f74ba519fc8f593688ec2374187a97e23/hadamard-counting/HadamardCount/PartialHadamard/Entropy.lean)
+- `algebra`: [`butson-fixed-level-defects/formal/BHP6MarkedPolynomialUniqueness.lean`](https://github.com/benblackthorn/formalizations/blob/8153daab45c0d25560f20140251815013f5c895b/butson-fixed-level-defects/formal/BHP6MarkedPolynomialUniqueness.lean)
+- `algebra`: [`butson-fixed-level-defects/formal/BHP8ClockFields.lean`](https://github.com/benblackthorn/formalizations/blob/8153daab45c0d25560f20140251815013f5c895b/butson-fixed-level-defects/formal/BHP8ClockFields.lean)
+- `algebra`: [`butson-fixed-level-defects/formal/BHT1CompactGroups.lean`](https://github.com/benblackthorn/formalizations/blob/8153daab45c0d25560f20140251815013f5c895b/butson-fixed-level-defects/formal/BHT1CompactGroups.lean)
+- `algebraic-geometry`: [`butson-fixed-level-defects/formal/BHT11DirectSpikeDivisor.lean`](https://github.com/benblackthorn/formalizations/blob/8153daab45c0d25560f20140251815013f5c895b/butson-fixed-level-defects/formal/BHT11DirectSpikeDivisor.lean)
+- `algebraic-geometry`: [`polylogarithmic-extractors/OAISharedZariskiCurve.lean`](https://github.com/benblackthorn/formalizations/blob/8153daab45c0d25560f20140251815013f5c895b/polylogarithmic-extractors/OAISharedZariskiCurve.lean)
+- `analysis`: [`butson-fixed-level-defects/formal/BHC5FourierLetter.lean`](https://github.com/benblackthorn/formalizations/blob/8153daab45c0d25560f20140251815013f5c895b/butson-fixed-level-defects/formal/BHC5FourierLetter.lean)
+- `analysis`: [`butson-fixed-level-defects/formal/BHC5FourierShift.lean`](https://github.com/benblackthorn/formalizations/blob/8153daab45c0d25560f20140251815013f5c895b/butson-fixed-level-defects/formal/BHC5FourierShift.lean)
+- `analysis`: [`butson-fixed-level-defects/formal/BHC5PartialFourier.lean`](https://github.com/benblackthorn/formalizations/blob/8153daab45c0d25560f20140251815013f5c895b/butson-fixed-level-defects/formal/BHC5PartialFourier.lean)
+- `combinatorics`: [`butson-fixed-level-defects/formal/BHC5GraphChart.lean`](https://github.com/benblackthorn/formalizations/blob/8153daab45c0d25560f20140251815013f5c895b/butson-fixed-level-defects/formal/BHC5GraphChart.lean)
+- `combinatorics`: [`butson-fixed-level-defects/formal/BHC5RowIncidence.lean`](https://github.com/benblackthorn/formalizations/blob/8153daab45c0d25560f20140251815013f5c895b/butson-fixed-level-defects/formal/BHC5RowIncidence.lean)
+- `combinatorics`: [`butson-fixed-level-defects/formal/BHP2BeamGraph.lean`](https://github.com/benblackthorn/formalizations/blob/8153daab45c0d25560f20140251815013f5c895b/butson-fixed-level-defects/formal/BHP2BeamGraph.lean)
+- `computer-science-verification`: [`hadamard-counting/HadamardCount/Listing/Program/RankCompression.lean`](https://github.com/benblackthorn/formalizations/blob/8153daab45c0d25560f20140251815013f5c895b/hadamard-counting/HadamardCount/Listing/Program/RankCompression.lean)
+- `computer-science-verification`: [`polylogarithmic-extractors/PECodecHash.lean`](https://github.com/benblackthorn/formalizations/blob/8153daab45c0d25560f20140251815013f5c895b/polylogarithmic-extractors/PECodecHash.lean)
+- `computer-science-verification`: [`polylogarithmic-extractors/PEDenseHashEstimate.lean`](https://github.com/benblackthorn/formalizations/blob/8153daab45c0d25560f20140251815013f5c895b/polylogarithmic-extractors/PEDenseHashEstimate.lean)
+- `geometry-topology`: [`butson-fixed-level-defects/formal/BHFifthAffine.lean`](https://github.com/benblackthorn/formalizations/blob/8153daab45c0d25560f20140251815013f5c895b/butson-fixed-level-defects/formal/BHFifthAffine.lean)
+- `geometry-topology`: [`hadamard-counting/HadamardCount/PartialHadamard/Survival/NearEuclidean.lean`](https://github.com/benblackthorn/formalizations/blob/8153daab45c0d25560f20140251815013f5c895b/hadamard-counting/HadamardCount/PartialHadamard/Survival/NearEuclidean.lean)
+- `geometry-topology`: [`order-25-fifth-root-census/formal/Order25CrossedAffineData.lean`](https://github.com/benblackthorn/formalizations/blob/8153daab45c0d25560f20140251815013f5c895b/order-25-fifth-root-census/formal/Order25CrossedAffineData.lean)
+- `hardware-circuits-zk`: [`butson-fixed-level-defects/formal/BHP8PanelLookup.lean`](https://github.com/benblackthorn/formalizations/blob/8153daab45c0d25560f20140251815013f5c895b/butson-fixed-level-defects/formal/BHP8PanelLookup.lean)

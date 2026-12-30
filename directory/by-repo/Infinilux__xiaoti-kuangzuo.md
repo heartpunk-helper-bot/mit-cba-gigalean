@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Infinilux/xiaoti-kuangzuo
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0a9f1e76ed9f5b9ec77f1b190d54edcc82f02638`
-- **Formal Proof Files:** `1,854` (out of `2,847` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `f79286821008c91fad046734ebb1bae1f5db79e6`
+- **Formal Proof Files:** `1,854` (out of `3,068` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Infinilux__xiaoti-kuangzuo.jsonl.gz` (25.1 KB)
-- **Upstream Git Size:** `13.20 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:13:58Z`
+- **Upstream Git Size:** `12.54 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:45:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -50,21 +50,21 @@ python3 scripts/gigalean.py fetch Infinilux/xiaoti-kuangzuo --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`adjacent-math/rfrs-branch-groups/two-generators/lean/BIWB7.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/0a9f1e76ed9f5b9ec77f1b190d54edcc82f02638/adjacent-math/rfrs-branch-groups/two-generators/lean/BIWB7.lean)
-- `algebra`: [`adjacent-math/rfrs-branch-groups/two-generators/lean/BIWB7/Basic.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/0a9f1e76ed9f5b9ec77f1b190d54edcc82f02638/adjacent-math/rfrs-branch-groups/two-generators/lean/BIWB7/Basic.lean)
-- `algebra`: [`adjacent-math/rfrs-branch-groups/two-generators/lean/BIWB7/Bridge.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/0a9f1e76ed9f5b9ec77f1b190d54edcc82f02638/adjacent-math/rfrs-branch-groups/two-generators/lean/BIWB7/Bridge.lean)
-- `algebraic-geometry`: [`problems/choiceless-sort-logic/lean-club-berkeley-native/ClubBerkeleyCompactnessScheme.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/0a9f1e76ed9f5b9ec77f1b190d54edcc82f02638/problems/choiceless-sort-logic/lean-club-berkeley-native/ClubBerkeleyCompactnessScheme.lean)
-- `combinatorics`: [`problems/basic-cohen-martin-axiom/lean-yesmetazfc/CohenPoset.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/0a9f1e76ed9f5b9ec77f1b190d54edcc82f02638/problems/basic-cohen-martin-axiom/lean-yesmetazfc/CohenPoset.lean)
-- `combinatorics`: [`problems/choiceless-sort-logic/lean-club-berkeley-native/SortLogicSyntaxGraphs.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/0a9f1e76ed9f5b9ec77f1b190d54edcc82f02638/problems/choiceless-sort-logic/lean-club-berkeley-native/SortLogicSyntaxGraphs.lean)
-- `combinatorics`: [`problems/hajnal-products-without-choice/lean-yesmetazfc/PairChoiceBipartite.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/0a9f1e76ed9f5b9ec77f1b190d54edcc82f02638/problems/hajnal-products-without-choice/lean-yesmetazfc/PairChoiceBipartite.lean)
-- `computer-science-verification`: [`problems/choiceless-sort-logic/lean-club-berkeley-native/RankedTruthBisimulation.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/0a9f1e76ed9f5b9ec77f1b190d54edcc82f02638/problems/choiceless-sort-logic/lean-club-berkeley-native/RankedTruthBisimulation.lean)
-- `computer-science-verification`: [`problems/choiceless-sort-logic/lean-club-berkeley-native/SortLogicBisimulation.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/0a9f1e76ed9f5b9ec77f1b190d54edcc82f02638/problems/choiceless-sort-logic/lean-club-berkeley-native/SortLogicBisimulation.lean)
-- `computer-science-verification`: [`problems/choiceless-sort-logic/lean-club-berkeley-native/SortLogicStateCompiler.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/0a9f1e76ed9f5b9ec77f1b190d54edcc82f02638/problems/choiceless-sort-logic/lean-club-berkeley-native/SortLogicStateCompiler.lean)
-- `geometry-topology`: [`problems/amorphous-projective-dual-finiteness/lean-yesmetazfc/AmorphousConclusion.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/0a9f1e76ed9f5b9ec77f1b190d54edcc82f02638/problems/amorphous-projective-dual-finiteness/lean-yesmetazfc/AmorphousConclusion.lean)
-- `geometry-topology`: [`problems/amorphous-projective-dual-finiteness/lean-yesmetazfc/AmorphousDynamics.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/0a9f1e76ed9f5b9ec77f1b190d54edcc82f02638/problems/amorphous-projective-dual-finiteness/lean-yesmetazfc/AmorphousDynamics.lean)
-- `geometry-topology`: [`problems/amorphous-projective-dual-finiteness/lean-yesmetazfc/AmorphousLabelConnection.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/0a9f1e76ed9f5b9ec77f1b190d54edcc82f02638/problems/amorphous-projective-dual-finiteness/lean-yesmetazfc/AmorphousLabelConnection.lean)
-- `information-game-theory`: [`research-audits/pfa-derived-model-lean/PFAWadgeGame.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/0a9f1e76ed9f5b9ec77f1b190d54edcc82f02638/research-audits/pfa-derived-model-lean/PFAWadgeGame.lean)
-- `linear-representation`: [`problems/ce-consistency-preorder-universality/lean-ffl/FreezeMatrix.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/0a9f1e76ed9f5b9ec77f1b190d54edcc82f02638/problems/ce-consistency-preorder-universality/lean-ffl/FreezeMatrix.lean)
-- `linear-representation`: [`problems/ce-consistency-preorder-universality/lean-ffl/FreezeRepresentation.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/0a9f1e76ed9f5b9ec77f1b190d54edcc82f02638/problems/ce-consistency-preorder-universality/lean-ffl/FreezeRepresentation.lean)
-- `logic-foundations`: [`problems/amorphous-posets-woam/lean-yesmetazfc/WOAMAntichain.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/0a9f1e76ed9f5b9ec77f1b190d54edcc82f02638/problems/amorphous-posets-woam/lean-yesmetazfc/WOAMAntichain.lean)
-- `logic-foundations`: [`problems/amorphous-posets-woam/lean-yesmetazfc/WOAMCountableUnion.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/0a9f1e76ed9f5b9ec77f1b190d54edcc82f02638/problems/amorphous-posets-woam/lean-yesmetazfc/WOAMCountableUnion.lean)
+- `algebra`: [`adjacent-math/rfrs-branch-groups/two-generators/lean/BIWB7.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/f79286821008c91fad046734ebb1bae1f5db79e6/adjacent-math/rfrs-branch-groups/two-generators/lean/BIWB7.lean)
+- `algebra`: [`adjacent-math/rfrs-branch-groups/two-generators/lean/BIWB7/Basic.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/f79286821008c91fad046734ebb1bae1f5db79e6/adjacent-math/rfrs-branch-groups/two-generators/lean/BIWB7/Basic.lean)
+- `algebra`: [`adjacent-math/rfrs-branch-groups/two-generators/lean/BIWB7/Bridge.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/f79286821008c91fad046734ebb1bae1f5db79e6/adjacent-math/rfrs-branch-groups/two-generators/lean/BIWB7/Bridge.lean)
+- `algebraic-geometry`: [`problems/choiceless-sort-logic/lean-club-berkeley-native/ClubBerkeleyCompactnessScheme.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/f79286821008c91fad046734ebb1bae1f5db79e6/problems/choiceless-sort-logic/lean-club-berkeley-native/ClubBerkeleyCompactnessScheme.lean)
+- `combinatorics`: [`problems/basic-cohen-martin-axiom/lean-yesmetazfc/CohenPoset.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/f79286821008c91fad046734ebb1bae1f5db79e6/problems/basic-cohen-martin-axiom/lean-yesmetazfc/CohenPoset.lean)
+- `combinatorics`: [`problems/choiceless-sort-logic/lean-club-berkeley-native/SortLogicSyntaxGraphs.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/f79286821008c91fad046734ebb1bae1f5db79e6/problems/choiceless-sort-logic/lean-club-berkeley-native/SortLogicSyntaxGraphs.lean)
+- `combinatorics`: [`problems/hajnal-products-without-choice/lean-yesmetazfc/PairChoiceBipartite.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/f79286821008c91fad046734ebb1bae1f5db79e6/problems/hajnal-products-without-choice/lean-yesmetazfc/PairChoiceBipartite.lean)
+- `computer-science-verification`: [`problems/choiceless-sort-logic/lean-club-berkeley-native/RankedTruthBisimulation.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/f79286821008c91fad046734ebb1bae1f5db79e6/problems/choiceless-sort-logic/lean-club-berkeley-native/RankedTruthBisimulation.lean)
+- `computer-science-verification`: [`problems/choiceless-sort-logic/lean-club-berkeley-native/SortLogicBisimulation.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/f79286821008c91fad046734ebb1bae1f5db79e6/problems/choiceless-sort-logic/lean-club-berkeley-native/SortLogicBisimulation.lean)
+- `computer-science-verification`: [`problems/choiceless-sort-logic/lean-club-berkeley-native/SortLogicStateCompiler.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/f79286821008c91fad046734ebb1bae1f5db79e6/problems/choiceless-sort-logic/lean-club-berkeley-native/SortLogicStateCompiler.lean)
+- `geometry-topology`: [`problems/amorphous-projective-dual-finiteness/lean-yesmetazfc/AmorphousConclusion.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/f79286821008c91fad046734ebb1bae1f5db79e6/problems/amorphous-projective-dual-finiteness/lean-yesmetazfc/AmorphousConclusion.lean)
+- `geometry-topology`: [`problems/amorphous-projective-dual-finiteness/lean-yesmetazfc/AmorphousDynamics.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/f79286821008c91fad046734ebb1bae1f5db79e6/problems/amorphous-projective-dual-finiteness/lean-yesmetazfc/AmorphousDynamics.lean)
+- `geometry-topology`: [`problems/amorphous-projective-dual-finiteness/lean-yesmetazfc/AmorphousLabelConnection.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/f79286821008c91fad046734ebb1bae1f5db79e6/problems/amorphous-projective-dual-finiteness/lean-yesmetazfc/AmorphousLabelConnection.lean)
+- `information-game-theory`: [`research-audits/pfa-derived-model-lean/PFAWadgeGame.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/f79286821008c91fad046734ebb1bae1f5db79e6/research-audits/pfa-derived-model-lean/PFAWadgeGame.lean)
+- `linear-representation`: [`problems/ce-consistency-preorder-universality/lean-ffl/FreezeMatrix.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/f79286821008c91fad046734ebb1bae1f5db79e6/problems/ce-consistency-preorder-universality/lean-ffl/FreezeMatrix.lean)
+- `linear-representation`: [`problems/ce-consistency-preorder-universality/lean-ffl/FreezeRepresentation.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/f79286821008c91fad046734ebb1bae1f5db79e6/problems/ce-consistency-preorder-universality/lean-ffl/FreezeRepresentation.lean)
+- `logic-foundations`: [`problems/amorphous-posets-woam/lean-yesmetazfc/WOAMAntichain.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/f79286821008c91fad046734ebb1bae1f5db79e6/problems/amorphous-posets-woam/lean-yesmetazfc/WOAMAntichain.lean)
+- `logic-foundations`: [`problems/amorphous-posets-woam/lean-yesmetazfc/WOAMCountableUnion.lean`](https://github.com/Infinilux/xiaoti-kuangzuo/blob/f79286821008c91fad046734ebb1bae1f5db79e6/problems/amorphous-posets-woam/lean-yesmetazfc/WOAMCountableUnion.lean)

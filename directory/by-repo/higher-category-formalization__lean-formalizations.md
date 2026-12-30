@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `aa293daf10e3c78de33e52ef00bb732fdbc34631`
 - **Formal Proof Files:** `1,615` (out of `1,636` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/higher-category-formalization__lean-formalizations.jsonl.gz` (19.4 KB)
-- **Upstream Git Size:** `6.50 MB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T01:46:18Z`
+- **Upstream Git Size:** `6.14 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-30T00:39:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

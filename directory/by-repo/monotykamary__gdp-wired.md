@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `cf12bcd6fd2a68d0200040a2ab0567f8c2f69838`
 - **Formal Proof Files:** `293` (out of `8,241` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/monotykamary__gdp-wired.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `166.18 MB` | **Stars:** `38` | **License:** `MIT`
+- **Upstream Git Size:** `166.18 MB` | **Stars:** `37` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T02:17:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

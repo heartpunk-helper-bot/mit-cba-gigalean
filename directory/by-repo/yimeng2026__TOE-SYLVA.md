@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a8d4ae8217c58959137a1245da9a751a60961739`
 - **Formal Proof Files:** `22,453` (out of `26,377` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yimeng2026__TOE-SYLVA.jsonl.gz` (146.8 KB)
-- **Upstream Git Size:** `413.50 MB` | **Stars:** `4` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T04:29:43Z`
+- **Upstream Git Size:** `413.53 MB` | **Stars:** `4` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T16:44:58Z`
 - **Notes:** Active Lean repository discovered by source volume and screened for duplicate content.
 
 ## Agent Commands

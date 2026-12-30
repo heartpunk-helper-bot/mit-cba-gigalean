@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b2286964bced200f0270e2cff6ac550d8080fc71`
 - **Formal Proof Files:** `414` (out of `3,302` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Mega-Therion__Res-Nova.jsonl.gz` (6.7 KB)
-- **Upstream Git Size:** `281.84 MB` | **Stars:** `2` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T03:48:30Z`
+- **Upstream Git Size:** `281.77 MB` | **Stars:** `2` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T20:40:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
