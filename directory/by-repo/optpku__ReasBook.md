@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e2b3019739bd94a256181b3b7982123a1341b2d5`
 - **Formal Proof Files:** `20` (out of `356` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/optpku__ReasBook.jsonl.gz` (663 B)
-- **Upstream Git Size:** `158.23 MB` | **Stars:** `74` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `158.23 MB` | **Stars:** `75` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T11:13:41Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lean-toolchain leanprover/lean4).
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a2372caad69ab61a42a0e997106b87e00d9d7d65`
 - **Formal Proof Files:** `133` (out of `498` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/delta-lab-ai__lean-refactor.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `944.0 KB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-03T06:51:12Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

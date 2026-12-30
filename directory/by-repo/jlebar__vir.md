@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c61e3517a12921395b3c043805844863901a0d60`
 - **Formal Proof Files:** `30` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jlebar__vir.jsonl.gz` (517 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `97.0 KB` | **Stars:** `11` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-05-05T06:38:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

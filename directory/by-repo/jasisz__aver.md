@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e42acd38ac14f22874ca54e57e9b66947bd94ebc`
 - **Formal Proof Files:** `52` (out of `3,405` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jasisz__aver.jsonl.gz` (981 B)
-- **Upstream Git Size:** `113.22 MB` | **Stars:** `80` | **License:** `MIT`
+- **Upstream Git Size:** `113.22 MB` | **Stars:** `81` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T11:55:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

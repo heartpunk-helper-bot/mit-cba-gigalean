@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `cbf96c6bb12c92289a80ebf9447cdd917649e697`
 - **Formal Proof Files:** `54` (out of `151` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jipsen__Lean-LaTeX-translator.jsonl.gz` (863 B)
-- **Upstream Git Size:** `44.49 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T03:58:06Z`
+- **Upstream Git Size:** `45.05 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T17:48:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

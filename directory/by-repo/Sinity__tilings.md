@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Sinity/tilings
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `48ba69e1c46a12e060e4d16d215c9f7ec57a8fd3`
+- **Pinned Commit (`main`):** `da68df31e8d297794a2c51c8b3a5eb5ef28a975b`
 - **Formal Proof Files:** `194` (out of `914` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Sinity__tilings.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `17.25 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T02:23:23Z`
+- **Upstream Git Size:** `17.72 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T18:17:05Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (3 entries) — One square of each size.
 
 ## Agent Commands
@@ -50,15 +50,15 @@ python3 scripts/gigalean.py fetch Sinity/tilings --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`Repeats/Harmonic.lean`](https://github.com/Sinity/tilings/blob/48ba69e1c46a12e060e4d16d215c9f7ec57a8fd3/Repeats/Harmonic.lean)
-- `combinatorics`: [`Challenge/ConnectedSquares.lean`](https://github.com/Sinity/tilings/blob/48ba69e1c46a12e060e4d16d215c9f7ec57a8fd3/Challenge/ConnectedSquares.lean)
-- `combinatorics`: [`Challenge/ConsecutiveSquares.lean`](https://github.com/Sinity/tilings/blob/48ba69e1c46a12e060e4d16d215c9f7ec57a8fd3/Challenge/ConsecutiveSquares.lean)
-- `combinatorics`: [`Challenge/Doubling.lean`](https://github.com/Sinity/tilings/blob/48ba69e1c46a12e060e4d16d215c9f7ec57a8fd3/Challenge/Doubling.lean)
-- `number-theory`: [`Challenge/TilePrimes.lean`](https://github.com/Sinity/tilings/blob/48ba69e1c46a12e060e4d16d215c9f7ec57a8fd3/Challenge/TilePrimes.lean)
-- `number-theory`: [`Check/TilePrimes.lean`](https://github.com/Sinity/tilings/blob/48ba69e1c46a12e060e4d16d215c9f7ec57a8fd3/Check/TilePrimes.lean)
-- `number-theory`: [`MoreTilings/Partition.lean`](https://github.com/Sinity/tilings/blob/48ba69e1c46a12e060e4d16d215c9f7ec57a8fd3/MoreTilings/Partition.lean)
-- `optimization-numerical`: [`Repeats/Descent.lean`](https://github.com/Sinity/tilings/blob/48ba69e1c46a12e060e4d16d215c9f7ec57a8fd3/Repeats/Descent.lean)
-- `optimization-numerical`: [`Repeats/Newton.lean`](https://github.com/Sinity/tilings/blob/48ba69e1c46a12e060e4d16d215c9f7ec57a8fd3/Repeats/Newton.lean)
-- `tactics-meta-infrastructure`: [`ConnectedSquares/Data/Part000.lean`](https://github.com/Sinity/tilings/blob/48ba69e1c46a12e060e4d16d215c9f7ec57a8fd3/ConnectedSquares/Data/Part000.lean)
-- `tactics-meta-infrastructure`: [`ConnectedSquares/Data/Part001.lean`](https://github.com/Sinity/tilings/blob/48ba69e1c46a12e060e4d16d215c9f7ec57a8fd3/ConnectedSquares/Data/Part001.lean)
-- `tactics-meta-infrastructure`: [`ConnectedSquares/Data/Part002.lean`](https://github.com/Sinity/tilings/blob/48ba69e1c46a12e060e4d16d215c9f7ec57a8fd3/ConnectedSquares/Data/Part002.lean)
+- `analysis`: [`Repeats/Harmonic.lean`](https://github.com/Sinity/tilings/blob/da68df31e8d297794a2c51c8b3a5eb5ef28a975b/Repeats/Harmonic.lean)
+- `combinatorics`: [`Challenge/ConnectedSquares.lean`](https://github.com/Sinity/tilings/blob/da68df31e8d297794a2c51c8b3a5eb5ef28a975b/Challenge/ConnectedSquares.lean)
+- `combinatorics`: [`Challenge/ConsecutiveSquares.lean`](https://github.com/Sinity/tilings/blob/da68df31e8d297794a2c51c8b3a5eb5ef28a975b/Challenge/ConsecutiveSquares.lean)
+- `combinatorics`: [`Challenge/Doubling.lean`](https://github.com/Sinity/tilings/blob/da68df31e8d297794a2c51c8b3a5eb5ef28a975b/Challenge/Doubling.lean)
+- `number-theory`: [`Challenge/TilePrimes.lean`](https://github.com/Sinity/tilings/blob/da68df31e8d297794a2c51c8b3a5eb5ef28a975b/Challenge/TilePrimes.lean)
+- `number-theory`: [`Check/TilePrimes.lean`](https://github.com/Sinity/tilings/blob/da68df31e8d297794a2c51c8b3a5eb5ef28a975b/Check/TilePrimes.lean)
+- `number-theory`: [`MoreTilings/Partition.lean`](https://github.com/Sinity/tilings/blob/da68df31e8d297794a2c51c8b3a5eb5ef28a975b/MoreTilings/Partition.lean)
+- `optimization-numerical`: [`Repeats/Descent.lean`](https://github.com/Sinity/tilings/blob/da68df31e8d297794a2c51c8b3a5eb5ef28a975b/Repeats/Descent.lean)
+- `optimization-numerical`: [`Repeats/Newton.lean`](https://github.com/Sinity/tilings/blob/da68df31e8d297794a2c51c8b3a5eb5ef28a975b/Repeats/Newton.lean)
+- `tactics-meta-infrastructure`: [`ConnectedSquares/Data/Part000.lean`](https://github.com/Sinity/tilings/blob/da68df31e8d297794a2c51c8b3a5eb5ef28a975b/ConnectedSquares/Data/Part000.lean)
+- `tactics-meta-infrastructure`: [`ConnectedSquares/Data/Part001.lean`](https://github.com/Sinity/tilings/blob/da68df31e8d297794a2c51c8b3a5eb5ef28a975b/ConnectedSquares/Data/Part001.lean)
+- `tactics-meta-infrastructure`: [`ConnectedSquares/Data/Part002.lean`](https://github.com/Sinity/tilings/blob/da68df31e8d297794a2c51c8b3a5eb5ef28a975b/ConnectedSquares/Data/Part002.lean)

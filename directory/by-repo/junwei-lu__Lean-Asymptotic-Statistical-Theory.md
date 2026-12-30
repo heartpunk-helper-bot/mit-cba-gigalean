@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8e7f22c88cc3280e898005b6445d94c581dd8b4d`
 - **Formal Proof Files:** `154` (out of `267` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/junwei-lu__Lean-Asymptotic-Statistical-Theory.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `6.57 MB` | **Stars:** `8` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-08-03T16:38:41Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

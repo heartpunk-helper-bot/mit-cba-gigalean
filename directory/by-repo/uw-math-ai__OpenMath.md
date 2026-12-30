@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `912ac7e2d6cd1b8577355ae569aadfaa3c806c0c`
 - **Formal Proof Files:** `153` (out of `311` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/uw-math-ai__OpenMath.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `17.14 MB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-05-24T03:58:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

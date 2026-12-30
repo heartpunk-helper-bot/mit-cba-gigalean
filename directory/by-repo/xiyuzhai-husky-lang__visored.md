@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bb34321f1eacf13ea071e6f1b6b42868f44c2d09`
 - **Formal Proof Files:** `30` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xiyuzhai-husky-lang__visored.jsonl.gz` (560 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `139.0 KB` | **Stars:** `14` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-06-12T21:39:22Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

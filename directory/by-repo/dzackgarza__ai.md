@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/dzackgarza/ai
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7d09ec17895a4117f60a442902441c2606b29c15`
-- **Formal Proof Files:** `299` (out of `1,738` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `8c30e37a82bd0a9eee83e1f475c26efe1f90984d`
+- **Formal Proof Files:** `299` (out of `1,742` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dzackgarza__ai.jsonl.gz` (3.2 KB)
-- **Upstream Git Size:** `81.33 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:15:08Z`
+- **Upstream Git Size:** `82.11 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T16:06:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,10 +34,10 @@ python3 scripts/gigalean.py fetch dzackgarza/ai --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`docs/workflow-authoring-tool/experiments/lean/Exp/BranchCost.lean`](https://github.com/dzackgarza/ai/blob/7d09ec17895a4117f60a442902441c2606b29c15/docs/workflow-authoring-tool/experiments/lean/Exp/BranchCost.lean)
-- `formalized-papers-general`: [`docs/workflow-authoring-tool/experiments/lean/Exp/Cases.lean`](https://github.com/dzackgarza/ai/blob/7d09ec17895a4117f60a442902441c2606b29c15/docs/workflow-authoring-tool/experiments/lean/Exp/Cases.lean)
-- `formalized-papers-general`: [`docs/workflow-authoring-tool/experiments/lean/Exp/Cost.lean`](https://github.com/dzackgarza/ai/blob/7d09ec17895a4117f60a442902441c2606b29c15/docs/workflow-authoring-tool/experiments/lean/Exp/Cost.lean)
-- `measure-dynamics`: [`spec-kit/workflows/formal/Flow.lean`](https://github.com/dzackgarza/ai/blob/7d09ec17895a4117f60a442902441c2606b29c15/spec-kit/workflows/formal/Flow.lean)
-- `measure-dynamics`: [`spec-kit/workflows/formal/FlowFixture.lean`](https://github.com/dzackgarza/ai/blob/7d09ec17895a4117f60a442902441c2606b29c15/spec-kit/workflows/formal/FlowFixture.lean)
-- `measure-dynamics`: [`spec-kit/workflows/formal/FlowProof.lean`](https://github.com/dzackgarza/ai/blob/7d09ec17895a4117f60a442902441c2606b29c15/spec-kit/workflows/formal/FlowProof.lean)
-- `probability-statistics`: [`spec-kit/workflows/formal/Regression.lean`](https://github.com/dzackgarza/ai/blob/7d09ec17895a4117f60a442902441c2606b29c15/spec-kit/workflows/formal/Regression.lean)
+- `formalized-papers-general`: [`docs/workflow-authoring-tool/experiments/lean/Exp/BranchCost.lean`](https://github.com/dzackgarza/ai/blob/8c30e37a82bd0a9eee83e1f475c26efe1f90984d/docs/workflow-authoring-tool/experiments/lean/Exp/BranchCost.lean)
+- `formalized-papers-general`: [`docs/workflow-authoring-tool/experiments/lean/Exp/Cases.lean`](https://github.com/dzackgarza/ai/blob/8c30e37a82bd0a9eee83e1f475c26efe1f90984d/docs/workflow-authoring-tool/experiments/lean/Exp/Cases.lean)
+- `formalized-papers-general`: [`docs/workflow-authoring-tool/experiments/lean/Exp/Cost.lean`](https://github.com/dzackgarza/ai/blob/8c30e37a82bd0a9eee83e1f475c26efe1f90984d/docs/workflow-authoring-tool/experiments/lean/Exp/Cost.lean)
+- `measure-dynamics`: [`spec-kit/workflows/formal/Flow.lean`](https://github.com/dzackgarza/ai/blob/8c30e37a82bd0a9eee83e1f475c26efe1f90984d/spec-kit/workflows/formal/Flow.lean)
+- `measure-dynamics`: [`spec-kit/workflows/formal/FlowFixture.lean`](https://github.com/dzackgarza/ai/blob/8c30e37a82bd0a9eee83e1f475c26efe1f90984d/spec-kit/workflows/formal/FlowFixture.lean)
+- `measure-dynamics`: [`spec-kit/workflows/formal/FlowProof.lean`](https://github.com/dzackgarza/ai/blob/8c30e37a82bd0a9eee83e1f475c26efe1f90984d/spec-kit/workflows/formal/FlowProof.lean)
+- `probability-statistics`: [`spec-kit/workflows/formal/Regression.lean`](https://github.com/dzackgarza/ai/blob/8c30e37a82bd0a9eee83e1f475c26efe1f90984d/spec-kit/workflows/formal/Regression.lean)

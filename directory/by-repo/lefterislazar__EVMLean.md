@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `771bd5bfa1043f8bfec69bba2f6f4c71e12fdcc0`
 - **Formal Proof Files:** `82` (out of `94` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lefterislazar__EVMLean.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.39 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-12T00:15:09Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

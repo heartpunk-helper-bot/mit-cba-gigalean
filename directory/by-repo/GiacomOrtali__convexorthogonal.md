@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f1343b61869fef4bab7456dce196a253a1c4394a`
 - **Formal Proof Files:** `783` (out of `799` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GiacomOrtali__convexorthogonal.jsonl.gz` (7.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.49 MB` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2026-12-28T17:46:02Z`
 - **Notes:** Auto-discovered from arXiv:2612.45271 — Bend Minimization for Orthogonally Convex Drawings of Biconnected Planar Graphs
 
 ## Agent Commands

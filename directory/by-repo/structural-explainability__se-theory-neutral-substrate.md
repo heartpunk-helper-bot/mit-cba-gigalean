@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/structural-explainability/se-theory-neutral-substrate
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `38018de57a8842ba0cf804b020410d0c56c22441`
+- **Pinned Commit (`main`):** `1c19532fea5df8bfd6832c7030f0532aea25ff44`
 - **Formal Proof Files:** `96` (out of `163` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/structural-explainability__se-theory-neutral-substrate.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `884.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T15:30:11Z`
+- **Upstream Git Size:** `909.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T23:12:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -36,12 +36,12 @@ python3 scripts/gigalean.py fetch structural-explainability/se-theory-neutral-su
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`SE.lean`](https://github.com/structural-explainability/se-theory-neutral-substrate/blob/38018de57a8842ba0cf804b020410d0c56c22441/SE.lean)
-- `formalized-papers-general`: [`SE/Framework/Admissible.lean`](https://github.com/structural-explainability/se-theory-neutral-substrate/blob/38018de57a8842ba0cf804b020410d0c56c22441/SE/Framework/Admissible.lean)
-- `formalized-papers-general`: [`SE/Framework/Basic.lean`](https://github.com/structural-explainability/se-theory-neutral-substrate/blob/38018de57a8842ba0cf804b020410d0c56c22441/SE/Framework/Basic.lean)
-- `logic-foundations`: [`SE/Logic/Consequence.lean`](https://github.com/structural-explainability/se-theory-neutral-substrate/blob/38018de57a8842ba0cf804b020410d0c56c22441/SE/Logic/Consequence.lean)
-- `logic-foundations`: [`SE/Logic/Consistency.lean`](https://github.com/structural-explainability/se-theory-neutral-substrate/blob/38018de57a8842ba0cf804b020410d0c56c22441/SE/Logic/Consistency.lean)
-- `logic-foundations`: [`SE/Logic/Language/Basic.lean`](https://github.com/structural-explainability/se-theory-neutral-substrate/blob/38018de57a8842ba0cf804b020410d0c56c22441/SE/Logic/Language/Basic.lean)
-- `theoretical-physics-quantum-gravity`: [`SE/NeutralSubstrate/Classification/CausalNormative.lean`](https://github.com/structural-explainability/se-theory-neutral-substrate/blob/38018de57a8842ba0cf804b020410d0c56c22441/SE/NeutralSubstrate/Classification/CausalNormative.lean)
-- `theoretical-physics-quantum-gravity`: [`SE/NeutralSubstrate/Classification/ContestedCausalOrNormative.lean`](https://github.com/structural-explainability/se-theory-neutral-substrate/blob/38018de57a8842ba0cf804b020410d0c56c22441/SE/NeutralSubstrate/Classification/ContestedCausalOrNormative.lean)
-- `theoretical-physics-quantum-gravity`: [`SE/NeutralSubstrate/Interpretation/ObjectLevelCausalOrNormativeCommitment.lean`](https://github.com/structural-explainability/se-theory-neutral-substrate/blob/38018de57a8842ba0cf804b020410d0c56c22441/SE/NeutralSubstrate/Interpretation/ObjectLevelCausalOrNormativeCommitment.lean)
+- `formalized-papers-general`: [`SE.lean`](https://github.com/structural-explainability/se-theory-neutral-substrate/blob/1c19532fea5df8bfd6832c7030f0532aea25ff44/SE.lean)
+- `formalized-papers-general`: [`SE/Framework/Admissible.lean`](https://github.com/structural-explainability/se-theory-neutral-substrate/blob/1c19532fea5df8bfd6832c7030f0532aea25ff44/SE/Framework/Admissible.lean)
+- `formalized-papers-general`: [`SE/Framework/Basic.lean`](https://github.com/structural-explainability/se-theory-neutral-substrate/blob/1c19532fea5df8bfd6832c7030f0532aea25ff44/SE/Framework/Basic.lean)
+- `logic-foundations`: [`SE/Logic/Consequence.lean`](https://github.com/structural-explainability/se-theory-neutral-substrate/blob/1c19532fea5df8bfd6832c7030f0532aea25ff44/SE/Logic/Consequence.lean)
+- `logic-foundations`: [`SE/Logic/Consistency.lean`](https://github.com/structural-explainability/se-theory-neutral-substrate/blob/1c19532fea5df8bfd6832c7030f0532aea25ff44/SE/Logic/Consistency.lean)
+- `logic-foundations`: [`SE/Logic/Language/Basic.lean`](https://github.com/structural-explainability/se-theory-neutral-substrate/blob/1c19532fea5df8bfd6832c7030f0532aea25ff44/SE/Logic/Language/Basic.lean)
+- `theoretical-physics-quantum-gravity`: [`SE/NeutralSubstrate/Classification/CausalNormative.lean`](https://github.com/structural-explainability/se-theory-neutral-substrate/blob/1c19532fea5df8bfd6832c7030f0532aea25ff44/SE/NeutralSubstrate/Classification/CausalNormative.lean)
+- `theoretical-physics-quantum-gravity`: [`SE/NeutralSubstrate/Classification/ContestedCausalOrNormative.lean`](https://github.com/structural-explainability/se-theory-neutral-substrate/blob/1c19532fea5df8bfd6832c7030f0532aea25ff44/SE/NeutralSubstrate/Classification/ContestedCausalOrNormative.lean)
+- `theoretical-physics-quantum-gravity`: [`SE/NeutralSubstrate/Interpretation/ObjectLevelCausalOrNormativeCommitment.lean`](https://github.com/structural-explainability/se-theory-neutral-substrate/blob/1c19532fea5df8bfd6832c7030f0532aea25ff44/SE/NeutralSubstrate/Interpretation/ObjectLevelCausalOrNormativeCommitment.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a27607d73b2a6fe66de813b9267262ff49410e9d`
 - **Formal Proof Files:** `147` (out of `158` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/grievejia__FwPython.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `642.0 KB` | **Stars:** `6` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-10-26T19:48:05Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

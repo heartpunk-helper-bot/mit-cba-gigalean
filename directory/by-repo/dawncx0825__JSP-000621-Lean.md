@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `34928792c536ee6fa8f0b0f5a3a8433409d7615c`
 - **Formal Proof Files:** `448` (out of `501` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dawncx0825__JSP-000621-Lean.jsonl.gz` (3.9 KB)
-- **Upstream Git Size:** `1.39 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `1.39 MB` | **Stars:** `2` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-21T06:43:47Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős 757. The sharp Sidon proportion for real (4,5)-sets is 5/9.
 

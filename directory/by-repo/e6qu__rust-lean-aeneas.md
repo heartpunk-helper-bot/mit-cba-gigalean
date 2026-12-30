@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `146e06a1a78cf580f430163633ae2e75ea022ca8`
 - **Formal Proof Files:** `133` (out of `286` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/e6qu__rust-lean-aeneas.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `516.0 KB` | **Stars:** `12` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-03-22T22:18:37Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

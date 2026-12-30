@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2d9e2444bf5abe0ae84dccaf7f02f31620c72333`
 - **Formal Proof Files:** `38` (out of `57` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jonaprieto__lean-grip.jsonl.gz` (716 B)
-- **Upstream Git Size:** `1.74 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.74 MB` | **Stars:** `3` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T03:52:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

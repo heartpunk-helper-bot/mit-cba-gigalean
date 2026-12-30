@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/solresol/function-field-littlewood
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6c43a36e04d0e8209c5b7b43a42bc8ccb17c9ec0`
-- **Formal Proof Files:** `66` (out of `532` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `dcb7f8441b030c7144443628edbf033324e63ef5`
+- **Formal Proof Files:** `66` (out of `533` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/solresol__function-field-littlewood.jsonl.gz` (1.0 KB)
 - **Upstream Git Size:** `6.28 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T22:11:48Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T21:55:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -37,15 +37,15 @@ python3 scripts/gigalean.py fetch solresol/function-field-littlewood --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`FunctionFieldLittlewood.lean`](https://github.com/solresol/function-field-littlewood/blob/6c43a36e04d0e8209c5b7b43a42bc8ccb17c9ec0/FunctionFieldLittlewood.lean)
-- `algebra`: [`FunctionFieldLittlewood/AxisImpulse.lean`](https://github.com/solresol/function-field-littlewood/blob/6c43a36e04d0e8209c5b7b43a42bc8ccb17c9ec0/FunctionFieldLittlewood/AxisImpulse.lean)
-- `algebra`: [`FunctionFieldLittlewood/BinaryStream.lean`](https://github.com/solresol/function-field-littlewood/blob/6c43a36e04d0e8209c5b7b43a42bc8ccb17c9ec0/FunctionFieldLittlewood/BinaryStream.lean)
-- `algebraic-geometry`: [`FunctionFieldLittlewood/SparseDivisor.lean`](https://github.com/solresol/function-field-littlewood/blob/6c43a36e04d0e8209c5b7b43a42bc8ccb17c9ec0/FunctionFieldLittlewood/SparseDivisor.lean)
-- `computer-science-verification`: [`verification/BorderedRelationAudit.lean`](https://github.com/solresol/function-field-littlewood/blob/6c43a36e04d0e8209c5b7b43a42bc8ccb17c9ec0/verification/BorderedRelationAudit.lean)
-- `computer-science-verification`: [`verification/BoundaryRelationAudit.lean`](https://github.com/solresol/function-field-littlewood/blob/6c43a36e04d0e8209c5b7b43a42bc8ccb17c9ec0/verification/BoundaryRelationAudit.lean)
-- `computer-science-verification`: [`verification/CatalogueAudit.lean`](https://github.com/solresol/function-field-littlewood/blob/6c43a36e04d0e8209c5b7b43a42bc8ccb17c9ec0/verification/CatalogueAudit.lean)
-- `number-theory`: [`Challenge.lean`](https://github.com/solresol/function-field-littlewood/blob/6c43a36e04d0e8209c5b7b43a42bc8ccb17c9ec0/Challenge.lean)
-- `number-theory`: [`SharpnessCertificates.lean`](https://github.com/solresol/function-field-littlewood/blob/6c43a36e04d0e8209c5b7b43a42bc8ccb17c9ec0/SharpnessCertificates.lean)
-- `number-theory`: [`SharpnessCertificates/P29.lean`](https://github.com/solresol/function-field-littlewood/blob/6c43a36e04d0e8209c5b7b43a42bc8ccb17c9ec0/SharpnessCertificates/P29.lean)
-- `optimization-numerical`: [`FunctionFieldLittlewood/DescentStep.lean`](https://github.com/solresol/function-field-littlewood/blob/6c43a36e04d0e8209c5b7b43a42bc8ccb17c9ec0/FunctionFieldLittlewood/DescentStep.lean)
-- `optimization-numerical`: [`FunctionFieldLittlewood/ParityDescent.lean`](https://github.com/solresol/function-field-littlewood/blob/6c43a36e04d0e8209c5b7b43a42bc8ccb17c9ec0/FunctionFieldLittlewood/ParityDescent.lean)
+- `algebra`: [`FunctionFieldLittlewood.lean`](https://github.com/solresol/function-field-littlewood/blob/dcb7f8441b030c7144443628edbf033324e63ef5/FunctionFieldLittlewood.lean)
+- `algebra`: [`FunctionFieldLittlewood/AxisImpulse.lean`](https://github.com/solresol/function-field-littlewood/blob/dcb7f8441b030c7144443628edbf033324e63ef5/FunctionFieldLittlewood/AxisImpulse.lean)
+- `algebra`: [`FunctionFieldLittlewood/BinaryStream.lean`](https://github.com/solresol/function-field-littlewood/blob/dcb7f8441b030c7144443628edbf033324e63ef5/FunctionFieldLittlewood/BinaryStream.lean)
+- `algebraic-geometry`: [`FunctionFieldLittlewood/SparseDivisor.lean`](https://github.com/solresol/function-field-littlewood/blob/dcb7f8441b030c7144443628edbf033324e63ef5/FunctionFieldLittlewood/SparseDivisor.lean)
+- `computer-science-verification`: [`verification/BorderedRelationAudit.lean`](https://github.com/solresol/function-field-littlewood/blob/dcb7f8441b030c7144443628edbf033324e63ef5/verification/BorderedRelationAudit.lean)
+- `computer-science-verification`: [`verification/BoundaryRelationAudit.lean`](https://github.com/solresol/function-field-littlewood/blob/dcb7f8441b030c7144443628edbf033324e63ef5/verification/BoundaryRelationAudit.lean)
+- `computer-science-verification`: [`verification/CatalogueAudit.lean`](https://github.com/solresol/function-field-littlewood/blob/dcb7f8441b030c7144443628edbf033324e63ef5/verification/CatalogueAudit.lean)
+- `number-theory`: [`Challenge.lean`](https://github.com/solresol/function-field-littlewood/blob/dcb7f8441b030c7144443628edbf033324e63ef5/Challenge.lean)
+- `number-theory`: [`SharpnessCertificates.lean`](https://github.com/solresol/function-field-littlewood/blob/dcb7f8441b030c7144443628edbf033324e63ef5/SharpnessCertificates.lean)
+- `number-theory`: [`SharpnessCertificates/P29.lean`](https://github.com/solresol/function-field-littlewood/blob/dcb7f8441b030c7144443628edbf033324e63ef5/SharpnessCertificates/P29.lean)
+- `optimization-numerical`: [`FunctionFieldLittlewood/DescentStep.lean`](https://github.com/solresol/function-field-littlewood/blob/dcb7f8441b030c7144443628edbf033324e63ef5/FunctionFieldLittlewood/DescentStep.lean)
+- `optimization-numerical`: [`FunctionFieldLittlewood/ParityDescent.lean`](https://github.com/solresol/function-field-littlewood/blob/dcb7f8441b030c7144443628edbf033324e63ef5/FunctionFieldLittlewood/ParityDescent.lean)

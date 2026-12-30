@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `759ef7f6bb00b148fe3ecd0167a692f87ec1eed7`
 - **Formal Proof Files:** `3,288` (out of `6,882` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/duyvt6663__collatz.jsonl.gz` (26.1 KB)
-- **Upstream Git Size:** `36.19 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `36.28 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-29T12:16:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

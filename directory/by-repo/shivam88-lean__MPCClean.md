@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/shivam88-lean/MPCClean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `80f65dd34449e4aab4ec1605b7eb6aeb423e7400`
-- **Formal Proof Files:** `92` (out of `98` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `78eff7d303270bf01d8cbea2045ef84edfae0db9`
+- **Formal Proof Files:** `94` (out of `100` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shivam88-lean__MPCClean.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `1009.0 KB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T10:10:16Z`
+- **Upstream Git Size:** `1.08 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T18:43:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch shivam88-lean/MPCClean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 85 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 87 |
 | [`analysis`](../by-domain/analysis.md) | 3 |
 | [`number-theory`](../by-domain/number-theory.md) | 2 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 2 |
@@ -26,7 +26,7 @@ python3 scripts/gigalean.py fetch shivam88-lean/MPCClean --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `MPCClean` | 84 |
+| `tactics-meta-infrastructure` | `MPCClean` | 86 |
 | `analysis` | `MPCClean` | 3 |
 | `tensors-ml-gpu` | `MPCClean` | 2 |
 | `number-theory` | `MPCClean` | 2 |
@@ -34,13 +34,13 @@ python3 scripts/gigalean.py fetch shivam88-lean/MPCClean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`MPCClean/CauchyDecay.lean`](https://github.com/shivam88-lean/MPCClean/blob/80f65dd34449e4aab4ec1605b7eb6aeb423e7400/MPCClean/CauchyDecay.lean)
-- `analysis`: [`MPCClean/HilbertPolya.lean`](https://github.com/shivam88-lean/MPCClean/blob/80f65dd34449e4aab4ec1605b7eb6aeb423e7400/MPCClean/HilbertPolya.lean)
-- `analysis`: [`MPCClean/TailAsymptotic.lean`](https://github.com/shivam88-lean/MPCClean/blob/80f65dd34449e4aab4ec1605b7eb6aeb423e7400/MPCClean/TailAsymptotic.lean)
-- `number-theory`: [`MPCClean/PrimePairs.lean`](https://github.com/shivam88-lean/MPCClean/blob/80f65dd34449e4aab4ec1605b7eb6aeb423e7400/MPCClean/PrimePairs.lean)
-- `number-theory`: [`MPCClean/ZetaGrowth.lean`](https://github.com/shivam88-lean/MPCClean/blob/80f65dd34449e4aab4ec1605b7eb6aeb423e7400/MPCClean/ZetaGrowth.lean)
-- `tactics-meta-infrastructure`: [`MPCClean.lean`](https://github.com/shivam88-lean/MPCClean/blob/80f65dd34449e4aab4ec1605b7eb6aeb423e7400/MPCClean.lean)
-- `tactics-meta-infrastructure`: [`MPCClean/AHTarget.lean`](https://github.com/shivam88-lean/MPCClean/blob/80f65dd34449e4aab4ec1605b7eb6aeb423e7400/MPCClean/AHTarget.lean)
-- `tactics-meta-infrastructure`: [`MPCClean/AHWitness.lean`](https://github.com/shivam88-lean/MPCClean/blob/80f65dd34449e4aab4ec1605b7eb6aeb423e7400/MPCClean/AHWitness.lean)
-- `tensors-ml-gpu`: [`MPCClean/CauchyKernel.lean`](https://github.com/shivam88-lean/MPCClean/blob/80f65dd34449e4aab4ec1605b7eb6aeb423e7400/MPCClean/CauchyKernel.lean)
-- `tensors-ml-gpu`: [`MPCClean/FejerKernel.lean`](https://github.com/shivam88-lean/MPCClean/blob/80f65dd34449e4aab4ec1605b7eb6aeb423e7400/MPCClean/FejerKernel.lean)
+- `analysis`: [`MPCClean/CauchyDecay.lean`](https://github.com/shivam88-lean/MPCClean/blob/78eff7d303270bf01d8cbea2045ef84edfae0db9/MPCClean/CauchyDecay.lean)
+- `analysis`: [`MPCClean/HilbertPolya.lean`](https://github.com/shivam88-lean/MPCClean/blob/78eff7d303270bf01d8cbea2045ef84edfae0db9/MPCClean/HilbertPolya.lean)
+- `analysis`: [`MPCClean/TailAsymptotic.lean`](https://github.com/shivam88-lean/MPCClean/blob/78eff7d303270bf01d8cbea2045ef84edfae0db9/MPCClean/TailAsymptotic.lean)
+- `number-theory`: [`MPCClean/PrimePairs.lean`](https://github.com/shivam88-lean/MPCClean/blob/78eff7d303270bf01d8cbea2045ef84edfae0db9/MPCClean/PrimePairs.lean)
+- `number-theory`: [`MPCClean/ZetaGrowth.lean`](https://github.com/shivam88-lean/MPCClean/blob/78eff7d303270bf01d8cbea2045ef84edfae0db9/MPCClean/ZetaGrowth.lean)
+- `tactics-meta-infrastructure`: [`MPCClean.lean`](https://github.com/shivam88-lean/MPCClean/blob/78eff7d303270bf01d8cbea2045ef84edfae0db9/MPCClean.lean)
+- `tactics-meta-infrastructure`: [`MPCClean/AHTarget.lean`](https://github.com/shivam88-lean/MPCClean/blob/78eff7d303270bf01d8cbea2045ef84edfae0db9/MPCClean/AHTarget.lean)
+- `tactics-meta-infrastructure`: [`MPCClean/AHWitness.lean`](https://github.com/shivam88-lean/MPCClean/blob/78eff7d303270bf01d8cbea2045ef84edfae0db9/MPCClean/AHWitness.lean)
+- `tensors-ml-gpu`: [`MPCClean/CauchyKernel.lean`](https://github.com/shivam88-lean/MPCClean/blob/78eff7d303270bf01d8cbea2045ef84edfae0db9/MPCClean/CauchyKernel.lean)
+- `tensors-ml-gpu`: [`MPCClean/FejerKernel.lean`](https://github.com/shivam88-lean/MPCClean/blob/78eff7d303270bf01d8cbea2045ef84edfae0db9/MPCClean/FejerKernel.lean)

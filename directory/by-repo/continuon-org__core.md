@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/continuon-org/core
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d810a00b3076742537594ecd320f7d75aba577da`
+- **Pinned Commit (`main`):** `a9ad3e0f1092e7d7f0b94bfbaf17a3014bf62138`
 - **Formal Proof Files:** `187` (out of `1,250` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/continuon-org__core.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `9.80 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:52:24Z`
+- **Upstream Git Size:** `9.91 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T16:21:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -38,13 +38,13 @@ python3 scripts/gigalean.py fetch continuon-org/core --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`verification/aegis-aeneas/AegisAeneas.lean`](https://github.com/continuon-org/core/blob/d810a00b3076742537594ecd320f7d75aba577da/verification/aegis-aeneas/AegisAeneas.lean)
-- `computer-science-verification`: [`verification/aegis-aeneas/AegisAeneas/Generated.lean`](https://github.com/continuon-org/core/blob/d810a00b3076742537594ecd320f7d75aba577da/verification/aegis-aeneas/AegisAeneas/Generated.lean)
-- `computer-science-verification`: [`verification/aegis-aeneas/AegisAeneas/LimitsSpec.lean`](https://github.com/continuon-org/core/blob/d810a00b3076742537594ecd320f7d75aba577da/verification/aegis-aeneas/AegisAeneas/LimitsSpec.lean)
-- `tactics-meta-infrastructure`: [`lean/CoreLemmas/AxiomCheck.lean`](https://github.com/continuon-org/core/blob/d810a00b3076742537594ecd320f7d75aba577da/lean/CoreLemmas/AxiomCheck.lean)
-- `tactics-meta-infrastructure`: [`lean/CoreLemmas/Axioms.lean`](https://github.com/continuon-org/core/blob/d810a00b3076742537594ecd320f7d75aba577da/lean/CoreLemmas/Axioms.lean)
-- `tactics-meta-infrastructure`: [`lean/CoreLemmas/CoreLemmas.lean`](https://github.com/continuon-org/core/blob/d810a00b3076742537594ecd320f7d75aba577da/lean/CoreLemmas/CoreLemmas.lean)
-- `tensors-ml-gpu`: [`tools/trick-the-judge/attacks/skip_kernel.lean`](https://github.com/continuon-org/core/blob/d810a00b3076742537594ecd320f7d75aba577da/tools/trick-the-judge/attacks/skip_kernel.lean)
-- `theoretical-physics-quantum-gravity`: [`aegis/payments/PaymentGuaranteesSpec.lean`](https://github.com/continuon-org/core/blob/d810a00b3076742537594ecd320f7d75aba577da/aegis/payments/PaymentGuaranteesSpec.lean)
-- `theoretical-physics-quantum-gravity`: [`aegis/payments/pilot/Amounts.lean`](https://github.com/continuon-org/core/blob/d810a00b3076742537594ecd320f7d75aba577da/aegis/payments/pilot/Amounts.lean)
-- `theoretical-physics-quantum-gravity`: [`aegis/payments/pilot/Audit.lean`](https://github.com/continuon-org/core/blob/d810a00b3076742537594ecd320f7d75aba577da/aegis/payments/pilot/Audit.lean)
+- `computer-science-verification`: [`verification/aegis-aeneas/AegisAeneas.lean`](https://github.com/continuon-org/core/blob/a9ad3e0f1092e7d7f0b94bfbaf17a3014bf62138/verification/aegis-aeneas/AegisAeneas.lean)
+- `computer-science-verification`: [`verification/aegis-aeneas/AegisAeneas/Generated.lean`](https://github.com/continuon-org/core/blob/a9ad3e0f1092e7d7f0b94bfbaf17a3014bf62138/verification/aegis-aeneas/AegisAeneas/Generated.lean)
+- `computer-science-verification`: [`verification/aegis-aeneas/AegisAeneas/LimitsSpec.lean`](https://github.com/continuon-org/core/blob/a9ad3e0f1092e7d7f0b94bfbaf17a3014bf62138/verification/aegis-aeneas/AegisAeneas/LimitsSpec.lean)
+- `tactics-meta-infrastructure`: [`lean/CoreLemmas/AxiomCheck.lean`](https://github.com/continuon-org/core/blob/a9ad3e0f1092e7d7f0b94bfbaf17a3014bf62138/lean/CoreLemmas/AxiomCheck.lean)
+- `tactics-meta-infrastructure`: [`lean/CoreLemmas/Axioms.lean`](https://github.com/continuon-org/core/blob/a9ad3e0f1092e7d7f0b94bfbaf17a3014bf62138/lean/CoreLemmas/Axioms.lean)
+- `tactics-meta-infrastructure`: [`lean/CoreLemmas/CoreLemmas.lean`](https://github.com/continuon-org/core/blob/a9ad3e0f1092e7d7f0b94bfbaf17a3014bf62138/lean/CoreLemmas/CoreLemmas.lean)
+- `tensors-ml-gpu`: [`tools/trick-the-judge/attacks/skip_kernel.lean`](https://github.com/continuon-org/core/blob/a9ad3e0f1092e7d7f0b94bfbaf17a3014bf62138/tools/trick-the-judge/attacks/skip_kernel.lean)
+- `theoretical-physics-quantum-gravity`: [`aegis/payments/PaymentGuaranteesSpec.lean`](https://github.com/continuon-org/core/blob/a9ad3e0f1092e7d7f0b94bfbaf17a3014bf62138/aegis/payments/PaymentGuaranteesSpec.lean)
+- `theoretical-physics-quantum-gravity`: [`aegis/payments/pilot/Amounts.lean`](https://github.com/continuon-org/core/blob/a9ad3e0f1092e7d7f0b94bfbaf17a3014bf62138/aegis/payments/pilot/Amounts.lean)
+- `theoretical-physics-quantum-gravity`: [`aegis/payments/pilot/Audit.lean`](https://github.com/continuon-org/core/blob/a9ad3e0f1092e7d7f0b94bfbaf17a3014bf62138/aegis/payments/pilot/Audit.lean)

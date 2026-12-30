@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f3e34a5234d658d9e590e9bab4e423b3f224f0bd`
 - **Formal Proof Files:** `130` (out of `1,315` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/michaelreaton__Diesis.jsonl.gz` (1.8 KB)
-- **Upstream Git Size:** `68.58 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `68.58 MB` | **Stars:** `4` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T21:08:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

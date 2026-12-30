@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `950ee9d53914e1afb89c8f835a8bca6ccfaa0108`
 - **Formal Proof Files:** `505` (out of `518` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/dtq1997__li2-half-irrationality.jsonl.gz` (4.8 KB)
-- **Upstream Git Size:** `1.76 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.76 MB` | **Stars:** `8` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-09-29T00:23:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Irrationality of Li₂(1/2).
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b921e163dbbeafb90ca34a8c9a82755b9b6f6814`
 - **Formal Proof Files:** `269` (out of `318` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/smnicoletti__lean-ufo.jsonl.gz` (3.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.52 MB` | **Stars:** `4` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-01T09:46:41Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

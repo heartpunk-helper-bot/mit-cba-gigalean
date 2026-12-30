@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/elihu3tz/ring_of_alefbet
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`@elihu3tz`):** `ef388c083852dc53a2b7306e516398ae86a3ccd6`
-- **Formal Proof Files:** `82` (out of `1,287` total files; `truncated: false`)
+- **Pinned Commit (`@elihu3tz`):** `0d0ad377f75646b1b17bc02f67025ec4838deca6`
+- **Formal Proof Files:** `82` (out of `1,316` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/elihu3tz__ring_of_alefbet.jsonl.gz` (1007 B)
 - **Upstream Git Size:** `4.35 GB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:21:41Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:48:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -33,14 +33,14 @@ python3 scripts/gigalean.py fetch elihu3tz/ring_of_alefbet --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`results/certificate-parallel-runs/45766560574-1/lean-3-forward/Certificate.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/ef388c083852dc53a2b7306e516398ae86a3ccd6/results/certificate-parallel-runs/45766560574-1/lean-3-forward/Certificate.lean)
-- `algebra`: [`results/certificate-parallel-runs/45766560574-1/lean-3-reverse/Certificate.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/ef388c083852dc53a2b7306e516398ae86a3ccd6/results/certificate-parallel-runs/45766560574-1/lean-3-reverse/Certificate.lean)
-- `algebra`: [`results/certificate-parallel-runs/45766560574-1/lean-4-forward/Certificate.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/ef388c083852dc53a2b7306e516398ae86a3ccd6/results/certificate-parallel-runs/45766560574-1/lean-4-forward/Certificate.lean)
-- `analysis`: [`results/runs/45933899016/attempt-1/navier-stokes-r3-proof-audit/TargetAudit.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/ef388c083852dc53a2b7306e516398ae86a3ccd6/results/runs/45933899016/attempt-1/navier-stokes-r3-proof-audit/TargetAudit.lean)
-- `analysis`: [`results/runs/45934284029/attempt-1/navier-stokes-r3-proof-audit/TargetAudit.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/ef388c083852dc53a2b7306e516398ae86a3ccd6/results/runs/45934284029/attempt-1/navier-stokes-r3-proof-audit/TargetAudit.lean)
-- `computer-science-verification`: [`results/runs/45933899016/attempt-1/sat-lean-3-forward/Certificate.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/ef388c083852dc53a2b7306e516398ae86a3ccd6/results/runs/45933899016/attempt-1/sat-lean-3-forward/Certificate.lean)
-- `computer-science-verification`: [`results/runs/45933899016/attempt-1/sat-lean-3-reverse/Certificate.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/ef388c083852dc53a2b7306e516398ae86a3ccd6/results/runs/45933899016/attempt-1/sat-lean-3-reverse/Certificate.lean)
-- `computer-science-verification`: [`results/runs/45933899016/attempt-1/sat-lean-4-forward/Certificate.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/ef388c083852dc53a2b7306e516398ae86a3ccd6/results/runs/45933899016/attempt-1/sat-lean-4-forward/Certificate.lean)
-- `number-theory`: [`results/riemann/runs/45764322780/attempt-1/riemann-forward/Certificate.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/ef388c083852dc53a2b7306e516398ae86a3ccd6/results/riemann/runs/45764322780/attempt-1/riemann-forward/Certificate.lean)
-- `number-theory`: [`results/riemann/runs/45764322780/attempt-1/riemann-reverse/Certificate.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/ef388c083852dc53a2b7306e516398ae86a3ccd6/results/riemann/runs/45764322780/attempt-1/riemann-reverse/Certificate.lean)
-- `number-theory`: [`results/riemann/runs/45764322780/attempt-2/riemann-forward/Certificate.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/ef388c083852dc53a2b7306e516398ae86a3ccd6/results/riemann/runs/45764322780/attempt-2/riemann-forward/Certificate.lean)
+- `algebra`: [`results/certificate-parallel-runs/45766560574-1/lean-3-forward/Certificate.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/0d0ad377f75646b1b17bc02f67025ec4838deca6/results/certificate-parallel-runs/45766560574-1/lean-3-forward/Certificate.lean)
+- `algebra`: [`results/certificate-parallel-runs/45766560574-1/lean-3-reverse/Certificate.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/0d0ad377f75646b1b17bc02f67025ec4838deca6/results/certificate-parallel-runs/45766560574-1/lean-3-reverse/Certificate.lean)
+- `algebra`: [`results/certificate-parallel-runs/45766560574-1/lean-4-forward/Certificate.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/0d0ad377f75646b1b17bc02f67025ec4838deca6/results/certificate-parallel-runs/45766560574-1/lean-4-forward/Certificate.lean)
+- `analysis`: [`results/runs/45933899016/attempt-1/navier-stokes-r3-proof-audit/TargetAudit.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/0d0ad377f75646b1b17bc02f67025ec4838deca6/results/runs/45933899016/attempt-1/navier-stokes-r3-proof-audit/TargetAudit.lean)
+- `analysis`: [`results/runs/45934284029/attempt-1/navier-stokes-r3-proof-audit/TargetAudit.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/0d0ad377f75646b1b17bc02f67025ec4838deca6/results/runs/45934284029/attempt-1/navier-stokes-r3-proof-audit/TargetAudit.lean)
+- `computer-science-verification`: [`results/runs/45933899016/attempt-1/sat-lean-3-forward/Certificate.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/0d0ad377f75646b1b17bc02f67025ec4838deca6/results/runs/45933899016/attempt-1/sat-lean-3-forward/Certificate.lean)
+- `computer-science-verification`: [`results/runs/45933899016/attempt-1/sat-lean-3-reverse/Certificate.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/0d0ad377f75646b1b17bc02f67025ec4838deca6/results/runs/45933899016/attempt-1/sat-lean-3-reverse/Certificate.lean)
+- `computer-science-verification`: [`results/runs/45933899016/attempt-1/sat-lean-4-forward/Certificate.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/0d0ad377f75646b1b17bc02f67025ec4838deca6/results/runs/45933899016/attempt-1/sat-lean-4-forward/Certificate.lean)
+- `number-theory`: [`results/riemann/runs/45764322780/attempt-1/riemann-forward/Certificate.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/0d0ad377f75646b1b17bc02f67025ec4838deca6/results/riemann/runs/45764322780/attempt-1/riemann-forward/Certificate.lean)
+- `number-theory`: [`results/riemann/runs/45764322780/attempt-1/riemann-reverse/Certificate.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/0d0ad377f75646b1b17bc02f67025ec4838deca6/results/riemann/runs/45764322780/attempt-1/riemann-reverse/Certificate.lean)
+- `number-theory`: [`results/riemann/runs/45764322780/attempt-2/riemann-forward/Certificate.lean`](https://github.com/elihu3tz/ring_of_alefbet/blob/0d0ad377f75646b1b17bc02f67025ec4838deca6/results/riemann/runs/45764322780/attempt-2/riemann-forward/Certificate.lean)

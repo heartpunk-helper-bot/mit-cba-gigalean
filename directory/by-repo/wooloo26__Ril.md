@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/wooloo26/Ril
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fdb6edd54fa1526fe5d940ee9d56568c0f835064`
+- **Pinned Commit (`main`):** `10d57a23782f08be56008a5c42d8b6f4d3e6eeb5`
 - **Formal Proof Files:** `67` (out of `836` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wooloo26__Ril.jsonl.gz` (1010 B)
-- **Upstream Git Size:** `23.57 MB` | **Stars:** `3` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:05:47Z`
+- **Upstream Git Size:** `24.55 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T15:28:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -37,15 +37,15 @@ python3 scripts/gigalean.py fetch wooloo26/Ril --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formal/AccessModel/Provenance/Module.lean`](https://github.com/wooloo26/Ril/blob/fdb6edd54fa1526fe5d940ee9d56568c0f835064/formal/AccessModel/Provenance/Module.lean)
-- `combinatorics`: [`formal/AccessModel/Graph/Authority.lean`](https://github.com/wooloo26/Ril/blob/fdb6edd54fa1526fe5d940ee9d56568c0f835064/formal/AccessModel/Graph/Authority.lean)
-- `combinatorics`: [`formal/AccessModel/Graph/Identity.lean`](https://github.com/wooloo26/Ril/blob/fdb6edd54fa1526fe5d940ee9d56568c0f835064/formal/AccessModel/Graph/Identity.lean)
-- `combinatorics`: [`formal/AccessModel/Graph/Reachability.lean`](https://github.com/wooloo26/Ril/blob/fdb6edd54fa1526fe5d940ee9d56568c0f835064/formal/AccessModel/Graph/Reachability.lean)
-- `computer-science-verification`: [`formal/AccessModel.lean`](https://github.com/wooloo26/Ril/blob/fdb6edd54fa1526fe5d940ee9d56568c0f835064/formal/AccessModel.lean)
-- `computer-science-verification`: [`formal/AccessModel/Access/Core.lean`](https://github.com/wooloo26/Ril/blob/fdb6edd54fa1526fe5d940ee9d56568c0f835064/formal/AccessModel/Access/Core.lean)
-- `computer-science-verification`: [`formal/AccessModel/Access/Footprints.lean`](https://github.com/wooloo26/Ril/blob/fdb6edd54fa1526fe5d940ee9d56568c0f835064/formal/AccessModel/Access/Footprints.lean)
-- `formalized-papers-general`: [`formal/AccessModel/Examples/Access.lean`](https://github.com/wooloo26/Ril/blob/fdb6edd54fa1526fe5d940ee9d56568c0f835064/formal/AccessModel/Examples/Access.lean)
-- `formalized-papers-general`: [`formal/AccessModel/Examples/All.lean`](https://github.com/wooloo26/Ril/blob/fdb6edd54fa1526fe5d940ee9d56568c0f835064/formal/AccessModel/Examples/All.lean)
-- `formalized-papers-general`: [`formal/AccessModel/Examples/Boundary.lean`](https://github.com/wooloo26/Ril/blob/fdb6edd54fa1526fe5d940ee9d56568c0f835064/formal/AccessModel/Examples/Boundary.lean)
-- `logic-foundations`: [`formal/AccessModel/Logic.lean`](https://github.com/wooloo26/Ril/blob/fdb6edd54fa1526fe5d940ee9d56568c0f835064/formal/AccessModel/Logic.lean)
-- `tensors-ml-gpu`: [`formal/AccessModel/Provenance/Kernel.lean`](https://github.com/wooloo26/Ril/blob/fdb6edd54fa1526fe5d940ee9d56568c0f835064/formal/AccessModel/Provenance/Kernel.lean)
+- `algebra`: [`formal/AccessModel/Provenance/Module.lean`](https://github.com/wooloo26/Ril/blob/10d57a23782f08be56008a5c42d8b6f4d3e6eeb5/formal/AccessModel/Provenance/Module.lean)
+- `combinatorics`: [`formal/AccessModel/Graph/Authority.lean`](https://github.com/wooloo26/Ril/blob/10d57a23782f08be56008a5c42d8b6f4d3e6eeb5/formal/AccessModel/Graph/Authority.lean)
+- `combinatorics`: [`formal/AccessModel/Graph/Identity.lean`](https://github.com/wooloo26/Ril/blob/10d57a23782f08be56008a5c42d8b6f4d3e6eeb5/formal/AccessModel/Graph/Identity.lean)
+- `combinatorics`: [`formal/AccessModel/Graph/Reachability.lean`](https://github.com/wooloo26/Ril/blob/10d57a23782f08be56008a5c42d8b6f4d3e6eeb5/formal/AccessModel/Graph/Reachability.lean)
+- `computer-science-verification`: [`formal/AccessModel.lean`](https://github.com/wooloo26/Ril/blob/10d57a23782f08be56008a5c42d8b6f4d3e6eeb5/formal/AccessModel.lean)
+- `computer-science-verification`: [`formal/AccessModel/Access/Core.lean`](https://github.com/wooloo26/Ril/blob/10d57a23782f08be56008a5c42d8b6f4d3e6eeb5/formal/AccessModel/Access/Core.lean)
+- `computer-science-verification`: [`formal/AccessModel/Access/Footprints.lean`](https://github.com/wooloo26/Ril/blob/10d57a23782f08be56008a5c42d8b6f4d3e6eeb5/formal/AccessModel/Access/Footprints.lean)
+- `formalized-papers-general`: [`formal/AccessModel/Examples/Access.lean`](https://github.com/wooloo26/Ril/blob/10d57a23782f08be56008a5c42d8b6f4d3e6eeb5/formal/AccessModel/Examples/Access.lean)
+- `formalized-papers-general`: [`formal/AccessModel/Examples/All.lean`](https://github.com/wooloo26/Ril/blob/10d57a23782f08be56008a5c42d8b6f4d3e6eeb5/formal/AccessModel/Examples/All.lean)
+- `formalized-papers-general`: [`formal/AccessModel/Examples/Boundary.lean`](https://github.com/wooloo26/Ril/blob/10d57a23782f08be56008a5c42d8b6f4d3e6eeb5/formal/AccessModel/Examples/Boundary.lean)
+- `logic-foundations`: [`formal/AccessModel/Logic.lean`](https://github.com/wooloo26/Ril/blob/10d57a23782f08be56008a5c42d8b6f4d3e6eeb5/formal/AccessModel/Logic.lean)
+- `tensors-ml-gpu`: [`formal/AccessModel/Provenance/Kernel.lean`](https://github.com/wooloo26/Ril/blob/10d57a23782f08be56008a5c42d8b6f4d3e6eeb5/formal/AccessModel/Provenance/Kernel.lean)

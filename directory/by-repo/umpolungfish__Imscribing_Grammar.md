@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/umpolungfish/Imscribing_Grammar
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `835a5b7034595af688fb4bab980791e025baa9ea`
+- **Pinned Commit (`main`):** `beef0d447c5e2d8caece05f554da94261642d4d9`
 - **Formal Proof Files:** `34` (out of `992` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/umpolungfish__Imscribing_Grammar.jsonl.gz` (785 B)
-- **Upstream Git Size:** `198.79 MB` | **Stars:** `2` | **License:** `Unlicense`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-12T02:11:25Z`
+- **Upstream Git Size:** `199.05 MB` | **Stars:** `2` | **License:** `Unlicense`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-29T19:52:00Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -37,9 +37,9 @@ python3 scripts/gigalean.py fetch umpolungfish/Imscribing_Grammar --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `hardware-circuits-zk`: [`.archive/SIC_POVM_Stark.lean`](https://github.com/umpolungfish/Imscribing_Grammar/blob/835a5b7034595af688fb4bab980791e025baa9ea/.archive/SIC_POVM_Stark.lean)
-- `linear-representation`: [`ImscribingGrammar/Millennium/FrobeniusStructure.lean`](https://github.com/umpolungfish/Imscribing_Grammar/blob/835a5b7034595af688fb4bab980791e025baa9ea/ImscribingGrammar/Millennium/FrobeniusStructure.lean)
-- `quantum-computation-info`: [`.archive/CMPLX_IMGN.lean`](https://github.com/umpolungfish/Imscribing_Grammar/blob/835a5b7034595af688fb4bab980791e025baa9ea/.archive/CMPLX_IMGN.lean)
-- `quantum-computation-info`: [`.archive/ImscribingGrammar.lean`](https://github.com/umpolungfish/Imscribing_Grammar/blob/835a5b7034595af688fb4bab980791e025baa9ea/.archive/ImscribingGrammar.lean)
-- `quantum-computation-info`: [`.archive/primitive_mismatch_diagnosis.lean`](https://github.com/umpolungfish/Imscribing_Grammar/blob/835a5b7034595af688fb4bab980791e025baa9ea/.archive/primitive_mismatch_diagnosis.lean)
-- `tactics-meta-infrastructure`: [`data/dump/Manuscript_ZFCt.lean`](https://github.com/umpolungfish/Imscribing_Grammar/blob/835a5b7034595af688fb4bab980791e025baa9ea/data/dump/Manuscript_ZFCt.lean)
+- `hardware-circuits-zk`: [`.archive/SIC_POVM_Stark.lean`](https://github.com/umpolungfish/Imscribing_Grammar/blob/beef0d447c5e2d8caece05f554da94261642d4d9/.archive/SIC_POVM_Stark.lean)
+- `linear-representation`: [`ImscribingGrammar/Millennium/FrobeniusStructure.lean`](https://github.com/umpolungfish/Imscribing_Grammar/blob/beef0d447c5e2d8caece05f554da94261642d4d9/ImscribingGrammar/Millennium/FrobeniusStructure.lean)
+- `quantum-computation-info`: [`.archive/CMPLX_IMGN.lean`](https://github.com/umpolungfish/Imscribing_Grammar/blob/beef0d447c5e2d8caece05f554da94261642d4d9/.archive/CMPLX_IMGN.lean)
+- `quantum-computation-info`: [`.archive/ImscribingGrammar.lean`](https://github.com/umpolungfish/Imscribing_Grammar/blob/beef0d447c5e2d8caece05f554da94261642d4d9/.archive/ImscribingGrammar.lean)
+- `quantum-computation-info`: [`.archive/primitive_mismatch_diagnosis.lean`](https://github.com/umpolungfish/Imscribing_Grammar/blob/beef0d447c5e2d8caece05f554da94261642d4d9/.archive/primitive_mismatch_diagnosis.lean)
+- `tactics-meta-infrastructure`: [`data/dump/Manuscript_ZFCt.lean`](https://github.com/umpolungfish/Imscribing_Grammar/blob/beef0d447c5e2d8caece05f554da94261642d4d9/data/dump/Manuscript_ZFCt.lean)

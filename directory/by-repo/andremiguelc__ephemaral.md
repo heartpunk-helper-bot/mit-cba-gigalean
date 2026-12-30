@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `26ca72e1ebc4a6ca90bdf0ca01e1e0b4843d92f4`
 - **Formal Proof Files:** `22` (out of `127` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/andremiguelc__ephemaral.jsonl.gz` (439 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `172.0 KB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-07-20T11:16:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c4a71eed8920be56bdf35cb36d44305b4499665f`
 - **Formal Proof Files:** `26` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sgraf812__lattice-proof-mode.jsonl.gz` (496 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4-nightly:nightly-2026-06-02` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `50.0 KB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4-nightly:nightly-2026-06-02` | **Last Pushed:** `2026-06-05T14:31:18Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c822de9050e72d8e1f187d2d528899289f055391`
 - **Formal Proof Files:** `86` (out of `375` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/matteobusi__margin.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `7.40 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `7.40 MB` | **Stars:** `2` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T11:48:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

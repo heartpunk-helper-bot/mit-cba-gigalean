@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mcoiculescu/EulerBlowupPublic
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fd3a1588967810b9abe42a1dcf46ee662d6434e2`
-- **Formal Proof Files:** `738` (out of `841` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `497e72ea4672b8e6e416205e9decd7198788c6af`
+- **Formal Proof Files:** `738` (out of `871` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mcoiculescu__EulerBlowupPublic.jsonl.gz` (8.7 KB)
 - **Upstream Git Size:** `4.54 MB` | **Stars:** `17` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-20T22:04:26Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:25:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -33,11 +33,11 @@ python3 scripts/gigalean.py fetch mcoiculescu/EulerBlowupPublic --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`formalization/drafts/HalfHolderSpace.lean`](https://github.com/mcoiculescu/EulerBlowupPublic/blob/fd3a1588967810b9abe42a1dcf46ee662d6434e2/formalization/drafts/HalfHolderSpace.lean)
-- `formalized-papers-general`: [`formalization/drafts/EndpointRecoverTime.lean`](https://github.com/mcoiculescu/EulerBlowupPublic/blob/fd3a1588967810b9abe42a1dcf46ee662d6434e2/formalization/drafts/EndpointRecoverTime.lean)
-- `formalized-papers-general`: [`formalization/drafts/MovingAmplitudeCoefficients.lean`](https://github.com/mcoiculescu/EulerBlowupPublic/blob/fd3a1588967810b9abe42a1dcf46ee662d6434e2/formalization/drafts/MovingAmplitudeCoefficients.lean)
-- `formalized-papers-general`: [`formalization/drafts/PeakLocalization.lean`](https://github.com/mcoiculescu/EulerBlowupPublic/blob/fd3a1588967810b9abe42a1dcf46ee662d6434e2/formalization/drafts/PeakLocalization.lean)
-- `measure-dynamics`: [`formalization/drafts/LabelFlowFirstVariation.lean`](https://github.com/mcoiculescu/EulerBlowupPublic/blob/fd3a1588967810b9abe42a1dcf46ee662d6434e2/formalization/drafts/LabelFlowFirstVariation.lean)
-- `tactics-meta-infrastructure`: [`formalization/lean/TorusEuler.lean`](https://github.com/mcoiculescu/EulerBlowupPublic/blob/fd3a1588967810b9abe42a1dcf46ee662d6434e2/formalization/lean/TorusEuler.lean)
-- `tactics-meta-infrastructure`: [`formalization/lean/TorusEuler/ActivationPrimaryJetBounds.lean`](https://github.com/mcoiculescu/EulerBlowupPublic/blob/fd3a1588967810b9abe42a1dcf46ee662d6434e2/formalization/lean/TorusEuler/ActivationPrimaryJetBounds.lean)
-- `tactics-meta-infrastructure`: [`formalization/lean/TorusEuler/ActivationProfiles.lean`](https://github.com/mcoiculescu/EulerBlowupPublic/blob/fd3a1588967810b9abe42a1dcf46ee662d6434e2/formalization/lean/TorusEuler/ActivationProfiles.lean)
+- `analysis`: [`formalization/drafts/HalfHolderSpace.lean`](https://github.com/mcoiculescu/EulerBlowupPublic/blob/497e72ea4672b8e6e416205e9decd7198788c6af/formalization/drafts/HalfHolderSpace.lean)
+- `formalized-papers-general`: [`formalization/drafts/EndpointRecoverTime.lean`](https://github.com/mcoiculescu/EulerBlowupPublic/blob/497e72ea4672b8e6e416205e9decd7198788c6af/formalization/drafts/EndpointRecoverTime.lean)
+- `formalized-papers-general`: [`formalization/drafts/MovingAmplitudeCoefficients.lean`](https://github.com/mcoiculescu/EulerBlowupPublic/blob/497e72ea4672b8e6e416205e9decd7198788c6af/formalization/drafts/MovingAmplitudeCoefficients.lean)
+- `formalized-papers-general`: [`formalization/drafts/PeakLocalization.lean`](https://github.com/mcoiculescu/EulerBlowupPublic/blob/497e72ea4672b8e6e416205e9decd7198788c6af/formalization/drafts/PeakLocalization.lean)
+- `measure-dynamics`: [`formalization/drafts/LabelFlowFirstVariation.lean`](https://github.com/mcoiculescu/EulerBlowupPublic/blob/497e72ea4672b8e6e416205e9decd7198788c6af/formalization/drafts/LabelFlowFirstVariation.lean)
+- `tactics-meta-infrastructure`: [`formalization/lean/TorusEuler.lean`](https://github.com/mcoiculescu/EulerBlowupPublic/blob/497e72ea4672b8e6e416205e9decd7198788c6af/formalization/lean/TorusEuler.lean)
+- `tactics-meta-infrastructure`: [`formalization/lean/TorusEuler/ActivationPrimaryJetBounds.lean`](https://github.com/mcoiculescu/EulerBlowupPublic/blob/497e72ea4672b8e6e416205e9decd7198788c6af/formalization/lean/TorusEuler/ActivationPrimaryJetBounds.lean)
+- `tactics-meta-infrastructure`: [`formalization/lean/TorusEuler/ActivationProfiles.lean`](https://github.com/mcoiculescu/EulerBlowupPublic/blob/497e72ea4672b8e6e416205e9decd7198788c6af/formalization/lean/TorusEuler/ActivationProfiles.lean)

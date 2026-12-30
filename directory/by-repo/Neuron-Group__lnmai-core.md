@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f402042df7d44e8fdbd34c886c1e4b8c1bde7173`
 - **Formal Proof Files:** `106` (out of `534` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Neuron-Group__lnmai-core.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `211.52 MB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-10-19T04:19:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

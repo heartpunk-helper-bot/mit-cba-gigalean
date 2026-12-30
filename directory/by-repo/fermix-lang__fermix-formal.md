@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fermix-lang/fermix-formal
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3ade03445c39811305fab982e78ff1c86d8dc3de`
-- **Formal Proof Files:** `57` (out of `125` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `b52201ff28f709b4bac6a062c6d1ad42ab413815`
+- **Formal Proof Files:** `57` (out of `124` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fermix-lang__fermix-formal.jsonl.gz` (987 B)
-- **Upstream Git Size:** `1.63 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T10:42:37Z`
+- **Upstream Git Size:** `1.68 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-30T00:05:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -36,12 +36,12 @@ python3 scripts/gigalean.py fetch fermix-lang/fermix-formal --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`FermixFormal/CapGraph.lean`](https://github.com/fermix-lang/fermix-formal/blob/3ade03445c39811305fab982e78ff1c86d8dc3de/FermixFormal/CapGraph.lean)
-- `computer-science-verification`: [`AuditEnv.lean`](https://github.com/fermix-lang/fermix-formal/blob/3ade03445c39811305fab982e78ff1c86d8dc3de/AuditEnv.lean)
-- `computer-science-verification`: [`FermixFormal.lean`](https://github.com/fermix-lang/fermix-formal/blob/3ade03445c39811305fab982e78ff1c86d8dc3de/FermixFormal.lean)
-- `computer-science-verification`: [`FermixFormal/AbiClassifier.lean`](https://github.com/fermix-lang/fermix-formal/blob/3ade03445c39811305fab982e78ff1c86d8dc3de/FermixFormal/AbiClassifier.lean)
-- `hardware-circuits-zk`: [`FermixFormal/CfgDataflow.lean`](https://github.com/fermix-lang/fermix-formal/blob/3ade03445c39811305fab982e78ff1c86d8dc3de/FermixFormal/CfgDataflow.lean)
-- `hardware-circuits-zk`: [`FermixFormal/FCoreV2TrappingAndShortCircuit.lean`](https://github.com/fermix-lang/fermix-formal/blob/3ade03445c39811305fab982e78ff1c86d8dc3de/FermixFormal/FCoreV2TrappingAndShortCircuit.lean)
-- `hardware-circuits-zk`: [`FermixFormal/VerifiedPipeline.lean`](https://github.com/fermix-lang/fermix-formal/blob/3ade03445c39811305fab982e78ff1c86d8dc3de/FermixFormal/VerifiedPipeline.lean)
-- `tensors-ml-gpu`: [`FermixFormal/CapKernelBridge.lean`](https://github.com/fermix-lang/fermix-formal/blob/3ade03445c39811305fab982e78ff1c86d8dc3de/FermixFormal/CapKernelBridge.lean)
-- `tensors-ml-gpu`: [`FermixFormal/OsKernel.lean`](https://github.com/fermix-lang/fermix-formal/blob/3ade03445c39811305fab982e78ff1c86d8dc3de/FermixFormal/OsKernel.lean)
+- `combinatorics`: [`FermixFormal/CapGraph.lean`](https://github.com/fermix-lang/fermix-formal/blob/b52201ff28f709b4bac6a062c6d1ad42ab413815/FermixFormal/CapGraph.lean)
+- `computer-science-verification`: [`AuditEnv.lean`](https://github.com/fermix-lang/fermix-formal/blob/b52201ff28f709b4bac6a062c6d1ad42ab413815/AuditEnv.lean)
+- `computer-science-verification`: [`FermixFormal.lean`](https://github.com/fermix-lang/fermix-formal/blob/b52201ff28f709b4bac6a062c6d1ad42ab413815/FermixFormal.lean)
+- `computer-science-verification`: [`FermixFormal/AbiClassifier.lean`](https://github.com/fermix-lang/fermix-formal/blob/b52201ff28f709b4bac6a062c6d1ad42ab413815/FermixFormal/AbiClassifier.lean)
+- `hardware-circuits-zk`: [`FermixFormal/CfgDataflow.lean`](https://github.com/fermix-lang/fermix-formal/blob/b52201ff28f709b4bac6a062c6d1ad42ab413815/FermixFormal/CfgDataflow.lean)
+- `hardware-circuits-zk`: [`FermixFormal/FCoreV2TrappingAndShortCircuit.lean`](https://github.com/fermix-lang/fermix-formal/blob/b52201ff28f709b4bac6a062c6d1ad42ab413815/FermixFormal/FCoreV2TrappingAndShortCircuit.lean)
+- `hardware-circuits-zk`: [`FermixFormal/VerifiedPipeline.lean`](https://github.com/fermix-lang/fermix-formal/blob/b52201ff28f709b4bac6a062c6d1ad42ab413815/FermixFormal/VerifiedPipeline.lean)
+- `tensors-ml-gpu`: [`FermixFormal/CapKernelBridge.lean`](https://github.com/fermix-lang/fermix-formal/blob/b52201ff28f709b4bac6a062c6d1ad42ab413815/FermixFormal/CapKernelBridge.lean)
+- `tensors-ml-gpu`: [`FermixFormal/OsKernel.lean`](https://github.com/fermix-lang/fermix-formal/blob/b52201ff28f709b4bac6a062c6d1ad42ab413815/FermixFormal/OsKernel.lean)

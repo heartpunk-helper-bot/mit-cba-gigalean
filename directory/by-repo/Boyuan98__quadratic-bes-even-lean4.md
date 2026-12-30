@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `66cf7f22cc5b56634f0e12ff27bc8b05fde9b310`
 - **Formal Proof Files:** `271` (out of `472` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Boyuan98__quadratic-bes-even-lean4.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.58 MB` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T12:34:34Z`
 - **Notes:** Auto-discovered from arXiv:2612.44353 — The $(k+2,k)$-problem of Brown, Erdős and Sós for even $k$
 
 ## Agent Commands

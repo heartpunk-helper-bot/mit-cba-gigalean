@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ceb93565c627d762db760c64517628d2379d7c11`
 - **Formal Proof Files:** `1,078` (out of `1,088` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kmehltretter82__foundations-of-computation-lean.jsonl.gz` (14.3 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `10.47 MB` | **Stars:** `7` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-07-19T10:35:30Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

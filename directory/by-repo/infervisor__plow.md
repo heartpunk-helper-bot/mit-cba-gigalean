@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `169205ae123e08d1608d01731a42437a2d39b634`
 - **Formal Proof Files:** `60` (out of `3,204` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/infervisor__plow.jsonl.gz` (883 B)
-- **Upstream Git Size:** `77.94 MB` | **Stars:** `34` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:45:11Z`
+- **Upstream Git Size:** `78.28 MB` | **Stars:** `34` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T16:12:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
