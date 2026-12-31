@@ -148,7 +148,8 @@ def validate_submission(payload: dict[str, Any]) -> tuple[bool, list[str], dict[
         normalized["t0_verification"] = {
             "status": "queued",
             "verified": False,
-            "toolchain": DEFAULT_LEAN_TOOLCHAIN,
+            "toolchain": lean_toolchain,
+            "requested_toolchain": lean_toolchain,
         }
     return (len(errors) == 0, errors, normalized)
 

@@ -4,12 +4,44 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import sqlite3
 import time
 from pathlib import Path
 from typing import Any
 
 from .common import utcnow_iso
+
+DEFAULT_LEAN_TOOLCHAIN = "leanprover/lean4:v4.37.1"
+HOSTED_AUTHORITY_POLICY: dict[str, Any] = {
+    "hosted_registry_role": "convenience_cache",
+    "authoritative": False,
+    "recheck_recommended": True,
+    "recommended_workflow": (
+        "Treat the hosted GigaLean VBM block registry as a convenience cache: keep authoritative "
+        "proof state in a local VBM store or version-controlled repository pinned to your exact "
+        "lean-toolchain, and recheck final proofs locally."
+    ),
+}
+
+
+def normalize_toolchain(toolchain: str | None) -> str:
+    """Normalize Lean toolchain strings like `v4.37.1`, `4.37.1`, or `leanprover/lean4:v4.37.1`."""
+    raw = (toolchain or "").strip()
+    if not raw:
+        return DEFAULT_LEAN_TOOLCHAIN
+    if "--" in raw and "---" in raw:
+        # Elan directory name format: leanprover--lean4---v4.37.1
+        org_repo, tag = raw.split("---", 1)
+        return f"{org_repo.replace('--', '/')}:{tag}"
+    if "/" not in raw and ":" not in raw:
+        tag = raw if raw.startswith("v") else f"v{raw}"
+        return f"leanprover/lean4:{tag}"
+    return raw
+
+
+def _toolchains_match(a: str | None, b: str | None) -> bool:
+    return normalize_toolchain(a).lower() == normalize_toolchain(b).lower()
 
 
 def _shas_match(pinned_sha: str | None, curr_sha: str | None) -> bool:
@@ -53,7 +85,10 @@ class CLMVerifiedStore:
                     status TEXT NOT NULL DEFAULT 'ACTIVE',
                     created_at TEXT NOT NULL,
                     retracted_at TEXT,
-                    retraction_reason TEXT
+                    retraction_reason TEXT,
+                    lean_toolchain TEXT NOT NULL DEFAULT 'leanprover/lean4:v4.37.1',
+                    lean_commit TEXT NOT NULL DEFAULT '',
+                    spec_audit_json TEXT
                 );
                 CREATE TABLE IF NOT EXISTS block_deps (
                     block_id TEXT NOT NULL,
@@ -67,6 +102,21 @@ class CLMVerifiedStore:
                 CREATE INDEX IF NOT EXISTS idx_blocks_status ON blocks(status);
                 """
             )
+            # Non-breaking migration for existing production SQLite DBs created before toolchain pinning.
+            existing_cols = {
+                str(r[1]) for r in conn.execute("PRAGMA table_info(blocks)").fetchall()
+            }
+            if "lean_toolchain" not in existing_cols:
+                conn.execute(
+                    f"ALTER TABLE blocks ADD COLUMN lean_toolchain TEXT NOT NULL DEFAULT '{DEFAULT_LEAN_TOOLCHAIN}'"
+                )
+            if "lean_commit" not in existing_cols:
+                conn.execute("ALTER TABLE blocks ADD COLUMN lean_commit TEXT NOT NULL DEFAULT ''")
+            if "spec_audit_json" not in existing_cols:
+                conn.execute("ALTER TABLE blocks ADD COLUMN spec_audit_json TEXT")
+            conn.execute(
+                "CREATE INDEX IF NOT EXISTS idx_blocks_toolchain ON blocks(lean_toolchain, status)"
+            )
 
     def register_block(
         self,
@@ -76,18 +126,34 @@ class CLMVerifiedStore:
         deps: list[dict[str, Any]],
         *,
         verification_tier: str = "T0_LEAN4",
+        lean_toolchain: str = DEFAULT_LEAN_TOOLCHAIN,
+        lean_commit: str = "",
+        spec_audit: dict[str, Any] | None = None,
     ) -> dict[str, Any]:
-        """Persist a verified lemma/synthesis block and its exact pinned GigaLean dependencies."""
+        """Persist a verified lemma/synthesis block with pinned deps and pinned Lean toolchain."""
         stmt_hash = hashlib.sha256(statement.encode("utf-8")).hexdigest()[:16]
+        norm_tc = normalize_toolchain(lean_toolchain)
+        spec_json = json.dumps(spec_audit, ensure_ascii=False, sort_keys=True) if isinstance(spec_audit, dict) else None
         now = utcnow_iso()
         with self._connect() as conn:
             conn.execute(
                 """
                 INSERT OR REPLACE INTO blocks
-                (block_id, statement, lean_code, statement_hash, verification_tier, status, created_at, retracted_at, retraction_reason)
-                VALUES (?, ?, ?, ?, ?, 'ACTIVE', ?, NULL, NULL)
+                (block_id, statement, lean_code, statement_hash, verification_tier, status,
+                 created_at, retracted_at, retraction_reason, lean_toolchain, lean_commit, spec_audit_json)
+                VALUES (?, ?, ?, ?, ?, 'ACTIVE', ?, NULL, NULL, ?, ?, ?)
                 """,
-                (block_id, statement, lean_code, stmt_hash, verification_tier, now),
+                (
+                    block_id,
+                    statement,
+                    lean_code,
+                    stmt_hash,
+                    verification_tier,
+                    now,
+                    norm_tc,
+                    str(lean_commit or "").strip(),
+                    spec_json,
+                ),
             )
             conn.execute("DELETE FROM block_deps WHERE block_id = ?", (block_id,))
             for dep in deps:
@@ -104,12 +170,21 @@ class CLMVerifiedStore:
                         1 if dep.get("is_megatheorem") else 0,
                     ),
                 )
-        return {"block_id": block_id, "statement_hash": stmt_hash, "status": "ACTIVE", "deps": len(deps)}
+        return {
+            "block_id": block_id,
+            "statement_hash": stmt_hash,
+            "status": "ACTIVE",
+            "deps": len(deps),
+            "lean_toolchain": norm_tc,
+            "lean_commit": str(lean_commit or "").strip(),
+            "authority_policy": HOSTED_AUTHORITY_POLICY,
+        }
 
     def get_block(self, block_id: str) -> dict[str, Any] | None:
         with self._connect() as conn:
             row = conn.execute(
-                "SELECT block_id, statement, lean_code, statement_hash, verification_tier, status, created_at, retracted_at, retraction_reason "
+                "SELECT block_id, statement, lean_code, statement_hash, verification_tier, status, "
+                "created_at, retracted_at, retraction_reason, lean_toolchain, lean_commit, spec_audit_json "
                 "FROM blocks WHERE block_id = ?",
                 (block_id,),
             ).fetchone()
@@ -119,6 +194,12 @@ class CLMVerifiedStore:
                 "SELECT dep_repo, dep_path, pinned_sha, is_megatheorem FROM block_deps WHERE block_id = ?",
                 (block_id,),
             ).fetchall()
+        spec_audit = None
+        if row[11]:
+            try:
+                spec_audit = json.loads(row[11])
+            except json.JSONDecodeError:
+                spec_audit = None
         return {
             "block_id": row[0],
             "statement": row[1],
@@ -129,6 +210,9 @@ class CLMVerifiedStore:
             "created_at": row[6],
             "retracted_at": row[7],
             "retraction_reason": row[8],
+            "lean_toolchain": normalize_toolchain(row[9]),
+            "lean_commit": str(row[10] or ""),
+            "spec_audit": spec_audit,
             "deps": [
                 {"repo": d[0], "path": d[1], "pinned_sha": d[2], "is_megatheorem": bool(d[3])}
                 for d in deps
@@ -142,7 +226,7 @@ class CLMVerifiedStore:
         snapshot_id: str | None = None,
         resolve_dep: Any = None,
     ) -> dict[str, Any] | None:
-        """Return a read-only block payload with T0 receipt and minimal dependency slice."""
+        """Return a read-only block payload with T0 receipt, toolchain pin, and local-recheck policy."""
         blk = self.get_block(block_id)
         if not blk:
             return None
@@ -168,12 +252,15 @@ class CLMVerifiedStore:
                     entry.update(extra)
             minimal_slice.append(entry)
 
+        lean_code_sha = hashlib.sha256((blk["lean_code"] or "").encode("utf-8")).hexdigest()
         receipt_hash = hashlib.sha256(
             json.dumps(
                 {
                     "block_id": blk["block_id"],
                     "statement_hash": blk["statement_hash"],
-                    "lean_code_sha256": hashlib.sha256((blk["lean_code"] or "").encode("utf-8")).hexdigest(),
+                    "lean_code_sha256": lean_code_sha,
+                    "lean_toolchain": blk["lean_toolchain"],
+                    "lean_commit": blk["lean_commit"],
                     "deps": [(d["repo"], d["path"], d["pinned_sha"]) for d in deps],
                 },
                 sort_keys=True,
@@ -183,11 +270,15 @@ class CLMVerifiedStore:
         return {
             "ok": True,
             **blk,
+            "authority_policy": HOSTED_AUTHORITY_POLICY,
             "t0_receipt": {
                 "block_id": blk["block_id"],
                 "receipt_sha256": receipt_hash,
                 "statement_hash": blk["statement_hash"],
-                "lean_code_sha256": hashlib.sha256((blk["lean_code"] or "").encode("utf-8")).hexdigest(),
+                "lean_code_sha256": lean_code_sha,
+                "lean_toolchain": blk["lean_toolchain"],
+                "lean_commit": blk["lean_commit"],
+                "toolchain_pinned": bool(blk["lean_toolchain"]),
                 "verification_tier": blk["verification_tier"],
                 "status": blk["status"],
                 "created_at": blk["created_at"],
@@ -198,17 +289,22 @@ class CLMVerifiedStore:
             "minimal_dependency_slice": minimal_slice,
         }
 
-    def list_blocks(self, *, status: str | None = None) -> list[dict[str, Any]]:
+    def list_blocks(self, *, status: str | None = None, lean_toolchain: str | None = None) -> list[dict[str, Any]]:
+        clauses: list[str] = []
+        params: list[Any] = []
+        if status:
+            clauses.append("status = ?")
+            params.append(status)
+        if lean_toolchain:
+            clauses.append("lean_toolchain = ?")
+            params.append(normalize_toolchain(lean_toolchain))
+        where = f"WHERE {' AND '.join(clauses)}" if clauses else ""
         with self._connect() as conn:
-            if status:
-                rows = conn.execute(
-                    "SELECT block_id, statement, verification_tier, status, created_at, retraction_reason FROM blocks WHERE status = ? ORDER BY created_at",
-                    (status,),
-                ).fetchall()
-            else:
-                rows = conn.execute(
-                    "SELECT block_id, statement, verification_tier, status, created_at, retraction_reason FROM blocks ORDER BY created_at"
-                ).fetchall()
+            rows = conn.execute(
+                f"SELECT block_id, statement, verification_tier, status, created_at, retraction_reason, "
+                f"lean_toolchain, lean_commit FROM blocks {where} ORDER BY created_at",
+                params,
+            ).fetchall()
         return [
             {
                 "block_id": r[0],
@@ -217,65 +313,275 @@ class CLMVerifiedStore:
                 "status": r[3],
                 "created_at": r[4],
                 "retraction_reason": r[5],
+                "lean_toolchain": normalize_toolchain(r[6]),
+                "lean_commit": str(r[7] or ""),
             }
             for r in rows
         ]
 
-    def stats(self) -> dict[str, int]:
-        """Return summary counts for active/retracted blocks and pinned dependencies."""
+    def stats(self) -> dict[str, Any]:
+        """Return summary counts for active/retracted blocks, toolchains, and pinned dependencies."""
         with self._connect() as conn:
             total = int(conn.execute("SELECT COUNT(*) FROM blocks").fetchone()[0])
             active = int(conn.execute("SELECT COUNT(*) FROM blocks WHERE status = 'ACTIVE'").fetchone()[0])
             retracted = int(conn.execute("SELECT COUNT(*) FROM blocks WHERE status = 'RETRACTED'").fetchone()[0])
             deps = int(conn.execute("SELECT COUNT(*) FROM block_deps").fetchone()[0])
+            tc_rows = conn.execute(
+                "SELECT lean_toolchain, COUNT(*) FROM blocks WHERE status = 'ACTIVE' GROUP BY lean_toolchain"
+            ).fetchall()
         return {
             "total_blocks": total,
             "active_blocks": active,
             "retracted_blocks": retracted,
             "total_deps": deps,
+            "active_by_toolchain": {normalize_toolchain(r[0]): int(r[1]) for r in tc_rows},
+            "authority_policy": dict(HOSTED_AUTHORITY_POLICY),
+        }
+
+    def audit_toolchain_drift(self, target_toolchain: str = DEFAULT_LEAN_TOOLCHAIN) -> dict[str, Any]:
+        """Treat a Lean toolchain move as an upstream change and find all stale ACTIVE blocks."""
+        norm_target = normalize_toolchain(target_toolchain)
+        with self._connect() as conn:
+            rows = conn.execute(
+                "SELECT block_id, statement, lean_toolchain, lean_commit FROM blocks WHERE status = 'ACTIVE' ORDER BY created_at"
+            ).fetchall()
+        drifted: list[dict[str, Any]] = []
+        matching = 0
+        for bid, stmt, tc, commit in rows:
+            blk_tc = normalize_toolchain(tc)
+            if _toolchains_match(blk_tc, norm_target):
+                matching += 1
+            else:
+                drifted.append(
+                    {
+                        "block_id": bid,
+                        "statement": stmt,
+                        "block_toolchain": blk_tc,
+                        "block_lean_commit": str(commit or ""),
+                        "target_toolchain": norm_target,
+                        "reason": f"toolchain_change:{blk_tc}->{norm_target}",
+                    }
+                )
+        return {
+            "target_toolchain": norm_target,
+            "matching_active_blocks": matching,
+            "drifted_count": len(drifted),
+            "drifted_blocks": drifted,
+        }
+
+    def retract_on_toolchain_change(
+        self,
+        target_toolchain: str,
+        *,
+        reason: str | None = None,
+    ) -> dict[str, Any]:
+        """Cascade-retract all ACTIVE blocks pinned to a different Lean toolchain and their dependents."""
+        t0 = time.perf_counter()
+        audit = self.audit_toolchain_drift(target_toolchain)
+        norm_target = audit["target_toolchain"]
+        seed_ids = sorted({b["block_id"] for b in audit["drifted_blocks"]})
+        ret_reason = reason or f"Upstream Lean toolchain changed to {norm_target}"
+        ret = self.retract_affected([], reason=ret_reason, seed_block_ids=seed_ids)
+        return {
+            "target_toolchain": norm_target,
+            "audit": audit,
+            "retraction": ret,
+            "total_ms": round((time.perf_counter() - t0) * 1000.0, 4),
+        }
+
+    def export_local_bundle(
+        self,
+        *,
+        block_ids: list[str] | None = None,
+        include_retracted: bool = False,
+        target_toolchain: str | None = None,
+    ) -> dict[str, Any]:
+        """Export a portable, version-controllable local-first Lean 4 bundle for offline recheck."""
+        with self._connect() as conn:
+            if block_ids:
+                placeholders = ",".join("?" for _ in block_ids)
+                rows = conn.execute(
+                    f"SELECT block_id FROM blocks WHERE block_id IN ({placeholders}) ORDER BY created_at",
+                    list(block_ids),
+                ).fetchall()
+            elif include_retracted:
+                rows = conn.execute("SELECT block_id FROM blocks ORDER BY created_at").fetchall()
+            else:
+                rows = conn.execute(
+                    "SELECT block_id FROM blocks WHERE status = 'ACTIVE' ORDER BY created_at"
+                ).fetchall()
+
+        exported_blocks: list[dict[str, Any]] = []
+        toolchains_seen: list[str] = []
+        files: dict[str, str] = {}
+        file_sha256s: dict[str, str] = {}
+
+        for idx, (bid,) in enumerate(rows, 1):
+            blk = self.get_block_with_receipt(str(bid))
+            if not blk:
+                continue
+            tc = blk["lean_toolchain"]
+            if target_toolchain and not _toolchains_match(tc, target_toolchain):
+                continue
+            if tc not in toolchains_seen:
+                toolchains_seen.append(tc)
+            safe_mod = re.sub(r"[^A-Za-z0-9_]", "_", str(bid)).strip("_") or f"Block_{idx}"
+            if not safe_mod[0].isalpha():
+                safe_mod = f"B_{safe_mod}"
+            rel_path = f"Blocks/{safe_mod}.lean"
+            lean_body = (
+                f"-- Exported from GigaLean hosted VBM registry (convenience copy; recheck locally)\n"
+                f"-- block_id: {bid}\n"
+                f"-- lean_toolchain: {tc}\n"
+                f"-- statement_hash: {blk['statement_hash']}\n\n"
+                f"{(blk['lean_code'] or '').rstrip()}\n"
+            )
+            files[rel_path] = lean_body
+            file_sha256s[rel_path] = hashlib.sha256(lean_body.encode("utf-8")).hexdigest()
+            exported_blocks.append(
+                {
+                    "block_id": bid,
+                    "module_file": rel_path,
+                    "file_sha256": file_sha256s[rel_path],
+                    "statement": blk["statement"],
+                    "statement_hash": blk["statement_hash"],
+                    "lean_toolchain": tc,
+                    "lean_commit": blk["lean_commit"],
+                    "status": blk["status"],
+                    "verification_tier": blk["verification_tier"],
+                    "t0_receipt": blk["t0_receipt"],
+                    "deps": blk["deps"],
+                }
+            )
+
+        bundle_toolchain = normalize_toolchain(
+            target_toolchain or (toolchains_seen[0] if toolchains_seen else DEFAULT_LEAN_TOOLCHAIN)
+        )
+        files["lean-toolchain"] = f"{bundle_toolchain}\n"
+        files["lakefile.toml"] = (
+            'name = "vbm_local_authority"\n'
+            'defaultTargets = ["Blocks"]\n\n'
+            "[[lean_lib]]\n"
+            'name = "Blocks"\n'
+        )
+        files["turbo-lean.toml"] = (
+            "[axioms]\n"
+            'allow = ["propext", "Classical.choice", "Quot.sound"]\n\n'
+            "[unsafe]\n"
+            "allow = []\n"
+        )
+        files["recheck_local.sh"] = (
+            "#!/usr/bin/env bash\n"
+            "set -euo pipefail\n"
+            "echo \"Rechecking local VBM proof bundle against $(cat lean-toolchain)...\"\n"
+            "if command -v turbo-lean >/dev/null 2>&1; then\n"
+            "  turbo-lean --no-telemetry ci-verify --mode trusted --project-dir .\n"
+            "else\n"
+            "  lake build\n"
+            "fi\n"
+        )
+        for k in ("lean-toolchain", "lakefile.toml", "turbo-lean.toml", "recheck_local.sh"):
+            file_sha256s[k] = hashlib.sha256(files[k].encode("utf-8")).hexdigest()
+
+        manifest = {
+            "format_version": "vbm-local-bundle-v1",
+            "exported_at_utc": utcnow_iso(),
+            "lean_toolchain": bundle_toolchain,
+            "toolchains_present": toolchains_seen,
+            "mixed_toolchains": len(toolchains_seen) > 1,
+            "block_count": len(exported_blocks),
+            "authority_policy": HOSTED_AUTHORITY_POLICY,
+            "blocks": exported_blocks,
+            "file_sha256s": file_sha256s,
+        }
+        manifest_text = json.dumps(manifest, indent=2, ensure_ascii=False, sort_keys=True) + "\n"
+        files["vbm_manifest.json"] = manifest_text
+        bundle_sha256 = hashlib.sha256(manifest_text.encode("utf-8")).hexdigest()
+
+        return {
+            "ok": True,
+            "bundle_sha256": bundle_sha256,
+            "manifest": manifest,
+            "files": files,
         }
 
     def audit_upstream_changes(self, changes: dict[str, Any] | Path | str) -> dict[str, Any]:
-        """Find active VBM blocks whose upstream GigaLean dependency SHA changed in `changes.json`."""
+        """Find active VBM blocks whose upstream GigaLean dependency SHA or Lean toolchain changed."""
         if isinstance(changes, (Path, str)):
             p = Path(changes)
             changes_doc = json.loads(p.read_text(encoding="utf-8")) if p.is_file() else {}
         else:
             changes_doc = changes or {}
         changed_repos = {u["repo"]: u for u in changes_doc.get("updated_repos", []) if u.get("repo")}
-        if not changed_repos:
-            return {"changed_repos": [], "impacted_blocks": []}
-        with self._connect() as conn:
-            placeholders = ",".join("?" for _ in changed_repos)
-            rows = conn.execute(
-                f"""
-                SELECT DISTINCT b.block_id, d.dep_repo, d.dep_path, d.pinned_sha
-                FROM blocks b
-                JOIN block_deps d ON b.block_id = d.block_id
-                WHERE b.status = 'ACTIVE' AND d.dep_repo IN ({placeholders})
-                """,
-                list(changed_repos.keys()),
-            ).fetchall()
         impacted: list[dict[str, Any]] = []
-        for bid, dr, dp, psha in rows:
-            entry = changed_repos[dr]
-            curr_sha = entry.get("curr_sha")
-            # If pinned_sha already matches curr_sha (exact or >=7-char prefix), this block is unaffected.
-            if curr_sha is not None and _shas_match(psha, str(curr_sha)):
-                continue
-            changed_paths = entry.get("changed_paths")
-            if changed_paths is not None and dp not in set(changed_paths):
-                continue
-            impacted.append(
-                {
-                    "block_id": bid,
-                    "dep_repo": dr,
-                    "dep_path": dp,
-                    "old_pinned_sha": psha,
-                    "curr_sha": curr_sha,
-                }
-            )
-        return {"changed_repos": sorted(changed_repos), "impacted_blocks": impacted}
+        if changed_repos:
+            with self._connect() as conn:
+                placeholders = ",".join("?" for _ in changed_repos)
+                rows = conn.execute(
+                    f"""
+                    SELECT DISTINCT b.block_id, d.dep_repo, d.dep_path, d.pinned_sha, b.lean_toolchain
+                    FROM blocks b
+                    JOIN block_deps d ON b.block_id = d.block_id
+                    WHERE b.status = 'ACTIVE' AND d.dep_repo IN ({placeholders})
+                    """,
+                    list(changed_repos.keys()),
+                ).fetchall()
+            for bid, dr, dp, psha, blk_tc in rows:
+                entry = changed_repos[dr]
+                curr_sha = entry.get("curr_sha")
+                prev_tc = entry.get("prev_toolchain")
+                curr_tc = entry.get("curr_toolchain") or entry.get("lean_toolchain")
+                tc_changed = bool(
+                    (prev_tc and curr_tc and not _toolchains_match(str(prev_tc), str(curr_tc)))
+                    or (curr_tc and blk_tc and not _toolchains_match(str(blk_tc), str(curr_tc)))
+                )
+                # If neither SHA nor toolchain changed, this block is unaffected.
+                sha_unchanged = curr_sha is not None and _shas_match(psha, str(curr_sha))
+                if sha_unchanged and not tc_changed:
+                    continue
+                changed_paths = entry.get("changed_paths")
+                if not tc_changed and changed_paths is not None and dp not in set(changed_paths):
+                    continue
+                impacted.append(
+                    {
+                        "block_id": bid,
+                        "dep_repo": dr,
+                        "dep_path": dp,
+                        "old_pinned_sha": psha,
+                        "curr_sha": curr_sha,
+                        "toolchain_changed": tc_changed,
+                        "block_toolchain": normalize_toolchain(blk_tc),
+                        "curr_toolchain": normalize_toolchain(str(curr_tc)) if curr_tc else None,
+                    }
+                )
+
+        # Also check top-level target_lean_toolchain move (toolchain change = upstream change).
+        target_tc = changes_doc.get("target_lean_toolchain") or changes_doc.get("lean_toolchain")
+        toolchain_drift: list[dict[str, Any]] = []
+        if target_tc:
+            drift_res = self.audit_toolchain_drift(str(target_tc))
+            toolchain_drift = drift_res["drifted_blocks"]
+            seen_ids = {b["block_id"] for b in impacted}
+            for db in toolchain_drift:
+                if db["block_id"] not in seen_ids:
+                    impacted.append(
+                        {
+                            "block_id": db["block_id"],
+                            "dep_repo": "leanprover/lean4",
+                            "dep_path": "lean-toolchain",
+                            "old_pinned_sha": db["block_toolchain"],
+                            "curr_sha": db["target_toolchain"],
+                            "toolchain_changed": True,
+                            "block_toolchain": db["block_toolchain"],
+                            "curr_toolchain": db["target_toolchain"],
+                        }
+                    )
+
+        return {
+            "changed_repos": sorted(changed_repos),
+            "impacted_blocks": impacted,
+            "toolchain_drift": toolchain_drift,
+        }
 
     def retract_from_changes(
         self,

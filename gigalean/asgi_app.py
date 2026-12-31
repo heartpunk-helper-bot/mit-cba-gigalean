@@ -51,6 +51,8 @@ from .submissions import (
     save_submission,
 )
 from .analytics import query_analytics_summary, record_site_event, resolve_analytics_db_path
+from .clm_bridge import DEFAULT_LEAN_TOOLCHAIN
+from .spec_alignment import audit_statement_alignment
 from .t0_verifier import read_verifier_status, resolve_t0_state_dir
 
 REPO_ROOT = Path(os.environ.get("GIGALEAN_ROOT", Path(__file__).resolve().parent.parent)).resolve()
@@ -121,6 +123,7 @@ class TieredRateLimiter:
             "/mcp",
             "/mcp/v1",
             "/api/v1/audit-lean",
+            "/api/v1/spec-audit",
             "/api/v1/translate",
             "/api/v1/decls/batch",
             "/api/v1/typesearch/batch",
@@ -1363,6 +1366,9 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     )
                     return
                 block_id = str(payload.get("block_id") or f"vbm:{abs(hash((title, lean_stmt))) % 10**10:010d}")
+                lean_tc = str(payload.get("lean_toolchain") or DEFAULT_LEAN_TOOLCHAIN)
+                lean_commit = str(payload.get("lean_commit") or "")
+                spec_audit = audit_statement_alignment(lean_stmt, informal_statement=title, run_turbo_lean=False)
                 await asyncio.to_thread(
                     runtime.core.clm.register_block,
                     block_id=block_id,
@@ -1370,9 +1376,40 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     lean_code=lean_stmt,
                     deps=deps,
                     verification_tier=str(payload.get("verification_tier") or "t0"),
+                    lean_toolchain=lean_tc,
+                    lean_commit=lean_commit,
+                    spec_audit={
+                        "alignment_status": spec_audit.get("alignment_status"),
+                        "severity_counts": spec_audit.get("severity_counts"),
+                        "findings": spec_audit.get("findings"),
+                    },
                 )
                 receipt = await asyncio.to_thread(runtime.core.get_vbm_block, block_id)
                 await _send_bytes(send, 201, runtime._encode_json(receipt or {"ok": True, "block_id": block_id}))
+                return
+
+            if norm_path == "/api/v1/vbm/audit-toolchain":
+                if not isinstance(payload, dict):
+                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": "Expected a JSON object."}))
+                    return
+                target_tc = str(payload.get("target_toolchain") or DEFAULT_LEAN_TOOLCHAIN)
+                do_retract = bool(payload.get("retract", False))
+                if do_retract:
+                    auth_ok, _auth_handle = await asyncio.to_thread(
+                        runtime.core.authorize_researcher_write, header_api_key, req_bearer
+                    )
+                    if not auth_ok:
+                        await _send_bytes(
+                            send,
+                            401,
+                            runtime._encode_json({"ok": False, "error": "Unauthorized: valid X-GigaLean-Key required for retraction."}),
+                        )
+                        return
+                    res = await asyncio.to_thread(runtime.core.clm.retract_on_toolchain_change, target_tc)
+                    await _send_bytes(send, 200, runtime._encode_json({**res, "stats": runtime.core.clm.stats()}))
+                    return
+                audit = await asyncio.to_thread(runtime.core.clm.audit_toolchain_drift, target_tc)
+                await _send_bytes(send, 200, runtime._encode_json({"audit": audit, "retraction": None, "stats": runtime.core.clm.stats()}))
                 return
 
             if norm_path == "/api/v1/submissions":
@@ -1411,6 +1448,26 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 await _send_bytes(send, 200, runtime._encode_json({"ok": True, "audit": audit_lean_code(code)}))
                 return
 
+            if norm_path == "/api/v1/spec-audit":
+                if not isinstance(payload, dict):
+                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": "Expected a JSON object."}))
+                    return
+                src = str(payload.get("source") or payload.get("lean_code") or "").strip()
+                if not src:
+                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": "Provide 'source' (or 'lean_code')."}))
+                    return
+                res = await asyncio.to_thread(
+                    audit_statement_alignment,
+                    src,
+                    informal_statement=payload.get("informal_statement"),
+                    register=str(payload.get("register") or "est"),
+                    mode=str(payload.get("mode") or "declaration"),
+                    run_turbo_lean=bool(payload.get("run_turbo_lean", False)),
+                    run_falsify=bool(payload.get("run_falsify", False)),
+                )
+                await _send_bytes(send, 200, runtime._encode_json(res))
+                return
+
             if norm_path == "/api/v1/analytics/event":
                 ev_payload = payload if isinstance(payload, dict) else {}
                 await asyncio.to_thread(
@@ -1431,8 +1488,18 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 reg = str(payload.get("register") or "est")
                 md = str(payload.get("mode") or "declaration")
                 src = str(payload.get("source") or "").strip()
+                include_audit = bool(payload.get("include_spec_audit", False))
+                informal = payload.get("informal_statement")
                 if src:
                     res = translate_lean(src, register=reg, mode=md)
+                    if include_audit:
+                        res["spec_audit"] = audit_statement_alignment(
+                            src,
+                            informal_statement=str(informal) if informal else None,
+                            register=reg,
+                            mode=md,
+                            run_turbo_lean=False,
+                        )
                     await _send_bytes(send, 200 if res.get("ok") else 422, runtime._encode_json(res))
                     return
                 repo = str(payload.get("repo") or "").strip()
@@ -2181,6 +2248,38 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 send,
                 200,
                 runtime._encode_json({"affected": affected, "stats": runtime.core.clm.stats()}),
+                cache_control=b"no-store",
+                head_only=head_only,
+            )
+            return
+
+        if path == "/api/v1/vbm/audit-toolchain":
+            target_tc = q1("target_toolchain", DEFAULT_LEAN_TOOLCHAIN) or DEFAULT_LEAN_TOOLCHAIN
+            audit = await asyncio.to_thread(runtime.core.clm.audit_toolchain_drift, target_tc)
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json({"audit": audit, "stats": runtime.core.clm.stats()}),
+                cache_control=b"no-store",
+                head_only=head_only,
+            )
+            return
+
+        if path == "/api/v1/vbm/export":
+            raw_ids = (q1("block_ids") or "").strip()
+            block_ids = [x.strip() for x in raw_ids.split(",") if x.strip()] or None
+            include_retracted = (q1("include_retracted") or "").strip().lower() in ("1", "true", "yes")
+            target_tc = q1("target_toolchain")
+            bundle = await asyncio.to_thread(
+                runtime.core.clm.export_local_bundle,
+                block_ids=block_ids,
+                include_retracted=include_retracted,
+                target_toolchain=target_tc,
+            )
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json(bundle),
                 cache_control=b"no-store",
                 head_only=head_only,
             )

@@ -18,13 +18,14 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qs, urlparse
 
-from .clm_bridge import CLMVerifiedStore
+from .clm_bridge import CLMVerifiedStore, DEFAULT_LEAN_TOOLCHAIN
 from .decl_identity import read_error, read_status
 from .leaderboard import GigaLeanLeaderboard
 from .lean_to_english import translate_declarations, translate_lean
 from .loogle_engine import StaleSnapshotError
 from .profiles import GigaLeanProfileStore
 from .rlm_env import GigaLeanRLMEnv
+from .spec_alignment import audit_statement_alignment
 from .submissions import audit_lean_code, list_submissions, render_formalization_yaml, save_submission
 
 
@@ -306,13 +307,15 @@ MCP_TOOLS: list[dict[str, Any]] = [
     },
     {
         "name": "gigalean_vbm_register",
-        "description": "Layer 3 VBM (Verified Block Model): persist a Lean-verified synthesis block pinned to exact upstream (repo, path, pinned_sha) dependencies.",
+        "description": "Layer 3 VBM (Verified Block Model): persist a Lean-verified synthesis block pinned to exact upstream (repo, path, pinned_sha) dependencies and lean_toolchain. Note: the hosted registry is a convenience mirror; keep authoritative proof state locally.",
         "inputSchema": {
             "type": "object",
             "properties": {
                 "statement_title": {"type": "string"},
                 "lean_statement": {"type": "string"},
                 "domain": {"type": "string"},
+                "lean_toolchain": {"type": "string", "default": DEFAULT_LEAN_TOOLCHAIN},
+                "lean_commit": {"type": "string", "default": ""},
                 "dependencies": {
                     "type": "array",
                     "items": {
@@ -333,11 +336,34 @@ MCP_TOOLS: list[dict[str, Any]] = [
     },
     {
         "name": "gigalean_vbm_audit",
-        "description": "Layer 3 VBM (Verified Block Model): audit verified blocks against api/changes.json upstream SHA deltas and optionally retract stale derivation chains.",
+        "description": "Layer 3 VBM (Verified Block Model): audit verified blocks against api/changes.json upstream SHA & toolchain deltas and optionally retract stale derivation chains.",
         "inputSchema": {
             "type": "object",
             "properties": {
                 "retract": {"type": "boolean", "default": False, "description": "If true, atomically retract affected blocks and downstream dependents."},
+            },
+        },
+    },
+    {
+        "name": "gigalean_vbm_audit_toolchain",
+        "description": "Layer 3 VBM toolchain drift audit: treat a Lean toolchain upgrade as an upstream change, identify ACTIVE blocks pinned to another toolchain, and optionally cascade-retract them.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "target_toolchain": {"type": "string", "default": DEFAULT_LEAN_TOOLCHAIN, "description": "Target Lean toolchain (e.g. 'leanprover/lean4:v4.37.1')."},
+                "retract": {"type": "boolean", "default": False, "description": "If true (requires write key), cascade-retract mismatched blocks and dependents."},
+            },
+        },
+    },
+    {
+        "name": "gigalean_vbm_export_bundle",
+        "description": "Export active hosted VBM blocks as a portable, version-controllable local Lean 4 repository bundle (lean-toolchain, lakefile.toml, Blocks/*.lean, vbm_manifest.json, recheck_local.sh) for local-first authoritative storage and offline recheck.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "block_ids": {"type": "array", "items": {"type": "string"}, "description": "Optional subset of block IDs to export."},
+                "include_retracted": {"type": "boolean", "default": False},
+                "target_toolchain": {"type": "string", "description": "Optional toolchain filter (e.g. 'leanprover/lean4:v4.37.1')."},
             },
         },
     },
@@ -380,7 +406,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "affiliation": {"type": "string", "default": ""},
                 "domain": {"type": "string", "default": "formalized-papers-general"},
                 "proof_assistant": {"type": "string", "default": "lean4"},
-                "lean_toolchain": {"type": "string", "default": "leanprover/lean4:v4.16.0"},
+                "lean_toolchain": {"type": "string", "default": DEFAULT_LEAN_TOOLCHAIN},
                 "paper_id": {"type": "string"},
                 "repo_url": {"type": "string"},
                 "commit_sha": {"type": "string"},
@@ -419,7 +445,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
     },
     {
         "name": "gigalean_lean_to_english",
-        "description": "Deterministic zero-LLM Lean 4 -> English mathematical statement reader (EST scientific English or STE separate sentences, adapted from Robin Miller's FVLT Apache-2.0 reader). Pass raw Lean `source` OR a SHA-pinned GigaLean (`repo`, `path`) to translate theorems, lemmas, defs, abbrevs, axioms, or @[megatheorem]s without hallucination.",
+        "description": "Deterministic zero-LLM Lean 4 -> English mathematical statement reader (EST scientific English or STE separate sentences, adapted from Robin Miller's FVLT Apache-2.0 reader). Pass raw Lean `source` OR a SHA-pinned GigaLean (`repo`, `path`) to translate theorems, lemmas, defs, abbrevs, axioms, or @[megatheorem]s without hallucination. Set `include_spec_audit=true` to attach statement-specification alignment checks.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -429,8 +455,26 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "declaration": {"type": "string", "description": "Optional declaration name filter when translating a repo file."},
                 "register": {"type": "string", "enum": ["est", "ste"], "default": "est", "description": "est = flowing scientific English; ste = short separate sentences."},
                 "mode": {"type": "string", "enum": ["declaration", "proposition"], "default": "declaration", "description": "declaration (auto-parse theorem/lemma/def/axiom) or proposition only."},
+                "include_spec_audit": {"type": "boolean", "default": False, "description": "If true, also attach deterministic statement-specification alignment findings."},
+                "informal_statement": {"type": "string", "description": "Optional informal claim to cross-check against the formal statement when include_spec_audit=true."},
                 "max_decls": {"type": "integer", "minimum": 1, "maximum": 100, "default": 25},
             },
+        },
+    },
+    {
+        "name": "gigalean_spec_audit",
+        "description": "Statement–Specification Alignment Auditor: augments the English reader with deterministic formal-vs-informal trap detection (Nat truncated subtraction, unchecked division by zero, vacuous/contradictory hypotheses, trivial conclusions, unused binders, opaque custom predicates), informal-vs-formal cross-checks, and optional turbo-lean spec-card/falsify witnesses.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "source": {"type": "string", "description": "Lean 4 declaration or proposition to audit."},
+                "informal_statement": {"type": "string", "description": "Optional informal mathematical/program claim to cross-check against the formal statement."},
+                "register": {"type": "string", "enum": ["est", "ste"], "default": "est"},
+                "mode": {"type": "string", "enum": ["declaration", "proposition"], "default": "declaration"},
+                "run_turbo_lean": {"type": "boolean", "default": False, "description": "Also invoke turbo-lean spec-card if installed."},
+                "run_falsify": {"type": "boolean", "default": False, "description": "Also invoke turbo-lean falsify counterexample search if installed."},
+            },
+            "required": ["source"],
         },
     },
 ]
@@ -704,11 +748,21 @@ class GigaLeanMCPCore:
             title = str(args["statement_title"])
             lean_stmt = str(args["lean_statement"])
             block_id = str(args.get("block_id") or f"vbm:{abs(hash((title, lean_stmt))) % 10**10:010d}")
+            lean_tc = str(args.get("lean_toolchain") or DEFAULT_LEAN_TOOLCHAIN)
+            lean_commit = str(args.get("lean_commit") or "")
+            spec_audit = audit_statement_alignment(lean_stmt, informal_statement=title, run_turbo_lean=False)
             return self.clm.register_block(
                 block_id=block_id,
                 statement=title,
                 lean_code=lean_stmt,
                 deps=list(args["dependencies"]),
+                lean_toolchain=lean_tc,
+                lean_commit=lean_commit,
+                spec_audit={
+                    "alignment_status": spec_audit.get("alignment_status"),
+                    "severity_counts": spec_audit.get("severity_counts"),
+                    "findings": spec_audit.get("findings"),
+                },
             )
         if name in ("gigalean_vbm_audit", "gigalean_clm_audit"):
             if args.get("retract") and not (verify_write_key(api_key) or verify_write_key(auth_token)):
@@ -717,9 +771,26 @@ class GigaLeanMCPCore:
             affected = self.clm.audit_upstream_changes(changes_path)
             if args.get("retract") and affected.get("impacted_blocks"):
                 seeds = [(b["dep_repo"], b["dep_path"]) for b in affected["impacted_blocks"]]
-                retracted = self.clm.retract_affected(seeds, reason="Upstream SHA changed in api/changes.json")
+                seed_ids = sorted({b["block_id"] for b in affected["impacted_blocks"]})
+                retracted = self.clm.retract_affected(
+                    seeds, reason="Upstream SHA or toolchain changed in api/changes.json", seed_block_ids=seed_ids
+                )
                 return {"affected": affected, "retracted": retracted, "stats": self.clm.stats()}
             return {"affected": affected, "retracted": [], "stats": self.clm.stats()}
+        if name == "gigalean_vbm_audit_toolchain":
+            target_tc = str(args.get("target_toolchain") or DEFAULT_LEAN_TOOLCHAIN)
+            if args.get("retract"):
+                if not (verify_write_key(api_key) or verify_write_key(auth_token)):
+                    return {"ok": False, "error": "Unauthorized: valid X-GigaLean-Key header required for VBM toolchain retraction."}
+                res = self.clm.retract_on_toolchain_change(target_tc)
+                return {**res, "stats": self.clm.stats()}
+            return {"audit": self.clm.audit_toolchain_drift(target_tc), "retraction": None, "stats": self.clm.stats()}
+        if name == "gigalean_vbm_export_bundle":
+            return self.clm.export_local_bundle(
+                block_ids=list(args.get("block_ids") or []) or None,
+                include_retracted=bool(args.get("include_retracted", False)),
+                target_toolchain=args.get("target_toolchain"),
+            )
         if name == "gigalean_vbm_get_block":
             bid = str(args.get("block_id") or "").strip()
             if not bid:
@@ -771,8 +842,19 @@ class GigaLeanMCPCore:
             register = str(args.get("register") or "est")
             mode = str(args.get("mode") or "declaration")
             source = str(args.get("source") or "").strip()
+            include_audit = bool(args.get("include_spec_audit", False))
+            informal = args.get("informal_statement")
             if source:
-                return translate_lean(source, register=register, mode=mode)
+                out = translate_lean(source, register=register, mode=mode)
+                if include_audit:
+                    out["spec_audit"] = audit_statement_alignment(
+                        source,
+                        informal_statement=str(informal) if informal else None,
+                        register=register,
+                        mode=mode,
+                        run_turbo_lean=False,
+                    )
+                return out
             repo = str(args.get("repo") or "").strip()
             fpath = str(args.get("path") or "").strip()
             if repo and fpath:
@@ -792,6 +874,15 @@ class GigaLeanMCPCore:
                 "ok": False,
                 "error": "Provide either 'source' (raw Lean 4 declaration/proposition) or both 'repo' and 'path'.",
             }
+        if name == "gigalean_spec_audit":
+            return audit_statement_alignment(
+                str(args.get("source") or args.get("lean_code") or ""),
+                informal_statement=args.get("informal_statement"),
+                register=str(args.get("register") or "est"),
+                mode=str(args.get("mode") or "declaration"),
+                run_turbo_lean=bool(args.get("run_turbo_lean", False)),
+                run_falsify=bool(args.get("run_falsify", False)),
+            )
         raise ValueError(f"Unknown tool: {name}")
 
     def read_resource(self, uri: str) -> dict[str, Any]:
@@ -852,7 +943,11 @@ class GigaLeanMCPCore:
                 result = {
                     "content": [{"type": "text", "text": json.dumps(out, indent=2, ensure_ascii=False)}],
                     "structuredContent": out if isinstance(out, dict) else {"items": out},
-                    "isError": isinstance(out, dict) and out.get("ok") is False,
+                    "isError": (
+                        isinstance(out, dict)
+                        and out.get("ok") is False
+                        and ("alignment_status" not in out or bool(out.get("error")))
+                    ),
                 }
             elif method == "resources/list":
                 result = {"resources": MCP_RESOURCES}

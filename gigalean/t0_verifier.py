@@ -32,6 +32,42 @@ import time
 from typing import Any
 
 DEFAULT_LEAN_TOOLCHAIN = "leanprover/lean4:v4.37.1"
+VERIFIER_AUTHORITY_NOTE = (
+    "Hosted verifier checks standalone snippets against installed Lean toolchains "
+    "(default leanprover/lean4:v4.37.1). Keep authoritative proof state in a local VBM "
+    "store or version-controlled repository and recheck final proofs locally."
+)
+
+
+def normalize_toolchain_id(toolchain: str | None) -> str:
+    """Normalize a Lean toolchain specifier (`v4.36.0`, `leanprover--lean4---v4.36.0`, etc.)."""
+    raw = (toolchain or "").strip()
+    if not raw:
+        return DEFAULT_LEAN_TOOLCHAIN
+    if "---" in raw and "--" in raw:
+        org_repo, tag = raw.split("---", 1)
+        return f"{org_repo.replace('--', '/')}:{tag}"
+    if "/" not in raw and ":" not in raw:
+        tag = raw if raw.startswith("v") else f"v{raw}"
+        return f"leanprover/lean4:{tag}"
+    return raw
+
+
+def discover_installed_toolchains() -> list[str]:
+    """Return sorted list of Lean toolchains installed under ELAN_HOME/toolchains."""
+    env = _build_env()
+    elan_home = Path(env.get("ELAN_HOME") or (Path.home() / ".elan"))
+    tc_dir = elan_home / "toolchains"
+    found: list[str] = []
+    if tc_dir.is_dir():
+        for entry in sorted(tc_dir.iterdir()):
+            if entry.is_dir() and "---" in entry.name:
+                norm = normalize_toolchain_id(entry.name)
+                if norm not in found:
+                    found.append(norm)
+    return found
+
+
 _STRICT_TURBO_LEAN_TOML = """# GigaLean T0 quarantine policy: strict standard axioms only, zero unsafe/FFI.
 [axioms]
 allow = ["propext", "Classical.choice", "Quot.sound"]
@@ -437,13 +473,62 @@ def verify_submission_by_id(
     if not lean_code:
         return record
 
-    t0_info, receipt = verify_lean_snippet_t0(
-        lean_code,
-        state_dir=state_dir,
-        require_sandbox=require_sandbox,
-        max_memory_mb=max_memory_mb,
-        timeout_s=timeout_s,
-    )
+    requested_toolchain = normalize_toolchain_id(str(record.get("lean_toolchain") or DEFAULT_LEAN_TOOLCHAIN))
+    installed = discover_installed_toolchains()
+    # Respect the submission's pinned toolchain: if installed locally, verify with that exact
+    # toolchain; if absent on this host, fail closed cleanly instead of silently verifying on a
+    # different Lean version (e.g. v4.37.1 when v4.36.0 was requested).
+    if installed and requested_toolchain not in installed:
+        now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        t0_info: dict[str, Any] = {
+            "status": "toolchain_unsupported",
+            "verified": False,
+            "stage": "toolchain_check",
+            "requested_toolchain": requested_toolchain,
+            "toolchain": DEFAULT_LEAN_TOOLCHAIN,
+            "toolchain_mismatch": True,
+            "supported_toolchains": installed,
+            "reasons": [
+                f"Requested toolchain '{requested_toolchain}' is not installed on this hosted verifier "
+                f"(installed: {', '.join(installed)}). Recheck locally against your pinned lean-toolchain."
+            ],
+            "authority_note": VERIFIER_AUTHORITY_NOTE,
+            "checked_at_utc": now_iso,
+            "elapsed_ms": 0.0,
+        }
+        receipt = None
+    else:
+        t0_info, receipt = verify_lean_snippet_t0(
+            lean_code,
+            state_dir=state_dir,
+            require_sandbox=require_sandbox,
+            max_memory_mb=max_memory_mb,
+            timeout_s=timeout_s,
+            toolchain=requested_toolchain,
+        )
+        t0_info["requested_toolchain"] = requested_toolchain
+        verified_tc = normalize_toolchain_id(str(t0_info.get("toolchain") or requested_toolchain))
+        t0_info["toolchain"] = verified_tc
+        t0_info["toolchain_mismatch"] = verified_tc.lower() != requested_toolchain.lower()
+        t0_info["authority_note"] = VERIFIER_AUTHORITY_NOTE
+
+    # Attach deterministic statement-alignment check (non-blocking metadata alongside T0 verdict).
+    try:
+        from .spec_alignment import audit_statement_alignment
+
+        align = audit_statement_alignment(
+            lean_code,
+            informal_statement=str(record.get("title") or ""),
+            run_turbo_lean=False,
+        )
+        t0_info["spec_alignment"] = {
+            "alignment_status": align.get("alignment_status"),
+            "severity_counts": align.get("severity_counts"),
+            "findings": align.get("findings"),
+            "verification_scope": align.get("verification_scope"),
+        }
+    except Exception:
+        pass
 
     if receipt is not None:
         receipt_path = submissions_dir / f"{sub_id}.receipt.json"
@@ -457,12 +542,16 @@ def verify_submission_by_id(
     elif t0_info.get("status") == "t0_rejected":
         record["verification_tier"] = "t0_rejected"
         record["status"] = "t0_rejected"
+    elif t0_info.get("status") == "toolchain_unsupported":
+        record["verification_tier"] = "toolchain_unsupported"
+        record["status"] = "toolchain_unsupported"
     _atomic_write_json(meta_path, record)
     return record
 
 
 def read_verifier_status(state_dir: Path) -> dict[str, Any]:
     """Read live host verifier heartbeat status (used by ``GET /api/v1/verifier/status``)."""
+    installed_toolchains = discover_installed_toolchains()
     status_path = state_dir / "status.json"
     if status_path.is_file():
         try:
@@ -471,6 +560,8 @@ def read_verifier_status(state_dir: Path) -> dict[str, Any]:
             age_s = max(0.0, time.time() - updated_ts)
             data["heartbeat_age_s"] = round(age_s, 1)
             data["online"] = age_s < 120.0
+            data.setdefault("supported_toolchains", installed_toolchains or [DEFAULT_LEAN_TOOLCHAIN])
+            data.setdefault("authority_note", VERIFIER_AUTHORITY_NOTE)
             return data
         except Exception:
             pass
@@ -483,6 +574,8 @@ def read_verifier_status(state_dir: Path) -> dict[str, Any]:
         "turbo_lean_installed": bool(binary),
         "turbo_lean_version": _turbo_lean_version(binary) if binary else "",
         "lean_toolchain": DEFAULT_LEAN_TOOLCHAIN,
+        "supported_toolchains": installed_toolchains or [DEFAULT_LEAN_TOOLCHAIN],
+        "authority_note": VERIFIER_AUTHORITY_NOTE,
         "bwrap_sandbox": _has_bwrap(),
         "ed25519_pubkey": pubkey,
         "queue_depth": len(list((state_dir / "queue").glob("sub-*.json"))) if (state_dir / "queue").is_dir() else 0,
@@ -548,6 +641,8 @@ def run_daemon(
                 "online": True,
                 "mode": "host_daemon",
                 "lean_toolchain": DEFAULT_LEAN_TOOLCHAIN,
+                "supported_toolchains": discover_installed_toolchains() or [DEFAULT_LEAN_TOOLCHAIN],
+                "authority_note": VERIFIER_AUTHORITY_NOTE,
                 "turbo_lean_version": tl_ver,
                 "bwrap_sandbox": bwrap_ok,
                 "require_sandbox": require_sandbox,
