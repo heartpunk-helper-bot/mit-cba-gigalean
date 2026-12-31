@@ -1,18 +1,17 @@
 {
-  "updated_at_utc": "2026-12-30T04:14:56Z",
+  "updated_at_utc": "2026-12-31T04:15:07Z",
   "phases": [
     1,
     2,
     3
   ],
   "date_start": "2024-01-01",
-  "date_end": "2026-12-30",
+  "date_end": "2026-12-31",
   "step_days": 45,
   "min_stars": 1,
-  "queued_count": 2321,
+  "queued_count": 2821,
   "added_last_run": 500,
   "added_by_source": {
-    "github_date_slice": 498,
-    "transitive_lake": 2
+    "github_date_slice": 500
   }
 }

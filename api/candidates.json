@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-30T04:11:15Z",
+  "checked_at_utc": "2026-12-31T04:11:16Z",
   "lookback_days": 14,
-  "candidate_count": 60,
+  "candidate_count": 64,
   "candidates": [
     {
       "full_name": "yang-mills-group/YM",
@@ -56,20 +56,20 @@
     {
       "full_name": "formal-applied-math/mathfinlib",
       "html_url": "https://github.com/formal-applied-math/mathfinlib",
-      "stars": 71,
+      "stars": 72,
       "default_branch": "main",
-      "pushed_at": "2026-12-29T19:42:55Z",
+      "pushed_at": "2026-12-30T21:50:16Z",
       "description": "The Lean Financial Mathematics Library",
       "suggested_domain": "probability-statistics",
       "discovery_source": "reservoir_index",
-      "head_sha": "dc8e6eedbc4e3862a1040cdee8b82df1e4264633"
+      "head_sha": "079f34aa656a85c8646479fef3f8f3c86b517299"
     },
     {
       "full_name": "agenticsnz/unsorry",
       "html_url": "https://github.com/agenticsnz/unsorry",
-      "stars": 52,
+      "stars": 53,
       "default_branch": "main",
-      "pushed_at": "2026-12-27T15:26:54Z",
+      "pushed_at": "2026-12-30T00:18:36Z",
       "description": "Autonomous agents proving theorems in Lean 4 - SETI@Home but for maths proofs using LLMs. Git is the queue, the kernel is the gate, no sorry survives.",
       "suggested_domain": "tensors-ml-gpu",
       "discovery_source": "reservoir_index",
@@ -123,21 +123,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "UOR-Foundation/uor-framework",
-        "head_sha": "18f109fcbb98ed5fb49f960524861ff76d3e5807",
-        "status": "review_overlap",
-        "default_branch": "main",
-        "stars": 28,
-        "pushed_at": "2026-12-29T23:31:37Z",
-        "formal_files": 801,
-        "distinct_files": 801,
-        "source_files": 774,
-        "overlaps": "UOR-Foundation/f1",
-        "reference_sha": "bd2937c4a38327e112b6f167dce92a2c6fa0ddab",
-        "estimated_jaccard": 0.96875
-      },
-      "head_sha": "18f109fcbb98ed5fb49f960524861ff76d3e5807"
+      "head_sha": "5477d26e53e8748c720f4345254a50b0656e5ba3"
     },
     {
       "full_name": "hairer/humanise-yang-mills",
@@ -163,6 +149,17 @@
         "estimated_jaccard": 1.0
       },
       "head_sha": "bd402a7abc4d2fe6d06bf379084ac6e603f073f5"
+    },
+    {
+      "full_name": "yezhuoyang/ScaLERQEC",
+      "html_url": "https://github.com/yezhuoyang/ScaLERQEC",
+      "stars": 22,
+      "default_branch": "main",
+      "pushed_at": "2026-12-30T23:28:27Z",
+      "description": "Scalable testing and verification of logical error rate for all quantum error correction",
+      "suggested_domain": "quantum-computation-info",
+      "discovery_source": "github_search",
+      "head_sha": "8a0f4b37f88da97a18744ac540f9a67f58c052f7"
     },
     {
       "full_name": "ixaxaar/monoid.space",
@@ -201,15 +198,40 @@
       "head_sha": "77f33c76d9acd8169c3033f65edb323342866af5"
     },
     {
+      "full_name": "bfxh/trit",
+      "html_url": "https://github.com/bfxh/trit",
+      "stars": 7,
+      "default_branch": "main",
+      "pushed_at": "2026-12-31T02:56:20Z",
+      "description": "Rust 三值推理底座：三值逻辑 K3/Ł3/B3、双导轨位平面、CPU/GPU 三值内核、5 trit/字节打包、三值训练（STE/QAT）、TT3/TTX 资产格式与 .tri 语言服务器",
+      "suggested_domain": "logic-foundations",
+      "discovery_source": "github_search",
+      "head_sha": "ee3b36ad4dbc4df21bbe9451f91bc6cbf2c2d6ae"
+    },
+    {
       "full_name": "latticedefect/unified-field-lean",
       "html_url": "https://github.com/latticedefect/unified-field-lean",
-      "stars": 4,
+      "stars": 6,
       "default_branch": "main",
-      "pushed_at": "2026-12-30T04:08:25Z",
+      "pushed_at": "2026-12-31T04:02:50Z",
       "description": "Toward one theory of number theory and physics in kernel-checked Lean 4: RH and GRH (ported proofs, standard axioms), quantum gravity near a singularity, and the Yang–Mills mass gap",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "ef52a905040fa418acb1313c0f80703ff6ba7dc9"
+      "head_sha": "3cd9f3fb171875ef9bdbc25d9ff9bd11b1572768"
+    },
+    {
+      "full_name": "pirapira/lean-tally",
+      "html_url": "https://github.com/pirapira/lean-tally",
+      "stars": 4,
+      "default_branch": "main",
+      "pushed_at": "2026-12-30T20:11:24Z",
+      "description": "A Lean 4 tactic for fast computation in the kernel, without kernel changes or extra axioms",
+      "suggested_domain": "tensors-ml-gpu",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "AI authored projects",
+      "zulip_topic": "tally, a tactic for proving closed goals (sometimes) fast",
+      "zulip_mentions": 1,
+      "head_sha": "f1c60f293ae780d65358fcdc1428cd701fb458e5"
     },
     {
       "full_name": "leaf-qlang/Alef",
@@ -267,39 +289,6 @@
       "head_sha": "963485704e0087ddb1d3c99ca18cd7293ff8f0c1"
     },
     {
-      "full_name": "leochlon/full-distance-bb-lean",
-      "html_url": "https://github.com/leochlon/full-distance-bb-lean",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-16T15:53:32Z",
-      "description": "Lean theorems: full circuit-level distance for gross and two-gross code syndrome extraction",
-      "suggested_domain": "hardware-circuits-zk",
-      "discovery_source": "github_search",
-      "head_sha": "7583c7b356fb837e9d3c5e14358b39ad2acf2207"
-    },
-    {
-      "full_name": "vitornegromonte/LeanJAX",
-      "html_url": "https://github.com/vitornegromonte/LeanJAX",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-16T16:20:40Z",
-      "description": "A functional, shape-aware, progressively verified tensor framework in Lean 4, inspired by JAX.",
-      "suggested_domain": "tactics-meta-infrastructure",
-      "discovery_source": "github_search",
-      "head_sha": "d3f0932e239d71abef2448f9a2e0467114d12671"
-    },
-    {
-      "full_name": "Th0rgal/verity-signer",
-      "html_url": "https://github.com/Th0rgal/verity-signer",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-16T19:19:44Z",
-      "description": "Formally verified post-quantum Ethereum hardware signer (leanSPHINCS) on open-source Baochip-1x silicon",
-      "suggested_domain": "theoretical-physics-quantum-gravity",
-      "discovery_source": "github_search",
-      "head_sha": "bb4fccf1f437fb58e18ce046f32007a5ce1e4e01"
-    },
-    {
       "full_name": "formalized-si/redstone-verify",
       "html_url": "https://github.com/formalized-si/redstone-verify",
       "stars": 2,
@@ -341,21 +330,35 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "content_screen": {
-        "full_name": "rainwangphy/aftd",
-        "head_sha": "6c8c181675e7841d897a1604affbea890425fafd",
-        "status": "review_overlap",
-        "default_branch": "master",
-        "stars": 2,
-        "pushed_at": "2026-12-29T21:16:01Z",
-        "formal_files": 29808,
-        "distinct_files": 29808,
-        "source_files": 29808,
-        "overlaps": "rainwangphy/aftd-platform",
-        "reference_sha": "8a38053f7f9ee1b12ba6527bc95718fb3f1aa0c5",
-        "estimated_jaccard": 1.0
-      },
-      "head_sha": "6c8c181675e7841d897a1604affbea890425fafd"
+      "head_sha": "97ebf699d1d52d4876c533163fd70df9463fdcea"
+    },
+    {
+      "full_name": "BishopWolf/physics",
+      "html_url": "https://github.com/BishopWolf/physics",
+      "stars": 1,
+      "default_branch": "master",
+      "pushed_at": "2026-12-07T05:36:34Z",
+      "description": "",
+      "suggested_domain": "theoretical-physics-quantum-gravity",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Physlib",
+      "zulip_topic": "AI paper submissions",
+      "zulip_mentions": 1,
+      "head_sha": "2bb800ba09f69497244fe70e2315c4b04c3b8bba"
+    },
+    {
+      "full_name": "optpku/ReasLib",
+      "html_url": "https://github.com/optpku/ReasLib",
+      "stars": 1,
+      "default_branch": "main",
+      "pushed_at": "2026-12-24T02:05:24Z",
+      "description": "Incrementally extensible Lean library built from verified textbook formalizations through M2F library integration.",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Project announcements",
+      "zulip_topic": "Announcing ReasLib and ReasAtlas",
+      "zulip_mentions": 1,
+      "head_sha": "7d0275b6f9776fcddb5d68ae33490c9f3ec5f109"
     },
     {
       "full_name": "acemoglu/dhtt-tricategories-lean4",
@@ -376,14 +379,28 @@
       "html_url": "https://github.com/acemoglu/crans-4tas-dichotomy-lean4",
       "stars": 1,
       "default_branch": "main",
-      "pushed_at": "2026-12-29T13:18:50Z",
+      "pushed_at": "2026-12-30T10:57:31Z",
       "description": "Lean 4 formalisation of Crans's semistrictification dichotomy for braided monoidal bicategories / doubly-degenerate 4-tas, built on TriDHTT.",
       "suggested_domain": "category-theory",
       "discovery_source": "lean_zulip",
       "zulip_channel": "AI authored projects",
       "zulip_topic": "Formalisation of DHTT on tricategories and Crans 4-tas",
       "zulip_mentions": 1,
-      "head_sha": "888031ff83a2326500b82b848354ba50b64f1468"
+      "head_sha": "b0f0c2645ceb48b012ec37976e0e250441c4c078"
+    },
+    {
+      "full_name": "tombudd/una-erdos699-general-ijk",
+      "html_url": "https://github.com/tombudd/una-erdos699-general-ijk",
+      "stars": 1,
+      "default_branch": "main",
+      "pushed_at": "2026-12-30T23:17:27Z",
+      "description": "",
+      "suggested_domain": "formalized-papers-general",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "Formal conjectures",
+      "zulip_topic": "Erdos #699 (Mathli-free shifted-residue Lean 4)",
+      "zulip_mentions": 1,
+      "head_sha": "2ac31e9824af12bc2ea16a02f2f020f47a9779a1"
     },
     {
       "full_name": "LucDuponcheelAtGitHub/formal-conjectures",
@@ -469,7 +486,21 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "head_sha": "184e1338c8ae06163ebfe923c4f8702989b4ee5b"
+      "head_sha": "3d5b2badad662ed270a211130ad5d54963d935a1"
+    },
+    {
+      "full_name": "2048g1780029441554576/groups-of-order-2048",
+      "html_url": "https://github.com/2048g1780029441554576/groups-of-order-2048",
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2026-12-30T20:54:52Z",
+      "description": "Formal Lean 4 proof that there are 1,780,029,441,554,576 groups of order 2048",
+      "suggested_domain": "algebra",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "AI authored projects",
+      "zulip_topic": "Groups of order 2048 (1,780,029,441,554,576) — Lean 4 proof",
+      "zulip_mentions": 2,
+      "head_sha": "41843412ab74be16e81fd3659b9a17e1bfd09c4e"
     },
     {
       "full_name": "schlafly1/mathsearch",
@@ -504,7 +535,7 @@
       "html_url": "https://github.com/physlib-community/physlib-website",
       "stars": 0,
       "default_branch": "main",
-      "pushed_at": "2026-12-29T12:16:09Z",
+      "pushed_at": "2026-12-30T11:43:59Z",
       "description": "A prototype of a new website for Physlib, the library of formalized physics in Lean 4",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "lean_zulip",
@@ -747,7 +778,7 @@
       "description": "",
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
-      "head_sha": "50e82fd304bc1201238a5f88761c0d34cb81a1bb"
+      "head_sha": "5d76dd7ff0d93bae88d315e08e6a9e68c8998782"
     },
     {
       "full_name": "dawncx0825/jsp-000146-lean",
