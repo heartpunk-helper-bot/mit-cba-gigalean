@@ -310,6 +310,12 @@ def init_t0_receipts_db(db_path: Path) -> Path:
                 error_summary TEXT NOT NULL DEFAULT ''
             );
 
+            CREATE TABLE IF NOT EXISTS t0_signed_receipts (
+                receipt_blake3 TEXT PRIMARY KEY,
+                receipt_json TEXT NOT NULL,
+                stored_at_utc TEXT NOT NULL
+            );
+
             CREATE INDEX IF NOT EXISTS idx_t0_cone_status_tc
                 ON t0_cone_receipts(status, lean_toolchain);
             CREATE INDEX IF NOT EXISTS idx_t0_cone_source
@@ -454,6 +460,7 @@ def record_cone_receipts(db_path: Path, records: Iterable[dict[str, Any]], *, al
                 existing_status[str(c_hash)] = str(st)
 
         params: list[tuple[Any, ...]] = []
+        signed_receipt_rows: dict[str, str] = {}
         for rec in items:
             cone = str(rec.get("cone_sha256") or "").strip()
             if not cone:
@@ -478,6 +485,13 @@ def record_cone_receipts(db_path: Path, records: Iterable[dict[str, Any]], *, al
                 if isinstance(rcpt_obj, dict)
                 else str(rec.get("receipt_json") or "{}")
             )
+            r_blake3 = str(rec.get("receipt_blake3") or "").strip()
+            if r_blake3 and len(rcpt_json) > 8192:
+                signed_receipt_rows.setdefault(r_blake3, rcpt_json)
+                rcpt_json = json.dumps(
+                    {"$ref": "t0_signed_receipts", "receipt_blake3": r_blake3},
+                    separators=(",", ":"),
+                )
             params.append(
                 (
                     cone,
@@ -490,7 +504,7 @@ def record_cone_receipts(db_path: Path, records: Iterable[dict[str, Any]], *, al
                     str(rec.get("kernel_engine") or "standard"),
                     ax_json,
                     int(rec.get("forbidden_constructs") or 0),
-                    str(rec.get("receipt_blake3") or ""),
+                    r_blake3,
                     str(rec.get("ed25519_pubkey") or ""),
                     str(rec.get("ed25519_signature") or ""),
                     1 if rec.get("receipt_verified") else 0,
@@ -505,6 +519,15 @@ def record_cone_receipts(db_path: Path, records: Iterable[dict[str, Any]], *, al
                     str(rec.get("error_summary") or "")[:800],
                     str(rec.get("verified_at_utc") or now),
                 )
+            )
+
+        if signed_receipt_rows:
+            conn.executemany(
+                """
+                INSERT OR IGNORE INTO t0_signed_receipts (receipt_blake3, receipt_json, stored_at_utc)
+                VALUES (?, ?, ?)
+                """,
+                [(rb, rj, now) for rb, rj in signed_receipt_rows.items()],
             )
 
         if params:
@@ -658,6 +681,21 @@ def query_cone_receipt(db_path: Path, cone_sha256: str) -> dict[str, Any] | None
         ).fetchone()
         if r is None:
             return None
+        parsed_receipt = json.loads(r[14] or "{}")
+        if (
+            isinstance(parsed_receipt, dict)
+            and parsed_receipt.get("$ref") == "t0_signed_receipts"
+            and parsed_receipt.get("receipt_blake3")
+        ):
+            try:
+                sr = conn.execute(
+                    "SELECT receipt_json FROM t0_signed_receipts WHERE receipt_blake3 = ?",
+                    (str(parsed_receipt["receipt_blake3"]),),
+                ).fetchone()
+                if sr and sr[0]:
+                    parsed_receipt = json.loads(sr[0])
+            except sqlite3.Error:
+                pass
         return {
             "cone_sha256": str(r[0]),
             "source_sha256": str(r[1]),
@@ -674,7 +712,7 @@ def query_cone_receipt(db_path: Path, cone_sha256: str) -> dict[str, Any] | None
             "ed25519_pubkey": str(r[11] or ""),
             "ed25519_signature": str(r[12] or ""),
             "receipt_verified": bool(r[13]),
-            "receipt": json.loads(r[14] or "{}"),
+            "receipt": parsed_receipt,
             "turbo_lean_version": str(r[15] or ""),
             "sandbox_backend": str(r[16] or ""),
             "lane": str(r[17] or ""),

@@ -75,6 +75,7 @@ from .t3_audit import (
 REPO_ROOT = Path(os.environ.get("GIGALEAN_ROOT", Path(__file__).resolve().parent.parent)).resolve()
 MIRROR_ROOT = os.environ.get("GIGALEAN_MIRROR_ROOT") or None
 MAX_POST_BYTES = int(os.environ.get("GIGALEAN_MAX_POST_BYTES", str(512 * 1024)))
+T0_MAX_POST_BYTES = int(os.environ.get("GIGALEAN_T0_MAX_POST_BYTES", str(8 * 1024 * 1024)))
 DECL_CACHE_MAX = int(os.environ.get("GIGALEAN_DECL_CACHE_MAX", "2048"))
 MAX_QUERY_CHARS = int(os.environ.get("GIGALEAN_MAX_QUERY_CHARS", "300"))
 MAX_LIMIT = int(os.environ.get("GIGALEAN_MAX_LIMIT", "100"))
@@ -103,7 +104,13 @@ class TieredRateLimiter:
             "off",
         )
         self.api_keys = {
-            k.strip() for k in os.environ.get("GIGALEAN_API_KEYS", "").split(",") if k.strip()
+            k.strip()
+            for k in (
+                os.environ.get("GIGALEAN_API_KEYS", "")
+                + ","
+                + os.environ.get("GIGALEAN_T0_WORKER_KEYS", "")
+            ).split(",")
+            if k.strip()
         }
         self.allowlist_ips = {
             ip.strip() for ip in os.environ.get("GIGALEAN_ALLOWLIST_IPS", "").split(",") if ip.strip()
@@ -1098,8 +1105,9 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
 
         if method == "POST":
             norm_path = path.rstrip("/")
+            body_limit = T0_MAX_POST_BYTES if norm_path == "/api/v1/t0/receipts" else MAX_POST_BYTES
             try:
-                raw_body = await _read_body(receive)
+                raw_body = await _read_body(receive, max_bytes=body_limit)
                 payload = json.loads(raw_body.decode("utf-8")) if raw_body else {}
             except ValueError as exc:
                 await _send_bytes(send, 413, runtime._encode_json({"error": str(exc)}))
@@ -1384,11 +1392,12 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     )
                     return
                 raw_items = payload.get("receipts") or []
-                if len(raw_items) > 500:
+                shared_receipts = payload.get("shared_receipts") if isinstance(payload.get("shared_receipts"), dict) else {}
+                if len(raw_items) > 2000:
                     await _send_bytes(
                         send,
                         400,
-                        runtime._encode_json({"ok": False, "error": f"Batch size {len(raw_items)} exceeds maximum of 500 receipts."}),
+                        runtime._encode_json({"ok": False, "error": f"Batch size {len(raw_items)} exceeds maximum of 2000 receipts."}),
                     )
                     return
                 trusted_pubs_raw = os.environ.get("GIGALEAN_T0_TRUSTED_PUBKEYS", "").strip()
@@ -1404,6 +1413,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 def _ingest_batch() -> dict[str, Any]:
                     accepted_rows: list[dict[str, Any]] = []
                     rejected_details: list[dict[str, Any]] = []
+                    verified_sig_cache: dict[str, tuple[bool, list[str]]] = {}
                     for idx, item in enumerate(raw_items):
                         if not isinstance(item, dict):
                             rejected_details.append({"index": idx, "errors": ["receipt entry must be an object"]})
@@ -1412,14 +1422,33 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         if len(cone) < 32:
                             rejected_details.append({"index": idx, "cone_sha256": cone, "errors": ["missing or invalid cone_sha256"]})
                             continue
-                        rcpt = item.get("receipt") if isinstance(item.get("receipt"), dict) else {}
+                        rcpt = item.get("receipt") if isinstance(item.get("receipt"), dict) else None
+                        if not rcpt:
+                            ref_b3 = str(item.get("receipt_blake3") or "").strip()
+                            cand = shared_receipts.get(ref_b3) if ref_b3 else None
+                            rcpt = cand if isinstance(cand, dict) else {}
                         ax_list = item.get("allowed_axioms")
+                        sig_verified_cached = False
+                        rcpt_cache_key = ""
+                        if do_verify_sig and isinstance(rcpt, dict) and rcpt:
+                            rcpt_cache_key = hashlib.sha256(
+                                json.dumps(rcpt, separators=(",", ":"), sort_keys=True).encode("utf-8")
+                            ).hexdigest()
+                            cached = verified_sig_cache.get(rcpt_cache_key)
+                            if cached is not None:
+                                c_ok, c_errs = cached
+                                if not c_ok:
+                                    rejected_details.append({"index": idx, "cone_sha256": cone, "errors": list(c_errs)})
+                                    continue
+                                sig_verified_cached = True
                         ok_sound, errs = validate_receipt_soundness(
                             rcpt,
                             allowed_axioms=ax_list if isinstance(ax_list, list) else None,
-                            verify_signature=do_verify_sig,
+                            verify_signature=(do_verify_sig and not sig_verified_cached),
                             trusted_pubkeys=trusted_pubs,
                         )
+                        if do_verify_sig and rcpt_cache_key and not sig_verified_cached:
+                            verified_sig_cache[rcpt_cache_key] = (ok_sound, list(errs))
                         if not ok_sound:
                             rejected_details.append({"index": idx, "cone_sha256": cone, "errors": errs})
                             continue

@@ -70,7 +70,7 @@ cleanup_and_self_delete() {
   echo "[spot-worker] Exiting with code ${rc} (auto_delete=${AUTO_DELETE})."
   if [ "$AUTO_DELETE" = "1" ] && [ -n "$ZONE" ] && [ -n "$INSTANCE_NAME" ]; then
     echo "[spot-worker] Requesting self-deletion of ${INSTANCE_NAME} in ${ZONE}..."
-    gcloud compute instances delete "$INSTANCE_NAME" --zone="$ZONE" --quiet || true
+    gcloud compute instances delete "$INSTANCE_NAME" ${PROJECT_ID:+--project="$PROJECT_ID"} --zone="$ZONE" --quiet || true
   fi
 }
 trap cleanup_and_self_delete EXIT
@@ -104,7 +104,7 @@ chmod 1777 "$SCRATCH_DIR/tmp"
 export ELAN_HOME="$SCRATCH_DIR/elan"
 export TURBO_LEAN_HOME="$SCRATCH_DIR/turbo-lean-cache"
 export TMPDIR="$SCRATCH_DIR/tmp"
-export PATH="$SCRATCH_DIR/bin:$ELAN_HOME/bin:/usr/local/bin:/usr/bin:/bin"
+export PATH="$SCRATCH_DIR/bin:$ELAN_HOME/bin:/snap/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:${PATH:-}"
 export PYTHONUNBUFFERED=1
 
 # 2. Install base OS dependencies (bubblewrap is mandatory for --require-sandbox)

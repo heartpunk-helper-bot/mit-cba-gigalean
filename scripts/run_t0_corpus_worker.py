@@ -140,23 +140,76 @@ def _push_receipts_remote(
     *,
     api_key: str,
     receipts: list[dict[str, Any]],
+    chunk_size: int = 250,
+    max_retries: int = 4,
 ) -> dict[str, Any]:
+    """Push verified cone receipts in deduplicated chunks (`shared_receipts`) with retry on transient errors."""
     if not receipts:
-        return {"ok": True, "accepted": 0, "rejected": 0}
+        return {"ok": True, "accepted": 0, "rejected": 0, "chunks": 0}
     url = f"{api_url.rstrip('/')}/api/v1/t0/receipts"
-    body = json.dumps({"receipts": receipts}).encode("utf-8")
-    req = urllib.request.Request(
-        url,
-        data=body,
-        method="POST",
-        headers={
-            "Content-Type": "application/json",
-            "X-GigaLean-Key": api_key,
-            "User-Agent": "gigalean-t0-corpus-worker/1.0",
-        },
-    )
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    eff_chunk = max(1, min(int(chunk_size), 2000))
+    total_accepted = 0
+    total_rejected = 0
+    chunks_sent = 0
+    last_resp: dict[str, Any] = {}
+
+    for start in range(0, len(receipts), eff_chunk):
+        batch = receipts[start : start + eff_chunk]
+        shared: dict[str, dict[str, Any]] = {}
+        slim_items: list[dict[str, Any]] = []
+        for rec in batch:
+            item = dict(rec)
+            rcpt_obj = item.get("receipt")
+            rb3 = str(item.get("receipt_blake3") or (rcpt_obj.get("receipt_blake3") if isinstance(rcpt_obj, dict) else "") or "").strip()
+            if isinstance(rcpt_obj, dict) and rb3:
+                shared.setdefault(rb3, rcpt_obj)
+                item["receipt_blake3"] = rb3
+                item.pop("receipt", None)
+            slim_items.append(item)
+
+        payload_obj: dict[str, Any] = {"receipts": slim_items}
+        if shared:
+            payload_obj["shared_receipts"] = shared
+        body = json.dumps(payload_obj, separators=(",", ":")).encode("utf-8")
+
+        attempt = 0
+        while True:
+            attempt += 1
+            req = urllib.request.Request(
+                url,
+                data=body,
+                method="POST",
+                headers={
+                    "Content-Type": "application/json",
+                    "X-GigaLean-Key": api_key,
+                    "User-Agent": "gigalean-t0-corpus-worker/1.0",
+                },
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=90) as resp:
+                    last_resp = json.loads(resp.read().decode("utf-8"))
+                break
+            except urllib.error.HTTPError as exc:
+                if exc.code in (429, 500, 502, 503, 504) and attempt < max_retries:
+                    time.sleep(min(20.0, 1.5 * (2 ** (attempt - 1))))
+                    continue
+                raise
+            except (urllib.error.URLError, TimeoutError):
+                if attempt < max_retries:
+                    time.sleep(min(20.0, 1.5 * (2 ** (attempt - 1))))
+                    continue
+                raise
+
+        chunks_sent += 1
+        total_accepted += int(last_resp.get("accepted") or 0)
+        total_rejected += int(last_resp.get("rejected") or 0)
+
+    return {
+        "ok": total_rejected == 0,
+        "accepted": total_accepted,
+        "rejected": total_rejected,
+        "chunks": chunks_sent,
+    }
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -471,10 +524,15 @@ def main(argv: list[str] | None = None) -> int:
 
                 if args.api_url and args.api_key and res.get("files_verified", 0) > 0:
                     verified_payloads: list[dict[str, Any]] = []
+                    seen_cones: set[str] = set()
                     for f in rep.get("files", []):
+                        c_hash = str(f.get("cone_sha256") or "")
+                        if not c_hash or c_hash in seen_cones:
+                            continue
                         if str(f.get("project_root") or "") == pr and f.get("t0_eligible"):
-                            rec = query_cone_receipt(t0_db, f["cone_sha256"])
+                            rec = query_cone_receipt(t0_db, c_hash)
                             if rec and rec.get("verified"):
+                                seen_cones.add(c_hash)
                                 verified_payloads.append(rec)
                     if verified_payloads:
                         try:

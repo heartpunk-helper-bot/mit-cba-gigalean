@@ -252,3 +252,151 @@ def test_gcp_spot_fleet_autoscaling_plan_and_dry_run_commands(tmp_path: Path) ->
     assert proc_cad.returncode == 0
     cad = json.loads(proc_cad.stdout)
     assert cad["measured_corpus_churn"]["repos_pushed_daily"] == 1100
+
+
+def test_startup_script_preserves_snap_gcloud_path() -> None:
+    text = (REPO_ROOT / "deploy" / "gcp-spot" / "worker_startup.sh").read_text(encoding="utf-8")
+    assert "/snap/bin" in text
+
+
+def test_signed_receipt_dedup_and_shared_receipt_asgi_ingest(tmp_path: Path, monkeypatch) -> None:
+    import sqlite3
+    from gigalean.t0_corpus import query_cone_receipt, record_cone_receipts
+
+    t3_db = tmp_path / "gigalean_t3_audit.db"
+    t0_db = tmp_path / "gigalean_t0_receipts.db"
+    init_t3_audit_db(t3_db)
+    init_t0_receipts_db(t0_db)
+
+    # Large multi-file signed receipt (> 8 KiB) must be stored once in t0_signed_receipts
+    big_pfi = {f"Mod{i:04d}.lean": f"{i:064x}" for i in range(200)}
+    big_receipt = {
+        "receipt_blake3": "b" * 64,
+        "ed25519_pubkey": "p" * 64,
+        "ed25519_signature": "s" * 128,
+        "forbidden_constructs_found": 0,
+        "lean_toolchain": "leanprover/lean4:v4.37.1",
+        "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+        "per_file_interfaces": big_pfi,
+    }
+    rows = [
+        {
+            "cone_sha256": f"{i:064x}",
+            "source_sha256": f"{i + 1000:064x}",
+            "lean_toolchain": "leanprover/lean4:v4.37.1",
+            "status": "t0_verified",
+            "receipt_blake3": "b" * 64,
+            "ed25519_pubkey": "p" * 64,
+            "ed25519_signature": "s" * 128,
+            "receipt_verified": True,
+            "receipt": big_receipt,
+        }
+        for i in range(10)
+    ]
+    record_cone_receipts(t0_db, rows)
+    con = sqlite3.connect(str(t0_db))
+    assert con.execute("SELECT COUNT(*) FROM t0_signed_receipts").fetchone()[0] == 1
+    raw_stored = con.execute("SELECT receipt_json FROM t0_cone_receipts WHERE cone_sha256 = ?", (f"{0:064x}",)).fetchone()[0]
+    assert "$ref" in raw_stored
+    con.close()
+    # Transparent dereference returns exact full receipt!
+    rec0 = query_cone_receipt(t0_db, f"{0:064x}")
+    assert rec0 is not None
+    assert rec0["receipt"] == big_receipt
+
+    # Test ASGI POST /api/v1/t0/receipts with shared_receipts + worker key rate-limit tier
+    monkeypatch.setenv("GIGALEAN_T3_DB", str(t3_db))
+    monkeypatch.setenv("GIGALEAN_T0_RECEIPTS_DB", str(t0_db))
+    monkeypatch.setenv("GIGALEAN_T0_WORKER_KEYS", "worker-secret-test-key")
+    monkeypatch.setenv("GIGALEAN_T0_VERIFY_SIGNATURES", "0")
+    mock_root = tmp_path / "mock_root2"
+    (mock_root / "api").mkdir(parents=True)
+    (mock_root / "index").mkdir(parents=True)
+    (mock_root / "api" / "summary.json").write_text(json.dumps({"lean4_total_files": 10, "repository_count": 1}), encoding="utf-8")
+    (mock_root / "api" / "domains.json").write_text(json.dumps({"domains": []}), encoding="utf-8")
+    (mock_root / "api" / "repos.json").write_text(json.dumps({"repositories": []}), encoding="utf-8")
+    (mock_root / "index" / "manifest.json").write_text(json.dumps({"repositories": [], "domains": {}}), encoding="utf-8")
+    (mock_root / "index" / "domains.json").write_text(json.dumps({"domains": []}), encoding="utf-8")
+    app = create_asgi_app(mock_root)
+
+    payload_bytes = json.dumps(
+        {
+            "shared_receipts": {"b" * 64: big_receipt},
+            "receipts": [
+                {
+                    "cone_sha256": f"{i + 50:064x}",
+                    "source_sha256": f"{i + 2000:064x}",
+                    "lean_toolchain": "leanprover/lean4:v4.37.1",
+                    "receipt_blake3": "b" * 64,
+                }
+                for i in range(5)
+            ],
+        }
+    ).encode("utf-8")
+
+    sent: list[dict] = []
+
+    async def receive():
+        return {"type": "http.request", "body": payload_bytes, "more_body": False}
+
+    async def send(msg):
+        sent.append(msg)
+
+    scope = {
+        "type": "http",
+        "method": "POST",
+        "path": "/api/v1/t0/receipts",
+        "query_string": b"",
+        "headers": [
+            (b"content-type", b"application/json"),
+            (b"x-gigalean-key", b"worker-secret-test-key"),
+        ],
+    }
+    asyncio.run(app(scope, receive, send))
+    start_msg = next(m for m in sent if m["type"] == "http.response.start")
+    assert start_msg["status"] == 200
+    hdrs = {k.lower(): v.decode("ascii") for k, v in start_msg["headers"]}
+    assert hdrs.get(b"x-ratelimit-tier") == "api_key"
+    body = json.loads(b"".join(m.get("body", b"") for m in sent if m["type"] == "http.response.body").decode("utf-8"))
+    assert body["ok"] is True
+    assert body["accepted"] == 5
+    assert body["rejected"] == 0
+    rec50 = query_cone_receipt(t0_db, f"{50:064x}")
+    assert rec50 is not None
+    assert rec50["receipt"] == big_receipt
+
+    # Test _push_receipts_remote chunking & shared_receipts deduplication
+    import scripts.run_t0_corpus_worker as worker_mod
+
+    captured_payloads: list[dict] = []
+
+    class _FakeResp:
+        def __init__(self, n: int) -> None:
+            self._n = n
+
+        def read(self) -> bytes:
+            return json.dumps({"ok": True, "accepted": self._n, "rejected": 0}).encode("utf-8")
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *_a):
+            return False
+
+    def _fake_urlopen(req, timeout=60):
+        doc = json.loads(req.data.decode("utf-8"))
+        captured_payloads.append(doc)
+        return _FakeResp(len(doc["receipts"]))
+
+    monkeypatch.setattr(worker_mod.urllib.request, "urlopen", _fake_urlopen)
+    push_res = worker_mod._push_receipts_remote(
+        "http://10.150.0.2:8421",
+        api_key="k",
+        receipts=rows,
+        chunk_size=4,
+    )
+    assert push_res == {"ok": True, "accepted": 10, "rejected": 0, "chunks": 3}
+    assert len(captured_payloads) == 3
+    for p in captured_payloads:
+        assert list(p["shared_receipts"].keys()) == ["b" * 64]
+        assert all("receipt" not in item for item in p["receipts"])
