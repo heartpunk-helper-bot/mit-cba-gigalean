@@ -217,7 +217,7 @@ def test_gcp_spot_fleet_autoscaling_plan_and_dry_run_commands(tmp_path: Path) ->
         git_ref="main",
         turbo_lean_gcs="gs://gigalean-artifacts/bin/turbo-lean",
     )
-    assert "--local-ssd=interface=NVME" in cmd_n2d
+    assert cmd_n2d.count("--local-ssd=interface=NVME") == 4
 
     # CLI smoke test: `launch --dry-run` + `cadence`
     proc = subprocess.run(

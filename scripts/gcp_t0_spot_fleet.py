@@ -97,9 +97,10 @@ SPOT_MACHINE_CATALOG: dict[str, dict[str, Any]] = {
     "n2d-standard-64": {
         "vcpus": 64,
         "memory_gb": 256,
-        "local_ssd_gb": 375,
+        "local_ssd_gb": 1500,
+        "local_ssd_count": 4,
         "lssd_builtin": False,
-        "spot_usd_per_hr": 0.55,
+        "spot_usd_per_hr": 0.67,
         "default_concurrency": 10,
         "max_memory_mb": 12288,
     },
@@ -291,7 +292,9 @@ def build_spot_create_command(
     if service_account:
         cmd.append(f"--service-account={service_account}")
     if not spec.get("lssd_builtin", True):
-        cmd.append("--local-ssd=interface=NVME")
+        lssd_cnt = max(1, int(spec.get("local_ssd_count", 1)))
+        for _ in range(lssd_cnt):
+            cmd.append("--local-ssd=interface=NVME")
     return cmd
 
 
