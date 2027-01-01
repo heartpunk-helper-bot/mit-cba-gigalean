@@ -17,16 +17,24 @@ Closes the elaboration gap beyond external Mathlib Loogle:
 
 from __future__ import annotations
 
+import contextlib
 import json
 import os
 import re
 import shutil
 import sqlite3
 import subprocess
+import tempfile
+import threading
 import time
 from collections.abc import Iterable, Iterator, Mapping
 from pathlib import Path
 from typing import Any
+
+try:
+    import fcntl
+except ImportError:  # pragma: no cover - non-POSIX fallback
+    fcntl = None  # type: ignore[assignment]
 
 from .common import utcnow_iso
 from .dedup import (
@@ -59,6 +67,50 @@ _STOP_CONSTANTS = frozenset(
         "exists",
     }
 )
+
+
+class _PathLockState:
+    __slots__ = ("lock", "depth")
+
+    def __init__(self) -> None:
+        self.lock = threading.RLock()
+        self.depth = 0
+
+
+_COMPILED_DB_LOCKS_GUARD = threading.Lock()
+_COMPILED_DB_LOCKS: dict[Path, _PathLockState] = {}
+
+
+@contextlib.contextmanager
+def _compiled_db_write_lock(db_path: Path) -> Iterator[None]:
+    """Serialize multithreaded and multi-process writes to `compiled_types.db` (re-entrant)."""
+    target = Path(db_path).resolve()
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with _COMPILED_DB_LOCKS_GUARD:
+        state = _COMPILED_DB_LOCKS.get(target)
+        if state is None:
+            state = _PathLockState()
+            _COMPILED_DB_LOCKS[target] = state
+    lock_file = target.parent / f".{target.name}.lock"
+    with state.lock:
+        if state.depth > 0 or fcntl is None:
+            state.depth += 1
+            try:
+                yield
+            finally:
+                state.depth -= 1
+            return
+        with lock_file.open("a+") as fh:
+            fcntl.flock(fh.fileno(), fcntl.LOCK_EX)
+            state.depth = 1
+            try:
+                yield
+            finally:
+                state.depth = 0
+                try:
+                    fcntl.flock(fh.fileno(), fcntl.LOCK_UN)
+                except OSError:
+                    pass
 
 
 def _short_name(name: str) -> str:
@@ -205,6 +257,348 @@ def extract_olean_records(
     return records
 
 
+def _manifest_pkg_rev(lake_dir: Path, package_name: str) -> str:
+    manifest_p = lake_dir / "lake-manifest.json"
+    if not manifest_p.is_file():
+        return ""
+    try:
+        doc = json.loads(manifest_p.read_text(encoding="utf-8", errors="replace"))
+    except Exception:
+        return ""
+    target = package_name.strip().lower()
+    for raw in doc.get("packages") or []:
+        if not isinstance(raw, dict):
+            continue
+        pkg = raw.get("git") if isinstance(raw.get("git"), dict) else raw
+        if not isinstance(pkg, dict):
+            continue
+        name = str(pkg.get("name") or raw.get("name") or "").strip().lower()
+        if name == target:
+            rev = str(pkg.get("rev") or "").strip()
+            if rev:
+                return rev
+    return ""
+
+
+def _lake_lib_dir(pkg_root: Path) -> Path | None:
+    for rel in (Path(".lake") / "build" / "lib" / "lean", Path(".lake") / "build" / "lib"):
+        cand = pkg_root / rel
+        if cand.is_dir():
+            return cand
+    return None
+
+
+def discover_lake_olean_modules(
+    lake_dir: Path | str,
+    *,
+    package_name: str | None = None,
+    module_prefix: str | None = None,
+) -> tuple[list[Path], list[str], str, str]:
+    """Discover `.olean` search paths, modules, toolchain, and git SHA for a built Lake project or package.
+
+    When `package_name` is set (e.g. `"cslib"`), extracts target `.olean` modules from
+    `<lake_dir>/.lake/packages/<package_name>` while including the root project and ALL
+    sibling `.lake/packages/*` build libs in `search_paths` so transitive Mathlib/Batteries
+    imports resolve cleanly during `Lean.importModules`.
+    """
+    lake_root = Path(lake_dir).resolve()
+    search_paths: list[Path] = []
+    seen_sp: set[Path] = set()
+
+    def _add_sp(p: Path | None) -> None:
+        if p is None or not p.is_dir():
+            return
+        rp = p.resolve()
+        if rp not in seen_sp:
+            seen_sp.add(rp)
+            search_paths.append(rp)
+
+    root_lib = _lake_lib_dir(lake_root)
+    _add_sp(root_lib)
+
+    pkg_dir = lake_root / ".lake" / "packages"
+    pkg_roots: dict[str, Path] = {}
+    if pkg_dir.is_dir():
+        for pkg in sorted(pkg_dir.iterdir()):
+            real_pkg = pkg.resolve() if pkg.is_symlink() else pkg
+            if not real_pkg.is_dir():
+                continue
+            pkg_roots[pkg.name.lower()] = real_pkg
+            _add_sp(_lake_lib_dir(real_pkg))
+
+    target_root = lake_root
+    target_lib = root_lib
+    if package_name:
+        wanted = package_name.strip().lower()
+        found_pkg = pkg_roots.get(wanted)
+        if found_pkg is not None:
+            target_root = found_pkg
+            target_lib = _lake_lib_dir(found_pkg)
+        else:
+            target_lib = None
+
+    prefix_norm = (module_prefix or "").strip().strip(".")
+    modules: list[str] = []
+    if target_lib is not None and target_lib.is_dir():
+        for olean in sorted(target_lib.rglob("*.olean")):
+            rel = olean.relative_to(target_lib).with_suffix("")
+            mod = ".".join(rel.parts)
+            if not mod:
+                continue
+            if prefix_norm and not (mod == prefix_norm or mod.startswith(prefix_norm + ".")):
+                continue
+            modules.append(mod)
+
+    toolchain = ""
+    for tc_cand in (lake_root / "lean-toolchain", target_root / "lean-toolchain"):
+        if tc_cand.is_file():
+            toolchain = tc_cand.read_text(encoding="utf-8", errors="replace").strip()
+            if toolchain:
+                break
+
+    commit_sha = ""
+    try:
+        proc = subprocess.run(
+            ["git", "-C", str(target_root), "rev-parse", "HEAD"],
+            capture_output=True,
+            text=True,
+            timeout=5.0,
+        )
+        if proc.returncode == 0:
+            commit_sha = proc.stdout.strip()
+    except Exception:
+        pass
+    if not commit_sha and package_name:
+        commit_sha = _manifest_pkg_rev(lake_root, package_name)
+
+    return search_paths, modules, toolchain, commit_sha
+
+
+def index_cslib_pool_compiled_types(
+    pool_dir: Path | str,
+    output_db: Path | str,
+    *,
+    repo: str = "leanprover/cslib",
+    commit_sha: str = "",
+    toolchain: str = "",
+    modules: list[str] | None = None,
+    module_prefix: str = "Cslib",
+    append: bool = True,
+    include_deps: bool = False,
+    include_internal: bool = False,
+    max_decls: int = 0,
+    batch_size: int = 32,
+    lean_bin: Path | str | None = None,
+    sysroot: Path | str | None = None,
+    timeout_sec: float = 300.0,
+) -> dict[str, Any]:
+    """Extract elaborated kernel types from a built CSLib `.olean` pool (or cslib-using Lake project) into `compiled_types.db`."""
+    pool_root = Path(pool_dir).resolve()
+    if not pool_root.is_dir():
+        return {"ok": False, "error": f"CSLib pool directory not found: {pool_root}", "pool_dir": str(pool_root)}
+
+    # Auto-detect standalone leanprover/cslib pool vs downstream project with `.lake/packages/cslib`.
+    sp, discovered_mods, detected_tc, detected_sha = discover_lake_olean_modules(
+        pool_root,
+        package_name=None,
+        module_prefix=module_prefix,
+    )
+    if not discovered_mods:
+        sp, discovered_mods, detected_tc, detected_sha = discover_lake_olean_modules(
+            pool_root,
+            package_name="cslib",
+            module_prefix=module_prefix,
+        )
+
+    target_mods = [str(m).strip() for m in modules if str(m).strip()] if modules else discovered_mods
+    if not target_mods:
+        return {
+            "ok": False,
+            "error": f"No compiled `{module_prefix}` .olean modules found under {pool_root}",
+            "pool_dir": str(pool_root),
+        }
+
+    eff_tc = (toolchain or detected_tc).strip()
+    eff_sha = (commit_sha or detected_sha).strip()
+    if not eff_tc:
+        _, detected_sr = find_lean_binary_and_sysroot()
+        if detected_sr is not None:
+            eff_tc = detected_sr.name.replace("---", ":").replace("--", "/")
+
+    records: list[dict[str, Any]] = []
+    step = max(1, int(batch_size))
+    remaining_cap = int(max_decls) if max_decls > 0 else 0
+    for off in range(0, len(target_mods), step):
+        chunk = target_mods[off : off + step]
+        chunk_max = remaining_cap if max_decls > 0 else 0
+        extracted = extract_olean_records(
+            chunk,
+            repo=repo,
+            commit_sha=eff_sha,
+            toolchain=eff_tc,
+            search_paths=sp,
+            include_deps=include_deps,
+            include_internal=include_internal,
+            max_decls=chunk_max,
+            lean_bin=lean_bin,
+            sysroot=sysroot,
+            timeout_sec=timeout_sec,
+        )
+        records.extend(extracted)
+        if max_decls > 0:
+            remaining_cap = max(0, remaining_cap - len(extracted))
+            if remaining_cap == 0:
+                break
+
+    if not records:
+        return {
+            "ok": False,
+            "error": f"Extracted 0 declarations from {len(target_mods)} CSLib module(s) in {pool_root}",
+            "pool_dir": str(pool_root),
+            "modules_scanned": len(target_mods),
+        }
+
+    out_path = Path(output_db).resolve()
+    with _compiled_db_write_lock(out_path):
+        if append and out_path.is_file():
+            meta = upsert_compiled_records(out_path, records)
+        else:
+            meta = build_compiled_types_db(out_path, records)
+    return {
+        "ok": True,
+        "output": str(out_path),
+        "pool_dir": str(pool_root),
+        "repo": repo,
+        "commit_sha": eff_sha,
+        "toolchain": eff_tc,
+        "modules_extracted": len(target_mods),
+        "extracted_decls": len(records),
+        **meta,
+    }
+
+
+def index_ready_cslib_pools(
+    t0_db_path: Path | str,
+    pools_dir: Path | str,
+    output_db: Path | str,
+    *,
+    append: bool = True,
+    module_prefix: str = "Cslib",
+    batch_size: int = 32,
+    max_decls: int = 0,
+    lean_bin: Path | str | None = None,
+    sysroot: Path | str | None = None,
+    timeout_sec: float = 300.0,
+) -> dict[str, Any]:
+    """Sweep all ready pre-warmed CSLib `.olean` pools registered in `t0_receipts.db` into `compiled_types.db`."""
+    from .t0_corpus import list_base_pools
+
+    t0_p = Path(t0_db_path)
+    out_p = Path(output_db).resolve()
+    results: list[dict[str, Any]] = []
+    seen_dirs: set[Path] = set()
+    first = True
+
+    ready_db_pools: list[dict[str, Any]] = []
+    if t0_p.is_file():
+        for pool in list_base_pools(t0_p):
+            raw_dir = str(pool.get("pool_dir") or "").strip()
+            if raw_dir:
+                try:
+                    # Record ALL DB-known pool dirs (including failed/warming) so FS fallback never indexes them.
+                    seen_dirs.add(Path(raw_dir).resolve())
+                except OSError:
+                    pass
+            if str(pool.get("status") or "") != "ready":
+                continue
+            is_cslib = str(pool.get("pool_kind") or "") == "cslib" or bool(pool.get("cslib_rev"))
+            if not is_cslib or not raw_dir:
+                continue
+            pdir = Path(raw_dir).resolve()
+            if not pdir.is_dir():
+                continue
+            ready_db_pools.append(pool)
+
+    # Collect fallback filesystem `<toolchain>__cslib_<rev>__<hash>` dirs not tracked in SQLite first
+    # so DB-registered ready pools (sorted oldest -> newest) always take precedence on overlapping decls.
+    fs_fallback_dirs: list[Path] = []
+    p_root = Path(pools_dir).resolve()
+    if p_root.is_dir():
+        for entry in sorted(p_root.iterdir()):
+            if not entry.is_dir() or "__cslib_" not in entry.name or entry.name.startswith(".tmp_"):
+                continue
+            rp = entry.resolve()
+            if rp in seen_dirs or not (rp / ".lake" / "build").is_dir():
+                continue
+            seen_dirs.add(rp)
+            fs_fallback_dirs.append(rp)
+    fs_fallback_dirs.sort(key=lambda p: (p.stat().st_mtime if p.exists() else 0.0, p.name))
+
+    for rp in fs_fallback_dirs:
+        try:
+            res = index_cslib_pool_compiled_types(
+                rp,
+                out_p,
+                module_prefix=module_prefix,
+                append=(append or not first),
+                batch_size=batch_size,
+                max_decls=max_decls,
+                lean_bin=lean_bin,
+                sysroot=sysroot,
+                timeout_sec=timeout_sec,
+            )
+        except Exception as exc:
+            res = {"ok": False, "pool_dir": str(rp), "error": str(exc)[:300]}
+        results.append(res)
+        if res.get("ok"):
+            first = False
+
+    # Sort DB-registered ready pools oldest -> newest so freshest CSLib pool executes last and wins upserts.
+    ready_db_pools.sort(
+        key=lambda p: (
+            str(p.get("last_used_at_utc") or ""),
+            str(p.get("warmed_at_utc") or ""),
+            str(p.get("pool_key") or ""),
+        )
+    )
+
+    processed_ready: set[Path] = set()
+    for pool in ready_db_pools:
+        pdir = Path(str(pool.get("pool_dir") or "")).resolve()
+        if pdir in processed_ready:
+            continue
+        processed_ready.add(pdir)
+        try:
+            res = index_cslib_pool_compiled_types(
+                pdir,
+                out_p,
+                commit_sha=str(pool.get("cslib_rev") or ""),
+                toolchain=str(pool.get("lean_toolchain") or ""),
+                module_prefix=module_prefix,
+                append=(append or not first),
+                batch_size=batch_size,
+                max_decls=max_decls,
+                lean_bin=lean_bin,
+                sysroot=sysroot,
+                timeout_sec=timeout_sec,
+            )
+        except Exception as exc:
+            res = {"ok": False, "pool_dir": str(pdir), "error": str(exc)[:300]}
+        results.append(res)
+        if res.get("ok"):
+            first = False
+
+    succeeded = [r for r in results if r.get("ok")]
+    return {
+        "ok": bool(succeeded) or not results,
+        "output": str(out_p),
+        "pools_found": len(results),
+        "pools_indexed": len(succeeded),
+        "total_extracted_decls": sum(int(r.get("extracted_decls") or 0) for r in succeeded),
+        "results": results,
+    }
+
+
 def _init_compiled_schema(conn: sqlite3.Connection) -> None:
     conn.executescript(
         """
@@ -339,142 +733,144 @@ def upsert_compiled_records(db_path: Path | str, records: Iterable[Mapping[str, 
     """Create or incrementally upsert elaborated `.olean` declaration records into `compiled_types.db`."""
     target = Path(db_path).resolve()
     target.parent.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(str(target), timeout=30.0)
-    try:
-        conn.execute("PRAGMA journal_mode = DELETE;")
-        conn.execute("PRAGMA synchronous = NORMAL;")
-        conn.execute("PRAGMA temp_store = MEMORY;")
-        _init_compiled_schema(conn)
+    with _compiled_db_write_lock(target):
+        conn = sqlite3.connect(str(target), timeout=30.0)
+        try:
+            conn.execute("PRAGMA journal_mode = DELETE;")
+            conn.execute("PRAGMA synchronous = NORMAL;")
+            conn.execute("PRAGMA temp_store = MEMORY;")
+            _init_compiled_schema(conn)
 
-        upserted = 0
-        with conn:
-            for raw in records:
-                rec = _normalize_record(raw)
-                if rec is None:
-                    continue
-                existing = conn.execute(
-                    "SELECT id FROM compiled_decls WHERE repo = ? AND module = ? AND name = ?",
-                    (rec["repo"], rec["module"], rec["name"]),
-                ).fetchone()
-                if existing is not None:
-                    decl_id = int(existing[0])
+            upserted = 0
+            with conn:
+                for raw in records:
+                    rec = _normalize_record(raw)
+                    if rec is None:
+                        continue
+                    existing = conn.execute(
+                        "SELECT id FROM compiled_decls WHERE repo = ? AND module = ? AND name = ?",
+                        (rec["repo"], rec["module"], rec["name"]),
+                    ).fetchone()
+                    if existing is not None:
+                        decl_id = int(existing[0])
+                        conn.execute(
+                            """
+                            UPDATE compiled_decls
+                            SET path = ?, short_name = ?, kind = ?, elaborated_type = ?, conclusion = ?,
+                                conclusion_head = ?, const_deps_json = ?, conclusion_const_deps_json = ?,
+                                binder_arity = ?, is_prop = ?, is_private = ?, sorry_free = ?,
+                                commit_sha = ?, toolchain = ?, canonical_sig_hash = ?
+                            WHERE id = ?
+                            """,
+                            (
+                                rec["path"],
+                                rec["short_name"],
+                                rec["kind"],
+                                rec["elaborated_type"],
+                                rec["conclusion"],
+                                rec["conclusion_head"],
+                                json.dumps(rec["const_deps"], ensure_ascii=False),
+                                json.dumps(rec["conclusion_const_deps"], ensure_ascii=False),
+                                rec["binder_arity"],
+                                rec["is_prop"],
+                                rec["is_private"],
+                                rec["sorry_free"],
+                                rec["commit_sha"],
+                                rec["toolchain"],
+                                rec["canonical_sig_hash"],
+                                decl_id,
+                            ),
+                        )
+                        conn.execute("DELETE FROM compiled_const_deps WHERE decl_id = ?", (decl_id,))
+                        conn.execute("DELETE FROM compiled_fts WHERE rowid = ?", (decl_id,))
+                    else:
+                        cur = conn.execute(
+                            """
+                            INSERT INTO compiled_decls (
+                                repo, module, path, name, short_name, kind, elaborated_type,
+                                conclusion, conclusion_head, const_deps_json, conclusion_const_deps_json,
+                                binder_arity, is_prop, is_private, sorry_free, commit_sha, toolchain, canonical_sig_hash
+                            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                            """,
+                            (
+                                rec["repo"],
+                                rec["module"],
+                                rec["path"],
+                                rec["name"],
+                                rec["short_name"],
+                                rec["kind"],
+                                rec["elaborated_type"],
+                                rec["conclusion"],
+                                rec["conclusion_head"],
+                                json.dumps(rec["const_deps"], ensure_ascii=False),
+                                json.dumps(rec["conclusion_const_deps"], ensure_ascii=False),
+                                rec["binder_arity"],
+                                rec["is_prop"],
+                                rec["is_private"],
+                                rec["sorry_free"],
+                                rec["commit_sha"],
+                                rec["toolchain"],
+                                rec["canonical_sig_hash"],
+                            ),
+                        )
+                        decl_id = int(cur.lastrowid)
+
+                    cdep_set = set(rec["conclusion_const_deps"])
+                    all_deps = sorted(set(rec["const_deps"]) | cdep_set)
+                    if all_deps:
+                        conn.executemany(
+                            "INSERT INTO compiled_const_deps (const_name, short_const, in_conclusion, decl_id) VALUES (?, ?, ?, ?)",
+                            [
+                                (c, _short_name(c), 1 if c in cdep_set else 0, decl_id)
+                                for c in all_deps
+                            ],
+                        )
                     conn.execute(
-                        """
-                        UPDATE compiled_decls
-                        SET path = ?, short_name = ?, kind = ?, elaborated_type = ?, conclusion = ?,
-                            conclusion_head = ?, const_deps_json = ?, conclusion_const_deps_json = ?,
-                            binder_arity = ?, is_prop = ?, is_private = ?, sorry_free = ?,
-                            commit_sha = ?, toolchain = ?, canonical_sig_hash = ?
-                        WHERE id = ?
-                        """,
+                        "INSERT INTO compiled_fts(rowid, name, elaborated_type, conclusion, const_deps, repo, module) VALUES (?, ?, ?, ?, ?, ?, ?)",
                         (
-                            rec["path"],
-                            rec["short_name"],
-                            rec["kind"],
+                            decl_id,
+                            rec["name"],
                             rec["elaborated_type"],
                             rec["conclusion"],
-                            rec["conclusion_head"],
-                            json.dumps(rec["const_deps"], ensure_ascii=False),
-                            json.dumps(rec["conclusion_const_deps"], ensure_ascii=False),
-                            rec["binder_arity"],
-                            rec["is_prop"],
-                            rec["is_private"],
-                            rec["sorry_free"],
-                            rec["commit_sha"],
-                            rec["toolchain"],
-                            rec["canonical_sig_hash"],
-                            decl_id,
-                        ),
-                    )
-                    conn.execute("DELETE FROM compiled_const_deps WHERE decl_id = ?", (decl_id,))
-                    conn.execute("DELETE FROM compiled_fts WHERE rowid = ?", (decl_id,))
-                else:
-                    cur = conn.execute(
-                        """
-                        INSERT INTO compiled_decls (
-                            repo, module, path, name, short_name, kind, elaborated_type,
-                            conclusion, conclusion_head, const_deps_json, conclusion_const_deps_json,
-                            binder_arity, is_prop, is_private, sorry_free, commit_sha, toolchain, canonical_sig_hash
-                        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-                        """,
-                        (
+                            " ".join(all_deps),
                             rec["repo"],
                             rec["module"],
-                            rec["path"],
-                            rec["name"],
-                            rec["short_name"],
-                            rec["kind"],
-                            rec["elaborated_type"],
-                            rec["conclusion"],
-                            rec["conclusion_head"],
-                            json.dumps(rec["const_deps"], ensure_ascii=False),
-                            json.dumps(rec["conclusion_const_deps"], ensure_ascii=False),
-                            rec["binder_arity"],
-                            rec["is_prop"],
-                            rec["is_private"],
-                            rec["sorry_free"],
-                            rec["commit_sha"],
-                            rec["toolchain"],
-                            rec["canonical_sig_hash"],
                         ),
                     )
-                    decl_id = int(cur.lastrowid)
+                    upserted += 1
 
-                cdep_set = set(rec["conclusion_const_deps"])
-                all_deps = sorted(set(rec["const_deps"]) | cdep_set)
-                if all_deps:
-                    conn.executemany(
-                        "INSERT INTO compiled_const_deps (const_name, short_const, in_conclusion, decl_id) VALUES (?, ?, ?, ?)",
-                        [
-                            (c, _short_name(c), 1 if c in cdep_set else 0, decl_id)
-                            for c in all_deps
-                        ],
-                    )
-                conn.execute(
-                    "INSERT INTO compiled_fts(rowid, name, elaborated_type, conclusion, const_deps, repo, module) VALUES (?, ?, ?, ?, ?, ?, ?)",
-                    (
-                        decl_id,
-                        rec["name"],
-                        rec["elaborated_type"],
-                        rec["conclusion"],
-                        " ".join(all_deps),
-                        rec["repo"],
-                        rec["module"],
-                    ),
-                )
-                upserted += 1
-
-            meta = _refresh_meta(conn)
-            meta["upserted"] = upserted
-            return meta
-    finally:
-        conn.close()
+                meta = _refresh_meta(conn)
+                meta["upserted"] = upserted
+                return meta
+        finally:
+            conn.close()
 
 
 def build_compiled_types_db(output_db: Path | str, records: Iterable[Mapping[str, Any]]) -> dict[str, Any]:
     """Atomically build a clean, immutable-read-ready `compiled_types.db` from an iterable of records."""
     target = Path(output_db).resolve()
     target.parent.mkdir(parents=True, exist_ok=True)
-    tmp_db = target.parent / f".{target.name}.{os.getpid()}.tmp"
-    if tmp_db.exists():
-        tmp_db.unlink()
-    try:
-        meta = upsert_compiled_records(tmp_db, records)
-        conn = sqlite3.connect(str(tmp_db), timeout=30.0)
+    with _compiled_db_write_lock(target):
+        fd, tmp_name = tempfile.mkstemp(dir=str(target.parent), prefix=f".{target.name}.", suffix=".tmp")
+        os.close(fd)
+        tmp_db = Path(tmp_name)
         try:
-            conn.execute("INSERT INTO compiled_fts(compiled_fts) VALUES ('optimize');")
-            conn.execute("ANALYZE;")
-            conn.commit()
-        finally:
-            conn.close()
-        os.replace(tmp_db, target)
-        return meta
-    finally:
-        if tmp_db.exists():
+            meta = upsert_compiled_records(tmp_db, records)
+            conn = sqlite3.connect(str(tmp_db), timeout=30.0)
             try:
-                tmp_db.unlink()
-            except OSError:
-                pass
+                conn.execute("INSERT INTO compiled_fts(compiled_fts) VALUES ('optimize');")
+                conn.execute("ANALYZE;")
+                conn.commit()
+            finally:
+                conn.close()
+            os.replace(tmp_db, target)
+            return meta
+        finally:
+            if tmp_db.exists():
+                try:
+                    tmp_db.unlink()
+                except OSError:
+                    pass
 
 
 def iter_jsonl_records(paths: Iterable[Path | str]) -> Iterator[dict[str, Any]]:
@@ -706,9 +1102,11 @@ class CompiledTypeIndex:
         query: str,
         *,
         repo: str | None = None,
+        domain: str | None = None,
         kind: str | None = None,
         exclude_private: bool = False,
         prefer_mathlib: bool = False,
+        prefer_cslib: bool = False,
         sorry_free: bool = False,
         lean_version: str | None = None,
         commit_sha: str | None = None,
@@ -721,9 +1119,12 @@ class CompiledTypeIndex:
         if self._pool is None or not query.strip():
             return []
 
+        from .classifier import REVIEWED_DOMAINS, classify_file, contextual_domain
         from .loogle_engine import (
+            CSLIB_CORE_REPOS,
             _compile_pattern_spec,
             _match_pattern_spec,
+            is_cslib_core_repo,
             is_mathlib_core_repo,
             parse_loogle_query,
         )
@@ -736,6 +1137,7 @@ class CompiledTypeIndex:
 
         eff_limit = max(1, min(int(limit), 100))
         fetch_cap = max(200, min(eff_limit * 16, 1000))
+        domain_req = (domain or "").strip().lower()
 
         base_filters: list[str] = []
         base_params: list[Any] = []
@@ -760,117 +1162,149 @@ class CompiledTypeIndex:
         raw_rows: list[tuple[Any, ...]] = []
         seen_ids: set[int] = set()
 
-        def _add(rows: list[tuple[Any, ...]]) -> None:
+        def _add(rows: list[tuple[Any, ...]]) -> int:
+            added = 0
             for r in rows:
                 rid = int(r[0])
                 if rid not in seen_ids:
                     seen_ids.add(rid)
                     raw_rows.append(r)
+                    added += 1
+            return added
+
+        names_q = list(parsed["name_substrings"]) + (
+            list(parsed["constants"]) if not compiled_concl and not compiled_type else []
+        )
+        op_concl_groups = _extract_operator_const_groups(parsed["conclusion_patterns"])
+        op_type_groups = _extract_operator_const_groups(parsed["type_patterns"])
+        query_consts = sorted(
+            list(dict.fromkeys([*concl_consts, *all_consts])),
+            key=lambda c: (0 if "." in c else 1, -len(c), c),
+        )
+
+        def _run_sql_pass(
+            conn: sqlite3.Connection,
+            extra_filter_sql: str,
+            extra_params: list[Any],
+            stage_cap: int,
+        ) -> None:
+            pass_filter_sql = filter_sql + extra_filter_sql
+            pass_params = [*base_params, *extra_params]
+            pass_added = 0
+
+            # 1. Exact/prefix name lookup when query has name_substrings or single constant
+            for nq in names_q[:2]:
+                upper = nq[:-1] + chr(ord(nq[-1]) + 1) if nq else ""
+                if "." in nq:
+                    pass_added += _add(
+                        conn.execute(
+                            f"SELECT {select_cols} FROM compiled_decls d WHERE (d.name = ? OR (d.name >= ? AND d.name < ?)){pass_filter_sql} LIMIT ?",
+                            [nq, nq, upper, *pass_params, stage_cap],
+                        ).fetchall()
+                    )
+                else:
+                    pass_added += _add(
+                        conn.execute(
+                            f"SELECT {select_cols} FROM compiled_decls d WHERE (d.short_name = ? OR (d.short_name >= ? AND d.short_name < ?)){pass_filter_sql} LIMIT ?",
+                            [nq, nq, upper, *pass_params, stage_cap],
+                        ).fetchall()
+                    )
+
+            # 2. Inverted kernel constant-dependency intersection (`compiled_const_deps`)
+            if query_consts or op_concl_groups or op_type_groups:
+                dep_joins: list[str] = []
+                dep_params: list[Any] = []
+                join_idx = 0
+                for const in query_consts[:4]:
+                    alias = f"cd{join_idx}"
+                    join_idx += 1
+                    in_concl_only = const in concl_consts and bool(compiled_concl)
+                    if "." in const:
+                        cond = f"{alias}.const_name = ?"
+                        dep_params.append(const)
+                    else:
+                        cond = f"({alias}.const_name = ? OR {alias}.short_const = ?)"
+                        dep_params.extend([const, const])
+                    if in_concl_only:
+                        cond = f"({cond} AND {alias}.in_conclusion = 1)"
+                    dep_joins.append(
+                        f"JOIN compiled_const_deps {alias} ON {alias}.decl_id = d.id AND {cond}"
+                    )
+                for in_concl_op, group in [
+                    *((True, g) for g in op_concl_groups[:2]),
+                    *((False, g) for g in op_type_groups[:1]),
+                ]:
+                    if join_idx >= 5:
+                        break
+                    alias = f"cd{join_idx}"
+                    join_idx += 1
+                    ph = ",".join("?" for _ in group)
+                    cond = f"{alias}.const_name IN ({ph})"
+                    dep_params.extend(group)
+                    if in_concl_op:
+                        cond = f"({cond} AND {alias}.in_conclusion = 1)"
+                    dep_joins.append(
+                        f"JOIN compiled_const_deps {alias} ON {alias}.decl_id = d.id AND {cond}"
+                    )
+                sql = (
+                    f"SELECT DISTINCT {select_cols} FROM compiled_decls d {' '.join(dep_joins)} "
+                    f"WHERE 1=1{pass_filter_sql} ORDER BY d.binder_arity ASC, length(d.elaborated_type) ASC LIMIT ?"
+                )
+                pass_added += _add(conn.execute(sql, [*dep_params, *pass_params, stage_cap]).fetchall())
+
+            # 3. FTS5 fallback over elaborated types & const_deps when this pass found fewer than eff_limit rows
+            if pass_added < eff_limit:
+                fts_toks: list[str] = []
+                for ns in parsed["name_substrings"][:2]:
+                    clean = ns.replace('"', '""')
+                    fts_toks.append(f'name : "{clean}"*')
+                for c in (query_consts or parsed["constants"])[:3]:
+                    clean = c.replace('"', '""')
+                    fts_toks.append(f'"{clean}"')
+                if fts_toks:
+                    fts_q = " AND ".join(fts_toks)
+                    try:
+                        _add(
+                            conn.execute(
+                                f"""
+                                SELECT {select_cols}
+                                FROM compiled_fts f
+                                JOIN compiled_decls d ON d.id = f.rowid
+                                WHERE compiled_fts MATCH ?{pass_filter_sql}
+                                LIMIT ?
+                                """,
+                                [fts_q, *pass_params, stage_cap],
+                            ).fetchall()
+                        )
+                    except sqlite3.OperationalError:
+                        pass
 
         try:
             with self._pool.acquire() as conn:
-                # 1. Exact/prefix name lookup when query has name_substrings or single constant
-                names_q = list(parsed["name_substrings"]) + (
-                    list(parsed["constants"]) if not compiled_concl and not compiled_type else []
-                )
-                for nq in names_q[:2]:
-                    upper = nq[:-1] + chr(ord(nq[-1]) + 1) if nq else ""
-                    if "." in nq:
-                        _add(
-                            conn.execute(
-                                f"SELECT {select_cols} FROM compiled_decls d WHERE (d.name = ? OR (d.name >= ? AND d.name < ?)){filter_sql} LIMIT ?",
-                                [nq, nq, upper, *base_params, fetch_cap],
-                            ).fetchall()
-                        )
-                    else:
-                        _add(
-                            conn.execute(
-                                f"SELECT {select_cols} FROM compiled_decls d WHERE (d.short_name = ? OR (d.short_name >= ? AND d.short_name < ?)){filter_sql} LIMIT ?",
-                                [nq, nq, upper, *base_params, fetch_cap],
-                            ).fetchall()
-                        )
+                # Dedicated SQL priority pre-passes prevent 200k+ Mathlib/Lean rows from starving
+                # `prefer_cslib` or `domain`-filtered compiled hits behind `fetch_cap`.
+                if not repo:
+                    if prefer_cslib:
+                        cs_repos = sorted(CSLIB_CORE_REPOS)
+                        ph_cs = ",".join("?" for _ in cs_repos)
+                        _run_sql_pass(conn, f" AND LOWER(d.repo) IN ({ph_cs})", cs_repos, fetch_cap)
+                    if domain_req:
+                        dom_repos: set[str] = set()
+                        for r_name, rules in REVIEWED_DOMAINS.items():
+                            if any((dom or "").lower() == domain_req for dom in rules.values()):
+                                dom_repos.add(r_name.lower())
+                        for r_name, rm in (repo_meta or {}).items():
+                            pdom = str(rm.get("primary_domain") or rm.get("default_domain") or "").strip().lower()
+                            if pdom == domain_req:
+                                dom_repos.add(str(r_name).lower())
+                        if dom_repos:
+                            sorted_dom = sorted(dom_repos)
+                            # Keep SQL IN-list bounded so SQLite parameter limits are never exceeded
+                            if len(sorted_dom) <= 200:
+                                ph_dom = ",".join("?" for _ in sorted_dom)
+                                _run_sql_pass(conn, f" AND LOWER(d.repo) IN ({ph_dom})", sorted_dom, fetch_cap)
 
-                # 2. Inverted kernel constant-dependency intersection (`compiled_const_deps`)!
-                # 2. Inverted kernel constant-dependency intersection (`compiled_const_deps`)!
-                # Combine explicit constants (`all_consts` + `concl_consts`) with kernel operator
-                # constants (`+` -> `HAdd.hAdd`, `*` -> `HMul.hMul`, `++` -> `HAppend.hAppend`, etc.)
-                # so queries like `Nat, |- ?a + ?b = ?b + ?a` intersect `Nat ∩ HAdd.hAdd` in O(log N).
-                op_concl_groups = _extract_operator_const_groups(parsed["conclusion_patterns"])
-                op_type_groups = _extract_operator_const_groups(parsed["type_patterns"])
-                query_consts = sorted(
-                    list(dict.fromkeys([*concl_consts, *all_consts])),
-                    key=lambda c: (0 if "." in c else 1, -len(c), c),
-                )
-                if query_consts or op_concl_groups or op_type_groups:
-                    dep_joins: list[str] = []
-                    dep_params: list[Any] = []
-                    join_idx = 0
-                    for const in query_consts[:4]:
-                        alias = f"cd{join_idx}"
-                        join_idx += 1
-                        in_concl_only = const in concl_consts and bool(compiled_concl)
-                        if "." in const:
-                            cond = f"{alias}.const_name = ?"
-                            dep_params.append(const)
-                        else:
-                            cond = f"({alias}.const_name = ? OR {alias}.short_const = ?)"
-                            dep_params.extend([const, const])
-                        if in_concl_only:
-                            cond = f"({cond} AND {alias}.in_conclusion = 1)"
-                        dep_joins.append(
-                            f"JOIN compiled_const_deps {alias} ON {alias}.decl_id = d.id AND {cond}"
-                        )
-                    # Add up to 2 kernel operator-constant joins (tightest conclusion operators first)
-                    for in_concl_op, group in [
-                        *((True, g) for g in op_concl_groups[:2]),
-                        *((False, g) for g in op_type_groups[:1]),
-                    ]:
-                        if join_idx >= 5:
-                            break
-                        alias = f"cd{join_idx}"
-                        join_idx += 1
-                        ph = ",".join("?" for _ in group)
-                        cond = f"{alias}.const_name IN ({ph})"
-                        dep_params.extend(group)
-                        if in_concl_op:
-                            cond = f"({cond} AND {alias}.in_conclusion = 1)"
-                        dep_joins.append(
-                            f"JOIN compiled_const_deps {alias} ON {alias}.decl_id = d.id AND {cond}"
-                        )
-                    # Order shorter elaborated types first so canonical identities (`Nat.add_comm`, `Int.mul_comm`)
-                    # surface ahead of 10-hypothesis derived lemmas within `fetch_cap`.
-                    sql = (
-                        f"SELECT DISTINCT {select_cols} FROM compiled_decls d {' '.join(dep_joins)} "
-                        f"WHERE 1=1{filter_sql} ORDER BY d.binder_arity ASC, length(d.elaborated_type) ASC LIMIT ?"
-                    )
-                    _add(conn.execute(sql, [*dep_params, *base_params, fetch_cap]).fetchall())
-
-                # 3. FTS5 fallback over elaborated types & const_deps if needed
-                if len(raw_rows) < eff_limit:
-                    fts_toks: list[str] = []
-                    for ns in parsed["name_substrings"][:2]:
-                        clean = ns.replace('"', '""')
-                        fts_toks.append(f'name : "{clean}"*')
-                    for c in (query_consts or parsed["constants"])[:3]:
-                        clean = c.replace('"', '""')
-                        fts_toks.append(f'"{clean}"')
-                    if fts_toks:
-                        fts_q = " AND ".join(fts_toks)
-                        try:
-                            _add(
-                                conn.execute(
-                                    f"""
-                                    SELECT {select_cols}
-                                    FROM compiled_fts f
-                                    JOIN compiled_decls d ON d.id = f.rowid
-                                    WHERE compiled_fts MATCH ?{filter_sql}
-                                    LIMIT ?
-                                    """,
-                                    [fts_q, *base_params, fetch_cap],
-                                ).fetchall()
-                            )
-                        except sqlite3.OperationalError:
-                            pass
+                _run_sql_pass(conn, "", [], fetch_cap)
         except sqlite3.Error:
             return []
 
@@ -903,6 +1337,21 @@ class CompiledTypeIndex:
             if lean_version and not lean_version_matches(r_tc, lean_version):
                 continue
             if csha_req and (not r_sha or not (r_sha.lower() == csha_req or r_sha.lower().startswith(csha_req))):
+                continue
+            r_domain = contextual_domain(r_repo, r_path)
+            if not r_domain:
+                rm = (repo_meta or {}).get(r_repo) or {}
+                r_domain = classify_file(
+                    {
+                        "full_name": r_repo,
+                        "tier": str(rm.get("tier") or ""),
+                        "default_domain": str(
+                            rm.get("primary_domain") or rm.get("default_domain") or "formalized-papers-general"
+                        ),
+                    },
+                    r_path,
+                )[0]
+            if domain_req and (r_domain or "").lower() != domain_req:
                 continue
 
             deps = json.loads(r_deps_j or "[]")
@@ -971,6 +1420,8 @@ class CompiledTypeIndex:
             if concl_consts and all((c in cdeps_set or _short_name(c) in cdeps_set) for c in concl_consts):
                 score += 2.5
 
+            is_mathlib_core = is_mathlib_core_repo(r_repo)
+            is_cslib_core = is_cslib_core_repo(r_repo)
             hit: dict[str, Any] = {
                 "source": "gigalean_compiled_olean",
                 "type_match_mode": "elaborated_olean",
@@ -983,6 +1434,7 @@ class CompiledTypeIndex:
                 "module": r_mod,
                 "repo": r_repo,
                 "path": r_path,
+                "domain": r_domain,
                 "line": None,
                 "head_sha": r_sha or None,
                 "commit_sha": r_sha or None,
@@ -996,15 +1448,22 @@ class CompiledTypeIndex:
                 "const_deps": deps,
                 "conclusion_const_deps": cdeps,
                 "canonical_sig_hash": r_sig_hash,
-                "is_mathlib_core": is_mathlib_core_repo(r_repo),
+                "is_mathlib_core": is_mathlib_core,
+                "is_cslib_core": is_cslib_core,
+                "is_foundation_core": bool(is_mathlib_core or (prefer_cslib and is_cslib_core)),
                 "pinned": bool(r_sha),
                 "decl_id": None,
             }
             scored.append((score, hit))
 
+        use_core_priority = bool(prefer_mathlib or prefer_cslib)
+
         def _rank(pair: tuple[float, dict[str, Any]]) -> tuple[Any, ...]:
             sc, h = pair
-            core_first = (not h.get("is_mathlib_core", False)) if prefer_mathlib else False
+            is_boosted = (prefer_mathlib and h.get("is_mathlib_core", False)) or (
+                prefer_cslib and h.get("is_cslib_core", False)
+            )
+            core_first = (not is_boosted) if use_core_priority else False
             return (core_first, h["is_private"], not h["sorry_free"], -sc, len(h["elaborated_type"]), h["name"])
 
         scored.sort(key=_rank)

@@ -73,6 +73,14 @@ MATHLIB_CORE_REPOS: frozenset[str] = frozenset(
     }
 )
 
+CSLIB_CORE_REPOS: frozenset[str] = frozenset({"leanprover/cslib"})
+
+# Canonical domains where CSLib is automatically boosted into the foundation core stack
+# unless the caller explicitly passes `prefer_cslib=False`.
+CSLIB_BOOST_DOMAINS: frozenset[str] = frozenset({"computer-science-verification"})
+
+_CSLIB_SOURCE_HINT_RE = re.compile(r"(?:\bimport\s+Cslib(?:\.|\b)|\bCslib\.)", re.MULTILINE)
+
 
 def is_mathlib_core_repo(repo: str | None) -> bool:
     """True when a repo is part of the directly importable Lean 4 / Mathlib 4 core stack."""
@@ -80,6 +88,153 @@ def is_mathlib_core_repo(repo: str | None) -> bool:
     if not r:
         return False
     return r in MATHLIB_CORE_REPOS or r.endswith("/mathlib4") or r.endswith("/lean4")
+
+
+def is_cslib_core_repo(repo: str | None) -> bool:
+    """True when a repo is canonical upstream CSLib (`leanprover/cslib`)."""
+    r = (repo or "").strip().lower()
+    return r in CSLIB_CORE_REPOS
+
+
+def is_foundation_core_repo(repo: str | None, *, include_cslib: bool = False) -> bool:
+    """True when a repo belongs to the active directly-importable foundation stack."""
+    return is_mathlib_core_repo(repo) or (bool(include_cslib) and is_cslib_core_repo(repo))
+
+
+def parse_optional_bool(raw: Any) -> bool | None:
+    """Parse an optional boolean query/JSON value (`None` or `'auto'` stays `None`)."""
+    if raw is None:
+        return None
+    if isinstance(raw, bool):
+        return raw
+    s = str(raw).strip().lower()
+    if not s or s == "auto":
+        return None
+    if s in ("1", "true", "yes", "on"):
+        return True
+    if s in ("0", "false", "no", "off"):
+        return False
+    return None
+
+
+MAX_INLINE_LAKE_MANIFEST_BYTES = 262_144
+MAX_FILE_LAKE_MANIFEST_BYTES = 2 * 1024 * 1024
+
+
+def manifest_requires_cslib(
+    lake_manifest: str | Path | dict[str, Any] | None,
+    *,
+    allow_filesystem: bool = False,
+) -> bool:
+    """Return True if a parsed `lake-manifest.json` dict, inline JSON string, or (when opted-in) local file requires `cslib`.
+
+    By default (`allow_filesystem=False`), only inline JSON dicts or JSON strings starting with `{`
+    (capped at 256 KiB) are inspected so untrusted network/MCP/REST callers can never probe or read
+    arbitrary server filesystem paths. Pass `allow_filesystem=True` only for trusted local CLI paths.
+    """
+    if lake_manifest is None:
+        return False
+    doc: Any = None
+    if isinstance(lake_manifest, dict):
+        doc = lake_manifest
+    elif isinstance(lake_manifest, Path):
+        if not allow_filesystem:
+            return False
+        p = lake_manifest
+        try:
+            if p.is_dir():
+                p = p / "lake-manifest.json"
+            if not p.is_file():
+                return False
+            st = p.stat()
+            if st.st_size > MAX_FILE_LAKE_MANIFEST_BYTES:
+                return False
+            with p.open("rb") as fh:
+                raw_bytes = fh.read(MAX_FILE_LAKE_MANIFEST_BYTES + 1)
+            if len(raw_bytes) > MAX_FILE_LAKE_MANIFEST_BYTES:
+                return False
+            doc = json.loads(raw_bytes.decode("utf-8", errors="replace"))
+        except Exception:
+            return False
+    elif isinstance(lake_manifest, str):
+        raw_str = lake_manifest.strip()
+        if not raw_str:
+            return False
+        if raw_str.startswith("{"):
+            if len(raw_str.encode("utf-8", errors="replace")) > MAX_INLINE_LAKE_MANIFEST_BYTES:
+                return False
+            try:
+                doc = json.loads(raw_str)
+            except Exception:
+                return False
+        elif allow_filesystem:
+            p = Path(raw_str)
+            try:
+                if p.is_dir():
+                    p = p / "lake-manifest.json"
+                if not p.is_file():
+                    return False
+                st = p.stat()
+                if st.st_size > MAX_FILE_LAKE_MANIFEST_BYTES:
+                    return False
+                with p.open("rb") as fh:
+                    raw_bytes = fh.read(MAX_FILE_LAKE_MANIFEST_BYTES + 1)
+                if len(raw_bytes) > MAX_FILE_LAKE_MANIFEST_BYTES:
+                    return False
+                doc = json.loads(raw_bytes.decode("utf-8", errors="replace"))
+            except Exception:
+                return False
+        else:
+            return False
+    else:
+        return False
+    if not isinstance(doc, dict):
+        return False
+    raw_pkgs = doc.get("packages")
+    if not isinstance(raw_pkgs, list):
+        return False
+    for item in raw_pkgs:
+        if not isinstance(item, dict):
+            continue
+        pkg = item.get("git") if isinstance(item.get("git"), dict) else (
+            item.get("path") if isinstance(item.get("path"), dict) else item
+        )
+        if not isinstance(pkg, dict):
+            continue
+        name = str(pkg.get("name") or item.get("name") or "").strip().strip("«»").lower()
+        url = str(pkg.get("url") or "").strip().lower().rstrip("/")
+        if name == "cslib" or url.endswith("github.com/leanprover/cslib") or url.endswith("github.com/leanprover/cslib.git"):
+            return True
+    return False
+
+
+def resolve_prefer_cslib(
+    prefer_cslib: bool | None = None,
+    *,
+    domain: str | None = None,
+    lake_manifest: str | Path | dict[str, Any] | None = None,
+    allow_filesystem: bool = False,
+    failed_code: str = "",
+    goal_statement: str = "",
+    diagnostic: str = "",
+) -> bool:
+    """Resolve whether CSLib should be boosted into the foundation core stack.
+
+    - Explicit `True`/`False` in `prefer_cslib` always wins.
+    - When `prefer_cslib is None` (auto): activates if `domain` is a CS/verification domain,
+      if inline `lake_manifest` (or local file when `allow_filesystem=True`) pins `cslib`,
+      or if proof context references `Cslib`.
+    """
+    if prefer_cslib is not None:
+        return bool(prefer_cslib)
+    if (domain or "").strip().lower() in CSLIB_BOOST_DOMAINS:
+        return True
+    if manifest_requires_cslib(lake_manifest, allow_filesystem=allow_filesystem):
+        return True
+    for blob in (failed_code, goal_statement, diagnostic):
+        if blob and _CSLIB_SOURCE_HINT_RE.search(blob):
+            return True
+    return False
 
 
 def _short_name(qname: str) -> str:
@@ -232,6 +387,7 @@ _MODULE_ROOT_TO_REPO: dict[str, str] = {
     "Lean": "leanprover/lean4",
     "Std": "leanprover/lean4",
     "Lake": "leanprover/lean4",
+    "Cslib": "leanprover/cslib",
     "Physlib": "leanprover-community/physlib",
     "TauCeti": "TauCetiProject/TauCeti",
     "PaperLib": "google-deepmind/formal-papers",
@@ -2966,6 +3122,8 @@ class GigaLeanLoogleEngine:
         kind: str | None = None,
         exclude_private: bool = False,
         prefer_mathlib: bool = False,
+        prefer_cslib: bool | None = None,
+        lake_manifest: str | Path | dict[str, Any] | None = None,
         sorry_free: bool = False,
         t0_only: bool = False,
         lean_version: str | None = None,
@@ -2977,6 +3135,20 @@ class GigaLeanLoogleEngine:
     ) -> list[dict[str, Any]]:
         """Run Loogle-syntax search using selective B-tree fast paths + multi-stage column-scoped FTS5."""
         self.ensure_db()
+        eff_prefer_cslib = resolve_prefer_cslib(
+            prefer_cslib, domain=domain, lake_manifest=lake_manifest, goal_statement=query
+        )
+        active_core_repos: set[str] = set()
+        if prefer_mathlib:
+            active_core_repos.update(MATHLIB_CORE_REPOS)
+        if eff_prefer_cslib:
+            active_core_repos.update(CSLIB_CORE_REPOS)
+        use_core_priority = bool(active_core_repos)
+
+        def _is_boosted_repo(r_name: str | None) -> bool:
+            return (bool(prefer_mathlib) and is_mathlib_core_repo(r_name)) or (
+                bool(eff_prefer_cslib) and is_cslib_core_repo(r_name)
+            )
         parsed = parse_loogle_query(query)
         compiled_concl = [_compile_pattern_spec(p) for p in parsed["conclusion_patterns"]]
         compiled_type = [_compile_pattern_spec(p) for p in parsed["type_patterns"]]
@@ -3124,8 +3296,8 @@ class GigaLeanLoogleEngine:
                         if timing_out is not None:
                             timing_out["db_ms"] = round((time.monotonic() - t_db_start) * 1000.0, 2)
                         return []
-                if prefer_mathlib and repo_id_filter is None:
-                    for core_name in MATHLIB_CORE_REPOS:
+                if use_core_priority and repo_id_filter is None:
+                    for core_name in sorted(active_core_repos):
                         cid = handle.repo_id_for(core_name)
                         if cid is not None and cid not in core_repo_ids:
                             core_repo_ids.append(cid)
@@ -3258,12 +3430,12 @@ class GigaLeanLoogleEngine:
                         if _count_verified_matches(stop_at=stop_target) >= stop_target:
                             btree_satisfied = True
 
-            # --- MULTI-STAGE COLUMN-SCOPED IMMUTABLE FTS5 ---
+            # --- MULTI-STAGE COLUMN-SCOPED IMMUTABLE FTS5 (when B-tree didn't satisfy, or core-priority found 0 core rows in lookup.db) ---
             need_core_fts_only = (
                 btree_satisfied
-                and prefer_mathlib
+                and use_core_priority
                 and not repo
-                and not any(is_mathlib_core_repo(str(r[5] or "")) for r in raw_rows)
+                and not any(_is_boosted_repo(str(r[5] or "")) for r in raw_rows)
             )
             if (not btree_satisfied) or need_core_fts_only:
                 # SQL WHERE filters ALWAYS enforce exact repo/kind/domain/sorry_free semantics.
@@ -3351,9 +3523,14 @@ class GigaLeanLoogleEngine:
                             finally:
                                 active_deadline = deadline_mono
 
-                        if prefer_mathlib and not repo and time.monotonic() < deadline_mono:
+                        if use_core_priority and not repo and time.monotonic() < deadline_mono:
                             core_cap = max(limit * 3, 25)
-                            for core_repo_name in ("leanprover-community/mathlib4", "leanprover/lean4"):
+                            fts_core_repos: list[str] = []
+                            if eff_prefer_cslib:
+                                fts_core_repos.append("leanprover/cslib")
+                            if prefer_mathlib:
+                                fts_core_repos.extend(("leanprover-community/mathlib4", "leanprover/lean4"))
+                            for core_repo_name in fts_core_repos:
                                 if time.monotonic() >= deadline_mono:
                                     break
                                 r_match = f'repo : "{core_repo_name}"'
@@ -3361,7 +3538,7 @@ class GigaLeanLoogleEngine:
                                     collect(f'name : ^"{qualified}" AND {r_match}', min(40, core_cap), exact_name=qualified)
                                 elif fts_expr:
                                     collect(f"({fts_expr}) AND {r_match}", min(80, core_cap))
-                                if need_core_fts_only and sum(1 for r in raw_rows if is_mathlib_core_repo(str(r[5] or ""))) >= limit:
+                                if need_core_fts_only and sum(1 for r in raw_rows if _is_boosted_repo(str(r[5] or ""))) >= limit:
                                     break
 
                         if not need_core_fts_only:
@@ -3511,6 +3688,8 @@ class GigaLeanLoogleEngine:
                     continue
                 rec["is_mathlib_core"] = is_mathlib_core_repo(rec.get("repo"))
                 rec["type_match_mode"] = "syntactic_header"
+                rec["is_cslib_core"] = is_cslib_core_repo(rec.get("repo"))
+                rec["is_foundation_core"] = bool(rec["is_mathlib_core"] or (eff_prefer_cslib and rec["is_cslib_core"]))
                 scored.append((sc, rec))
 
             # Batch-enrich candidates with real T3/T0 assurance status, apply soft T0 boost,
@@ -3532,9 +3711,12 @@ class GigaLeanLoogleEngine:
                 exact_q = bool(qualified and hit["name"] == qualified)
                 exact_s = bool(short_exact and (hit["name"] == short_exact or hit["name"].endswith("." + short_exact)))
                 challenge = (exact_q or exact_s) and "ComparatorChallenges" in hit["path"].split("/")[:-1]
-                # Public declarations rank ahead of private homonyms; when prefer_mathlib=True,
-                # directly importable Mathlib/Lean core lemmas always rank ahead of community repos.
-                core_first = (not hit.get("is_mathlib_core", False)) if prefer_mathlib else False
+                # Public declarations rank ahead of private homonyms; when prefer_mathlib / prefer_cslib
+                # is active, directly importable foundation lemmas rank ahead of community repos.
+                is_boosted = (prefer_mathlib and hit.get("is_mathlib_core", False)) or (
+                    eff_prefer_cslib and hit.get("is_cslib_core", False)
+                )
+                core_first = (not is_boosted) if use_core_priority else False
                 return (core_first, not exact_q, not exact_s, hit["is_private"], challenge, -score, len(hit["type_sig"]), hit["name"])
 
             scored.sort(key=rank)
@@ -3581,6 +3763,8 @@ class GigaLeanLoogleEngine:
         include_compiled: bool = True,
         exclude_private: bool = False,
         prefer_mathlib: bool = False,
+        prefer_cslib: bool | None = None,
+        lake_manifest: str | Path | dict[str, Any] | None = None,
         sorry_free: bool = False,
         t0_only: bool = False,
         lean_version: str | None = None,
@@ -3592,6 +3776,9 @@ class GigaLeanLoogleEngine:
     ) -> dict[str, Any]:
         """Hybrid Loogle search combining local declaration index, local compiled `.olean` types, and optional upstream Loogle."""
         q = query.strip()
+        eff_prefer_cslib = resolve_prefer_cslib(
+            prefer_cslib, domain=domain, lake_manifest=lake_manifest, goal_statement=q
+        )
         stats = self.index_stats()
         active_snap = stats.get("snapshot_id")
         if snapshot_id and active_snap and snapshot_id != active_snap:
@@ -3603,6 +3790,7 @@ class GigaLeanLoogleEngine:
                 "query": q,
                 "parsed": parse_loogle_query(q),
                 "snapshot_id": stats.get("snapshot_id"),
+                "prefer_cslib": eff_prefer_cslib,
                 "sorry_free": bool(sorry_free),
                 "t0_only": bool(t0_only),
                 "deduplicated": bool(deduplicate),
@@ -3630,7 +3818,7 @@ class GigaLeanLoogleEngine:
         dedup_stats: dict[str, int] = {}
 
         def _search_compiled() -> list[dict[str, Any]]:
-            if not include_compiled or domain:
+            if not include_compiled:
                 return []
             with self.snapshots.acquire() as handle:
                 if handle.compiled_types_pool is None:
@@ -3638,9 +3826,11 @@ class GigaLeanLoogleEngine:
                 return CompiledTypeIndex(pool=handle.compiled_types_pool).search(
                     q,
                     repo=repo,
+                    domain=domain,
                     kind=kind,
                     exclude_private=exclude_private,
                     prefer_mathlib=prefer_mathlib,
+                    prefer_cslib=eff_prefer_cslib,
                     sorry_free=sorry_free,
                     lean_version=lean_version,
                     commit_sha=commit_sha,
@@ -3660,6 +3850,7 @@ class GigaLeanLoogleEngine:
                     kind=kind,
                     exclude_private=exclude_private,
                     prefer_mathlib=prefer_mathlib,
+                    prefer_cslib=eff_prefer_cslib,
                     sorry_free=sorry_free,
                     t0_only=t0_only,
                     lean_version=lean_version,
@@ -3682,6 +3873,7 @@ class GigaLeanLoogleEngine:
                 kind=kind,
                 exclude_private=exclude_private,
                 prefer_mathlib=prefer_mathlib,
+                prefer_cslib=eff_prefer_cslib,
                 sorry_free=sorry_free,
                 t0_only=t0_only,
                 lean_version=lean_version,
@@ -3746,6 +3938,11 @@ class GigaLeanLoogleEngine:
                 continue
             h_copy = dict(h)
             h_copy.setdefault("is_mathlib_core", is_mathlib_core_repo(h_copy.get("repo")))
+            h_copy.setdefault("is_cslib_core", is_cslib_core_repo(h_copy.get("repo")))
+            h_copy.setdefault(
+                "is_foundation_core",
+                bool(h_copy.get("is_mathlib_core") or (eff_prefer_cslib and h_copy.get("is_cslib_core"))),
+            )
             loogle_hits.append(h_copy)
         if loogle_hits:
             from .t0_corpus import enrich_hits_with_assurance
@@ -3767,9 +3964,14 @@ class GigaLeanLoogleEngine:
             merged.append(hit)
             return True
 
-        if prefer_mathlib:
-            local_core = [h for h in local_hits if h.get("is_mathlib_core")]
-            local_ext = [h for h in local_hits if not h.get("is_mathlib_core")]
+        def _is_boosted_hit(hit: dict[str, Any]) -> bool:
+            return (bool(prefer_mathlib) and bool(hit.get("is_mathlib_core"))) or (
+                bool(eff_prefer_cslib) and bool(hit.get("is_cslib_core"))
+            )
+
+        if prefer_mathlib or eff_prefer_cslib:
+            local_core = [h for h in local_hits if _is_boosted_hit(h)]
+            local_ext = [h for h in local_hits if not _is_boosted_hit(h)]
             li, ui = 0, 0
             while len(merged) < limit and (li < len(local_core) or ui < len(loogle_hits)):
                 for _ in range(2):
@@ -3818,6 +4020,7 @@ class GigaLeanLoogleEngine:
             "query": q,
             "parsed": parse_loogle_query(q),
             "snapshot_id": stats.get("snapshot_id"),
+            "prefer_cslib": eff_prefer_cslib,
             "sorry_free": bool(sorry_free),
             "t0_only": bool(t0_only),
             "deduplicated": bool(deduplicate),
@@ -3844,6 +4047,8 @@ class GigaLeanLoogleEngine:
         include_compiled: bool = True,
         exclude_private: bool = True,
         prefer_mathlib: bool = True,
+        prefer_cslib: bool | None = None,
+        lake_manifest: str | Path | dict[str, Any] | None = None,
         sorry_free: bool = False,
         t0_only: bool = False,
         lean_version: str | None = None,
@@ -3854,7 +4059,7 @@ class GigaLeanLoogleEngine:
         merged_limit: int = 12,
         timing_out: dict[str, float] | None = None,
     ) -> dict[str, Any]:
-        """Run up to 16 type-search queries in one RPC with deduplicated, Mathlib-prioritized merging."""
+        """Run up to 16 type-search queries in one RPC with deduplicated, foundation-prioritized merging."""
         if not isinstance(queries, list) or not queries:
             raise ValueError("queries must be a non-empty list of query strings")
         if len(queries) > 16:
@@ -3873,6 +4078,9 @@ class GigaLeanLoogleEngine:
             raise ValueError("queries must contain at least one non-empty query string")
 
         self.ensure_db()
+        eff_prefer_cslib = resolve_prefer_cslib(
+            prefer_cslib, domain=domain, lake_manifest=lake_manifest, goal_statement="\n".join(clean_queries)
+        )
         stats = self.index_stats()
         active_snap = stats.get("snapshot_id")
         if snapshot_id and active_snap and snapshot_id != active_snap:
@@ -3893,6 +4101,7 @@ class GigaLeanLoogleEngine:
                 include_compiled=include_compiled,
                 exclude_private=exclude_private,
                 prefer_mathlib=prefer_mathlib,
+                prefer_cslib=eff_prefer_cslib,
                 sorry_free=sorry_free,
                 t0_only=t0_only,
                 lean_version=lean_version,
@@ -3931,7 +4140,10 @@ class GigaLeanLoogleEngine:
 
         def _merge_key(item: tuple[int, dict[str, Any]]) -> tuple:
             idx, h = item
-            core_rank = 0 if (prefer_mathlib and h.get("is_mathlib_core")) else 1
+            is_boosted = (prefer_mathlib and h.get("is_mathlib_core")) or (
+                eff_prefer_cslib and h.get("is_cslib_core")
+            )
+            core_rank = 0 if is_boosted else 1
             t0_rank = 0 if h.get("t0_verified") else (1 if h.get("assurance_level") == "T3-transitive-clean" else 2)
             sf_rank = 0 if h.get("sorry_free") is True else 1
             pub_rank = 0 if not h.get("is_private") else 1
@@ -3939,6 +4151,10 @@ class GigaLeanLoogleEngine:
 
         ranked = [h for _, h in sorted(enumerate(flat_hits), key=_merge_key)][:final_limit]
         mathlib_count = sum(1 for h in ranked if h.get("is_mathlib_core"))
+        cslib_count = sum(1 for h in ranked if h.get("is_cslib_core"))
+        foundation_count = sum(
+            1 for h in ranked if h.get("is_mathlib_core") or (eff_prefer_cslib and h.get("is_cslib_core"))
+        )
         db_ms = round((time.monotonic() - t0) * 1000.0, 2)
         if timing_out is not None:
             timing_out["db_ms"] = db_ms
@@ -3948,13 +4164,16 @@ class GigaLeanLoogleEngine:
             "snapshot_id": active_snap,
             "query_count": len(clean_queries),
             "prefer_mathlib": bool(prefer_mathlib),
+            "prefer_cslib": eff_prefer_cslib,
             "exclude_private": bool(exclude_private),
             "sorry_free": bool(sorry_free),
             "t0_only": bool(t0_only),
             "count": len(ranked),
             "merged_count": len(ranked),
             "mathlib_core_count": mathlib_count,
-            "external_count": len(ranked) - mathlib_count,
+            "cslib_core_count": cslib_count,
+            "foundation_core_count": foundation_count,
+            "external_count": len(ranked) - foundation_count,
             "db_ms": db_ms,
             "merged_hits": ranked,
             "results": per_results,
