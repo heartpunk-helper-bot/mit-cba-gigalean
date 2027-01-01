@@ -36,14 +36,16 @@ def batch_paths_by_size(
     return batches
 
 
-def _git(root: Path, *args: str, env: dict[str, str] | None = None) -> subprocess.CompletedProcess[str]:
+def _git(
+    root: Path, *args: str, env: dict[str, str] | None = None, check: bool = True
+) -> subprocess.CompletedProcess[str]:
     res = subprocess.run(
         ["git", "-c", "credential.helper=", "-C", str(root), *args],
         capture_output=True,
         text=True,
         env=env,
     )
-    if res.returncode != 0:
+    if check and res.returncode != 0:
         raise RuntimeError(f"git {' '.join(args)} failed: {res.stderr.strip()}")
     return res
 

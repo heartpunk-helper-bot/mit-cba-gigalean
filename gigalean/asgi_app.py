@@ -62,13 +62,17 @@ from .clm_bridge import DEFAULT_LEAN_TOOLCHAIN
 from .spec_alignment import audit_statement_alignment
 from .t0_corpus import (
     assurance_rank_boost,
+    claim_t0_projects,
     enrich_hits_with_assurance,
+    get_verified_cone_hashes,
     list_base_pools,
     query_cone_receipt,
     query_file_t0,
     query_t0_coverage,
     record_cone_receipts,
     record_project_runs_batch,
+    release_t0_project_leases,
+    renew_t0_project_leases,
     resolve_t0_receipts_db_path,
     select_unverified_t0_work_queue,
     validate_receipt_soundness,
@@ -163,6 +167,8 @@ class TieredRateLimiter:
             "/api/v1/spec-audit",
             "/api/v1/translate",
             "/api/v1/decls/batch",
+            "/api/v1/typesearch",
+            "/api/v1/loogle",
             "/api/v1/typesearch/batch",
             "/api/v1/loogle/batch",
             "/api/v1/search/hybrid",
@@ -547,7 +553,13 @@ class ProductionGigaLeanRuntime:
         self._trending_cache: tuple[float, float, dict[str, Any], frozenset[str]] | None = None
         self._ts_stats_cache: dict[bool, tuple[float, dict[str, Any]]] = {}
         self._t0_coverage_cache: dict[tuple[str, str, str, int], tuple[float, dict[str, Any]]] = {}
+        self._t0_coverage_stale: set[tuple[str, str, str, int]] = set()
+        self._t0_coverage_refreshing: set[tuple[str, str, str, int]] = set()
         self._t0_coverage_lock = threading.Lock()
+        self._t0_queue_cache: dict[tuple[Any, ...], tuple[float, list[dict[str, Any]]]] = {}
+        self._t0_queue_stale: set[tuple[Any, ...]] = set()
+        self._t0_queue_refreshing: set[tuple[Any, ...]] = set()
+        self._t0_queue_lock = threading.Lock()
         self.rate_limiter = TieredRateLimiter()
         self.decl_autosync = DeclAutoSyncManager(self.repo_root, self.core.loogle.db_path)
         self._mcp_info_bytes = self._encode_json(
@@ -751,39 +763,263 @@ class ProductionGigaLeanRuntime:
         out["auto_sync"] = self.decl_autosync.status()
         return out
 
+    def _t0_coverage_swr_sec(self) -> float:
+        try:
+            return max(0.0, float(os.environ.get("GIGALEAN_T0_COVERAGE_SWR_SEC", "0")))
+        except ValueError:
+            return 0.0
+
+    def _t0_queue_swr_sec(self) -> float:
+        raw = os.environ.get("GIGALEAN_T0_QUEUE_SWR_SEC")
+        if raw is None or raw.strip() == "":
+            return self._t0_coverage_swr_sec()
+        try:
+            return max(0.0, float(raw))
+        except ValueError:
+            return self._t0_coverage_swr_sec()
+
     def invalidate_t0_coverage_cache(self) -> None:
-        """Clear cached `/api/v1/t0/coverage` snapshots after new T0 receipts land."""
+        """Clear or mark stale cached `/api/v1/t0/coverage` and `/api/v1/t0/queue` snapshots after new T0 writes."""
+        cov_swr = self._t0_coverage_swr_sec()
+        stale = getattr(self, "_t0_coverage_stale", None)
+        if stale is None:
+            stale = set()
+            self._t0_coverage_stale = stale
         with self._t0_coverage_lock:
-            self._t0_coverage_cache.clear()
+            if cov_swr > 0.0:
+                stale.update(self._t0_coverage_cache.keys())
+            else:
+                self._t0_coverage_cache.clear()
+                stale.clear()
+
+        q_swr = self._t0_queue_swr_sec()
+        q_stale = getattr(self, "_t0_queue_stale", None)
+        if q_stale is None:
+            q_stale = set()
+            self._t0_queue_stale = q_stale
+        with self._t0_queue_lock:
+            if q_swr > 0.0:
+                q_stale.update(self._t0_queue_cache.keys())
+            else:
+                self._t0_queue_cache.clear()
+                q_stale.clear()
+
+    def t0_queue_cached(
+        self,
+        *,
+        limit: int = 200,
+        min_unverified_files: int = 1,
+        toolchain: str | None = None,
+        prefer_warmed_pools: bool = True,
+        shard_index: int | None = None,
+        shard_count: int = 1,
+        priority_lane: int | None = None,
+        max_priority_lane: int | None = None,
+        min_project_files: int | None = None,
+        max_project_files: int | None = None,
+        skip_failed_same_sha: bool = True,
+    ) -> list[dict[str, Any]]:
+        """Cache `/api/v1/t0/queue` in RAM (default 30s TTL) with single-flight locking and optional SWR."""
+        try:
+            ttl = max(0.0, float(os.environ.get("GIGALEAN_T0_QUEUE_CACHE_TTL_SEC", "30")))
+        except ValueError:
+            ttl = 30.0
+        swr = self._t0_queue_swr_sec()
+        max_stale = max(ttl * 5.0, 300.0)
+        t3_p = resolve_t3_db_path(self.repo_root)
+        t0_p = resolve_t0_receipts_db_path(self.repo_root, t3_db_path=t3_p)
+        analytics_p = resolve_analytics_db_path(self.repo_root)
+        repos_json_p = self.repo_root / "api" / "repos.json"
+        key = (
+            str(t3_p),
+            str(t0_p),
+            str(analytics_p),
+            str(repos_json_p),
+            int(limit),
+            int(min_unverified_files),
+            toolchain or "",
+            bool(prefer_warmed_pools),
+            shard_index,
+            int(shard_count),
+            priority_lane,
+            max_priority_lane,
+            min_project_files,
+            max_project_files,
+            bool(skip_failed_same_sha),
+        )
+
+        q_stale = getattr(self, "_t0_queue_stale", None)
+        if q_stale is None:
+            q_stale = set()
+            self._t0_queue_stale = q_stale
+        q_refreshing = getattr(self, "_t0_queue_refreshing", None)
+        if q_refreshing is None:
+            q_refreshing = set()
+            self._t0_queue_refreshing = q_refreshing
+
+        def _store_locked(fresh_val: list[dict[str, Any]]) -> None:
+            if len(self._t0_queue_cache) >= 256 and key not in self._t0_queue_cache:
+                oldest_k = min(self._t0_queue_cache.items(), key=lambda kv: kv[1][0])[0]
+                self._t0_queue_cache.pop(oldest_k, None)
+                q_stale.discard(oldest_k)
+            self._t0_queue_cache[key] = (time.monotonic(), fresh_val)
+            q_stale.discard(key)
+
+        def _spawn_bg_refresh() -> None:
+            def _worker() -> None:
+                try:
+                    fresh = select_unverified_t0_work_queue(
+                        t3_p,
+                        t0_p,
+                        limit=limit,
+                        min_unverified_files=min_unverified_files,
+                        toolchain=toolchain,
+                        prefer_warmed_pools=prefer_warmed_pools,
+                        shard_index=shard_index,
+                        shard_count=shard_count,
+                        analytics_db_path=analytics_p,
+                        repos_json_path=repos_json_p,
+                        priority_lane=priority_lane,
+                        max_priority_lane=max_priority_lane,
+                        min_project_files=min_project_files,
+                        max_project_files=max_project_files,
+                        skip_failed_same_sha=skip_failed_same_sha,
+                    )
+                    with self._t0_queue_lock:
+                        _store_locked(fresh)
+                except Exception:
+                    pass
+                finally:
+                    with self._t0_queue_lock:
+                        q_refreshing.discard(key)
+
+            t = threading.Thread(target=_worker, daemon=True, name="t0-queue-swr")
+            t.start()
+
+        now = time.monotonic()
+        if ttl > 0.0:
+            with self._t0_queue_lock:
+                cached = self._t0_queue_cache.get(key)
+                if cached is not None:
+                    age = now - cached[0]
+                    is_stale = key in q_stale
+                    if age < ttl and not is_stale:
+                        return list(cached[1])
+                    if swr > 0.0 and age < max_stale:
+                        if age >= swr and key not in q_refreshing:
+                            q_refreshing.add(key)
+                            _spawn_bg_refresh()
+                        return list(cached[1])
+
+        with self._t0_queue_lock:
+            now = time.monotonic()
+            if ttl > 0.0:
+                cached = self._t0_queue_cache.get(key)
+                if cached is not None:
+                    age = now - cached[0]
+                    is_stale = key in q_stale
+                    if age < ttl and not is_stale:
+                        return list(cached[1])
+                    if swr > 0.0 and age < max_stale:
+                        if age >= swr and key not in q_refreshing:
+                            q_refreshing.add(key)
+                            _spawn_bg_refresh()
+                        return list(cached[1])
+            fresh = select_unverified_t0_work_queue(
+                t3_p,
+                t0_p,
+                limit=limit,
+                min_unverified_files=min_unverified_files,
+                toolchain=toolchain,
+                prefer_warmed_pools=prefer_warmed_pools,
+                shard_index=shard_index,
+                shard_count=shard_count,
+                analytics_db_path=analytics_p,
+                repos_json_path=repos_json_p,
+                priority_lane=priority_lane,
+                max_priority_lane=max_priority_lane,
+                min_project_files=min_project_files,
+                max_project_files=max_project_files,
+                skip_failed_same_sha=skip_failed_same_sha,
+            )
+            if ttl > 0.0:
+                _store_locked(fresh)
+            return list(fresh)
 
     def t0_coverage_cached(self, *, top_pools: int = 20) -> dict[str, Any]:
-        """Cache `/api/v1/t0/coverage` in RAM (default 60s TTL) with single-flight locking."""
+        """Cache `/api/v1/t0/coverage` in RAM (default 60s TTL) with optional stale-while-revalidate."""
         try:
             ttl = max(0.0, float(os.environ.get("GIGALEAN_T0_COVERAGE_CACHE_TTL_SEC", "60")))
         except ValueError:
             ttl = 60.0
+        swr = self._t0_coverage_swr_sec()
+        max_stale = max(ttl * 5.0, 300.0)
         t3_p = resolve_t3_db_path(self.repo_root)
         t0_p = resolve_t0_receipts_db_path(self.repo_root, t3_db_path=t3_p)
         analytics_p = resolve_analytics_db_path(self.repo_root)
         key = (str(t3_p), str(t0_p), str(analytics_p), int(top_pools))
 
+        stale = getattr(self, "_t0_coverage_stale", None)
+        if stale is None:
+            stale = set()
+            self._t0_coverage_stale = stale
+        refreshing = getattr(self, "_t0_coverage_refreshing", None)
+        if refreshing is None:
+            refreshing = set()
+            self._t0_coverage_refreshing = refreshing
+
+        def _spawn_bg_refresh() -> None:
+            def _worker() -> None:
+                try:
+                    fresh = query_t0_coverage(t3_p, t0_p, analytics_db_path=analytics_p, top_pools=top_pools)
+                    with self._t0_coverage_lock:
+                        if len(self._t0_coverage_cache) >= 16:
+                            self._t0_coverage_cache.clear()
+                        self._t0_coverage_cache[key] = (time.monotonic(), fresh)
+                        stale.discard(key)
+                except Exception:
+                    pass
+                finally:
+                    with self._t0_coverage_lock:
+                        refreshing.discard(key)
+
+            t = threading.Thread(target=_worker, daemon=True, name="t0-coverage-swr")
+            t.start()
+
         now = time.monotonic()
         if ttl > 0.0:
-            cached = self._t0_coverage_cache.get(key)
-            if cached is not None and (now - cached[0]) < ttl:
-                return dict(cached[1])
+            with self._t0_coverage_lock:
+                cached = self._t0_coverage_cache.get(key)
+                if cached is not None:
+                    age = now - cached[0]
+                    is_stale = key in stale
+                    if age < ttl and not is_stale:
+                        return dict(cached[1])
+                    if swr > 0.0 and age < max_stale:
+                        if age >= swr and key not in refreshing:
+                            refreshing.add(key)
+                            _spawn_bg_refresh()
+                        return dict(cached[1])
 
         with self._t0_coverage_lock:
             now = time.monotonic()
             if ttl > 0.0:
                 cached = self._t0_coverage_cache.get(key)
-                if cached is not None and (now - cached[0]) < ttl:
-                    return dict(cached[1])
+                if cached is not None:
+                    age = now - cached[0]
+                    if age < ttl and key not in stale:
+                        return dict(cached[1])
+                    if swr > 0.0 and age < max_stale:
+                        if age >= swr and key not in refreshing:
+                            refreshing.add(key)
+                            _spawn_bg_refresh()
+                        return dict(cached[1])
             fresh = query_t0_coverage(t3_p, t0_p, analytics_db_path=analytics_p, top_pools=top_pools)
             if ttl > 0.0:
                 if len(self._t0_coverage_cache) >= 16:
                     self._t0_coverage_cache.clear()
                 self._t0_coverage_cache[key] = (time.monotonic(), fresh)
+                stale.discard(key)
             return dict(fresh)
 
     def search_fast(
@@ -1175,7 +1411,15 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             norm_path = path.rstrip("/")
             if norm_path == "/api/v1/t0/replay":
                 body_limit = T0_REPLAY_MAX_POST_BYTES
-            elif norm_path in {"/api/v1/t0/receipts", "/api/v1/t0/project-runs", "/api/v1/vbm/register", "/api/v1/vbm/blocks"}:
+            elif norm_path in {
+                "/api/v1/t0/receipts",
+                "/api/v1/t0/project-runs",
+                "/api/v1/t0/claim",
+                "/api/v1/t0/release",
+                "/api/v1/t0/cones/verified-check",
+                "/api/v1/vbm/register",
+                "/api/v1/vbm/blocks",
+            }:
                 body_limit = T0_MAX_POST_BYTES
             else:
                 body_limit = MAX_POST_BYTES
@@ -1234,6 +1478,73 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     await _send_bytes(send, 202, b"", b"application/json", b"no-store", head_only=True)
                     return
                 await _send_bytes(send, 200, runtime._encode_json(resp))
+                return
+
+            if norm_path in {"/api/v1/typesearch", "/api/v1/loogle"}:
+                if not isinstance(payload, dict):
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": "Expected JSON object with 'query' (or 'q')."}),
+                    )
+                    return
+                ts_q = str(payload.get("query") or payload.get("q") or "").strip()
+                if not ts_q:
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": "Missing required field 'query' (or 'q')."}),
+                    )
+                    return
+                if len(ts_q) > MAX_QUERY_CHARS:
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": f"Query too long (max {MAX_QUERY_CHARS} chars)."}),
+                    )
+                    return
+                inc_ts = payload.get("include_upstream")
+                if inc_ts is None:
+                    inc_ts = payload.get("include_loogle", True)
+                try:
+                    res = await asyncio.to_thread(
+                        runtime.core.env.type_search,
+                        ts_q,
+                        repo=payload.get("repo"),
+                        domain=payload.get("domain"),
+                        kind=payload.get("kind"),
+                        exclude_private=bool(payload.get("exclude_private", False)),
+                        prefer_mathlib=bool(payload.get("prefer_mathlib", False)),
+                        prefer_cslib=parse_optional_bool(payload.get("prefer_cslib")),
+                        lake_manifest=payload.get("lake_manifest"),
+                        sorry_free=bool(payload.get("sorry_free", True)),
+                        t0_only=bool(payload.get("t0_only", False)),
+                        lean_version=payload.get("lean_version"),
+                        commit_sha=payload.get("commit_sha"),
+                        snapshot_id=payload.get("snapshot_id"),
+                        include_upstream=bool(inc_ts),
+                        include_compiled=bool(payload.get("include_compiled", True)),
+                        deduplicate=bool(payload.get("deduplicate", True)),
+                        limit=_clamp_int(str(payload.get("limit") or 25), 25, 1, MAX_LIMIT),
+                        timing_out=req_timing,
+                    )
+                except StaleSnapshotError as exc:
+                    await _send_bytes(
+                        send,
+                        409,
+                        runtime._encode_json(
+                            {
+                                **read_error("stale_snapshot"),
+                                "active_snapshot_id": exc.active_snapshot_id,
+                            }
+                        ),
+                    )
+                    return
+                except ValueError as exc:
+                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": str(exc)}))
+                    return
+                req_timing["db_ms"] = float(res.get("db_ms") or 0.0)
+                await _send_bytes(send, 200, runtime._encode_json(res), cache_control=b"no-store")
                 return
 
             if norm_path in {"/api/v1/typesearch/batch", "/api/v1/loogle/batch"}:
@@ -1330,6 +1641,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         commit_sha=payload.get("commit_sha"),
                         snapshot_id=payload.get("snapshot_id"),
                         include_upstream=bool(payload.get("include_upstream", False)),
+                        include_compiled=bool(payload.get("include_compiled", True)),
+                        deduplicate=bool(payload.get("deduplicate", True)),
                         limit=_clamp_int(str(payload.get("limit") or 12), 12, 1, MAX_LIMIT),
                         paper_limit=_clamp_int(str(payload.get("paper_limit") or 6), 6, 1, 50),
                         timing_out=req_timing,
@@ -1385,6 +1698,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         commit_sha=payload.get("commit_sha"),
                         snapshot_id=payload.get("snapshot_id"),
                         include_upstream=bool(payload.get("include_upstream", False)),
+                        include_compiled=bool(payload.get("include_compiled", True)),
+                        deduplicate=bool(payload.get("deduplicate", True)),
                         limit_per_query=_clamp_int(str(payload.get("limit_per_query") or 4), 4, 1, 50),
                         merged_limit=_clamp_int(str(payload.get("merged_limit") or 8), 8, 1, MAX_LIMIT),
                         timing_out=req_timing,
@@ -1568,6 +1883,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     t3_p = resolve_t3_db_path(runtime.repo_root)
                     t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
                     db_stats = record_cone_receipts(t0_p, accepted_rows) if accepted_rows else {"inserted": 0, "updated": 0, "preserved_verified": 0}
+                    if accepted_rows:
+                        renew_t0_project_leases(t0_p, (r.get("source_repo") or "" for r in accepted_rows), lease_sec=3600)
                     return {
                         "ok": True,
                         "accepted": len(accepted_rows),
@@ -1578,7 +1895,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     }
 
                 ingest_res = await asyncio.to_thread(_ingest_batch)
-                if int(ingest_res.get("accepted") or 0) > 0:
+                if int(ingest_res.get("inserted") or 0) > 0 or int(ingest_res.get("updated") or 0) > 0:
                     runtime.invalidate_t0_coverage_cache()
                 await _send_bytes(send, 200, runtime._encode_json(ingest_res), cache_control=b"no-store")
                 return
@@ -1625,12 +1942,221 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 def _record_runs() -> dict[str, Any]:
                     t3_p = resolve_t3_db_path(runtime.repo_root)
                     t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
-                    return record_project_runs_batch(t0_p, raw_runs)
+                    res_runs = record_project_runs_batch(t0_p, raw_runs)
+                    release_t0_project_leases(
+                        t0_p,
+                        [
+                            (str(r.get("repo") or ""), str(r.get("project_root") or ""))
+                            for r in raw_runs
+                            if isinstance(r, dict) and r.get("repo")
+                        ],
+                    )
+                    return res_runs
 
                 run_stats = await asyncio.to_thread(_record_runs)
                 if int(run_stats.get("accepted") or 0) > 0:
                     runtime.invalidate_t0_coverage_cache()
                 await _send_bytes(send, 200, runtime._encode_json({"ok": True, **run_stats}), cache_control=b"no-store")
+                return
+
+            if norm_path == "/api/v1/t0/claim":
+                worker_keys = {
+                    k.strip()
+                    for k in (
+                        os.environ.get("GIGALEAN_T0_WORKER_KEYS", "")
+                        + ","
+                        + os.environ.get("GIGALEAN_API_KEYS", "")
+                    ).split(",")
+                    if k.strip()
+                }
+                presented_key = (header_api_key or req_bearer).strip()
+                if not worker_keys or not presented_key or presented_key not in worker_keys:
+                    await _send_bytes(
+                        send,
+                        401,
+                        runtime._encode_json({"ok": False, "error": "Unauthorized: valid worker API key required for T0 claim."}),
+                    )
+                    return
+                if not isinstance(payload, dict):
+                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": "Expected JSON object."}))
+                    return
+                w_id = str(payload.get("worker_id") or "").strip() or "worker"
+                limit_c = _clamp_int(payload.get("limit"), 20, 1, 250)
+                lease_s = _clamp_int(payload.get("lease_sec"), 3600, 120, 28800)
+                tc_c = (str(payload.get("toolchain") or "")).strip() or None
+                pref_warm_c = bool(payload.get("prefer_warmed_pools", True))
+                sh_cnt_c = _clamp_int(payload.get("shard_count"), 1, 1, 128)
+                raw_sh_idx = payload.get("shard_index")
+                sh_idx_c = _clamp_int(raw_sh_idx, 0, 0, max(0, sh_cnt_c - 1)) if raw_sh_idx is not None and str(raw_sh_idx).strip() != "" else None
+                raw_pl_c = payload.get("priority_lane")
+                pl_c = _clamp_int(raw_pl_c, 0, 0, 3) if raw_pl_c is not None and str(raw_pl_c).strip() != "" else None
+                raw_mpl_c = payload.get("max_priority_lane")
+                mpl_c = _clamp_int(raw_mpl_c, 2, 0, 3) if raw_mpl_c is not None and str(raw_mpl_c).strip() != "" else None
+                raw_minf_c = payload.get("min_project_files")
+                minf_c = _clamp_int(raw_minf_c, 1, 1, 1000000) if raw_minf_c is not None and str(raw_minf_c).strip() != "" else None
+                raw_maxf_c = payload.get("max_project_files")
+                maxf_c = _clamp_int(raw_maxf_c, 2000, 1, 1000000) if raw_maxf_c is not None and str(raw_maxf_c).strip() != "" else None
+                only_repo_c = (str(payload.get("repo") or "")).strip() or None
+                only_pr_c = payload.get("project_root")
+                only_pr_norm = (
+                    ("" if str(only_pr_c).strip() == "." else str(only_pr_c).strip("/"))
+                    if only_pr_c is not None
+                    else None
+                )
+                skip_failed_c = not bool(payload.get("include_failed", False))
+                include_streaming_c = bool(payload.get("include_active_streaming", False))
+
+                def _do_claim() -> list[dict[str, Any]]:
+                    t3_p = resolve_t3_db_path(runtime.repo_root)
+                    t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
+                    cand_limit = 5000 if (only_repo_c or limit_c >= 50) else max(1000, limit_c * 25)
+                    cands = runtime.t0_queue_cached(
+                        limit=min(5000, cand_limit),
+                        min_unverified_files=1,
+                        toolchain=tc_c,
+                        prefer_warmed_pools=pref_warm_c,
+                        shard_index=sh_idx_c,
+                        shard_count=sh_cnt_c,
+                        priority_lane=pl_c,
+                        max_priority_lane=mpl_c,
+                        min_project_files=minf_c,
+                        max_project_files=maxf_c,
+                        skip_failed_same_sha=skip_failed_c,
+                    )
+                    if only_repo_c:
+                        matched = [
+                            it
+                            for it in cands
+                            if str(it.get("repo") or "").lower() == only_repo_c.lower()
+                            and (only_pr_norm is None or str(it.get("project_root") or "").strip("/") == only_pr_norm)
+                        ]
+                        if not matched and len(cands) >= 5000:
+                            full_q = select_unverified_t0_work_queue(
+                                t3_p,
+                                t0_p,
+                                analytics_db_path=resolve_analytics_db_path(runtime.repo_root),
+                                limit=200000,
+                                min_unverified_files=1,
+                                toolchain=tc_c,
+                                prefer_warmed_pools=pref_warm_c,
+                                shard_index=sh_idx_c,
+                                shard_count=sh_cnt_c,
+                                priority_lane=pl_c,
+                                max_priority_lane=mpl_c,
+                                min_project_files=minf_c,
+                                max_project_files=maxf_c,
+                                skip_failed_same_sha=skip_failed_c,
+                            )
+                            matched = [
+                                it
+                                for it in full_q
+                                if str(it.get("repo") or "").lower() == only_repo_c.lower()
+                                and (only_pr_norm is None or str(it.get("project_root") or "").strip("/") == only_pr_norm)
+                            ]
+                        cands = matched
+                        if include_streaming_c:
+                            return cands[:limit_c]
+                    return claim_t0_projects(
+                        t0_p,
+                        cands,
+                        worker_id=w_id,
+                        limit=limit_c,
+                        lease_sec=lease_s,
+                        include_active_streaming=include_streaming_c,
+                    )
+
+                claimed = await asyncio.to_thread(_do_claim)
+                await _send_bytes(
+                    send,
+                    200,
+                    runtime._encode_json({"ok": True, "count": len(claimed), "worker_id": w_id, "queue": claimed}),
+                    cache_control=b"no-store",
+                )
+                return
+
+            if norm_path == "/api/v1/t0/release":
+                worker_keys = {
+                    k.strip()
+                    for k in (
+                        os.environ.get("GIGALEAN_T0_WORKER_KEYS", "")
+                        + ","
+                        + os.environ.get("GIGALEAN_API_KEYS", "")
+                    ).split(",")
+                    if k.strip()
+                }
+                presented_key = (header_api_key or req_bearer).strip()
+                if not worker_keys or not presented_key or presented_key not in worker_keys:
+                    await _send_bytes(
+                        send,
+                        401,
+                        runtime._encode_json({"ok": False, "error": "Unauthorized: valid worker API key required for T0 release."}),
+                    )
+                    return
+                if not isinstance(payload, dict) or not isinstance(payload.get("projects"), list):
+                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": "Expected JSON object with 'projects' list."}))
+                    return
+                w_id = str(payload.get("worker_id") or "").strip() or None
+                pairs = [
+                    (str(p.get("repo") or ""), str(p.get("project_root") or ""))
+                    for p in (payload.get("projects") or [])
+                    if isinstance(p, dict) and p.get("repo")
+                ]
+
+                def _do_release() -> int:
+                    t3_p = resolve_t3_db_path(runtime.repo_root)
+                    t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
+                    return release_t0_project_leases(t0_p, pairs, worker_id=w_id)
+
+                rel_cnt = await asyncio.to_thread(_do_release)
+                await _send_bytes(send, 200, runtime._encode_json({"ok": True, "released": rel_cnt}), cache_control=b"no-store")
+                return
+
+            if norm_path == "/api/v1/t0/cones/verified-check":
+                worker_keys = {
+                    k.strip()
+                    for k in (
+                        os.environ.get("GIGALEAN_T0_WORKER_KEYS", "")
+                        + ","
+                        + os.environ.get("GIGALEAN_API_KEYS", "")
+                    ).split(",")
+                    if k.strip()
+                }
+                presented_key = (header_api_key or req_bearer).strip()
+                if not worker_keys or not presented_key or presented_key not in worker_keys:
+                    await _send_bytes(
+                        send,
+                        401,
+                        runtime._encode_json({"ok": False, "error": "Unauthorized: valid worker API key required."}),
+                    )
+                    return
+                if not isinstance(payload, dict) or not isinstance(payload.get("cone_hashes"), list):
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": "Expected JSON object with 'cone_hashes' list."}),
+                    )
+                    return
+                raw_hashes = payload.get("cone_hashes") or []
+                if len(raw_hashes) > 50000:
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": f"Batch size {len(raw_hashes)} exceeds max 50000."}),
+                    )
+                    return
+
+                def _check_cones() -> list[str]:
+                    t3_p = resolve_t3_db_path(runtime.repo_root)
+                    t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
+                    return sorted(get_verified_cone_hashes(t0_p, (str(h) for h in raw_hashes if h)))
+
+                found_list = await asyncio.to_thread(_check_cones)
+                await _send_bytes(
+                    send,
+                    200,
+                    runtime._encode_json({"ok": True, "checked": len(raw_hashes), "verified": found_list}),
+                    cache_control=b"no-store",
+                )
                 return
 
             if norm_path == "/api/v1/t0/replay":
@@ -1774,6 +2300,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     verification_tier=str(payload.get("verification_tier") or "t0"),
                     lean_toolchain=lean_tc,
                     lean_commit=lean_commit,
+                    domain=str(payload.get("domain") or "").strip(),
                     spec_audit={
                         "alignment_status": spec_audit.get("alignment_status"),
                         "severity_counts": spec_audit.get("severity_counts"),
@@ -2325,26 +2852,77 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             priority_lane_q: int | None = None
             if raw_pl is not None and str(raw_pl).strip() != "":
                 priority_lane_q = _clamp_int(raw_pl, 0, 0, 3)
+            raw_max_pl = q1("max_priority_lane")
+            max_priority_lane_q: int | None = None
+            if raw_max_pl is not None and str(raw_max_pl).strip() != "":
+                max_priority_lane_q = _clamp_int(raw_max_pl, 2, 0, 3)
+            raw_min_files = q1("min_project_files")
+            min_project_files_q: int | None = None
+            if raw_min_files is not None and str(raw_min_files).strip() != "":
+                min_project_files_q = _clamp_int(raw_min_files, 1, 1, 1000000)
+            raw_max_files = q1("max_project_files")
+            max_project_files_q: int | None = None
+            if raw_max_files is not None and str(raw_max_files).strip() != "":
+                max_project_files_q = _clamp_int(raw_max_files, 2000, 1, 1000000)
             skip_failed_q = (q1("include_failed", "false") or "false").lower() not in ("1", "true", "yes")
-            t3_p = resolve_t3_db_path(runtime.repo_root)
-            t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
-            analytics_p = resolve_analytics_db_path(runtime.repo_root)
-            repos_json_p = runtime.repo_root / "api" / "repos.json"
+            only_repo_q = (q1("repo") or "").strip() or None
+            only_pr_raw = q1("project_root")
+            only_pr_q = (
+                ("" if only_pr_raw.strip() == "." else only_pr_raw.strip("/"))
+                if only_pr_raw is not None
+                else None
+            )
+            eff_q_limit = 5000 if only_repo_q else limit_q
             queue = await asyncio.to_thread(
-                select_unverified_t0_work_queue,
-                t3_p,
-                t0_p,
-                limit=limit_q,
+                runtime.t0_queue_cached,
+                limit=eff_q_limit,
                 min_unverified_files=min_unv,
                 toolchain=tc_filter,
                 prefer_warmed_pools=pref_warm,
                 shard_index=shard_index_q,
                 shard_count=shard_count_q,
-                analytics_db_path=analytics_p,
-                repos_json_path=repos_json_p,
                 priority_lane=priority_lane_q,
+                max_priority_lane=max_priority_lane_q,
+                min_project_files=min_project_files_q,
+                max_project_files=max_project_files_q,
                 skip_failed_same_sha=skip_failed_q,
             )
+            if only_repo_q:
+                matched_q = [
+                    it
+                    for it in queue
+                    if str(it.get("repo") or "").lower() == only_repo_q.lower()
+                    and (only_pr_q is None or str(it.get("project_root") or "").strip("/") == only_pr_q)
+                ]
+                if not matched_q and len(queue) >= 5000:
+                    def _scan_full_queue_for_repo() -> list[dict[str, Any]]:
+                        t3_p = resolve_t3_db_path(runtime.repo_root)
+                        t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
+                        full_q = select_unverified_t0_work_queue(
+                            t3_p,
+                            t0_p,
+                            analytics_db_path=resolve_analytics_db_path(runtime.repo_root),
+                            limit=200000,
+                            min_unverified_files=min_unv,
+                            toolchain=tc_filter,
+                            prefer_warmed_pools=pref_warm,
+                            shard_index=shard_index_q,
+                            shard_count=shard_count_q,
+                            priority_lane=priority_lane_q,
+                            max_priority_lane=max_priority_lane_q,
+                            min_project_files=min_project_files_q,
+                            max_project_files=max_project_files_q,
+                            skip_failed_same_sha=skip_failed_q,
+                        )
+                        return [
+                            it
+                            for it in full_q
+                            if str(it.get("repo") or "").lower() == only_repo_q.lower()
+                            and (only_pr_q is None or str(it.get("project_root") or "").strip("/") == only_pr_q)
+                        ]
+
+                    matched_q = await asyncio.to_thread(_scan_full_queue_for_repo)
+                queue = matched_q[:limit_q]
             await _send_bytes(
                 send,
                 200,
@@ -2354,6 +2932,9 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         "shard_index": shard_index_q,
                         "shard_count": shard_count_q,
                         "priority_lane": priority_lane_q,
+                        "max_priority_lane": max_priority_lane_q,
+                        "min_project_files": min_project_files_q,
+                        "max_project_files": max_project_files_q,
                         "queue": queue,
                     }
                 ),
@@ -2455,6 +3036,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     commit_sha=q1("commit_sha"),
                     snapshot_id=q1("snapshot_id"),
                     include_upstream=(q1("include_upstream", "false") or "false").lower() in ("1", "true", "yes"),
+                    include_compiled=(q1("include_compiled", "true") or "true").lower() not in ("0", "false", "no", "off"),
+                    deduplicate=(q1("deduplicate", "true") or "true").lower() not in ("0", "false", "no", "off"),
                     limit=_clamp_int(q1("limit"), 12, 1, MAX_LIMIT),
                     paper_limit=_clamp_int(q1("paper_limit"), 6, 1, 50),
                     timing_out=req_timing,
@@ -2688,25 +3271,43 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             prefer_cslib = parse_optional_bool(q1("prefer_cslib"))
             sorry_free = (q1("sorry_free", "true") or "true").lower() not in ("0", "false", "no", "off")
             t0_only = (q1("t0_only", "false") or "false").lower() in ("1", "true", "yes")
-            res = await asyncio.to_thread(
-                runtime.core.env.type_search,
-                query,
-                repo=q1("repo"),
-                domain=q1("domain"),
-                kind=q1("kind"),
-                exclude_private=exclude_private,
-                prefer_mathlib=prefer_mathlib,
-                prefer_cslib=prefer_cslib,
-                sorry_free=sorry_free,
-                t0_only=t0_only,
-                lean_version=q1("lean_version"),
-                commit_sha=q1("commit_sha"),
-                include_upstream=include_upstream,
-                include_compiled=include_compiled,
-                deduplicate=deduplicate,
-                limit=limit,
-                timing_out=req_timing,
-            )
+            try:
+                res = await asyncio.to_thread(
+                    runtime.core.env.type_search,
+                    query,
+                    repo=q1("repo"),
+                    domain=q1("domain"),
+                    kind=q1("kind"),
+                    exclude_private=exclude_private,
+                    prefer_mathlib=prefer_mathlib,
+                    prefer_cslib=prefer_cslib,
+                    sorry_free=sorry_free,
+                    t0_only=t0_only,
+                    lean_version=q1("lean_version"),
+                    commit_sha=q1("commit_sha"),
+                    snapshot_id=q1("snapshot_id"),
+                    include_upstream=include_upstream,
+                    include_compiled=include_compiled,
+                    deduplicate=deduplicate,
+                    limit=limit,
+                    timing_out=req_timing,
+                )
+            except StaleSnapshotError as exc:
+                await _send_bytes(
+                    send,
+                    409,
+                    runtime._encode_json(
+                        {
+                            **read_error("stale_snapshot"),
+                            "active_snapshot_id": exc.active_snapshot_id,
+                        }
+                    ),
+                    head_only=head_only,
+                )
+                return
+            except ValueError as exc:
+                await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": str(exc)}), head_only=head_only)
+                return
             await _send_bytes(
                 send,
                 200,
@@ -2898,6 +3499,26 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
         if re.fullmatch(r"/api/v1/auth/(github|orcid)(/callback)?", path):
             await _send_bytes(
                 send, 501, runtime._encode_json({"ok": False, "error": "Use your GigaLean sign-in key."}),
+                head_only=head_only,
+            )
+            return
+
+        if path.rstrip("/") == "/api/v1/vbm/blocks":
+            res = await asyncio.to_thread(
+                runtime.core.clm.search_blocks,
+                query=(q1("q") or q1("query") or "")[:MAX_QUERY_CHARS] or None,
+                domain=(q1("domain") or "").strip() or None,
+                status=(q1("status") or "").strip() or None,
+                lean_toolchain=(q1("lean_toolchain") or "").strip() or None,
+                structural_query=(q1("structural_query") or "")[:MAX_QUERY_CHARS] or None,
+                limit=_clamp_int(q1("limit"), 50, 1, MAX_LIMIT),
+                offset=_clamp_int(q1("offset"), 0, 0, MAX_OFFSET),
+            )
+            await _send_bytes(
+                send,
+                200,
+                runtime._encode_json(res),
+                cache_control=b"no-store",
                 head_only=head_only,
             )
             return

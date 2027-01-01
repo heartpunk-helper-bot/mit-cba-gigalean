@@ -507,3 +507,633 @@ def test_live_turbo_lean_verify_mixed_project_cone_cache_and_cli(
     out_txt = capsys.readouterr().out
     assert '"t0_cached"' in out_txt
     assert '"t0_verified_pct_of_eligible": 100.0' in out_txt
+
+
+def test_refresh_t3_meta_stats_and_large_corpus_unique_cones_swr(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    import sqlite3
+    import time
+    from gigalean import t0_corpus
+    from gigalean.t3_audit import refresh_t3_meta_stats
+
+    t3_db = tmp_path / "t3.db"
+    t0_db = tmp_path / "t0.db"
+    init_t3_audit_db(t3_db)
+    init_t0_receipts_db(t0_db)
+
+    # Two repos with identical files -> 4 eligible files, 2 unique global cones (repo sum = 4).
+    for name, sha in (("org/dup1", "1" * 40), ("org/dup2", "2" * 40)):
+        rdir = tmp_path / name.replace("/", "_")
+        _write(rdir, "lean-toolchain", "leanprover/lean4:v4.37.1\n")
+        _write(rdir, "lakefile.toml", 'name = "dup"\n[[lean_lib]]\nname = "Dup"\n')
+        _write(rdir, "Dup/A.lean", "theorem a : True := trivial\n")
+        _write(rdir, "Dup/B.lean", "import Dup.A\ntheorem b : True := a\n")
+        upsert_repo_t3_audit(t3_db, audit_repo_directory(rdir, full_name=name, head_sha=sha))
+
+    # 1. refresh_t3_meta_stats persists exact global unique_eligible_cones into meta.
+    stats = refresh_t3_meta_stats(t3_db)
+    assert stats == {"t0_eligible_files": 4, "unique_eligible_cones": 2}
+    cov_meta = query_t0_coverage(t3_db, t0_db)
+    assert cov_meta["t0_eligible_files"] == 4
+    assert cov_meta["unique_eligible_cones"] == 2
+
+    # 2. Clear meta rows and exercise the large-corpus stale-while-revalidate path.
+    conn = sqlite3.connect(str(t3_db))
+    conn.execute("DELETE FROM meta WHERE key LIKE 'unique_eligible_cones%'")
+    conn.commit()
+    conn.close()
+
+    path_key = str(t3_db.resolve())
+    with t0_corpus._UNIQUE_ELIGIBLE_CONES_LOCK:
+        t0_corpus._UNIQUE_ELIGIBLE_CONES_TTL_CACHE.pop(path_key, None)
+        t0_corpus._UNIQUE_ELIGIBLE_CONES_REFRESHING.discard(path_key)
+
+    monkeypatch.setattr(t0_corpus, "_LARGE_CORPUS_ELIGIBLE_THRESHOLD", 1)
+    cov_cold = query_t0_coverage(t3_db, t0_db)
+    assert cov_cold["t0_eligible_files"] == 4
+    assert cov_cold["unique_eligible_cones"] in (2, 4)
+
+    # Wait briefly for the background refresh thread to populate the exact count.
+    deadline = time.monotonic() + 5.0
+    exact_seen = False
+    while time.monotonic() < deadline:
+        with t0_corpus._UNIQUE_ELIGIBLE_CONES_LOCK:
+            entry = t0_corpus._UNIQUE_ELIGIBLE_CONES_TTL_CACHE.get(path_key)
+        if entry is not None:
+            exact_seen = True
+            break
+        time.sleep(0.02)
+    assert exact_seen, "background unique_eligible_cones refresh did not populate TTL cache"
+
+    cov_warm = query_t0_coverage(t3_db, t0_db)
+    assert cov_warm["unique_eligible_cones"] == 2
+
+
+def test_receipt_driven_queue_partial_dedup_and_asgi_cache(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from gigalean import asgi_app
+
+    t3_db = tmp_path / "t3.db"
+    t0_db = tmp_path / "t0.db"
+    init_t3_audit_db(t3_db)
+    init_t0_receipts_db(t0_db)
+
+    # Repo 1: 3 eligible files on v4.37.1; Repo 2: 2 eligible files (1 shared with Repo 1) on v4.37.1;
+    # Repo 3: 2 eligible files on v4.36.0.
+    r1 = tmp_path / "r1"
+    _write(r1, "lean-toolchain", "leanprover/lean4:v4.37.1\n")
+    _write(r1, "lakefile.toml", 'name = "r1"\n[[lean_lib]]\nname = "R1"\n')
+    _write(r1, "R1/Shared.lean", "theorem shared_t : True := trivial\n")
+    _write(r1, "R1/One.lean", "theorem one_t : 1 = 1 := rfl\n")
+    _write(r1, "R1/Two.lean", "theorem two_t : 2 = 2 := rfl\n")
+    rep1 = audit_repo_directory(r1, full_name="org/r1", head_sha="1" * 40)
+    upsert_repo_t3_audit(t3_db, rep1)
+
+    r2 = tmp_path / "r2"
+    _write(r2, "lean-toolchain", "leanprover/lean4:v4.37.1\n")
+    _write(r2, "lakefile.toml", 'name = "r2"\n[[lean_lib]]\nname = "R2"\n')
+    _write(r2, "R2/Shared.lean", "theorem shared_t : True := trivial\n")
+    _write(r2, "R2/Extra.lean", "theorem extra_t : 3 = 3 := rfl\n")
+    rep2 = audit_repo_directory(r2, full_name="org/r2", head_sha="2" * 40)
+    upsert_repo_t3_audit(t3_db, rep2)
+
+    r3 = tmp_path / "r3"
+    _write(r3, "lean-toolchain", "leanprover/lean4:v4.36.0\n")
+    _write(r3, "lakefile.toml", 'name = "r3"\n[[lean_lib]]\nname = "R3"\n')
+    _write(r3, "R3/A.lean", "theorem r3a : True := trivial\n")
+    _write(r3, "R3/B.lean", "theorem r3b : True := trivial\n")
+    rep3 = audit_repo_directory(r3, full_name="org/r3", head_sha="3" * 40)
+    upsert_repo_t3_audit(t3_db, rep3)
+
+    # Verify Shared.lean and Extra.lean -> org/r2 becomes 100% verified (excluded!), org/r1 drops 3 -> 2!
+    r2_files = {f["path"]: f for f in rep2["files"]}
+    record_cone_receipts(
+        t0_db,
+        [
+            {
+                "cone_sha256": f["cone_sha256"],
+                "source_sha256": f["source_sha256"],
+                "lean_toolchain": "leanprover/lean4:v4.37.1",
+                "status": "t0_verified",
+                "lane": "lane1_lake",
+                "receipt": _fake_receipt(f["path"]),
+                "source_repo": "org/r2",
+                "source_path": f["path"],
+                "source_head_sha": "2" * 40,
+            }
+            for f in r2_files.values()
+        ],
+    )
+
+    q_all = select_unverified_t0_work_queue(t3_db, t0_db)
+    by_repo = {item["repo"]: item for item in q_all}
+    assert "org/r2" not in by_repo
+    assert by_repo["org/r1"]["unverified_files"] == 2
+    assert by_repo["org/r3"]["unverified_files"] == 2
+
+    q_min3 = select_unverified_t0_work_queue(t3_db, t0_db, min_unverified_files=3)
+    assert q_min3 == []
+
+    q_v436 = select_unverified_t0_work_queue(t3_db, t0_db, toolchain="leanprover/lean4:v4.36.0")
+    assert [x["repo"] for x in q_v436] == ["org/r3"]
+
+    # Exercise ProductionGigaLeanRuntime.t0_queue_cached() + invalidation.
+    import threading
+
+    rt = object.__new__(asgi_app.ProductionGigaLeanRuntime)
+    rt.repo_root = tmp_path
+    rt._t0_coverage_cache = {}
+    rt._t0_coverage_lock = threading.Lock()
+    rt._t0_queue_cache = {}
+    rt._t0_queue_lock = threading.Lock()
+
+    monkeypatch.setenv("GIGALEAN_T3_DB", str(t3_db))
+    monkeypatch.setenv("GIGALEAN_T0_DB", str(t0_db))
+    monkeypatch.setenv("GIGALEAN_T0_QUEUE_CACHE_TTL_SEC", "60")
+
+    calls = {"n": 0}
+    real_fn = asgi_app.select_unverified_t0_work_queue
+
+    def _counting_queue(*args, **kwargs):
+        calls["n"] += 1
+        return real_fn(*args, **kwargs)
+
+    monkeypatch.setattr(asgi_app, "select_unverified_t0_work_queue", _counting_queue)
+
+    first = rt.t0_queue_cached(limit=10)
+    second = rt.t0_queue_cached(limit=10)
+    assert calls["n"] == 1
+    assert [x["repo"] for x in first] == [x["repo"] for x in second]
+
+    rt.invalidate_t0_coverage_cache()
+    rt.t0_queue_cached(limit=10)
+    assert calls["n"] == 2
+
+
+def test_incremental_t0_t3_rollup_checkpoint_dedup_and_downgrade_fallback(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    import sqlite3
+    from gigalean import t0_corpus
+    from gigalean.t0_corpus import lookup_repos_t0_summary
+
+    monkeypatch.setattr(t0_corpus, "_T3_SNAPSHOT_CACHE_MIN_BYTES", 0)
+    monkeypatch.setattr(t0_corpus, "_T0_ROLLUP_DISK_MIN_CONES", 1)
+    monkeypatch.setattr(t0_corpus, "_T0_ROLLUP_STAT_FASTPATH_MIN_CONES", 1)
+
+    t3_db = tmp_path / "t3.db"
+    t0_db = tmp_path / "t0.db"
+    init_t3_audit_db(t3_db)
+    init_t0_receipts_db(t0_db)
+
+    r1 = tmp_path / "r1"
+    _write(r1, "lean-toolchain", "leanprover/lean4:v4.37.1\n")
+    _write(r1, "lakefile.toml", 'name = "r1"\n[[lean_lib]]\nname = "R1"\n')
+    _write(r1, "R1/A.lean", "theorem a : True := trivial\n")
+    _write(r1, "R1/B.lean", "import R1.A\ntheorem b : True := a\n")
+    rep1 = audit_repo_directory(r1, full_name="org/r1", head_sha="1" * 40)
+    upsert_repo_t3_audit(t3_db, rep1)
+
+    r2 = tmp_path / "r2"
+    _write(r2, "lean-toolchain", "leanprover/lean4:v4.37.1\n")
+    _write(r2, "lakefile.toml", 'name = "r2"\n[[lean_lib]]\nname = "R2"\n')
+    _write(r2, "R2/C.lean", "theorem c : 1 + 1 = 2 := rfl\n")
+    rep2 = audit_repo_directory(r2, full_name="org/r2", head_sha="2" * 40)
+    upsert_repo_t3_audit(t3_db, rep2)
+
+    # 1. Verify org/r1 via federated_replay (replayed mode) -> full build + sidecar checkpoint written
+    rows_r1 = [
+        {
+            "cone_sha256": f["cone_sha256"],
+            "source_sha256": f["source_sha256"],
+            "lean_toolchain": "leanprover/lean4:v4.37.1",
+            "status": "t0_verified",
+            "lane": "federated_replay",
+            "kernel_engine": "lean4-kernel-replay-bwrap",
+            "receipt_verified": True,
+            "receipt": _fake_receipt(f["path"]),
+            "source_repo": "org/r1",
+            "source_path": f["path"],
+            "source_head_sha": "1" * 40,
+        }
+        for f in rep1["files"]
+    ]
+    st1 = record_cone_receipts(t0_db, rows_r1)
+    assert st1 == {"inserted": 2, "updated": 0, "preserved_verified": 0}
+
+    cov1 = query_t0_coverage(t3_db, t0_db)
+    assert cov1["t0_verified_files"] == 2
+    assert cov1["t0_verified_repos"] == 1
+    assert cov1["t0_fully_verified_repos"] == 1
+    assert cov1["verified_by_mode"]["t0_replayed"] == 2
+    assert cov1["verified_by_mode"]["t0_elaborated"] == 0
+    assert t0_corpus._rollup_checkpoint_path(t0_db).is_file()
+
+    # 2. Re-submitting identical already-verified cones preserves them without bumping MAX(rowid)
+    con0 = sqlite3.connect(str(t0_db))
+    rid_before = con0.execute("SELECT MAX(rowid) FROM t0_cone_receipts").fetchone()[0]
+    con0.close()
+    st_dup = record_cone_receipts(t0_db, rows_r1)
+    assert st_dup == {"inserted": 0, "updated": 0, "preserved_verified": 2}
+    con0 = sqlite3.connect(str(t0_db))
+    rid_after = con0.execute("SELECT MAX(rowid) FROM t0_cone_receipts").fetchone()[0]
+    con0.close()
+    assert rid_after == rid_before
+
+    # 3. Simulate a cold worker (empty RAM cache) loading sidecar checkpoint + O(delta) advance on org/r2
+    with t0_corpus._T0_ROLLUP_CACHE_LOCK:
+        t0_corpus._T0_ROLLUP_CACHE.clear()
+    rows_r2 = [
+        {
+            "cone_sha256": f["cone_sha256"],
+            "source_sha256": f["source_sha256"],
+            "lean_toolchain": "leanprover/lean4:v4.37.1",
+            "status": "t0_verified",
+            "lane": "lane1_lake",
+            "kernel_engine": "standard",
+            "receipt_verified": True,
+            "receipt": _fake_receipt(f["path"]),
+            "source_repo": "org/r2",
+            "source_path": f["path"],
+            "source_head_sha": "2" * 40,
+        }
+        for f in rep2["files"]
+    ]
+    assert record_cone_receipts(t0_db, rows_r2) == {"inserted": 1, "updated": 0, "preserved_verified": 0}
+    cov2 = query_t0_coverage(t3_db, t0_db)
+    assert cov2["t0_verified_files"] == 3
+    assert cov2["t0_verified_repos"] == 2
+    assert cov2["t0_fully_verified_repos"] == 2
+    assert cov2["verified_by_mode"]["t0_replayed"] == 2
+    assert cov2["verified_by_mode"]["t0_elaborated"] == 1
+    assert select_unverified_t0_work_queue(t3_db, t0_db) == []
+    repo_sum = lookup_repos_t0_summary(t3_db, t0_db, ttl_s=0.0)
+    assert repo_sum["org/r1"]["assurance_level"] == "T0"
+    assert repo_sum["org/r2"]["t0_verified_files"] == 1
+
+    # 4. Upgrade t0_replayed -> t0_elaborated triggers exact rebuild
+    upg_row = dict(rows_r1[0], lane="lane1_lake", kernel_engine="standard")
+    st_upg = record_cone_receipts(t0_db, [upg_row])
+    assert st_upg == {"inserted": 0, "updated": 1, "preserved_verified": 0}
+    cov3 = query_t0_coverage(t3_db, t0_db)
+    assert cov3["verified_by_mode"]["t0_replayed"] == 1
+    assert cov3["verified_by_mode"]["t0_elaborated"] == 2
+    assert cov3["t0_verified_files"] == 3
+
+    # 5. Explicit downgrade triggers exact rebuild and returns org/r2 to queue
+    st_down = record_cone_receipts(
+        t0_db,
+        [dict(rows_r2[0], status="t0_build_error")],
+        allow_downgrade=True,
+    )
+    assert st_down["updated"] == 1
+    cov4 = query_t0_coverage(t3_db, t0_db)
+    assert cov4["t0_verified_files"] == 2
+    assert cov4["t0_verified_repos"] == 1
+    q_after_down = select_unverified_t0_work_queue(t3_db, t0_db)
+    assert [x["repo"] for x in q_after_down] == ["org/r2"]
+
+    # 6. Updating t3_db with a new repo invalidates cached T3 snapshot & rollup
+    r3 = tmp_path / "r3"
+    _write(r3, "lean-toolchain", "leanprover/lean4:v4.37.1\n")
+    _write(r3, "lakefile.toml", 'name = "r3"\n[[lean_lib]]\nname = "R3"\n')
+    _write(r3, "R3/D.lean", "theorem d : 2 + 2 = 4 := rfl\n")
+    upsert_repo_t3_audit(t3_db, audit_repo_directory(r3, full_name="org/r3", head_sha="3" * 40))
+    q_after_t3 = select_unverified_t0_work_queue(t3_db, t0_db)
+    assert {x["repo"] for x in q_after_t3} == {"org/r2", "org/r3"}
+
+
+def test_t0_queue_swr_cache_and_repos_metadata_cache(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    import threading
+    import time
+    from gigalean import asgi_app, t0_corpus
+
+    # 1. _load_repos_priority_metadata caches parsed JSON and invalidates on file change
+    repos_json = tmp_path / "api" / "repos.json"
+    _write(
+        tmp_path,
+        "api/repos.json",
+        json.dumps({"repositories": [{"full_name": "org/a", "trust_level": "curated", "paper_count": 2}]}),
+    )
+    m1 = t0_corpus._load_repos_priority_metadata(repos_json)
+    m2 = t0_corpus._load_repos_priority_metadata(repos_json)
+    assert m1 is m2
+    assert m1["org/a"]["trust_level"] == "curated"
+
+    _write(
+        tmp_path,
+        "api/repos.json",
+        json.dumps(
+            {
+                "repositories": [
+                    {"full_name": "org/a", "trust_level": "verified_core", "paper_count": 3},
+                    {"full_name": "org/b", "trust_level": "community", "paper_count": 0},
+                ]
+            }
+        ),
+    )
+    m3 = t0_corpus._load_repos_priority_metadata(repos_json)
+    assert m3 is not m1
+    assert m3["org/a"]["trust_level"] == "verified_core"
+    assert "org/b" in m3
+
+    # 2. ProductionGigaLeanRuntime.t0_queue_cached supports SWR under GIGALEAN_T0_COVERAGE_SWR_SEC
+    rt = object.__new__(asgi_app.ProductionGigaLeanRuntime)
+    rt.repo_root = tmp_path
+    rt._t0_coverage_cache = {}
+    rt._t0_coverage_lock = threading.Lock()
+    rt._t0_queue_cache = {}
+    rt._t0_queue_lock = threading.Lock()
+
+    calls = {"n": 0}
+
+    def fake_queue(*_args, **_kwargs):
+        calls["n"] += 1
+        return [{"repo": f"org/call_{calls['n']}"}]
+
+    monkeypatch.setattr(asgi_app, "select_unverified_t0_work_queue", fake_queue)
+    monkeypatch.setenv("GIGALEAN_T0_QUEUE_CACHE_TTL_SEC", "60")
+    monkeypatch.setenv("GIGALEAN_T0_COVERAGE_SWR_SEC", "0.02")
+
+    q1 = rt.t0_queue_cached(limit=8)
+    assert q1 == [{"repo": "org/call_1"}]
+    assert calls["n"] == 1
+
+    # Invalidation under SWR marks stale without evicting or blocking
+    rt.invalidate_t0_coverage_cache()
+    q2 = rt.t0_queue_cached(limit=8)
+    assert q2 == [{"repo": "org/call_1"}]
+    assert calls["n"] == 1
+
+    # After SWR interval elapses, serves stale immediately and refreshes in background
+    time.sleep(0.03)
+    q3 = rt.t0_queue_cached(limit=8)
+    assert q3 == [{"repo": "org/call_1"}]
+    for _ in range(50):
+        if calls["n"] >= 2:
+            break
+        time.sleep(0.01)
+    assert calls["n"] == 2
+    time.sleep(0.01)
+    q4 = rt.t0_queue_cached(limit=8)
+    assert q4 == [{"repo": "org/call_2"}]
+
+    # When SWR=0, invalidation clears synchronously
+    monkeypatch.setenv("GIGALEAN_T0_COVERAGE_SWR_SEC", "0")
+    rt.invalidate_t0_coverage_cache()
+    q5 = rt.t0_queue_cached(limit=8)
+    assert q5 == [{"repo": "org/call_3"}]
+    assert calls["n"] == 3
+
+
+def test_cone_lookup_query_plans_use_primary_key_not_status_scan(tmp_path: Path) -> None:
+    """Prevent SQLite query-planner regression where `status = 't0_verified' AND cone_sha256 IN (...)`
+    scans the entire `idx_t0_cone_status_tc` index instead of seeking PRIMARY KEY `cone_sha256`.
+    """
+    import sqlite3
+
+    t0_db = tmp_path / "t0.db"
+    init_t0_receipts_db(t0_db)
+    con = sqlite3.connect(str(t0_db))
+    try:
+        plan_in = con.execute(
+            "EXPLAIN QUERY PLAN SELECT cone_sha256, lane, kernel_engine FROM t0_cone_receipts WHERE cone_sha256 IN (?, ?) AND +status = 't0_verified'",
+            ("a" * 64, "b" * 64),
+        ).fetchall()
+        plan_in_txt = " ".join(str(r[-1]) for r in plan_in)
+        assert "idx_t0_cone_status_tc" not in plan_in_txt
+        assert "cone_sha256=?" in plan_in_txt
+
+        plan_delta = con.execute(
+            "EXPLAIN QUERY PLAN SELECT rowid, cone_sha256 FROM t0_cone_receipts WHERE rowid > ? AND +status = 't0_verified'",
+            (10,),
+        ).fetchall()
+        plan_delta_txt = " ".join(str(r[-1]) for r in plan_delta)
+        assert "idx_t0_cone_status_tc" not in plan_delta_txt
+        assert "rowid>?" in plan_delta_txt
+    finally:
+        con.close()
+
+
+def test_t0_project_leases_claim_renew_release_and_streaming_protection(tmp_path: Path) -> None:
+    """Verify server-side dynamic work leases eliminate cross-wave collisions and protect streaming giants."""
+    from gigalean.t0_corpus import (
+        claim_t0_projects,
+        record_cone_receipts,
+        release_t0_project_leases,
+        renew_t0_project_leases,
+    )
+
+    t0_db = tmp_path / "t0.db"
+    init_t0_receipts_db(t0_db)
+    # Simulate an existing non-leasing worker actively streaming a 100k giant
+    record_cone_receipts(
+        t0_db,
+        [
+            {
+                "cone_sha256": "f" * 64,
+                "source_sha256": "e" * 64,
+                "lean_toolchain": "leanprover/lean4:v4.36.0",
+                "status": "t0_verified",
+                "source_repo": "org/streaming-giant",
+                "source_path": "Main.lean",
+            }
+        ],
+    )
+    cands = [
+        {"repo": "org/streaming-giant", "project_root": "", "t0_eligible_files": 120000},
+        {"repo": "org/repo-a", "project_root": "", "t0_eligible_files": 500},
+        {"repo": "org/repo-b", "project_root": "sub", "t0_eligible_files": 400},
+        {"repo": "org/repo-c", "project_root": "", "t0_eligible_files": 300},
+    ]
+
+    # Worker 1 claims 2 projects — skips streaming-giant automatically
+    c1 = claim_t0_projects(t0_db, cands, worker_id="vm-1", limit=2, lease_sec=600)
+    assert [(x["repo"], x["project_root"]) for x in c1] == [("org/repo-a", ""), ("org/repo-b", "sub")]
+
+    # Worker 2 claims next available — gets strictly disjoint repo-c
+    c2 = claim_t0_projects(t0_db, cands, worker_id="vm-2", limit=2, lease_sec=600)
+    assert [(x["repo"], x["project_root"]) for x in c2] == [("org/repo-c", "")]
+
+    # Renewing lease succeeds
+    assert renew_t0_project_leases(t0_db, ["org/repo-a"], lease_sec=7200) >= 1
+
+    # Releasing repo-a allows Worker 2 to claim it immediately
+    assert release_t0_project_leases(t0_db, [("org/repo-a", "")], worker_id="vm-1") == 1
+    c2b = claim_t0_projects(t0_db, cands, worker_id="vm-2", limit=2, lease_sec=600)
+    assert [(x["repo"], x["project_root"]) for x in c2b] == [("org/repo-a", "")]
+
+
+def test_build_project_dag_waves_partitioning_and_leaf_isolation() -> None:
+    """Verify deterministic wave partitioning separates wide internal depths, narrow coalesced depths, and zero-sync leaves."""
+    from gigalean.t0_corpus import build_project_dag_waves
+
+    # Build a synthetic DAG:
+    # - 40 wide d=0 internal modules (imported by d=1)
+    # - 4 narrow d=1 internal modules (imported by d=2)
+    # - 60 d=2 leaf modules (in_deg == 0)
+    files: list[dict[str, Any]] = []
+    for i in range(40):
+        files.append({"module_name": f"Pkg.Base{i}", "cone_depth": 0, "imports": []})
+    for j in range(4):
+        deps = [f"Pkg.Base{i}" for i in range(j * 10, (j + 1) * 10)]
+        files.append({"module_name": f"Pkg.Mid{j}", "cone_depth": 1, "imports": deps})
+    for k in range(60):
+        files.append({"module_name": f"Pkg.Leaf{k}", "cone_depth": 2, "imports": [f"Pkg.Mid{k % 4}"]})
+
+    waves = build_project_dag_waves(files, shard_count=4, min_shard_wave_mods=32, max_narrow_batch=64)
+    assert [w["kind"] for w in waves] == ["parallel", "single", "leaves"]
+    # Wide d=0 split across 4 shards with complete coverage & disjointness
+    d0_all = [m for sh in waves[0]["shards"] for m in sh]
+    assert len(d0_all) == 40 and len(set(d0_all)) == 40
+    # Narrow d=1 coalesced into single-owner wave
+    assert sorted(waves[1]["mods"]) == [f"Pkg.Mid{j}" for j in range(4)]
+    # Leaves split across 4 shards with complete coverage & disjointness
+    leaf_all = [m for sh in waves[2]["shards"] for m in sh]
+    assert len(leaf_all) == 60 and len(set(leaf_all)) == 60
+    # Deterministic identical plan on repeated call
+    assert waves == build_project_dag_waves(files, shard_count=4, min_shard_wave_mods=32, max_narrow_batch=64)
+
+
+def test_parallel_audit_repo_directory_matches_serial(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """Verify ProcessPoolExecutor Phase-1 in `audit_repo_directory` produces bit-for-bit identical output to serial."""
+    from gigalean.t3_audit import audit_repo_directory
+
+    repo = tmp_path / "bigrepo"
+    (repo / "Lib").mkdir(parents=True)
+    (repo / "lean-toolchain").write_text("leanprover/lean4:v4.36.0\n", encoding="utf-8")
+    (repo / "lakefile.toml").write_text('name = "bigrepo"\n[[lean_lib]]\nname = "Lib"\n', encoding="utf-8")
+    # Create 1,520 tiny Lean files to cross the parallel threshold (>=1500)
+    for i in range(1520):
+        imp = f"import Lib.M{i - 1}\n" if i % 10 != 0 else ""
+        (repo / "Lib" / f"M{i}.lean").write_text(f"{imp}theorem t{i} : True := trivial\n", encoding="utf-8")
+
+    monkeypatch.setenv("GIGALEAN_T3_SERIAL_AUDIT", "1")
+    rep_serial = audit_repo_directory(repo, full_name="org/bigrepo", head_sha="deadbeef")
+    monkeypatch.delenv("GIGALEAN_T3_SERIAL_AUDIT", raising=False)
+    rep_par = audit_repo_directory(repo, full_name="org/bigrepo", head_sha="deadbeef")
+
+    assert len(rep_par["files"]) == 1520
+    assert [(f["path"], f["cone_sha256"], f["cone_depth"]) for f in rep_par["files"]] == [
+        (f["path"], f["cone_sha256"], f["cone_depth"]) for f in rep_serial["files"]
+    ]
+
+
+def test_asgi_t0_claim_release_verified_check_and_queue_repo_filter(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """End-to-end ASGI test of POST /api/v1/t0/claim, /release, /cones/verified-check and GET /queue?repo=..."""
+    import asyncio
+    from gigalean.asgi_app import create_asgi_app
+    from gigalean.t0_corpus import record_cone_receipts
+
+    t3_db = tmp_path / "gigalean_t3_audit.db"
+    t0_db = tmp_path / "gigalean_t0_receipts.db"
+    init_t3_audit_db(t3_db)
+    init_t0_receipts_db(t0_db)
+
+    repo_a = tmp_path / "repo_a"
+    (repo_a / "A").mkdir(parents=True)
+    (repo_a / "lean-toolchain").write_text("leanprover/lean4:v4.36.0\n", encoding="utf-8")
+    (repo_a / "lakefile.toml").write_text('name = "a"\n[[lean_lib]]\nname = "A"\n', encoding="utf-8")
+    (repo_a / "A" / "One.lean").write_text("theorem one : True := trivial\n", encoding="utf-8")
+    rep_a = audit_repo_directory(repo_a, full_name="org/alpha", head_sha="1" * 40)
+    upsert_repo_t3_audit(t3_db, rep_a)
+
+    repo_b = tmp_path / "repo_b"
+    (repo_b / "B").mkdir(parents=True)
+    (repo_b / "lean-toolchain").write_text("leanprover/lean4:v4.36.0\n", encoding="utf-8")
+    (repo_b / "lakefile.toml").write_text('name = "b"\n[[lean_lib]]\nname = "B"\n', encoding="utf-8")
+    (repo_b / "B" / "Two.lean").write_text("theorem two : True := trivial\n", encoding="utf-8")
+    rep_b = audit_repo_directory(repo_b, full_name="org/beta", head_sha="2" * 40)
+    upsert_repo_t3_audit(t3_db, rep_b)
+
+    verified_cone = str(rep_a["files"][0]["cone_sha256"])
+    unverified_cone = str(rep_b["files"][0]["cone_sha256"])
+    record_cone_receipts(
+        t0_db,
+        [
+            {
+                "cone_sha256": verified_cone,
+                "source_sha256": str(rep_a["files"][0]["source_sha256"]),
+                "lean_toolchain": "leanprover/lean4:v4.36.0",
+                "status": "t0_verified",
+                "source_repo": "org/alpha",
+                "source_path": "A/One.lean",
+            }
+        ],
+    )
+
+    monkeypatch.setenv("GIGALEAN_T3_DB", str(t3_db))
+    monkeypatch.setenv("GIGALEAN_T0_DB", str(t0_db))
+    monkeypatch.setenv("GIGALEAN_T0_WORKER_KEYS", "test-worker-secret")
+    monkeypatch.setenv("GIGALEAN_T0_QUEUE_CACHE_TTL_SEC", "0")
+    app = create_asgi_app(Path(__file__).resolve().parent.parent)
+
+    async def _call(method: str, path: str, query: str = "", body: dict[str, Any] | None = None, key: str = "test-worker-secret") -> tuple[int, dict[str, Any]]:
+        raw_body = json.dumps(body).encode("utf-8") if body is not None else b""
+        sent_body = False
+        status_out = 0
+        chunks: list[bytes] = []
+
+        async def receive() -> dict[str, Any]:
+            nonlocal sent_body
+            if not sent_body:
+                sent_body = True
+                return {"type": "http.request", "body": raw_body, "more_body": False}
+            return {"type": "http.request", "body": b"", "more_body": False}
+
+        async def send(msg: dict[str, Any]) -> None:
+            nonlocal status_out
+            if msg["type"] == "http.response.start":
+                status_out = int(msg["status"])
+            elif msg["type"] == "http.response.body":
+                chunks.append(msg.get("body", b""))
+
+        headers = [(b"x-gigalean-key", key.encode("utf-8"))] if key else []
+        if body is not None:
+            headers.append((b"content-type", b"application/json"))
+        scope = {
+            "type": "http",
+            "method": method,
+            "path": path,
+            "query_string": query.encode("utf-8"),
+            "headers": headers,
+        }
+        await app(scope, receive, send)
+        return status_out, json.loads(b"".join(chunks).decode("utf-8"))
+
+    async def _run() -> None:
+        # 1. verified-check returns only verified_cone
+        st, doc = await _call(
+            "POST",
+            "/api/v1/t0/cones/verified-check",
+            body={"cone_hashes": [verified_cone, unverified_cone]},
+        )
+        assert st == 200 and doc["ok"] is True
+        assert doc["verified"] == [verified_cone]
+
+        # 2. queue?repo=org/beta&project_root=. returns org/beta
+        st_q, doc_q = await _call("GET", "/api/v1/t0/queue", query="repo=org/beta&project_root=.", key="")
+        assert st_q == 200
+        assert [x["repo"] for x in doc_q["queue"]] == ["org/beta"]
+
+        # 3. claim locks org/beta to vm-1; vm-2 gets empty; release unlocks for vm-2
+        st1, d1 = await _call("POST", "/api/v1/t0/claim", body={"worker_id": "vm-1", "limit": 5})
+        assert st1 == 200 and [x["repo"] for x in d1["queue"]] == ["org/beta"]
+        st2, d2 = await _call("POST", "/api/v1/t0/claim", body={"worker_id": "vm-2", "limit": 5})
+        assert st2 == 200 and d2["queue"] == []
+        st_r, d_r = await _call(
+            "POST",
+            "/api/v1/t0/release",
+            body={"worker_id": "vm-1", "projects": [{"repo": "org/beta", "project_root": ""}]},
+        )
+        assert st_r == 200 and d_r["released"] == 1
+        st3, d3 = await _call("POST", "/api/v1/t0/claim", body={"worker_id": "vm-2", "limit": 5})
+        assert st3 == 200 and [x["repo"] for x in d3["queue"]] == ["org/beta"]
+
+    asyncio.run(_run())
+
+

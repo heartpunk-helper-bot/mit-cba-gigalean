@@ -24,6 +24,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import random
 import re
 import shutil
 import signal
@@ -59,10 +60,14 @@ from gigalean.t0_corpus import (
     verify_lake_project_t0,
 )
 from gigalean.t0_pools import (
+    dep_build_cache_enabled,
     find_ready_cslib_pool_dir,
     find_ready_pool_dir,
     prune_pools,
+    resolve_t0_dep_build_cache_dir,
+    resolve_t0_pool_gcs_uri,
     resolve_t0_pools_dir,
+    sync_all_dep_build_caches_with_gcs,
     warm_cslib_pool,
     warm_mathlib_pool,
 )
@@ -150,7 +155,13 @@ def _detect_relative_parent_deps(repo_dir: Path, project_root: str) -> list[str]
         except ValueError:
             # Blocks escapes outside repository root
             continue
-        if not rel or rel == "." or rel == pr or rel.startswith(pr + "/"):
+        if not rel or rel == ".":
+            # Parent `../` dependency resolved to the repository root itself (e.g. `Blueprint/` -> `..`).
+            if "." not in seen:
+                seen.add(".")
+                resolved.append(".")
+            continue
+        if rel == pr or rel.startswith(pr + "/"):
             continue
         if rel not in seen:
             seen.add(rel)
@@ -206,7 +217,7 @@ def materialize_project_workdir(
     dst_root = dest_dir.resolve()
     dst_root.mkdir(parents=True, exist_ok=True)
 
-    if not pr:
+    if not pr or (extra_rel_dirs and "." in extra_rel_dirs):
         _copy_or_hardlink_tree(src_root, dst_root)
         return
 
@@ -479,6 +490,16 @@ class RepoCheckoutCache:
                                     continue
                                 seen_deps.add(rel_dep)
                                 extra_deps.append(rel_dep)
+                                if rel_dep == ".":
+                                    if entry["mode"] == "sparse":
+                                        ok, _err = _run_git(
+                                            ["git", "sparse-checkout", "disable"],
+                                            cwd=repo_dir,
+                                            timeout_s=timeout_s,
+                                        )
+                                        if ok:
+                                            entry["mode"] = "full"
+                                    continue
                                 next_frontier.append(rel_dep)
                                 if entry["mode"] == "sparse" and rel_dep not in entry["roots"]:
                                     ok, _err = _run_git(
@@ -525,6 +546,13 @@ def _fetch_remote_queue(
     api_key: str | None = None,
     shard_index: int | None = None,
     shard_count: int = 1,
+    max_priority_lane: int | None = None,
+    min_project_files: int | None = None,
+    max_project_files: int | None = None,
+    only_repo: str | None = None,
+    only_project_root: str | None = None,
+    timeout_s: float = 90.0,
+    max_retries: int = 6,
 ) -> list[dict[str, Any]]:
     base = api_url.rstrip("/")
     params: dict[str, str] = {"limit": str(limit)}
@@ -533,14 +561,217 @@ def _fetch_remote_queue(
     if shard_count > 1 and shard_index is not None:
         params["shard_index"] = str(int(shard_index))
         params["shard_count"] = str(int(shard_count))
+    if max_priority_lane is not None:
+        params["max_priority_lane"] = str(int(max_priority_lane))
+    if min_project_files is not None and int(min_project_files) > 0:
+        params["min_project_files"] = str(int(min_project_files))
+    if max_project_files is not None and int(max_project_files) > 0:
+        params["max_project_files"] = str(int(max_project_files))
+    if only_repo:
+        params["repo"] = only_repo
+    if only_project_root is not None:
+        params["project_root"] = "." if only_project_root == "" else only_project_root
     url = f"{base}/api/v1/t0/queue?{urllib.parse.urlencode(params)}"
     headers = {"User-Agent": "gigalean-t0-corpus-worker/1.0"}
     if api_key:
         headers["X-GigaLean-Key"] = api_key
-    req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        doc = json.loads(resp.read().decode("utf-8"))
-    return list(doc.get("queue") or [])
+    eff_retries = max(1, int(max_retries))
+    eff_timeout = max(5.0, float(timeout_s))
+    attempt = 0
+    while True:
+        attempt += 1
+        req = urllib.request.Request(url, headers=headers)
+        try:
+            with urllib.request.urlopen(req, timeout=eff_timeout) as resp:
+                doc = json.loads(resp.read().decode("utf-8"))
+            return list(doc.get("queue") or [])
+        except urllib.error.HTTPError as exc:
+            if exc.code in (408, 429, 500, 502, 503, 504) and attempt < eff_retries:
+                backoff = min(30.0, 2.0 * (2 ** (attempt - 1))) + random.uniform(0.0, 1.5)
+                print(
+                    f"[t0-worker] /api/v1/t0/queue HTTP {exc.code} (attempt {attempt}/{eff_retries}); retrying in {backoff:.1f}s...",
+                    flush=True,
+                )
+                time.sleep(backoff)
+                continue
+            raise
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            if attempt < eff_retries:
+                backoff = min(30.0, 2.0 * (2 ** (attempt - 1))) + random.uniform(0.0, 1.5)
+                print(
+                    f"[t0-worker] /api/v1/t0/queue transient error ({exc!r}, attempt {attempt}/{eff_retries}); retrying in {backoff:.1f}s...",
+                    flush=True,
+                )
+                time.sleep(backoff)
+                continue
+            raise
+
+
+def _claim_remote_queue(
+    api_url: str,
+    *,
+    api_key: str,
+    worker_id: str,
+    limit: int,
+    lease_sec: int = 3600,
+    toolchain: str | None = None,
+    shard_index: int | None = None,
+    shard_count: int = 1,
+    max_priority_lane: int | None = None,
+    min_project_files: int | None = None,
+    max_project_files: int | None = None,
+    only_repo: str | None = None,
+    only_project_root: str | None = None,
+    include_active_streaming: bool = False,
+) -> list[dict[str, Any]]:
+    url = f"{api_url.rstrip('/')}/api/v1/t0/claim"
+    payload: dict[str, Any] = {
+        "worker_id": worker_id,
+        "limit": int(limit),
+        "lease_sec": int(lease_sec),
+        "include_active_streaming": bool(include_active_streaming),
+    }
+    if toolchain:
+        payload["toolchain"] = toolchain
+    if shard_count > 1 and shard_index is not None:
+        payload["shard_index"] = int(shard_index)
+        payload["shard_count"] = int(shard_count)
+    if max_priority_lane is not None:
+        payload["max_priority_lane"] = int(max_priority_lane)
+    if min_project_files is not None and int(min_project_files) > 0:
+        payload["min_project_files"] = int(min_project_files)
+    if max_project_files is not None and int(max_project_files) > 0:
+        payload["max_project_files"] = int(max_project_files)
+    if only_repo:
+        payload["repo"] = only_repo
+    if only_project_root is not None:
+        payload["project_root"] = only_project_root
+    body = json.dumps(payload, separators=(",", ":")).encode("utf-8")
+    eff_retries = 6
+    attempt = 0
+    while True:
+        attempt += 1
+        req = urllib.request.Request(
+            url,
+            data=body,
+            method="POST",
+            headers={
+                "Content-Type": "application/json",
+                "X-GigaLean-Key": api_key,
+                "User-Agent": "gigalean-t0-corpus-worker/1.0",
+            },
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                doc = json.loads(resp.read().decode("utf-8"))
+            return list(doc.get("queue") or [])
+        except urllib.error.HTTPError as exc:
+            if exc.code in (404, 405):
+                return _fetch_remote_queue(
+                    api_url,
+                    limit=limit,
+                    toolchain=toolchain,
+                    api_key=api_key,
+                    shard_index=shard_index,
+                    shard_count=shard_count,
+                    max_priority_lane=max_priority_lane,
+                    min_project_files=min_project_files,
+                    max_project_files=max_project_files,
+                    only_repo=only_repo,
+                    only_project_root=only_project_root,
+                )
+            if exc.code in (408, 429, 500, 502, 503, 504) and attempt < eff_retries:
+                backoff = min(30.0, 2.0 * (2 ** (attempt - 1)))
+                print(
+                    f"[t0-worker] /api/v1/t0/claim HTTP {exc.code} (attempt {attempt}/{eff_retries}); retrying in {backoff:.1f}s...",
+                    flush=True,
+                )
+                time.sleep(backoff)
+                continue
+            raise
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            if attempt < eff_retries:
+                backoff = min(30.0, 2.0 * (2 ** (attempt - 1)))
+                print(
+                    f"[t0-worker] /api/v1/t0/claim transient error ({exc!r}, attempt {attempt}/{eff_retries}); retrying in {backoff:.1f}s...",
+                    flush=True,
+                )
+                time.sleep(backoff)
+                continue
+            raise
+
+
+def _release_remote_leases(
+    api_url: str,
+    *,
+    api_key: str,
+    worker_id: str,
+    projects: list[tuple[str, str]],
+) -> None:
+    if not (api_url and api_key and projects):
+        return
+    url = f"{api_url.rstrip('/')}/api/v1/t0/release"
+    body = json.dumps(
+        {
+            "worker_id": worker_id,
+            "projects": [{"repo": r, "project_root": p} for r, p in projects],
+        },
+        separators=(",", ":"),
+    ).encode("utf-8")
+    req = urllib.request.Request(
+        url,
+        data=body,
+        method="POST",
+        headers={
+            "Content-Type": "application/json",
+            "X-GigaLean-Key": api_key,
+            "User-Agent": "gigalean-t0-corpus-worker/1.0",
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=15):
+            pass
+    except Exception:
+        pass
+
+
+def _check_remote_verified_cones(
+    api_url: str,
+    *,
+    api_key: str,
+    cone_hashes: list[str],
+    chunk_size: int = 25000,
+) -> set[str]:
+    """Query `/api/v1/t0/cones/verified-check` to short-circuit already-verified cones across the fleet."""
+    if not (api_url and api_key and cone_hashes):
+        return set()
+    uniq = sorted({c for c in cone_hashes if c})
+    if not uniq:
+        return set()
+    url = f"{api_url.rstrip('/')}/api/v1/t0/cones/verified-check"
+    found: set[str] = set()
+    for off in range(0, len(uniq), chunk_size):
+        chunk = uniq[off : off + chunk_size]
+        body = json.dumps({"cone_hashes": chunk}, separators=(",", ":")).encode("utf-8")
+        req = urllib.request.Request(
+            url,
+            data=body,
+            method="POST",
+            headers={
+                "Content-Type": "application/json",
+                "X-GigaLean-Key": api_key,
+                "User-Agent": "gigalean-t0-corpus-worker/1.0",
+            },
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                doc = json.loads(resp.read().decode("utf-8"))
+            for h in doc.get("verified") or []:
+                if h:
+                    found.add(str(h))
+        except Exception:
+            break
+    return found
 
 
 def _push_receipts_remote(
@@ -691,6 +922,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--t0-db", type=Path, default=None, help="Path to gigalean_t0_receipts.db.")
     parser.add_argument("--state-dir", type=Path, default=None, help="T0 signing key & verifier state dir.")
     parser.add_argument("--pools-dir", type=Path, default=None, help="Pre-warmed Mathlib .olean pools dir.")
+    parser.add_argument(
+        "--pool-gcs-uri",
+        type=str,
+        default=os.environ.get("GIGALEAN_T0_POOL_GCS_URI", ""),
+        help="Optional GCS bucket/prefix URI (e.g. gs://yoloneer-gigalean-t0-pools) for shared Mathlib base pool caching.",
+    )
 
     # Action modes
     parser.add_argument("--local-dir", type=Path, default=None, help="Audit & T0-verify a local Lean 4 repo checkout.")
@@ -716,6 +953,17 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--drain", action="store_true", help="Keep pulling batches for this shard until empty (or --max-runtime-min / SIGTERM).")
     parser.add_argument("--max-runtime-min", type=float, default=0.0, help="Optional soft runtime deadline in minutes for graceful exit.")
     parser.add_argument("--toolchain", type=str, default=None, help="Filter queue to a specific Lean toolchain.")
+    parser.add_argument("--max-priority-lane", type=int, default=None, choices=(0, 1, 2, 3), help="Optional upper priority lane bound (e.g. 2 drains Lanes 0-2 first).")
+    parser.add_argument("--min-project-files", type=int, default=None, help="Optional lower bound on t0_eligible_files per single Lake project (e.g. 2001 for Wave 2 giant repos).")
+    parser.add_argument("--max-project-files", type=int, default=None, help="Optional upper bound on t0_eligible_files per single Lake project (e.g. 2000).")
+    parser.add_argument("--build-chunk-size", type=int, default=None, help="Optional max target modules per Lane 2 lake build chunk (default: 128).")
+    parser.add_argument("--use-claim-leases", action="store_true", help="Claim projects atomically via POST /api/v1/t0/claim so dynamic multi-region fleets never collide.")
+    parser.add_argument("--lease-sec", type=int, default=3600, help="Project lease TTL in seconds when --use-claim-leases is enabled.")
+    parser.add_argument("--only-repo", type=str, default=None, help="Optional exact owner/repo filter in --run-queue mode.")
+    parser.add_argument("--only-project-root", type=str, default=None, help="Optional exact project_root filter alongside --only-repo.")
+    parser.add_argument("--module-shard-index", type=int, default=None, help="Zero-based intra-project module shard index for multi-VM giant-repo wave fan-out.")
+    parser.add_argument("--module-shard-count", type=int, default=1, help="Total VMs participating in intra-project wave fan-out (default: 1).")
+    parser.add_argument("--project-cache-gcs", type=str, default=os.environ.get("GIGALEAN_T0_PROJECT_CACHE_GCS_URI", ""), help="GCS bucket/prefix for intra-project wave .olean/.trace sync (defaults to --pool-gcs-uri).")
     parser.add_argument("--installed-only", action="store_true", help="Only pick projects whose toolchain is installed locally.")
     parser.add_argument("--require-sandbox", action="store_true", help="Fail closed unless bwrap OS sandbox is available.")
     parser.add_argument("--max-memory-mb", type=int, default=4096, help="Memory budget per project build (MiB).")
@@ -739,6 +987,12 @@ def main(argv: list[str] | None = None) -> int:
     t0_db = resolve_t0_receipts_db_path(repo_root, t3_db_path=t3_db, explicit=args.t0_db)
     state_dir = (args.state_dir.resolve() if args.state_dir else resolve_t0_state_dir(repo_root))
     pools_dir = resolve_t0_pools_dir(repo_root, explicit=args.pools_dir)
+    try:
+        pool_gcs_uri = resolve_t0_pool_gcs_uri(args.pool_gcs_uri)
+    except ValueError as exc:
+        parser.error(str(exc))
+    if pool_gcs_uri:
+        os.environ["GIGALEAN_T0_POOL_GCS_URI"] = pool_gcs_uri
     compiled_types_db = args.compiled_types_db.resolve() if args.compiled_types_db else None
 
     ran_any = False
@@ -819,6 +1073,7 @@ def main(argv: list[str] | None = None) -> int:
                     timeout_s=max(600.0, args.timeout_s),
                     run_seed_oleans=args.seed_oleans,
                     warm_header_snapshots=not args.no_header_snapshots,
+                    gcs_cache_uri=pool_gcs_uri,
                 )
                 warmed.append(wres)
             print(json.dumps({"warmed": warmed}, indent=2))
@@ -852,6 +1107,7 @@ def main(argv: list[str] | None = None) -> int:
                     run_seed_oleans=args.seed_oleans,
                     warm_header_snapshots=not args.no_header_snapshots,
                     compiled_types_db=compiled_types_db,
+                    gcs_cache_uri=pool_gcs_uri,
                 )
                 warmed_cslib.append(wres)
             print(json.dumps({"warmed_cslib": warmed_cslib}, indent=2))
@@ -873,8 +1129,33 @@ def main(argv: list[str] | None = None) -> int:
         if eff_shard_index is not None and (eff_shard_index < 0 or eff_shard_index >= eff_shard_count):
             parser.error(f"--shard-index {eff_shard_index} out of range [0, {eff_shard_count - 1}]")
 
+        if args.only_project_root == ".":
+            args.only_project_root = ""
+        worker_label_pre = f"{socket.gethostname()}:{os.getpid()}"
+        eff_mod_shard_count = max(1, int(args.module_shard_count or 1))
+        eff_mod_shard_index = args.module_shard_index if eff_mod_shard_count > 1 else None
+        if eff_mod_shard_count > 1 and (eff_mod_shard_index is None or eff_mod_shard_index < 0 or eff_mod_shard_index >= eff_mod_shard_count):
+            parser.error(f"--module-shard-index must be in [0, {eff_mod_shard_count - 1}] when --module-shard-count={eff_mod_shard_count}")
+        eff_proj_cache_gcs = (args.project_cache_gcs or "").strip() or pool_gcs_uri or None
+
         def _pull_queue_batch() -> list[dict[str, Any]]:
             if args.api_url:
+                if args.use_claim_leases and args.api_key and eff_mod_shard_count == 1:
+                    return _claim_remote_queue(
+                        args.api_url,
+                        api_key=args.api_key,
+                        worker_id=worker_label_pre,
+                        limit=args.max_projects,
+                        lease_sec=args.lease_sec,
+                        toolchain=args.toolchain,
+                        shard_index=eff_shard_index,
+                        shard_count=eff_shard_count,
+                        max_priority_lane=args.max_priority_lane,
+                        min_project_files=args.min_project_files,
+                        max_project_files=args.max_project_files,
+                        only_repo=args.only_repo,
+                        only_project_root=args.only_project_root,
+                    )
                 return _fetch_remote_queue(
                     args.api_url,
                     limit=args.max_projects,
@@ -882,17 +1163,34 @@ def main(argv: list[str] | None = None) -> int:
                     api_key=args.api_key or None,
                     shard_index=eff_shard_index,
                     shard_count=eff_shard_count,
+                    max_priority_lane=args.max_priority_lane,
+                    min_project_files=args.min_project_files,
+                    max_project_files=args.max_project_files,
+                    only_repo=args.only_repo,
+                    only_project_root=args.only_project_root,
                 )
-            return select_unverified_t0_work_queue(
+            res_q = select_unverified_t0_work_queue(
                 t3_db,
                 t0_db,
-                limit=args.max_projects,
+                limit=5000 if args.only_repo else args.max_projects,
                 toolchain=args.toolchain,
                 prefer_warmed_pools=True,
                 installed_toolchains_only=args.installed_only,
                 shard_index=eff_shard_index,
                 shard_count=eff_shard_count,
+                max_priority_lane=args.max_priority_lane,
+                min_project_files=args.min_project_files,
+                max_project_files=args.max_project_files,
             )
+            if args.only_repo:
+                only_pr_n = args.only_project_root.strip("/") if args.only_project_root is not None else None
+                res_q = [
+                    it
+                    for it in res_q
+                    if str(it.get("repo") or "").lower() == args.only_repo.lower()
+                    and (only_pr_n is None or str(it.get("project_root") or "").strip("/") == only_pr_n)
+                ][: args.max_projects]
+            return res_q
 
         if args.dry_run:
             queue = _pull_queue_batch()
@@ -989,10 +1287,15 @@ def main(argv: list[str] | None = None) -> int:
             def _enqueue_project_run(run_rec: dict[str, Any]) -> None:
                 if not (args.api_url and args.api_key and project_runs_endpoint_supported):
                     return
+                is_heavy_run = (
+                    args.min_project_files is not None
+                    or int(run_rec.get("files_eligible") or 0) >= 1000
+                    or float(run_rec.get("elapsed_sec") or 0.0) >= 60.0
+                )
                 should_flush = False
                 with pending_runs_lock:
                     pending_project_runs.append(run_rec)
-                    should_flush = len(pending_project_runs) >= 20
+                    should_flush = is_heavy_run or len(pending_project_runs) >= 20
                 if should_flush:
                     _flush_pending_project_runs(force=True)
 
@@ -1028,11 +1331,33 @@ def main(argv: list[str] | None = None) -> int:
                         timeout_s=max(600.0, args.timeout_s),
                         run_seed_oleans=args.seed_oleans,
                         warm_header_snapshots=not args.no_header_snapshots,
+                        gcs_cache_uri=pool_gcs_uri,
                     )
                     if not wres.get("ok"):
                         failed_pools.add(pk)
                         with print_lock:
                             print(f"[t0-pools] WARN pool warm failed for {pk}: {wres.get('error_summary', '')[:160]}", flush=True)
+                    elif wres.get("gcs_hit"):
+                        with print_lock:
+                            print(
+                                f"[t0-pools] Restored {tc} @ mathlib {mrev[:12]} from GCS in "
+                                f"{wres.get('gcs_restore_sec', wres.get('elapsed_sec', 0))}s "
+                                f"({wres.get('olean_count', 0)} .oleans)",
+                                flush=True,
+                            )
+                    elif wres.get("gcs_upload"):
+                        ul = wres["gcs_upload"]
+                        ul_state = (
+                            "uploaded"
+                            if ul.get("uploaded")
+                            else ("already_exists" if ul.get("already_exists") else f"err:{str(ul.get('error', ''))[:80]}")
+                        )
+                        with print_lock:
+                            print(
+                                f"[t0-pools] Warmed {tc} @ mathlib {mrev[:12]} in {wres.get('elapsed_sec', 0)}s "
+                                f"({wres.get('olean_count', 0)} .oleans; gcs={ul_state})",
+                                flush=True,
+                            )
 
             def _maybe_warm_cslib_pool(tc: str, mrev: str | None, crev: str | None) -> None:
                 if not args.auto_warm_pools or not crev or not tc:
@@ -1087,6 +1412,7 @@ def main(argv: list[str] | None = None) -> int:
                         run_seed_oleans=args.seed_oleans,
                         warm_header_snapshots=not args.no_header_snapshots,
                         compiled_types_db=compiled_types_db,
+                        gcs_cache_uri=pool_gcs_uri,
                     )
                     if not wres.get("ok"):
                         failed_pools.add(cpk)
@@ -1139,6 +1465,39 @@ def main(argv: list[str] | None = None) -> int:
 
                 t_proj_start = time.monotonic()
                 started_iso = utcnow_iso()
+                streamed_cones: set[str] = set()
+
+                def _on_chunk_receipts(chunk_rows: list[dict[str, Any]]) -> None:
+                    if not (args.api_url and args.api_key) or not chunk_rows:
+                        return
+                    new_verified: list[dict[str, Any]] = []
+                    for r in chunk_rows:
+                        if str(r.get("status") or "") != "t0_verified":
+                            continue
+                        ch = str(r.get("cone_sha256") or "")
+                        if not ch or ch in streamed_cones:
+                            continue
+                        new_verified.append(r)
+                    if not new_verified:
+                        return
+                    try:
+                        push_res = _push_receipts_remote(
+                            args.api_url,
+                            api_key=args.api_key,
+                            receipts=new_verified,
+                        )
+                        for r in new_verified:
+                            streamed_cones.add(str(r["cone_sha256"]))
+                        with print_lock:
+                            print(
+                                f"    -> [stream] {repo} ({pr or '.'}): +{push_res.get('accepted', 0)} verified cones "
+                                f"(streamed={len(streamed_cones)}, elapsed={round(time.monotonic() - t_proj_start, 1)}s)",
+                                flush=True,
+                            )
+                    except Exception as pexc:
+                        with print_lock:
+                            print(f"    -> WARN streaming receipt push failed for {repo} ({pr or '.'}): {pexc}", flush=True)
+
                 with tempfile.TemporaryDirectory(prefix="gigalean_t0_proj_") as td:
                     td_p = Path(td)
                     err = repo_cache.prepare_workdir(
@@ -1147,7 +1506,7 @@ def main(argv: list[str] | None = None) -> int:
                         pr,
                         td_p,
                         git_url=git_urls.get(repo),
-                        timeout_s=min(300.0, args.timeout_s),
+                        timeout_s=max(300.0, min(900.0, float(args.timeout_s))),
                     )
                     if err is not None:
                         with print_lock:
@@ -1182,6 +1541,25 @@ def main(argv: list[str] | None = None) -> int:
                         _enqueue_project_run(clone_run)
                         return {"projects": 1, "verified": 0, "cached": 0, "rejected": 0, "failed": int(item.get("unverified_files") or 0), "skipped": 0}
                     rep = audit_repo_directory(td_p, full_name=repo, head_sha=sha, project_root=pr)
+                    remote_verified_cones: set[str] | None = None
+                    if args.api_url and args.api_key:
+                        cand_cones = [
+                            str(f.get("cone_sha256") or "")
+                            for f in rep.get("files", [])
+                            if str(f.get("project_root") or "") == pr and f.get("t0_eligible") and f.get("cone_sha256")
+                        ]
+                        if len(cand_cones) >= 20:
+                            remote_verified_cones = _check_remote_verified_cones(
+                                args.api_url,
+                                api_key=args.api_key,
+                                cone_hashes=cand_cones,
+                            )
+                            if remote_verified_cones:
+                                with print_lock:
+                                    print(
+                                        f"    -> [prefilter] {repo} ({pr or '.'}): {len(remote_verified_cones):,}/{len(cand_cones):,} cones already t0_verified on coordinator",
+                                        flush=True,
+                                    )
                     res = verify_lake_project_t0(
                         td_p,
                         full_name=repo,
@@ -1195,17 +1573,27 @@ def main(argv: list[str] | None = None) -> int:
                         max_memory_mb=args.max_memory_mb,
                         timeout_s=args.timeout_s,
                         fetch_mathlib_cache=not args.no_mathlib_cache,
+                        build_chunk_size=args.build_chunk_size,
                         auto_install_toolchains=args.auto_install_toolchains,
                         lean_num_threads=lean_threads,
                         use_header_snapshots=not args.no_header_snapshots,
+                        on_chunk_receipts=_on_chunk_receipts if (args.api_url and args.api_key) else None,
+                        stop_event=stop_event,
+                        preverified_cone_hashes=remote_verified_cones,
+                        module_shard_index=eff_mod_shard_index,
+                        module_shard_count=eff_mod_shard_count,
+                        project_cache_gcs_uri=eff_proj_cache_gcs,
                     )
 
                 with print_lock:
                     snap_tag = f" snap_hits={res['header_snapshot_hits']}" if res.get("header_snapshot_hits") else ""
+                    dep_tag = ""
+                    if res.get("dep_cache_hits") or res.get("dep_cache_harvested"):
+                        dep_tag = f" dep_cache=+{res.get('dep_cache_harvested', 0)}/hit={res.get('dep_cache_hits', 0)}"
                     print(
                         f"  [{idx:3d}/{batch_len}] {repo} ({pr or '.'}) [{res.get('lane', '')}] -> {res['status']} "
                         f"ver={res['files_verified']} cached={res['files_cached_cone']} "
-                        f"rej={res['files_rejected']} pool_hit={res['pool_hit']}{snap_tag} ({res['elapsed_sec']}s)",
+                        f"rej={res['files_rejected']} pool_hit={res['pool_hit']}{snap_tag}{dep_tag} ({res['elapsed_sec']}s)",
                         flush=True,
                     )
 
@@ -1223,35 +1611,43 @@ def main(argv: list[str] | None = None) -> int:
                     ):
                         st["consecutive_sys_fail"] += 1
 
-                _enqueue_project_run(
-                    {
-                        "repo": repo,
-                        "project_root": pr,
-                        "head_sha": sha,
-                        "lean_toolchain": tc,
-                        "mathlib_rev": mrev,
-                        "lane": str(res.get("lane") or item.get("lane") or "lane1_lake"),
-                        "status": str(res.get("status") or "t0_build_error"),
-                        "files_eligible": int(res.get("files_eligible") or 0),
-                        "files_cached_cone": int(res.get("files_cached_cone") or 0),
-                        "files_verified": int(res.get("files_verified") or 0),
-                        "files_rejected": int(res.get("files_rejected") or 0),
-                        "files_failed": int(res.get("files_failed") or 0),
-                        "pool_key": str(res.get("pool_key") or make_pool_key(tc, mrev)),
-                        "pool_hit": bool(res.get("pool_hit")),
-                        "elapsed_sec": float(res.get("elapsed_sec") or 0.0),
-                        "worker_id": worker_label,
-                        "receipt_blake3": str(res.get("receipt_blake3") or ""),
-                        "error_summary": str(res.get("error_summary") or "")[:800],
-                        "verifier_version": T0_VERIFIER_STRATEGY_VERSION,
-                        "started_at_utc": started_iso,
-                        "finished_at_utc": utcnow_iso(),
-                    }
-                )
+                if eff_mod_shard_count == 1 or (eff_mod_shard_index == 0 and str(res.get("status") or "") == "t0_verified"):
+                    _enqueue_project_run(
+                        {
+                            "repo": repo,
+                            "project_root": pr,
+                            "head_sha": sha,
+                            "lean_toolchain": tc,
+                            "mathlib_rev": mrev,
+                            "lane": str(res.get("lane") or item.get("lane") or "lane1_lake"),
+                            "status": str(res.get("status") or "t0_build_error"),
+                            "files_eligible": int(res.get("files_eligible") or 0),
+                            "files_cached_cone": int(res.get("files_cached_cone") or 0),
+                            "files_verified": int(res.get("files_verified") or 0),
+                            "files_rejected": int(res.get("files_rejected") or 0),
+                            "files_failed": int(res.get("files_failed") or 0),
+                            "pool_key": str(res.get("pool_key") or make_pool_key(tc, mrev)),
+                            "pool_hit": bool(res.get("pool_hit")),
+                            "elapsed_sec": float(res.get("elapsed_sec") or 0.0),
+                            "worker_id": worker_label,
+                            "receipt_blake3": str(res.get("receipt_blake3") or ""),
+                            "error_summary": str(res.get("error_summary") or "")[:800],
+                            "verifier_version": T0_VERIFIER_STRATEGY_VERSION,
+                            "started_at_utc": started_iso,
+                            "finished_at_utc": utcnow_iso(),
+                        }
+                    )
+                if args.use_claim_leases and args.api_url and args.api_key:
+                    _release_remote_leases(
+                        args.api_url,
+                        api_key=args.api_key,
+                        worker_id=worker_label,
+                        projects=[(repo, pr)],
+                    )
 
                 if args.api_url and args.api_key and res.get("files_verified", 0) > 0:
                     verified_payloads: list[dict[str, Any]] = []
-                    seen_cones: set[str] = set()
+                    seen_cones: set[str] = set(streamed_cones)
                     for f in rep.get("files", []):
                         c_hash = str(f.get("cone_sha256") or "")
                         if not c_hash or c_hash in seen_cones:
@@ -1286,9 +1682,31 @@ def main(argv: list[str] | None = None) -> int:
                     "skipped": 0,
                 }
 
+            def _sync_dep_build_caches_gcs() -> None:
+                if not (pool_gcs_uri and dep_build_cache_enabled()):
+                    return
+                try:
+                    sync_res = sync_all_dep_build_caches_with_gcs(
+                        resolve_t0_dep_build_cache_dir(pools_dir),
+                        gcs_cache_uri=pool_gcs_uri,
+                    )
+                    if sync_res.get("uploaded") or sync_res.get("merged_modules"):
+                        with print_lock:
+                            print(
+                                f"[t0-dep-cache] GCS sync: scanned={sync_res.get('scanned', 0)} "
+                                f"uploaded={sync_res.get('uploaded', 0)} "
+                                f"merged_mods={sync_res.get('merged_modules', 0)} "
+                                f"raced={sync_res.get('raced', 0)}",
+                                flush=True,
+                            )
+                except Exception as dexc:
+                    with print_lock:
+                        print(f"[t0-dep-cache] WARN GCS sync failed: {dexc}", flush=True)
+
             t_all = time.monotonic()
             totals = {"verified": 0, "cached": 0, "rejected": 0, "failed": 0, "projects": 0}
             seen_attempts: set[tuple[str, str, str]] = set()
+            active_claimed_pairs: set[tuple[str, str]] = set()
             wave = 0
             try:
                 while not stop_event.is_set():
@@ -1310,6 +1728,8 @@ def main(argv: list[str] | None = None) -> int:
                         seen_attempts.add(
                             (str(it.get("repo") or ""), str(it.get("project_root") or ""), str(it.get("head_sha") or ""))
                         )
+                        if args.use_claim_leases:
+                            active_claimed_pairs.add((str(it.get("repo") or ""), str(it.get("project_root") or "")))
                     print(
                         f"[t0-worker] Wave {wave} | shard={eff_shard_index}/{eff_shard_count} | "
                         f"queue={len(queue)} | concurrency={concurrency} | lean_threads={lean_threads or 'auto'} | "
@@ -1321,23 +1741,37 @@ def main(argv: list[str] | None = None) -> int:
                             if stop_event.is_set():
                                 break
                             r = _process_one(idx, len(queue), item)
+                            active_claimed_pairs.discard((str(item.get("repo") or ""), str(item.get("project_root") or "")))
                             for k in totals:
                                 totals[k] += r[k]
                     else:
                         with ThreadPoolExecutor(max_workers=concurrency) as pool:
-                            futs = [
-                                pool.submit(_process_one, idx, len(queue), item)
+                            futs = {
+                                pool.submit(_process_one, idx, len(queue), item): item
                                 for idx, item in enumerate(queue, start=1)
-                            ]
+                            }
                             for fut in as_completed(futs):
+                                item_done = futs[fut]
                                 r = fut.result()
+                                active_claimed_pairs.discard(
+                                    (str(item_done.get("repo") or ""), str(item_done.get("project_root") or ""))
+                                )
                                 for k in totals:
                                     totals[k] += r[k]
                     _flush_pending_project_runs(force=True)
+                    _sync_dep_build_caches_gcs()
                     if not args.drain:
                         break
             finally:
+                if args.use_claim_leases and args.api_url and args.api_key and active_claimed_pairs:
+                    _release_remote_leases(
+                        args.api_url,
+                        api_key=args.api_key,
+                        worker_id=worker_label,
+                        projects=sorted(active_claimed_pairs),
+                    )
                 _flush_pending_project_runs(force=True)
+                _sync_dep_build_caches_gcs()
                 repo_cache.close()
                 try:
                     signal.signal(signal.SIGTERM, prev_sigterm)

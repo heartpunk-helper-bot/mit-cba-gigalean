@@ -42,6 +42,7 @@ from gigalean.t0_corpus import (
     resolve_t0_receipts_db_path,
     select_unverified_t0_work_queue,
 )
+from gigalean.t0_pools import resolve_t0_pool_gcs_uri
 from gigalean.t3_audit import resolve_t3_db_path
 
 DEFAULT_PROJECT = "yoloneer"
@@ -102,6 +103,66 @@ SPOT_MACHINE_CATALOG: dict[str, dict[str, Any]] = {
         "lssd_builtin": False,
         "spot_usd_per_hr": 0.67,
         "default_concurrency": 10,
+        "max_memory_mb": 12288,
+    },
+    "n2-standard-64": {
+        "vcpus": 64,
+        "memory_gb": 256,
+        "local_ssd_gb": 3000,
+        "local_ssd_count": 8,
+        "lssd_builtin": False,
+        "spot_usd_per_hr": 0.78,
+        "default_concurrency": 10,
+        "max_memory_mb": 12288,
+    },
+    "c2d-standard-56": {
+        "vcpus": 56,
+        "memory_gb": 224,
+        "local_ssd_gb": 3000,
+        "local_ssd_count": 8,
+        "lssd_builtin": False,
+        "spot_usd_per_hr": 0.72,
+        "default_concurrency": 8,
+        "max_memory_mb": 12288,
+    },
+    "c2-standard-60": {
+        "vcpus": 60,
+        "memory_gb": 240,
+        "local_ssd_gb": 3000,
+        "local_ssd_count": 8,
+        "lssd_builtin": False,
+        "spot_usd_per_hr": 0.75,
+        "default_concurrency": 10,
+        "max_memory_mb": 12288,
+    },
+    "n2-standard-128": {
+        "vcpus": 128,
+        "memory_gb": 512,
+        "local_ssd_gb": 6000,
+        "local_ssd_count": 16,
+        "lssd_builtin": False,
+        "spot_usd_per_hr": 1.56,
+        "default_concurrency": 1,
+        "max_memory_mb": 16384,
+    },
+    "n2d-standard-128": {
+        "vcpus": 128,
+        "memory_gb": 512,
+        "local_ssd_gb": 3000,
+        "local_ssd_count": 8,
+        "lssd_builtin": False,
+        "spot_usd_per_hr": 1.34,
+        "default_concurrency": 1,
+        "max_memory_mb": 16384,
+    },
+    "t2d-standard-60": {
+        "vcpus": 60,
+        "memory_gb": 240,
+        "local_ssd_gb": 0,
+        "local_ssd_count": 0,
+        "lssd_builtin": False,
+        "spot_usd_per_hr": 0.62,
+        "default_concurrency": 8,
         "max_memory_mb": 12288,
     },
 }
@@ -232,6 +293,19 @@ def build_spot_create_command(
     turbo_lean_gcs: str = "",
     turbo_lean_url: str = "",
     turbo_lean_sha256: str = DEFAULT_TURBO_LEAN_SHA256,
+    pool_gcs_uri: str = "",
+    max_priority_lane: int | None = None,
+    min_project_files: int | None = None,
+    max_project_files: int | None = None,
+    timeout_s: float | None = None,
+    build_chunk_size: int | None = None,
+    use_claim_leases: bool = False,
+    lease_sec: int | None = None,
+    only_repo: str = "",
+    only_project_root: str | None = None,
+    module_shard_index: int | None = None,
+    module_shard_count: int = 1,
+    project_cache_gcs: str = "",
     max_run_hours: int = 16,
     concurrency: int | None = None,
     toolchain_filter: str = "",
@@ -246,6 +320,11 @@ def build_spot_create_command(
     eff_conc = int(concurrency or spec["default_concurrency"])
     max_run_h = max(1, min(int(max_run_hours), 48))
     soft_runtime_min = max(30, max_run_h * 60 - 20)
+    lssd_builtin = bool(spec.get("lssd_builtin", True))
+    lssd_cnt = max(0, int(spec.get("local_ssd_count", 0 if lssd_builtin else 1)))
+    eff_boot_disk_gb = int(boot_disk_gb)
+    if not lssd_builtin and lssd_cnt == 0:
+        eff_boot_disk_gb = max(eff_boot_disk_gb, 300)
 
     metadata_pairs = [
         f"GIGALEAN_API_URL={api_url}",
@@ -264,6 +343,36 @@ def build_spot_create_command(
         metadata_pairs.append(f"GIGALEAN_TURBO_LEAN_URL={turbo_lean_url}")
     if turbo_lean_sha256:
         metadata_pairs.append(f"GIGALEAN_TURBO_LEAN_SHA256={turbo_lean_sha256}")
+    if pool_gcs_uri:
+        norm_pool_gcs = resolve_t0_pool_gcs_uri(pool_gcs_uri)
+        if norm_pool_gcs:
+            metadata_pairs.append(f"GIGALEAN_POOL_GCS_URI={norm_pool_gcs}")
+    if max_priority_lane is not None:
+        metadata_pairs.append(f"GIGALEAN_MAX_PRIORITY_LANE={int(max_priority_lane)}")
+    if min_project_files is not None and int(min_project_files) > 0:
+        metadata_pairs.append(f"GIGALEAN_MIN_PROJECT_FILES={int(min_project_files)}")
+    if max_project_files is not None and int(max_project_files) > 0:
+        metadata_pairs.append(f"GIGALEAN_MAX_PROJECT_FILES={int(max_project_files)}")
+    if timeout_s is not None and float(timeout_s) > 0:
+        metadata_pairs.append(f"GIGALEAN_TIMEOUT_S={int(round(float(timeout_s)))}")
+    if build_chunk_size is not None and int(build_chunk_size) > 0:
+        metadata_pairs.append(f"GIGALEAN_BUILD_CHUNK_SIZE={int(build_chunk_size)}")
+    if use_claim_leases:
+        metadata_pairs.append("GIGALEAN_USE_CLAIM_LEASES=1")
+    if lease_sec is not None and int(lease_sec) > 0:
+        metadata_pairs.append(f"GIGALEAN_LEASE_SEC={int(lease_sec)}")
+    if only_repo:
+        metadata_pairs.append(f"GIGALEAN_ONLY_REPO={only_repo.strip()}")
+    if only_project_root is not None:
+        metadata_pairs.append(f"GIGALEAN_ONLY_PROJECT_ROOT={only_project_root.strip()}")
+    if int(module_shard_count or 1) > 1:
+        metadata_pairs.append(f"GIGALEAN_MODULE_SHARD_COUNT={int(module_shard_count)}")
+        if module_shard_index is not None:
+            metadata_pairs.append(f"GIGALEAN_MODULE_SHARD_INDEX={int(module_shard_index)}")
+    if project_cache_gcs:
+        norm_proj_gcs = resolve_t0_pool_gcs_uri(project_cache_gcs)
+        if norm_proj_gcs:
+            metadata_pairs.append(f"GIGALEAN_PROJECT_CACHE_GCS={norm_proj_gcs}")
     if toolchain_filter:
         metadata_pairs.append(f"GIGALEAN_TOOLCHAIN={toolchain_filter}")
 
@@ -283,7 +392,7 @@ def build_spot_create_command(
         f"--image-family={image_family}",
         f"--image-project={image_project}",
         "--boot-disk-type=pd-balanced",
-        f"--boot-disk-size={int(boot_disk_gb)}GB",
+        f"--boot-disk-size={eff_boot_disk_gb}GB",
         f"--labels=app=gigalean,role=t0-spot-worker,fleet-id={fleet_id},shard={shard_index}-of-{shard_count}",
         "--scopes=cloud-platform",
         f"--metadata={','.join(metadata_pairs)}",
@@ -291,8 +400,7 @@ def build_spot_create_command(
     ]
     if service_account:
         cmd.append(f"--service-account={service_account}")
-    if not spec.get("lssd_builtin", True):
-        lssd_cnt = max(1, int(spec.get("local_ssd_count", 1)))
+    if not lssd_builtin and lssd_cnt > 0:
         for _ in range(lssd_cnt):
             cmd.append("--local-ssd=interface=NVME")
     return cmd
@@ -315,11 +423,78 @@ def _fetch_json(url: str, *, timeout_s: float | None = None) -> dict[str, Any]:
         return json.loads(resp.read().decode("utf-8"))
 
 
+def _is_zone_capacity_error(err_text: str) -> bool:
+    low = (err_text or "").lower()
+    return (
+        "zone_resource_pool_exhausted" in low
+        or "resource_pool_exhausted" in low
+        or "does not have enough resources" in low
+        or "stockout" in low
+        or "quota" in low
+    )
+
+
+def _rewrite_cmd_zone(cmd: list[str], new_zone: str) -> list[str]:
+    return [f"--zone={new_zone}" if arg.startswith("--zone=") else arg for arg in cmd]
+
+
+def launch_spot_commands_with_zone_fallback(
+    commands: list[dict[str, Any]],
+    *,
+    zones: list[str],
+    env: dict[str, str],
+    runner=subprocess.run,
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """Launch Spot VMs, retrying in alternate configured zones on stockout/quota exhaustion."""
+    launched: list[dict[str, Any]] = []
+    errors: list[dict[str, Any]] = []
+    unique_zones = list(dict.fromkeys(z for z in zones if z))
+
+    for entry in commands:
+        primary_zone = str(entry["zone"])
+        candidate_zones = [primary_zone] + [z for z in unique_zones if z != primary_zone]
+        last_err = ""
+        used_zone = primary_zone
+        ok_launched = False
+
+        for z_idx, cand_zone in enumerate(candidate_zones):
+            used_zone = cand_zone
+            cmd = entry["command"] if z_idx == 0 else _rewrite_cmd_zone(entry["command"], cand_zone)
+            proc = runner(cmd, capture_output=True, text=True, timeout=120, env=env)
+            if proc.returncode == 0:
+                launched.append(
+                    {
+                        "instance_name": entry["instance_name"],
+                        "zone": cand_zone,
+                        "shard_index": entry["shard_index"],
+                        **({"fallback_from_zone": primary_zone} if cand_zone != primary_zone else {}),
+                    }
+                )
+                ok_launched = True
+                break
+            last_err = (proc.stderr or proc.stdout or "").strip()[-400:]
+            if not _is_zone_capacity_error(last_err):
+                break
+
+        if not ok_launched:
+            errors.append(
+                {
+                    "instance_name": entry["instance_name"],
+                    "zone": used_zone,
+                    "error": last_err,
+                }
+            )
+    return launched, errors
+
+
 def _load_queue_and_coverage(
     args: argparse.Namespace,
     *,
     include_coverage: bool = True,
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    max_pl = getattr(args, "max_priority_lane", None)
+    min_pf = getattr(args, "min_project_files", None)
+    max_pf = getattr(args, "max_project_files", None)
     if getattr(args, "t3_db", None) is not None or not getattr(args, "api_url", None):
         repo_root = Path(args.root).resolve()
         t3_db = resolve_t3_db_path(repo_root, explicit=getattr(args, "t3_db", None))
@@ -330,6 +505,9 @@ def _load_queue_and_coverage(
             t0_db,
             limit=5000,
             toolchain=getattr(args, "toolchain", None) or None,
+            max_priority_lane=max_pl,
+            min_project_files=min_pf,
+            max_project_files=max_pf,
         )
         return queue, cov
 
@@ -338,6 +516,12 @@ def _load_queue_and_coverage(
     params = {"limit": "1000"}
     if getattr(args, "toolchain", None):
         params["toolchain"] = str(args.toolchain)
+    if max_pl is not None:
+        params["max_priority_lane"] = str(int(max_pl))
+    if min_pf is not None and int(min_pf) > 0:
+        params["min_project_files"] = str(int(min_pf))
+    if max_pf is not None and int(max_pf) > 0:
+        params["max_project_files"] = str(int(max_pf))
     qdoc = _fetch_json(f"{base}/api/v1/t0/queue?{urllib.parse.urlencode(params)}")
     return list(qdoc.get("queue") or []), cov
 
@@ -471,6 +655,9 @@ def main(argv: list[str] | None = None) -> int:
         p.add_argument("--t3-db", type=Path, default=None, help="Optional local gigalean_t3_audit.db (overrides --api-url).")
         p.add_argument("--t0-db", type=Path, default=None, help="Optional local gigalean_t0_receipts.db.")
         p.add_argument("--toolchain", type=str, default="", help="Optional Lean toolchain filter.")
+        p.add_argument("--max-priority-lane", type=int, default=None, choices=(0, 1, 2, 3), help="Optional upper priority lane bound (e.g. 2 drains Lanes 0-2 first).")
+        p.add_argument("--min-project-files", type=int, default=None, help="Optional lower bound on t0_eligible_files per single Lake project (e.g. 2001 for Wave 2 giant repos).")
+        p.add_argument("--max-project-files", type=int, default=None, help="Optional upper bound on t0_eligible_files per single Lake project (e.g. 2000).")
 
     # plan
     p_plan = sub.add_parser("plan", help="Compute pool-affine shard plan, runtime, and Spot USD estimate.")
@@ -498,8 +685,22 @@ def main(argv: list[str] | None = None) -> int:
     p_launch.add_argument("--turbo-lean-gcs", type=str, default="", help="GCS URI for verified Linux x86_64 turbo-lean binary.")
     p_launch.add_argument("--turbo-lean-url", type=str, default="", help="HTTPS URL for verified Linux x86_64 turbo-lean binary.")
     p_launch.add_argument("--turbo-lean-sha256", type=str, default=DEFAULT_TURBO_LEAN_SHA256, help="Expected SHA-256 of turbo-lean binary.")
+    p_launch.add_argument(
+        "--pool-gcs-uri",
+        type=str,
+        default="",
+        help="Optional GCS bucket/prefix URI for shared Mathlib .olean base pool caching (e.g. gs://yoloneer-gigalean-t0-pools).",
+    )
     p_launch.add_argument("--max-run-hours", type=int, default=16, help="Hard GCP --max-run-duration safety cap (hours).")
     p_launch.add_argument("--concurrency", type=int, default=0, help="Override per-VM worker concurrency (0 = machine default).")
+    p_launch.add_argument("--timeout-s", type=float, default=None, help="Override per-project T0 timeout in seconds (e.g. 28800 for giant Wave 2 repos).")
+    p_launch.add_argument("--build-chunk-size", type=int, default=None, help="Override Lane 2 topological build chunk size (default: 128).")
+    p_launch.add_argument("--use-claim-leases", action="store_true", help="Claim projects dynamically via POST /api/v1/t0/claim (zero shard collisions or idle tail).")
+    p_launch.add_argument("--lease-sec", type=int, default=None, help="Optional lease TTL in seconds when --use-claim-leases is enabled.")
+    p_launch.add_argument("--only-repo", type=str, default="", help="Optional exact owner/repo filter for targeted mega-repo runs.")
+    p_launch.add_argument("--only-project-root", type=str, default=None, help="Optional exact project_root filter alongside --only-repo (use '.' for repo root).")
+    p_launch.add_argument("--wave-fanout", action="store_true", help="Coordinate all --count VMs via GCS DAG wave fan-out on the targeted mega-repo (--module-shard-count=--count).")
+    p_launch.add_argument("--project-cache-gcs", type=str, default="", help="Optional GCS bucket/prefix for multi-VM wave .olean/.trace sync (defaults to --pool-gcs-uri).")
     p_launch.add_argument("--service-account", type=str, default="", help="Optional GCP service account email for Spot VMs.")
     p_launch.add_argument("--no-auto-delete", action="store_true", help="Keep VMs stopped instead of self-deleting on completion.")
     p_launch.add_argument("--fleet-id", type=str, default="", help="Optional custom fleet label ID.")
@@ -560,6 +761,10 @@ def main(argv: list[str] | None = None) -> int:
             parser.error("--zones must specify at least one GCP zone")
         if not args.turbo_lean_gcs and not args.turbo_lean_url:
             parser.error("Provide --turbo-lean-gcs or --turbo-lean-url so Spot VMs can install turbo-lean")
+        try:
+            norm_pool_gcs_uri = resolve_t0_pool_gcs_uri(args.pool_gcs_uri) or ""
+        except ValueError as exc:
+            parser.error(str(exc))
 
         if not args.dry_run:
             auth_ok, auth_err = _check_gcloud_auth(args.project)
@@ -600,10 +805,21 @@ def main(argv: list[str] | None = None) -> int:
             plan = estimate_fleet_plan(queue, vm_count=vm_count, machine_type=args.machine_type)
 
         fleet_id = (args.fleet_id.strip().lower() or datetime.now(timezone.utc).strftime("f%Y%m%d%H%M"))
+        norm_proj_cache_gcs = ""
+        if args.project_cache_gcs:
+            try:
+                norm_proj_cache_gcs = resolve_t0_pool_gcs_uri(args.project_cache_gcs)
+            except ValueError as exc:
+                print(f"ERROR: invalid --project-cache-gcs: {exc}", file=sys.stderr)
+                return 2
+        wave_fanout = bool(args.wave_fanout and vm_count > 1)
+        use_claim_leases = bool(args.use_claim_leases and not wave_fanout)
         commands: list[dict[str, Any]] = []
         for idx in range(vm_count):
             zone = zones[idx % len(zones)]
             inst_name = f"gigalean-t0-spot-{fleet_id}-s{idx:02d}"
+            eff_sh_idx = 0 if (wave_fanout or use_claim_leases) else idx
+            eff_sh_cnt = 1 if (wave_fanout or use_claim_leases) else vm_count
             cmd = build_spot_create_command(
                 instance_name=inst_name,
                 project=args.project,
@@ -612,14 +828,27 @@ def main(argv: list[str] | None = None) -> int:
                 network=args.network,
                 startup_script_path=DEFAULT_STARTUP_SCRIPT,
                 fleet_id=fleet_id,
-                shard_index=idx,
-                shard_count=vm_count,
+                shard_index=eff_sh_idx,
+                shard_count=eff_sh_cnt,
                 api_url=args.api_url,
                 secret_name=args.secret_name,
                 git_ref=args.git_ref,
                 turbo_lean_gcs=args.turbo_lean_gcs,
                 turbo_lean_url=args.turbo_lean_url,
                 turbo_lean_sha256=args.turbo_lean_sha256,
+                pool_gcs_uri=norm_pool_gcs_uri,
+                max_priority_lane=args.max_priority_lane,
+                min_project_files=args.min_project_files,
+                max_project_files=args.max_project_files,
+                timeout_s=args.timeout_s,
+                build_chunk_size=args.build_chunk_size,
+                use_claim_leases=use_claim_leases,
+                lease_sec=args.lease_sec,
+                only_repo=args.only_repo,
+                only_project_root=args.only_project_root,
+                module_shard_index=(idx if wave_fanout else None),
+                module_shard_count=(vm_count if wave_fanout else 1),
+                project_cache_gcs=norm_proj_cache_gcs,
                 max_run_hours=args.max_run_hours,
                 concurrency=args.concurrency if args.concurrency > 0 else None,
                 toolchain_filter=args.toolchain,
@@ -647,20 +876,7 @@ def main(argv: list[str] | None = None) -> int:
             return 0
 
         env = {**os.environ, "CLOUDSDK_CORE_DISABLE_PROMPTS": "1"}
-        launched: list[dict[str, Any]] = []
-        errors: list[dict[str, Any]] = []
-        for entry in commands:
-            proc = subprocess.run(entry["command"], capture_output=True, text=True, timeout=120, env=env)
-            if proc.returncode == 0:
-                launched.append({"instance_name": entry["instance_name"], "zone": entry["zone"], "shard_index": entry["shard_index"]})
-            else:
-                errors.append(
-                    {
-                        "instance_name": entry["instance_name"],
-                        "zone": entry["zone"],
-                        "error": (proc.stderr or proc.stdout).strip()[-400:],
-                    }
-                )
+        launched, errors = launch_spot_commands_with_zone_fallback(commands, zones=zones, env=env)
         print(
             json.dumps(
                 {
@@ -750,17 +966,35 @@ def main(argv: list[str] | None = None) -> int:
             return 1
         targets = json.loads(proc.stdout or "[]")
         deleted: list[dict[str, Any]] = []
-        for t in targets:
-            name = str(t.get("name") or "")
-            zone = str(t.get("zone") or "").rsplit("/", 1)[-1]
-            if not name or not zone:
-                continue
-            cmd = ["gcloud", "compute", "instances", "delete", name, f"--project={args.project}", f"--zone={zone}", "--quiet"]
-            if args.dry_run:
+        if args.dry_run:
+            for t in targets:
+                name = str(t.get("name") or "")
+                zone = str(t.get("zone") or "").rsplit("/", 1)[-1]
+                if not name or not zone:
+                    continue
+                cmd = ["gcloud", "compute", "instances", "delete", name, f"--project={args.project}", f"--zone={zone}", "--quiet"]
                 deleted.append({"name": name, "zone": zone, "command": cmd})
-            else:
-                dproc = subprocess.run(cmd, capture_output=True, text=True, timeout=120, env=env)
-                deleted.append({"name": name, "zone": zone, "ok": dproc.returncode == 0, "stderr": dproc.stderr.strip()[:200]})
+        else:
+            from concurrent.futures import ThreadPoolExecutor
+
+            by_zone: dict[str, list[str]] = {}
+            for t in targets:
+                name = str(t.get("name") or "")
+                zone = str(t.get("zone") or "").rsplit("/", 1)[-1]
+                if name and zone:
+                    by_zone.setdefault(zone, []).append(name)
+
+            def _del_zone(item: tuple[str, list[str]]) -> list[dict[str, Any]]:
+                z, names = item
+                cmd = ["gcloud", "compute", "instances", "delete", *names, f"--project={args.project}", f"--zone={z}", "--quiet"]
+                dproc = subprocess.run(cmd, capture_output=True, text=True, timeout=180, env=env)
+                err_s = dproc.stderr.strip()[:200]
+                return [{"name": nm, "zone": z, "ok": dproc.returncode == 0, "stderr": err_s} for nm in names]
+
+            if by_zone:
+                with ThreadPoolExecutor(max_workers=min(12, len(by_zone))) as ex:
+                    for batch in ex.map(_del_zone, sorted(by_zone.items())):
+                        deleted.extend(batch)
         print(json.dumps({"dry_run": args.dry_run, "targets": deleted}, indent=2))
         return 0
 

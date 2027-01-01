@@ -18,6 +18,8 @@ with real `turbo-lean` + `bwrap` kernel verification:
 
 from __future__ import annotations
 
+from concurrent.futures import Future, ThreadPoolExecutor
+from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 import hashlib
 import json
@@ -33,7 +35,7 @@ import subprocess
 import tempfile
 import threading
 import time
-from typing import Any, Iterable
+from typing import Any, Callable, Iterable
 
 from .common import utcnow_iso
 from .ed25519 import (
@@ -70,8 +72,11 @@ T0_RECEIPTS_SCHEMA_VERSION = 1
 
 # Bump whenever a systemic verifier/pool-seeding fix ships so previously failed
 # `(repo, project_root, head_sha)` runs automatically re-enter the queue once.
-T0_VERIFIER_STRATEGY_VERSION = "v2-rw-lake-shims"
+T0_VERIFIER_STRATEGY_VERSION = "v10-dep-cache-gcs-and-mega-fixes"
 DEFAULT_FAILED_RETRY_HOURS = 168.0
+DEFAULT_GIANT_PROJECT_FILE_THRESHOLD = 2000
+DEFAULT_LANE2_BUILD_CHUNK_SIZE = 128
+DEFAULT_LANE2_AUDIT_CHUNK_SIZE = 64
 
 STANDARD_LEAN_AXIOMS: frozenset[str] = frozenset({"propext", "Classical.choice", "Quot.sound"})
 
@@ -116,9 +121,12 @@ def make_cslib_pool_key(
     return f"{tc}|{mrev}|cslib:{crev}"
 
 
-# Only official upstream Lean 4 releases/RCs may be auto-installed on ephemeral Spot workers.
+# Only official upstream Lean 4 releases/RCs may be auto-installed by default on ephemeral Spot workers.
+# Date-pinned Lean FRO nightlies require explicit `allow_nightlies=True` or `GIGALEAN_ALLOW_OFFICIAL_NIGHTLIES=1`.
 _OFFICIAL_LEAN_TOOLCHAIN_RE = re.compile(r"^leanprover/lean4:v?4\.\d+\.\d+(?:-[A-Za-z0-9.]+)?$")
+_OFFICIAL_LEAN_NIGHTLY_RE = re.compile(r"^leanprover/(?:lean4|lean4-nightly):nightly-\d{4}-\d{2}-\d{2}$")
 _LEAN4_MINOR_RE = re.compile(r"^leanprover/lean4:v?4\.(\d+)\.(\d+)")
+_UNKNOWN_TARGET_RE = re.compile(r"unknown (?:target|module)\s+[`'\"]?([A-Za-z0-9_.\u0080-\uffff-]+)[`'\"]?", re.IGNORECASE)
 _HYGIENE_FAIL_FILE_RE = re.compile(r'\("([^"]+\.lean)",\s*\[')
 _TOOLCHAIN_INSTALL_LOCKS_GUARD = threading.Lock()
 _TOOLCHAIN_INSTALL_LOCKS: dict[str, threading.Lock] = {}
@@ -141,83 +149,220 @@ _LANE1_FALLBACK_MARKERS: tuple[str, ...] = (
     "checking-weakening command",
     "Unsupported Lean syntax in",
     "Unsupported or unsafe Lean option",
+    "CI native module build failed",
+    "building the proof worker",
+    "failed to build proof worker",
 )
 
-# Portable Lean 4 kernel axiom + unsafe auditor executed strictly inside offline bwrap
-# with (trustLevel := 0) and (loadExts := false) so zero untrusted initializers run.
-# Uses `List.foldl` over `NameSet.toList` for compatibility across Lean 4.19..4.38+, and
-# maintains a mathematically sound `cleanConsts` memo (constants already proven to have
-# zero non-standard axioms in their transitive cone) so 100+ module projects audit in O(V+E).
-_LEAN4_KERNEL_AUDIT_SCRIPT = """import Lean
+# Portable Lean 4 kernel axiom + unsafe auditor executed strictly inside offline bwrap.
+# Uses an iterative `NameHashSet` worklist with a sound batch-union fast path (if the union of
+# transitive axioms across all loaded modules is a subset of `{propext, Classical.choice, Quot.sound}`,
+# every module in the batch is mathematically guaranteed clean in one pass; otherwise it binary-splits
+# in memory without reloading `.olean`s). Calls `importModules` at most ONCE per OS process so a
+# duplicate-declaration or broken-import error emits `SPLIT|<err>` and exits immediately, letting the
+# OS reclaim 100% of mmap'd `.olean` pages instead of leaking multi-GiB arenas across retries.
+_LEAN4_KERNEL_AUDIT_SCRIPT_TEMPLATE = """import Lean
 open Lean
 
-def isStdAxiom (n : Name) : Bool :=
+def isCompilerAuxUnsafe (n : Name) : Bool :=
+  match n with
+  | .str p s =>
+    s == "_cstage1" || s == "_cstage2" || s == "_boxed" ||
+    (s == "_impl" && match p with | .str _ "ctorIdx" => true | _ => false)
+  | _ => false
+
+def isStandardAxiom (n : Name) : Bool :=
   n == `propext || n == `Classical.choice || n == `Quot.sound
 
-partial def collectAxiomsRec (env : Environment) (n : Name)
-    (visited : NameSet) (axioms : NameSet) : (NameSet × NameSet) :=
-  if visited.contains n then (visited, axioms)
-  else
-    let visited := visited.insert n
-    match env.find? n with
-    | none => (visited, axioms)
-    | some (.axiomInfo _) => (visited, axioms.insert n)
-    | some cinfo =>
-      cinfo.getUsedConstantsAsSet.toList.foldl
-        (fun (v, a) u => collectAxiomsRec env u v a)
-        (visited, axioms)
+def collectUnionAxioms (env : Environment) (roots : Array Name) : NameSet := Id.run do
+  let mut visited : NameHashSet := {}
+  let mut axioms : NameSet := {}
+  let mut stack : Array Name := roots
+  while !stack.isEmpty do
+    let n := stack[stack.size - 1]!
+    stack := stack.pop
+    if !visited.contains n then
+      visited := visited.insert n
+      match env.find? n with
+      | none => pure ()
+      | some (.axiomInfo _) =>
+        axioms := axioms.insert n
+      | some cinfo =>
+        for u in __CINFO_USED_CONSTS__ do
+          if !visited.contains u then
+            stack := stack.push u
+  return axioms
 
-def hasNonStdAxiom (axioms : NameSet) : Bool :=
-  axioms.toList.any fun a => !isStdAxiom a
-
-def auditModuleInEnv (env : Environment) (modName : Name) (cleanConsts : NameSet) : IO NameSet := do
+def emitModuleOk (env : Environment) (modName : Name) (axioms : NameSet) : IO Unit := do
   let some modIdx := env.getModuleIdx? modName | do
     IO.println s!"ERR|{modName}|module_not_found"
-    return cleanConsts
+    (← IO.getStdout).flush
+    return
   let mdata := env.header.moduleData[modIdx.toNat]!
-  let mut clean := cleanConsts
-  let mut modAxioms : NameSet := {}
   let mut declCount : Nat := 0
   let mut unsafeDecls : Array Name := #[]
   for n in mdata.constNames do
     if let some cinfo := env.find? n then
       declCount := declCount + 1
-      if cinfo.isUnsafe then
+      if cinfo.isUnsafe && !isCompilerAuxUnsafe n then
         unsafeDecls := unsafeDecls.push n
-      let (v, a) := collectAxiomsRec env n clean {}
-      for ax in a.toList do
-        modAxioms := modAxioms.insert ax
-      if !hasNonStdAxiom a then
-        clean := v
-  let axStr := ",".intercalate (modAxioms.toList.map toString)
+  let axStr := ",".intercalate (axioms.toList.map toString)
   let uStr := ",".intercalate (unsafeDecls.toList.map toString)
   let impStr := ",".intercalate (mdata.imports.toList.map fun i => toString i.module)
   IO.println s!"OK|{modName}|decls={declCount}|axioms={axStr}|unsafe={uStr}|imports={impStr}"
-  return clean
+  (← IO.getStdout).flush
 
-def auditSingle (modName : Name) : IO Unit := do
+partial def auditInEnv (env : Environment) (modNames : Array Name) : IO Unit := do
+  if modNames.isEmpty then
+    return
+  let mut roots : Array Name := #[]
+  let mut present : Array Name := #[]
+  for m in modNames do
+    match env.getModuleIdx? m with
+    | none =>
+      IO.println s!"ERR|{m}|module_not_found"
+      (← IO.getStdout).flush
+    | some modIdx =>
+      present := present.push m
+      let mdata := env.header.moduleData[modIdx.toNat]!
+      for n in mdata.constNames do
+        roots := roots.push n
+  if present.isEmpty then
+    return
+  let axioms := collectUnionAxioms env roots
+  let allStd := axioms.toList.all isStandardAxiom
+  if allStd || present.size <= 1 then
+    for m in present do
+      emitModuleOk env m axioms
+  else
+    let mid := present.size / 2
+    auditInEnv env (present.extract 0 mid)
+    auditInEnv env (present.extract mid present.size)
+
+def auditBatch (modNames : Array Name) : IO Unit := do
+  if modNames.isEmpty then
+    return
+  let imports := modNames.map fun m => { module := m : Import }
   try
-    let env ← importModules #[{ module := modName }] {} (trustLevel := 0) (loadExts := false)
-    let _ ← auditModuleInEnv env modName {}
+    let env ← importModules imports __IMPORT_OPTS__
+    auditInEnv env modNames
   catch e =>
-    IO.println s!"ERR|{modName}|{e}"
+    let msg := (toString e).replace "\\n" " "
+    if modNames.size <= 1 then
+      for m in modNames do
+        IO.println s!"ERR|{m}|{msg}"
+        (← IO.getStdout).flush
+    else
+      IO.println s!"SPLIT|{msg}"
+      (← IO.getStdout).flush
 
 def main (args : List String) : IO UInt32 := do
   initSearchPath (← findSysroot)
-  let modNames := args.map fun a => (a.splitOn ".").foldl Name.mkStr Name.anonymous
+  let modNames := (args.map fun a => (a.splitOn ".").foldl Name.mkStr Name.anonymous).toArray
   if modNames.isEmpty then
     return 0
-  let imports := modNames.toArray.map fun m => { module := m : Import }
-  try
-    let env ← importModules imports {} (trustLevel := 0) (loadExts := false)
-    let mut clean : NameSet := {}
-    for m in modNames do
-      clean ← auditModuleInEnv env m clean
-  catch _ =>
-    for m in modNames do
-      auditSingle m
+  auditBatch modNames
   return 0
 """
+
+
+def _lean4_minor_version(toolchain: str | None) -> int | None:
+    if not (toolchain or "").strip():
+        return None
+    tc_norm = normalize_toolchain_id(toolchain)
+    m = _LEAN4_MINOR_RE.match(tc_norm)
+    if m:
+        return int(m.group(1))
+    # Nightly toolchains from 2025+ have loadExts; older 2022-2024 nightlies may not.
+    nm = re.search(r"nightly-(\d{4})-\d{2}-\d{2}$", tc_norm)
+    if nm:
+        return 20 if int(nm.group(1)) >= 2025 else 10
+    return None
+
+
+def _render_kernel_audit_script(toolchain: str | None = None) -> str:
+    """Render `_gigalean_t0_audit.lean` compatible with the project's pinned Lean 4 version."""
+    minor = _lean4_minor_version(toolchain)
+    # `Lean.importModules`'s `(loadExts := false)` parameter was added in Lean 4.18.
+    import_opts = "{} (trustLevel := 0) (loadExts := false)" if (minor is None or minor >= 18) else "{} (trustLevel := 0)"
+    # `ConstantInfo.getUsedConstantsAsSet` was introduced around Lean 4.10-4.14; older toolchains
+    # expose `Expr.getUsedConstants` directly on `type`, `value?`, inductives, and recursor rules.
+    if minor is None or minor >= 15:
+        used_consts_expr = "cinfo.getUsedConstantsAsSet.toList"
+    else:
+        used_consts_expr = (
+            "(cinfo.type.getUsedConstants ++ "
+            "(match cinfo.value? with | some v => v.getUsedConstants | none => #[]) ++ "
+            "(match cinfo with "
+            "| .inductInfo ind => ind.ctors.toArray "
+            "| .recInfo r => r.rules.foldl (fun acc rule => acc ++ rule.rhs.getUsedConstants) #[] "
+            "| _ => #[])).toList"
+        )
+    return (
+        _LEAN4_KERNEL_AUDIT_SCRIPT_TEMPLATE
+        .replace("__IMPORT_OPTS__", import_opts)
+        .replace("__CINFO_USED_CONSTS__", used_consts_expr)
+    )
+
+
+_LEAN4_KERNEL_AUDIT_SCRIPT = _render_kernel_audit_script("leanprover/lean4:v4.36.0")
+
+
+def _extract_lake_build_error(stdout: str, stderr: str, *, max_chars: int = 560) -> str:
+    """Extract actionable Lean/Lake error lines without letting local-changes warnings hide stdout errors."""
+    combined = ((stdout or "") + "\n" + (stderr or "")).splitlines()
+    filtered: list[str] = []
+    skip_next_path = False
+    for raw_ln in combined:
+        ln = raw_ln.strip()
+        if not ln:
+            continue
+        if ln.startswith("warning:") and "has local changes" in ln:
+            skip_next_path = True
+            continue
+        if skip_next_path and ("/.lake/packages/" in ln or ln.startswith(".lake/packages/")):
+            skip_next_path = False
+            continue
+        skip_next_path = False
+        filtered.append(ln)
+
+    error_snippets: list[str] = []
+    for i, ln in enumerate(filtered):
+        low = ln.lower()
+        if (
+            ln.startswith("error:")
+            or ln.startswith("✖")
+            or ": error:" in low
+            or "error(" in low
+            or "fatal:" in low
+        ):
+            if ln == "error: build failed" and error_snippets:
+                continue
+            error_snippets.append(ln)
+            if i + 1 < len(filtered) and (
+                filtered[i + 1].startswith("file:") or filtered[i + 1].startswith("fatal:")
+            ):
+                error_snippets.append(filtered[i + 1])
+
+    chosen = "\n".join(error_snippets[-8:]) if error_snippets else "\n".join(filtered[-8:])
+    if len(chosen) > max_chars:
+        chosen = chosen[-max_chars:]
+    return chosen.strip()
+
+
+def _toolchain_nightly_aliases(tc_norm: str) -> list[str]:
+    out = [tc_norm]
+    if tc_norm.startswith("leanprover/lean4:nightly-"):
+        out.append("leanprover/lean4-nightly:" + tc_norm.split(":", 1)[1])
+    elif tc_norm.startswith("leanprover/lean4-nightly:nightly-"):
+        out.append("leanprover/lean4:" + tc_norm.split(":", 1)[1])
+    elif tc_norm.startswith("leanprover/lean4:"):
+        tag = tc_norm.split(":", 1)[1]
+        if tag and tag[0].isdigit():
+            out.append(f"leanprover/lean4:v{tag}")
+        elif tag.startswith("v") and len(tag) > 1 and tag[1].isdigit():
+            out.append(f"leanprover/lean4:{tag[1:]}")
+    return out
 
 
 def is_turbo_lean_compatible_toolchain(toolchain: str | None) -> bool:
@@ -376,6 +521,11 @@ def _sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
+def _strip_lean_guillemets(name: str) -> str:
+    """Normalize Lean `Name` printing (e.g. `«2008».Putnam2008A1` -> `2008.Putnam2008A1`)."""
+    return (name or "").strip().replace("\u00ab", "").replace("\u00bb", "")
+
+
 def _parse_kernel_audit_output(stdout: str) -> dict[str, dict[str, Any]]:
     """Parse `OK|<mod>|decls=...|axioms=...|unsafe=...|imports=...` and `ERR|<mod>|...` lines."""
     out: dict[str, dict[str, Any]] = {}
@@ -387,7 +537,7 @@ def _parse_kernel_audit_output(stdout: str) -> dict[str, dict[str, Any]]:
             parts = line.split("|")
             if len(parts) < 5:
                 continue
-            mod = parts[1].strip()
+            mod = _strip_lean_guillemets(parts[1])
             kv: dict[str, str] = {}
             for seg in parts[2:]:
                 if "=" in seg:
@@ -395,7 +545,11 @@ def _parse_kernel_audit_output(stdout: str) -> dict[str, dict[str, Any]]:
                     kv[k.strip()] = v.strip()
             axioms = [a.strip() for a in kv.get("axioms", "").split(",") if a.strip()]
             unsafes = [u.strip() for u in kv.get("unsafe", "").split(",") if u.strip()]
-            imports = [i.strip() for i in kv.get("imports", "").split(",") if i.strip()]
+            imports = [
+                _strip_lean_guillemets(i)
+                for i in kv.get("imports", "").split(",")
+                if _strip_lean_guillemets(i)
+            ]
             try:
                 decls = int(kv.get("decls", "0"))
             except ValueError:
@@ -411,7 +565,7 @@ def _parse_kernel_audit_output(stdout: str) -> dict[str, dict[str, Any]]:
         elif line.startswith("ERR|"):
             parts = line.split("|", 2)
             if len(parts) >= 2:
-                mod = parts[1].strip()
+                mod = _strip_lean_guillemets(parts[1])
                 out[mod] = {
                     "ok": False,
                     "decls": 0,
@@ -421,6 +575,66 @@ def _parse_kernel_audit_output(stdout: str) -> dict[str, dict[str, Any]]:
                     "error": parts[2].strip() if len(parts) > 2 else "audit error",
                 }
     return out
+
+
+_IMPORT_FAILED_MOD_RE = re.compile(
+    r"import\s+[`'\"]?([A-Za-z0-9_.\u0080-\uffff'«»-]+)[`'\"]?\s+failed",
+    re.IGNORECASE,
+)
+_LEAN_HEADER_IMPORT_RE = re.compile(
+    r"^\s*(?:(?:public|private|meta)\s+)*import\s+([A-Za-z0-9_.\u0080-\uffff'«»-]+)"
+)
+
+
+def _parse_kernel_audit_signals(stdout: str) -> tuple[str | None, bool, str]:
+    """Parse out-of-process `SPLIT|<err>` or `CONFLICT|<mod>|<err>` signals from `_gigalean_t0_audit.lean`."""
+    conflict_mod: str | None = None
+    needs_split = False
+    err_msg = ""
+    for raw_line in (stdout or "").splitlines():
+        line = raw_line.strip()
+        if line.startswith("CONFLICT|"):
+            parts = line.split("|", 2)
+            if len(parts) >= 2:
+                cand = parts[1].strip().replace("\u00ab", "").replace("\u00bb", "")
+                conflict_mod = cand or conflict_mod
+                needs_split = True
+                if len(parts) >= 3 and parts[2].strip():
+                    err_msg = parts[2].strip()
+        elif line.startswith("SPLIT|"):
+            needs_split = True
+            msg = line.split("|", 1)[1].strip()
+            if msg:
+                err_msg = msg
+                m = _IMPORT_FAILED_MOD_RE.search(msg)
+                if m and not conflict_mod:
+                    conflict_mod = m.group(1).strip().replace("\u00ab", "").replace("\u00bb", "")
+    return conflict_mod, needs_split, err_msg
+
+
+def _extract_imports_from_lean_file(path: Path) -> list[str]:
+    """Fast header-only fallback parser for top-level Lean `import` statements."""
+    imports: list[str] = []
+    try:
+        with path.open("r", encoding="utf-8", errors="replace") as fh:
+            for idx, raw_ln in enumerate(fh):
+                if idx >= 120:
+                    break
+                ln = raw_ln.strip()
+                if not ln or ln.startswith("--"):
+                    continue
+                if ln.startswith("module") or ln.startswith("prelude"):
+                    continue
+                m = _LEAN_HEADER_IMPORT_RE.match(raw_ln)
+                if m:
+                    mod = m.group(1).strip().replace("\u00ab", "").replace("\u00bb", "")
+                    if mod:
+                        imports.append(mod)
+                elif imports:
+                    break
+    except OSError:
+        return []
+    return imports
 
 
 def _locate_built_olean(proj_dir: Path, module_name: str) -> Path | None:
@@ -452,8 +666,17 @@ def _build_offline_bwrap_argv(
     eff_cmd: list[str],
     overlay_host_dir: Path | None = None,
     stats_host_dir: Path | None = None,
+    writable_root: Path | None = None,
 ) -> list[str]:
     """Assemble strict networkless, read-only-host `bwrap` argv (with optional read-only toolchain overlay)."""
+    bind_dir = proj_dir
+    if writable_root is not None:
+        try:
+            wr_res = Path(writable_root).resolve()
+            if Path(proj_dir).resolve().is_relative_to(wr_res):
+                bind_dir = wr_res
+        except (OSError, ValueError):
+            bind_dir = proj_dir
     cmd = [
         bwrap_bin,
         "--unshare-all",
@@ -467,8 +690,8 @@ def _build_offline_bwrap_argv(
         "--tmpfs",
         "/tmp",
         "--bind",
-        str(proj_dir),
-        str(proj_dir),
+        str(bind_dir),
+        str(bind_dir),
     ]
     if overlay_host_dir is not None:
         cmd.extend(["--ro-bind", str(overlay_host_dir), BWRAP_OVERLAY_MOUNT_PATH])
@@ -499,6 +722,7 @@ def _run_offline_bwrap_command(
     header_snapshots: dict[str, Path] | None = None,
     snapshot_stats_out: dict[str, int] | None = None,
     extra_env: dict[str, str] | None = None,
+    writable_root: Path | None = None,
 ) -> subprocess.CompletedProcess[str]:
     """Run a Lean/Lake command inside a strict networkless, read-only-host `bwrap` sandbox."""
     base_env = _build_env()
@@ -510,6 +734,14 @@ def _run_offline_bwrap_command(
         "HOME": "/tmp" if use_bwrap else base_env.get("HOME", "/tmp"),
         "ELAN_HOME": elan_home,
         "LC_ALL": "C.UTF-8",
+        # Lake 5.0 (Lean 4.33+) enables local artifact caching under `$ELAN_HOME/toolchains/<tc>/lake`
+        # for packages setting `enableArtifactCache = true` (e.g. `cslib-frontier`, `batteries`).
+        # Inside read-only `bwrap --ro-bind / /`, writing to the toolchain dir crashes with EROFS (30).
+        # Disable Lake's global artifact cache and redirect any fallback cache writes into writable tmpfs.
+        "LAKE_ARTIFACT_CACHE": "false",
+        "LAKE_NO_CACHE": "1",
+        "LAKE_RESTORE_ARTIFACTS": "false",
+        "LAKE_CACHE_DIR": "/tmp/lake-cache" if use_bwrap else str(proj_dir / ".lake" / "tmp-lake-cache"),
     }
     use_overlay = bool(
         header_snapshots
@@ -585,6 +817,7 @@ def _run_offline_bwrap_command(
                 eff_cmd=eff_cmd,
                 overlay_host_dir=overlay_host_dir,
                 stats_host_dir=stats_host_dir,
+                writable_root=writable_root,
             )
             proc = subprocess.run(
                 full_cmd,
@@ -613,12 +846,19 @@ def _run_offline_bwrap_command(
             overlay_ctx.cleanup()
 
 
-def is_official_lean_toolchain(toolchain: str | None) -> bool:
+def is_official_lean_toolchain(toolchain: str | None, *, allow_nightlies: bool | None = None) -> bool:
     """Return True iff `toolchain` normalizes to an official `leanprover/lean4:v4.x.y[-rcN]` tag."""
     if not (toolchain or "").strip():
         return False
     tc_norm = normalize_toolchain_id(toolchain)
-    return bool(_OFFICIAL_LEAN_TOOLCHAIN_RE.match(tc_norm))
+    if _OFFICIAL_LEAN_TOOLCHAIN_RE.match(tc_norm):
+        return True
+    eff_nightlies = (
+        bool(allow_nightlies)
+        if allow_nightlies is not None
+        else (os.environ.get("GIGALEAN_ALLOW_OFFICIAL_NIGHTLIES") or "").strip().lower() in ("1", "true", "yes")
+    )
+    return bool(eff_nightlies and _OFFICIAL_LEAN_NIGHTLY_RE.match(tc_norm))
 
 
 def ensure_official_toolchain_installed(
@@ -631,14 +871,17 @@ def ensure_official_toolchain_installed(
     if not is_official_lean_toolchain(tc_norm):
         return False, f"refusing to auto-install non-official toolchain '{tc_norm}'"
 
-    if tc_norm in discover_installed_toolchains():
+    aliases = _toolchain_nightly_aliases(tc_norm)
+    installed_now = set(discover_installed_toolchains())
+    if any(a in installed_now for a in aliases):
         return True, ""
 
     with _TOOLCHAIN_INSTALL_LOCKS_GUARD:
         lock = _TOOLCHAIN_INSTALL_LOCKS.setdefault(tc_norm, threading.Lock())
 
     with lock:
-        if tc_norm in discover_installed_toolchains():
+        installed_now = set(discover_installed_toolchains())
+        if any(a in installed_now for a in aliases):
             return True, ""
         try:
             proc = subprocess.run(
@@ -655,7 +898,8 @@ def ensure_official_toolchain_installed(
         if proc.returncode != 0:
             detail = (proc.stderr or proc.stdout).strip()[-300:]
             return False, f"elan toolchain install {tc_norm} failed: {detail}"
-        if tc_norm not in discover_installed_toolchains():
+        installed_after = set(discover_installed_toolchains())
+        if not any(a in installed_after for a in aliases):
             return False, f"toolchain '{tc_norm}' still absent after elan install"
         return True, ""
 
@@ -873,8 +1117,20 @@ def init_t0_receipts_db(db_path: Path) -> Path:
                 stored_at_utc TEXT NOT NULL
             );
 
+            CREATE TABLE IF NOT EXISTS t0_project_leases (
+                repo TEXT NOT NULL,
+                project_root TEXT NOT NULL,
+                lease_key TEXT NOT NULL DEFAULT '',
+                worker_id TEXT NOT NULL,
+                claimed_at_utc TEXT NOT NULL,
+                expires_at_utc TEXT NOT NULL,
+                PRIMARY KEY (repo, project_root, lease_key)
+            );
+
             CREATE INDEX IF NOT EXISTS idx_t0_cone_status_tc
                 ON t0_cone_receipts(status, lean_toolchain);
+            CREATE INDEX IF NOT EXISTS idx_t0_cone_status_cone
+                ON t0_cone_receipts(status, cone_sha256);
             CREATE INDEX IF NOT EXISTS idx_t0_cone_source
                 ON t0_cone_receipts(source_sha256);
             CREATE INDEX IF NOT EXISTS idx_t0_cone_blake3
@@ -883,6 +1139,8 @@ def init_t0_receipts_db(db_path: Path) -> Path:
                 ON t0_project_runs(status, finished_at_utc DESC);
             CREATE INDEX IF NOT EXISTS idx_t0_pools_status_tc
                 ON t0_base_pools(status, lean_toolchain, mathlib_rev);
+            CREATE INDEX IF NOT EXISTS idx_t0_leases_expires
+                ON t0_project_leases(expires_at_utc);
             """
         )
         pool_cols = {str(r[1]) for r in conn.execute("PRAGMA table_info(t0_base_pools)").fetchall()}
@@ -1019,16 +1277,16 @@ def record_cone_receipts(db_path: Path, records: Iterable[dict[str, Any]], *, al
     updated = 0
     preserved = 0
     try:
-        existing_status: dict[str, str] = {}
+        existing_info: dict[str, tuple[str, int, str, str]] = {}
         cones = [str(r.get("cone_sha256") or "").strip() for r in items if r.get("cone_sha256")]
         for i in range(0, len(cones), 500):
             chunk = cones[i : i + 500]
             ph = ",".join("?" for _ in chunk)
-            for c_hash, st in conn.execute(
-                f"SELECT cone_sha256, status FROM t0_cone_receipts WHERE cone_sha256 IN ({ph})",
+            for c_hash, st, rv, ln, ke in conn.execute(
+                f"SELECT cone_sha256, status, receipt_verified, lane, kernel_engine FROM t0_cone_receipts WHERE cone_sha256 IN ({ph})",
                 chunk,
             ).fetchall():
-                existing_status[str(c_hash)] = str(st)
+                existing_info[str(c_hash)] = (str(st), int(rv or 0), str(ln or ""), str(ke or ""))
 
         params: list[tuple[Any, ...]] = []
         signed_receipt_rows: dict[str, str] = {}
@@ -1039,14 +1297,26 @@ def record_cone_receipts(db_path: Path, records: Iterable[dict[str, Any]], *, al
             status = str(rec.get("status") or "t0_build_error")
             if status not in VALID_T0_STATUSES:
                 status = "t0_rejected"
-            prev_st = existing_status.get(cone)
-            if prev_st == "t0_verified" and status != "t0_verified" and not allow_downgrade:
-                preserved += 1
-                continue
+            prev = existing_info.get(cone)
+            prev_st = prev[0] if prev is not None else None
+            new_rv = 1 if rec.get("receipt_verified") else 0
+            new_lane = str(rec.get("lane") or "lane1_lake")
+            new_ke = str(rec.get("kernel_engine") or "standard")
+            if prev is not None and prev_st == "t0_verified" and not allow_downgrade:
+                if status != "t0_verified":
+                    preserved += 1
+                    continue
+                prev_mode = _verification_mode_for_receipt(prev[2], prev[3])
+                new_mode = _verification_mode_for_receipt(new_lane, new_ke)
+                is_upgrade = (new_rv > prev[1]) or (prev_mode == "t0_replayed" and new_mode == "t0_elaborated")
+                if not is_upgrade:
+                    preserved += 1
+                    continue
             if prev_st is None:
                 inserted += 1
             else:
                 updated += 1
+            existing_info[cone] = (status, new_rv, new_lane, new_ke)
 
             ax = rec.get("allowed_axioms")
             ax_json = json.dumps(list(ax)) if isinstance(ax, (list, tuple, set)) else str(rec.get("allowed_axioms_json") or "[]")
@@ -1239,6 +1509,174 @@ def upsert_base_pool(db_path: Path, pool: dict[str, Any]) -> None:
         conn.close()
 
 
+def claim_t0_projects(
+    db_path: Path,
+    candidates: list[dict[str, Any]],
+    *,
+    worker_id: str,
+    limit: int = 20,
+    lease_sec: int = 3600,
+    active_stream_protect_files: int = 10000,
+    active_stream_window_sec: int = 600,
+    include_active_streaming: bool = False,
+) -> list[dict[str, Any]]:
+    """Atomically claim up to `limit` unleased projects from `candidates` for `worker_id`.
+
+    Uses a single `BEGIN IMMEDIATE` transaction in `t0_project_leases` so hundreds of
+    multi-region Spot workers dynamically pull strictly disjoint work without static-shard
+    collisions or straggler starvation. For mega-projects (`>= active_stream_protect_files`),
+    also skips repos that received streaming receipts within the last `active_stream_window_sec`
+    unless `include_active_streaming=True`, protecting pre-existing non-leasing workers.
+    """
+    db_path = init_t0_receipts_db(db_path)
+    w_id = (worker_id or "").strip() or "anonymous-worker"
+    max_take = max(1, min(int(limit), 500))
+    base_lease_s = max(60, min(int(lease_sec), 28800))
+    now_dt = datetime.now(timezone.utc)
+    now_iso = now_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+    stream_cut_iso = (now_dt - timedelta(seconds=max(60, int(active_stream_window_sec)))).strftime(
+        "%Y-%m-%dT%H:%M:%SZ"
+    )
+
+    conn = _connect_rw(db_path)
+    conn.isolation_level = None
+    claimed: list[dict[str, Any]] = []
+    try:
+        conn.execute("BEGIN IMMEDIATE")
+        conn.execute("DELETE FROM t0_project_leases WHERE expires_at_utc < ?", (now_iso,))
+        busy_pairs: set[tuple[str, str]] = {
+            (str(r[0]), str(r[1] or ""))
+            for r in conn.execute(
+                "SELECT repo, project_root FROM t0_project_leases WHERE lease_key = ''"
+            ).fetchall()
+        }
+        actively_streaming_repos: set[str] = set()
+        if not include_active_streaming and active_stream_protect_files > 0:
+            max_rid_row = conn.execute("SELECT COALESCE(MAX(rowid), 0) FROM t0_cone_receipts").fetchone()
+            max_rid = int(max_rid_row[0] or 0) if max_rid_row else 0
+            if max_rid > 0:
+                tail_start = max(0, max_rid - 8000)
+                for (s_repo,) in conn.execute(
+                    """
+                    SELECT DISTINCT source_repo
+                    FROM t0_cone_receipts
+                    WHERE rowid > ? AND +status = 't0_verified' AND verified_at_utc >= ?
+                    """,
+                    (tail_start, stream_cut_iso),
+                ).fetchall():
+                    if s_repo:
+                        actively_streaming_repos.add(str(s_repo))
+
+        for cand in candidates:
+            if len(claimed) >= max_take:
+                break
+            repo = str(cand.get("repo") or "").strip()
+            pr = str(cand.get("project_root") or "").strip("/")
+            if not repo:
+                continue
+            pair = (repo, pr)
+            if pair in busy_pairs:
+                continue
+            elig = int(cand.get("t0_eligible_files") or cand.get("unverified_files") or 0)
+            if (
+                not include_active_streaming
+                and elig >= active_stream_protect_files
+                and repo in actively_streaming_repos
+            ):
+                continue
+            eff_lease_s = max(base_lease_s, 7200) if elig >= 10000 else base_lease_s
+            exp_iso = (now_dt + timedelta(seconds=eff_lease_s)).strftime("%Y-%m-%dT%H:%M:%SZ")
+            conn.execute(
+                """
+                INSERT INTO t0_project_leases (repo, project_root, lease_key, worker_id, claimed_at_utc, expires_at_utc)
+                VALUES (?, ?, '', ?, ?, ?)
+                ON CONFLICT(repo, project_root, lease_key) DO UPDATE SET
+                    worker_id = excluded.worker_id,
+                    claimed_at_utc = excluded.claimed_at_utc,
+                    expires_at_utc = excluded.expires_at_utc
+                """,
+                (repo, pr, w_id, now_iso, exp_iso),
+            )
+            busy_pairs.add(pair)
+            out_item = dict(cand)
+            out_item["lease_expires_at_utc"] = exp_iso
+            claimed.append(out_item)
+        conn.execute("COMMIT")
+    except Exception:
+        try:
+            conn.execute("ROLLBACK")
+        except sqlite3.Error:
+            pass
+        raise
+    finally:
+        conn.close()
+    return claimed
+
+
+def renew_t0_project_leases(
+    db_path: Path,
+    repos: Iterable[str],
+    *,
+    lease_sec: int = 3600,
+) -> int:
+    """Extend active leases for repositories receiving streaming T0 receipts."""
+    db_path = Path(db_path)
+    uniq = sorted({str(r).strip() for r in repos if r and str(r).strip()})
+    if not uniq or not db_path.is_file():
+        return 0
+    exp_iso = (datetime.now(timezone.utc) + timedelta(seconds=max(300, min(int(lease_sec), 28800)))).strftime(
+        "%Y-%m-%dT%H:%M:%SZ"
+    )
+    conn = _connect_rw(db_path)
+    try:
+        ph = ",".join("?" for _ in uniq)
+        cur = conn.execute(
+            f"UPDATE t0_project_leases SET expires_at_utc = ? WHERE repo IN ({ph}) AND expires_at_utc < ?",
+            (exp_iso, *uniq, exp_iso),
+        )
+        conn.commit()
+        return int(cur.rowcount or 0)
+    except sqlite3.Error:
+        return 0
+    finally:
+        conn.close()
+
+
+def release_t0_project_leases(
+    db_path: Path,
+    projects: Iterable[tuple[str, str]],
+    *,
+    worker_id: str | None = None,
+) -> int:
+    """Release project lease(s) immediately upon completion or worker preemption."""
+    db_path = Path(db_path)
+    pairs = [(str(r).strip(), str(p or "").strip("/")) for r, p in projects if r and str(r).strip()]
+    if not pairs or not db_path.is_file():
+        return 0
+    w_id = (worker_id or "").strip()
+    conn = _connect_rw(db_path)
+    released = 0
+    try:
+        for repo, pr in pairs:
+            if w_id:
+                cur = conn.execute(
+                    "DELETE FROM t0_project_leases WHERE repo = ? AND project_root = ? AND lease_key = '' AND worker_id = ?",
+                    (repo, pr, w_id),
+                )
+            else:
+                cur = conn.execute(
+                    "DELETE FROM t0_project_leases WHERE repo = ? AND project_root = ? AND lease_key = ''",
+                    (repo, pr),
+                )
+            released += int(cur.rowcount or 0)
+        conn.commit()
+        return released
+    except sqlite3.Error:
+        return released
+    finally:
+        conn.close()
+
+
 def get_verified_cone_hashes(db_path: Path, cone_hashes: Iterable[str]) -> set[str]:
     """Return subset of `cone_hashes` already carrying `status = 't0_verified'`."""
     db_path = Path(db_path)
@@ -1255,7 +1693,7 @@ def get_verified_cone_hashes(db_path: Path, cone_hashes: Iterable[str]) -> set[s
             chunk = uniq[i : i + 500]
             ph = ",".join("?" for _ in chunk)
             for (c_hash,) in conn.execute(
-                f"SELECT cone_sha256 FROM t0_cone_receipts WHERE status = 't0_verified' AND cone_sha256 IN ({ph})",
+                f"SELECT cone_sha256 FROM t0_cone_receipts WHERE cone_sha256 IN ({ph}) AND +status = 't0_verified'",
                 chunk,
             ).fetchall():
                 found.add(str(c_hash))
@@ -1527,7 +1965,7 @@ def lookup_files_assurance(
                         f"""
                         SELECT cone_sha256, lane, kernel_engine
                         FROM t0_cone_receipts
-                        WHERE status = 't0_verified' AND cone_sha256 IN ({ph})
+                        WHERE cone_sha256 IN ({ph}) AND +status = 't0_verified'
                         """,
                         chunk,
                     ).fetchall():
@@ -1640,6 +2078,629 @@ def enrich_hits_with_assurance(
 _REPO_T0_CACHE_LOCK = threading.Lock()
 _REPO_T0_CACHE: dict[tuple[str, str], tuple[float, float, float, dict[str, dict[str, Any]]]] = {}
 
+_T3_SNAPSHOT_CACHE_MIN_BYTES = 1_048_576
+_T3_SNAPSHOT_CACHE_LOCK = threading.Lock()
+_T3_SNAPSHOT_CACHE: dict[str, "_T3CorpusSnapshot"] = {}
+
+_T0_ROLLUP_DISK_MIN_CONES = 5_000
+_T0_ROLLUP_STAT_FASTPATH_MIN_CONES = 5_000
+_T0_ROLLUP_CACHE_LOCK = threading.Lock()
+_T0_ROLLUP_KEY_LOCKS: dict[tuple[str, str], threading.Lock] = {}
+_T0_ROLLUP_CACHE: dict[tuple[str, str], "_T0T3VerifiedRollup"] = {}
+_T0_ROLLUP_DISK_SAVED: dict[tuple[str, str], tuple[int, float]] = {}
+
+_REPOS_PRIORITY_META_LOCK = threading.Lock()
+_REPOS_PRIORITY_META_CACHE: dict[str, tuple[int, int, dict[str, dict[str, Any]]]] = {}
+
+
+def _stat_ino_mtime_size(path: Path) -> tuple[int, int, int]:
+    try:
+        st = path.stat()
+        return int(st.st_ino), int(st.st_mtime_ns), int(st.st_size)
+    except OSError:
+        return 0, 0, 0
+
+
+@dataclass(frozen=True)
+class _T3CorpusSnapshot:
+    t3_sig: tuple[Any, ...]
+    t3_audited_repos: int
+    total_audited_files: int
+    t3_clean_files: int
+    t3_sorry_files: int
+    t3_axiom_files: int
+    t3_unsafe_files: int
+    t0_eligible_files: int
+    repo_sum_unique_cones: int
+    t3_meta: dict[str, str]
+    elig_by_repo: dict[str, int]
+    proj_pool_map: dict[tuple[str, str], tuple[str, str]]
+    pool_base_agg: list[tuple[str, str, int, int, int]]
+    # Pre-filtered alert-free, valid-elan-toolchain Lake projects with t0_eligible_files >= 1:
+    # (repo, project_root, lakefile_path, tc, tc_norm, mrev, brev, crev, manifest_hash, head_sha,
+    #  lean_file_count, elig_files, pool_key, cslib_pool_key, is_mathlib_free, affinity_key)
+    eligible_projects: list[tuple[Any, ...]]
+
+
+@dataclass(frozen=True)
+class _T0T3VerifiedRollup:
+    t3_sig: tuple[Any, ...]
+    t0_identity: tuple[int, str]
+    t0_file_sig: tuple[tuple[int, int, int], tuple[int, int, int]]
+    t0_updated_at: str
+    max_rowid: int
+    verified_cone_count: int
+    receipt_counts: dict[str, int]
+    lane_counts: dict[str, int]
+    mode_counts: dict[str, int]
+    t0_verified_files: int
+    t0_verified_eligible_files: int
+    t0_verified_eligible_cones: int
+    verified_by_repo: dict[str, int]
+    ver_elig_by_repo: dict[str, int]
+    verified_by_project: dict[tuple[str, str], int]
+    ver_pool_map: dict[tuple[str, str], int]
+
+
+def _get_t3_corpus_snapshot(conn: sqlite3.Connection, t3_p: Path) -> _T3CorpusSnapshot:
+    """Load and cache immutable per-snapshot `repo_t3_state` + `lake_projects` metadata."""
+    resolved = t3_p.resolve()
+    t3_fstat = _stat_ino_mtime_size(resolved)
+    wal_fstat = _stat_ino_mtime_size(resolved.with_name(f"{resolved.name}-wal"))
+    agg_t3 = conn.execute(
+        """
+        SELECT
+            COUNT(*),
+            COALESCE(SUM(total_files), 0),
+            COALESCE(SUM(transitive_clean_files), 0),
+            COALESCE(SUM(transitive_sorry_files), 0),
+            COALESCE(SUM(transitive_axiom_files), 0),
+            COALESCE(SUM(transitive_unsafe_files), 0),
+            COALESCE(SUM(t0_eligible_files), 0),
+            COALESCE(SUM(unique_eligible_cone_hashes), 0)
+        FROM repo_t3_state
+        """
+    ).fetchone()
+    t3_audited_repos = int(agg_t3[0] or 0)
+    total_audited_files = int(agg_t3[1] or 0)
+    t3_clean_files = int(agg_t3[2] or 0)
+    t3_sorry_files = int(agg_t3[3] or 0)
+    t3_axiom_files = int(agg_t3[4] or 0)
+    t3_unsafe_files = int(agg_t3[5] or 0)
+    t0_eligible_files = int(agg_t3[6] or 0)
+    repo_sum_unique_cones = int(agg_t3[7] or 0)
+
+    t3_meta: dict[str, str] = {}
+    try:
+        t3_meta = {str(k): str(v) for k, v in conn.execute("SELECT key, value FROM meta").fetchall()}
+    except sqlite3.Error:
+        t3_meta = {}
+
+    t3_sig = (
+        t3_fstat,
+        wal_fstat,
+        t3_meta.get("updated_at_utc", ""),
+        t3_audited_repos,
+        total_audited_files,
+        t0_eligible_files,
+    )
+    path_key = str(resolved)
+    use_cache = t3_fstat[2] >= _T3_SNAPSHOT_CACHE_MIN_BYTES
+    if use_cache:
+        with _T3_SNAPSHOT_CACHE_LOCK:
+            cached = _T3_SNAPSHOT_CACHE.get(path_key)
+            if cached is not None and cached.t3_sig == t3_sig:
+                return cached
+
+    elig_by_repo = {
+        str(r[0]): int(r[1] or 0)
+        for r in conn.execute(
+            "SELECT repo, t0_eligible_files FROM repo_t3_state WHERE t0_eligible_files > 0"
+        ).fetchall()
+    }
+
+    lp_cols = {str(c[1]) for c in conn.execute("PRAGMA table_info(lake_projects)").fetchall()}
+    cslib_col = "cslib_rev" if "cslib_rev" in lp_cols else "NULL AS cslib_rev"
+
+    proj_pool_map: dict[tuple[str, str], tuple[str, str]] = {}
+    pool_agg_tmp: dict[tuple[str, str], list[int]] = {}
+    eligible_projects: list[tuple[Any, ...]] = []
+
+    for r in conn.execute(
+        f"""
+        SELECT
+            repo,
+            project_root,
+            lakefile_path,
+            COALESCE(lean_toolchain, ''),
+            mathlib_rev,
+            batteries_rev,
+            {cslib_col},
+            manifest_deps_hash,
+            head_sha,
+            lean_file_count,
+            t0_eligible_files,
+            lakefile_alert
+        FROM lake_projects
+        WHERE COALESCE(lean_toolchain, '') != ''
+        """
+    ):
+        repo_s = str(r[0])
+        proj_root_s = str(r[1] or "")
+        tc_raw = str(r[3] or "")
+        mrev_raw = str(r[4] or "")
+        proj_pool_map[(repo_s, proj_root_s)] = (tc_raw, mrev_raw)
+
+        lean_fc = int(r[9] or 0)
+        elig_fc = int(r[10] or 0)
+        if lean_fc > 0:
+            acc = pool_agg_tmp.get((tc_raw, mrev_raw))
+            if acc is None:
+                pool_agg_tmp[(tc_raw, mrev_raw)] = [1, lean_fc, elig_fc]
+            else:
+                acc[0] += 1
+                acc[1] += lean_fc
+                acc[2] += elig_fc
+
+        if int(r[11] or 0) == 0 and elig_fc >= 1:
+            tc = tc_raw.strip()
+            if not tc or tc.startswith((".", "/", "~")) or "\\" in tc or ("/" in tc and ":" not in tc):
+                continue
+            mrev = r[4] or None
+            crev = (str(r[6]).strip() or None) if r[6] else None
+            pk = make_pool_key(tc, mrev)
+            cslib_pk = make_cslib_pool_key(tc, mrev, crev) if crev else None
+            is_mathlib_free = mrev is None and crev is None
+            affinity_key = cslib_pk or pk
+            eligible_projects.append(
+                (
+                    repo_s,
+                    proj_root_s,
+                    str(r[2]),
+                    tc,
+                    normalize_toolchain_id(tc),
+                    mrev,
+                    r[5] or None,
+                    crev,
+                    str(r[7] or ""),
+                    str(r[8] or ""),
+                    lean_fc,
+                    elig_fc,
+                    pk,
+                    cslib_pk,
+                    is_mathlib_free,
+                    affinity_key,
+                )
+            )
+
+    pool_base_agg = [
+        (tc_k, mrev_k, vals[0], vals[1], vals[2])
+        for (tc_k, mrev_k), vals in sorted(
+            pool_agg_tmp.items(),
+            key=lambda kv: (-kv[1][2], -kv[1][1], kv[0][0], kv[0][1]),
+        )
+    ]
+
+    snap = _T3CorpusSnapshot(
+        t3_sig=t3_sig,
+        t3_audited_repos=t3_audited_repos,
+        total_audited_files=total_audited_files,
+        t3_clean_files=t3_clean_files,
+        t3_sorry_files=t3_sorry_files,
+        t3_axiom_files=t3_axiom_files,
+        t3_unsafe_files=t3_unsafe_files,
+        t0_eligible_files=t0_eligible_files,
+        repo_sum_unique_cones=repo_sum_unique_cones,
+        t3_meta=t3_meta,
+        elig_by_repo=elig_by_repo,
+        proj_pool_map=proj_pool_map,
+        pool_base_agg=pool_base_agg,
+        eligible_projects=eligible_projects,
+    )
+    if use_cache:
+        with _T3_SNAPSHOT_CACHE_LOCK:
+            if len(_T3_SNAPSHOT_CACHE) >= 2 and path_key not in _T3_SNAPSHOT_CACHE:
+                _T3_SNAPSHOT_CACHE.pop(next(iter(_T3_SNAPSHOT_CACHE)))
+            _T3_SNAPSHOT_CACHE[path_key] = snap
+    return snap
+
+
+def _rollup_checkpoint_path(t0_p: Path) -> Path:
+    return t0_p.resolve().parent / f".{t0_p.name}.rollup_v1.json"
+
+
+def _rollup_disk_min_cones() -> int:
+    try:
+        return max(0, int(os.environ.get("GIGALEAN_T0_ROLLUP_DISK_MIN_CONES", str(_T0_ROLLUP_DISK_MIN_CONES))))
+    except ValueError:
+        return _T0_ROLLUP_DISK_MIN_CONES
+
+
+def _t3_sig_to_json(t3_sig: tuple[Any, ...]) -> list[Any]:
+    return [list(t3_sig[0]), list(t3_sig[1]), str(t3_sig[2]), int(t3_sig[3]), int(t3_sig[4]), int(t3_sig[5])]
+
+
+def _try_load_rollup_checkpoint(
+    t0_p: Path,
+    *,
+    expected_t3_sig: tuple[Any, ...],
+    expected_t0_identity: tuple[int, str],
+    cur_max_rowid: int,
+    cur_verified_count: int,
+) -> _T0T3VerifiedRollup | None:
+    ckpt_p = _rollup_checkpoint_path(t0_p)
+    if not ckpt_p.is_file():
+        return None
+    try:
+        raw = json.loads(ckpt_p.read_text(encoding="utf-8"))
+        if not isinstance(raw, dict) or raw.get("version") != 1:
+            return None
+        if raw.get("t3_sig") != _t3_sig_to_json(expected_t3_sig):
+            return None
+        if raw.get("t0_identity") != [int(expected_t0_identity[0]), str(expected_t0_identity[1])]:
+            return None
+        max_rid = int(raw["max_rowid"])
+        ver_cnt = int(raw["verified_cone_count"])
+        if max_rid < 0 or max_rid > cur_max_rowid or ver_cnt < 0 or ver_cnt > cur_verified_count:
+            return None
+        return _T0T3VerifiedRollup(
+            t3_sig=expected_t3_sig,
+            t0_identity=expected_t0_identity,
+            t0_file_sig=((0, 0, 0), (0, 0, 0)),
+            t0_updated_at=str(raw.get("t0_updated_at") or ""),
+            max_rowid=max_rid,
+            verified_cone_count=ver_cnt,
+            receipt_counts={str(k): int(v) for k, v in (raw.get("receipt_counts") or {}).items()},
+            lane_counts={str(k): int(v) for k, v in (raw.get("lane_counts") or {}).items()},
+            mode_counts={str(k): int(v) for k, v in (raw.get("mode_counts") or {}).items()},
+            t0_verified_files=int(raw["t0_verified_files"]),
+            t0_verified_eligible_files=int(raw["t0_verified_eligible_files"]),
+            t0_verified_eligible_cones=int(raw["t0_verified_eligible_cones"]),
+            verified_by_repo={str(k): int(v) for k, v in (raw.get("verified_by_repo") or {}).items()},
+            ver_elig_by_repo={str(k): int(v) for k, v in (raw.get("ver_elig_by_repo") or {}).items()},
+            verified_by_project={
+                (str(item[0]), str(item[1])): int(item[2])
+                for item in (raw.get("verified_by_project") or [])
+                if isinstance(item, list) and len(item) == 3
+            },
+            ver_pool_map={
+                (str(item[0]), str(item[1])): int(item[2])
+                for item in (raw.get("ver_pool_map") or [])
+                if isinstance(item, list) and len(item) == 3
+            },
+        )
+    except Exception:
+        return None
+
+
+def _try_save_rollup_checkpoint(t0_p: Path, rollup: _T0T3VerifiedRollup, *, force: bool = False) -> None:
+    if rollup.verified_cone_count < _rollup_disk_min_cones():
+        return
+    ckey = (str(t0_p.resolve()), str(rollup.t3_sig[0][0]))
+    now_mono = time.monotonic()
+    if not force:
+        prev_saved = _T0_ROLLUP_DISK_SAVED.get(ckey)
+        if prev_saved is not None and (rollup.max_rowid - prev_saved[0]) < 2000 and (now_mono - prev_saved[1]) < 60.0:
+            return
+    ckpt_p = _rollup_checkpoint_path(t0_p)
+    tmp_p = ckpt_p.parent / f".{ckpt_p.name}.{os.getpid()}.{threading.get_ident()}.tmp"
+    payload = {
+        "version": 1,
+        "t3_sig": _t3_sig_to_json(rollup.t3_sig),
+        "t0_identity": [int(rollup.t0_identity[0]), str(rollup.t0_identity[1])],
+        "t0_updated_at": rollup.t0_updated_at,
+        "max_rowid": rollup.max_rowid,
+        "verified_cone_count": rollup.verified_cone_count,
+        "receipt_counts": rollup.receipt_counts,
+        "lane_counts": rollup.lane_counts,
+        "mode_counts": rollup.mode_counts,
+        "t0_verified_files": rollup.t0_verified_files,
+        "t0_verified_eligible_files": rollup.t0_verified_eligible_files,
+        "t0_verified_eligible_cones": rollup.t0_verified_eligible_cones,
+        "verified_by_repo": rollup.verified_by_repo,
+        "ver_elig_by_repo": rollup.ver_elig_by_repo,
+        "verified_by_project": [[k[0], k[1], v] for k, v in rollup.verified_by_project.items()],
+        "ver_pool_map": [[k[0], k[1], v] for k, v in rollup.ver_pool_map.items()],
+    }
+    try:
+        tmp_p.write_text(json.dumps(payload, separators=(",", ":")), encoding="utf-8")
+        os.replace(tmp_p, ckpt_p)
+        _T0_ROLLUP_DISK_SAVED[ckey] = (rollup.max_rowid, now_mono)
+    except OSError:
+        try:
+            tmp_p.unlink(missing_ok=True)
+        except OSError:
+            pass
+
+
+def _get_t0_t3_verified_rollup(
+    t3_p: Path,
+    t0_p: Path,
+    *,
+    t3_sig: tuple[Any, ...],
+    proj_pool_map: dict[tuple[str, str], tuple[str, str]],
+) -> _T0T3VerifiedRollup:
+    """Compute or incrementally advance the unified T0 x T3 verified rollup in O(delta).
+
+    Uses an explicit SQLite read transaction across `t3_p` and `ATTACH`ed `t0_p` so `MAX(rowid)`,
+    `GROUP BY status`, and `WHERE r.rowid > ? AND +r.status = 't0_verified'` observe one atomic
+    WAL snapshot. Mathematical conservation (`len(new_verified) == delta_verified_count`) guarantees
+    exactness; any downgrade, deletion, or replacement seamlessly falls back to a full rebuild.
+    """
+    t3_res = t3_p.resolve()
+    t0_res = t0_p.resolve()
+    ckey = (str(t3_res), str(t0_res))
+    with _T0_ROLLUP_CACHE_LOCK:
+        key_lock = _T0_ROLLUP_KEY_LOCKS.get(ckey)
+        if key_lock is None:
+            key_lock = threading.Lock()
+            _T0_ROLLUP_KEY_LOCKS[ckey] = key_lock
+
+    with key_lock:
+        t0_fstat = _stat_ino_mtime_size(t0_res)
+        t0_wal_fstat = _stat_ino_mtime_size(t0_res.with_name(f"{t0_res.name}-wal"))
+        t0_file_sig = (t0_fstat, t0_wal_fstat)
+
+        with _T0_ROLLUP_CACHE_LOCK:
+            prev = _T0_ROLLUP_CACHE.get(ckey)
+
+        uri = t3_res.as_uri() + "?mode=ro"
+        conn = sqlite3.connect(uri, uri=True, timeout=5.0, isolation_level=None)
+        try:
+            conn.execute("PRAGMA query_only = ON;")
+            conn.execute("PRAGMA busy_timeout = 5000;")
+            conn.execute("ATTACH DATABASE ? AS t0db", (t0_res.as_uri() + "?mode=ro",))
+            try:
+                conn.execute("BEGIN")
+                try:
+                    meta0 = {str(k): str(v) for k, v in conn.execute("SELECT key, value FROM t0db.meta").fetchall()}
+                    t0_created = meta0.get("created_at_utc", "")
+                    t0_updated = meta0.get("updated_at_utc", "")
+                    t0_identity = (t0_fstat[0], t0_created)
+                    cur_max_rowid = int(
+                        conn.execute("SELECT COALESCE(MAX(rowid), 0) FROM t0db.t0_cone_receipts").fetchone()[0] or 0
+                    )
+
+                    # Fast Path A (0.4ms): DB files, updated_at, and MAX(rowid) all unchanged on a large corpus.
+                    if (
+                        prev is not None
+                        and prev.t3_sig == t3_sig
+                        and prev.t0_identity == t0_identity
+                        and prev.max_rowid == cur_max_rowid
+                        and prev.t0_file_sig == t0_file_sig
+                        and prev.t0_updated_at == t0_updated
+                        and prev.verified_cone_count >= _T0_ROLLUP_STAT_FASTPATH_MIN_CONES
+                    ):
+                        return prev
+
+                    receipt_counts: dict[str, int] = {}
+                    for st, cnt in conn.execute(
+                        "SELECT status, COUNT(*) FROM t0db.t0_cone_receipts GROUP BY status"
+                    ).fetchall():
+                        receipt_counts[str(st)] = int(cnt or 0)
+                    cur_verified_count = int(receipt_counts.get("t0_verified", 0))
+
+                    # Exact unchanged check (covers small DBs and WAL checkpoint resets with zero logical changes).
+                    if (
+                        prev is not None
+                        and prev.t3_sig == t3_sig
+                        and prev.t0_identity == t0_identity
+                        and prev.max_rowid == cur_max_rowid
+                        and prev.verified_cone_count == cur_verified_count
+                        and prev.receipt_counts == receipt_counts
+                    ):
+                        if prev.t0_file_sig != t0_file_sig or prev.t0_updated_at != t0_updated:
+                            refreshed = _T0T3VerifiedRollup(
+                                t3_sig=prev.t3_sig,
+                                t0_identity=prev.t0_identity,
+                                t0_file_sig=t0_file_sig,
+                                t0_updated_at=t0_updated,
+                                max_rowid=prev.max_rowid,
+                                verified_cone_count=prev.verified_cone_count,
+                                receipt_counts=prev.receipt_counts,
+                                lane_counts=prev.lane_counts,
+                                mode_counts=prev.mode_counts,
+                                t0_verified_files=prev.t0_verified_files,
+                                t0_verified_eligible_files=prev.t0_verified_eligible_files,
+                                t0_verified_eligible_cones=prev.t0_verified_eligible_cones,
+                                verified_by_repo=prev.verified_by_repo,
+                                ver_elig_by_repo=prev.ver_elig_by_repo,
+                                verified_by_project=prev.verified_by_project,
+                                ver_pool_map=prev.ver_pool_map,
+                            )
+                            with _T0_ROLLUP_CACHE_LOCK:
+                                _T0_ROLLUP_CACHE[ckey] = refreshed
+                            return refreshed
+                        return prev
+
+                    # Cold-worker checkpoint bootstrap from atomic sidecar JSON (skips full 6–10s scan!).
+                    base: _T0T3VerifiedRollup | None = (
+                        prev if (prev is not None and prev.t3_sig == t3_sig and prev.t0_identity == t0_identity) else None
+                    )
+                    if base is None and cur_verified_count >= _rollup_disk_min_cones():
+                        base = _try_load_rollup_checkpoint(
+                            t0_res,
+                            expected_t3_sig=t3_sig,
+                            expected_t0_identity=t0_identity,
+                            cur_max_rowid=cur_max_rowid,
+                            cur_verified_count=cur_verified_count,
+                        )
+
+                    # Fast Path B: O(delta) incremental advance via INTEGER PRIMARY KEY seek (`rowid > ?`).
+                    if (
+                        base is not None
+                        and cur_max_rowid >= base.max_rowid
+                        and cur_verified_count >= base.verified_cone_count
+                    ):
+                        expected_delta = cur_verified_count - base.verified_cone_count
+                        new_cones = (
+                            conn.execute(
+                                """
+                                SELECT r.rowid, r.cone_sha256, r.lane, r.kernel_engine
+                                FROM t0db.t0_cone_receipts r
+                                WHERE r.rowid > ?
+                                  AND +r.status = 't0_verified'
+                                """,
+                                (base.max_rowid,),
+                            ).fetchall()
+                            if cur_max_rowid > base.max_rowid
+                            else []
+                        )
+                        if len(new_cones) == expected_delta:
+                            lane_counts = dict(base.lane_counts)
+                            mode_counts = dict(base.mode_counts)
+                            t0_verified_files = base.t0_verified_files
+                            t0_verified_eligible_files = base.t0_verified_eligible_files
+                            t0_verified_eligible_cones = base.t0_verified_eligible_cones
+                            verified_by_repo = dict(base.verified_by_repo)
+                            ver_elig_by_repo = dict(base.ver_elig_by_repo)
+                            verified_by_project = dict(base.verified_by_project)
+                            ver_pool_map = dict(base.ver_pool_map)
+
+                            if new_cones:
+                                for _rid, _csha, lane, k_eng in new_cones:
+                                    l_str = str(lane or "lane1_lake")
+                                    lane_counts[l_str] = lane_counts.get(l_str, 0) + 1
+                                    vm = _verification_mode_for_receipt(l_str, str(k_eng or ""))
+                                    mode_counts[vm] = mode_counts.get(vm, 0) + 1
+
+                                last_elig_cone: str | None = None
+                                for cone_sha, repo_name, proj_root, is_elig in conn.execute(
+                                    """
+                                    SELECT r.cone_sha256, f.repo, f.project_root, f.t0_eligible
+                                    FROM t0db.t0_cone_receipts r
+                                    CROSS JOIN file_t3_audit f
+                                        ON f.cone_sha256 = r.cone_sha256
+                                    WHERE r.rowid > ?
+                                      AND +r.status = 't0_verified'
+                                    """,
+                                    (base.max_rowid,),
+                                ):
+                                    t0_verified_files += 1
+                                    repo_s = str(repo_name)
+                                    verified_by_repo[repo_s] = verified_by_repo.get(repo_s, 0) + 1
+                                    if is_elig:
+                                        t0_verified_eligible_files += 1
+                                        cone_s = str(cone_sha)
+                                        if cone_s != last_elig_cone:
+                                            t0_verified_eligible_cones += 1
+                                            last_elig_cone = cone_s
+                                        ver_elig_by_repo[repo_s] = ver_elig_by_repo.get(repo_s, 0) + 1
+                                        if proj_root is not None:
+                                            pk_pair = (repo_s, str(proj_root or ""))
+                                            verified_by_project[pk_pair] = verified_by_project.get(pk_pair, 0) + 1
+                                    pool_pair = proj_pool_map.get((repo_s, str(proj_root or "")))
+                                    if pool_pair is not None:
+                                        ver_pool_map[pool_pair] = ver_pool_map.get(pool_pair, 0) + 1
+
+                            updated_rollup = _T0T3VerifiedRollup(
+                                t3_sig=t3_sig,
+                                t0_identity=t0_identity,
+                                t0_file_sig=t0_file_sig,
+                                t0_updated_at=t0_updated,
+                                max_rowid=cur_max_rowid,
+                                verified_cone_count=cur_verified_count,
+                                receipt_counts=receipt_counts,
+                                lane_counts=lane_counts,
+                                mode_counts=mode_counts,
+                                t0_verified_files=t0_verified_files,
+                                t0_verified_eligible_files=t0_verified_eligible_files,
+                                t0_verified_eligible_cones=t0_verified_eligible_cones,
+                                verified_by_repo=verified_by_repo,
+                                ver_elig_by_repo=ver_elig_by_repo,
+                                verified_by_project=verified_by_project,
+                                ver_pool_map=ver_pool_map,
+                            )
+                            with _T0_ROLLUP_CACHE_LOCK:
+                                if len(_T0_ROLLUP_CACHE) >= 4 and ckey not in _T0_ROLLUP_CACHE:
+                                    _T0_ROLLUP_CACHE.pop(next(iter(_T0_ROLLUP_CACHE)))
+                                _T0_ROLLUP_CACHE[ckey] = updated_rollup
+                            _try_save_rollup_checkpoint(t0_res, updated_rollup, force=False)
+                            return updated_rollup
+
+                    # Fallback Path C: Full single-pass rebuild (once per T3 generation or on downgrade/replace).
+                    lane_counts = {}
+                    mode_counts = {"t0_elaborated": 0, "t0_replayed": 0}
+                    for lane, k_eng, cnt in conn.execute(
+                        "SELECT lane, kernel_engine, COUNT(*) FROM t0db.t0_cone_receipts WHERE status = 't0_verified' GROUP BY lane, kernel_engine"
+                    ).fetchall():
+                        l_str = str(lane or "lane1_lake")
+                        c_int = int(cnt or 0)
+                        lane_counts[l_str] = lane_counts.get(l_str, 0) + c_int
+                        vm = _verification_mode_for_receipt(l_str, str(k_eng or ""))
+                        mode_counts[vm] = mode_counts.get(vm, 0) + c_int
+
+                    t0_verified_files = 0
+                    t0_verified_eligible_files = 0
+                    t0_verified_eligible_cones = 0
+                    verified_by_repo = {}
+                    ver_elig_by_repo = {}
+                    verified_by_project = {}
+                    ver_pool_map = {}
+                    last_elig_cone = None
+                    for cone_sha, repo_name, proj_root, is_elig in conn.execute(
+                        """
+                        SELECT r.cone_sha256, f.repo, f.project_root, f.t0_eligible
+                        FROM t0db.t0_cone_receipts r
+                        CROSS JOIN file_t3_audit f
+                            ON f.cone_sha256 = r.cone_sha256
+                        WHERE r.status = 't0_verified'
+                        """
+                    ):
+                        t0_verified_files += 1
+                        repo_s = str(repo_name)
+                        verified_by_repo[repo_s] = verified_by_repo.get(repo_s, 0) + 1
+                        if is_elig:
+                            t0_verified_eligible_files += 1
+                            cone_s = str(cone_sha)
+                            if cone_s != last_elig_cone:
+                                t0_verified_eligible_cones += 1
+                                last_elig_cone = cone_s
+                            ver_elig_by_repo[repo_s] = ver_elig_by_repo.get(repo_s, 0) + 1
+                            if proj_root is not None:
+                                pk_pair = (repo_s, str(proj_root or ""))
+                                verified_by_project[pk_pair] = verified_by_project.get(pk_pair, 0) + 1
+                        pool_pair = proj_pool_map.get((repo_s, str(proj_root or "")))
+                        if pool_pair is not None:
+                            ver_pool_map[pool_pair] = ver_pool_map.get(pool_pair, 0) + 1
+
+                    full_rollup = _T0T3VerifiedRollup(
+                        t3_sig=t3_sig,
+                        t0_identity=t0_identity,
+                        t0_file_sig=t0_file_sig,
+                        t0_updated_at=t0_updated,
+                        max_rowid=cur_max_rowid,
+                        verified_cone_count=cur_verified_count,
+                        receipt_counts=receipt_counts,
+                        lane_counts=lane_counts,
+                        mode_counts=mode_counts,
+                        t0_verified_files=t0_verified_files,
+                        t0_verified_eligible_files=t0_verified_eligible_files,
+                        t0_verified_eligible_cones=t0_verified_eligible_cones,
+                        verified_by_repo=verified_by_repo,
+                        ver_elig_by_repo=ver_elig_by_repo,
+                        verified_by_project=verified_by_project,
+                        ver_pool_map=ver_pool_map,
+                    )
+                    with _T0_ROLLUP_CACHE_LOCK:
+                        if len(_T0_ROLLUP_CACHE) >= 4 and ckey not in _T0_ROLLUP_CACHE:
+                            _T0_ROLLUP_CACHE.pop(next(iter(_T0_ROLLUP_CACHE)))
+                        _T0_ROLLUP_CACHE[ckey] = full_rollup
+                    _try_save_rollup_checkpoint(t0_res, full_rollup, force=True)
+                    return full_rollup
+                finally:
+                    try:
+                        conn.execute("ROLLBACK")
+                    except sqlite3.Error:
+                        pass
+            finally:
+                try:
+                    conn.execute("DETACH DATABASE t0db")
+                except sqlite3.Error:
+                    pass
+        finally:
+            conn.close()
+
 
 def lookup_repos_t0_summary(t3_db_path: Path, t0_db_path: Path, *, ttl_s: float = 30.0) -> dict[str, dict[str, Any]]:
     """Cached per-repository T3/T0 summary for `/api/v1/repos` enrichment."""
@@ -1677,43 +2738,35 @@ def lookup_repos_t0_summary(t3_db_path: Path, t0_db_path: Path, *, ttl_s: float 
                     "t0_verified_pct": 0.0,
                     "assurance_level": "T3-transitive-clean" if int(clean or 0) > 0 else ("T3-sorry" if int(tot or 0) > 0 else "T5"),
                 }
-            if t0_p.is_file():
-                conn.execute("ATTACH DATABASE ? AS t0db", (t0_p.as_uri() + "?mode=ro",))
-                try:
-                    for repo, ver_cnt in conn.execute(
-                        """
-                        SELECT f.repo, COUNT(*)
-                        FROM file_t3_audit f
-                        INNER JOIN t0db.t0_cone_receipts r
-                            ON r.cone_sha256 = f.cone_sha256
-                           AND r.status = 't0_verified'
-                        GROUP BY f.repo
-                        """
-                    ).fetchall():
-                        r_name = str(repo)
-                        vc = int(ver_cnt or 0)
-                        rec = summary.setdefault(
-                            r_name,
-                            {
-                                "t3_audited_files": vc,
-                                "t3_transitive_clean_files": vc,
-                                "t0_eligible_files": vc,
-                                "t0_verified_files": 0,
-                                "t0_verified_pct": 0.0,
-                                "assurance_level": "T5",
-                            },
-                        )
-                        rec["t0_verified_files"] = vc
-                        denom = max(rec["t0_eligible_files"], vc)
-                        rec["t0_verified_pct"] = round(100.0 * vc / denom, 2) if denom > 0 else 0.0
-                        if vc > 0:
-                            rec["assurance_level"] = (
-                                "T0" if (rec["t0_eligible_files"] > 0 and vc >= rec["t0_eligible_files"]) else "T0-partial"
-                            )
-                finally:
-                    conn.execute("DETACH DATABASE t0db")
+            t3_snap = _get_t3_corpus_snapshot(conn, t3_p) if t0_p.is_file() else None
         finally:
             conn.close()
+        if t0_p.is_file() and t3_snap is not None:
+            rollup = _get_t0_t3_verified_rollup(
+                t3_p,
+                t0_p,
+                t3_sig=t3_snap.t3_sig,
+                proj_pool_map=t3_snap.proj_pool_map,
+            )
+            for r_name, vc in rollup.verified_by_repo.items():
+                rec = summary.setdefault(
+                    r_name,
+                    {
+                        "t3_audited_files": vc,
+                        "t3_transitive_clean_files": vc,
+                        "t0_eligible_files": vc,
+                        "t0_verified_files": 0,
+                        "t0_verified_pct": 0.0,
+                        "assurance_level": "T5",
+                    },
+                )
+                rec["t0_verified_files"] = vc
+                denom = max(rec["t0_eligible_files"], vc)
+                rec["t0_verified_pct"] = round(100.0 * vc / denom, 2) if denom > 0 else 0.0
+                if vc > 0:
+                    rec["assurance_level"] = (
+                        "T0" if (rec["t0_eligible_files"] > 0 and vc >= rec["t0_eligible_files"]) else "T0-partial"
+                    )
     except sqlite3.Error:
         return {}
 
@@ -1724,6 +2777,9 @@ def lookup_repos_t0_summary(t3_db_path: Path, t0_db_path: Path, *, ttl_s: float 
 
 _UNIQUE_ELIGIBLE_CONES_LOCK = threading.Lock()
 _UNIQUE_ELIGIBLE_CONES_CACHE: dict[tuple[Any, ...], int] = {}
+_UNIQUE_ELIGIBLE_CONES_TTL_CACHE: dict[str, tuple[float, int]] = {}
+_UNIQUE_ELIGIBLE_CONES_REFRESHING: set[str] = set()
+_LARGE_CORPUS_ELIGIBLE_THRESHOLD = 250_000
 
 
 def _stat_mtime_size(path: Path) -> tuple[int, int]:
@@ -1732,6 +2788,43 @@ def _stat_mtime_size(path: Path) -> tuple[int, int]:
         return int(st.st_mtime_ns), int(st.st_size)
     except OSError:
         return 0, 0
+
+
+def _schedule_unique_eligible_cones_refresh(t3_p: Path) -> None:
+    """Refresh exact global `COUNT(DISTINCT cone_sha256)` asynchronously without blocking HTTP reads."""
+    path_key = str(t3_p.resolve())
+    with _UNIQUE_ELIGIBLE_CONES_LOCK:
+        if path_key in _UNIQUE_ELIGIBLE_CONES_REFRESHING:
+            return
+        _UNIQUE_ELIGIBLE_CONES_REFRESHING.add(path_key)
+
+    def _worker() -> None:
+        conn_bg: sqlite3.Connection | None = None
+        try:
+            conn_bg = _connect_ro(t3_p)
+            cnt = int(
+                conn_bg.execute(
+                    "SELECT COUNT(DISTINCT cone_sha256) FROM file_t3_audit WHERE t0_eligible = 1"
+                ).fetchone()[0]
+                or 0
+            )
+            with _UNIQUE_ELIGIBLE_CONES_LOCK:
+                if len(_UNIQUE_ELIGIBLE_CONES_TTL_CACHE) >= 16:
+                    _UNIQUE_ELIGIBLE_CONES_TTL_CACHE.clear()
+                _UNIQUE_ELIGIBLE_CONES_TTL_CACHE[path_key] = (time.monotonic(), cnt)
+        except Exception:
+            pass
+        finally:
+            if conn_bg is not None:
+                try:
+                    conn_bg.close()
+                except Exception:
+                    pass
+            with _UNIQUE_ELIGIBLE_CONES_LOCK:
+                _UNIQUE_ELIGIBLE_CONES_REFRESHING.discard(path_key)
+
+    t = threading.Thread(target=_worker, name="gigalean-unique-cones-refresh", daemon=True)
+    t.start()
 
 
 def query_t0_coverage(
@@ -1783,11 +2876,12 @@ def query_t0_coverage(
             "top_pools_coverage": [],
         }
 
-    # Base T0 receipt counts (works even before T3 DB exists)
+    # Base T0 metadata (small tables always read live; full cone receipt scans avoided when T3+T0 rollup runs)
     receipt_counts: dict[str, int] = {}
     lane_counts: dict[str, int] = {}
     mode_counts: dict[str, int] = {"t0_elaborated": 0, "t0_replayed": 0}
     project_run_counts: dict[str, int] = {}
+    ready_keys: set[str] = set()
     pools_ready = 0
     pools_total = 0
     pools_bytes = 0
@@ -1798,18 +2892,19 @@ def query_t0_coverage(
         try:
             meta0 = dict(conn0.execute("SELECT key, value FROM meta").fetchall())
             t0_updated = meta0.get("updated_at_utc")
-            for st, cnt in conn0.execute(
-                "SELECT status, COUNT(*) FROM t0_cone_receipts GROUP BY status"
-            ).fetchall():
-                receipt_counts[str(st)] = int(cnt or 0)
-            for lane, k_eng, cnt in conn0.execute(
-                "SELECT lane, kernel_engine, COUNT(*) FROM t0_cone_receipts WHERE status = 't0_verified' GROUP BY lane, kernel_engine"
-            ).fetchall():
-                l_str = str(lane or "lane1_lake")
-                c_int = int(cnt or 0)
-                lane_counts[l_str] = lane_counts.get(l_str, 0) + c_int
-                vm = _verification_mode_for_receipt(l_str, str(k_eng or ""))
-                mode_counts[vm] = mode_counts.get(vm, 0) + c_int
+            if not has_t3:
+                for st, cnt in conn0.execute(
+                    "SELECT status, COUNT(*) FROM t0_cone_receipts GROUP BY status"
+                ).fetchall():
+                    receipt_counts[str(st)] = int(cnt or 0)
+                for lane, k_eng, cnt in conn0.execute(
+                    "SELECT lane, kernel_engine, COUNT(*) FROM t0_cone_receipts WHERE status = 't0_verified' GROUP BY lane, kernel_engine"
+                ).fetchall():
+                    l_str = str(lane or "lane1_lake")
+                    c_int = int(cnt or 0)
+                    lane_counts[l_str] = lane_counts.get(l_str, 0) + c_int
+                    vm = _verification_mode_for_receipt(l_str, str(k_eng or ""))
+                    mode_counts[vm] = mode_counts.get(vm, 0) + c_int
             for st, cnt in conn0.execute(
                 "SELECT status, COUNT(*) FROM t0_project_runs GROUP BY status"
             ).fetchall():
@@ -1825,10 +2920,13 @@ def query_t0_coverage(
             ).fetchone()
             if p_row:
                 pools_total, pools_ready, pools_bytes = int(p_row[0] or 0), int(p_row[1] or 0), int(p_row[2] or 0)
+            if pools_ready > 0:
+                ready_keys = {
+                    str(r[0])
+                    for r in conn0.execute("SELECT pool_key FROM t0_base_pools WHERE status = 'ready'").fetchall()
+                }
         finally:
             conn0.close()
-
-    verified_unique_cones = int(receipt_counts.get("t0_verified", 0))
 
     total_audited_files = 0
     t3_audited_repos = 0
@@ -1848,37 +2946,31 @@ def query_t0_coverage(
     if has_t3:
         conn = _connect_ro(t3_p)
         try:
-            agg_t3 = conn.execute(
-                """
-                SELECT
-                    COUNT(*),
-                    COALESCE(SUM(total_files), 0),
-                    COALESCE(SUM(transitive_clean_files), 0),
-                    COALESCE(SUM(transitive_sorry_files), 0),
-                    COALESCE(SUM(transitive_axiom_files), 0),
-                    COALESCE(SUM(transitive_unsafe_files), 0),
-                    COALESCE(SUM(t0_eligible_files), 0)
-                FROM repo_t3_state
-                """
-            ).fetchone()
-            t3_audited_repos = int(agg_t3[0] or 0)
-            total_audited_files = int(agg_t3[1] or 0)
-            t3_clean_files = int(agg_t3[2] or 0)
-            t3_sorry_files = int(agg_t3[3] or 0)
-            t3_axiom_files = int(agg_t3[4] or 0)
-            t3_unsafe_files = int(agg_t3[5] or 0)
-            t0_eligible_files = int(agg_t3[6] or 0)
-
-            t3_meta: dict[str, str] = {}
-            try:
-                t3_meta = {str(k): str(v) for k, v in conn.execute("SELECT key, value FROM meta").fetchall()}
-            except sqlite3.Error:
-                t3_meta = {}
+            t3_snap = _get_t3_corpus_snapshot(conn, t3_p)
+            t3_audited_repos = t3_snap.t3_audited_repos
+            total_audited_files = t3_snap.total_audited_files
+            t3_clean_files = t3_snap.t3_clean_files
+            t3_sorry_files = t3_snap.t3_sorry_files
+            t3_axiom_files = t3_snap.t3_axiom_files
+            t3_unsafe_files = t3_snap.t3_unsafe_files
+            t0_eligible_files = t3_snap.t0_eligible_files
+            repo_sum_unique_cones = t3_snap.repo_sum_unique_cones
+            t3_meta = t3_snap.t3_meta
 
             meta_cones = t3_meta.get("unique_eligible_cones")
+            meta_cones_for_elig = t3_meta.get("unique_eligible_cones_for_eligible_files")
+            meta_cones_valid = False
             if meta_cones is not None and meta_cones.isdigit():
+                if meta_cones_for_elig is None or not meta_cones_for_elig.isdigit():
+                    meta_cones_valid = True
+                else:
+                    meta_elig_int = int(meta_cones_for_elig)
+                    tol = 0 if t0_eligible_files <= _LARGE_CORPUS_ELIGIBLE_THRESHOLD else max(1000, int(0.02 * t0_eligible_files))
+                    meta_cones_valid = abs(meta_elig_int - t0_eligible_files) <= tol
+
+            if meta_cones_valid and meta_cones is not None:
                 unique_eligible_cones = int(meta_cones)
-            else:
+            elif t0_eligible_files <= _LARGE_CORPUS_ELIGIBLE_THRESHOLD:
                 db_sig = _stat_mtime_size(t3_p)
                 wal_sig = _stat_mtime_size(t3_p.with_name(f"{t3_p.name}-wal"))
                 cache_key = (
@@ -1905,121 +2997,69 @@ def query_t0_coverage(
                         if len(_UNIQUE_ELIGIBLE_CONES_CACHE) >= 16:
                             _UNIQUE_ELIGIBLE_CONES_CACHE.clear()
                         _UNIQUE_ELIGIBLE_CONES_CACHE[cache_key] = unique_eligible_cones
-
-            if has_t0:
-                t0_uri = t0_p.resolve().as_uri() + "?mode=ro"
-                conn.execute("ATTACH DATABASE ? AS t0db", (t0_uri,))
+            else:
                 try:
-                    jrow = conn.execute(
-                        """
-                        SELECT
-                            COUNT(*),
-                            COALESCE(SUM(CASE WHEN f.t0_eligible = 1 THEN 1 ELSE 0 END), 0),
-                            COUNT(DISTINCT CASE WHEN f.t0_eligible = 1 THEN f.cone_sha256 END),
-                            COUNT(DISTINCT f.repo)
-                        FROM file_t3_audit f
-                        INNER JOIN t0db.t0_cone_receipts r
-                            ON r.cone_sha256 = f.cone_sha256
-                           AND r.status = 't0_verified'
-                        """
-                    ).fetchone()
-                    t0_verified_files = int(jrow[0] or 0)
-                    t0_verified_eligible_files = int(jrow[1] or 0)
-                    t0_verified_eligible_cones = int(jrow[2] or 0)
-                    t0_verified_repos = int(jrow[3] or 0)
-
-                    # Count repositories where 100% of t0_eligible_files are T0 verified.
-                    # Driving from `t0_cone_receipts` via `idx_file_t3_cone` avoids a full-corpus
-                    # LEFT JOIN scan across millions of unverified `file_t3_audit` rows.
-                    elig_by_repo = {
-                        str(r[0]): int(r[1] or 0)
-                        for r in conn.execute(
-                            "SELECT repo, t0_eligible_files FROM repo_t3_state WHERE t0_eligible_files > 0"
-                        ).fetchall()
-                    }
-                    ver_by_repo = conn.execute(
-                        """
-                        SELECT f.repo, COUNT(*)
-                        FROM file_t3_audit f
-                        INNER JOIN t0db.t0_cone_receipts r
-                            ON r.cone_sha256 = f.cone_sha256
-                           AND r.status = 't0_verified'
-                        WHERE f.t0_eligible = 1
-                        GROUP BY f.repo
-                        """
-                    ).fetchall()
-                    t0_fully_verified_repos = sum(
-                        1
-                        for repo_name, v_cnt in ver_by_repo
-                        if elig_by_repo.get(str(repo_name), 0) > 0 and int(v_cnt or 0) >= elig_by_repo[str(repo_name)]
-                    )
-
-                    # Pool-level coverage + readiness (split into fast `lake_projects` aggregate +
-                    # receipt-driven verified join to avoid multi-million-row LEFT JOIN scans).
-                    ready_keys = {
-                        str(r[0])
-                        for r in conn.execute("SELECT pool_key FROM t0db.t0_base_pools WHERE status = 'ready'").fetchall()
-                    }
-                    base_pool_rows = conn.execute(
-                        """
-                        SELECT
-                            COALESCE(lean_toolchain, ''),
-                            COALESCE(mathlib_rev, ''),
-                            COUNT(*),
-                            COALESCE(SUM(lean_file_count), 0),
-                            COALESCE(SUM(t0_eligible_files), 0)
-                        FROM lake_projects
-                        WHERE COALESCE(lean_toolchain, '') != ''
-                          AND lean_file_count > 0
-                        GROUP BY COALESCE(lean_toolchain, ''), COALESCE(mathlib_rev, '')
-                        ORDER BY SUM(t0_eligible_files) DESC, SUM(lean_file_count) DESC
-                        LIMIT ?
-                        """,
-                        (max(1, min(int(top_pools), 100)),),
-                    ).fetchall()
-                    ver_pool_map: dict[tuple[str, str], int] = {
-                        (str(r[0] or ""), str(r[1] or "")): int(r[2] or 0)
-                        for r in conn.execute(
-                            """
-                            SELECT
-                                COALESCE(lp.lean_toolchain, ''),
-                                COALESCE(lp.mathlib_rev, ''),
-                                COUNT(*)
-                            FROM t0db.t0_cone_receipts r
-                            INNER JOIN file_t3_audit f
-                                ON f.cone_sha256 = r.cone_sha256
-                            INNER JOIN lake_projects lp
-                                ON lp.repo = f.repo AND lp.project_root = f.project_root
-                            WHERE r.status = 't0_verified'
-                              AND COALESCE(lp.lean_toolchain, '') != ''
-                            GROUP BY COALESCE(lp.lean_toolchain, ''), COALESCE(lp.mathlib_rev, '')
-                            """
-                        ).fetchall()
-                    }
-                    for pr in base_pool_rows:
-                        tc = str(pr[0] or "")
-                        mrev_str = str(pr[1] or "")
-                        mrev = mrev_str or None
-                        pk = make_pool_key(tc, mrev)
-                        elig = int(pr[4] or 0)
-                        ver = int(ver_pool_map.get((tc, mrev_str), 0))
-                        top_pools_cov.append(
-                            {
-                                "pool_key": pk,
-                                "lean_toolchain": tc,
-                                "mathlib_rev": mrev,
-                                "pool_ready": pk in ready_keys,
-                                "projects": int(pr[2] or 0),
-                                "lean_files": int(pr[3] or 0),
-                                "t0_eligible_files": elig,
-                                "t0_verified_files": ver,
-                                "t0_verified_pct_of_eligible": round(100.0 * ver / elig, 2) if elig > 0 else 0.0,
-                            }
-                        )
-                finally:
-                    conn.execute("DETACH DATABASE t0db")
+                    cones_ttl = max(30.0, float(os.environ.get("GIGALEAN_T0_UNIQUE_CONES_TTL_SEC", "600")))
+                except ValueError:
+                    cones_ttl = 600.0
+                path_key = str(t3_p.resolve())
+                now_mono = time.monotonic()
+                with _UNIQUE_ELIGIBLE_CONES_LOCK:
+                    ttl_entry = _UNIQUE_ELIGIBLE_CONES_TTL_CACHE.get(path_key)
+                if ttl_entry is not None and (now_mono - ttl_entry[0]) < cones_ttl:
+                    unique_eligible_cones = ttl_entry[1]
+                else:
+                    # Stale-while-revalidate: never block HTTP reads on a multi-million-row DISTINCT scan.
+                    _schedule_unique_eligible_cones_refresh(t3_p)
+                    if ttl_entry is not None:
+                        unique_eligible_cones = ttl_entry[1]
+                    else:
+                        unique_eligible_cones = repo_sum_unique_cones if repo_sum_unique_cones > 0 else t0_eligible_files
         finally:
             conn.close()
+
+        if has_t0:
+            rollup = _get_t0_t3_verified_rollup(
+                t3_p,
+                t0_p,
+                t3_sig=t3_snap.t3_sig,
+                proj_pool_map=t3_snap.proj_pool_map,
+            )
+            receipt_counts = dict(rollup.receipt_counts)
+            lane_counts = dict(rollup.lane_counts)
+            mode_counts = dict(rollup.mode_counts)
+            if rollup.t0_updated_at:
+                t0_updated = rollup.t0_updated_at
+            t0_verified_files = rollup.t0_verified_files
+            t0_verified_eligible_files = rollup.t0_verified_eligible_files
+            t0_verified_eligible_cones = rollup.t0_verified_eligible_cones
+            t0_verified_repos = len(rollup.verified_by_repo)
+            elig_by_repo = t3_snap.elig_by_repo
+            t0_fully_verified_repos = sum(
+                1
+                for repo_name, v_cnt in rollup.ver_elig_by_repo.items()
+                if elig_by_repo.get(repo_name, 0) > 0 and v_cnt >= elig_by_repo[repo_name]
+            )
+            ver_pool_map = rollup.ver_pool_map
+            for tc, mrev_str, n_proj, n_files, elig in t3_snap.pool_base_agg[: max(1, min(int(top_pools), 100))]:
+                mrev = mrev_str or None
+                pk = make_pool_key(tc, mrev)
+                ver = int(ver_pool_map.get((tc, mrev_str), 0))
+                top_pools_cov.append(
+                    {
+                        "pool_key": pk,
+                        "lean_toolchain": tc,
+                        "mathlib_rev": mrev,
+                        "pool_ready": pk in ready_keys,
+                        "projects": n_proj,
+                        "lean_files": n_files,
+                        "t0_eligible_files": elig,
+                        "t0_verified_files": ver,
+                        "t0_verified_pct_of_eligible": round(100.0 * ver / elig, 2) if elig > 0 else 0.0,
+                    }
+                )
+
+    verified_unique_cones = int(receipt_counts.get("t0_verified", 0))
 
     # Query-weighted T0% from live hot_file_hits in analytics.db
     hot_files_tracked = 0
@@ -2109,14 +3149,26 @@ PRIORITY_LANE_LABELS: dict[int, str] = {
 
 
 def _load_repos_priority_metadata(repos_json_path: Path | None) -> dict[str, dict[str, Any]]:
-    """Load lightweight `{repo: {trust_level, paper_count}}` from `api/repos.json` if present."""
+    """Load lightweight `{repo: {trust_level, paper_count}}` from `api/repos.json` (cached by mtime+size)."""
     if repos_json_path is None:
         return {}
     rp = Path(repos_json_path)
     if not rp.is_file():
         return {}
     try:
-        doc = json.loads(rp.read_text(encoding="utf-8"))
+        resolved = rp.resolve()
+        st = resolved.stat()
+        mtime_ns = int(st.st_mtime_ns)
+        size_b = int(st.st_size)
+    except OSError:
+        return {}
+    path_key = str(resolved)
+    with _REPOS_PRIORITY_META_LOCK:
+        cached = _REPOS_PRIORITY_META_CACHE.get(path_key)
+        if cached is not None and cached[0] == mtime_ns and cached[1] == size_b:
+            return cached[2]
+    try:
+        doc = json.loads(resolved.read_text(encoding="utf-8"))
         entries = doc.get("repositories") if isinstance(doc, dict) else (doc if isinstance(doc, list) else [])
         out: dict[str, dict[str, Any]] = {}
         for item in entries or []:
@@ -2133,6 +3185,10 @@ def _load_repos_priority_metadata(repos_json_path: Path | None) -> dict[str, dic
                 "paper_count": int(papers or 0),
                 "tier": str(item.get("tier") or ""),
             }
+        with _REPOS_PRIORITY_META_LOCK:
+            if len(_REPOS_PRIORITY_META_CACHE) >= 8 and path_key not in _REPOS_PRIORITY_META_CACHE:
+                _REPOS_PRIORITY_META_CACHE.pop(next(iter(_REPOS_PRIORITY_META_CACHE)))
+            _REPOS_PRIORITY_META_CACHE[path_key] = (mtime_ns, size_b, out)
         return out
     except (OSError, json.JSONDecodeError, ValueError):
         return {}
@@ -2152,6 +3208,9 @@ def select_unverified_t0_work_queue(
     analytics_db_path: Path | None = None,
     repos_json_path: Path | None = None,
     priority_lane: int | None = None,
+    max_priority_lane: int | None = None,
+    min_project_files: int | None = None,
+    max_project_files: int | None = None,
     skip_failed_same_sha: bool = True,
     failed_retry_hours: float | None = None,
 ) -> list[dict[str, Any]]:
@@ -2263,68 +3322,24 @@ def select_unverified_t0_work_queue(
                 except sqlite3.Error:
                     break
 
-        lp_cols = {str(c[1]) for c in conn.execute("PRAGMA table_info(lake_projects)").fetchall()}
-        cslib_col = "lp.cslib_rev" if "cslib_rev" in lp_cols else "NULL AS cslib_rev"
-
-        where = ["lp.lakefile_alert = 0", "COALESCE(lp.lean_toolchain, '') != ''", "f.t0_eligible = 1"]
-        params: list[Any] = []
-        if toolchain:
-            where.append("lp.lean_toolchain = ?")
-            params.append(toolchain.strip())
-
-        if has_t0:
-            sql = f"""
-                SELECT
-                    lp.repo,
-                    lp.project_root,
-                    lp.lakefile_path,
-                    lp.lean_toolchain,
-                    lp.mathlib_rev,
-                    lp.batteries_rev,
-                    {cslib_col},
-                    lp.manifest_deps_hash,
-                    lp.head_sha,
-                    lp.lean_file_count,
-                    lp.t0_eligible_files,
-                    COUNT(*) AS unverified_files,
-                    COUNT(DISTINCT f.cone_sha256) AS unverified_unique_cones
-                FROM file_t3_audit f
-                INNER JOIN lake_projects lp
-                    ON lp.repo = f.repo AND lp.project_root = f.project_root
-                LEFT JOIN t0db.t0_cone_receipts r
-                    ON r.cone_sha256 = f.cone_sha256 AND r.status = 't0_verified'
-                WHERE {' AND '.join(where)} AND r.cone_sha256 IS NULL
-                GROUP BY lp.repo, lp.project_root
-                HAVING COUNT(*) >= ?
-            """
-        else:
-            sql = f"""
-                SELECT
-                    lp.repo,
-                    lp.project_root,
-                    lp.lakefile_path,
-                    lp.lean_toolchain,
-                    lp.mathlib_rev,
-                    lp.batteries_rev,
-                    {cslib_col},
-                    lp.manifest_deps_hash,
-                    lp.head_sha,
-                    lp.lean_file_count,
-                    lp.t0_eligible_files,
-                    COUNT(*) AS unverified_files,
-                    COUNT(DISTINCT f.cone_sha256) AS unverified_unique_cones
-                FROM file_t3_audit f
-                INNER JOIN lake_projects lp
-                    ON lp.repo = f.repo AND lp.project_root = f.project_root
-                WHERE {' AND '.join(where)}
-                GROUP BY lp.repo, lp.project_root
-                HAVING COUNT(*) >= ?
-            """
-        params.append(max(1, int(min_unverified_files)))
-        raw_rows = conn.execute(sql, params).fetchall()
-
+        t3_snap = _get_t3_corpus_snapshot(conn, t3_p)
         if has_t0:
             conn.execute("DETACH DATABASE t0db")
+
+        verified_by_project: dict[tuple[str, str], int] = {}
+        if has_t0:
+            rollup = _get_t0_t3_verified_rollup(
+                t3_p,
+                t0_p,
+                t3_sig=t3_snap.t3_sig,
+                proj_pool_map=t3_snap.proj_pool_map,
+            )
+            verified_by_project = rollup.verified_by_project
+
+        eff_min_unv = max(1, int(min_unverified_files))
+        tc_filter = toolchain.strip() if toolchain else None
+        min_pf = int(min_project_files) if (min_project_files is not None and int(min_project_files) > 0) else None
+        max_pf = int(max_project_files) if (max_project_files is not None and int(max_project_files) > 0) else None
 
         # Rank projects:
         #   1. 4-lane priority (hot search hits -> verified_core/curated/papers -> small repos -> large)
@@ -2333,28 +3348,41 @@ def select_unverified_t0_work_queue(
         #   4. Highest unverified_unique_cones count
         pool_totals: dict[str, int] = {}
         items: list[dict[str, Any]] = []
-        for r in raw_rows:
-            tc = str(r[3] or "").strip()
-            # Skip non-elan local build paths (e.g. `build/release/stage1` in lean4 compiler tests).
-            if not tc or tc.startswith((".", "/", "~")) or "\\" in tc or ("/" in tc and ":" not in tc):
+        for (
+            repo_name,
+            proj_root,
+            lakefile_path,
+            tc,
+            tc_norm,
+            mrev,
+            brev,
+            crev,
+            manifest_hash,
+            head_sha_val,
+            lean_file_count,
+            elig_files,
+            pk,
+            cslib_pk,
+            is_mathlib_free,
+            affinity_key,
+        ) in t3_snap.eligible_projects:
+            if elig_files < eff_min_unv:
                 continue
-            if installed_set is not None and normalize_toolchain_id(tc) not in installed_set:
+            if tc_filter is not None and tc != tc_filter:
                 continue
-            repo_name = str(r[0])
-            proj_root = str(r[1] or "")
-            head_sha_val = str(r[8] or "")
+            if min_pf is not None and elig_files < min_pf:
+                continue
+            if max_pf is not None and elig_files > max_pf:
+                continue
+            if installed_set is not None and tc_norm not in installed_set:
+                continue
+            ver_files = verified_by_project.get((repo_name, proj_root), 0)
+            unv_files = elig_files - ver_files
+            if unv_files < eff_min_unv:
+                continue
             if recent_failed_shas and head_sha_val and (repo_name, proj_root, head_sha_val) in recent_failed_shas:
                 continue
-            mrev = r[4] or None
-            crev = (str(r[6]).strip() or None) if r[6] else None
-            pk = make_pool_key(tc, mrev)
-            cslib_pk = make_cslib_pool_key(tc, mrev, crev) if crev else None
-            is_mathlib_free = mrev is None and crev is None
-            pool_ready = (pk in ready_keys) or is_mathlib_free
-            cslib_pool_ready = (cslib_pk in ready_keys) if cslib_pk else False
-            lean_file_count = int(r[9] or 0)
-            unv_cones = int(r[12] or 0)
-            affinity_key = cslib_pk or pk
+            unv_cones = unv_files
             pool_totals[affinity_key] = pool_totals.get(affinity_key, 0) + unv_cones
 
             # Determine 4-lane priority
@@ -2376,20 +3404,24 @@ def select_unverified_t0_work_queue(
 
             if priority_lane is not None and p_lane != int(priority_lane):
                 continue
+            if max_priority_lane is not None and p_lane > int(max_priority_lane):
+                continue
+            pool_ready = (pk in ready_keys) or is_mathlib_free
+            cslib_pool_ready = (cslib_pk in ready_keys) if cslib_pk else False
             items.append(
                 {
                     "repo": repo_name,
                     "project_root": proj_root,
-                    "lakefile_path": str(r[2]),
+                    "lakefile_path": lakefile_path,
                     "lean_toolchain": tc,
                     "mathlib_rev": mrev,
-                    "batteries_rev": r[5] or None,
+                    "batteries_rev": brev,
                     "cslib_rev": crev,
-                    "manifest_deps_hash": str(r[7] or ""),
-                    "head_sha": str(r[8] or ""),
+                    "manifest_deps_hash": manifest_hash,
+                    "head_sha": head_sha_val,
                     "lean_file_count": lean_file_count,
-                    "t0_eligible_files": int(r[10] or 0),
-                    "unverified_files": int(r[11] or 0),
+                    "t0_eligible_files": elig_files,
+                    "unverified_files": unv_files,
                     "unverified_unique_cones": unv_cones,
                     "pool_key": pk,
                     "pool_ready": pool_ready,
@@ -2413,9 +3445,18 @@ def select_unverified_t0_work_queue(
                 return 1 if x["pool_ready"] else 2
             return 0 if x["pool_ready"] else 2
 
+        try:
+            giant_threshold = max(
+                1,
+                int(os.environ.get("GIGALEAN_T0_GIANT_PROJECT_THRESHOLD", str(DEFAULT_GIANT_PROJECT_FILE_THRESHOLD))),
+            )
+        except ValueError:
+            giant_threshold = DEFAULT_GIANT_PROJECT_FILE_THRESHOLD
+
         items.sort(
             key=lambda x: (
                 x["priority_lane"],
+                1 if int(x["t0_eligible_files"]) > giant_threshold else 0,
                 -x["hot_hit_count"] if x["priority_lane"] == 0 else 0,
                 _warm_rank(x),
                 -pool_totals.get(str(x.get("cslib_pool_key") or x["pool_key"]), 0),
@@ -2445,6 +3486,420 @@ def _project_rel_path(repo_rel_path: str, project_root: str) -> str:
     return norm[len(prefix) :] if norm.startswith(prefix) else norm
 
 
+def build_project_dag_waves(
+    eligible_files: list[dict[str, Any]],
+    *,
+    uncached_mod_names: set[str] | None = None,
+    allowed_target_mods: set[str] | None = None,
+    shard_count: int = 1,
+    min_shard_wave_mods: int = 256,
+    max_narrow_batch: int = 512,
+) -> list[dict[str, Any]]:
+    """Deterministically partition a project's eligible DAG into GCS-synced waves + parallel leaf wave.
+
+    Properties:
+      - Every module in `in_deg == 0` (no local eligible module imports it) goes to the final
+        `"leaves"` wave, sharded across `shard_count` VMs with ZERO GCS upload or cross-VM sync.
+      - Internal modules (`in_deg > 0`) that are ancestors of any uncached target module are
+        grouped by `cone_depth` ascending:
+          * Wide depth levels (`>= min_shard_wave_mods`): `"parallel"` wave split deterministically
+            across all `shard_count` VMs (`blake2b(mod) % shard_count`).
+          * Narrow consecutive depth levels (`< min_shard_wave_mods`): coalesced up to
+            `max_narrow_batch` into a `"single"` wave built by `owner = wave_id % shard_count`.
+      - All shards compute the bit-for-bit identical wave schedule from the same `audit_repo_directory`
+        output with zero central coordinator round-trips.
+    """
+    k = max(1, int(shard_count))
+    mod_depth: dict[str, int] = {}
+    mod_imports: dict[str, list[str]] = {}
+    all_mods: set[str] = set()
+    for f in eligible_files:
+        mn = str(f.get("module_name") or "").strip()
+        if not mn:
+            continue
+        if allowed_target_mods is not None and mn not in allowed_target_mods:
+            continue
+        all_mods.add(mn)
+        d = int(f.get("cone_depth") or 0)
+        if mn not in mod_depth or d < mod_depth[mn]:
+            mod_depth[mn] = d
+        imps = [str(im).strip() for im in (f.get("imports") or []) if str(im).strip()]
+        if mn not in mod_imports:
+            mod_imports[mn] = imps
+        else:
+            existing = set(mod_imports[mn])
+            for im in imps:
+                if im not in existing:
+                    mod_imports[mn].append(im)
+                    existing.add(im)
+
+    if not all_mods:
+        return []
+
+    # Determine the exact ancestor closure of uncached target modules so already-verified
+    # leaf modules are never built, while already-verified internal ancestors needed by
+    # uncached descendants are built once in their depth wave and shared via GCS.
+    if uncached_mod_names is not None:
+        needed_mods: set[str] = set()
+        stack = [m for m in uncached_mod_names if m in all_mods]
+        while stack:
+            cur = stack.pop()
+            if cur in needed_mods:
+                continue
+            needed_mods.add(cur)
+            for im in mod_imports.get(cur, ()):
+                if im in all_mods and im not in needed_mods:
+                    stack.append(im)
+    else:
+        needed_mods = set(all_mods)
+
+    if not needed_mods:
+        return []
+
+    in_deg: dict[str, int] = {m: 0 for m in needed_mods}
+    for m in needed_mods:
+        for im in mod_imports.get(m, ()):
+            if im in in_deg and im != m:
+                in_deg[im] += 1
+
+    internal_by_depth: dict[int, list[str]] = {}
+    leaf_mods: list[str] = []
+    for m in sorted(needed_mods):
+        if in_deg[m] > 0:
+            internal_by_depth.setdefault(mod_depth.get(m, 0), []).append(m)
+        else:
+            if uncached_mod_names is None or m in uncached_mod_names:
+                leaf_mods.append(m)
+
+    def _shard_mods(mods: list[str]) -> list[list[str]]:
+        buckets: list[list[str]] = [[] for _ in range(k)]
+        for m in sorted(mods):
+            b = int(hashlib.blake2b(m.encode("utf-8"), digest_size=4).hexdigest(), 16) % k
+            buckets[b].append(m)
+        return buckets
+
+    waves: list[dict[str, Any]] = []
+    narrow_buf: list[str] = []
+    narrow_depths: list[int] = []
+
+    def _flush_narrow() -> None:
+        if not narrow_buf:
+            return
+        wid = len(waves)
+        waves.append(
+            {
+                "wave_id": wid,
+                "kind": "single",
+                "depths": list(narrow_depths),
+                "owner": wid % k,
+                "mods": list(narrow_buf),
+            }
+        )
+        narrow_buf.clear()
+        narrow_depths.clear()
+
+    eff_min_wide = max(k * 4, int(min_shard_wave_mods))
+    eff_max_narrow = max(64, int(max_narrow_batch))
+    for d in sorted(internal_by_depth.keys()):
+        mods_d = sorted(internal_by_depth[d])
+        if k > 1 and len(mods_d) >= eff_min_wide:
+            _flush_narrow()
+            wid = len(waves)
+            waves.append(
+                {
+                    "wave_id": wid,
+                    "kind": "parallel",
+                    "depths": [d],
+                    "shards": _shard_mods(mods_d),
+                }
+            )
+        else:
+            if narrow_buf and (len(narrow_buf) + len(mods_d) > eff_max_narrow):
+                _flush_narrow()
+            narrow_buf.extend(mods_d)
+            narrow_depths.append(d)
+    _flush_narrow()
+
+    if leaf_mods:
+        # Sort leaves by depth ascending within each shard for locality
+        leaf_buckets: list[list[str]] = [[] for _ in range(k)]
+        for m in sorted(leaf_mods, key=lambda x: (mod_depth.get(x, 0), x)):
+            b = int(hashlib.blake2b(m.encode("utf-8"), digest_size=4).hexdigest(), 16) % k
+            leaf_buckets[b].append(m)
+        waves.append(
+            {
+                "wave_id": len(waves),
+                "kind": "leaves",
+                "depths": [],
+                "shards": leaf_buckets,
+            }
+        )
+    return waves
+
+
+def _project_wave_cache_prefix(
+    gcs_base_uri: str,
+    *,
+    full_name: str,
+    project_root: str,
+    head_sha: str,
+    lean_toolchain: str,
+    mathlib_rev: str | None,
+) -> str:
+    base = gcs_base_uri.strip().rstrip("/")
+    slug = re.sub(r"[^A-Za-z0-9._-]+", "_", f"{full_name}__{project_root or 'root'}").strip("_")[:72] or "proj"
+    sig = hashlib.sha256(
+        f"{full_name}|{project_root}|{head_sha}|{lean_toolchain}|{mathlib_rev or ''}".encode("utf-8")
+    ).hexdigest()[:16]
+    plat = f"{platform.system().lower()}-{platform.machine().lower()}"
+    return f"{base}/project-waves/v1/{plat}/{slug}__{head_sha[:12] or 'head'}__{sig}"
+
+
+def _find_gcs_storage_cli() -> tuple[str, str] | None:
+    env = _build_env()
+    for name in ("gcloud", "gsutil"):
+        found = shutil.which(name, path=env.get("PATH"))
+        if found:
+            return name, found
+    return None
+
+
+def _gcs_wave_exists(obj_uri: str, *, timeout_s: float = 15.0) -> bool:
+    cli = _find_gcs_storage_cli()
+    if cli is None:
+        return False
+    kind, bin_path = cli
+    cmd = (
+        [bin_path, "storage", "objects", "describe", obj_uri, "--format=value(size)"]
+        if kind == "gcloud"
+        else [bin_path, "-q", "stat", obj_uri]
+    )
+    try:
+        proc = subprocess.run(cmd, env=_build_env(), capture_output=True, text=True, timeout=timeout_s)
+        return proc.returncode == 0
+    except Exception:
+        return False
+
+
+def _collect_wave_artifact_rel_paths(proj_dir: Path, mod_names: list[str]) -> list[str]:
+    """Collect relative paths under `.lake/build` for modules that have complete `.olean` + `.trace`."""
+    from .t0_pools import _DEP_BUILD_IR_SUFFIXES, _DEP_BUILD_LIB_SUFFIXES
+
+    rel_paths: list[str] = []
+    seen: set[str] = set()
+    lib_bases = (
+        (Path(".lake") / "build" / "lib" / "lean", Path(".lake") / "build" / "ir"),
+        (Path(".lake") / "build" / "lib", Path(".lake") / "build" / "ir"),
+    )
+    for mn in mod_names:
+        parts = [p for p in mn.split(".") if p]
+        if not parts:
+            continue
+        mod_rel = Path(*parts)
+        for lib_base, ir_base in lib_bases:
+            trace_rel = lib_base / mod_rel.with_suffix(".trace")
+            olean_rel = lib_base / mod_rel.with_suffix(".olean")
+            if (proj_dir / trace_rel).is_file() and (proj_dir / olean_rel).is_file():
+                for suf in _DEP_BUILD_LIB_SUFFIXES:
+                    cand_rel = lib_base / (str(mod_rel) + suf)
+                    cand_abs = proj_dir / cand_rel
+                    if cand_abs.is_file() and not cand_abs.is_symlink():
+                        s = cand_rel.as_posix()
+                        if s not in seen:
+                            seen.add(s)
+                            rel_paths.append(s)
+                for suf in _DEP_BUILD_IR_SUFFIXES:
+                    cand_rel = ir_base / (str(mod_rel) + suf)
+                    cand_abs = proj_dir / cand_rel
+                    if cand_abs.is_file() and not cand_abs.is_symlink():
+                        s = cand_rel.as_posix()
+                        if s not in seen:
+                            seen.add(s)
+                            rel_paths.append(s)
+                break
+    return rel_paths
+
+
+def _upload_project_wave_tarball(
+    proj_dir: Path,
+    *,
+    mod_names: list[str],
+    clean_mods: set[str],
+    obj_uri: str,
+    timeout_s: float = 180.0,
+) -> tuple[bool, int, str]:
+    """Pack wave `.lake/build` artifacts + clean-module manifest into a `.tar.zst` and upload to GCS."""
+    cli = _find_gcs_storage_cli()
+    if cli is None:
+        return False, 0, "no gcloud/gsutil binary available"
+    kind, bin_path = cli
+    rel_paths = _collect_wave_artifact_rel_paths(proj_dir, mod_names)
+    zstd_bin = shutil.which("zstd", path=_build_env().get("PATH"))
+    manifest_name = ".gigalean_wave_manifest.json"
+    manifest_path = proj_dir / manifest_name
+    manifest_doc = {
+        "schema": "gigalean-wave-v1",
+        "module_count": len(mod_names),
+        "artifact_files": len(rel_paths),
+        "clean_mods": sorted(clean_mods),
+        "uploaded_at_utc": utcnow_iso(),
+    }
+    try:
+        manifest_path.write_text(json.dumps(manifest_doc, separators=(",", ":")), encoding="utf-8")
+        all_rel = [manifest_name, *rel_paths]
+        with tempfile.TemporaryDirectory(prefix="gigalean_wave_up_") as td:
+            td_p = Path(td)
+            files_list = td_p / "files.txt"
+            files_list.write_text("\n".join(all_rel) + "\n", encoding="utf-8")
+            archive_path = td_p / ("wave.tar.zst" if zstd_bin else "wave.tar.gz")
+            if zstd_bin:
+                tar_cmd = [
+                    "tar",
+                    "-C",
+                    str(proj_dir),
+                    "-T",
+                    str(files_list),
+                    "-cf",
+                    "-",
+                ]
+                p_tar = subprocess.Popen(tar_cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+                p_zst = subprocess.Popen(
+                    [zstd_bin, "-T0", "-1", "-q", "-f", "-o", str(archive_path)],
+                    stdin=p_tar.stdout,
+                    stderr=subprocess.PIPE,
+                )
+                assert p_tar.stdout is not None
+                p_tar.stdout.close()
+                _, z_err = p_zst.communicate(timeout=timeout_s)
+                _, t_err = p_tar.communicate(timeout=30.0)
+                if p_tar.returncode != 0 or p_zst.returncode != 0:
+                    return False, len(rel_paths), f"tar/zstd pack failed: {(t_err + z_err).decode('utf-8', errors='replace')[:240]}"
+            else:
+                proc = subprocess.run(
+                    [
+                        "tar",
+                        "-C",
+                        str(proj_dir),
+                        "-T",
+                        str(files_list),
+                        "-czf",
+                        str(archive_path),
+                    ],
+                    capture_output=True,
+                    text=True,
+                    timeout=timeout_s,
+                )
+                if proc.returncode != 0:
+                    return False, len(rel_paths), f"tar pack failed: {(proc.stderr or '')[:240]}"
+            up_cmd = (
+                [bin_path, "storage", "cp", "--quiet", str(archive_path), obj_uri]
+                if kind == "gcloud"
+                else [bin_path, "-q", "cp", str(archive_path), obj_uri]
+            )
+            up_proc = subprocess.run(up_cmd, env=_build_env(), capture_output=True, text=True, timeout=timeout_s)
+            if up_proc.returncode != 0:
+                return False, len(rel_paths), f"gcs upload failed: {(up_proc.stderr or up_proc.stdout)[:240]}"
+            return True, len(rel_paths), ""
+    except Exception as exc:
+        return False, len(rel_paths), str(exc)[:240]
+    finally:
+        try:
+            manifest_path.unlink(missing_ok=True)
+        except OSError:
+            pass
+
+
+def _download_and_extract_project_wave_tarball(
+    proj_dir: Path,
+    *,
+    obj_uri: str,
+    allowed_clean_mods: set[str],
+    timeout_s: float = 180.0,
+) -> tuple[bool, int, set[str], str]:
+    """Download a peer shard's wave `.tar.zst`, validate zero symlinks/traversal, and merge into `.lake/build`."""
+    cli = _find_gcs_storage_cli()
+    if cli is None:
+        return False, 0, set(), "no gcloud/gsutil binary available"
+    kind, bin_path = cli
+    zstd_bin = shutil.which("zstd", path=_build_env().get("PATH"))
+    with tempfile.TemporaryDirectory(prefix="gigalean_wave_dl_") as td:
+        td_p = Path(td)
+        archive_path = td_p / "wave.archive"
+        stage_dir = td_p / "stage"
+        stage_dir.mkdir(parents=True, exist_ok=True)
+        dl_cmd = (
+            [bin_path, "storage", "cp", "--quiet", obj_uri, str(archive_path)]
+            if kind == "gcloud"
+            else [bin_path, "-q", "cp", obj_uri, str(archive_path)]
+        )
+        try:
+            dl_proc = subprocess.run(dl_cmd, env=_build_env(), capture_output=True, text=True, timeout=timeout_s)
+            if dl_proc.returncode != 0:
+                return False, 0, set(), (dl_proc.stderr or dl_proc.stdout or "download failed")[:240]
+            # Detect zstd magic (28 b5 2f fd) vs gzip
+            magic = archive_path.read_bytes()[:4]
+            if magic == b"\x28\xb5\x2f\xfd" and zstd_bin:
+                p_zst = subprocess.Popen([zstd_bin, "-dc", str(archive_path)], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+                p_tar = subprocess.Popen(
+                    ["tar", "--no-same-owner", "--no-same-permissions", "-C", str(stage_dir), "-xf", "-"],
+                    stdin=p_zst.stdout,
+                    stderr=subprocess.PIPE,
+                )
+                assert p_zst.stdout is not None
+                p_zst.stdout.close()
+                _, t_err = p_tar.communicate(timeout=timeout_s)
+                _, z_err = p_zst.communicate(timeout=30.0)
+                if p_zst.returncode != 0 or p_tar.returncode != 0:
+                    return False, 0, set(), f"extract failed: {(z_err + t_err).decode('utf-8', errors='replace')[:240]}"
+            else:
+                ex_proc = subprocess.run(
+                    ["tar", "--no-same-owner", "--no-same-permissions", "-C", str(stage_dir), "-xzf", str(archive_path)],
+                    capture_output=True,
+                    text=True,
+                    timeout=timeout_s,
+                )
+                if ex_proc.returncode != 0:
+                    return False, 0, set(), f"gzip extract failed: {(ex_proc.stderr or '')[:240]}"
+
+            # Fail-closed validation: forbid symlinks and any path outside `.lake/build` or manifest
+            stage_res = stage_dir.resolve()
+            moved = 0
+            peer_clean: set[str] = set()
+            manifest_file = stage_res / ".gigalean_wave_manifest.json"
+            if manifest_file.is_file() and not manifest_file.is_symlink():
+                try:
+                    mdoc = json.loads(manifest_file.read_text(encoding="utf-8"))
+                    if isinstance(mdoc, dict) and isinstance(mdoc.get("clean_mods"), list):
+                        peer_clean = {str(m) for m in mdoc["clean_mods"] if str(m) in allowed_clean_mods}
+                except Exception:
+                    peer_clean = set()
+
+            stage_build = stage_res / ".lake" / "build"
+            if stage_build.is_dir() and not stage_build.is_symlink():
+                for dirpath, dirnames, filenames in os.walk(stage_build, followlinks=False):
+                    dp = Path(dirpath)
+                    for dn in dirnames:
+                        if (dp / dn).is_symlink():
+                            return False, 0, set(), f"symlink dir rejected in wave archive: {dn}"
+                    rel_dir = dp.relative_to(stage_res)
+                    dst_dir = proj_dir / rel_dir
+                    dst_dir.mkdir(parents=True, exist_ok=True)
+                    for fn in filenames:
+                        src_f = dp / fn
+                        if src_f.is_symlink() or not src_f.is_file():
+                            return False, 0, set(), f"symlink/non-file rejected in wave archive: {fn}"
+                        dst_f = dst_dir / fn
+                        if not dst_f.exists():
+                            try:
+                                os.replace(src_f, dst_f)
+                            except OSError:
+                                shutil.copy2(src_f, dst_f)
+                            moved += 1
+            return True, moved, peer_clean, ""
+        except Exception as exc:
+            return False, 0, set(), str(exc)[:240]
+
+
 def verify_lake_project_t0(
     repo_dir: Path,
     *,
@@ -2465,6 +3920,13 @@ def verify_lake_project_t0(
     persist: bool = True,
     use_header_snapshots: bool = True,
     extra_header_snapshots: dict[str, Path] | None = None,
+    build_chunk_size: int | None = None,
+    on_chunk_receipts: Callable[[list[dict[str, Any]]], None] | None = None,
+    stop_event: threading.Event | None = None,
+    preverified_cone_hashes: set[str] | None = None,
+    module_shard_index: int | None = None,
+    module_shard_count: int = 1,
+    project_cache_gcs_uri: str | None = None,
 ) -> dict[str, Any]:
     """Run T0 kernel verification on one Lake project inside `repo_dir` and record per-cone receipts.
 
@@ -2521,6 +3983,7 @@ def verify_lake_project_t0(
     ineligible_files = [f for f in proj_files if not f.get("t0_eligible")]
 
     uses_mathlib = _project_uses_mathlib(proj_dir, proj_meta, proj_files)
+    is_self_mathlib = full_name.strip().lower() == "leanprover-community/mathlib4"
     is_self_cslib = full_name.strip().lower() == "leanprover/cslib"
     effective_crev: str | None = None if is_self_cslib else _extract_project_cslib_rev(proj_dir, proj_meta)
     uses_cslib = (not is_self_cslib) and _project_uses_cslib(proj_dir, proj_meta, proj_files)
@@ -2543,6 +4006,8 @@ def verify_lake_project_t0(
         lane_override: str | None = None,
         header_snapshot_hits: int = 0,
         header_snapshot_misses: int = 0,
+        dep_cache_hits: int = 0,
+        dep_cache_harvested: int = 0,
     ) -> dict[str, Any]:
         elapsed_sec = round(time.perf_counter() - t_start, 3)
         eff_lane = lane_override or lane
@@ -2585,6 +4050,8 @@ def verify_lake_project_t0(
             **run_rec,
             "header_snapshot_hits": int(header_snapshot_hits),
             "header_snapshot_misses": int(header_snapshot_misses),
+            "dep_cache_hits": int(dep_cache_hits),
+            "dep_cache_harvested": int(dep_cache_harvested),
         }
 
     # Gate 1: Refuse lakefile shell-exec alerts before ever touching Lean/Lake
@@ -2594,8 +4061,10 @@ def verify_lake_project_t0(
     if not eligible_files:
         return _finish("t0_cached", cached_cnt=0, error_summary="no t0_eligible files in project")
 
-    # Gate 2: Content-addressed cone cache short-circuit!
+    # Gate 2: Content-addressed cone cache short-circuit (local + optional remote preverified set)!
     already_verified = get_verified_cone_hashes(t0_db_path, (f["cone_sha256"] for f in eligible_files))
+    if preverified_cone_hashes:
+        already_verified |= {str(h) for h in preverified_cone_hashes if h}
     uncached_eligible = [f for f in eligible_files if f["cone_sha256"] not in already_verified]
     cached_cnt = len(eligible_files) - len(uncached_eligible)
     if not uncached_eligible:
@@ -2620,7 +4089,7 @@ def verify_lake_project_t0(
             error_summary="project missing lean-toolchain",
         )
     installed_tcs = discover_installed_toolchains()
-    if tc_norm not in installed_tcs:
+    if not any(a in installed_tcs for a in _toolchain_nightly_aliases(tc_norm)):
         if auto_install_toolchains:
             inst_ok, inst_err = ensure_official_toolchain_installed(tc_norm, timeout_s=min(300.0, timeout_s))
             if not inst_ok:
@@ -2662,11 +4131,18 @@ def verify_lake_project_t0(
     ) -> dict[str, Any]:
         nonlocal pool_hit, cslib_pool_hit, effective_mrev
         from .t0_pools import (
+            dep_build_cache_enabled,
+            find_or_restore_gcs_pool_for_toolchain,
             find_ready_cslib_pool_dir,
             find_ready_pool_dir,
-            find_ready_pool_for_toolchain,
+            find_uncached_dep_imports,
+            harvest_dep_build_cache,
             list_pool_header_snapshots,
             prefetch_manifest_packages,
+            resolve_project_packages_dir,
+            resolve_t0_dep_build_cache_dir,
+            resolve_t0_pkg_cache_dir,
+            seed_dep_build_cache,
             seed_workspace_from_cslib_pool,
             seed_workspace_from_pool,
             synthesize_mathlib_manifest,
@@ -2678,24 +4154,39 @@ def verify_lake_project_t0(
         shutil.rmtree(proj_dir / "build", ignore_errors=True)
         if not prefetched_already:
             shutil.rmtree(proj_dir / ".lake" / "packages", ignore_errors=True)
+            eff_pkgs_dir = resolve_project_packages_dir(proj_dir, repo_root=root_p)
+            if eff_pkgs_dir != (proj_dir / ".lake" / "packages").resolve():
+                shutil.rmtree(eff_pkgs_dir, ignore_errors=True)
 
         # Seed Mathlib .olean base pool via ~33ms symlink overlay (proofwidgets cp -al writable)
         ready_dir: Path | None = None
         matched_rev: str | None = effective_mrev
-        if (uses_mathlib or uses_cslib) and pools_dir is not None:
-            if effective_mrev:
+        if (uses_mathlib or uses_cslib or is_self_mathlib) and pools_dir is not None:
+            if effective_mrev and not is_self_mathlib:
                 ready_dir = find_ready_pool_dir(t0_db_path, pools_dir, lean_toolchain=tc_norm, mathlib_rev=effective_mrev)
-            if ready_dir is None and not effective_mrev and (uses_mathlib or uses_cslib):
-                match = find_ready_pool_for_toolchain(t0_db_path, pools_dir, lean_toolchain=tc_norm)
+            if ready_dir is None and (not effective_mrev or is_self_mathlib) and (uses_mathlib or uses_cslib or is_self_mathlib):
+                match = find_or_restore_gcs_pool_for_toolchain(
+                    t0_db_path,
+                    pools_dir,
+                    lean_toolchain=tc_norm,
+                    timeout_s=min(240.0, float(timeout_s)),
+                )
                 if match is not None:
                     ready_dir, matched_rev = match
-                    effective_mrev = matched_rev
+                    if not is_self_mathlib:
+                        effective_mrev = matched_rev
             if ready_dir is not None:
-                seed_workspace_from_pool(ready_dir, proj_dir, mode="symlink")
+                seed_workspace_from_pool(
+                    ready_dir,
+                    proj_dir,
+                    mode="symlink",
+                    skip_mathlib_self=is_self_mathlib,
+                    repo_root=root_p,
+                )
                 pool_hit = True
-                if matched_rev and not (proj_dir / "lake-manifest.json").is_file():
+                if not is_self_mathlib and matched_rev and not (proj_dir / "lake-manifest.json").is_file():
                     synthesize_mathlib_manifest(ready_dir, proj_dir, mathlib_rev=matched_rev)
-            elif uses_mathlib and fetch_mathlib_cache and not require_sandbox:
+            elif uses_mathlib and not is_self_mathlib and fetch_mathlib_cache and not require_sandbox:
                 try:
                     subprocess.run(
                         ["lake", "exe", "cache", "get"],
@@ -2718,29 +4209,88 @@ def verify_lake_project_t0(
                 mathlib_rev=effective_mrev,
             )
             if cslib_dir is not None:
-                seed_workspace_from_cslib_pool(cslib_dir, proj_dir, mode="symlink")
+                seed_workspace_from_cslib_pool(cslib_dir, proj_dir, mode="symlink", repo_root=root_p)
                 cslib_pool_hit = True
                 pool_hit = True
 
-        # Safely pre-fetch any non-Mathlib pinned git deps (writable cp -al) and safe ../ paths
+        # Safely pre-fetch any non-Mathlib pinned git deps (zero-copy read-only source symlinks with
+        # writable `.git/config` + `.lake` for Lane 2 bwrap). In monorepos where Lane 2 mounts
+        # `repo_root` writable, keep sibling `../` path deps in place (cleaning their `.lake/build`
+        # fail-closed) so nested relative path deps inside sibling packages remain intact.
+        bwrap_writable_root: Path | None = root_p if (root_p != proj_dir and proj_dir.is_relative_to(root_p)) else None
         prefetch_manifest_packages(
             proj_dir,
             root_p,
-            link_mode="hardlink",
-            timeout_s=min(120.0, timeout_s),
+            pkg_cache_dir=resolve_t0_pkg_cache_dir(pools_dir),
+            link_mode="symlink_src" if bwrap_ok else "hardlink",
+            timeout_s=max(480.0, float(timeout_s)),
+            keep_parent_paths_in_place=(bwrap_writable_root is not None),
         )
 
-        # Collect target modules for uncached eligible files
-        target_mods: list[str] = []
+        # Overlay self-built local NVMe/GCS `.lake/build` artifacts for pinned non-core git dependencies
+        # (e.g. `TauCeti`, `PaperLib`, `cslib-frontier`, `OAI`) keyed by `(toolchain, mathlib_rev, pkg, rev)`.
+        dep_descs: list[dict[str, Any]] = []
+        dep_seed_stats: dict[str, int] = {"seeded_modules": 0}
+        dep_harvested_cnt = 0
+        if pools_dir is not None and dep_build_cache_enabled():
+            skip_dep_pkgs = {"cslib"} if cslib_pool_hit else set()
+            dep_descs, dep_seed_stats = seed_dep_build_cache(
+                proj_dir,
+                lean_toolchain=tc_norm,
+                manifest_deps_hash=manifest_hash,
+                dep_cache_dir=resolve_t0_dep_build_cache_dir(pools_dir),
+                skip_pkg_names=skip_dep_pkgs,
+                link_mode="symlink" if bwrap_ok else "copy",
+                mathlib_rev=effective_mrev,
+                repo_root=root_p,
+            )
+        t_build_start = time.perf_counter()
+
+        # Collect target modules for uncached eligible files in bottom-up topological order
+        # (`cone_depth` ascending) so leaf modules compile first in parallel and deeper chunks
+        # reuse `.olean`s built by earlier chunks (also avoids Linux ARG_MAX / E2BIG on giant repos).
+        ordered_uncached = sorted(
+            uncached_eligible,
+            key=lambda f: (int(f.get("cone_depth") or 0), str(f.get("module_name") or ""), str(f.get("path") or "")),
+        )
+        all_target_mods: list[str] = []
         seen_mods: set[str] = set()
-        for f in uncached_eligible:
+        for f in ordered_uncached:
             mn = str(f.get("module_name") or "").strip()
             if mn and mn not in seen_mods:
                 seen_mods.add(mn)
-                target_mods.append(mn)
+                all_target_mods.append(mn)
+
+        # Filter out non-library helper scripts (e.g. `scripts.PrintAxioms`, `Check`) when `lakefile`
+        # declared explicit `lib_roots` so one undeclared script never aborts the entire `lake build`.
+        declared_roots = [
+            str(r).strip().strip("«»").strip()
+            for r in (proj_meta.get("lib_roots") or [])
+            if str(r).strip()
+        ]
+        if declared_roots and all_target_mods:
+            root_filtered = [
+                mn
+                for mn in all_target_mods
+                if any(mn == r or mn.startswith(r + ".") for r in declared_roots)
+            ]
+            target_mods = root_filtered if root_filtered else all_target_mods
+        else:
+            target_mods = all_target_mods
+
+        if build_chunk_size is not None:
+            eff_chunk_size = max(1, int(build_chunk_size))
+        else:
+            try:
+                eff_chunk_size = max(
+                    1,
+                    int(os.environ.get("GIGALEAN_T0_BUILD_CHUNK_SIZE", str(DEFAULT_LANE2_BUILD_CHUNK_SIZE))),
+                )
+            except ValueError:
+                eff_chunk_size = DEFAULT_LANE2_BUILD_CHUNK_SIZE
 
         elan_home = _build_env().get("ELAN_HOME") or str(Path.home() / ".elan")
-        remaining_s = max(30.0, timeout_s - (time.perf_counter() - t_start))
+        remaining_s = max(30.0, float(timeout_s) - (time.perf_counter() - t_build_start))
 
         # Assemble pre-warmed Lean 4.35+ shared header snapshots (read-only pool + stdlib snapshots)
         active_snapshots: dict[str, Path] = {}
@@ -2768,34 +4318,513 @@ def verify_lake_project_t0(
                     if Path(sp_v).is_file():
                         active_snapshots[hdr_k] = Path(sp_v).resolve()
 
-        # Execute offline `lake build --offline <mods>` inside strict bwrap --unshare-all
-        build_timed_out = False
-        build_cmd = ["lake", "build", "--offline", *target_mods] if target_mods else ["lake", "build", "--offline"]
-        eff_build_cmd = list(build_cmd)
-        try:
-            build_proc = _run_offline_bwrap_command(
-                eff_build_cmd,
-                proj_dir=proj_dir,
-                bwrap_ok=bwrap_ok,
-                elan_home=elan_home,
-                lean_num_threads=lean_num_threads,
-                timeout_s=remaining_s,
-                toolchain=tc_norm,
-                header_snapshots=active_snapshots or None,
-                snapshot_stats_out=snap_stats if active_snapshots else None,
+        def _is_offline_flag_unsupported(out_txt: str) -> bool:
+            return (
+                "unknown long option '--offline'" in out_txt
+                or "unknown option '--offline'" in out_txt
+                or "unrecognized option '--offline'" in out_txt
+                or "unknown flag '--offline'" in out_txt
+                or ("'--offline'" in out_txt and "unknown" in out_txt.lower())
             )
-            combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
-            # Older Lean 4.19..4.22 Lake does not support `--offline` ("unknown long option '--offline'");
-            # retry without it (still strictly inside networkless `bwrap --unshare-all`!).
-            if build_proc.returncode != 0 and (
-                "unknown long option '--offline'" in combined_out
-                or "unknown option '--offline'" in combined_out
-                or "unrecognized option '--offline'" in combined_out
-                or "unknown flag '--offline'" in combined_out
-                or ("'--offline'" in combined_out and "unknown" in combined_out.lower())
-            ):
-                eff_build_cmd = ["lake", "build", *target_mods] if target_mods else ["lake", "build"]
-                remaining_s = max(20.0, timeout_s - (time.perf_counter() - t_start))
+
+        def _is_unknown_target_err(out_txt: str) -> bool:
+            low = out_txt.lower()
+            return "unknown target" in low or "unknown module" in low or "unknown package" in low
+
+        def _extract_unknown_targets(out_txt: str) -> set[str]:
+            return {m.group(1).strip() for m in _UNKNOWN_TARGET_RE.finditer(out_txt or "") if m.group(1).strip()}
+
+        def _needs_reconfigure_err(out_txt: str) -> bool:
+            low = (out_txt or "").lower()
+            return "compiled configuration is invalid" in low and "-r" in low
+
+        all_proj_mod_names = {str(f.get("module_name") or "").strip() for f in proj_files if f.get("module_name")}
+        verified_cached_mods = {
+            str(f.get("module_name") or "").strip()
+            for f in eligible_files
+            if f["cone_sha256"] in already_verified and f.get("module_name")
+        }
+
+        # Zero-trust incremental dependency pre-build: when the root project uses a purely
+        # declarative `lakefile.toml` (no executable `lakefile.lean`), pre-build any uncached
+        # pinned git dependency modules imported by this project BEFORE compiling a single line
+        # of untrusted root `.lean` code, and atomically harvest the resulting kernel-compiled
+        # `.olean`/`.trace` artifacts into the local NVMe dep build cache.
+        is_declarative_toml = (proj_dir / "lakefile.toml").is_file() and not (proj_dir / "lakefile.lean").is_file()
+        if dep_descs and is_declarative_toml and not (stop_event is not None and stop_event.is_set()):
+            ext_imports_seen: set[str] = set()
+            for f in uncached_eligible:
+                f_imps = f.get("imports")
+                if f_imps:
+                    for im in f_imps:
+                        im_s = str(im or "").strip()
+                        if im_s:
+                            ext_imports_seen.add(im_s)
+                else:
+                    rel_f = _project_rel_path(str(f.get("path") or ""), pr_norm)
+                    if rel_f:
+                        for im_s in _extract_imports_from_lean_file(proj_dir / rel_f):
+                            ext_imports_seen.add(im_s)
+            missing_dep_mods = find_uncached_dep_imports(
+                dep_descs,
+                ext_imports_seen,
+                local_modules=all_proj_mod_names,
+            )
+            if missing_dep_mods:
+                pre_timeout = min(max(60.0, float(timeout_s) * 0.72), 600.0)
+                pre_targets = missing_dep_mods[:256]
+                try:
+                    pre_proc = _run_offline_bwrap_command(
+                        ["lake", "build", "--offline", *pre_targets],
+                        proj_dir=proj_dir,
+                        bwrap_ok=bwrap_ok,
+                        elan_home=elan_home,
+                        lean_num_threads=lean_num_threads,
+                        timeout_s=pre_timeout,
+                        toolchain=tc_norm,
+                        header_snapshots=active_snapshots or None,
+                        snapshot_stats_out=snap_stats if active_snapshots else None,
+                        writable_root=bwrap_writable_root,
+                    )
+                    pre_out = (pre_proc.stderr or "") + "\n" + (pre_proc.stdout or "")
+                    if pre_proc.returncode != 0 and _is_offline_flag_unsupported(pre_out):
+                        rem_pre = max(30.0, pre_timeout - (time.perf_counter() - t_build_start))
+                        _run_offline_bwrap_command(
+                            ["lake", "build", *pre_targets],
+                            proj_dir=proj_dir,
+                            bwrap_ok=bwrap_ok,
+                            elan_home=elan_home,
+                            lean_num_threads=lean_num_threads,
+                            timeout_s=rem_pre,
+                            toolchain=tc_norm,
+                            header_snapshots=active_snapshots or None,
+                            snapshot_stats_out=snap_stats if active_snapshots else None,
+                            writable_root=bwrap_writable_root,
+                        )
+                except subprocess.TimeoutExpired:
+                    pass
+                # Harvest every complete `.olean` + `.trace` compiled during zero-trust pre-build.
+                dep_h_stats = harvest_dep_build_cache(dep_descs)
+                dep_harvested_cnt += int(dep_h_stats.get("harvested_modules") or 0)
+                # Never let shared dep pre-build warming starve the project's own build budget:
+                # guarantee at least min(timeout_s, 300s) for verifying the project's own targets.
+                remaining_s = max(
+                    min(float(timeout_s), 300.0),
+                    float(timeout_s) - (time.perf_counter() - t_build_start),
+                )
+
+        def _filter_unknown_targets(current_mods: list[str], out_txt: str) -> list[str]:
+            bad_targets = _extract_unknown_targets(out_txt)
+            if not bad_targets:
+                return []
+            next_mods = [m for m in current_mods if m not in bad_targets]
+            # If an unknown target belongs to an undeclared top-level namespace (e.g. `Tests.A`),
+            # prune that entire undeclared prefix in one round when other library modules remain.
+            declared_set = set(declared_roots)
+            bad_prefixes = {
+                b.split(".", 1)[0]
+                for b in bad_targets
+                if "." in b and b.split(".", 1)[0] not in declared_set
+            }
+            if bad_prefixes:
+                pruned = [
+                    m
+                    for m in next_mods
+                    if not any(m == bp or m.startswith(bp + ".") for bp in bad_prefixes)
+                ]
+                if pruned and not any(
+                    _locate_built_olean(proj_dir, m) is not None
+                    for m in next_mods
+                    if any(m == bp or m.startswith(bp + ".") for bp in bad_prefixes)
+                ):
+                    next_mods = pruned
+            return next_mods
+
+        def _audit_and_sign_batch(
+            batch_files: list[tuple[dict[str, Any], str, Path]],
+            *,
+            audited_clean_mods: set[str],
+        ) -> tuple[list[dict[str, Any]], list[dict[str, Any]], int, int, str, str, bool]:
+            """Kernel-audit, Ed25519-sign, and validate a batch of newly built `.olean` files.
+
+            Returns `(all_rows, verified_rows, verified_cnt, rejected_cnt, receipt_blake3, err_summary, sig_fatal)`.
+            """
+            audit_script = proj_dir / f"_gigalean_t0_audit_{os.getpid()}_{threading.get_ident()}.lean"
+            b_mod_names = list(dict.fromkeys(mn for _, mn, _ in batch_files))
+            b_audit_results: dict[str, dict[str, Any]] = {}
+            b_audit_err = ""
+            try:
+                audit_script.write_text(_render_kernel_audit_script(tc_norm), encoding="utf-8")
+                audit_batch_sz = max(1, DEFAULT_LANE2_AUDIT_CHUNK_SIZE)
+                pending_batches: list[tuple[list[str], int]] = [
+                    (b_mod_names[a_off : a_off + audit_batch_sz], 0)
+                    for a_off in range(0, len(b_mod_names), audit_batch_sz)
+                ]
+                audit_budget_s = max(
+                    180.0,
+                    min(600.0, float(timeout_s) - (time.perf_counter() - t_build_start) + 180.0),
+                )
+                audit_deadline = time.perf_counter() + audit_budget_s
+                max_subprocs = max(32, len(b_mod_names) * 2 + 8)
+                subproc_runs = 0
+
+                # Parallelize the initial wave of independent kernel-audit batches across multiple
+                # subprocesses so large chunks (1024-4096 modules) audit in seconds instead of stalling
+                # a 64-128 vCPU machine on 1 core. Any conflicting batch falls back to serial binary split.
+                eff_audit_par = min(
+                    8,
+                    max(1, (int(lean_num_threads) if lean_num_threads else int(os.cpu_count() or 4)) // 4),
+                )
+                if len(pending_batches) > 1 and eff_audit_par > 1:
+                    init_wave = list(pending_batches)
+                    pending_batches.clear()
+                    rem_budget_s = max(30.0, audit_deadline - time.perf_counter())
+                    init_timeout = max(120.0, min(240.0, rem_budget_s))
+
+                    def _run_one_audit(a_batch: list[str]) -> tuple[list[str], dict[str, dict[str, Any]], str, bool, str, int]:
+                        try:
+                            ap = _run_offline_bwrap_command(
+                                ["lake", "env", "lean", "--run", audit_script.name, *a_batch],
+                                proj_dir=proj_dir,
+                                bwrap_ok=bwrap_ok,
+                                elan_home=elan_home,
+                                lean_num_threads=min(4, int(lean_num_threads)) if lean_num_threads else 4,
+                                timeout_s=init_timeout,
+                                toolchain=tc_norm,
+                                writable_root=bwrap_writable_root,
+                            )
+                            parsed = _parse_kernel_audit_output(ap.stdout)
+                            c_mod, n_split, s_err = _parse_kernel_audit_signals(ap.stdout)
+                            if not parsed and not s_err:
+                                s_err = (ap.stderr.strip() or ap.stdout.strip() or "kernel audit returned no output")[:500]
+                            return a_batch, parsed, c_mod, n_split, s_err, ap.returncode
+                        except subprocess.TimeoutExpired as exc:
+                            p_out = exc.stdout.decode("utf-8", errors="replace") if isinstance(exc.stdout, bytes) else (exc.stdout or "")
+                            return a_batch, _parse_kernel_audit_output(p_out), "", False, "lane2 kernel axiom audit timed out", -1
+
+                    with ThreadPoolExecutor(max_workers=min(eff_audit_par, len(init_wave))) as a_pool:
+                        for a_batch, parsed, c_mod, n_split, s_err, rc in a_pool.map(
+                            lambda item: _run_one_audit(item[0]), init_wave
+                        ):
+                            subproc_runs += 1
+                            if parsed:
+                                b_audit_results.update(parsed)
+                            if n_split and len(a_batch) > 1:
+                                rem_mods = [m for m in a_batch if m not in b_audit_results]
+                                if len(rem_mods) == 1:
+                                    pending_batches.append((rem_mods, 0))
+                                elif len(rem_mods) > 1:
+                                    if c_mod and c_mod in rem_mods:
+                                        pending_batches.append(([c_mod], 1))
+                                        pending_batches.append(([m for m in rem_mods if m != c_mod], 1))
+                                    else:
+                                        mid = len(rem_mods) // 2
+                                        pending_batches.append((rem_mods[:mid], 0))
+                                        pending_batches.append((rem_mods[mid:], 0))
+                                if s_err and not b_audit_err:
+                                    b_audit_err = s_err[:500]
+                            elif not parsed and rc != 0 and len(a_batch) > 1:
+                                mid = len(a_batch) // 2
+                                pending_batches.append((a_batch[:mid], 0))
+                                pending_batches.append((a_batch[mid:], 0))
+                                if s_err and not b_audit_err:
+                                    b_audit_err = s_err[:500]
+                            elif not parsed and s_err and not b_audit_err:
+                                b_audit_err = s_err[:500]
+
+                while pending_batches:
+                    if subproc_runs >= max_subprocs:
+                        if not b_audit_err:
+                            b_audit_err = "lane2 kernel axiom audit exceeded split subprocess budget"
+                        break
+                    rem_budget_s = audit_deadline - time.perf_counter()
+                    if rem_budget_s <= 5.0:
+                        if not b_audit_err:
+                            b_audit_err = "lane2 kernel axiom audit timed out"
+                        break
+                    a_batch, evictions = pending_batches.pop(0)
+                    a_batch = [m for m in a_batch if m not in b_audit_results]
+                    if not a_batch:
+                        continue
+                    subproc_runs += 1
+                    # Never starve the axiom audit after a long build: guarantee at least 120s per batch.
+                    audit_timeout = max(120.0, min(240.0, rem_budget_s))
+                    try:
+                        audit_proc = _run_offline_bwrap_command(
+                            ["lake", "env", "lean", "--run", audit_script.name, *a_batch],
+                            proj_dir=proj_dir,
+                            bwrap_ok=bwrap_ok,
+                            elan_home=elan_home,
+                            lean_num_threads=lean_num_threads,
+                            timeout_s=audit_timeout,
+                            toolchain=tc_norm,
+                            writable_root=bwrap_writable_root,
+                        )
+                        batch_parsed = _parse_kernel_audit_output(audit_proc.stdout)
+                        conflict_mod, needs_split, split_err = _parse_kernel_audit_signals(audit_proc.stdout)
+                        if batch_parsed:
+                            b_audit_results.update(batch_parsed)
+                        if needs_split and len(a_batch) > 1:
+                            rem_mods = [m for m in a_batch if m not in b_audit_results]
+                            if len(rem_mods) == 1:
+                                pending_batches.insert(0, (rem_mods, evictions))
+                            elif len(rem_mods) > 1:
+                                if conflict_mod and conflict_mod in rem_mods and evictions < 4:
+                                    rest = [m for m in rem_mods if m != conflict_mod]
+                                    pending_batches.insert(0, (rest, evictions + 1))
+                                    pending_batches.insert(0, ([conflict_mod], evictions + 1))
+                                else:
+                                    mid = len(rem_mods) // 2
+                                    pending_batches.insert(0, (rem_mods[mid:], evictions))
+                                    pending_batches.insert(0, (rem_mods[:mid], evictions))
+                            if split_err and not b_audit_err:
+                                b_audit_err = split_err[:500]
+                        elif not batch_parsed:
+                            if audit_proc.returncode != 0 and len(a_batch) > 1:
+                                mid = len(a_batch) // 2
+                                pending_batches.insert(0, (a_batch[mid:], evictions))
+                                pending_batches.insert(0, (a_batch[:mid], evictions))
+                            if not b_audit_err:
+                                b_audit_err = (
+                                    split_err
+                                    or audit_proc.stderr.strip()
+                                    or audit_proc.stdout.strip()
+                                    or "kernel audit returned no output"
+                                )[:500]
+                    except subprocess.TimeoutExpired as exc:
+                        partial_out = exc.stdout.decode("utf-8", errors="replace") if isinstance(exc.stdout, bytes) else (exc.stdout or "")
+                        partial_parsed = _parse_kernel_audit_output(partial_out)
+                        if partial_parsed:
+                            b_audit_results.update(partial_parsed)
+                        if not b_audit_err:
+                            b_audit_err = "lane2 kernel axiom audit timed out"
+                        break
+            finally:
+                try:
+                    if audit_script.is_file():
+                        audit_script.unlink()
+                except OSError:
+                    pass
+
+            b_mod_clean: dict[str, bool] = {}
+            b_mod_reasons: dict[str, str] = {}
+            for _, mn, _ in batch_files:
+                ares = b_audit_results.get(mn)
+                if not ares:
+                    b_mod_clean[mn] = False
+                    b_mod_reasons[mn] = b_audit_err or f"missing kernel audit entry for {mn}"
+                    continue
+                if not ares.get("ok"):
+                    b_mod_clean[mn] = False
+                    b_mod_reasons[mn] = f"kernel audit error: {ares.get('error', 'unknown')}"
+                    continue
+                unsafes = list(ares.get("unsafe") or [])
+                extra_ax = sorted(set(ares.get("axioms") or []) - STANDARD_LEAN_AXIOMS)
+                if unsafes:
+                    b_mod_clean[mn] = False
+                    b_mod_reasons[mn] = f"unsafe declarations detected: {', '.join(unsafes[:8])}"
+                elif extra_ax:
+                    b_mod_clean[mn] = False
+                    b_mod_reasons[mn] = f"non-standard axioms detected: {', '.join(extra_ax[:8])}"
+                else:
+                    b_mod_clean[mn] = True
+
+            # Defense-in-depth: propagate rejection across local project imports (closes 0-decl aggregator files)
+            changed = True
+            while changed:
+                changed = False
+                for _, mn, _ in batch_files:
+                    if not b_mod_clean.get(mn):
+                        continue
+                    imps = (b_audit_results.get(mn) or {}).get("imports") or []
+                    for imp in imps:
+                        if (
+                            imp in all_proj_mod_names
+                            and imp not in verified_cached_mods
+                            and imp not in audited_clean_mods
+                            and not b_mod_clean.get(imp)
+                        ):
+                            b_mod_clean[mn] = False
+                            b_mod_reasons[mn] = f"imports unverified local module '{imp}'"
+                            changed = True
+                            break
+
+            for mn, is_ok in b_mod_clean.items():
+                if is_ok:
+                    audited_clean_mods.add(mn)
+
+            b_now_iso = utcnow_iso()
+            b_elapsed_ms = round((time.perf_counter() - t_start) * 1000.0, 2)
+            pfi: dict[str, str] = {}
+            union_axioms: set[str] = set()
+            clean_entries: list[tuple[dict[str, Any], str, str, list[str]]] = []
+            for f, mn, olean_p in batch_files:
+                if b_mod_clean.get(mn):
+                    rel_in_proj = _project_rel_path(f["path"], pr_norm)
+                    ohash = f"sha256:{_sha256_file(olean_p)}"
+                    pfi[rel_in_proj] = ohash
+                    f_axioms = list((b_audit_results.get(mn) or {}).get("axioms") or [])
+                    union_axioms.update(f_axioms)
+                    clean_entries.append((f, rel_in_proj, ohash, sorted(set(f_axioms)) or sorted(STANDARD_LEAN_AXIOMS)))
+
+            b_all_rows: list[dict[str, Any]] = []
+            b_verified_rows: list[dict[str, Any]] = []
+            b_ver_cnt = 0
+            b_rej_cnt = 0
+            b_rcpt_b3 = ""
+            b_pubkey = cached_pub or ""
+
+            if clean_entries:
+                sorted_union_ax = sorted(union_axioms) if union_axioms else sorted(STANDARD_LEAN_AXIOMS)
+                raw_receipt = {
+                    "schema_version": "gigalean-t0-kernel-v1",
+                    "mode": mode,
+                    "lane": lane2_name,
+                    "kernel_engine": "lean4-kernel-bwrap",
+                    "sandbox_backend": sandbox_backend,
+                    "lean_toolchain": tc_norm,
+                    "mathlib_rev": effective_mrev,
+                    "repo": full_name,
+                    "project_root": pr_norm,
+                    "head_sha": eff_sha,
+                    "files_audited": len(clean_entries),
+                    "forbidden_constructs_found": 0,
+                    "allowed_axioms": sorted_union_ax,
+                    "per_file_interfaces": pfi,
+                    "verified_at_utc": b_now_iso,
+                }
+                signed_receipt = sign_gigalean_receipt(raw_receipt, seed_hex)
+                b_pubkey = str(signed_receipt.get("ed25519_pubkey") or "")
+                b_rcpt_b3 = str(signed_receipt.get("receipt_blake3") or "")
+                _cache_pubkey(eff_state_dir, b_pubkey)
+
+                sig_ok, sig_err = verify_receipt_signature_cli(signed_receipt, expected_pubkey=b_pubkey)
+                if not sig_ok:
+                    return [], [], 0, len(batch_files), b_rcpt_b3, f"offline Ed25519 receipt verification failed: {sig_err}", True
+
+                for f, rel_in_proj, ohash, f_axioms in clean_entries:
+                    valid, val_errs = validate_receipt_soundness(
+                        signed_receipt,
+                        allowed_axioms=f_axioms,
+                        expected_file_rel=rel_in_proj,
+                        verify_signature=False,
+                    )
+                    if valid:
+                        b_ver_cnt += 1
+                        row_v = {
+                            "cone_sha256": f["cone_sha256"],
+                            "source_sha256": f["source_sha256"],
+                            "lean_toolchain": tc_norm,
+                            "mathlib_rev": effective_mrev,
+                            "manifest_deps_hash": manifest_hash,
+                            "status": "t0_verified",
+                            "interface_hash": ohash,
+                            "kernel_engine": "lean4-kernel-bwrap",
+                            "allowed_axioms": f_axioms,
+                            "forbidden_constructs": 0,
+                            "receipt_blake3": b_rcpt_b3,
+                            "ed25519_pubkey": b_pubkey,
+                            "ed25519_signature": str(signed_receipt.get("ed25519_signature") or ""),
+                            "receipt_verified": True,
+                            "receipt": signed_receipt,
+                            "turbo_lean_version": tl_ver,
+                            "sandbox_backend": sandbox_backend,
+                            "lane": lane2_name,
+                            "source_repo": full_name,
+                            "source_path": f["path"],
+                            "source_head_sha": eff_sha,
+                            "elapsed_ms": b_elapsed_ms,
+                            "error_summary": "",
+                            "verified_at_utc": b_now_iso,
+                        }
+                        b_all_rows.append(row_v)
+                        b_verified_rows.append(row_v)
+                    else:
+                        b_rej_cnt += 1
+                        b_all_rows.append(
+                            {
+                                "cone_sha256": f["cone_sha256"],
+                                "source_sha256": f["source_sha256"],
+                                "lean_toolchain": tc_norm,
+                                "mathlib_rev": effective_mrev,
+                                "manifest_deps_hash": manifest_hash,
+                                "status": "t0_rejected",
+                                "kernel_engine": "lean4-kernel-bwrap",
+                                "receipt_blake3": b_rcpt_b3,
+                                "ed25519_pubkey": b_pubkey,
+                                "turbo_lean_version": tl_ver,
+                                "sandbox_backend": sandbox_backend,
+                                "lane": lane2_name,
+                                "source_repo": full_name,
+                                "source_path": f["path"],
+                                "source_head_sha": eff_sha,
+                                "elapsed_ms": b_elapsed_ms,
+                                "error_summary": "; ".join(val_errs)[:600],
+                                "verified_at_utc": b_now_iso,
+                            }
+                        )
+
+            for f, mn, _ in batch_files:
+                if not b_mod_clean.get(mn):
+                    b_rej_cnt += 1
+                    b_all_rows.append(
+                        {
+                            "cone_sha256": f["cone_sha256"],
+                            "source_sha256": f["source_sha256"],
+                            "lean_toolchain": tc_norm,
+                            "mathlib_rev": effective_mrev,
+                            "manifest_deps_hash": manifest_hash,
+                            "status": "t0_rejected",
+                            "kernel_engine": "lean4-kernel-bwrap",
+                            "turbo_lean_version": tl_ver,
+                            "sandbox_backend": sandbox_backend,
+                            "lane": lane2_name,
+                            "source_repo": full_name,
+                            "source_path": f["path"],
+                            "source_head_sha": eff_sha,
+                            "elapsed_ms": b_elapsed_ms,
+                            "error_summary": b_mod_reasons.get(mn, "kernel axiom audit rejected")[:600],
+                            "verified_at_utc": b_now_iso,
+                        }
+                    )
+
+            err_out = ""
+            if b_ver_cnt == 0:
+                err_out = next((r["error_summary"] for r in b_all_rows if r.get("error_summary")), b_audit_err)
+            return b_all_rows, b_verified_rows, b_ver_cnt, b_rej_cnt, b_rcpt_b3, err_out, False
+
+        # Execute offline `lake build --offline <mods>` inside strict bwrap --unshare-all.
+        # For large/giant projects (> eff_chunk_size targets), run topological bottom-up batches
+        # with reserved audit time (and optional streaming per-chunk audit/sign/push so giant
+        # multi-hour repos persist verified cones every chunk without losing progress on preemption).
+        build_timed_out = False
+        build_proc: subprocess.CompletedProcess[str] | None = None
+        eff_mod_shards = max(1, int(module_shard_count))
+        wave_fanout_active = (
+            eff_mod_shards > 1
+            and module_shard_index is not None
+            and 0 <= int(module_shard_index) < eff_mod_shards
+        )
+        chunked_mode = wave_fanout_active or (len(target_mods) > eff_chunk_size)
+        streaming_enabled = chunked_mode and (on_chunk_receipts is not None)
+        chunked_partial = False
+        attempted_mods: set[str] = set()
+        stream_processed_mods: set[str] = set()
+        stream_audited_clean: set[str] = set()
+        stream_pending_files: list[tuple[dict[str, Any], str, Path]] = []
+        stream_pending_mods: set[str] = set()
+        stream_verified_cnt = 0
+        stream_rejected_cnt = 0
+        stream_last_rcpt = ""
+        stream_last_err = ""
+        stream_sig_fatal: tuple[str, str] | None = None
+        stream_any_built = False
+
+        if not chunked_mode:
+            attempted_mods.update(target_mods)
+            build_cmd = ["lake", "build", "--offline", *target_mods] if target_mods else ["lake", "build", "--offline"]
+            eff_build_cmd = list(build_cmd)
+            try:
                 build_proc = _run_offline_bwrap_command(
                     eff_build_cmd,
                     proj_dir=proj_dir,
@@ -2806,17 +4835,14 @@ def verify_lake_project_t0(
                     toolchain=tc_norm,
                     header_snapshots=active_snapshots or None,
                     snapshot_stats_out=snap_stats if active_snapshots else None,
+                    writable_root=bwrap_writable_root,
                 )
                 combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
-            elif build_proc.returncode != 0 and target_mods and (
-                "unknown target" in combined_out.lower()
-                or "unknown module" in combined_out.lower()
-                or "unknown package" in combined_out.lower()
-            ):
-                # Custom lakefile targets/srcDir mismatch: build default package targets offline
-                if not any(_locate_built_olean(proj_dir, m) is not None for m in target_mods):
-                    eff_build_cmd = ["lake", "build", "--offline"]
-                    remaining_s = max(20.0, timeout_s - (time.perf_counter() - t_start))
+                # Older Lean 4.19..4.22 Lake does not support `--offline` ("unknown long option '--offline'");
+                # retry without it (still strictly inside networkless `bwrap --unshare-all`!).
+                if build_proc.returncode != 0 and _is_offline_flag_unsupported(combined_out):
+                    eff_build_cmd = ["lake", "build", *target_mods] if target_mods else ["lake", "build"]
+                    remaining_s = max(20.0, float(timeout_s) - (time.perf_counter() - t_build_start))
                     build_proc = _run_offline_bwrap_command(
                         eff_build_cmd,
                         proj_dir=proj_dir,
@@ -2827,36 +4853,794 @@ def verify_lake_project_t0(
                         toolchain=tc_norm,
                         header_snapshots=active_snapshots or None,
                         snapshot_stats_out=snap_stats if active_snapshots else None,
+                        writable_root=bwrap_writable_root,
+                    )
+                    combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
+                elif build_proc.returncode != 0 and _needs_reconfigure_err(combined_out):
+                    eff_build_cmd = ["lake", "build", "-R", *eff_build_cmd[2:]]
+                    remaining_s = max(20.0, float(timeout_s) - (time.perf_counter() - t_build_start))
+                    build_proc = _run_offline_bwrap_command(
+                        eff_build_cmd,
+                        proj_dir=proj_dir,
+                        bwrap_ok=bwrap_ok,
+                        elan_home=elan_home,
+                        lean_num_threads=lean_num_threads,
+                        timeout_s=remaining_s,
+                        toolchain=tc_norm,
+                        header_snapshots=active_snapshots or None,
+                        snapshot_stats_out=snap_stats if active_snapshots else None,
+                        writable_root=bwrap_writable_root,
+                    )
+                    combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
+                elif build_proc.returncode != 0 and target_mods and _is_unknown_target_err(combined_out):
+                    # Strip any unknown non-library targets (pruning undeclared top-level prefixes
+                    # up to 12 rounds since `lake build` stops at the first unknown target) or fall
+                    # back cleanly to default targets.
+                    if not any(_locate_built_olean(proj_dir, m) is not None for m in target_mods):
+                        kept_mods = list(target_mods)
+                        offline_args = ["--offline"] if "--offline" in eff_build_cmd else []
+                        for _strip_round in range(12):
+                            next_mods = _filter_unknown_targets(kept_mods, combined_out)
+                            if not next_mods or len(next_mods) >= len(kept_mods):
+                                kept_mods = []
+                                break
+                            kept_mods = next_mods
+                            eff_build_cmd = ["lake", "build", *offline_args, *kept_mods]
+                            remaining_s = max(20.0, float(timeout_s) - (time.perf_counter() - t_build_start))
+                            build_proc = _run_offline_bwrap_command(
+                                eff_build_cmd,
+                                proj_dir=proj_dir,
+                                bwrap_ok=bwrap_ok,
+                                elan_home=elan_home,
+                                lean_num_threads=lean_num_threads,
+                                timeout_s=remaining_s,
+                                toolchain=tc_norm,
+                                header_snapshots=active_snapshots or None,
+                                snapshot_stats_out=snap_stats if active_snapshots else None,
+                                writable_root=bwrap_writable_root,
+                            )
+                            combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
+                            if build_proc.returncode == 0 or not _is_unknown_target_err(combined_out):
+                                break
+                        if (
+                            build_proc.returncode != 0
+                            and _is_unknown_target_err(combined_out)
+                            and not any(_locate_built_olean(proj_dir, m) is not None for m in target_mods)
+                        ):
+                            eff_build_cmd = ["lake", "build", *offline_args]
+                            remaining_s = max(20.0, float(timeout_s) - (time.perf_counter() - t_build_start))
+                            build_proc = _run_offline_bwrap_command(
+                                eff_build_cmd,
+                                proj_dir=proj_dir,
+                                bwrap_ok=bwrap_ok,
+                                elan_home=elan_home,
+                                lean_num_threads=lean_num_threads,
+                                timeout_s=remaining_s,
+                                toolchain=tc_norm,
+                                header_snapshots=active_snapshots or None,
+                                snapshot_stats_out=snap_stats if active_snapshots else None,
+                                writable_root=bwrap_writable_root,
+                            )
+                            combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
+
+                # Fail-safe fallback: if a seeded dep build cache symlink hit EROFS (e.g. Lake
+                # attempted to rebuild a cached dep module in place), wipe dep builds and retry once.
+                if (
+                    dep_descs
+                    and dep_seed_stats.get("seeded_modules", 0) > 0
+                    and build_proc.returncode != 0
+                    and "read-only file system" in combined_out.lower()
+                    and not any(_locate_built_olean(proj_dir, m) is not None for m in target_mods)
+                ):
+                    for desc in dep_descs:
+                        shutil.rmtree(Path(desc["lake_dir"]) / "build", ignore_errors=True)
+                    dep_seed_stats["seeded_modules"] = 0
+                    remaining_s = max(20.0, float(timeout_s) - (time.perf_counter() - t_build_start))
+                    build_proc = _run_offline_bwrap_command(
+                        eff_build_cmd,
+                        proj_dir=proj_dir,
+                        bwrap_ok=bwrap_ok,
+                        elan_home=elan_home,
+                        lean_num_threads=lean_num_threads,
+                        timeout_s=remaining_s,
+                        toolchain=tc_norm,
+                        header_snapshots=active_snapshots or None,
+                        snapshot_stats_out=snap_stats if active_snapshots else None,
+                        writable_root=bwrap_writable_root,
                     )
                     combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
 
-            # Fail-safe fallback: if header snapshots were injected and the build failed with
-            # zero .olean outputs (or a snapshot/incr-load error), retry once cleanly without snapshots.
-            if (
-                active_snapshots
-                and snap_stats.get("hits", 0) > 0
-                and build_proc.returncode != 0
-                and (
-                    "incr-load" in combined_out.lower()
-                    or "snapshot" in combined_out.lower()
-                    or not any(_locate_built_olean(proj_dir, m) is not None for m in target_mods)
+                # Fail-safe fallback: if header snapshots were injected and the build failed with
+                # zero .olean outputs (or a snapshot/incr-load error), retry once cleanly without snapshots.
+                if (
+                    active_snapshots
+                    and snap_stats.get("hits", 0) > 0
+                    and build_proc.returncode != 0
+                    and (
+                        "incr-load" in combined_out.lower()
+                        or "snapshot" in combined_out.lower()
+                        or not any(_locate_built_olean(proj_dir, m) is not None for m in target_mods)
+                    )
+                ):
+                    remaining_s = max(20.0, float(timeout_s) - (time.perf_counter() - t_build_start))
+                    snap_stats = {"hits": 0, "misses": 0}
+                    build_proc = _run_offline_bwrap_command(
+                        eff_build_cmd,
+                        proj_dir=proj_dir,
+                        bwrap_ok=bwrap_ok,
+                        elan_home=elan_home,
+                        lean_num_threads=lean_num_threads,
+                        timeout_s=remaining_s,
+                        toolchain=tc_norm,
+                        header_snapshots=None,
+                        writable_root=bwrap_writable_root,
+                    )
+            except subprocess.TimeoutExpired:
+                build_timed_out = True
+                build_proc = None
+        else:
+            audit_reserve_s = min(90.0, max(25.0, float(timeout_s) * 0.2))
+            build_deadline = t_build_start + max(15.0, float(timeout_s) - audit_reserve_s)
+            use_offline_flag = True
+            use_snaps_chunk = bool(active_snapshots)
+            consecutive_zero_progress = 0
+            max_zero_progress = 8 if len(target_mods) > 1000 else 3
+
+            uncached_by_mod: dict[str, list[dict[str, Any]]] = {}
+            local_imports_map: dict[str, list[str]] = {}
+            if streaming_enabled:
+                for f in uncached_eligible:
+                    mn = str(f.get("module_name") or "").strip()
+                    if mn:
+                        uncached_by_mod.setdefault(mn, []).append(f)
+                        local_imports_map[mn] = [
+                            str(im).strip()
+                            for im in (f.get("imports") or [])
+                            if str(im).strip() in all_proj_mod_names
+                        ]
+
+            def _harvest_chunk_built(seed_mods: list[str]) -> None:
+                nonlocal stream_any_built
+                if not streaming_enabled or not seed_mods:
+                    return
+                # Walk local import closure of `seed_mods` (O(chunk_size) stat calls, never O(300K))
+                visited: set[str] = set()
+                stack = list(seed_mods)
+                ordered_cands: list[str] = []
+                while stack:
+                    m = stack.pop()
+                    if m in visited or m in stream_processed_mods or m in stream_pending_mods:
+                        continue
+                    visited.add(m)
+                    ordered_cands.append(m)
+                    for imp in local_imports_map.get(m, ()):
+                        if imp not in visited and imp in uncached_by_mod:
+                            stack.append(imp)
+                for m in ordered_cands:
+                    files_m = uncached_by_mod.get(m)
+                    if not files_m:
+                        continue
+                    ol = _locate_built_olean(proj_dir, m)
+                    if ol is not None:
+                        stream_pending_mods.add(m)
+                        stream_any_built = True
+                        for fm in files_m:
+                            stream_pending_files.append((fm, m, ol))
+
+            flush_pool = ThreadPoolExecutor(max_workers=1) if streaming_enabled else None
+            pending_flush_fut: Future[None] | None = None
+
+            def _wait_pending_flush() -> None:
+                nonlocal pending_flush_fut
+                if pending_flush_fut is not None:
+                    fut = pending_flush_fut
+                    pending_flush_fut = None
+                    fut.result()
+
+            def _flush_stream_pending(*, force: bool = False, wait: bool = False) -> None:
+                nonlocal stream_verified_cnt, stream_rejected_cnt, stream_last_rcpt, stream_last_err, stream_sig_fatal
+                nonlocal pending_flush_fut
+                if not streaming_enabled:
+                    return
+                if not stream_pending_files:
+                    if wait:
+                        _wait_pending_flush()
+                    return
+                if not force and len(stream_pending_files) < eff_chunk_size:
+                    if wait:
+                        _wait_pending_flush()
+                    return
+                _wait_pending_flush()
+                if stream_sig_fatal is not None:
+                    return
+                to_flush = list(stream_pending_files)
+                stream_pending_files.clear()
+                stream_processed_mods.update(stream_pending_mods)
+                stream_pending_mods.clear()
+
+                def _do_flush(batch_to_run: list[tuple[dict[str, Any], str, Path]]) -> None:
+                    nonlocal stream_verified_cnt, stream_rejected_cnt, stream_last_rcpt, stream_last_err, stream_sig_fatal
+                    b_all, b_ver, v_d, r_d, b_rcpt, b_err, sig_fatal = _audit_and_sign_batch(
+                        batch_to_run,
+                        audited_clean_mods=stream_audited_clean,
+                    )
+                    if sig_fatal:
+                        stream_sig_fatal = (b_rcpt, b_err)
+                        return
+                    if persist and b_all:
+                        init_t0_receipts_db(t0_db_path)
+                        record_cone_receipts(t0_db_path, b_all)
+                    stream_verified_cnt += v_d
+                    stream_rejected_cnt += r_d
+                    if b_rcpt:
+                        stream_last_rcpt = b_rcpt
+                    if b_err and not stream_last_err:
+                        stream_last_err = b_err
+                    if b_ver and on_chunk_receipts is not None:
+                        try:
+                            on_chunk_receipts(b_ver)
+                        except Exception:
+                            pass
+
+                if flush_pool is not None and not wait:
+                    pending_flush_fut = flush_pool.submit(_do_flush, to_flush)
+                else:
+                    _do_flush(to_flush)
+
+            def _run_build_chunks(
+                mod_seq: list[str],
+                *,
+                sync_flush_at_end: bool = False,
+            ) -> bool:
+                """Build `mod_seq` in `eff_chunk_size` batches with overlapped streaming audit.
+
+                Returns True if completed without fatal stop/timeout, False if interrupted.
+                """
+                nonlocal build_proc, build_timed_out, chunked_partial, use_offline_flag, use_snaps_chunk
+                nonlocal consecutive_zero_progress, snap_stats
+                for chunk_off in range(0, len(mod_seq), eff_chunk_size):
+                    if stop_event is not None and stop_event.is_set():
+                        chunked_partial = True
+                        return False
+                    if stream_sig_fatal is not None:
+                        return False
+                    rem_build = build_deadline - time.perf_counter()
+                    if rem_build <= 5.0:
+                        build_timed_out = True
+                        chunked_partial = True
+                        return False
+                    raw_chunk = mod_seq[chunk_off : chunk_off + eff_chunk_size]
+                    pending_chunk = [m for m in raw_chunk if _locate_built_olean(proj_dir, m) is None]
+                    if not pending_chunk:
+                        if streaming_enabled:
+                            _harvest_chunk_built(raw_chunk)
+                            _flush_stream_pending(force=False, wait=False)
+                        continue
+                    attempted_mods.update(pending_chunk)
+                    chunk_cmd = ["lake", "build", *(["--offline"] if use_offline_flag else []), *pending_chunk]
+                    try:
+                        c_proc = _run_offline_bwrap_command(
+                            chunk_cmd,
+                            proj_dir=proj_dir,
+                            bwrap_ok=bwrap_ok,
+                            elan_home=elan_home,
+                            lean_num_threads=lean_num_threads,
+                            timeout_s=max(10.0, rem_build),
+                            toolchain=tc_norm,
+                            header_snapshots=(active_snapshots if use_snaps_chunk else None),
+                            snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                            writable_root=bwrap_writable_root,
+                        )
+                        build_proc = c_proc
+                        c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
+                        if c_proc.returncode != 0 and use_offline_flag and _is_offline_flag_unsupported(c_out):
+                            use_offline_flag = False
+                            rem_retry = max(10.0, build_deadline - time.perf_counter())
+                            c_proc = _run_offline_bwrap_command(
+                                ["lake", "build", *pending_chunk],
+                                proj_dir=proj_dir,
+                                bwrap_ok=bwrap_ok,
+                                elan_home=elan_home,
+                                lean_num_threads=lean_num_threads,
+                                timeout_s=rem_retry,
+                                toolchain=tc_norm,
+                                header_snapshots=(active_snapshots if use_snaps_chunk else None),
+                                snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                                writable_root=bwrap_writable_root,
+                            )
+                            build_proc = c_proc
+                            c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
+                        elif c_proc.returncode != 0 and _needs_reconfigure_err(c_out):
+                            rem_retry = max(10.0, build_deadline - time.perf_counter())
+                            c_proc = _run_offline_bwrap_command(
+                                ["lake", "build", "-R", *(["--offline"] if use_offline_flag else []), *pending_chunk],
+                                proj_dir=proj_dir,
+                                bwrap_ok=bwrap_ok,
+                                elan_home=elan_home,
+                                lean_num_threads=lean_num_threads,
+                                timeout_s=rem_retry,
+                                toolchain=tc_norm,
+                                header_snapshots=(active_snapshots if use_snaps_chunk else None),
+                                snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                                writable_root=bwrap_writable_root,
+                            )
+                            build_proc = c_proc
+                            c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
+                        elif c_proc.returncode != 0 and _is_unknown_target_err(c_out):
+                            if not any(_locate_built_olean(proj_dir, m) is not None for m in pending_chunk):
+                                kept_chunk = list(pending_chunk)
+                                for _strip_round in range(12):
+                                    next_chunk = _filter_unknown_targets(kept_chunk, c_out)
+                                    if not next_chunk or len(next_chunk) >= len(kept_chunk):
+                                        kept_chunk = []
+                                        break
+                                    kept_chunk = next_chunk
+                                    rem_retry = max(10.0, build_deadline - time.perf_counter())
+                                    c_proc = _run_offline_bwrap_command(
+                                        ["lake", "build", *(["--offline"] if use_offline_flag else []), *kept_chunk],
+                                        proj_dir=proj_dir,
+                                        bwrap_ok=bwrap_ok,
+                                        elan_home=elan_home,
+                                        lean_num_threads=lean_num_threads,
+                                        timeout_s=rem_retry,
+                                        toolchain=tc_norm,
+                                        header_snapshots=(active_snapshots if use_snaps_chunk else None),
+                                        snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                                        writable_root=bwrap_writable_root,
+                                    )
+                                    build_proc = c_proc
+                                    c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
+                                    if c_proc.returncode == 0 or not _is_unknown_target_err(c_out):
+                                        break
+                                if (
+                                    c_proc.returncode != 0
+                                    and _is_unknown_target_err(c_out)
+                                    and chunk_off == 0
+                                    and not wave_fanout_active
+                                    and not any(_locate_built_olean(proj_dir, m) is not None for m in pending_chunk)
+                                ):
+                                    rem_retry = max(10.0, build_deadline - time.perf_counter())
+                                    c_proc = _run_offline_bwrap_command(
+                                        ["lake", "build", *(["--offline"] if use_offline_flag else [])],
+                                        proj_dir=proj_dir,
+                                        bwrap_ok=bwrap_ok,
+                                        elan_home=elan_home,
+                                        lean_num_threads=lean_num_threads,
+                                        timeout_s=rem_retry,
+                                        toolchain=tc_norm,
+                                        header_snapshots=(active_snapshots if use_snaps_chunk else None),
+                                        snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                                        writable_root=bwrap_writable_root,
+                                    )
+                                    build_proc = c_proc
+                                    break
+
+                        if (
+                            dep_descs
+                            and dep_seed_stats.get("seeded_modules", 0) > 0
+                            and c_proc.returncode != 0
+                            and "read-only file system" in c_out.lower()
+                            and not any(_locate_built_olean(proj_dir, m) is not None for m in pending_chunk)
+                        ):
+                            for desc in dep_descs:
+                                shutil.rmtree(Path(desc["lake_dir"]) / "build", ignore_errors=True)
+                            dep_seed_stats["seeded_modules"] = 0
+                            rem_retry = max(10.0, build_deadline - time.perf_counter())
+                            c_proc = _run_offline_bwrap_command(
+                                ["lake", "build", *(["--offline"] if use_offline_flag else []), *pending_chunk],
+                                proj_dir=proj_dir,
+                                bwrap_ok=bwrap_ok,
+                                elan_home=elan_home,
+                                lean_num_threads=lean_num_threads,
+                                timeout_s=rem_retry,
+                                toolchain=tc_norm,
+                                header_snapshots=(active_snapshots if use_snaps_chunk else None),
+                                snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                                writable_root=bwrap_writable_root,
+                            )
+                            build_proc = c_proc
+                            c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
+
+                        if (
+                            use_snaps_chunk
+                            and snap_stats.get("hits", 0) > 0
+                            and c_proc.returncode != 0
+                            and (
+                                "incr-load" in c_out.lower()
+                                or "snapshot" in c_out.lower()
+                                or (chunk_off == 0 and not any(_locate_built_olean(proj_dir, m) is not None for m in pending_chunk))
+                            )
+                        ):
+                            use_snaps_chunk = False
+                            snap_stats = {"hits": 0, "misses": 0}
+                            rem_retry = max(10.0, build_deadline - time.perf_counter())
+                            c_proc = _run_offline_bwrap_command(
+                                ["lake", "build", *(["--offline"] if use_offline_flag else []), *pending_chunk],
+                                proj_dir=proj_dir,
+                                bwrap_ok=bwrap_ok,
+                                elan_home=elan_home,
+                                lean_num_threads=lean_num_threads,
+                                timeout_s=rem_retry,
+                                toolchain=tc_norm,
+                                header_snapshots=None,
+                                writable_root=bwrap_writable_root,
+                            )
+                            build_proc = c_proc
+
+                        newly_built = sum(1 for m in pending_chunk if _locate_built_olean(proj_dir, m) is not None)
+                        if streaming_enabled:
+                            _harvest_chunk_built(raw_chunk)
+                            _flush_stream_pending(force=False, wait=False)
+                            if stream_sig_fatal is not None:
+                                return False
+                        if newly_built > 0 or c_proc.returncode == 0:
+                            consecutive_zero_progress = 0
+                        else:
+                            consecutive_zero_progress += 1
+                            if consecutive_zero_progress >= max_zero_progress:
+                                chunked_partial = (chunk_off + eff_chunk_size) < len(mod_seq)
+                                return False
+                    except subprocess.TimeoutExpired:
+                        if streaming_enabled:
+                            _harvest_chunk_built(raw_chunk)
+                        build_timed_out = True
+                        chunked_partial = True
+                        return False
+                if sync_flush_at_end and streaming_enabled:
+                    _flush_stream_pending(force=True, wait=True)
+                return True
+
+            try:
+                if wave_fanout_active:
+                    assert module_shard_index is not None
+                    sh_idx = int(module_shard_index)
+                    gcs_base = (
+                        (project_cache_gcs_uri or "").strip()
+                        or (os.environ.get("GIGALEAN_T0_PROJECT_CACHE_GCS_URI") or "").strip()
+                        or (os.environ.get("GIGALEAN_T0_POOL_GCS_URI") or "").strip()
+                    )
+                    wave_prefix = (
+                        _project_wave_cache_prefix(
+                            gcs_base,
+                            full_name=full_name,
+                            project_root=pr_norm,
+                            head_sha=eff_sha,
+                            lean_toolchain=tc_norm,
+                            mathlib_rev=effective_mrev,
+                        )
+                        if gcs_base
+                        else ""
+                    )
+                    try:
+                        min_wide_mods = max(
+                            eff_mod_shards * 4,
+                            int(os.environ.get("GIGALEAN_T0_WAVE_MIN_SHARD_MODS", "256")),
+                        )
+                    except ValueError:
+                        min_wide_mods = 256
+                    try:
+                        wave_wait_sec = max(
+                            30.0,
+                            float(os.environ.get("GIGALEAN_T0_WAVE_WAIT_SEC", "420")),
+                        )
+                    except ValueError:
+                        wave_wait_sec = 420.0
+
+                    all_elig_mod_names = {
+                        str(f.get("module_name") or "").strip()
+                        for f in eligible_files
+                        if str(f.get("module_name") or "").strip()
+                    }
+                    allowed_tmods = (
+                        {
+                            mn
+                            for mn in all_elig_mod_names
+                            if any(mn == r or mn.startswith(r + ".") for r in declared_roots)
+                        }
+                        if declared_roots
+                        else all_elig_mod_names
+                    )
+                    if not allowed_tmods:
+                        allowed_tmods = all_elig_mod_names
+
+                    waves = build_project_dag_waves(
+                        eligible_files,
+                        uncached_mod_names=set(target_mods),
+                        allowed_target_mods=allowed_tmods,
+                        shard_count=eff_mod_shards,
+                        min_shard_wave_mods=min_wide_mods,
+                    )
+                    print(
+                        f"[t0-wave] {full_name} ({pr_norm or '.'}) shard {sh_idx}/{eff_mod_shards}: "
+                        f"{len(waves)} waves (gcs={'on' if wave_prefix else 'off'})",
+                        flush=True,
+                    )
+
+                    def _pull_peer_wave(peer_uri: str, label: str) -> None:
+                        if not peer_uri:
+                            return
+                        t_w0 = time.monotonic()
+                        while True:
+                            if stop_event is not None and stop_event.is_set():
+                                return
+                            if time.perf_counter() >= build_deadline - 10.0:
+                                return
+                            if _gcs_wave_exists(peer_uri):
+                                ok_dl, n_mv, peer_clean, dl_err = _download_and_extract_project_wave_tarball(
+                                    proj_dir,
+                                    obj_uri=peer_uri,
+                                    allowed_clean_mods=all_elig_mod_names,
+                                )
+                                if ok_dl:
+                                    stream_audited_clean.update(peer_clean)
+                                    print(
+                                        f"[t0-wave] {full_name} s{sh_idx}: pulled {label} "
+                                        f"({n_mv} files, {len(peer_clean)} clean mods, {time.monotonic() - t_w0:.1f}s)",
+                                        flush=True,
+                                    )
+                                    return
+                                print(f"[t0-wave] WARN {label} download failed: {dl_err}", flush=True)
+                                return
+                            if time.monotonic() - t_w0 >= wave_wait_sec:
+                                print(
+                                    f"[t0-wave] WARN timed out after {int(wave_wait_sec)}s waiting for {label}; "
+                                    f"continuing (Lake will build any needed deps locally).",
+                                    flush=True,
+                                )
+                                return
+                            time.sleep(5.0)
+
+                    for wave in waves:
+                        if stop_event is not None and stop_event.is_set():
+                            chunked_partial = True
+                            break
+                        if stream_sig_fatal is not None or time.perf_counter() >= build_deadline - 10.0:
+                            break
+                        wid = int(wave["wave_id"])
+                        wkind = str(wave["kind"])
+                        if wkind == "leaves":
+                            my_leaves = list(wave["shards"][sh_idx])
+                            if my_leaves:
+                                print(
+                                    f"[t0-wave] {full_name} s{sh_idx}: final parallel leaf wave "
+                                    f"({len(my_leaves)} modules, zero GCS sync)",
+                                    flush=True,
+                                )
+                                _run_build_chunks(my_leaves, sync_flush_at_end=True)
+                            continue
+
+                        if wkind == "single":
+                            owner = int(wave["owner"])
+                            w_mods = list(wave["mods"])
+                            single_uri = f"{wave_prefix}/w{wid:04d}/single.tar.zst" if wave_prefix else ""
+                            if single_uri and _gcs_wave_exists(single_uri):
+                                _pull_peer_wave(single_uri, f"w{wid}/single(cached)")
+                                continue
+                            if owner == sh_idx:
+                                ok_w = _run_build_chunks(w_mods, sync_flush_at_end=True)
+                                if single_uri and ok_w:
+                                    w_clean = {
+                                        m
+                                        for m in w_mods
+                                        if m in stream_audited_clean or m in verified_cached_mods
+                                    }
+                                    ok_up, n_up, up_err = _upload_project_wave_tarball(
+                                        proj_dir,
+                                        mod_names=w_mods,
+                                        clean_mods=w_clean,
+                                        obj_uri=single_uri,
+                                    )
+                                    if ok_up:
+                                        print(
+                                            f"[t0-wave] {full_name} s{sh_idx}: uploaded w{wid}/single "
+                                            f"({len(w_mods)} mods, {n_up} files)",
+                                            flush=True,
+                                        )
+                                    else:
+                                        print(f"[t0-wave] WARN upload w{wid}/single failed: {up_err}", flush=True)
+                            else:
+                                _pull_peer_wave(single_uri, f"w{wid}/single(s{owner})")
+                            continue
+
+                        if wkind == "parallel":
+                            my_mods = list(wave["shards"][sh_idx])
+                            my_uri = (
+                                f"{wave_prefix}/w{wid:04d}/s{sh_idx:02d}_of_{eff_mod_shards:02d}.tar.zst"
+                                if wave_prefix
+                                else ""
+                            )
+                            need_uncached = any(m in uncached_by_mod for m in my_mods)
+                            if my_uri and not need_uncached and _gcs_wave_exists(my_uri):
+                                _pull_peer_wave(my_uri, f"w{wid}/s{sh_idx}(cached)")
+                            elif my_mods:
+                                ok_w = _run_build_chunks(my_mods, sync_flush_at_end=True)
+                                if my_uri and ok_w:
+                                    w_clean = {
+                                        m
+                                        for m in my_mods
+                                        if m in stream_audited_clean or m in verified_cached_mods
+                                    }
+                                    ok_up, n_up, up_err = _upload_project_wave_tarball(
+                                        proj_dir,
+                                        mod_names=my_mods,
+                                        clean_mods=w_clean,
+                                        obj_uri=my_uri,
+                                    )
+                                    if ok_up:
+                                        print(
+                                            f"[t0-wave] {full_name} s{sh_idx}: uploaded w{wid}/s{sh_idx} "
+                                            f"(d={wave['depths']}, {len(my_mods)} mods, {n_up} files)",
+                                            flush=True,
+                                        )
+                                    else:
+                                        print(f"[t0-wave] WARN upload w{wid}/s{sh_idx} failed: {up_err}", flush=True)
+                            elif my_uri:
+                                _upload_project_wave_tarball(
+                                    proj_dir,
+                                    mod_names=[],
+                                    clean_mods=set(),
+                                    obj_uri=my_uri,
+                                )
+
+                            if wave_prefix:
+                                for peer_idx in range(eff_mod_shards):
+                                    if peer_idx == sh_idx or not wave["shards"][peer_idx]:
+                                        continue
+                                    peer_uri = f"{wave_prefix}/w{wid:04d}/s{peer_idx:02d}_of_{eff_mod_shards:02d}.tar.zst"
+                                    _pull_peer_wave(peer_uri, f"w{wid}/s{peer_idx}")
+                else:
+                    _run_build_chunks(target_mods, sync_flush_at_end=False)
+
+                if streaming_enabled and stream_sig_fatal is None:
+                    _wait_pending_flush()
+                    if (
+                        not wave_fanout_active
+                        and (len(uncached_eligible) <= 10000 or not stream_any_built)
+                        and not (stop_event is not None and stop_event.is_set())
+                    ):
+                        for f in uncached_eligible:
+                            mn = str(f.get("module_name") or "").strip()
+                            if not mn or mn in stream_processed_mods or mn in stream_pending_mods:
+                                continue
+                            ol = _locate_built_olean(proj_dir, mn)
+                            if ol is not None:
+                                stream_pending_mods.add(mn)
+                                stream_any_built = True
+                                for fm in uncached_by_mod.get(mn, [f]):
+                                    stream_pending_files.append((fm, mn, ol))
+                    _flush_stream_pending(force=True, wait=True)
+            finally:
+                try:
+                    _wait_pending_flush()
+                finally:
+                    if flush_pool is not None:
+                        flush_pool.shutdown(wait=True)
+
+        if streaming_enabled:
+            if stream_sig_fatal is not None:
+                f_rcpt, f_err = stream_sig_fatal
+                return _finish(
+                    "t0_rejected",
+                    cached_cnt=cached_cnt,
+                    rejected_cnt=len(uncached_eligible),
+                    pool_hit=pool_hit,
+                    cslib_pool_hit=cslib_pool_hit,
+                    receipt_blake3=f_rcpt,
+                    error_summary=f_err,
+                    lane_override=lane2_name,
                 )
-            ):
-                remaining_s = max(20.0, timeout_s - (time.perf_counter() - t_start))
-                snap_stats = {"hits": 0, "misses": 0}
-                build_proc = _run_offline_bwrap_command(
-                    eff_build_cmd,
-                    proj_dir=proj_dir,
-                    bwrap_ok=bwrap_ok,
-                    elan_home=elan_home,
-                    lean_num_threads=lean_num_threads,
-                    timeout_s=remaining_s,
-                    toolchain=tc_norm,
-                    header_snapshots=None,
+            now_iso = utcnow_iso()
+            elapsed_ms = round((time.perf_counter() - t_start) * 1000.0, 2)
+            if not stream_any_built:
+                if build_timed_out:
+                    err_msg = f"lane2 lake build timed out after {int(timeout_s)}s"
+                    fail_st = "t0_timeout"
+                else:
+                    raw_err = ""
+                    if build_proc is not None:
+                        raw_err = _extract_lake_build_error(build_proc.stdout, build_proc.stderr, max_chars=520)
+                    err_msg = (raw_err or "lane2 lake build produced no .olean outputs")[:600]
+                    if fallback_reason and len(err_msg) < 420:
+                        err_msg = f"{err_msg} (after lane1 fallback: {fallback_reason[:120]})"
+                    fail_st = "t0_build_error"
+                fail_rows = [
+                    {
+                        "cone_sha256": f["cone_sha256"],
+                        "source_sha256": f["source_sha256"],
+                        "lean_toolchain": tc_norm,
+                        "mathlib_rev": effective_mrev,
+                        "manifest_deps_hash": manifest_hash,
+                        "status": fail_st,
+                        "kernel_engine": "lean4-kernel-bwrap",
+                        "turbo_lean_version": tl_ver,
+                        "sandbox_backend": sandbox_backend,
+                        "lane": lane2_name,
+                        "source_repo": full_name,
+                        "source_path": f["path"],
+                        "source_head_sha": eff_sha,
+                        "elapsed_ms": elapsed_ms,
+                        "error_summary": err_msg,
+                        "verified_at_utc": now_iso,
+                    }
+                    for f in uncached_eligible
+                ]
+                return _finish(
+                    fail_st,
+                    cached_cnt=cached_cnt,
+                    failed_cnt=len(uncached_eligible),
+                    pool_hit=pool_hit,
+                    cslib_pool_hit=cslib_pool_hit,
+                    error_summary=err_msg,
+                    receipts_written=fail_rows,
+                    lane_override=lane2_name,
+                    dep_cache_hits=dep_seed_stats.get("seeded_modules", 0),
+                    dep_cache_harvested=dep_harvested_cnt,
                 )
-        except subprocess.TimeoutExpired:
-            build_timed_out = True
-            build_proc = None
+
+            unbuilt_fail_rows: list[dict[str, Any]] = []
+            failed_cnt = 0
+            build_err_tail = ""
+            if build_timed_out:
+                build_err_tail = f"partial timeout after {int(timeout_s)}s"
+            elif build_proc is not None:
+                build_err_tail = (build_proc.stderr.strip() or build_proc.stdout.strip())[-300:]
+            skip_unattempted_rows = wave_fanout_active or ((chunked_partial or len(uncached_eligible) > 10000) and stream_verified_cnt > 0)
+            for f in uncached_eligible:
+                mn = str(f.get("module_name") or "").strip()
+                if mn and mn in stream_processed_mods:
+                    continue
+                if skip_unattempted_rows and mn and mn not in attempted_mods:
+                    continue
+                failed_cnt += 1
+                unbuilt_fail_rows.append(
+                    {
+                        "cone_sha256": f["cone_sha256"],
+                        "source_sha256": f["source_sha256"],
+                        "lean_toolchain": tc_norm,
+                        "mathlib_rev": effective_mrev,
+                        "manifest_deps_hash": manifest_hash,
+                        "status": "t0_timeout" if build_timed_out else "t0_build_error",
+                        "kernel_engine": "lean4-kernel-bwrap",
+                        "turbo_lean_version": tl_ver,
+                        "sandbox_backend": sandbox_backend,
+                        "lane": lane2_name,
+                        "source_repo": full_name,
+                        "source_path": f["path"],
+                        "source_head_sha": eff_sha,
+                        "elapsed_ms": elapsed_ms,
+                        "error_summary": (build_err_tail or "module .olean not built")[:600],
+                        "verified_at_utc": now_iso,
+                    }
+                )
+            run_status = (
+                "t0_verified"
+                if stream_verified_cnt > 0
+                else ("t0_rejected" if stream_rejected_cnt > 0 else "t0_build_error")
+            )
+            err_sum = ""
+            if stream_verified_cnt == 0:
+                err_sum = stream_last_err or (
+                    unbuilt_fail_rows[0]["error_summary"]
+                    if unbuilt_fail_rows
+                    else "lane2 verification produced 0 verified cones"
+                )
+            return _finish(
+                run_status,
+                cached_cnt=cached_cnt,
+                verified_cnt=stream_verified_cnt,
+                rejected_cnt=stream_rejected_cnt,
+                failed_cnt=failed_cnt,
+                pool_hit=pool_hit,
+                cslib_pool_hit=cslib_pool_hit,
+                receipt_blake3=stream_last_rcpt,
+                error_summary=err_sum,
+                receipts_written=unbuilt_fail_rows,
+                lane_override=lane2_name,
+                header_snapshot_hits=snap_stats.get("hits", 0),
+                header_snapshot_misses=snap_stats.get("misses", 0),
+                dep_cache_hits=dep_seed_stats.get("seeded_modules", 0),
+                dep_cache_harvested=dep_harvested_cnt,
+            )
 
         # Discover every uncached_eligible file whose .olean was freshly produced by the kernel
         built_files: list[tuple[dict[str, Any], str, Path]] = []
@@ -2879,7 +5663,7 @@ def verify_lake_project_t0(
             else:
                 raw_err = ""
                 if build_proc is not None:
-                    raw_err = (build_proc.stderr.strip() or build_proc.stdout.strip())[-500:]
+                    raw_err = _extract_lake_build_error(build_proc.stdout, build_proc.stderr, max_chars=520)
                 err_msg = (raw_err or "lane2 lake build produced no .olean outputs")[:600]
                 if fallback_reason and len(err_msg) < 420:
                     err_msg = f"{err_msg} (after lane1 fallback: {fallback_reason[:120]})"
@@ -2914,237 +5698,42 @@ def verify_lake_project_t0(
                 error_summary=err_msg,
                 receipts_written=fail_rows,
                 lane_override=lane2_name,
+                dep_cache_hits=dep_seed_stats.get("seeded_modules", 0),
+                dep_cache_harvested=dep_harvested_cnt,
             )
 
-        # Kernel-level transitive axiom & unsafe audit inside the same offline bwrap sandbox
-        # using importModules (trustLevel := 0) (loadExts := false) (zero untrusted initializers!)
-        audit_script = proj_dir / "_gigalean_t0_audit.lean"
-        built_mod_names = list(dict.fromkeys(mn for _, mn, _ in built_files))
-        audit_results: dict[str, dict[str, Any]] = {}
-        audit_err_summary = ""
-        try:
-            audit_script.write_text(_LEAN4_KERNEL_AUDIT_SCRIPT, encoding="utf-8")
-            audit_timeout = max(30.0, min(180.0, timeout_s - (time.perf_counter() - t_start) + 30.0))
-            audit_proc = _run_offline_bwrap_command(
-                ["lake", "env", "lean", "--run", audit_script.name, *built_mod_names],
-                proj_dir=proj_dir,
-                bwrap_ok=bwrap_ok,
-                elan_home=elan_home,
-                lean_num_threads=lean_num_threads,
-                timeout_s=audit_timeout,
-                toolchain=tc_norm,
+        receipts_out, _ver_rows, verified_cnt, rejected_cnt, rcpt_b3, batch_err_sum, sig_fatal = _audit_and_sign_batch(
+            built_files,
+            audited_clean_mods=set(),
+        )
+        if sig_fatal:
+            return _finish(
+                "t0_rejected",
+                cached_cnt=cached_cnt,
+                rejected_cnt=len(uncached_eligible),
+                pool_hit=pool_hit,
+                cslib_pool_hit=cslib_pool_hit,
+                receipt_blake3=rcpt_b3,
+                error_summary=batch_err_sum,
+                lane_override=lane2_name,
             )
-            audit_results = _parse_kernel_audit_output(audit_proc.stdout)
-            if not audit_results:
-                audit_err_summary = (audit_proc.stderr.strip() or audit_proc.stdout.strip() or "kernel audit returned no output")[:500]
-        except subprocess.TimeoutExpired:
-            audit_err_summary = "lane2 kernel axiom audit timed out"
-        finally:
-            try:
-                if audit_script.is_file():
-                    audit_script.unlink()
-            except OSError:
-                pass
 
-        # Classify each built module fail-closed (strict standard axioms, zero unsafe)
-        all_proj_mod_names = {str(f.get("module_name") or "").strip() for f in proj_files if f.get("module_name")}
-        verified_cached_mods = {
-            str(f.get("module_name") or "").strip()
-            for f in eligible_files
-            if f["cone_sha256"] in already_verified and f.get("module_name")
-        }
-
-        mod_clean: dict[str, bool] = {}
-        mod_reasons: dict[str, str] = {}
-        for _, mn, _ in built_files:
-            ares = audit_results.get(mn)
-            if not ares:
-                mod_clean[mn] = False
-                mod_reasons[mn] = audit_err_summary or f"missing kernel audit entry for {mn}"
-                continue
-            if not ares.get("ok"):
-                mod_clean[mn] = False
-                mod_reasons[mn] = f"kernel audit error: {ares.get('error', 'unknown')}"
-                continue
-            unsafes = list(ares.get("unsafe") or [])
-            extra_ax = sorted(set(ares.get("axioms") or []) - STANDARD_LEAN_AXIOMS)
-            if unsafes:
-                mod_clean[mn] = False
-                mod_reasons[mn] = f"unsafe declarations detected: {', '.join(unsafes[:8])}"
-            elif extra_ax:
-                mod_clean[mn] = False
-                mod_reasons[mn] = f"non-standard axioms detected: {', '.join(extra_ax[:8])}"
-            else:
-                mod_clean[mn] = True
-
-        # Defense-in-depth: propagate rejection across local project imports (closes 0-decl aggregator files)
-        changed = True
-        while changed:
-            changed = False
-            for _, mn, _ in built_files:
-                if not mod_clean.get(mn):
-                    continue
-                imps = (audit_results.get(mn) or {}).get("imports") or []
-                for imp in imps:
-                    if imp in all_proj_mod_names and imp not in verified_cached_mods and not mod_clean.get(imp):
-                        mod_clean[mn] = False
-                        mod_reasons[mn] = f"imports unverified local module '{imp}'"
-                        changed = True
-                        break
-
-        # Build canonical project receipt for all clean built files and sign with RFC 8032 Ed25519
-        pfi: dict[str, str] = {}
-        union_axioms: set[str] = set()
-        clean_entries: list[tuple[dict[str, Any], str, str, list[str]]] = []
-        for f, mn, olean_p in built_files:
-            if mod_clean.get(mn):
-                rel_in_proj = _project_rel_path(f["path"], pr_norm)
-                ohash = f"sha256:{_sha256_file(olean_p)}"
-                pfi[rel_in_proj] = ohash
-                f_axioms = list((audit_results.get(mn) or {}).get("axioms") or [])
-                union_axioms.update(f_axioms)
-                clean_entries.append((f, rel_in_proj, ohash, sorted(set(f_axioms)) or sorted(STANDARD_LEAN_AXIOMS)))
-
-        receipts_out: list[dict[str, Any]] = []
-        verified_cnt = 0
-        rejected_cnt = 0
         failed_cnt = 0
-        signed_receipt: dict[str, Any] | None = None
-        rcpt_b3 = ""
-        pubkey = cached_pub or ""
-
-        if clean_entries:
-            sorted_union_ax = sorted(union_axioms) if union_axioms else sorted(STANDARD_LEAN_AXIOMS)
-            raw_receipt = {
-                "schema_version": "gigalean-t0-kernel-v1",
-                "mode": mode,
-                "lane": lane2_name,
-                "kernel_engine": "lean4-kernel-bwrap",
-                "sandbox_backend": sandbox_backend,
-                "lean_toolchain": tc_norm,
-                "mathlib_rev": effective_mrev,
-                "repo": full_name,
-                "project_root": pr_norm,
-                "head_sha": eff_sha,
-                "files_audited": len(clean_entries),
-                "forbidden_constructs_found": 0,
-                "allowed_axioms": sorted_union_ax,
-                "per_file_interfaces": pfi,
-                "verified_at_utc": now_iso,
-            }
-            signed_receipt = sign_gigalean_receipt(raw_receipt, seed_hex)
-            pubkey = str(signed_receipt.get("ed25519_pubkey") or "")
-            rcpt_b3 = str(signed_receipt.get("receipt_blake3") or "")
-            _cache_pubkey(eff_state_dir, pubkey)
-
-            sig_ok, sig_err = verify_receipt_signature_cli(signed_receipt, expected_pubkey=pubkey)
-            if not sig_ok:
-                return _finish(
-                    "t0_rejected",
-                    cached_cnt=cached_cnt,
-                    rejected_cnt=len(uncached_eligible),
-                    pool_hit=pool_hit,
-                    cslib_pool_hit=cslib_pool_hit,
-                    receipt_blake3=rcpt_b3,
-                    error_summary=f"offline Ed25519 receipt verification failed: {sig_err}",
-                    lane_override=lane2_name,
-                )
-
-            for f, rel_in_proj, ohash, f_axioms in clean_entries:
-                valid, val_errs = validate_receipt_soundness(
-                    signed_receipt,
-                    allowed_axioms=f_axioms,
-                    expected_file_rel=rel_in_proj,
-                    verify_signature=False,
-                )
-                if valid:
-                    verified_cnt += 1
-                    receipts_out.append(
-                        {
-                            "cone_sha256": f["cone_sha256"],
-                            "source_sha256": f["source_sha256"],
-                            "lean_toolchain": tc_norm,
-                            "mathlib_rev": effective_mrev,
-                            "manifest_deps_hash": manifest_hash,
-                            "status": "t0_verified",
-                            "interface_hash": ohash,
-                            "kernel_engine": "lean4-kernel-bwrap",
-                            "allowed_axioms": f_axioms,
-                            "forbidden_constructs": 0,
-                            "receipt_blake3": rcpt_b3,
-                            "ed25519_pubkey": pubkey,
-                            "ed25519_signature": str(signed_receipt.get("ed25519_signature") or ""),
-                            "receipt_verified": True,
-                            "receipt": signed_receipt,
-                            "turbo_lean_version": tl_ver,
-                            "sandbox_backend": sandbox_backend,
-                            "lane": lane2_name,
-                            "source_repo": full_name,
-                            "source_path": f["path"],
-                            "source_head_sha": eff_sha,
-                            "elapsed_ms": elapsed_ms,
-                            "error_summary": "",
-                            "verified_at_utc": now_iso,
-                        }
-                    )
-                else:
-                    rejected_cnt += 1
-                    receipts_out.append(
-                        {
-                            "cone_sha256": f["cone_sha256"],
-                            "source_sha256": f["source_sha256"],
-                            "lean_toolchain": tc_norm,
-                            "mathlib_rev": effective_mrev,
-                            "manifest_deps_hash": manifest_hash,
-                            "status": "t0_rejected",
-                            "kernel_engine": "lean4-kernel-bwrap",
-                            "receipt_blake3": rcpt_b3,
-                            "ed25519_pubkey": pubkey,
-                            "turbo_lean_version": tl_ver,
-                            "sandbox_backend": sandbox_backend,
-                            "lane": lane2_name,
-                            "source_repo": full_name,
-                            "source_path": f["path"],
-                            "source_head_sha": eff_sha,
-                            "elapsed_ms": elapsed_ms,
-                            "error_summary": "; ".join(val_errs)[:600],
-                            "verified_at_utc": now_iso,
-                        }
-                    )
-
-        # Record rejected built modules (failed kernel axiom/unsafe gate)
-        for f, mn, _ in built_files:
-            if not mod_clean.get(mn):
-                rejected_cnt += 1
-                receipts_out.append(
-                    {
-                        "cone_sha256": f["cone_sha256"],
-                        "source_sha256": f["source_sha256"],
-                        "lean_toolchain": tc_norm,
-                        "mathlib_rev": effective_mrev,
-                        "manifest_deps_hash": manifest_hash,
-                        "status": "t0_rejected",
-                        "kernel_engine": "lean4-kernel-bwrap",
-                        "turbo_lean_version": tl_ver,
-                        "sandbox_backend": sandbox_backend,
-                        "lane": lane2_name,
-                        "source_repo": full_name,
-                        "source_path": f["path"],
-                        "source_head_sha": eff_sha,
-                        "elapsed_ms": elapsed_ms,
-                        "error_summary": mod_reasons.get(mn, "kernel axiom audit rejected")[:600],
-                        "verified_at_utc": now_iso,
-                    }
-                )
-
-        # Record unbuilt modules (partial build failure)
+        # Record unbuilt modules (partial build failure).
+        # In chunked mode when we already verified some cones and stopped due to the time budget,
+        # avoid flooding `t0_cone_receipts` / HTTP receipt uploads with hundreds of thousands of
+        # `t0_timeout` rows for modules in unattempted future chunks.
         if unbuilt_files:
             build_err_tail = ""
             if build_timed_out:
                 build_err_tail = f"partial timeout after {int(timeout_s)}s"
             elif build_proc is not None:
                 build_err_tail = (build_proc.stderr.strip() or build_proc.stdout.strip())[-300:]
+            skip_unattempted_rows = chunked_partial and verified_cnt > 0
             for f in unbuilt_files:
+                mn = str(f.get("module_name") or "").strip()
+                if skip_unattempted_rows and mn and mn not in attempted_mods:
+                    continue
                 failed_cnt += 1
                 receipts_out.append(
                     {
@@ -3170,7 +5759,7 @@ def verify_lake_project_t0(
         run_status = "t0_verified" if verified_cnt > 0 else ("t0_rejected" if rejected_cnt > 0 else "t0_build_error")
         err_sum = ""
         if verified_cnt == 0:
-            err_sum = next((r["error_summary"] for r in receipts_out if r.get("error_summary")), "lane2 verification produced 0 verified cones")
+            err_sum = next((r["error_summary"] for r in receipts_out if r.get("error_summary")), batch_err_sum or "lane2 verification produced 0 verified cones")
         return _finish(
             run_status,
             cached_cnt=cached_cnt,
@@ -3185,12 +5774,45 @@ def verify_lake_project_t0(
             lane_override=lane2_name,
             header_snapshot_hits=snap_stats.get("hits", 0),
             header_snapshot_misses=snap_stats.get("misses", 0),
+            dep_cache_hits=dep_seed_stats.get("seeded_modules", 0),
+            dep_cache_harvested=dep_harvested_cnt,
         )
 
     try:
-        # Route Mathlib / CSLib projects and Lean toolchains outside turbo-lean's native .olean window
-        # directly to Lane 2 (offline bwrap + pinned Lean 4 kernel + trustLevel=0 axiom audit).
-        if uses_mathlib or uses_cslib or not tl_compat:
+        # Route Mathlib / CSLib projects, toolchains outside turbo-lean's native .olean window,
+        # and large (> chunk_size) Lane 1 projects directly to Lane 2 so large Mathlib-free repos
+        # verify incrementally in topological chunks instead of hitting all-or-nothing ci-verify timeouts.
+        lane1_chunk_limit = (
+            max(1, int(build_chunk_size))
+            if build_chunk_size is not None
+            else DEFAULT_LANE2_BUILD_CHUNK_SIZE
+        )
+        from .t0_pools import resolve_project_packages_dir
+
+        has_parent_packages_dir = not resolve_project_packages_dir(proj_dir, repo_root=root_p).is_relative_to(
+            proj_dir.resolve()
+        )
+        has_parent_path_dep = False
+        if root_p != proj_dir and proj_dir.is_relative_to(root_p) and (proj_dir / "lake-manifest.json").is_file():
+            try:
+                _mdoc = json.loads((proj_dir / "lake-manifest.json").read_text(encoding="utf-8"))
+                for _item in (_mdoc.get("packages") or []) if isinstance(_mdoc, dict) else []:
+                    _pkg = _item.get("path") if isinstance(_item, dict) and isinstance(_item.get("path"), dict) else _item
+                    if isinstance(_pkg, dict) and str(_pkg.get("type") or _item.get("type") or "").lower() == "path":
+                        _rdir = str(_pkg.get("dir") or "")
+                        if ".." in Path(_rdir).parts:
+                            has_parent_path_dep = True
+                            break
+            except Exception:
+                pass
+        if (
+            uses_mathlib
+            or uses_cslib
+            or not tl_compat
+            or len(uncached_eligible) > lane1_chunk_limit
+            or has_parent_packages_dir
+            or has_parent_path_dep
+        ):
             return _run_lane2_kernel_bwrap(
                 lane2_name="lane2_cslib" if uses_cslib else ("lane2_mathlib" if uses_mathlib else "lane2_kernel_bwrap"),
                 prefetched_already=False,
@@ -3323,7 +5945,7 @@ def verify_lake_project_t0(
 
             if not ci_ok or not receipt_path.is_file():
                 err_msg = str(ci_raw.get("error") or ci_proc.stderr.strip() or ci_proc.stdout.strip() or "ci-verify failed")[:600]
-                if _should_fallback_to_lane2(err_msg) and not hygiene_rejected_rels:
+                if _should_fallback_to_lane2(err_msg):
                     return _run_lane2_kernel_bwrap(
                         lane2_name="lane2_kernel_bwrap",
                         prefetched_already=True,

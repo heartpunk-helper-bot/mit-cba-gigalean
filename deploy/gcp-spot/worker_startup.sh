@@ -49,11 +49,43 @@ GIT_REF="$(meta_attr GIGALEAN_GIT_REF "main")"
 TURBO_LEAN_GCS="$(meta_attr GIGALEAN_TURBO_LEAN_GCS "")"
 TURBO_LEAN_URL="$(meta_attr GIGALEAN_TURBO_LEAN_URL "")"
 TURBO_LEAN_SHA256="$(meta_attr GIGALEAN_TURBO_LEAN_SHA256 "")"
+POOL_GCS_URI="$(meta_attr GIGALEAN_POOL_GCS_URI "")"
+MAX_PRIORITY_LANE="$(meta_attr GIGALEAN_MAX_PRIORITY_LANE "")"
+MIN_PROJECT_FILES="$(meta_attr GIGALEAN_MIN_PROJECT_FILES "")"
+MAX_PROJECT_FILES="$(meta_attr GIGALEAN_MAX_PROJECT_FILES "")"
+BUILD_CHUNK_SIZE="$(meta_attr GIGALEAN_BUILD_CHUNK_SIZE "")"
+USE_CLAIM_LEASES="$(meta_attr GIGALEAN_USE_CLAIM_LEASES "")"
+LEASE_SEC="$(meta_attr GIGALEAN_LEASE_SEC "")"
+ONLY_REPO="$(meta_attr GIGALEAN_ONLY_REPO "")"
+ONLY_PROJECT_ROOT="$(meta_attr GIGALEAN_ONLY_PROJECT_ROOT "")"
+MODULE_SHARD_INDEX="$(meta_attr GIGALEAN_MODULE_SHARD_INDEX "")"
+MODULE_SHARD_COUNT="$(meta_attr GIGALEAN_MODULE_SHARD_COUNT "")"
+PROJECT_CACHE_GCS="$(meta_attr GIGALEAN_PROJECT_CACHE_GCS "")"
 AUTO_DELETE="$(meta_attr GIGALEAN_AUTO_DELETE "1")"
 TOOLCHAIN_FILTER="$(meta_attr GIGALEAN_TOOLCHAIN "")"
 PRUNE_POOLS_GB="$(meta_attr GIGALEAN_PRUNE_POOLS_GB "240")"
 
-echo "[spot-worker] Booting ${INSTANCE_NAME} (${ZONE}) shard=${SHARD_INDEX}/${SHARD_COUNT} concurrency=${CONCURRENCY}"
+echo "[spot-worker] Booting ${INSTANCE_NAME} (${ZONE}) shard=${SHARD_INDEX}/${SHARD_COUNT} concurrency=${CONCURRENCY} timeout_s=${TIMEOUT_S} pool_gcs=${POOL_GCS_URI:-none} max_lane=${MAX_PRIORITY_LANE:-all} files=${MIN_PROJECT_FILES:-0}..${MAX_PROJECT_FILES:-all}"
+
+retry_cmd() {
+  local attempts="$1"
+  local delay="$2"
+  shift 2
+  local i=1
+  while true; do
+    if "$@"; then
+      return 0
+    fi
+    local rc=$?
+    if [ "$i" -ge "$attempts" ]; then
+      return "$rc"
+    fi
+    echo "[spot-worker] Command failed (attempt ${i}/${attempts}, rc=${rc}); retrying in ${delay}s: $*" >&2
+    sleep "$delay"
+    delay=$((delay * 2))
+    i=$((i + 1))
+  done
+}
 
 WORKER_PID=""
 forward_preemption() {
@@ -104,6 +136,7 @@ chmod 1777 "$SCRATCH_DIR/tmp"
 export ELAN_HOME="$SCRATCH_DIR/elan"
 export TURBO_LEAN_HOME="$SCRATCH_DIR/turbo-lean-cache"
 export GIGALEAN_T0_PKG_CACHE_DIR="$SCRATCH_DIR/pkg-cache"
+export GIGALEAN_ALLOW_OFFICIAL_NIGHTLIES="${GIGALEAN_ALLOW_OFFICIAL_NIGHTLIES:-1}"
 export TMPDIR="$SCRATCH_DIR/tmp"
 export PATH="$SCRATCH_DIR/bin:$ELAN_HOME/bin:/snap/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:${PATH:-}"
 export PYTHONUNBUFFERED=1
@@ -112,7 +145,7 @@ export PYTHONUNBUFFERED=1
 #    upgrade git >= 2.46 via ppa:git-core/ppa for turbo-lean trusted-git checks).
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -qq
-apt-get install -y -qq bubblewrap git curl zstd ca-certificates python3 python3-venv software-properties-common >/dev/null
+apt-get install -y -qq bubblewrap git curl zstd ca-certificates python3 python3-venv software-properties-common gcc libc6-dev >/dev/null
 if add-apt-repository -y ppa:git-core/ppa >/dev/null 2>&1; then
   apt-get update -qq
   apt-get install -y -qq git >/dev/null || true
@@ -122,18 +155,17 @@ git --version
 # 3. Install elan (no default toolchain; worker auto-installs official pinned toolchains on demand)
 if [ ! -x "$ELAN_HOME/bin/elan" ]; then
   echo "[spot-worker] Installing elan into ${ELAN_HOME}..."
-  curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
-    | sh -s -- -y --no-modify-path --default-toolchain none
+  retry_cmd 4 5 bash -c 'curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --no-modify-path --default-toolchain none'
 fi
 
 # 4. Install turbo-lean binary with mandatory SHA-256 verification when configured
 if [ ! -x "$SCRATCH_DIR/bin/turbo-lean" ]; then
   if [ -n "$TURBO_LEAN_GCS" ]; then
     echo "[spot-worker] Fetching turbo-lean from ${TURBO_LEAN_GCS}..."
-    gcloud storage cp "$TURBO_LEAN_GCS" "$SCRATCH_DIR/bin/turbo-lean"
+    retry_cmd 4 5 gcloud storage cp "$TURBO_LEAN_GCS" "$SCRATCH_DIR/bin/turbo-lean"
   elif [ -n "$TURBO_LEAN_URL" ]; then
     echo "[spot-worker] Fetching turbo-lean from ${TURBO_LEAN_URL}..."
-    curl -fsSL "$TURBO_LEAN_URL" -o "$SCRATCH_DIR/bin/turbo-lean"
+    retry_cmd 4 5 curl -fsSL "$TURBO_LEAN_URL" -o "$SCRATCH_DIR/bin/turbo-lean"
   else
     echo "[spot-worker] ERROR: Neither GIGALEAN_TURBO_LEAN_GCS nor GIGALEAN_TURBO_LEAN_URL was set." >&2
     exit 1
@@ -149,7 +181,11 @@ bwrap --version
 # 5. Fetch API bearer key from GCP Secret Manager (kept in env only, never echoed)
 GIGALEAN_API_KEY=""
 if [ -n "$API_KEY_SECRET" ] && [ -n "$PROJECT_ID" ]; then
-  GIGALEAN_API_KEY="$(gcloud secrets versions access latest --secret="$API_KEY_SECRET" --project="$PROJECT_ID" 2>/dev/null || true)"
+  for _sec_try in 1 2 3 4; do
+    GIGALEAN_API_KEY="$(gcloud secrets versions access latest --secret="$API_KEY_SECRET" --project="$PROJECT_ID" 2>/dev/null || true)"
+    [ -n "$GIGALEAN_API_KEY" ] && break
+    sleep $((_sec_try * 3))
+  done
 fi
 if [ -z "$GIGALEAN_API_KEY" ]; then
   echo "[spot-worker] ERROR: Failed to read worker API key from Secret Manager secret '${API_KEY_SECRET}'." >&2
@@ -159,14 +195,54 @@ export GIGALEAN_API_KEY
 
 # 6. Shallow-clone GigaLean worker code
 CODE_DIR="$SCRATCH_DIR/gigalean"
-rm -rf "$CODE_DIR"
-git clone --depth=1 --branch "$GIT_REF" "$GIT_REPO" "$CODE_DIR"
+clone_worker_repo() {
+  rm -rf "$CODE_DIR"
+  git clone --depth=1 --branch "$GIT_REF" "$GIT_REPO" "$CODE_DIR"
+}
+retry_cmd 4 5 clone_worker_repo
 
 # 7. Run distributed pool-affine T0 corpus worker in drain mode
 cd "$CODE_DIR"
 EXTRA_ARGS=()
 if [ -n "$TOOLCHAIN_FILTER" ]; then
   EXTRA_ARGS+=(--toolchain "$TOOLCHAIN_FILTER")
+fi
+if [ -n "$POOL_GCS_URI" ]; then
+  export GIGALEAN_T0_POOL_GCS_URI="$POOL_GCS_URI"
+  EXTRA_ARGS+=(--pool-gcs-uri "$POOL_GCS_URI")
+fi
+if [ -n "$MAX_PRIORITY_LANE" ]; then
+  EXTRA_ARGS+=(--max-priority-lane "$MAX_PRIORITY_LANE")
+fi
+if [ -n "$MIN_PROJECT_FILES" ]; then
+  EXTRA_ARGS+=(--min-project-files "$MIN_PROJECT_FILES")
+fi
+if [ -n "$MAX_PROJECT_FILES" ]; then
+  EXTRA_ARGS+=(--max-project-files "$MAX_PROJECT_FILES")
+fi
+if [ -n "$BUILD_CHUNK_SIZE" ]; then
+  EXTRA_ARGS+=(--build-chunk-size "$BUILD_CHUNK_SIZE")
+fi
+if [ "$USE_CLAIM_LEASES" = "1" ] || [ "$USE_CLAIM_LEASES" = "true" ]; then
+  EXTRA_ARGS+=(--use-claim-leases)
+fi
+if [ -n "$LEASE_SEC" ]; then
+  EXTRA_ARGS+=(--lease-sec "$LEASE_SEC")
+fi
+if [ -n "$ONLY_REPO" ]; then
+  EXTRA_ARGS+=(--only-repo "$ONLY_REPO")
+fi
+if [ -n "$ONLY_PROJECT_ROOT" ]; then
+  EXTRA_ARGS+=(--only-project-root "$ONLY_PROJECT_ROOT")
+fi
+if [ -n "$MODULE_SHARD_COUNT" ] && [ "$MODULE_SHARD_COUNT" -gt 1 ]; then
+  EXTRA_ARGS+=(--module-shard-count "$MODULE_SHARD_COUNT")
+  if [ -n "$MODULE_SHARD_INDEX" ]; then
+    EXTRA_ARGS+=(--module-shard-index "$MODULE_SHARD_INDEX")
+  fi
+fi
+if [ -n "$PROJECT_CACHE_GCS" ]; then
+  EXTRA_ARGS+=(--project-cache-gcs "$PROJECT_CACHE_GCS")
 fi
 
 echo "[spot-worker] Starting run_t0_corpus_worker.py (shard ${SHARD_INDEX}/${SHARD_COUNT}, drain=true)..."
