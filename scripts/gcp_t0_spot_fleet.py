@@ -327,6 +327,51 @@ def _load_queue_and_coverage(args: argparse.Namespace) -> tuple[list[dict[str, A
     return list(qdoc.get("queue") or []), cov
 
 
+def _list_active_spot_vms(
+    project: str,
+    *,
+    fleet_id: str = "",
+    running_only: bool = True,
+) -> tuple[list[dict[str, Any]], str]:
+    """Query GCP for GigaLean T0 Spot worker instances."""
+    flt = "labels.app=gigalean AND labels.role=t0-spot-worker"
+    if fleet_id:
+        flt += f" AND labels.fleet-id={fleet_id.strip().lower()}"
+    if running_only:
+        flt += " AND status:(PROVISIONING,STAGING,RUNNING)"
+    proc = subprocess.run(
+        [
+            "gcloud",
+            "compute",
+            "instances",
+            "list",
+            f"--project={project}",
+            f"--filter={flt}",
+            "--format=json",
+        ],
+        capture_output=True,
+        text=True,
+        timeout=30,
+        env={**os.environ, "CLOUDSDK_CORE_DISABLE_PROMPTS": "1"},
+    )
+    if proc.returncode != 0:
+        return [], (proc.stderr or proc.stdout).strip()[:300]
+    raw = json.loads(proc.stdout or "[]")
+    vms: list[dict[str, Any]] = []
+    for inst in raw:
+        vms.append(
+            {
+                "name": inst.get("name"),
+                "zone": str(inst.get("zone", "")).rsplit("/", 1)[-1],
+                "machine_type": str(inst.get("machineType", "")).rsplit("/", 1)[-1],
+                "status": inst.get("status"),
+                "labels": inst.get("labels", {}),
+                "creation_timestamp": inst.get("creationTimestamp"),
+            }
+        )
+    return vms, ""
+
+
 def _check_gcloud_auth(project: str) -> tuple[bool, str]:
     env = {**os.environ, "CLOUDSDK_CORE_DISABLE_PROMPTS": "1"}
     try:
@@ -443,6 +488,7 @@ def main(argv: list[str] | None = None) -> int:
     p_launch.add_argument("--service-account", type=str, default="", help="Optional GCP service account email for Spot VMs.")
     p_launch.add_argument("--no-auto-delete", action="store_true", help="Keep VMs stopped instead of self-deleting on completion.")
     p_launch.add_argument("--fleet-id", type=str, default="", help="Optional custom fleet label ID.")
+    p_launch.add_argument("--force", action="store_true", help="Launch even if other T0 Spot worker VMs are currently active.")
     p_launch.add_argument("--dry-run", action="store_true", help="Print exact gcloud commands & cost plan without creating VMs.")
 
     # status
@@ -565,6 +611,24 @@ def main(argv: list[str] | None = None) -> int:
             print(f"ERROR: gcloud not authenticated for project '{args.project}': {auth_err}", file=sys.stderr)
             print("Run `gcloud auth login` and re-run this command.", file=sys.stderr)
             return 2
+
+        if not args.force:
+            active_vms, active_err = _list_active_spot_vms(args.project, running_only=True)
+            if active_err:
+                print(f"ERROR: failed to check active Spot VMs: {active_err}", file=sys.stderr)
+                return 1
+            if active_vms:
+                print(
+                    json.dumps(
+                        {
+                            "launched": 0,
+                            "skipped_reason": "active_fleet_running",
+                            "active_spot_vms": active_vms,
+                        },
+                        indent=2,
+                    )
+                )
+                return 0
 
         env = {**os.environ, "CLOUDSDK_CORE_DISABLE_PROMPTS": "1"}
         launched: list[dict[str, Any]] = []

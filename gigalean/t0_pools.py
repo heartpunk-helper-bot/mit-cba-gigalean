@@ -10,11 +10,15 @@ down to milliseconds per project.
 from __future__ import annotations
 
 import hashlib
+import json
 import os
 from pathlib import Path
+import platform
+import re
 import shutil
 import sqlite3
 import subprocess
+import threading
 import time
 from typing import Any
 
@@ -30,6 +34,39 @@ from .t0_corpus import (
 from .t0_verifier import _build_env, find_turbo_lean_binary, normalize_toolchain_id
 
 MATHLIB_GIT_URL = "https://github.com/leanprover-community/mathlib4.git"
+
+_SAFE_PKG_NAME_RE = re.compile(r"^[A-Za-z0-9_.-]{1,128}$")
+_SAFE_GIT_REV_RE = re.compile(r"^[0-9a-fA-F]{7,40}$")
+_PKG_FETCH_LOCKS_GUARD = threading.Lock()
+_PKG_FETCH_LOCKS: dict[str, threading.Lock] = {}
+# Packages that Lake may touch during offline builds (e.g. proofwidgets writes widget/package-lock.json.hash).
+_WRITABLE_POOL_PACKAGES: frozenset[str] = frozenset({"proofwidgets"})
+
+
+def resolve_t0_pkg_cache_dir(pools_dir: Path | None = None) -> Path:
+    """Resolve persistent NVMe cache directory for prefetched non-Mathlib Lake git packages."""
+    env_dir = (os.environ.get("GIGALEAN_T0_PKG_CACHE_DIR") or "").strip()
+    if env_dir:
+        return Path(env_dir).resolve()
+    if pools_dir is not None:
+        return (Path(pools_dir).resolve().parent / "pkg-cache").resolve()
+    return (resolve_t0_pools_dir().parent / "pkg-cache").resolve()
+
+
+def _cp_hardlink_dir(src_dir: Path, dst_dir: Path) -> bool:
+    """Fast native `cp -al` directory hardlink copy on Linux (230x faster than Python os.walk)."""
+    if platform.system() != "Linux" or not src_dir.is_dir() or dst_dir.exists():
+        return False
+    dst_dir.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        proc = subprocess.run(
+            ["cp", "-al", str(src_dir), str(dst_dir)],
+            capture_output=True,
+            timeout=120.0,
+        )
+        return proc.returncode == 0
+    except Exception:
+        return False
 
 
 def resolve_t0_pools_dir(repo_root: Path | None = None, *, explicit: Path | str | None = None) -> Path:
@@ -123,22 +160,161 @@ def find_ready_pool_dir(
     return pool_path
 
 
-def seed_workspace_from_pool(pool_dir: Path, project_dir: Path) -> dict[str, int]:
-    """Overlay pre-warmed Mathlib `.lake` artifacts into `project_dir` using zero-copy hardlinks.
+def find_ready_pool_for_toolchain(
+    t0_db_path: Path,
+    pools_dir: Path,
+    *,
+    lean_toolchain: str,
+) -> tuple[Path, str] | None:
+    """Find the most-recently-used ready Mathlib pool matching `lean_toolchain` (for manifest-less repos)."""
+    tc_norm = normalize_toolchain_id(lean_toolchain)
+    if not tc_norm:
+        return None
+    t0_db = Path(t0_db_path)
+    if t0_db.is_file():
+        try:
+            conn = _connect_ro(t0_db)
+            try:
+                rows = conn.execute(
+                    """
+                    SELECT pool_dir, mathlib_rev
+                    FROM t0_base_pools
+                    WHERE status = 'ready' AND lean_toolchain = ? AND COALESCE(mathlib_rev, '') != ''
+                    ORDER BY last_used_at_utc DESC, olean_count DESC
+                    """,
+                    (tc_norm,),
+                ).fetchall()
+                for pdir_s, mrev_s in rows:
+                    cand = Path(str(pdir_s))
+                    if cand.is_dir() and (cand / ".lake" / "build").is_dir():
+                        return cand, str(mrev_s)
+            finally:
+                conn.close()
+        except sqlite3.Error:
+            pass
+    # Fallback filesystem scan of pools_dir matching normalized toolchain slug
+    p_root = Path(pools_dir)
+    if p_root.is_dir():
+        tc_slug = "".join(ch if ch.isalnum() or ch in "._-" else "_" for ch in tc_norm).strip("_")[:48]
+        for entry in sorted(p_root.iterdir()):
+            if entry.is_dir() and entry.name.startswith(f"{tc_slug}__") and (entry / ".lake" / "build").is_dir():
+                parts = entry.name.split("__")
+                rev_guess = parts[1] if len(parts) >= 2 else ""
+                return entry, rev_guess
+    return None
 
-    Overlays:
-      - `pool_dir/.lake/packages/*` -> `project_dir/.lake/packages/*`
-      - `pool_dir/.lake/build/lib/*` -> `project_dir/.lake/packages/mathlib/.lake/build/lib/*`
-      - `pool_dir/Mathlib` & `pool_dir/lakefile.*` (metadata only if not present)
 
-    Never overwrites existing project files. Falls back to `shutil.copy2` across filesystems.
+def synthesize_mathlib_manifest(pool_dir: Path, project_dir: Path, *, mathlib_rev: str = "") -> bool:
+    """Generate a valid `lake-manifest.json` from a warmed Mathlib pool for manifest-less Mathlib repos."""
+    dst_manifest = Path(project_dir) / "lake-manifest.json"
+    if dst_manifest.is_file():
+        return False
+    pool_manifest = Path(pool_dir) / "lake-manifest.json"
+    if not pool_manifest.is_file():
+        return False
+    try:
+        pm = json.loads(pool_manifest.read_text(encoding="utf-8"))
+    except Exception:
+        return False
+    if not isinstance(pm, dict):
+        return False
+    rev = mathlib_rev.strip()
+    if not rev:
+        try:
+            res = subprocess.run(
+                ["git", "-C", str(pool_dir), "rev-parse", "HEAD"],
+                capture_output=True,
+                text=True,
+                timeout=5.0,
+            )
+            if res.returncode == 0:
+                rev = res.stdout.strip()
+        except Exception:
+            rev = ""
+    if not rev:
+        return False
+    pkgs = list(pm.get("packages") or [])
+    if not any(isinstance(p, dict) and str(p.get("name") or "").lower() == "mathlib" for p in pkgs):
+        pkgs.append(
+            {
+                "url": MATHLIB_GIT_URL,
+                "type": "git",
+                "subDir": None,
+                "scope": "leanprover-community",
+                "rev": rev,
+                "name": "mathlib",
+                "manifestFile": "lake-manifest.json",
+                "inputRev": rev,
+                "inherited": False,
+                "configFile": "lakefile.lean",
+            }
+        )
+    doc = {
+        "version": pm.get("version", "1.1.0"),
+        "packagesDir": ".lake/packages",
+        "packages": pkgs,
+    }
+    dst_manifest.write_text(json.dumps(doc, indent=2) + "\n", encoding="utf-8")
+    return True
+
+
+def seed_workspace_from_pool(
+    pool_dir: Path,
+    project_dir: Path,
+    *,
+    mode: str = "hardlink",
+) -> dict[str, int]:
+    """Overlay pre-warmed Mathlib `.lake` artifacts into `project_dir`.
+
+    Modes:
+      - `hardlink` (default): Uses native Linux `cp -al` (~2.8s vs 650s Python walk) when
+        destination directories don't exist yet, falling back to non-clobbering Python
+        `os.link` / `shutil.copy2` so existing project files are never overwritten. Keeps
+        all paths strictly inside `project_dir` (compatible with `turbo-lean ci-verify`).
+      - `symlink`: ~30 ms zero-copy symlinks for immutable pool packages (`mathlib`,
+        `batteries`, `aesop`, `Qq`, etc.) plus `cp -al`/copy for writable packages
+        (`proofwidgets`). Ideal for offline `bwrap` + `lake build` Lane 2 verification.
     """
     src_pool = Path(pool_dir).resolve()
     dst_proj = Path(project_dir).resolve()
-    stats = {"hardlinked": 0, "copied": 0, "skipped": 0}
+    stats = {"hardlinked": 0, "symlinked": 0, "copied": 0, "skipped": 0}
+
+    if mode == "symlink":
+        dst_pkgs = dst_proj / ".lake" / "packages"
+        dst_pkgs.mkdir(parents=True, exist_ok=True)
+        mathlib_dst = dst_pkgs / "mathlib"
+        if not mathlib_dst.exists() and not mathlib_dst.is_symlink():
+            os.symlink(src_pool, mathlib_dst)
+            stats["symlinked"] += 1
+        else:
+            stats["skipped"] += 1
+        src_pkgs = src_pool / ".lake" / "packages"
+        if src_pkgs.is_dir():
+            for entry in sorted(src_pkgs.iterdir()):
+                dst_p = dst_pkgs / entry.name
+                if dst_p.exists() or dst_p.is_symlink():
+                    stats["skipped"] += 1
+                    continue
+                if entry.name in _WRITABLE_POOL_PACKAGES and entry.is_dir():
+                    if _cp_hardlink_dir(entry, dst_p):
+                        stats["hardlinked"] += 1
+                    else:
+                        shutil.copytree(entry, dst_p, symlinks=True)
+                        stats["copied"] += 1
+                else:
+                    os.symlink(entry, dst_p)
+                    stats["symlinked"] += 1
+        return stats
 
     def _overlay_tree(src_root: Path, dst_root: Path) -> None:
         if not src_root.is_dir():
+            return
+        if not dst_root.exists() and _cp_hardlink_dir(src_root, dst_root):
+            # Remove .git if copied from a package root (keep clean)
+            git_sub = dst_root / ".git"
+            if git_sub.is_dir():
+                shutil.rmtree(git_sub, ignore_errors=True)
+            stats["hardlinked"] += 1
             return
         for dirpath, dirnames, filenames in os.walk(src_root):
             dirnames[:] = [d for d in dirnames if d != ".git"]
@@ -168,11 +344,17 @@ def seed_workspace_from_pool(pool_dir: Path, project_dir: Path) -> dict[str, int
                     except OSError:
                         stats["skipped"] += 1
 
-    # 1. Dependency packages (batteries, aesop, Qq, proofwidgets, importGraph, etc.)
-    _overlay_tree(src_pool / ".lake" / "packages", dst_proj / ".lake" / "packages")
+    # 1. Dependency packages (per-package so pre-existing packages never get clobbered)
+    src_pkgs_root = src_pool / ".lake" / "packages"
+    dst_pkgs_root = dst_proj / ".lake" / "packages"
+    if src_pkgs_root.is_dir():
+        dst_pkgs_root.mkdir(parents=True, exist_ok=True)
+        for pkg_entry in sorted(src_pkgs_root.iterdir()):
+            if pkg_entry.is_dir():
+                _overlay_tree(pkg_entry, dst_pkgs_root / pkg_entry.name)
 
     # 2. Mathlib itself as a package inside project/.lake/packages/mathlib
-    mathlib_dst = dst_proj / ".lake" / "packages" / "mathlib"
+    mathlib_dst = dst_pkgs_root / "mathlib"
     _overlay_tree(src_pool / ".lake" / "build", mathlib_dst / ".lake" / "build")
     _overlay_tree(src_pool / "Mathlib", mathlib_dst / "Mathlib")
     for meta_fn in ("Mathlib.lean", "lakefile.lean", "lakefile.toml", "lake-manifest.json", "lean-toolchain"):
@@ -188,6 +370,167 @@ def seed_workspace_from_pool(pool_dir: Path, project_dir: Path) -> dict[str, int
                 stats["copied"] += 1
 
     return stats
+
+
+def prefetch_manifest_packages(
+    project_dir: Path,
+    repo_dir: Path,
+    *,
+    pkg_cache_dir: Path | None = None,
+    link_mode: str = "hardlink",
+    timeout_s: float = 120.0,
+    max_packages: int = 24,
+) -> dict[str, Any]:
+    """Safely pre-fetch pinned `lake-manifest.json` packages before entering offline `bwrap`.
+
+    Never executes `lakefile.lean` or arbitrary Lake code on the host:
+      - `type == "git"` with HTTPS URL and hex `rev`: shallow-fetched at exact pinned `rev`
+        into a shared content-keyed `pkg_cache_dir`, then linked into `.lake/packages/<name>`.
+      - `type == "path"` with relative `dir` (e.g. `../core` in monorepos): validated to stay
+        strictly inside `repo_dir`, materialized into `.lake/packages/<name>`, and rewritten
+        in workspace-local `lake-manifest.json` (and `lakefile.toml` when simple `path = "..."`)
+        to eliminate `..` traversal errors.
+    """
+    proj_p = Path(project_dir).resolve()
+    repo_p = Path(repo_dir).resolve()
+    manifest_p = proj_p / "lake-manifest.json"
+    summary: dict[str, Any] = {"fetched_git": 0, "cached_git": 0, "materialized_path": 0, "skipped": 0, "errors": []}
+    if not manifest_p.is_file():
+        return summary
+
+    try:
+        doc = json.loads(manifest_p.read_text(encoding="utf-8"))
+    except Exception as exc:
+        summary["errors"].append(f"invalid lake-manifest.json: {exc}")
+        return summary
+    if not isinstance(doc, dict) or not isinstance(doc.get("packages"), list):
+        return summary
+
+    packages_dir_rel = str(doc.get("packagesDir") or ".lake/packages").strip("/") or ".lake/packages"
+    if ".." in Path(packages_dir_rel).parts or packages_dir_rel.startswith("/"):
+        packages_dir_rel = ".lake/packages"
+    dst_pkgs = (proj_p / packages_dir_rel).resolve()
+    if not dst_pkgs.is_relative_to(proj_p):
+        dst_pkgs = proj_p / ".lake" / "packages"
+    dst_pkgs.mkdir(parents=True, exist_ok=True)
+
+    cache_root = Path(pkg_cache_dir).resolve() if pkg_cache_dir is not None else resolve_t0_pkg_cache_dir()
+    manifest_mutated = False
+    path_rewrites: list[tuple[str, str]] = []
+    git_env = {**os.environ, "GIT_TERMINAL_PROMPT": "0"}
+
+    for raw_item in list(doc.get("packages") or [])[:max_packages]:
+        if not isinstance(raw_item, dict):
+            continue
+        pkg = raw_item.get("git") if isinstance(raw_item.get("git"), dict) else (
+            raw_item.get("path") if isinstance(raw_item.get("path"), dict) else raw_item
+        )
+        if not isinstance(pkg, dict):
+            continue
+        name = str(pkg.get("name") or raw_item.get("name") or "").strip()
+        if not name or not _SAFE_PKG_NAME_RE.match(name) or name in (".", ".."):
+            summary["skipped"] += 1
+            continue
+        dst_pkg = dst_pkgs / name
+        pkg_type = str(pkg.get("type") or raw_item.get("type") or ("git" if pkg.get("rev") else "path")).strip().lower()
+
+        if pkg_type == "path":
+            raw_dir = str(pkg.get("dir") or "").strip()
+            if not raw_dir:
+                summary["skipped"] += 1
+                continue
+            cand = (proj_p / raw_dir).resolve()
+            if not cand.is_dir() or not cand.is_relative_to(repo_p):
+                summary["skipped"] += 1
+                continue
+            if ".." not in Path(raw_dir).parts:
+                summary["skipped"] += 1
+                continue
+            if not dst_pkg.exists() and not dst_pkg.is_symlink():
+                if not _cp_hardlink_dir(cand, dst_pkg):
+                    shutil.copytree(cand, dst_pkg, ignore=shutil.ignore_patterns(".git", ".lake"), symlinks=True)
+            new_rel = f"{packages_dir_rel}/{name}"
+            pkg["dir"] = new_rel
+            manifest_mutated = True
+            path_rewrites.append((raw_dir, new_rel))
+            summary["materialized_path"] += 1
+            continue
+
+        if dst_pkg.exists() or dst_pkg.is_symlink():
+            summary["skipped"] += 1
+            continue
+
+        if pkg_type == "git":
+            url = str(pkg.get("url") or "").strip()
+            rev = str(pkg.get("rev") or "").strip()
+            if not url.startswith("https://") or not _SAFE_GIT_REV_RE.match(rev):
+                summary["skipped"] += 1
+                continue
+            cache_key = f"{name}__{rev[:16]}_{hashlib.sha256(url.encode('utf-8')).hexdigest()[:8]}"
+            cached_dir = cache_root / cache_key
+            with _PKG_FETCH_LOCKS_GUARD:
+                lock = _PKG_FETCH_LOCKS.setdefault(cache_key, threading.Lock())
+            with lock:
+                ready_marker = cached_dir / ".gigalean_ready"
+                if not ready_marker.is_file():
+                    shutil.rmtree(cached_dir, ignore_errors=True)
+                    cached_dir.mkdir(parents=True, exist_ok=True)
+                    ok_fetch = True
+                    for cmd in (
+                        ["git", "init", "--quiet"],
+                        ["git", "remote", "add", "origin", url],
+                        ["git", "fetch", "--depth=1", "--no-tags", "origin", rev],
+                        ["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"],
+                    ):
+                        try:
+                            p = subprocess.run(
+                                cmd,
+                                cwd=str(cached_dir),
+                                env=git_env,
+                                capture_output=True,
+                                text=True,
+                                timeout=min(90.0, timeout_s),
+                            )
+                        except subprocess.TimeoutExpired:
+                            ok_fetch = False
+                            summary["errors"].append(f"prefetch {name} timed out")
+                            break
+                        if p.returncode != 0:
+                            ok_fetch = False
+                            summary["errors"].append(f"prefetch {name} failed: {(p.stderr or p.stdout).strip()[-160:]}")
+                            break
+                    if ok_fetch:
+                        ready_marker.write_text(f"{rev}\n", encoding="utf-8")
+                        summary["fetched_git"] += 1
+                    else:
+                        shutil.rmtree(cached_dir, ignore_errors=True)
+                        continue
+                else:
+                    summary["cached_git"] += 1
+
+            if link_mode == "symlink":
+                os.symlink(cached_dir, dst_pkg)
+            elif not _cp_hardlink_dir(cached_dir, dst_pkg):
+                shutil.copytree(cached_dir, dst_pkg, symlinks=True)
+
+    if manifest_mutated:
+        manifest_p.write_text(json.dumps(doc, indent=2) + "\n", encoding="utf-8")
+        if path_rewrites:
+            for lf_name in ("lakefile.toml", "lakefile.lean"):
+                lf_path = proj_p / lf_name
+                if not lf_path.is_file():
+                    continue
+                try:
+                    txt = lf_path.read_text(encoding="utf-8")
+                    updated = txt
+                    for old_d, new_d in path_rewrites:
+                        updated = updated.replace(f'"{old_d}"', f'"{new_d}"').replace(f"'{old_d}'", f"'{new_d}'")
+                    if updated != txt:
+                        lf_path.write_text(updated, encoding="utf-8")
+                except OSError:
+                    pass
+
+    return summary
 
 
 def warm_mathlib_pool(
@@ -266,10 +609,12 @@ def warm_mathlib_pool(
             "elapsed_sec": round(time.perf_counter() - t0, 2),
         }
 
-    # 1. Shallow clone mathlib4 at exact pinned commit SHA
+    # 1. Shallow clone mathlib4 at exact pinned commit SHA (with origin remote set so
+    #    offline `bwrap` lake builds never attempt to mutate read-only `.git/config`).
     git_steps = (
         ["git", "init", "--quiet"],
-        ["git", "fetch", "--depth=1", "--no-tags", MATHLIB_GIT_URL, mrev],
+        ["git", "remote", "add", "origin", MATHLIB_GIT_URL],
+        ["git", "fetch", "--depth=1", "--no-tags", "origin", mrev],
         ["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"],
     )
     for cmd in git_steps:

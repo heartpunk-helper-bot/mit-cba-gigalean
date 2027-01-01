@@ -98,19 +98,26 @@ else
   mkdir -p "$SCRATCH_DIR"
 fi
 
-mkdir -p "$SCRATCH_DIR"/{bin,elan,turbo-lean-cache,t0-pools,t0-state,tmp}
+mkdir -p "$SCRATCH_DIR"/{bin,elan,turbo-lean-cache,t0-pools,t0-state,pkg-cache,tmp}
 chmod 1777 "$SCRATCH_DIR/tmp"
 
 export ELAN_HOME="$SCRATCH_DIR/elan"
 export TURBO_LEAN_HOME="$SCRATCH_DIR/turbo-lean-cache"
+export GIGALEAN_T0_PKG_CACHE_DIR="$SCRATCH_DIR/pkg-cache"
 export TMPDIR="$SCRATCH_DIR/tmp"
 export PATH="$SCRATCH_DIR/bin:$ELAN_HOME/bin:/snap/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:${PATH:-}"
 export PYTHONUNBUFFERED=1
 
-# 2. Install base OS dependencies (bubblewrap is mandatory for --require-sandbox)
+# 2. Install base OS dependencies (bubblewrap is mandatory for --require-sandbox;
+#    upgrade git >= 2.46 via ppa:git-core/ppa for turbo-lean trusted-git checks).
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -qq
-apt-get install -y -qq bubblewrap git curl zstd ca-certificates python3 python3-venv >/dev/null
+apt-get install -y -qq bubblewrap git curl zstd ca-certificates python3 python3-venv software-properties-common >/dev/null
+if add-apt-repository -y ppa:git-core/ppa >/dev/null 2>&1; then
+  apt-get update -qq
+  apt-get install -y -qq git >/dev/null || true
+fi
+git --version
 
 # 3. Install elan (no default toolchain; worker auto-installs official pinned toolchains on demand)
 if [ ! -x "$ELAN_HOME/bin/elan" ]; then

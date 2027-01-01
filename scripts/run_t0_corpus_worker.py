@@ -516,7 +516,7 @@ def main(argv: list[str] | None = None) -> int:
 
                 with print_lock:
                     print(
-                        f"  [{idx:3d}/{batch_len}] {repo} ({pr or '.'}) -> {res['status']} "
+                        f"  [{idx:3d}/{batch_len}] {repo} ({pr or '.'}) [{res.get('lane', '')}] -> {res['status']} "
                         f"ver={res['files_verified']} cached={res['files_cached_cone']} "
                         f"rej={res['files_rejected']} pool_hit={res['pool_hit']} ({res['elapsed_sec']}s)",
                         flush=True,

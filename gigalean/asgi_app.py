@@ -1428,9 +1428,11 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                             cand = shared_receipts.get(ref_b3) if ref_b3 else None
                             rcpt = cand if isinstance(cand, dict) else {}
                         ax_list = item.get("allowed_axioms")
+                        is_pure_py_sig = isinstance(rcpt, dict) and str(rcpt.get("signature_alg") or "") == "gigalean-ed25519-v1"
+                        item_verify_sig = do_verify_sig or (verify_sig_mode == "auto" and is_pure_py_sig)
                         sig_verified_cached = False
                         rcpt_cache_key = ""
-                        if do_verify_sig and isinstance(rcpt, dict) and rcpt:
+                        if item_verify_sig and isinstance(rcpt, dict) and rcpt:
                             rcpt_cache_key = hashlib.sha256(
                                 json.dumps(rcpt, separators=(",", ":"), sort_keys=True).encode("utf-8")
                             ).hexdigest()
@@ -1444,10 +1446,10 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         ok_sound, errs = validate_receipt_soundness(
                             rcpt,
                             allowed_axioms=ax_list if isinstance(ax_list, list) else None,
-                            verify_signature=(do_verify_sig and not sig_verified_cached),
+                            verify_signature=(item_verify_sig and not sig_verified_cached),
                             trusted_pubkeys=trusted_pubs,
                         )
-                        if do_verify_sig and rcpt_cache_key and not sig_verified_cached:
+                        if item_verify_sig and rcpt_cache_key and not sig_verified_cached:
                             verified_sig_cache[rcpt_cache_key] = (ok_sound, list(errs))
                         if not ok_sound:
                             rejected_details.append({"index": idx, "cone_sha256": cone, "errors": errs})
@@ -1468,7 +1470,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                                 "receipt_blake3": str(rcpt.get("receipt_blake3") or item.get("receipt_blake3") or ""),
                                 "ed25519_pubkey": str(rcpt.get("ed25519_pubkey") or item.get("ed25519_pubkey") or ""),
                                 "ed25519_signature": str(rcpt.get("ed25519_signature") or item.get("ed25519_signature") or ""),
-                                "receipt_verified": bool(do_verify_sig or item.get("receipt_verified")),
+                                "receipt_verified": bool(item_verify_sig or item.get("receipt_verified")),
                                 "receipt": rcpt,
                                 "turbo_lean_version": str(item.get("turbo_lean_version") or ""),
                                 "sandbox_backend": str(item.get("sandbox_backend") or "remote_worker"),
