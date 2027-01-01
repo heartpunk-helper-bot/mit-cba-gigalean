@@ -636,11 +636,14 @@ def test_cslib_t0_pool_warming_seeding_isolation_pruning_and_queue_boost(
     t3_db = tmp_path / "t3_audit.db"
     tc = "leanprover/lean4:v4.37.1"
 
-    # Mock subprocess.run to simulate git clone, mathlib `lake exe cache get`, and `lake build --offline Cslib`
+    # Mock external Git/Lake work, but let local hardlink copies actually run.
     calls: list[list[str]] = []
+    real_run = subprocess.run
 
     def _fake_run(cmd: list[str], cwd: str | None = None, **_kwargs: Any) -> subprocess.CompletedProcess[str]:
         calls.append(list(cmd))
+        if cmd[:2] == ["cp", "-al"]:
+            return real_run(cmd, cwd=cwd, **_kwargs)
         wd = Path(cwd) if cwd else tmp_path
         if cmd[:2] == ["git", "init"]:
             (wd / ".git").mkdir(parents=True, exist_ok=True)
