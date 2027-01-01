@@ -551,6 +551,8 @@ class ProductionGigaLeanRuntime:
         self._t0_coverage_refreshing: set[tuple[str, str, str, int]] = set()
         self._t0_coverage_lock = threading.Lock()
         self._t0_queue_cache: dict[tuple[Any, ...], tuple[float, list[dict[str, Any]]]] = {}
+        self._t0_queue_stale: set[tuple[Any, ...]] = set()
+        self._t0_queue_refreshing: set[tuple[Any, ...]] = set()
         self._t0_queue_lock = threading.Lock()
         self.rate_limiter = TieredRateLimiter()
         self.decl_autosync = DeclAutoSyncManager(self.repo_root, self.core.loogle.db_path)
@@ -761,21 +763,40 @@ class ProductionGigaLeanRuntime:
         except ValueError:
             return 0.0
 
+    def _t0_queue_swr_sec(self) -> float:
+        raw = os.environ.get("GIGALEAN_T0_QUEUE_SWR_SEC")
+        if raw is None or raw.strip() == "":
+            return self._t0_coverage_swr_sec()
+        try:
+            return max(0.0, float(raw))
+        except ValueError:
+            return self._t0_coverage_swr_sec()
+
     def invalidate_t0_coverage_cache(self) -> None:
         """Clear or mark stale cached `/api/v1/t0/coverage` and `/api/v1/t0/queue` snapshots after new T0 writes."""
-        swr = self._t0_coverage_swr_sec()
+        cov_swr = self._t0_coverage_swr_sec()
         stale = getattr(self, "_t0_coverage_stale", None)
         if stale is None:
             stale = set()
             self._t0_coverage_stale = stale
         with self._t0_coverage_lock:
-            if swr > 0.0:
+            if cov_swr > 0.0:
                 stale.update(self._t0_coverage_cache.keys())
             else:
                 self._t0_coverage_cache.clear()
                 stale.clear()
+
+        q_swr = self._t0_queue_swr_sec()
+        q_stale = getattr(self, "_t0_queue_stale", None)
+        if q_stale is None:
+            q_stale = set()
+            self._t0_queue_stale = q_stale
         with self._t0_queue_lock:
-            self._t0_queue_cache.clear()
+            if q_swr > 0.0:
+                q_stale.update(self._t0_queue_cache.keys())
+            else:
+                self._t0_queue_cache.clear()
+                q_stale.clear()
 
     def t0_queue_cached(
         self,
@@ -792,11 +813,13 @@ class ProductionGigaLeanRuntime:
         max_project_files: int | None = None,
         skip_failed_same_sha: bool = True,
     ) -> list[dict[str, Any]]:
-        """Cache `/api/v1/t0/queue` in RAM (default 30s TTL) with single-flight locking."""
+        """Cache `/api/v1/t0/queue` in RAM (default 30s TTL) with single-flight locking and optional SWR."""
         try:
             ttl = max(0.0, float(os.environ.get("GIGALEAN_T0_QUEUE_CACHE_TTL_SEC", "30")))
         except ValueError:
             ttl = 30.0
+        swr = self._t0_queue_swr_sec()
+        max_stale = max(ttl * 5.0, 300.0)
         t3_p = resolve_t3_db_path(self.repo_root)
         t0_p = resolve_t0_receipts_db_path(self.repo_root, t3_db_path=t3_p)
         analytics_p = resolve_analytics_db_path(self.repo_root)
@@ -819,18 +842,83 @@ class ProductionGigaLeanRuntime:
             bool(skip_failed_same_sha),
         )
 
+        q_stale = getattr(self, "_t0_queue_stale", None)
+        if q_stale is None:
+            q_stale = set()
+            self._t0_queue_stale = q_stale
+        q_refreshing = getattr(self, "_t0_queue_refreshing", None)
+        if q_refreshing is None:
+            q_refreshing = set()
+            self._t0_queue_refreshing = q_refreshing
+
+        def _store_locked(fresh_val: list[dict[str, Any]]) -> None:
+            if len(self._t0_queue_cache) >= 256 and key not in self._t0_queue_cache:
+                oldest_k = min(self._t0_queue_cache.items(), key=lambda kv: kv[1][0])[0]
+                self._t0_queue_cache.pop(oldest_k, None)
+                q_stale.discard(oldest_k)
+            self._t0_queue_cache[key] = (time.monotonic(), fresh_val)
+            q_stale.discard(key)
+
+        def _spawn_bg_refresh() -> None:
+            def _worker() -> None:
+                try:
+                    fresh = select_unverified_t0_work_queue(
+                        t3_p,
+                        t0_p,
+                        limit=limit,
+                        min_unverified_files=min_unverified_files,
+                        toolchain=toolchain,
+                        prefer_warmed_pools=prefer_warmed_pools,
+                        shard_index=shard_index,
+                        shard_count=shard_count,
+                        analytics_db_path=analytics_p,
+                        repos_json_path=repos_json_p,
+                        priority_lane=priority_lane,
+                        max_priority_lane=max_priority_lane,
+                        min_project_files=min_project_files,
+                        max_project_files=max_project_files,
+                        skip_failed_same_sha=skip_failed_same_sha,
+                    )
+                    with self._t0_queue_lock:
+                        _store_locked(fresh)
+                except Exception:
+                    pass
+                finally:
+                    with self._t0_queue_lock:
+                        q_refreshing.discard(key)
+
+            t = threading.Thread(target=_worker, daemon=True, name="t0-queue-swr")
+            t.start()
+
         now = time.monotonic()
         if ttl > 0.0:
-            cached = self._t0_queue_cache.get(key)
-            if cached is not None and (now - cached[0]) < ttl:
-                return list(cached[1])
+            with self._t0_queue_lock:
+                cached = self._t0_queue_cache.get(key)
+                if cached is not None:
+                    age = now - cached[0]
+                    is_stale = key in q_stale
+                    if age < ttl and not is_stale:
+                        return list(cached[1])
+                    if swr > 0.0 and age < max_stale:
+                        if age >= swr and key not in q_refreshing:
+                            q_refreshing.add(key)
+                            _spawn_bg_refresh()
+                        return list(cached[1])
 
         with self._t0_queue_lock:
             now = time.monotonic()
             if ttl > 0.0:
                 cached = self._t0_queue_cache.get(key)
-                if cached is not None and (now - cached[0]) < ttl:
-                    return list(cached[1])
+                if cached is not None:
+                    age = now - cached[0]
+                    is_stale = key in q_stale
+                    if age < ttl and not is_stale:
+                        return list(cached[1])
+                    if swr > 0.0 and age < max_stale:
+                        if age >= swr and key not in q_refreshing:
+                            q_refreshing.add(key)
+                            _spawn_bg_refresh()
+                        return list(cached[1])
             fresh = select_unverified_t0_work_queue(
                 t3_p,
                 t0_p,
@@ -849,9 +937,7 @@ class ProductionGigaLeanRuntime:
                 skip_failed_same_sha=skip_failed_same_sha,
             )
             if ttl > 0.0:
-                if len(self._t0_queue_cache) >= 32:
-                    self._t0_queue_cache.clear()
-                self._t0_queue_cache[key] = (time.monotonic(), fresh)
+                _store_locked(fresh)
             return list(fresh)
 
     def t0_coverage_cached(self, *, top_pools: int = 20) -> dict[str, Any]:
@@ -861,6 +947,7 @@ class ProductionGigaLeanRuntime:
         except ValueError:
             ttl = 60.0
         swr = self._t0_coverage_swr_sec()
+        max_stale = max(ttl * 5.0, 300.0)
         t3_p = resolve_t3_db_path(self.repo_root)
         t0_p = resolve_t0_receipts_db_path(self.repo_root, t3_db_path=t3_p)
         analytics_p = resolve_analytics_db_path(self.repo_root)
@@ -902,7 +989,7 @@ class ProductionGigaLeanRuntime:
                     is_stale = key in stale
                     if age < ttl and not is_stale:
                         return dict(cached[1])
-                    if swr > 0.0:
+                    if swr > 0.0 and age < max_stale:
                         if age >= swr and key not in refreshing:
                             refreshing.add(key)
                             _spawn_bg_refresh()
@@ -916,7 +1003,7 @@ class ProductionGigaLeanRuntime:
                     age = now - cached[0]
                     if age < ttl and key not in stale:
                         return dict(cached[1])
-                    if swr > 0.0:
+                    if swr > 0.0 and age < max_stale:
                         if age >= swr and key not in refreshing:
                             refreshing.add(key)
                             _spawn_bg_refresh()
@@ -1721,7 +1808,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     }
 
                 ingest_res = await asyncio.to_thread(_ingest_batch)
-                if int(ingest_res.get("accepted") or 0) > 0:
+                if int(ingest_res.get("inserted") or 0) > 0 or int(ingest_res.get("updated") or 0) > 0:
                     runtime.invalidate_t0_coverage_cache()
                 await _send_bytes(send, 200, runtime._encode_json(ingest_res), cache_control=b"no-store")
                 return

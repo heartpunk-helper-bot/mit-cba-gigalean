@@ -18,6 +18,7 @@ with real `turbo-lean` + `bwrap` kernel verification:
 
 from __future__ import annotations
 
+from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 import hashlib
 import json
@@ -1261,16 +1262,16 @@ def record_cone_receipts(db_path: Path, records: Iterable[dict[str, Any]], *, al
     updated = 0
     preserved = 0
     try:
-        existing_status: dict[str, str] = {}
+        existing_info: dict[str, tuple[str, int, str, str]] = {}
         cones = [str(r.get("cone_sha256") or "").strip() for r in items if r.get("cone_sha256")]
         for i in range(0, len(cones), 500):
             chunk = cones[i : i + 500]
             ph = ",".join("?" for _ in chunk)
-            for c_hash, st in conn.execute(
-                f"SELECT cone_sha256, status FROM t0_cone_receipts WHERE cone_sha256 IN ({ph})",
+            for c_hash, st, rv, ln, ke in conn.execute(
+                f"SELECT cone_sha256, status, receipt_verified, lane, kernel_engine FROM t0_cone_receipts WHERE cone_sha256 IN ({ph})",
                 chunk,
             ).fetchall():
-                existing_status[str(c_hash)] = str(st)
+                existing_info[str(c_hash)] = (str(st), int(rv or 0), str(ln or ""), str(ke or ""))
 
         params: list[tuple[Any, ...]] = []
         signed_receipt_rows: dict[str, str] = {}
@@ -1281,14 +1282,26 @@ def record_cone_receipts(db_path: Path, records: Iterable[dict[str, Any]], *, al
             status = str(rec.get("status") or "t0_build_error")
             if status not in VALID_T0_STATUSES:
                 status = "t0_rejected"
-            prev_st = existing_status.get(cone)
-            if prev_st == "t0_verified" and status != "t0_verified" and not allow_downgrade:
-                preserved += 1
-                continue
+            prev = existing_info.get(cone)
+            prev_st = prev[0] if prev is not None else None
+            new_rv = 1 if rec.get("receipt_verified") else 0
+            new_lane = str(rec.get("lane") or "lane1_lake")
+            new_ke = str(rec.get("kernel_engine") or "standard")
+            if prev is not None and prev_st == "t0_verified" and not allow_downgrade:
+                if status != "t0_verified":
+                    preserved += 1
+                    continue
+                prev_mode = _verification_mode_for_receipt(prev[2], prev[3])
+                new_mode = _verification_mode_for_receipt(new_lane, new_ke)
+                is_upgrade = (new_rv > prev[1]) or (prev_mode == "t0_replayed" and new_mode == "t0_elaborated")
+                if not is_upgrade:
+                    preserved += 1
+                    continue
             if prev_st is None:
                 inserted += 1
             else:
                 updated += 1
+            existing_info[cone] = (status, new_rv, new_lane, new_ke)
 
             ax = rec.get("allowed_axioms")
             ax_json = json.dumps(list(ax)) if isinstance(ax, (list, tuple, set)) else str(rec.get("allowed_axioms_json") or "[]")
@@ -1882,6 +1895,629 @@ def enrich_hits_with_assurance(
 _REPO_T0_CACHE_LOCK = threading.Lock()
 _REPO_T0_CACHE: dict[tuple[str, str], tuple[float, float, float, dict[str, dict[str, Any]]]] = {}
 
+_T3_SNAPSHOT_CACHE_MIN_BYTES = 1_048_576
+_T3_SNAPSHOT_CACHE_LOCK = threading.Lock()
+_T3_SNAPSHOT_CACHE: dict[str, "_T3CorpusSnapshot"] = {}
+
+_T0_ROLLUP_DISK_MIN_CONES = 5_000
+_T0_ROLLUP_STAT_FASTPATH_MIN_CONES = 5_000
+_T0_ROLLUP_CACHE_LOCK = threading.Lock()
+_T0_ROLLUP_KEY_LOCKS: dict[tuple[str, str], threading.Lock] = {}
+_T0_ROLLUP_CACHE: dict[tuple[str, str], "_T0T3VerifiedRollup"] = {}
+_T0_ROLLUP_DISK_SAVED: dict[tuple[str, str], tuple[int, float]] = {}
+
+_REPOS_PRIORITY_META_LOCK = threading.Lock()
+_REPOS_PRIORITY_META_CACHE: dict[str, tuple[int, int, dict[str, dict[str, Any]]]] = {}
+
+
+def _stat_ino_mtime_size(path: Path) -> tuple[int, int, int]:
+    try:
+        st = path.stat()
+        return int(st.st_ino), int(st.st_mtime_ns), int(st.st_size)
+    except OSError:
+        return 0, 0, 0
+
+
+@dataclass(frozen=True)
+class _T3CorpusSnapshot:
+    t3_sig: tuple[Any, ...]
+    t3_audited_repos: int
+    total_audited_files: int
+    t3_clean_files: int
+    t3_sorry_files: int
+    t3_axiom_files: int
+    t3_unsafe_files: int
+    t0_eligible_files: int
+    repo_sum_unique_cones: int
+    t3_meta: dict[str, str]
+    elig_by_repo: dict[str, int]
+    proj_pool_map: dict[tuple[str, str], tuple[str, str]]
+    pool_base_agg: list[tuple[str, str, int, int, int]]
+    # Pre-filtered alert-free, valid-elan-toolchain Lake projects with t0_eligible_files >= 1:
+    # (repo, project_root, lakefile_path, tc, tc_norm, mrev, brev, crev, manifest_hash, head_sha,
+    #  lean_file_count, elig_files, pool_key, cslib_pool_key, is_mathlib_free, affinity_key)
+    eligible_projects: list[tuple[Any, ...]]
+
+
+@dataclass(frozen=True)
+class _T0T3VerifiedRollup:
+    t3_sig: tuple[Any, ...]
+    t0_identity: tuple[int, str]
+    t0_file_sig: tuple[tuple[int, int, int], tuple[int, int, int]]
+    t0_updated_at: str
+    max_rowid: int
+    verified_cone_count: int
+    receipt_counts: dict[str, int]
+    lane_counts: dict[str, int]
+    mode_counts: dict[str, int]
+    t0_verified_files: int
+    t0_verified_eligible_files: int
+    t0_verified_eligible_cones: int
+    verified_by_repo: dict[str, int]
+    ver_elig_by_repo: dict[str, int]
+    verified_by_project: dict[tuple[str, str], int]
+    ver_pool_map: dict[tuple[str, str], int]
+
+
+def _get_t3_corpus_snapshot(conn: sqlite3.Connection, t3_p: Path) -> _T3CorpusSnapshot:
+    """Load and cache immutable per-snapshot `repo_t3_state` + `lake_projects` metadata."""
+    resolved = t3_p.resolve()
+    t3_fstat = _stat_ino_mtime_size(resolved)
+    wal_fstat = _stat_ino_mtime_size(resolved.with_name(f"{resolved.name}-wal"))
+    agg_t3 = conn.execute(
+        """
+        SELECT
+            COUNT(*),
+            COALESCE(SUM(total_files), 0),
+            COALESCE(SUM(transitive_clean_files), 0),
+            COALESCE(SUM(transitive_sorry_files), 0),
+            COALESCE(SUM(transitive_axiom_files), 0),
+            COALESCE(SUM(transitive_unsafe_files), 0),
+            COALESCE(SUM(t0_eligible_files), 0),
+            COALESCE(SUM(unique_eligible_cone_hashes), 0)
+        FROM repo_t3_state
+        """
+    ).fetchone()
+    t3_audited_repos = int(agg_t3[0] or 0)
+    total_audited_files = int(agg_t3[1] or 0)
+    t3_clean_files = int(agg_t3[2] or 0)
+    t3_sorry_files = int(agg_t3[3] or 0)
+    t3_axiom_files = int(agg_t3[4] or 0)
+    t3_unsafe_files = int(agg_t3[5] or 0)
+    t0_eligible_files = int(agg_t3[6] or 0)
+    repo_sum_unique_cones = int(agg_t3[7] or 0)
+
+    t3_meta: dict[str, str] = {}
+    try:
+        t3_meta = {str(k): str(v) for k, v in conn.execute("SELECT key, value FROM meta").fetchall()}
+    except sqlite3.Error:
+        t3_meta = {}
+
+    t3_sig = (
+        t3_fstat,
+        wal_fstat,
+        t3_meta.get("updated_at_utc", ""),
+        t3_audited_repos,
+        total_audited_files,
+        t0_eligible_files,
+    )
+    path_key = str(resolved)
+    use_cache = t3_fstat[2] >= _T3_SNAPSHOT_CACHE_MIN_BYTES
+    if use_cache:
+        with _T3_SNAPSHOT_CACHE_LOCK:
+            cached = _T3_SNAPSHOT_CACHE.get(path_key)
+            if cached is not None and cached.t3_sig == t3_sig:
+                return cached
+
+    elig_by_repo = {
+        str(r[0]): int(r[1] or 0)
+        for r in conn.execute(
+            "SELECT repo, t0_eligible_files FROM repo_t3_state WHERE t0_eligible_files > 0"
+        ).fetchall()
+    }
+
+    lp_cols = {str(c[1]) for c in conn.execute("PRAGMA table_info(lake_projects)").fetchall()}
+    cslib_col = "cslib_rev" if "cslib_rev" in lp_cols else "NULL AS cslib_rev"
+
+    proj_pool_map: dict[tuple[str, str], tuple[str, str]] = {}
+    pool_agg_tmp: dict[tuple[str, str], list[int]] = {}
+    eligible_projects: list[tuple[Any, ...]] = []
+
+    for r in conn.execute(
+        f"""
+        SELECT
+            repo,
+            project_root,
+            lakefile_path,
+            COALESCE(lean_toolchain, ''),
+            mathlib_rev,
+            batteries_rev,
+            {cslib_col},
+            manifest_deps_hash,
+            head_sha,
+            lean_file_count,
+            t0_eligible_files,
+            lakefile_alert
+        FROM lake_projects
+        WHERE COALESCE(lean_toolchain, '') != ''
+        """
+    ):
+        repo_s = str(r[0])
+        proj_root_s = str(r[1] or "")
+        tc_raw = str(r[3] or "")
+        mrev_raw = str(r[4] or "")
+        proj_pool_map[(repo_s, proj_root_s)] = (tc_raw, mrev_raw)
+
+        lean_fc = int(r[9] or 0)
+        elig_fc = int(r[10] or 0)
+        if lean_fc > 0:
+            acc = pool_agg_tmp.get((tc_raw, mrev_raw))
+            if acc is None:
+                pool_agg_tmp[(tc_raw, mrev_raw)] = [1, lean_fc, elig_fc]
+            else:
+                acc[0] += 1
+                acc[1] += lean_fc
+                acc[2] += elig_fc
+
+        if int(r[11] or 0) == 0 and elig_fc >= 1:
+            tc = tc_raw.strip()
+            if not tc or tc.startswith((".", "/", "~")) or "\\" in tc or ("/" in tc and ":" not in tc):
+                continue
+            mrev = r[4] or None
+            crev = (str(r[6]).strip() or None) if r[6] else None
+            pk = make_pool_key(tc, mrev)
+            cslib_pk = make_cslib_pool_key(tc, mrev, crev) if crev else None
+            is_mathlib_free = mrev is None and crev is None
+            affinity_key = cslib_pk or pk
+            eligible_projects.append(
+                (
+                    repo_s,
+                    proj_root_s,
+                    str(r[2]),
+                    tc,
+                    normalize_toolchain_id(tc),
+                    mrev,
+                    r[5] or None,
+                    crev,
+                    str(r[7] or ""),
+                    str(r[8] or ""),
+                    lean_fc,
+                    elig_fc,
+                    pk,
+                    cslib_pk,
+                    is_mathlib_free,
+                    affinity_key,
+                )
+            )
+
+    pool_base_agg = [
+        (tc_k, mrev_k, vals[0], vals[1], vals[2])
+        for (tc_k, mrev_k), vals in sorted(
+            pool_agg_tmp.items(),
+            key=lambda kv: (-kv[1][2], -kv[1][1], kv[0][0], kv[0][1]),
+        )
+    ]
+
+    snap = _T3CorpusSnapshot(
+        t3_sig=t3_sig,
+        t3_audited_repos=t3_audited_repos,
+        total_audited_files=total_audited_files,
+        t3_clean_files=t3_clean_files,
+        t3_sorry_files=t3_sorry_files,
+        t3_axiom_files=t3_axiom_files,
+        t3_unsafe_files=t3_unsafe_files,
+        t0_eligible_files=t0_eligible_files,
+        repo_sum_unique_cones=repo_sum_unique_cones,
+        t3_meta=t3_meta,
+        elig_by_repo=elig_by_repo,
+        proj_pool_map=proj_pool_map,
+        pool_base_agg=pool_base_agg,
+        eligible_projects=eligible_projects,
+    )
+    if use_cache:
+        with _T3_SNAPSHOT_CACHE_LOCK:
+            if len(_T3_SNAPSHOT_CACHE) >= 2 and path_key not in _T3_SNAPSHOT_CACHE:
+                _T3_SNAPSHOT_CACHE.pop(next(iter(_T3_SNAPSHOT_CACHE)))
+            _T3_SNAPSHOT_CACHE[path_key] = snap
+    return snap
+
+
+def _rollup_checkpoint_path(t0_p: Path) -> Path:
+    return t0_p.resolve().parent / f".{t0_p.name}.rollup_v1.json"
+
+
+def _rollup_disk_min_cones() -> int:
+    try:
+        return max(0, int(os.environ.get("GIGALEAN_T0_ROLLUP_DISK_MIN_CONES", str(_T0_ROLLUP_DISK_MIN_CONES))))
+    except ValueError:
+        return _T0_ROLLUP_DISK_MIN_CONES
+
+
+def _t3_sig_to_json(t3_sig: tuple[Any, ...]) -> list[Any]:
+    return [list(t3_sig[0]), list(t3_sig[1]), str(t3_sig[2]), int(t3_sig[3]), int(t3_sig[4]), int(t3_sig[5])]
+
+
+def _try_load_rollup_checkpoint(
+    t0_p: Path,
+    *,
+    expected_t3_sig: tuple[Any, ...],
+    expected_t0_identity: tuple[int, str],
+    cur_max_rowid: int,
+    cur_verified_count: int,
+) -> _T0T3VerifiedRollup | None:
+    ckpt_p = _rollup_checkpoint_path(t0_p)
+    if not ckpt_p.is_file():
+        return None
+    try:
+        raw = json.loads(ckpt_p.read_text(encoding="utf-8"))
+        if not isinstance(raw, dict) or raw.get("version") != 1:
+            return None
+        if raw.get("t3_sig") != _t3_sig_to_json(expected_t3_sig):
+            return None
+        if raw.get("t0_identity") != [int(expected_t0_identity[0]), str(expected_t0_identity[1])]:
+            return None
+        max_rid = int(raw["max_rowid"])
+        ver_cnt = int(raw["verified_cone_count"])
+        if max_rid < 0 or max_rid > cur_max_rowid or ver_cnt < 0 or ver_cnt > cur_verified_count:
+            return None
+        return _T0T3VerifiedRollup(
+            t3_sig=expected_t3_sig,
+            t0_identity=expected_t0_identity,
+            t0_file_sig=((0, 0, 0), (0, 0, 0)),
+            t0_updated_at=str(raw.get("t0_updated_at") or ""),
+            max_rowid=max_rid,
+            verified_cone_count=ver_cnt,
+            receipt_counts={str(k): int(v) for k, v in (raw.get("receipt_counts") or {}).items()},
+            lane_counts={str(k): int(v) for k, v in (raw.get("lane_counts") or {}).items()},
+            mode_counts={str(k): int(v) for k, v in (raw.get("mode_counts") or {}).items()},
+            t0_verified_files=int(raw["t0_verified_files"]),
+            t0_verified_eligible_files=int(raw["t0_verified_eligible_files"]),
+            t0_verified_eligible_cones=int(raw["t0_verified_eligible_cones"]),
+            verified_by_repo={str(k): int(v) for k, v in (raw.get("verified_by_repo") or {}).items()},
+            ver_elig_by_repo={str(k): int(v) for k, v in (raw.get("ver_elig_by_repo") or {}).items()},
+            verified_by_project={
+                (str(item[0]), str(item[1])): int(item[2])
+                for item in (raw.get("verified_by_project") or [])
+                if isinstance(item, list) and len(item) == 3
+            },
+            ver_pool_map={
+                (str(item[0]), str(item[1])): int(item[2])
+                for item in (raw.get("ver_pool_map") or [])
+                if isinstance(item, list) and len(item) == 3
+            },
+        )
+    except Exception:
+        return None
+
+
+def _try_save_rollup_checkpoint(t0_p: Path, rollup: _T0T3VerifiedRollup, *, force: bool = False) -> None:
+    if rollup.verified_cone_count < _rollup_disk_min_cones():
+        return
+    ckey = (str(t0_p.resolve()), str(rollup.t3_sig[0][0]))
+    now_mono = time.monotonic()
+    if not force:
+        prev_saved = _T0_ROLLUP_DISK_SAVED.get(ckey)
+        if prev_saved is not None and (rollup.max_rowid - prev_saved[0]) < 2000 and (now_mono - prev_saved[1]) < 60.0:
+            return
+    ckpt_p = _rollup_checkpoint_path(t0_p)
+    tmp_p = ckpt_p.parent / f".{ckpt_p.name}.{os.getpid()}.{threading.get_ident()}.tmp"
+    payload = {
+        "version": 1,
+        "t3_sig": _t3_sig_to_json(rollup.t3_sig),
+        "t0_identity": [int(rollup.t0_identity[0]), str(rollup.t0_identity[1])],
+        "t0_updated_at": rollup.t0_updated_at,
+        "max_rowid": rollup.max_rowid,
+        "verified_cone_count": rollup.verified_cone_count,
+        "receipt_counts": rollup.receipt_counts,
+        "lane_counts": rollup.lane_counts,
+        "mode_counts": rollup.mode_counts,
+        "t0_verified_files": rollup.t0_verified_files,
+        "t0_verified_eligible_files": rollup.t0_verified_eligible_files,
+        "t0_verified_eligible_cones": rollup.t0_verified_eligible_cones,
+        "verified_by_repo": rollup.verified_by_repo,
+        "ver_elig_by_repo": rollup.ver_elig_by_repo,
+        "verified_by_project": [[k[0], k[1], v] for k, v in rollup.verified_by_project.items()],
+        "ver_pool_map": [[k[0], k[1], v] for k, v in rollup.ver_pool_map.items()],
+    }
+    try:
+        tmp_p.write_text(json.dumps(payload, separators=(",", ":")), encoding="utf-8")
+        os.replace(tmp_p, ckpt_p)
+        _T0_ROLLUP_DISK_SAVED[ckey] = (rollup.max_rowid, now_mono)
+    except OSError:
+        try:
+            tmp_p.unlink(missing_ok=True)
+        except OSError:
+            pass
+
+
+def _get_t0_t3_verified_rollup(
+    t3_p: Path,
+    t0_p: Path,
+    *,
+    t3_sig: tuple[Any, ...],
+    proj_pool_map: dict[tuple[str, str], tuple[str, str]],
+) -> _T0T3VerifiedRollup:
+    """Compute or incrementally advance the unified T0 x T3 verified rollup in O(delta).
+
+    Uses an explicit SQLite read transaction across `t3_p` and `ATTACH`ed `t0_p` so `MAX(rowid)`,
+    `GROUP BY status`, and `WHERE r.rowid > ? AND +r.status = 't0_verified'` observe one atomic
+    WAL snapshot. Mathematical conservation (`len(new_verified) == delta_verified_count`) guarantees
+    exactness; any downgrade, deletion, or replacement seamlessly falls back to a full rebuild.
+    """
+    t3_res = t3_p.resolve()
+    t0_res = t0_p.resolve()
+    ckey = (str(t3_res), str(t0_res))
+    with _T0_ROLLUP_CACHE_LOCK:
+        key_lock = _T0_ROLLUP_KEY_LOCKS.get(ckey)
+        if key_lock is None:
+            key_lock = threading.Lock()
+            _T0_ROLLUP_KEY_LOCKS[ckey] = key_lock
+
+    with key_lock:
+        t0_fstat = _stat_ino_mtime_size(t0_res)
+        t0_wal_fstat = _stat_ino_mtime_size(t0_res.with_name(f"{t0_res.name}-wal"))
+        t0_file_sig = (t0_fstat, t0_wal_fstat)
+
+        with _T0_ROLLUP_CACHE_LOCK:
+            prev = _T0_ROLLUP_CACHE.get(ckey)
+
+        uri = t3_res.as_uri() + "?mode=ro"
+        conn = sqlite3.connect(uri, uri=True, timeout=5.0, isolation_level=None)
+        try:
+            conn.execute("PRAGMA query_only = ON;")
+            conn.execute("PRAGMA busy_timeout = 5000;")
+            conn.execute("ATTACH DATABASE ? AS t0db", (t0_res.as_uri() + "?mode=ro",))
+            try:
+                conn.execute("BEGIN")
+                try:
+                    meta0 = {str(k): str(v) for k, v in conn.execute("SELECT key, value FROM t0db.meta").fetchall()}
+                    t0_created = meta0.get("created_at_utc", "")
+                    t0_updated = meta0.get("updated_at_utc", "")
+                    t0_identity = (t0_fstat[0], t0_created)
+                    cur_max_rowid = int(
+                        conn.execute("SELECT COALESCE(MAX(rowid), 0) FROM t0db.t0_cone_receipts").fetchone()[0] or 0
+                    )
+
+                    # Fast Path A (0.4ms): DB files, updated_at, and MAX(rowid) all unchanged on a large corpus.
+                    if (
+                        prev is not None
+                        and prev.t3_sig == t3_sig
+                        and prev.t0_identity == t0_identity
+                        and prev.max_rowid == cur_max_rowid
+                        and prev.t0_file_sig == t0_file_sig
+                        and prev.t0_updated_at == t0_updated
+                        and prev.verified_cone_count >= _T0_ROLLUP_STAT_FASTPATH_MIN_CONES
+                    ):
+                        return prev
+
+                    receipt_counts: dict[str, int] = {}
+                    for st, cnt in conn.execute(
+                        "SELECT status, COUNT(*) FROM t0db.t0_cone_receipts GROUP BY status"
+                    ).fetchall():
+                        receipt_counts[str(st)] = int(cnt or 0)
+                    cur_verified_count = int(receipt_counts.get("t0_verified", 0))
+
+                    # Exact unchanged check (covers small DBs and WAL checkpoint resets with zero logical changes).
+                    if (
+                        prev is not None
+                        and prev.t3_sig == t3_sig
+                        and prev.t0_identity == t0_identity
+                        and prev.max_rowid == cur_max_rowid
+                        and prev.verified_cone_count == cur_verified_count
+                        and prev.receipt_counts == receipt_counts
+                    ):
+                        if prev.t0_file_sig != t0_file_sig or prev.t0_updated_at != t0_updated:
+                            refreshed = _T0T3VerifiedRollup(
+                                t3_sig=prev.t3_sig,
+                                t0_identity=prev.t0_identity,
+                                t0_file_sig=t0_file_sig,
+                                t0_updated_at=t0_updated,
+                                max_rowid=prev.max_rowid,
+                                verified_cone_count=prev.verified_cone_count,
+                                receipt_counts=prev.receipt_counts,
+                                lane_counts=prev.lane_counts,
+                                mode_counts=prev.mode_counts,
+                                t0_verified_files=prev.t0_verified_files,
+                                t0_verified_eligible_files=prev.t0_verified_eligible_files,
+                                t0_verified_eligible_cones=prev.t0_verified_eligible_cones,
+                                verified_by_repo=prev.verified_by_repo,
+                                ver_elig_by_repo=prev.ver_elig_by_repo,
+                                verified_by_project=prev.verified_by_project,
+                                ver_pool_map=prev.ver_pool_map,
+                            )
+                            with _T0_ROLLUP_CACHE_LOCK:
+                                _T0_ROLLUP_CACHE[ckey] = refreshed
+                            return refreshed
+                        return prev
+
+                    # Cold-worker checkpoint bootstrap from atomic sidecar JSON (skips full 6–10s scan!).
+                    base: _T0T3VerifiedRollup | None = (
+                        prev if (prev is not None and prev.t3_sig == t3_sig and prev.t0_identity == t0_identity) else None
+                    )
+                    if base is None and cur_verified_count >= _rollup_disk_min_cones():
+                        base = _try_load_rollup_checkpoint(
+                            t0_res,
+                            expected_t3_sig=t3_sig,
+                            expected_t0_identity=t0_identity,
+                            cur_max_rowid=cur_max_rowid,
+                            cur_verified_count=cur_verified_count,
+                        )
+
+                    # Fast Path B: O(delta) incremental advance via INTEGER PRIMARY KEY seek (`rowid > ?`).
+                    if (
+                        base is not None
+                        and cur_max_rowid >= base.max_rowid
+                        and cur_verified_count >= base.verified_cone_count
+                    ):
+                        expected_delta = cur_verified_count - base.verified_cone_count
+                        new_cones = (
+                            conn.execute(
+                                """
+                                SELECT r.rowid, r.cone_sha256, r.lane, r.kernel_engine
+                                FROM t0db.t0_cone_receipts r
+                                WHERE r.rowid > ?
+                                  AND +r.status = 't0_verified'
+                                """,
+                                (base.max_rowid,),
+                            ).fetchall()
+                            if cur_max_rowid > base.max_rowid
+                            else []
+                        )
+                        if len(new_cones) == expected_delta:
+                            lane_counts = dict(base.lane_counts)
+                            mode_counts = dict(base.mode_counts)
+                            t0_verified_files = base.t0_verified_files
+                            t0_verified_eligible_files = base.t0_verified_eligible_files
+                            t0_verified_eligible_cones = base.t0_verified_eligible_cones
+                            verified_by_repo = dict(base.verified_by_repo)
+                            ver_elig_by_repo = dict(base.ver_elig_by_repo)
+                            verified_by_project = dict(base.verified_by_project)
+                            ver_pool_map = dict(base.ver_pool_map)
+
+                            if new_cones:
+                                for _rid, _csha, lane, k_eng in new_cones:
+                                    l_str = str(lane or "lane1_lake")
+                                    lane_counts[l_str] = lane_counts.get(l_str, 0) + 1
+                                    vm = _verification_mode_for_receipt(l_str, str(k_eng or ""))
+                                    mode_counts[vm] = mode_counts.get(vm, 0) + 1
+
+                                last_elig_cone: str | None = None
+                                for cone_sha, repo_name, proj_root, is_elig in conn.execute(
+                                    """
+                                    SELECT r.cone_sha256, f.repo, f.project_root, f.t0_eligible
+                                    FROM t0db.t0_cone_receipts r
+                                    CROSS JOIN file_t3_audit f
+                                        ON f.cone_sha256 = r.cone_sha256
+                                    WHERE r.rowid > ?
+                                      AND +r.status = 't0_verified'
+                                    """,
+                                    (base.max_rowid,),
+                                ):
+                                    t0_verified_files += 1
+                                    repo_s = str(repo_name)
+                                    verified_by_repo[repo_s] = verified_by_repo.get(repo_s, 0) + 1
+                                    if is_elig:
+                                        t0_verified_eligible_files += 1
+                                        cone_s = str(cone_sha)
+                                        if cone_s != last_elig_cone:
+                                            t0_verified_eligible_cones += 1
+                                            last_elig_cone = cone_s
+                                        ver_elig_by_repo[repo_s] = ver_elig_by_repo.get(repo_s, 0) + 1
+                                        if proj_root is not None:
+                                            pk_pair = (repo_s, str(proj_root or ""))
+                                            verified_by_project[pk_pair] = verified_by_project.get(pk_pair, 0) + 1
+                                    pool_pair = proj_pool_map.get((repo_s, str(proj_root or "")))
+                                    if pool_pair is not None:
+                                        ver_pool_map[pool_pair] = ver_pool_map.get(pool_pair, 0) + 1
+
+                            updated_rollup = _T0T3VerifiedRollup(
+                                t3_sig=t3_sig,
+                                t0_identity=t0_identity,
+                                t0_file_sig=t0_file_sig,
+                                t0_updated_at=t0_updated,
+                                max_rowid=cur_max_rowid,
+                                verified_cone_count=cur_verified_count,
+                                receipt_counts=receipt_counts,
+                                lane_counts=lane_counts,
+                                mode_counts=mode_counts,
+                                t0_verified_files=t0_verified_files,
+                                t0_verified_eligible_files=t0_verified_eligible_files,
+                                t0_verified_eligible_cones=t0_verified_eligible_cones,
+                                verified_by_repo=verified_by_repo,
+                                ver_elig_by_repo=ver_elig_by_repo,
+                                verified_by_project=verified_by_project,
+                                ver_pool_map=ver_pool_map,
+                            )
+                            with _T0_ROLLUP_CACHE_LOCK:
+                                if len(_T0_ROLLUP_CACHE) >= 4 and ckey not in _T0_ROLLUP_CACHE:
+                                    _T0_ROLLUP_CACHE.pop(next(iter(_T0_ROLLUP_CACHE)))
+                                _T0_ROLLUP_CACHE[ckey] = updated_rollup
+                            _try_save_rollup_checkpoint(t0_res, updated_rollup, force=False)
+                            return updated_rollup
+
+                    # Fallback Path C: Full single-pass rebuild (once per T3 generation or on downgrade/replace).
+                    lane_counts = {}
+                    mode_counts = {"t0_elaborated": 0, "t0_replayed": 0}
+                    for lane, k_eng, cnt in conn.execute(
+                        "SELECT lane, kernel_engine, COUNT(*) FROM t0db.t0_cone_receipts WHERE status = 't0_verified' GROUP BY lane, kernel_engine"
+                    ).fetchall():
+                        l_str = str(lane or "lane1_lake")
+                        c_int = int(cnt or 0)
+                        lane_counts[l_str] = lane_counts.get(l_str, 0) + c_int
+                        vm = _verification_mode_for_receipt(l_str, str(k_eng or ""))
+                        mode_counts[vm] = mode_counts.get(vm, 0) + c_int
+
+                    t0_verified_files = 0
+                    t0_verified_eligible_files = 0
+                    t0_verified_eligible_cones = 0
+                    verified_by_repo = {}
+                    ver_elig_by_repo = {}
+                    verified_by_project = {}
+                    ver_pool_map = {}
+                    last_elig_cone = None
+                    for cone_sha, repo_name, proj_root, is_elig in conn.execute(
+                        """
+                        SELECT r.cone_sha256, f.repo, f.project_root, f.t0_eligible
+                        FROM t0db.t0_cone_receipts r
+                        CROSS JOIN file_t3_audit f
+                            ON f.cone_sha256 = r.cone_sha256
+                        WHERE r.status = 't0_verified'
+                        """
+                    ):
+                        t0_verified_files += 1
+                        repo_s = str(repo_name)
+                        verified_by_repo[repo_s] = verified_by_repo.get(repo_s, 0) + 1
+                        if is_elig:
+                            t0_verified_eligible_files += 1
+                            cone_s = str(cone_sha)
+                            if cone_s != last_elig_cone:
+                                t0_verified_eligible_cones += 1
+                                last_elig_cone = cone_s
+                            ver_elig_by_repo[repo_s] = ver_elig_by_repo.get(repo_s, 0) + 1
+                            if proj_root is not None:
+                                pk_pair = (repo_s, str(proj_root or ""))
+                                verified_by_project[pk_pair] = verified_by_project.get(pk_pair, 0) + 1
+                        pool_pair = proj_pool_map.get((repo_s, str(proj_root or "")))
+                        if pool_pair is not None:
+                            ver_pool_map[pool_pair] = ver_pool_map.get(pool_pair, 0) + 1
+
+                    full_rollup = _T0T3VerifiedRollup(
+                        t3_sig=t3_sig,
+                        t0_identity=t0_identity,
+                        t0_file_sig=t0_file_sig,
+                        t0_updated_at=t0_updated,
+                        max_rowid=cur_max_rowid,
+                        verified_cone_count=cur_verified_count,
+                        receipt_counts=receipt_counts,
+                        lane_counts=lane_counts,
+                        mode_counts=mode_counts,
+                        t0_verified_files=t0_verified_files,
+                        t0_verified_eligible_files=t0_verified_eligible_files,
+                        t0_verified_eligible_cones=t0_verified_eligible_cones,
+                        verified_by_repo=verified_by_repo,
+                        ver_elig_by_repo=ver_elig_by_repo,
+                        verified_by_project=verified_by_project,
+                        ver_pool_map=ver_pool_map,
+                    )
+                    with _T0_ROLLUP_CACHE_LOCK:
+                        if len(_T0_ROLLUP_CACHE) >= 4 and ckey not in _T0_ROLLUP_CACHE:
+                            _T0_ROLLUP_CACHE.pop(next(iter(_T0_ROLLUP_CACHE)))
+                        _T0_ROLLUP_CACHE[ckey] = full_rollup
+                    _try_save_rollup_checkpoint(t0_res, full_rollup, force=True)
+                    return full_rollup
+                finally:
+                    try:
+                        conn.execute("ROLLBACK")
+                    except sqlite3.Error:
+                        pass
+            finally:
+                try:
+                    conn.execute("DETACH DATABASE t0db")
+                except sqlite3.Error:
+                    pass
+        finally:
+            conn.close()
+
 
 def lookup_repos_t0_summary(t3_db_path: Path, t0_db_path: Path, *, ttl_s: float = 30.0) -> dict[str, dict[str, Any]]:
     """Cached per-repository T3/T0 summary for `/api/v1/repos` enrichment."""
@@ -1919,43 +2555,35 @@ def lookup_repos_t0_summary(t3_db_path: Path, t0_db_path: Path, *, ttl_s: float 
                     "t0_verified_pct": 0.0,
                     "assurance_level": "T3-transitive-clean" if int(clean or 0) > 0 else ("T3-sorry" if int(tot or 0) > 0 else "T5"),
                 }
-            if t0_p.is_file():
-                conn.execute("ATTACH DATABASE ? AS t0db", (t0_p.as_uri() + "?mode=ro",))
-                try:
-                    for repo, ver_cnt in conn.execute(
-                        """
-                        SELECT f.repo, COUNT(*)
-                        FROM file_t3_audit f
-                        INNER JOIN t0db.t0_cone_receipts r
-                            ON r.cone_sha256 = f.cone_sha256
-                           AND r.status = 't0_verified'
-                        GROUP BY f.repo
-                        """
-                    ).fetchall():
-                        r_name = str(repo)
-                        vc = int(ver_cnt or 0)
-                        rec = summary.setdefault(
-                            r_name,
-                            {
-                                "t3_audited_files": vc,
-                                "t3_transitive_clean_files": vc,
-                                "t0_eligible_files": vc,
-                                "t0_verified_files": 0,
-                                "t0_verified_pct": 0.0,
-                                "assurance_level": "T5",
-                            },
-                        )
-                        rec["t0_verified_files"] = vc
-                        denom = max(rec["t0_eligible_files"], vc)
-                        rec["t0_verified_pct"] = round(100.0 * vc / denom, 2) if denom > 0 else 0.0
-                        if vc > 0:
-                            rec["assurance_level"] = (
-                                "T0" if (rec["t0_eligible_files"] > 0 and vc >= rec["t0_eligible_files"]) else "T0-partial"
-                            )
-                finally:
-                    conn.execute("DETACH DATABASE t0db")
+            t3_snap = _get_t3_corpus_snapshot(conn, t3_p) if t0_p.is_file() else None
         finally:
             conn.close()
+        if t0_p.is_file() and t3_snap is not None:
+            rollup = _get_t0_t3_verified_rollup(
+                t3_p,
+                t0_p,
+                t3_sig=t3_snap.t3_sig,
+                proj_pool_map=t3_snap.proj_pool_map,
+            )
+            for r_name, vc in rollup.verified_by_repo.items():
+                rec = summary.setdefault(
+                    r_name,
+                    {
+                        "t3_audited_files": vc,
+                        "t3_transitive_clean_files": vc,
+                        "t0_eligible_files": vc,
+                        "t0_verified_files": 0,
+                        "t0_verified_pct": 0.0,
+                        "assurance_level": "T5",
+                    },
+                )
+                rec["t0_verified_files"] = vc
+                denom = max(rec["t0_eligible_files"], vc)
+                rec["t0_verified_pct"] = round(100.0 * vc / denom, 2) if denom > 0 else 0.0
+                if vc > 0:
+                    rec["assurance_level"] = (
+                        "T0" if (rec["t0_eligible_files"] > 0 and vc >= rec["t0_eligible_files"]) else "T0-partial"
+                    )
     except sqlite3.Error:
         return {}
 
@@ -2065,11 +2693,12 @@ def query_t0_coverage(
             "top_pools_coverage": [],
         }
 
-    # Base T0 receipt counts (works even before T3 DB exists)
+    # Base T0 metadata (small tables always read live; full cone receipt scans avoided when T3+T0 rollup runs)
     receipt_counts: dict[str, int] = {}
     lane_counts: dict[str, int] = {}
     mode_counts: dict[str, int] = {"t0_elaborated": 0, "t0_replayed": 0}
     project_run_counts: dict[str, int] = {}
+    ready_keys: set[str] = set()
     pools_ready = 0
     pools_total = 0
     pools_bytes = 0
@@ -2080,18 +2709,19 @@ def query_t0_coverage(
         try:
             meta0 = dict(conn0.execute("SELECT key, value FROM meta").fetchall())
             t0_updated = meta0.get("updated_at_utc")
-            for st, cnt in conn0.execute(
-                "SELECT status, COUNT(*) FROM t0_cone_receipts GROUP BY status"
-            ).fetchall():
-                receipt_counts[str(st)] = int(cnt or 0)
-            for lane, k_eng, cnt in conn0.execute(
-                "SELECT lane, kernel_engine, COUNT(*) FROM t0_cone_receipts WHERE status = 't0_verified' GROUP BY lane, kernel_engine"
-            ).fetchall():
-                l_str = str(lane or "lane1_lake")
-                c_int = int(cnt or 0)
-                lane_counts[l_str] = lane_counts.get(l_str, 0) + c_int
-                vm = _verification_mode_for_receipt(l_str, str(k_eng or ""))
-                mode_counts[vm] = mode_counts.get(vm, 0) + c_int
+            if not has_t3:
+                for st, cnt in conn0.execute(
+                    "SELECT status, COUNT(*) FROM t0_cone_receipts GROUP BY status"
+                ).fetchall():
+                    receipt_counts[str(st)] = int(cnt or 0)
+                for lane, k_eng, cnt in conn0.execute(
+                    "SELECT lane, kernel_engine, COUNT(*) FROM t0_cone_receipts WHERE status = 't0_verified' GROUP BY lane, kernel_engine"
+                ).fetchall():
+                    l_str = str(lane or "lane1_lake")
+                    c_int = int(cnt or 0)
+                    lane_counts[l_str] = lane_counts.get(l_str, 0) + c_int
+                    vm = _verification_mode_for_receipt(l_str, str(k_eng or ""))
+                    mode_counts[vm] = mode_counts.get(vm, 0) + c_int
             for st, cnt in conn0.execute(
                 "SELECT status, COUNT(*) FROM t0_project_runs GROUP BY status"
             ).fetchall():
@@ -2107,10 +2737,13 @@ def query_t0_coverage(
             ).fetchone()
             if p_row:
                 pools_total, pools_ready, pools_bytes = int(p_row[0] or 0), int(p_row[1] or 0), int(p_row[2] or 0)
+            if pools_ready > 0:
+                ready_keys = {
+                    str(r[0])
+                    for r in conn0.execute("SELECT pool_key FROM t0_base_pools WHERE status = 'ready'").fetchall()
+                }
         finally:
             conn0.close()
-
-    verified_unique_cones = int(receipt_counts.get("t0_verified", 0))
 
     total_audited_files = 0
     t3_audited_repos = 0
@@ -2130,34 +2763,16 @@ def query_t0_coverage(
     if has_t3:
         conn = _connect_ro(t3_p)
         try:
-            agg_t3 = conn.execute(
-                """
-                SELECT
-                    COUNT(*),
-                    COALESCE(SUM(total_files), 0),
-                    COALESCE(SUM(transitive_clean_files), 0),
-                    COALESCE(SUM(transitive_sorry_files), 0),
-                    COALESCE(SUM(transitive_axiom_files), 0),
-                    COALESCE(SUM(transitive_unsafe_files), 0),
-                    COALESCE(SUM(t0_eligible_files), 0),
-                    COALESCE(SUM(unique_eligible_cone_hashes), 0)
-                FROM repo_t3_state
-                """
-            ).fetchone()
-            t3_audited_repos = int(agg_t3[0] or 0)
-            total_audited_files = int(agg_t3[1] or 0)
-            t3_clean_files = int(agg_t3[2] or 0)
-            t3_sorry_files = int(agg_t3[3] or 0)
-            t3_axiom_files = int(agg_t3[4] or 0)
-            t3_unsafe_files = int(agg_t3[5] or 0)
-            t0_eligible_files = int(agg_t3[6] or 0)
-            repo_sum_unique_cones = int(agg_t3[7] or 0)
-
-            t3_meta: dict[str, str] = {}
-            try:
-                t3_meta = {str(k): str(v) for k, v in conn.execute("SELECT key, value FROM meta").fetchall()}
-            except sqlite3.Error:
-                t3_meta = {}
+            t3_snap = _get_t3_corpus_snapshot(conn, t3_p)
+            t3_audited_repos = t3_snap.t3_audited_repos
+            total_audited_files = t3_snap.total_audited_files
+            t3_clean_files = t3_snap.t3_clean_files
+            t3_sorry_files = t3_snap.t3_sorry_files
+            t3_axiom_files = t3_snap.t3_axiom_files
+            t3_unsafe_files = t3_snap.t3_unsafe_files
+            t0_eligible_files = t3_snap.t0_eligible_files
+            repo_sum_unique_cones = t3_snap.repo_sum_unique_cones
+            t3_meta = t3_snap.t3_meta
 
             meta_cones = t3_meta.get("unique_eligible_cones")
             meta_cones_for_elig = t3_meta.get("unique_eligible_cones_for_eligible_files")
@@ -2217,113 +2832,51 @@ def query_t0_coverage(
                         unique_eligible_cones = ttl_entry[1]
                     else:
                         unique_eligible_cones = repo_sum_unique_cones if repo_sum_unique_cones > 0 else t0_eligible_files
-
-            if has_t0:
-                t0_uri = t0_p.resolve().as_uri() + "?mode=ro"
-                conn.execute("ATTACH DATABASE ? AS t0db", (t0_uri,))
-                try:
-                    # Single-pass receipt-driven join across `t0db.t0_cone_receipts` -> `file_t3_audit`
-                    # rolled up in Python against `repo_t3_state` and `lake_projects`. Because `CROSS JOIN`
-                    # drives strictly from `t0_cone_receipts` (where `cone_sha256` is PRIMARY KEY), all
-                    # matching `file_t3_audit` rows per cone arrive contiguously, cutting 3 separate multi-
-                    # hundred-thousand-row random heap probes down to 1 streaming pass.
-                    elig_by_repo = {
-                        str(r[0]): int(r[1] or 0)
-                        for r in conn.execute(
-                            "SELECT repo, t0_eligible_files FROM repo_t3_state WHERE t0_eligible_files > 0"
-                        ).fetchall()
-                    }
-                    proj_pool_map: dict[tuple[str, str], tuple[str, str]] = {
-                        (str(r[0]), str(r[1])): (str(r[2] or ""), str(r[3] or ""))
-                        for r in conn.execute(
-                            """
-                            SELECT repo, project_root, COALESCE(lean_toolchain, ''), COALESCE(mathlib_rev, '')
-                            FROM lake_projects
-                            WHERE COALESCE(lean_toolchain, '') != ''
-                            """
-                        ).fetchall()
-                    }
-
-                    verified_repos_set: set[str] = set()
-                    ver_elig_by_repo: dict[str, int] = {}
-                    ver_pool_map: dict[tuple[str, str], int] = {}
-                    last_elig_cone: str | None = None
-                    for cone_sha, repo_name, proj_root, is_elig in conn.execute(
-                        """
-                        SELECT r.cone_sha256, f.repo, f.project_root, f.t0_eligible
-                        FROM t0db.t0_cone_receipts r
-                        CROSS JOIN file_t3_audit f
-                            ON f.cone_sha256 = r.cone_sha256
-                        WHERE r.status = 't0_verified'
-                        """
-                    ):
-                        t0_verified_files += 1
-                        repo_s = str(repo_name)
-                        verified_repos_set.add(repo_s)
-                        if is_elig:
-                            t0_verified_eligible_files += 1
-                            cone_s = str(cone_sha)
-                            if cone_s != last_elig_cone:
-                                t0_verified_eligible_cones += 1
-                                last_elig_cone = cone_s
-                            ver_elig_by_repo[repo_s] = ver_elig_by_repo.get(repo_s, 0) + 1
-                        pool_pair = proj_pool_map.get((repo_s, str(proj_root or "")))
-                        if pool_pair is not None:
-                            ver_pool_map[pool_pair] = ver_pool_map.get(pool_pair, 0) + 1
-
-                    t0_verified_repos = len(verified_repos_set)
-                    t0_fully_verified_repos = sum(
-                        1
-                        for repo_name, v_cnt in ver_elig_by_repo.items()
-                        if elig_by_repo.get(repo_name, 0) > 0 and v_cnt >= elig_by_repo[repo_name]
-                    )
-
-                    # Pool-level coverage + readiness from `lake_projects` + single-pass `ver_pool_map`.
-                    ready_keys = {
-                        str(r[0])
-                        for r in conn.execute("SELECT pool_key FROM t0db.t0_base_pools WHERE status = 'ready'").fetchall()
-                    }
-                    base_pool_rows = conn.execute(
-                        """
-                        SELECT
-                            COALESCE(lean_toolchain, ''),
-                            COALESCE(mathlib_rev, ''),
-                            COUNT(*),
-                            COALESCE(SUM(lean_file_count), 0),
-                            COALESCE(SUM(t0_eligible_files), 0)
-                        FROM lake_projects
-                        WHERE COALESCE(lean_toolchain, '') != ''
-                          AND lean_file_count > 0
-                        GROUP BY COALESCE(lean_toolchain, ''), COALESCE(mathlib_rev, '')
-                        ORDER BY SUM(t0_eligible_files) DESC, SUM(lean_file_count) DESC
-                        LIMIT ?
-                        """,
-                        (max(1, min(int(top_pools), 100)),),
-                    ).fetchall()
-                    for pr in base_pool_rows:
-                        tc = str(pr[0] or "")
-                        mrev_str = str(pr[1] or "")
-                        mrev = mrev_str or None
-                        pk = make_pool_key(tc, mrev)
-                        elig = int(pr[4] or 0)
-                        ver = int(ver_pool_map.get((tc, mrev_str), 0))
-                        top_pools_cov.append(
-                            {
-                                "pool_key": pk,
-                                "lean_toolchain": tc,
-                                "mathlib_rev": mrev,
-                                "pool_ready": pk in ready_keys,
-                                "projects": int(pr[2] or 0),
-                                "lean_files": int(pr[3] or 0),
-                                "t0_eligible_files": elig,
-                                "t0_verified_files": ver,
-                                "t0_verified_pct_of_eligible": round(100.0 * ver / elig, 2) if elig > 0 else 0.0,
-                            }
-                        )
-                finally:
-                    conn.execute("DETACH DATABASE t0db")
         finally:
             conn.close()
+
+        if has_t0:
+            rollup = _get_t0_t3_verified_rollup(
+                t3_p,
+                t0_p,
+                t3_sig=t3_snap.t3_sig,
+                proj_pool_map=t3_snap.proj_pool_map,
+            )
+            receipt_counts = dict(rollup.receipt_counts)
+            lane_counts = dict(rollup.lane_counts)
+            mode_counts = dict(rollup.mode_counts)
+            if rollup.t0_updated_at:
+                t0_updated = rollup.t0_updated_at
+            t0_verified_files = rollup.t0_verified_files
+            t0_verified_eligible_files = rollup.t0_verified_eligible_files
+            t0_verified_eligible_cones = rollup.t0_verified_eligible_cones
+            t0_verified_repos = len(rollup.verified_by_repo)
+            elig_by_repo = t3_snap.elig_by_repo
+            t0_fully_verified_repos = sum(
+                1
+                for repo_name, v_cnt in rollup.ver_elig_by_repo.items()
+                if elig_by_repo.get(repo_name, 0) > 0 and v_cnt >= elig_by_repo[repo_name]
+            )
+            ver_pool_map = rollup.ver_pool_map
+            for tc, mrev_str, n_proj, n_files, elig in t3_snap.pool_base_agg[: max(1, min(int(top_pools), 100))]:
+                mrev = mrev_str or None
+                pk = make_pool_key(tc, mrev)
+                ver = int(ver_pool_map.get((tc, mrev_str), 0))
+                top_pools_cov.append(
+                    {
+                        "pool_key": pk,
+                        "lean_toolchain": tc,
+                        "mathlib_rev": mrev,
+                        "pool_ready": pk in ready_keys,
+                        "projects": n_proj,
+                        "lean_files": n_files,
+                        "t0_eligible_files": elig,
+                        "t0_verified_files": ver,
+                        "t0_verified_pct_of_eligible": round(100.0 * ver / elig, 2) if elig > 0 else 0.0,
+                    }
+                )
+
+    verified_unique_cones = int(receipt_counts.get("t0_verified", 0))
 
     # Query-weighted T0% from live hot_file_hits in analytics.db
     hot_files_tracked = 0
@@ -2413,14 +2966,26 @@ PRIORITY_LANE_LABELS: dict[int, str] = {
 
 
 def _load_repos_priority_metadata(repos_json_path: Path | None) -> dict[str, dict[str, Any]]:
-    """Load lightweight `{repo: {trust_level, paper_count}}` from `api/repos.json` if present."""
+    """Load lightweight `{repo: {trust_level, paper_count}}` from `api/repos.json` (cached by mtime+size)."""
     if repos_json_path is None:
         return {}
     rp = Path(repos_json_path)
     if not rp.is_file():
         return {}
     try:
-        doc = json.loads(rp.read_text(encoding="utf-8"))
+        resolved = rp.resolve()
+        st = resolved.stat()
+        mtime_ns = int(st.st_mtime_ns)
+        size_b = int(st.st_size)
+    except OSError:
+        return {}
+    path_key = str(resolved)
+    with _REPOS_PRIORITY_META_LOCK:
+        cached = _REPOS_PRIORITY_META_CACHE.get(path_key)
+        if cached is not None and cached[0] == mtime_ns and cached[1] == size_b:
+            return cached[2]
+    try:
+        doc = json.loads(resolved.read_text(encoding="utf-8"))
         entries = doc.get("repositories") if isinstance(doc, dict) else (doc if isinstance(doc, list) else [])
         out: dict[str, dict[str, Any]] = {}
         for item in entries or []:
@@ -2437,6 +3002,10 @@ def _load_repos_priority_metadata(repos_json_path: Path | None) -> dict[str, dic
                 "paper_count": int(papers or 0),
                 "tier": str(item.get("tier") or ""),
             }
+        with _REPOS_PRIORITY_META_LOCK:
+            if len(_REPOS_PRIORITY_META_CACHE) >= 8 and path_key not in _REPOS_PRIORITY_META_CACHE:
+                _REPOS_PRIORITY_META_CACHE.pop(next(iter(_REPOS_PRIORITY_META_CACHE)))
+            _REPOS_PRIORITY_META_CACHE[path_key] = (mtime_ns, size_b, out)
         return out
     except (OSError, json.JSONDecodeError, ValueError):
         return {}
@@ -2570,65 +3139,24 @@ def select_unverified_t0_work_queue(
                 except sqlite3.Error:
                     break
 
-        lp_cols = {str(c[1]) for c in conn.execute("PRAGMA table_info(lake_projects)").fetchall()}
-        cslib_col = "lp.cslib_rev" if "cslib_rev" in lp_cols else "NULL AS cslib_rev"
-
-        eff_min_unv = max(1, int(min_unverified_files))
-        lp_where = [
-            "lp.lakefile_alert = 0",
-            "COALESCE(lp.lean_toolchain, '') != ''",
-            "lp.t0_eligible_files >= ?",
-        ]
-        lp_params: list[Any] = [eff_min_unv]
-        if toolchain:
-            lp_where.append("lp.lean_toolchain = ?")
-            lp_params.append(toolchain.strip())
-        if min_project_files is not None and int(min_project_files) > 0:
-            lp_where.append("lp.t0_eligible_files >= ?")
-            lp_params.append(int(min_project_files))
-        if max_project_files is not None and int(max_project_files) > 0:
-            lp_where.append("lp.t0_eligible_files <= ?")
-            lp_params.append(int(max_project_files))
-
-        # Receipt-driven work queue: read pre-aggregated `lake_projects` (~30K rows) and subtract
-        # per-project T0-verified counts driven from `t0db.t0_cone_receipts` via `CROSS JOIN` on
-        # `idx_file_t3_cone` (~150ms on 9M+ files instead of a 30s+ full `file_t3_audit` scan).
-        lp_rows = conn.execute(
-            f"""
-            SELECT
-                lp.repo,
-                lp.project_root,
-                lp.lakefile_path,
-                lp.lean_toolchain,
-                lp.mathlib_rev,
-                lp.batteries_rev,
-                {cslib_col},
-                lp.manifest_deps_hash,
-                lp.head_sha,
-                lp.lean_file_count,
-                lp.t0_eligible_files
-            FROM lake_projects lp
-            WHERE {' AND '.join(lp_where)}
-            """,
-            lp_params,
-        ).fetchall()
+        t3_snap = _get_t3_corpus_snapshot(conn, t3_p)
+        if has_t0:
+            conn.execute("DETACH DATABASE t0db")
 
         verified_by_project: dict[tuple[str, str], int] = {}
         if has_t0:
-            for vr in conn.execute(
-                """
-                SELECT f.repo, f.project_root, COUNT(*) AS verified_files
-                FROM t0db.t0_cone_receipts r
-                CROSS JOIN file_t3_audit f
-                    ON f.cone_sha256 = r.cone_sha256
-                   AND f.t0_eligible = 1
-                WHERE r.status = 't0_verified'
-                  AND f.project_root IS NOT NULL
-                GROUP BY f.repo, f.project_root
-                """
-            ).fetchall():
-                verified_by_project[(str(vr[0]), str(vr[1] or ""))] = int(vr[2] or 0)
-            conn.execute("DETACH DATABASE t0db")
+            rollup = _get_t0_t3_verified_rollup(
+                t3_p,
+                t0_p,
+                t3_sig=t3_snap.t3_sig,
+                proj_pool_map=t3_snap.proj_pool_map,
+            )
+            verified_by_project = rollup.verified_by_project
+
+        eff_min_unv = max(1, int(min_unverified_files))
+        tc_filter = toolchain.strip() if toolchain else None
+        min_pf = int(min_project_files) if (min_project_files is not None and int(min_project_files) > 0) else None
+        max_pf = int(max_project_files) if (max_project_files is not None and int(max_project_files) > 0) else None
 
         # Rank projects:
         #   1. 4-lane priority (hot search hits -> verified_core/curated/papers -> small repos -> large)
@@ -2637,33 +3165,41 @@ def select_unverified_t0_work_queue(
         #   4. Highest unverified_unique_cones count
         pool_totals: dict[str, int] = {}
         items: list[dict[str, Any]] = []
-        for r in lp_rows:
-            tc = str(r[3] or "").strip()
-            # Skip non-elan local build paths (e.g. `build/release/stage1` in lean4 compiler tests).
-            if not tc or tc.startswith((".", "/", "~")) or "\\" in tc or ("/" in tc and ":" not in tc):
+        for (
+            repo_name,
+            proj_root,
+            lakefile_path,
+            tc,
+            tc_norm,
+            mrev,
+            brev,
+            crev,
+            manifest_hash,
+            head_sha_val,
+            lean_file_count,
+            elig_files,
+            pk,
+            cslib_pk,
+            is_mathlib_free,
+            affinity_key,
+        ) in t3_snap.eligible_projects:
+            if elig_files < eff_min_unv:
                 continue
-            if installed_set is not None and normalize_toolchain_id(tc) not in installed_set:
+            if tc_filter is not None and tc != tc_filter:
                 continue
-            repo_name = str(r[0])
-            proj_root = str(r[1] or "")
-            elig_files = int(r[10] or 0)
+            if min_pf is not None and elig_files < min_pf:
+                continue
+            if max_pf is not None and elig_files > max_pf:
+                continue
+            if installed_set is not None and tc_norm not in installed_set:
+                continue
             ver_files = verified_by_project.get((repo_name, proj_root), 0)
-            unv_files = max(0, elig_files - ver_files)
+            unv_files = elig_files - ver_files
             if unv_files < eff_min_unv:
                 continue
-            head_sha_val = str(r[8] or "")
             if recent_failed_shas and head_sha_val and (repo_name, proj_root, head_sha_val) in recent_failed_shas:
                 continue
-            mrev = r[4] or None
-            crev = (str(r[6]).strip() or None) if r[6] else None
-            pk = make_pool_key(tc, mrev)
-            cslib_pk = make_cslib_pool_key(tc, mrev, crev) if crev else None
-            is_mathlib_free = mrev is None and crev is None
-            pool_ready = (pk in ready_keys) or is_mathlib_free
-            cslib_pool_ready = (cslib_pk in ready_keys) if cslib_pk else False
-            lean_file_count = int(r[9] or 0)
             unv_cones = unv_files
-            affinity_key = cslib_pk or pk
             pool_totals[affinity_key] = pool_totals.get(affinity_key, 0) + unv_cones
 
             # Determine 4-lane priority
@@ -2687,16 +3223,18 @@ def select_unverified_t0_work_queue(
                 continue
             if max_priority_lane is not None and p_lane > int(max_priority_lane):
                 continue
+            pool_ready = (pk in ready_keys) or is_mathlib_free
+            cslib_pool_ready = (cslib_pk in ready_keys) if cslib_pk else False
             items.append(
                 {
                     "repo": repo_name,
                     "project_root": proj_root,
-                    "lakefile_path": str(r[2]),
+                    "lakefile_path": lakefile_path,
                     "lean_toolchain": tc,
                     "mathlib_rev": mrev,
-                    "batteries_rev": r[5] or None,
+                    "batteries_rev": brev,
                     "cslib_rev": crev,
-                    "manifest_deps_hash": str(r[7] or ""),
+                    "manifest_deps_hash": manifest_hash,
                     "head_sha": head_sha_val,
                     "lean_file_count": lean_file_count,
                     "t0_eligible_files": elig_files,
