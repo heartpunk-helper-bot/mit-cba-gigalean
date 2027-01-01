@@ -89,6 +89,9 @@ _TOOLCHAIN_INSTALL_LOCKS: dict[str, threading.Lock] = {}
 # automatically verify via Lane 2 (offline bwrap + pinned Lean 4 kernel build + kernel axiom/unsafe audit).
 _LANE1_FALLBACK_MARKERS: tuple[str, ...] = (
     "CI static Lake config validation failed",
+    "CI static module DAG validation failed",
+    "Unresolved non-toolchain import",
+    "Untrusted import-digest header parse failed",
     "Unsupported Lean toolchain",
     "unsupported .olean format",
     "precompileModules",
@@ -103,9 +106,14 @@ _LANE1_FALLBACK_MARKERS: tuple[str, ...] = (
 
 # Portable Lean 4 kernel axiom + unsafe auditor executed strictly inside offline bwrap
 # with (trustLevel := 0) and (loadExts := false) so zero untrusted initializers run.
-# Uses `List.foldl` over `NameSet.toList` for compatibility across Lean 4.19..4.38+.
+# Uses `List.foldl` over `NameSet.toList` for compatibility across Lean 4.19..4.38+, and
+# maintains a mathematically sound `cleanConsts` memo (constants already proven to have
+# zero non-standard axioms in their transitive cone) so 100+ module projects audit in O(V+E).
 _LEAN4_KERNEL_AUDIT_SCRIPT = """import Lean
 open Lean
+
+def isStdAxiom (n : Name) : Bool :=
+  n == `propext || n == `Classical.choice || n == `Quot.sound
 
 partial def collectAxiomsRec (env : Environment) (n : Name)
     (visited : NameSet) (axioms : NameSet) : (NameSet × NameSet) :=
@@ -120,13 +128,16 @@ partial def collectAxiomsRec (env : Environment) (n : Name)
         (fun (v, a) u => collectAxiomsRec env u v a)
         (visited, axioms)
 
-def auditInEnv (env : Environment) (modName : Name) : IO Unit := do
+def hasNonStdAxiom (axioms : NameSet) : Bool :=
+  axioms.toList.any fun a => !isStdAxiom a
+
+def auditModuleInEnv (env : Environment) (modName : Name) (cleanConsts : NameSet) : IO NameSet := do
   let some modIdx := env.getModuleIdx? modName | do
     IO.println s!"ERR|{modName}|module_not_found"
-    return
+    return cleanConsts
   let mdata := env.header.moduleData[modIdx.toNat]!
-  let mut visited : NameSet := {}
-  let mut allAxioms : NameSet := {}
+  let mut clean := cleanConsts
+  let mut modAxioms : NameSet := {}
   let mut declCount : Nat := 0
   let mut unsafeDecls : Array Name := #[]
   for n in mdata.constNames do
@@ -134,18 +145,21 @@ def auditInEnv (env : Environment) (modName : Name) : IO Unit := do
       declCount := declCount + 1
       if cinfo.isUnsafe then
         unsafeDecls := unsafeDecls.push n
-      let (v, a) := collectAxiomsRec env n visited allAxioms
-      visited := v
-      allAxioms := a
-  let axStr := ",".intercalate (allAxioms.toList.map toString)
+      let (v, a) := collectAxiomsRec env n clean {}
+      for ax in a.toList do
+        modAxioms := modAxioms.insert ax
+      if !hasNonStdAxiom a then
+        clean := v
+  let axStr := ",".intercalate (modAxioms.toList.map toString)
   let uStr := ",".intercalate (unsafeDecls.toList.map toString)
   let impStr := ",".intercalate (mdata.imports.toList.map fun i => toString i.module)
   IO.println s!"OK|{modName}|decls={declCount}|axioms={axStr}|unsafe={uStr}|imports={impStr}"
+  return clean
 
 def auditSingle (modName : Name) : IO Unit := do
   try
     let env ← importModules #[{ module := modName }] {} (trustLevel := 0) (loadExts := false)
-    auditInEnv env modName
+    let _ ← auditModuleInEnv env modName {}
   catch e =>
     IO.println s!"ERR|{modName}|{e}"
 
@@ -157,8 +171,9 @@ def main (args : List String) : IO UInt32 := do
   let imports := modNames.toArray.map fun m => { module := m : Import }
   try
     let env ← importModules imports {} (trustLevel := 0) (loadExts := false)
+    let mut clean : NameSet := {}
     for m in modNames do
-      auditInEnv env m
+      clean ← auditModuleInEnv env m clean
   catch _ =>
     for m in modNames do
       auditSingle m
@@ -1774,11 +1789,14 @@ def verify_lake_project_t0(
                 toolchain=tc_norm,
             )
             combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
-            # Older Lean 4.19..4.20 Lake may not support `--offline`; retry without it (still inside networkless bwrap!)
+            # Older Lean 4.19..4.22 Lake does not support `--offline` ("unknown long option '--offline'");
+            # retry without it (still strictly inside networkless `bwrap --unshare-all`!).
             if build_proc.returncode != 0 and (
-                "unknown option '--offline'" in combined_out
+                "unknown long option '--offline'" in combined_out
+                or "unknown option '--offline'" in combined_out
                 or "unrecognized option '--offline'" in combined_out
                 or "unknown flag '--offline'" in combined_out
+                or ("'--offline'" in combined_out and "unknown" in combined_out.lower())
             ):
                 fallback_cmd = ["lake", "build", *target_mods] if target_mods else ["lake", "build"]
                 remaining_s = max(20.0, timeout_s - (time.perf_counter() - t_start))

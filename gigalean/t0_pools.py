@@ -33,7 +33,7 @@ from .t0_corpus import (
 )
 from .t0_verifier import _build_env, find_turbo_lean_binary, normalize_toolchain_id
 
-MATHLIB_GIT_URL = "https://github.com/leanprover-community/mathlib4.git"
+MATHLIB_GIT_URL = "https://github.com/leanprover-community/mathlib4"
 
 _SAFE_PKG_NAME_RE = re.compile(r"^[A-Za-z0-9_.-]{1,128}$")
 _SAFE_GIT_REV_RE = re.compile(r"^[0-9a-fA-F]{7,40}$")
@@ -258,6 +258,33 @@ def synthesize_mathlib_manifest(pool_dir: Path, project_dir: Path, *, mathlib_re
     return True
 
 
+def _symlink_pkg_with_writable_git(src_pkg: Path, dst_pkg: Path) -> None:
+    """Create a ~1 ms zero-copy symlinked package dir with writable `.git/config` & `.git/HEAD`.
+
+    Inside read-only `bwrap --ro-bind / /`, Lake runs `git remote set-url origin ...` whenever a
+    community repo's `lake-manifest.json` spells a git URL differently (e.g. with/without `.git`).
+    Keeping `.lake` and sources as top-level symlinks while giving `.git/config` a 200-byte writable
+    copy inside the ephemeral workspace prevents `Read-only file system` failures at zero disk cost.
+    """
+    dst_pkg.mkdir(parents=True, exist_ok=True)
+    for entry in sorted(src_pkg.iterdir()):
+        dst_e = dst_pkg / entry.name
+        if dst_e.exists() or dst_e.is_symlink():
+            continue
+        if entry.name == ".git" and entry.is_dir():
+            dst_e.mkdir(parents=True, exist_ok=True)
+            for g_entry in sorted(entry.iterdir()):
+                dst_g = dst_e / g_entry.name
+                if dst_g.exists() or dst_g.is_symlink():
+                    continue
+                if g_entry.name in ("config", "HEAD", "FETCH_HEAD") and g_entry.is_file():
+                    shutil.copy2(g_entry, dst_g)
+                else:
+                    os.symlink(g_entry, dst_g)
+        else:
+            os.symlink(entry, dst_e)
+
+
 def seed_workspace_from_pool(
     pool_dir: Path,
     project_dir: Path,
@@ -272,8 +299,9 @@ def seed_workspace_from_pool(
         `os.link` / `shutil.copy2` so existing project files are never overwritten. Keeps
         all paths strictly inside `project_dir` (compatible with `turbo-lean ci-verify`).
       - `symlink`: ~30 ms zero-copy symlinks for immutable pool packages (`mathlib`,
-        `batteries`, `aesop`, `Qq`, etc.) plus `cp -al`/copy for writable packages
-        (`proofwidgets`). Ideal for offline `bwrap` + `lake build` Lane 2 verification.
+        `batteries`, `aesop`, `Qq`, etc.) with tiny writable `.git/config` shims plus
+        `cp -al`/copy for writable packages (`proofwidgets`). Ideal for offline `bwrap`
+        + `lake build` Lane 2 verification.
     """
     src_pool = Path(pool_dir).resolve()
     dst_proj = Path(project_dir).resolve()
@@ -284,7 +312,7 @@ def seed_workspace_from_pool(
         dst_pkgs.mkdir(parents=True, exist_ok=True)
         mathlib_dst = dst_pkgs / "mathlib"
         if not mathlib_dst.exists() and not mathlib_dst.is_symlink():
-            os.symlink(src_pool, mathlib_dst)
+            _symlink_pkg_with_writable_git(src_pool, mathlib_dst)
             stats["symlinked"] += 1
         else:
             stats["skipped"] += 1
@@ -301,6 +329,9 @@ def seed_workspace_from_pool(
                     else:
                         shutil.copytree(entry, dst_p, symlinks=True)
                         stats["copied"] += 1
+                elif entry.is_dir():
+                    _symlink_pkg_with_writable_git(entry, dst_p)
+                    stats["symlinked"] += 1
                 else:
                     os.symlink(entry, dst_p)
                     stats["symlinked"] += 1
@@ -379,7 +410,7 @@ def prefetch_manifest_packages(
     pkg_cache_dir: Path | None = None,
     link_mode: str = "hardlink",
     timeout_s: float = 120.0,
-    max_packages: int = 24,
+    max_packages: int = 128,
 ) -> dict[str, Any]:
     """Safely pre-fetch pinned `lake-manifest.json` packages before entering offline `bwrap`.
 

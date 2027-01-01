@@ -228,6 +228,8 @@ def test_symlink_pool_seeding_and_manifest_synthesis(tmp_path: Path) -> None:
     pdir = pool_dir_for_key(pools_dir, pk)
 
     _write(pdir, ".lake/build/lib/lean/Mathlib.olean", "mathlib-olean")
+    _write(pdir, ".git/config", "[remote \"origin\"]\n\turl = https://github.com/leanprover-community/mathlib4\n")
+    _write(pdir, ".git/HEAD", f"{mrev}\n")
     _write(pdir, ".lake/packages/batteries/Batteries.olean", "batt-olean")
     _write(pdir, ".lake/packages/proofwidgets/widget/package-lock.json", "{}\n")
     _write(
@@ -266,8 +268,14 @@ def test_symlink_pool_seeding_and_manifest_synthesis(tmp_path: Path) -> None:
     proj.mkdir()
     stats = seed_workspace_from_pool(pdir, proj, mode="symlink")
     assert stats["symlinked"] >= 2
-    assert (proj / ".lake" / "packages" / "mathlib").is_symlink()
-    assert (proj / ".lake" / "packages" / "batteries").is_symlink()
+    mathlib_dir = proj / ".lake" / "packages" / "mathlib"
+    assert (mathlib_dir / ".lake").is_symlink()
+    assert (proj / ".lake" / "packages" / "batteries" / "Batteries.olean").is_symlink()
+    # Writable `.git/config` copy lets Lake rewrite remote URL without mutating the read-only pool
+    ws_git_cfg = mathlib_dir / ".git" / "config"
+    assert ws_git_cfg.is_file() and not ws_git_cfg.is_symlink()
+    ws_git_cfg.write_text("[remote \"origin\"]\n\turl = https://github.com/leanprover-community/mathlib4.git\n", encoding="utf-8")
+    assert "mathlib4.git" not in (pdir / ".git" / "config").read_text(encoding="utf-8")
     pw = proj / ".lake" / "packages" / "proofwidgets"
     assert pw.is_dir() and not pw.is_symlink()
     # Writable proofwidgets copy can accept new hash files without touching the pool
@@ -333,6 +341,9 @@ def test_routing_helpers_hygiene_parser_and_lane2_fallback() -> None:
     assert _should_fallback_to_lane2(hyg_err) is False
 
     assert _should_fallback_to_lane2("CI static Lake config validation failed: precompileModules = true") is True
+    assert _should_fallback_to_lane2("Error: CI static module DAG validation failed") is True
+    assert _should_fallback_to_lane2("Error: Unresolved non-toolchain import `Pbt` in untrusted verification") is True
+    assert _should_fallback_to_lane2("Error: Untrusted import-digest header parse failed (fail-closed)") is True
     assert _should_fallback_to_lane2("failed to load Init.olean: <unsupported .olean format v5>") is True
     assert _should_fallback_to_lane2("Soundness hygiene violation: custom syntax delimiter token") is True
     assert _should_fallback_to_lane2("regular type mismatch error") is False
