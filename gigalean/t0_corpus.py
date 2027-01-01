@@ -303,6 +303,26 @@ def _locate_built_olean(proj_dir: Path, module_name: str) -> Path | None:
     return None
 
 
+def _resolve_toolchain_dir(elan_home: str, toolchain: str) -> Path | None:
+    """Resolve the concrete `$ELAN_HOME/toolchains/<dir>` for `toolchain` to bypass `elan` shims inside read-only `bwrap`."""
+    tc_norm = normalize_toolchain_id(toolchain) if (toolchain or "").strip() else ""
+    if not tc_norm or not elan_home:
+        return None
+    tc_root = Path(elan_home) / "toolchains"
+    if not tc_root.is_dir():
+        return None
+    direct = tc_root / tc_norm.replace("/", "--").replace(":", "---")
+    if direct.is_dir() and (direct / "bin").is_dir():
+        return direct
+    for entry in tc_root.iterdir():
+        if not entry.is_dir() or not (entry / "bin").is_dir():
+            continue
+        cand_id = normalize_toolchain_id(entry.name.replace("---", ":").replace("--", "/"))
+        if cand_id == tc_norm:
+            return entry
+    return None
+
+
 def _run_offline_bwrap_command(
     cmd_args: list[str],
     *,
@@ -311,16 +331,33 @@ def _run_offline_bwrap_command(
     elan_home: str,
     lean_num_threads: int | None,
     timeout_s: float,
+    toolchain: str = "",
 ) -> subprocess.CompletedProcess[str]:
     """Run a Lean/Lake command inside a strict networkless, read-only-host `bwrap` sandbox."""
     base_env = _build_env()
-    path_val = base_env.get("PATH", "/usr/local/bin:/usr/bin:/bin")
+    path_parts = [p for p in base_env.get("PATH", "/usr/local/bin:/usr/bin:/bin").split(os.pathsep) if p]
+    eff_cmd = list(cmd_args)
+    tc_dir = _resolve_toolchain_dir(elan_home, toolchain) if toolchain else None
     scrubbed_env: dict[str, str] = {
-        "PATH": path_val,
         "HOME": "/tmp" if bwrap_ok else base_env.get("HOME", "/tmp"),
         "ELAN_HOME": elan_home,
         "LC_ALL": "C.UTF-8",
     }
+    if tc_dir is not None:
+        tc_bin = tc_dir / "bin"
+        elan_bin = str((Path(elan_home) / "bin").resolve()) if elan_home else ""
+        filtered_path = [
+            p for p in path_parts if not elan_bin or str(Path(p).resolve()) != elan_bin
+        ]
+        scrubbed_env["PATH"] = os.pathsep.join([str(tc_bin), *filtered_path])
+        scrubbed_env["LEAN_SYSROOT"] = str(tc_dir)
+        if eff_cmd and eff_cmd[0] in ("lake", "lean"):
+            direct_bin = tc_bin / eff_cmd[0]
+            if direct_bin.is_file() and os.access(direct_bin, os.X_OK):
+                eff_cmd[0] = str(direct_bin)
+    else:
+        scrubbed_env["PATH"] = os.pathsep.join(path_parts)
+
     if lean_num_threads is not None and int(lean_num_threads) > 0:
         nth = str(int(lean_num_threads))
         scrubbed_env["LEAN_NUM_THREADS"] = nth
@@ -348,7 +385,7 @@ def _run_offline_bwrap_command(
             "env",
             "-i",
             *(f"{k}={v}" for k, v in scrubbed_env.items()),
-            *cmd_args,
+            *eff_cmd,
         ]
         return subprocess.run(
             full_cmd,
@@ -359,7 +396,7 @@ def _run_offline_bwrap_command(
         )
 
     return subprocess.run(
-        cmd_args,
+        eff_cmd,
         cwd=str(proj_dir),
         env=scrubbed_env,
         capture_output=True,
@@ -1734,6 +1771,7 @@ def verify_lake_project_t0(
                 elan_home=elan_home,
                 lean_num_threads=lean_num_threads,
                 timeout_s=remaining_s,
+                toolchain=tc_norm,
             )
             combined_out = (build_proc.stderr or "") + "\n" + (build_proc.stdout or "")
             # Older Lean 4.19..4.20 Lake may not support `--offline`; retry without it (still inside networkless bwrap!)
@@ -1751,6 +1789,7 @@ def verify_lake_project_t0(
                     elan_home=elan_home,
                     lean_num_threads=lean_num_threads,
                     timeout_s=remaining_s,
+                    toolchain=tc_norm,
                 )
             elif build_proc.returncode != 0 and target_mods and (
                 "unknown target" in combined_out.lower()
@@ -1767,6 +1806,7 @@ def verify_lake_project_t0(
                         elan_home=elan_home,
                         lean_num_threads=lean_num_threads,
                         timeout_s=remaining_s,
+                        toolchain=tc_norm,
                     )
         except subprocess.TimeoutExpired:
             build_timed_out = True
@@ -1845,6 +1885,7 @@ def verify_lake_project_t0(
                 elan_home=elan_home,
                 lean_num_threads=lean_num_threads,
                 timeout_s=audit_timeout,
+                toolchain=tc_norm,
             )
             audit_results = _parse_kernel_audit_output(audit_proc.stdout)
             if not audit_results:
@@ -2128,7 +2169,6 @@ def verify_lake_project_t0(
                 "--no-telemetry",
                 "ci-verify",
                 "--json",
-                "--no-auto-worktree-link",
                 "--mode",
                 mode,
                 "--project-dir",

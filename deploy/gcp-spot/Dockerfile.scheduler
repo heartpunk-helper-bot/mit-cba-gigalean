@@ -2,6 +2,10 @@
 # Pure Python stdlib + gcloud CLI (no external pip dependencies).
 FROM gcr.io/google.com/cloudsdktool/google-cloud-cli:slim
 
+RUN apt-get update -qq \
+    && apt-get install -y -qq --no-install-recommends python3 \
+    && rm -rf /var/lib/apt/lists/*
+
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     CLOUDSDK_CORE_DISABLE_PROMPTS=1
@@ -12,5 +16,5 @@ COPY gigalean ./gigalean
 COPY scripts/gcp_t0_spot_fleet.py ./scripts/gcp_t0_spot_fleet.py
 COPY deploy/gcp-spot/worker_startup.sh ./deploy/gcp-spot/worker_startup.sh
 
-ENTRYPOINT ["python3", "/app/scripts/gcp_t0_spot_fleet.py"]
+ENTRYPOINT ["/usr/bin/python3", "/app/scripts/gcp_t0_spot_fleet.py"]
 CMD ["launch", "--auto-scale"]
