@@ -62,13 +62,17 @@ from .clm_bridge import DEFAULT_LEAN_TOOLCHAIN
 from .spec_alignment import audit_statement_alignment
 from .t0_corpus import (
     assurance_rank_boost,
+    claim_t0_projects,
     enrich_hits_with_assurance,
+    get_verified_cone_hashes,
     list_base_pools,
     query_cone_receipt,
     query_file_t0,
     query_t0_coverage,
     record_cone_receipts,
     record_project_runs_batch,
+    release_t0_project_leases,
+    renew_t0_project_leases,
     resolve_t0_receipts_db_path,
     select_unverified_t0_work_queue,
     validate_receipt_soundness,
@@ -1405,7 +1409,15 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             norm_path = path.rstrip("/")
             if norm_path == "/api/v1/t0/replay":
                 body_limit = T0_REPLAY_MAX_POST_BYTES
-            elif norm_path in {"/api/v1/t0/receipts", "/api/v1/t0/project-runs", "/api/v1/vbm/register", "/api/v1/vbm/blocks"}:
+            elif norm_path in {
+                "/api/v1/t0/receipts",
+                "/api/v1/t0/project-runs",
+                "/api/v1/t0/claim",
+                "/api/v1/t0/release",
+                "/api/v1/t0/cones/verified-check",
+                "/api/v1/vbm/register",
+                "/api/v1/vbm/blocks",
+            }:
                 body_limit = T0_MAX_POST_BYTES
             else:
                 body_limit = MAX_POST_BYTES
@@ -1798,6 +1810,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     t3_p = resolve_t3_db_path(runtime.repo_root)
                     t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
                     db_stats = record_cone_receipts(t0_p, accepted_rows) if accepted_rows else {"inserted": 0, "updated": 0, "preserved_verified": 0}
+                    if accepted_rows:
+                        renew_t0_project_leases(t0_p, (r.get("source_repo") or "" for r in accepted_rows), lease_sec=3600)
                     return {
                         "ok": True,
                         "accepted": len(accepted_rows),
@@ -1855,12 +1869,221 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 def _record_runs() -> dict[str, Any]:
                     t3_p = resolve_t3_db_path(runtime.repo_root)
                     t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
-                    return record_project_runs_batch(t0_p, raw_runs)
+                    res_runs = record_project_runs_batch(t0_p, raw_runs)
+                    release_t0_project_leases(
+                        t0_p,
+                        [
+                            (str(r.get("repo") or ""), str(r.get("project_root") or ""))
+                            for r in raw_runs
+                            if isinstance(r, dict) and r.get("repo")
+                        ],
+                    )
+                    return res_runs
 
                 run_stats = await asyncio.to_thread(_record_runs)
                 if int(run_stats.get("accepted") or 0) > 0:
                     runtime.invalidate_t0_coverage_cache()
                 await _send_bytes(send, 200, runtime._encode_json({"ok": True, **run_stats}), cache_control=b"no-store")
+                return
+
+            if norm_path == "/api/v1/t0/claim":
+                worker_keys = {
+                    k.strip()
+                    for k in (
+                        os.environ.get("GIGALEAN_T0_WORKER_KEYS", "")
+                        + ","
+                        + os.environ.get("GIGALEAN_API_KEYS", "")
+                    ).split(",")
+                    if k.strip()
+                }
+                presented_key = (header_api_key or req_bearer).strip()
+                if not worker_keys or not presented_key or presented_key not in worker_keys:
+                    await _send_bytes(
+                        send,
+                        401,
+                        runtime._encode_json({"ok": False, "error": "Unauthorized: valid worker API key required for T0 claim."}),
+                    )
+                    return
+                if not isinstance(payload, dict):
+                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": "Expected JSON object."}))
+                    return
+                w_id = str(payload.get("worker_id") or "").strip() or "worker"
+                limit_c = _clamp_int(payload.get("limit"), 20, 1, 250)
+                lease_s = _clamp_int(payload.get("lease_sec"), 3600, 120, 28800)
+                tc_c = (str(payload.get("toolchain") or "")).strip() or None
+                pref_warm_c = bool(payload.get("prefer_warmed_pools", True))
+                sh_cnt_c = _clamp_int(payload.get("shard_count"), 1, 1, 128)
+                raw_sh_idx = payload.get("shard_index")
+                sh_idx_c = _clamp_int(raw_sh_idx, 0, 0, max(0, sh_cnt_c - 1)) if raw_sh_idx is not None and str(raw_sh_idx).strip() != "" else None
+                raw_pl_c = payload.get("priority_lane")
+                pl_c = _clamp_int(raw_pl_c, 0, 0, 3) if raw_pl_c is not None and str(raw_pl_c).strip() != "" else None
+                raw_mpl_c = payload.get("max_priority_lane")
+                mpl_c = _clamp_int(raw_mpl_c, 2, 0, 3) if raw_mpl_c is not None and str(raw_mpl_c).strip() != "" else None
+                raw_minf_c = payload.get("min_project_files")
+                minf_c = _clamp_int(raw_minf_c, 1, 1, 1000000) if raw_minf_c is not None and str(raw_minf_c).strip() != "" else None
+                raw_maxf_c = payload.get("max_project_files")
+                maxf_c = _clamp_int(raw_maxf_c, 2000, 1, 1000000) if raw_maxf_c is not None and str(raw_maxf_c).strip() != "" else None
+                only_repo_c = (str(payload.get("repo") or "")).strip() or None
+                only_pr_c = payload.get("project_root")
+                only_pr_norm = (
+                    ("" if str(only_pr_c).strip() == "." else str(only_pr_c).strip("/"))
+                    if only_pr_c is not None
+                    else None
+                )
+                skip_failed_c = not bool(payload.get("include_failed", False))
+                include_streaming_c = bool(payload.get("include_active_streaming", False))
+
+                def _do_claim() -> list[dict[str, Any]]:
+                    t3_p = resolve_t3_db_path(runtime.repo_root)
+                    t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
+                    cand_limit = 5000 if (only_repo_c or limit_c >= 50) else max(1000, limit_c * 25)
+                    cands = runtime.t0_queue_cached(
+                        limit=min(5000, cand_limit),
+                        min_unverified_files=1,
+                        toolchain=tc_c,
+                        prefer_warmed_pools=pref_warm_c,
+                        shard_index=sh_idx_c,
+                        shard_count=sh_cnt_c,
+                        priority_lane=pl_c,
+                        max_priority_lane=mpl_c,
+                        min_project_files=minf_c,
+                        max_project_files=maxf_c,
+                        skip_failed_same_sha=skip_failed_c,
+                    )
+                    if only_repo_c:
+                        matched = [
+                            it
+                            for it in cands
+                            if str(it.get("repo") or "").lower() == only_repo_c.lower()
+                            and (only_pr_norm is None or str(it.get("project_root") or "").strip("/") == only_pr_norm)
+                        ]
+                        if not matched and len(cands) >= 5000:
+                            full_q = select_unverified_t0_work_queue(
+                                t3_p,
+                                t0_p,
+                                analytics_db_path=resolve_analytics_db_path(runtime.repo_root),
+                                limit=200000,
+                                min_unverified_files=1,
+                                toolchain=tc_c,
+                                prefer_warmed_pools=pref_warm_c,
+                                shard_index=sh_idx_c,
+                                shard_count=sh_cnt_c,
+                                priority_lane=pl_c,
+                                max_priority_lane=mpl_c,
+                                min_project_files=minf_c,
+                                max_project_files=maxf_c,
+                                skip_failed_same_sha=skip_failed_c,
+                            )
+                            matched = [
+                                it
+                                for it in full_q
+                                if str(it.get("repo") or "").lower() == only_repo_c.lower()
+                                and (only_pr_norm is None or str(it.get("project_root") or "").strip("/") == only_pr_norm)
+                            ]
+                        cands = matched
+                        if include_streaming_c:
+                            return cands[:limit_c]
+                    return claim_t0_projects(
+                        t0_p,
+                        cands,
+                        worker_id=w_id,
+                        limit=limit_c,
+                        lease_sec=lease_s,
+                        include_active_streaming=include_streaming_c,
+                    )
+
+                claimed = await asyncio.to_thread(_do_claim)
+                await _send_bytes(
+                    send,
+                    200,
+                    runtime._encode_json({"ok": True, "count": len(claimed), "worker_id": w_id, "queue": claimed}),
+                    cache_control=b"no-store",
+                )
+                return
+
+            if norm_path == "/api/v1/t0/release":
+                worker_keys = {
+                    k.strip()
+                    for k in (
+                        os.environ.get("GIGALEAN_T0_WORKER_KEYS", "")
+                        + ","
+                        + os.environ.get("GIGALEAN_API_KEYS", "")
+                    ).split(",")
+                    if k.strip()
+                }
+                presented_key = (header_api_key or req_bearer).strip()
+                if not worker_keys or not presented_key or presented_key not in worker_keys:
+                    await _send_bytes(
+                        send,
+                        401,
+                        runtime._encode_json({"ok": False, "error": "Unauthorized: valid worker API key required for T0 release."}),
+                    )
+                    return
+                if not isinstance(payload, dict) or not isinstance(payload.get("projects"), list):
+                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": "Expected JSON object with 'projects' list."}))
+                    return
+                w_id = str(payload.get("worker_id") or "").strip() or None
+                pairs = [
+                    (str(p.get("repo") or ""), str(p.get("project_root") or ""))
+                    for p in (payload.get("projects") or [])
+                    if isinstance(p, dict) and p.get("repo")
+                ]
+
+                def _do_release() -> int:
+                    t3_p = resolve_t3_db_path(runtime.repo_root)
+                    t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
+                    return release_t0_project_leases(t0_p, pairs, worker_id=w_id)
+
+                rel_cnt = await asyncio.to_thread(_do_release)
+                await _send_bytes(send, 200, runtime._encode_json({"ok": True, "released": rel_cnt}), cache_control=b"no-store")
+                return
+
+            if norm_path == "/api/v1/t0/cones/verified-check":
+                worker_keys = {
+                    k.strip()
+                    for k in (
+                        os.environ.get("GIGALEAN_T0_WORKER_KEYS", "")
+                        + ","
+                        + os.environ.get("GIGALEAN_API_KEYS", "")
+                    ).split(",")
+                    if k.strip()
+                }
+                presented_key = (header_api_key or req_bearer).strip()
+                if not worker_keys or not presented_key or presented_key not in worker_keys:
+                    await _send_bytes(
+                        send,
+                        401,
+                        runtime._encode_json({"ok": False, "error": "Unauthorized: valid worker API key required."}),
+                    )
+                    return
+                if not isinstance(payload, dict) or not isinstance(payload.get("cone_hashes"), list):
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": "Expected JSON object with 'cone_hashes' list."}),
+                    )
+                    return
+                raw_hashes = payload.get("cone_hashes") or []
+                if len(raw_hashes) > 50000:
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": f"Batch size {len(raw_hashes)} exceeds max 50000."}),
+                    )
+                    return
+
+                def _check_cones() -> list[str]:
+                    t3_p = resolve_t3_db_path(runtime.repo_root)
+                    t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
+                    return sorted(get_verified_cone_hashes(t0_p, (str(h) for h in raw_hashes if h)))
+
+                found_list = await asyncio.to_thread(_check_cones)
+                await _send_bytes(
+                    send,
+                    200,
+                    runtime._encode_json({"ok": True, "checked": len(raw_hashes), "verified": found_list}),
+                    cache_control=b"no-store",
+                )
                 return
 
             if norm_path == "/api/v1/t0/replay":
@@ -2568,9 +2791,17 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             if raw_max_files is not None and str(raw_max_files).strip() != "":
                 max_project_files_q = _clamp_int(raw_max_files, 2000, 1, 1000000)
             skip_failed_q = (q1("include_failed", "false") or "false").lower() not in ("1", "true", "yes")
+            only_repo_q = (q1("repo") or "").strip() or None
+            only_pr_raw = q1("project_root")
+            only_pr_q = (
+                ("" if only_pr_raw.strip() == "." else only_pr_raw.strip("/"))
+                if only_pr_raw is not None
+                else None
+            )
+            eff_q_limit = 5000 if only_repo_q else limit_q
             queue = await asyncio.to_thread(
                 runtime.t0_queue_cached,
-                limit=limit_q,
+                limit=eff_q_limit,
                 min_unverified_files=min_unv,
                 toolchain=tc_filter,
                 prefer_warmed_pools=pref_warm,
@@ -2582,6 +2813,42 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 max_project_files=max_project_files_q,
                 skip_failed_same_sha=skip_failed_q,
             )
+            if only_repo_q:
+                matched_q = [
+                    it
+                    for it in queue
+                    if str(it.get("repo") or "").lower() == only_repo_q.lower()
+                    and (only_pr_q is None or str(it.get("project_root") or "").strip("/") == only_pr_q)
+                ]
+                if not matched_q and len(queue) >= 5000:
+                    def _scan_full_queue_for_repo() -> list[dict[str, Any]]:
+                        t3_p = resolve_t3_db_path(runtime.repo_root)
+                        t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
+                        full_q = select_unverified_t0_work_queue(
+                            t3_p,
+                            t0_p,
+                            analytics_db_path=resolve_analytics_db_path(runtime.repo_root),
+                            limit=200000,
+                            min_unverified_files=min_unv,
+                            toolchain=tc_filter,
+                            prefer_warmed_pools=pref_warm,
+                            shard_index=shard_index_q,
+                            shard_count=shard_count_q,
+                            priority_lane=priority_lane_q,
+                            max_priority_lane=max_priority_lane_q,
+                            min_project_files=min_project_files_q,
+                            max_project_files=max_project_files_q,
+                            skip_failed_same_sha=skip_failed_q,
+                        )
+                        return [
+                            it
+                            for it in full_q
+                            if str(it.get("repo") or "").lower() == only_repo_q.lower()
+                            and (only_pr_q is None or str(it.get("project_root") or "").strip("/") == only_pr_q)
+                        ]
+
+                    matched_q = await asyncio.to_thread(_scan_full_queue_for_repo)
+                queue = matched_q[:limit_q]
             await _send_bytes(
                 send,
                 200,

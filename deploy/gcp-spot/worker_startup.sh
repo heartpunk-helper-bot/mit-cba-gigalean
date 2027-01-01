@@ -54,6 +54,13 @@ MAX_PRIORITY_LANE="$(meta_attr GIGALEAN_MAX_PRIORITY_LANE "")"
 MIN_PROJECT_FILES="$(meta_attr GIGALEAN_MIN_PROJECT_FILES "")"
 MAX_PROJECT_FILES="$(meta_attr GIGALEAN_MAX_PROJECT_FILES "")"
 BUILD_CHUNK_SIZE="$(meta_attr GIGALEAN_BUILD_CHUNK_SIZE "")"
+USE_CLAIM_LEASES="$(meta_attr GIGALEAN_USE_CLAIM_LEASES "")"
+LEASE_SEC="$(meta_attr GIGALEAN_LEASE_SEC "")"
+ONLY_REPO="$(meta_attr GIGALEAN_ONLY_REPO "")"
+ONLY_PROJECT_ROOT="$(meta_attr GIGALEAN_ONLY_PROJECT_ROOT "")"
+MODULE_SHARD_INDEX="$(meta_attr GIGALEAN_MODULE_SHARD_INDEX "")"
+MODULE_SHARD_COUNT="$(meta_attr GIGALEAN_MODULE_SHARD_COUNT "")"
+PROJECT_CACHE_GCS="$(meta_attr GIGALEAN_PROJECT_CACHE_GCS "")"
 AUTO_DELETE="$(meta_attr GIGALEAN_AUTO_DELETE "1")"
 TOOLCHAIN_FILTER="$(meta_attr GIGALEAN_TOOLCHAIN "")"
 PRUNE_POOLS_GB="$(meta_attr GIGALEAN_PRUNE_POOLS_GB "240")"
@@ -215,6 +222,27 @@ if [ -n "$MAX_PROJECT_FILES" ]; then
 fi
 if [ -n "$BUILD_CHUNK_SIZE" ]; then
   EXTRA_ARGS+=(--build-chunk-size "$BUILD_CHUNK_SIZE")
+fi
+if [ "$USE_CLAIM_LEASES" = "1" ] || [ "$USE_CLAIM_LEASES" = "true" ]; then
+  EXTRA_ARGS+=(--use-claim-leases)
+fi
+if [ -n "$LEASE_SEC" ]; then
+  EXTRA_ARGS+=(--lease-sec "$LEASE_SEC")
+fi
+if [ -n "$ONLY_REPO" ]; then
+  EXTRA_ARGS+=(--only-repo "$ONLY_REPO")
+fi
+if [ -n "$ONLY_PROJECT_ROOT" ]; then
+  EXTRA_ARGS+=(--only-project-root "$ONLY_PROJECT_ROOT")
+fi
+if [ -n "$MODULE_SHARD_COUNT" ] && [ "$MODULE_SHARD_COUNT" -gt 1 ]; then
+  EXTRA_ARGS+=(--module-shard-count "$MODULE_SHARD_COUNT")
+  if [ -n "$MODULE_SHARD_INDEX" ]; then
+    EXTRA_ARGS+=(--module-shard-index "$MODULE_SHARD_INDEX")
+  fi
+fi
+if [ -n "$PROJECT_CACHE_GCS" ]; then
+  EXTRA_ARGS+=(--project-cache-gcs "$PROJECT_CACHE_GCS")
 fi
 
 echo "[spot-worker] Starting run_t0_corpus_worker.py (shard ${SHARD_INDEX}/${SHARD_COUNT}, drain=true)..."

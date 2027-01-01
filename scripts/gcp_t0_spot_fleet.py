@@ -135,6 +135,36 @@ SPOT_MACHINE_CATALOG: dict[str, dict[str, Any]] = {
         "default_concurrency": 10,
         "max_memory_mb": 12288,
     },
+    "n2-standard-128": {
+        "vcpus": 128,
+        "memory_gb": 512,
+        "local_ssd_gb": 3000,
+        "local_ssd_count": 8,
+        "lssd_builtin": False,
+        "spot_usd_per_hr": 1.56,
+        "default_concurrency": 1,
+        "max_memory_mb": 16384,
+    },
+    "n2d-standard-128": {
+        "vcpus": 128,
+        "memory_gb": 512,
+        "local_ssd_gb": 3000,
+        "local_ssd_count": 8,
+        "lssd_builtin": False,
+        "spot_usd_per_hr": 1.34,
+        "default_concurrency": 1,
+        "max_memory_mb": 16384,
+    },
+    "t2d-standard-60": {
+        "vcpus": 60,
+        "memory_gb": 240,
+        "local_ssd_gb": 0,
+        "local_ssd_count": 0,
+        "lssd_builtin": False,
+        "spot_usd_per_hr": 0.62,
+        "default_concurrency": 8,
+        "max_memory_mb": 12288,
+    },
 }
 
 

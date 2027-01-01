@@ -1174,13 +1174,14 @@ def audit_repo_directory(
     analyzed_results: list[dict[str, Any] | None] | None = None
     cpu_cnt = os.cpu_count() or 1
     try:
-        par_min = int(os.environ.get("GIGALEAN_T3_PARALLEL_MIN_FILES", "2048"))
+        par_min = int(os.environ.get("GIGALEAN_T3_PARALLEL_MIN_FILES", "1500"))
     except ValueError:
-        par_min = 2048
+        par_min = 1500
     if (
         len(pending_files) >= par_min
         and cpu_cnt >= 2
         and os.environ.get("GIGALEAN_T3_PARALLEL", "1") != "0"
+        and (os.environ.get("GIGALEAN_T3_SERIAL_AUDIT") or "").strip().lower() not in ("1", "true", "yes")
     ):
         max_workers = min(24 if threading.active_count() <= 2 else 12, max(2, cpu_cnt // 2))
         batch_size = 512

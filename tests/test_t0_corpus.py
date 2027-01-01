@@ -917,3 +917,223 @@ def test_cone_lookup_query_plans_use_primary_key_not_status_scan(tmp_path: Path)
         assert "rowid>?" in plan_delta_txt
     finally:
         con.close()
+
+
+def test_t0_project_leases_claim_renew_release_and_streaming_protection(tmp_path: Path) -> None:
+    """Verify server-side dynamic work leases eliminate cross-wave collisions and protect streaming giants."""
+    from gigalean.t0_corpus import (
+        claim_t0_projects,
+        record_cone_receipts,
+        release_t0_project_leases,
+        renew_t0_project_leases,
+    )
+
+    t0_db = tmp_path / "t0.db"
+    init_t0_receipts_db(t0_db)
+    # Simulate an existing non-leasing worker actively streaming a 100k giant
+    record_cone_receipts(
+        t0_db,
+        [
+            {
+                "cone_sha256": "f" * 64,
+                "source_sha256": "e" * 64,
+                "lean_toolchain": "leanprover/lean4:v4.36.0",
+                "status": "t0_verified",
+                "source_repo": "org/streaming-giant",
+                "source_path": "Main.lean",
+            }
+        ],
+    )
+    cands = [
+        {"repo": "org/streaming-giant", "project_root": "", "t0_eligible_files": 120000},
+        {"repo": "org/repo-a", "project_root": "", "t0_eligible_files": 500},
+        {"repo": "org/repo-b", "project_root": "sub", "t0_eligible_files": 400},
+        {"repo": "org/repo-c", "project_root": "", "t0_eligible_files": 300},
+    ]
+
+    # Worker 1 claims 2 projects — skips streaming-giant automatically
+    c1 = claim_t0_projects(t0_db, cands, worker_id="vm-1", limit=2, lease_sec=600)
+    assert [(x["repo"], x["project_root"]) for x in c1] == [("org/repo-a", ""), ("org/repo-b", "sub")]
+
+    # Worker 2 claims next available — gets strictly disjoint repo-c
+    c2 = claim_t0_projects(t0_db, cands, worker_id="vm-2", limit=2, lease_sec=600)
+    assert [(x["repo"], x["project_root"]) for x in c2] == [("org/repo-c", "")]
+
+    # Renewing lease succeeds
+    assert renew_t0_project_leases(t0_db, ["org/repo-a"], lease_sec=7200) >= 1
+
+    # Releasing repo-a allows Worker 2 to claim it immediately
+    assert release_t0_project_leases(t0_db, [("org/repo-a", "")], worker_id="vm-1") == 1
+    c2b = claim_t0_projects(t0_db, cands, worker_id="vm-2", limit=2, lease_sec=600)
+    assert [(x["repo"], x["project_root"]) for x in c2b] == [("org/repo-a", "")]
+
+
+def test_build_project_dag_waves_partitioning_and_leaf_isolation() -> None:
+    """Verify deterministic wave partitioning separates wide internal depths, narrow coalesced depths, and zero-sync leaves."""
+    from gigalean.t0_corpus import build_project_dag_waves
+
+    # Build a synthetic DAG:
+    # - 40 wide d=0 internal modules (imported by d=1)
+    # - 4 narrow d=1 internal modules (imported by d=2)
+    # - 60 d=2 leaf modules (in_deg == 0)
+    files: list[dict[str, Any]] = []
+    for i in range(40):
+        files.append({"module_name": f"Pkg.Base{i}", "cone_depth": 0, "imports": []})
+    for j in range(4):
+        deps = [f"Pkg.Base{i}" for i in range(j * 10, (j + 1) * 10)]
+        files.append({"module_name": f"Pkg.Mid{j}", "cone_depth": 1, "imports": deps})
+    for k in range(60):
+        files.append({"module_name": f"Pkg.Leaf{k}", "cone_depth": 2, "imports": [f"Pkg.Mid{k % 4}"]})
+
+    waves = build_project_dag_waves(files, shard_count=4, min_shard_wave_mods=32, max_narrow_batch=64)
+    assert [w["kind"] for w in waves] == ["parallel", "single", "leaves"]
+    # Wide d=0 split across 4 shards with complete coverage & disjointness
+    d0_all = [m for sh in waves[0]["shards"] for m in sh]
+    assert len(d0_all) == 40 and len(set(d0_all)) == 40
+    # Narrow d=1 coalesced into single-owner wave
+    assert sorted(waves[1]["mods"]) == [f"Pkg.Mid{j}" for j in range(4)]
+    # Leaves split across 4 shards with complete coverage & disjointness
+    leaf_all = [m for sh in waves[2]["shards"] for m in sh]
+    assert len(leaf_all) == 60 and len(set(leaf_all)) == 60
+    # Deterministic identical plan on repeated call
+    assert waves == build_project_dag_waves(files, shard_count=4, min_shard_wave_mods=32, max_narrow_batch=64)
+
+
+def test_parallel_audit_repo_directory_matches_serial(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """Verify ProcessPoolExecutor Phase-1 in `audit_repo_directory` produces bit-for-bit identical output to serial."""
+    from gigalean.t3_audit import audit_repo_directory
+
+    repo = tmp_path / "bigrepo"
+    (repo / "Lib").mkdir(parents=True)
+    (repo / "lean-toolchain").write_text("leanprover/lean4:v4.36.0\n", encoding="utf-8")
+    (repo / "lakefile.toml").write_text('name = "bigrepo"\n[[lean_lib]]\nname = "Lib"\n', encoding="utf-8")
+    # Create 1,520 tiny Lean files to cross the parallel threshold (>=1500)
+    for i in range(1520):
+        imp = f"import Lib.M{i - 1}\n" if i % 10 != 0 else ""
+        (repo / "Lib" / f"M{i}.lean").write_text(f"{imp}theorem t{i} : True := trivial\n", encoding="utf-8")
+
+    monkeypatch.setenv("GIGALEAN_T3_SERIAL_AUDIT", "1")
+    rep_serial = audit_repo_directory(repo, full_name="org/bigrepo", head_sha="deadbeef")
+    monkeypatch.delenv("GIGALEAN_T3_SERIAL_AUDIT", raising=False)
+    rep_par = audit_repo_directory(repo, full_name="org/bigrepo", head_sha="deadbeef")
+
+    assert len(rep_par["files"]) == 1520
+    assert [(f["path"], f["cone_sha256"], f["cone_depth"]) for f in rep_par["files"]] == [
+        (f["path"], f["cone_sha256"], f["cone_depth"]) for f in rep_serial["files"]
+    ]
+
+
+def test_asgi_t0_claim_release_verified_check_and_queue_repo_filter(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """End-to-end ASGI test of POST /api/v1/t0/claim, /release, /cones/verified-check and GET /queue?repo=..."""
+    import asyncio
+    from gigalean.asgi_app import create_asgi_app
+    from gigalean.t0_corpus import record_cone_receipts
+
+    t3_db = tmp_path / "gigalean_t3_audit.db"
+    t0_db = tmp_path / "gigalean_t0_receipts.db"
+    init_t3_audit_db(t3_db)
+    init_t0_receipts_db(t0_db)
+
+    repo_a = tmp_path / "repo_a"
+    (repo_a / "A").mkdir(parents=True)
+    (repo_a / "lean-toolchain").write_text("leanprover/lean4:v4.36.0\n", encoding="utf-8")
+    (repo_a / "lakefile.toml").write_text('name = "a"\n[[lean_lib]]\nname = "A"\n', encoding="utf-8")
+    (repo_a / "A" / "One.lean").write_text("theorem one : True := trivial\n", encoding="utf-8")
+    rep_a = audit_repo_directory(repo_a, full_name="org/alpha", head_sha="1" * 40)
+    upsert_repo_t3_audit(t3_db, rep_a)
+
+    repo_b = tmp_path / "repo_b"
+    (repo_b / "B").mkdir(parents=True)
+    (repo_b / "lean-toolchain").write_text("leanprover/lean4:v4.36.0\n", encoding="utf-8")
+    (repo_b / "lakefile.toml").write_text('name = "b"\n[[lean_lib]]\nname = "B"\n', encoding="utf-8")
+    (repo_b / "B" / "Two.lean").write_text("theorem two : True := trivial\n", encoding="utf-8")
+    rep_b = audit_repo_directory(repo_b, full_name="org/beta", head_sha="2" * 40)
+    upsert_repo_t3_audit(t3_db, rep_b)
+
+    verified_cone = str(rep_a["files"][0]["cone_sha256"])
+    unverified_cone = str(rep_b["files"][0]["cone_sha256"])
+    record_cone_receipts(
+        t0_db,
+        [
+            {
+                "cone_sha256": verified_cone,
+                "source_sha256": str(rep_a["files"][0]["source_sha256"]),
+                "lean_toolchain": "leanprover/lean4:v4.36.0",
+                "status": "t0_verified",
+                "source_repo": "org/alpha",
+                "source_path": "A/One.lean",
+            }
+        ],
+    )
+
+    monkeypatch.setenv("GIGALEAN_T3_DB", str(t3_db))
+    monkeypatch.setenv("GIGALEAN_T0_DB", str(t0_db))
+    monkeypatch.setenv("GIGALEAN_T0_WORKER_KEYS", "test-worker-secret")
+    monkeypatch.setenv("GIGALEAN_T0_QUEUE_CACHE_TTL_SEC", "0")
+    app = create_asgi_app(Path(__file__).resolve().parent.parent)
+
+    async def _call(method: str, path: str, query: str = "", body: dict[str, Any] | None = None, key: str = "test-worker-secret") -> tuple[int, dict[str, Any]]:
+        raw_body = json.dumps(body).encode("utf-8") if body is not None else b""
+        sent_body = False
+        status_out = 0
+        chunks: list[bytes] = []
+
+        async def receive() -> dict[str, Any]:
+            nonlocal sent_body
+            if not sent_body:
+                sent_body = True
+                return {"type": "http.request", "body": raw_body, "more_body": False}
+            return {"type": "http.request", "body": b"", "more_body": False}
+
+        async def send(msg: dict[str, Any]) -> None:
+            nonlocal status_out
+            if msg["type"] == "http.response.start":
+                status_out = int(msg["status"])
+            elif msg["type"] == "http.response.body":
+                chunks.append(msg.get("body", b""))
+
+        headers = [(b"x-gigalean-key", key.encode("utf-8"))] if key else []
+        if body is not None:
+            headers.append((b"content-type", b"application/json"))
+        scope = {
+            "type": "http",
+            "method": method,
+            "path": path,
+            "query_string": query.encode("utf-8"),
+            "headers": headers,
+        }
+        await app(scope, receive, send)
+        return status_out, json.loads(b"".join(chunks).decode("utf-8"))
+
+    async def _run() -> None:
+        # 1. verified-check returns only verified_cone
+        st, doc = await _call(
+            "POST",
+            "/api/v1/t0/cones/verified-check",
+            body={"cone_hashes": [verified_cone, unverified_cone]},
+        )
+        assert st == 200 and doc["ok"] is True
+        assert doc["verified"] == [verified_cone]
+
+        # 2. queue?repo=org/beta&project_root=. returns org/beta
+        st_q, doc_q = await _call("GET", "/api/v1/t0/queue", query="repo=org/beta&project_root=.", key="")
+        assert st_q == 200
+        assert [x["repo"] for x in doc_q["queue"]] == ["org/beta"]
+
+        # 3. claim locks org/beta to vm-1; vm-2 gets empty; release unlocks for vm-2
+        st1, d1 = await _call("POST", "/api/v1/t0/claim", body={"worker_id": "vm-1", "limit": 5})
+        assert st1 == 200 and [x["repo"] for x in d1["queue"]] == ["org/beta"]
+        st2, d2 = await _call("POST", "/api/v1/t0/claim", body={"worker_id": "vm-2", "limit": 5})
+        assert st2 == 200 and d2["queue"] == []
+        st_r, d_r = await _call(
+            "POST",
+            "/api/v1/t0/release",
+            body={"worker_id": "vm-1", "projects": [{"repo": "org/beta", "project_root": ""}]},
+        )
+        assert st_r == 200 and d_r["released"] == 1
+        st3, d3 = await _call("POST", "/api/v1/t0/claim", body={"worker_id": "vm-2", "limit": 5})
+        assert st3 == 200 and [x["repo"] for x in d3["queue"]] == ["org/beta"]
+
+    asyncio.run(_run())
+
+

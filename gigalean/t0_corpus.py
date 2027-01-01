@@ -18,6 +18,7 @@ with real `turbo-lean` + `bwrap` kernel verification:
 
 from __future__ import annotations
 
+from concurrent.futures import Future, ThreadPoolExecutor
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 import hashlib
@@ -1116,6 +1117,16 @@ def init_t0_receipts_db(db_path: Path) -> Path:
                 stored_at_utc TEXT NOT NULL
             );
 
+            CREATE TABLE IF NOT EXISTS t0_project_leases (
+                repo TEXT NOT NULL,
+                project_root TEXT NOT NULL,
+                lease_key TEXT NOT NULL DEFAULT '',
+                worker_id TEXT NOT NULL,
+                claimed_at_utc TEXT NOT NULL,
+                expires_at_utc TEXT NOT NULL,
+                PRIMARY KEY (repo, project_root, lease_key)
+            );
+
             CREATE INDEX IF NOT EXISTS idx_t0_cone_status_tc
                 ON t0_cone_receipts(status, lean_toolchain);
             CREATE INDEX IF NOT EXISTS idx_t0_cone_status_cone
@@ -1128,6 +1139,8 @@ def init_t0_receipts_db(db_path: Path) -> Path:
                 ON t0_project_runs(status, finished_at_utc DESC);
             CREATE INDEX IF NOT EXISTS idx_t0_pools_status_tc
                 ON t0_base_pools(status, lean_toolchain, mathlib_rev);
+            CREATE INDEX IF NOT EXISTS idx_t0_leases_expires
+                ON t0_project_leases(expires_at_utc);
             """
         )
         pool_cols = {str(r[1]) for r in conn.execute("PRAGMA table_info(t0_base_pools)").fetchall()}
@@ -1492,6 +1505,174 @@ def upsert_base_pool(db_path: Path, pool: dict[str, Any]) -> None:
             ),
         )
         conn.commit()
+    finally:
+        conn.close()
+
+
+def claim_t0_projects(
+    db_path: Path,
+    candidates: list[dict[str, Any]],
+    *,
+    worker_id: str,
+    limit: int = 20,
+    lease_sec: int = 3600,
+    active_stream_protect_files: int = 10000,
+    active_stream_window_sec: int = 600,
+    include_active_streaming: bool = False,
+) -> list[dict[str, Any]]:
+    """Atomically claim up to `limit` unleased projects from `candidates` for `worker_id`.
+
+    Uses a single `BEGIN IMMEDIATE` transaction in `t0_project_leases` so hundreds of
+    multi-region Spot workers dynamically pull strictly disjoint work without static-shard
+    collisions or straggler starvation. For mega-projects (`>= active_stream_protect_files`),
+    also skips repos that received streaming receipts within the last `active_stream_window_sec`
+    unless `include_active_streaming=True`, protecting pre-existing non-leasing workers.
+    """
+    db_path = init_t0_receipts_db(db_path)
+    w_id = (worker_id or "").strip() or "anonymous-worker"
+    max_take = max(1, min(int(limit), 500))
+    base_lease_s = max(60, min(int(lease_sec), 28800))
+    now_dt = datetime.now(timezone.utc)
+    now_iso = now_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+    stream_cut_iso = (now_dt - timedelta(seconds=max(60, int(active_stream_window_sec)))).strftime(
+        "%Y-%m-%dT%H:%M:%SZ"
+    )
+
+    conn = _connect_rw(db_path)
+    conn.isolation_level = None
+    claimed: list[dict[str, Any]] = []
+    try:
+        conn.execute("BEGIN IMMEDIATE")
+        conn.execute("DELETE FROM t0_project_leases WHERE expires_at_utc < ?", (now_iso,))
+        busy_pairs: set[tuple[str, str]] = {
+            (str(r[0]), str(r[1] or ""))
+            for r in conn.execute(
+                "SELECT repo, project_root FROM t0_project_leases WHERE lease_key = ''"
+            ).fetchall()
+        }
+        actively_streaming_repos: set[str] = set()
+        if not include_active_streaming and active_stream_protect_files > 0:
+            max_rid_row = conn.execute("SELECT COALESCE(MAX(rowid), 0) FROM t0_cone_receipts").fetchone()
+            max_rid = int(max_rid_row[0] or 0) if max_rid_row else 0
+            if max_rid > 0:
+                tail_start = max(0, max_rid - 8000)
+                for (s_repo,) in conn.execute(
+                    """
+                    SELECT DISTINCT source_repo
+                    FROM t0_cone_receipts
+                    WHERE rowid > ? AND +status = 't0_verified' AND verified_at_utc >= ?
+                    """,
+                    (tail_start, stream_cut_iso),
+                ).fetchall():
+                    if s_repo:
+                        actively_streaming_repos.add(str(s_repo))
+
+        for cand in candidates:
+            if len(claimed) >= max_take:
+                break
+            repo = str(cand.get("repo") or "").strip()
+            pr = str(cand.get("project_root") or "").strip("/")
+            if not repo:
+                continue
+            pair = (repo, pr)
+            if pair in busy_pairs:
+                continue
+            elig = int(cand.get("t0_eligible_files") or cand.get("unverified_files") or 0)
+            if (
+                not include_active_streaming
+                and elig >= active_stream_protect_files
+                and repo in actively_streaming_repos
+            ):
+                continue
+            eff_lease_s = max(base_lease_s, 7200) if elig >= 10000 else base_lease_s
+            exp_iso = (now_dt + timedelta(seconds=eff_lease_s)).strftime("%Y-%m-%dT%H:%M:%SZ")
+            conn.execute(
+                """
+                INSERT INTO t0_project_leases (repo, project_root, lease_key, worker_id, claimed_at_utc, expires_at_utc)
+                VALUES (?, ?, '', ?, ?, ?)
+                ON CONFLICT(repo, project_root, lease_key) DO UPDATE SET
+                    worker_id = excluded.worker_id,
+                    claimed_at_utc = excluded.claimed_at_utc,
+                    expires_at_utc = excluded.expires_at_utc
+                """,
+                (repo, pr, w_id, now_iso, exp_iso),
+            )
+            busy_pairs.add(pair)
+            out_item = dict(cand)
+            out_item["lease_expires_at_utc"] = exp_iso
+            claimed.append(out_item)
+        conn.execute("COMMIT")
+    except Exception:
+        try:
+            conn.execute("ROLLBACK")
+        except sqlite3.Error:
+            pass
+        raise
+    finally:
+        conn.close()
+    return claimed
+
+
+def renew_t0_project_leases(
+    db_path: Path,
+    repos: Iterable[str],
+    *,
+    lease_sec: int = 3600,
+) -> int:
+    """Extend active leases for repositories receiving streaming T0 receipts."""
+    db_path = Path(db_path)
+    uniq = sorted({str(r).strip() for r in repos if r and str(r).strip()})
+    if not uniq or not db_path.is_file():
+        return 0
+    exp_iso = (datetime.now(timezone.utc) + timedelta(seconds=max(300, min(int(lease_sec), 28800)))).strftime(
+        "%Y-%m-%dT%H:%M:%SZ"
+    )
+    conn = _connect_rw(db_path)
+    try:
+        ph = ",".join("?" for _ in uniq)
+        cur = conn.execute(
+            f"UPDATE t0_project_leases SET expires_at_utc = ? WHERE repo IN ({ph}) AND expires_at_utc < ?",
+            (exp_iso, *uniq, exp_iso),
+        )
+        conn.commit()
+        return int(cur.rowcount or 0)
+    except sqlite3.Error:
+        return 0
+    finally:
+        conn.close()
+
+
+def release_t0_project_leases(
+    db_path: Path,
+    projects: Iterable[tuple[str, str]],
+    *,
+    worker_id: str | None = None,
+) -> int:
+    """Release project lease(s) immediately upon completion or worker preemption."""
+    db_path = Path(db_path)
+    pairs = [(str(r).strip(), str(p or "").strip("/")) for r, p in projects if r and str(r).strip()]
+    if not pairs or not db_path.is_file():
+        return 0
+    w_id = (worker_id or "").strip()
+    conn = _connect_rw(db_path)
+    released = 0
+    try:
+        for repo, pr in pairs:
+            if w_id:
+                cur = conn.execute(
+                    "DELETE FROM t0_project_leases WHERE repo = ? AND project_root = ? AND lease_key = '' AND worker_id = ?",
+                    (repo, pr, w_id),
+                )
+            else:
+                cur = conn.execute(
+                    "DELETE FROM t0_project_leases WHERE repo = ? AND project_root = ? AND lease_key = ''",
+                    (repo, pr),
+                )
+            released += int(cur.rowcount or 0)
+        conn.commit()
+        return released
+    except sqlite3.Error:
+        return released
     finally:
         conn.close()
 
@@ -3305,6 +3486,420 @@ def _project_rel_path(repo_rel_path: str, project_root: str) -> str:
     return norm[len(prefix) :] if norm.startswith(prefix) else norm
 
 
+def build_project_dag_waves(
+    eligible_files: list[dict[str, Any]],
+    *,
+    uncached_mod_names: set[str] | None = None,
+    allowed_target_mods: set[str] | None = None,
+    shard_count: int = 1,
+    min_shard_wave_mods: int = 256,
+    max_narrow_batch: int = 512,
+) -> list[dict[str, Any]]:
+    """Deterministically partition a project's eligible DAG into GCS-synced waves + parallel leaf wave.
+
+    Properties:
+      - Every module in `in_deg == 0` (no local eligible module imports it) goes to the final
+        `"leaves"` wave, sharded across `shard_count` VMs with ZERO GCS upload or cross-VM sync.
+      - Internal modules (`in_deg > 0`) that are ancestors of any uncached target module are
+        grouped by `cone_depth` ascending:
+          * Wide depth levels (`>= min_shard_wave_mods`): `"parallel"` wave split deterministically
+            across all `shard_count` VMs (`blake2b(mod) % shard_count`).
+          * Narrow consecutive depth levels (`< min_shard_wave_mods`): coalesced up to
+            `max_narrow_batch` into a `"single"` wave built by `owner = wave_id % shard_count`.
+      - All shards compute the bit-for-bit identical wave schedule from the same `audit_repo_directory`
+        output with zero central coordinator round-trips.
+    """
+    k = max(1, int(shard_count))
+    mod_depth: dict[str, int] = {}
+    mod_imports: dict[str, list[str]] = {}
+    all_mods: set[str] = set()
+    for f in eligible_files:
+        mn = str(f.get("module_name") or "").strip()
+        if not mn:
+            continue
+        if allowed_target_mods is not None and mn not in allowed_target_mods:
+            continue
+        all_mods.add(mn)
+        d = int(f.get("cone_depth") or 0)
+        if mn not in mod_depth or d < mod_depth[mn]:
+            mod_depth[mn] = d
+        imps = [str(im).strip() for im in (f.get("imports") or []) if str(im).strip()]
+        if mn not in mod_imports:
+            mod_imports[mn] = imps
+        else:
+            existing = set(mod_imports[mn])
+            for im in imps:
+                if im not in existing:
+                    mod_imports[mn].append(im)
+                    existing.add(im)
+
+    if not all_mods:
+        return []
+
+    # Determine the exact ancestor closure of uncached target modules so already-verified
+    # leaf modules are never built, while already-verified internal ancestors needed by
+    # uncached descendants are built once in their depth wave and shared via GCS.
+    if uncached_mod_names is not None:
+        needed_mods: set[str] = set()
+        stack = [m for m in uncached_mod_names if m in all_mods]
+        while stack:
+            cur = stack.pop()
+            if cur in needed_mods:
+                continue
+            needed_mods.add(cur)
+            for im in mod_imports.get(cur, ()):
+                if im in all_mods and im not in needed_mods:
+                    stack.append(im)
+    else:
+        needed_mods = set(all_mods)
+
+    if not needed_mods:
+        return []
+
+    in_deg: dict[str, int] = {m: 0 for m in needed_mods}
+    for m in needed_mods:
+        for im in mod_imports.get(m, ()):
+            if im in in_deg and im != m:
+                in_deg[im] += 1
+
+    internal_by_depth: dict[int, list[str]] = {}
+    leaf_mods: list[str] = []
+    for m in sorted(needed_mods):
+        if in_deg[m] > 0:
+            internal_by_depth.setdefault(mod_depth.get(m, 0), []).append(m)
+        else:
+            if uncached_mod_names is None or m in uncached_mod_names:
+                leaf_mods.append(m)
+
+    def _shard_mods(mods: list[str]) -> list[list[str]]:
+        buckets: list[list[str]] = [[] for _ in range(k)]
+        for m in sorted(mods):
+            b = int(hashlib.blake2b(m.encode("utf-8"), digest_size=4).hexdigest(), 16) % k
+            buckets[b].append(m)
+        return buckets
+
+    waves: list[dict[str, Any]] = []
+    narrow_buf: list[str] = []
+    narrow_depths: list[int] = []
+
+    def _flush_narrow() -> None:
+        if not narrow_buf:
+            return
+        wid = len(waves)
+        waves.append(
+            {
+                "wave_id": wid,
+                "kind": "single",
+                "depths": list(narrow_depths),
+                "owner": wid % k,
+                "mods": list(narrow_buf),
+            }
+        )
+        narrow_buf.clear()
+        narrow_depths.clear()
+
+    eff_min_wide = max(k * 4, int(min_shard_wave_mods))
+    eff_max_narrow = max(64, int(max_narrow_batch))
+    for d in sorted(internal_by_depth.keys()):
+        mods_d = sorted(internal_by_depth[d])
+        if k > 1 and len(mods_d) >= eff_min_wide:
+            _flush_narrow()
+            wid = len(waves)
+            waves.append(
+                {
+                    "wave_id": wid,
+                    "kind": "parallel",
+                    "depths": [d],
+                    "shards": _shard_mods(mods_d),
+                }
+            )
+        else:
+            if narrow_buf and (len(narrow_buf) + len(mods_d) > eff_max_narrow):
+                _flush_narrow()
+            narrow_buf.extend(mods_d)
+            narrow_depths.append(d)
+    _flush_narrow()
+
+    if leaf_mods:
+        # Sort leaves by depth ascending within each shard for locality
+        leaf_buckets: list[list[str]] = [[] for _ in range(k)]
+        for m in sorted(leaf_mods, key=lambda x: (mod_depth.get(x, 0), x)):
+            b = int(hashlib.blake2b(m.encode("utf-8"), digest_size=4).hexdigest(), 16) % k
+            leaf_buckets[b].append(m)
+        waves.append(
+            {
+                "wave_id": len(waves),
+                "kind": "leaves",
+                "depths": [],
+                "shards": leaf_buckets,
+            }
+        )
+    return waves
+
+
+def _project_wave_cache_prefix(
+    gcs_base_uri: str,
+    *,
+    full_name: str,
+    project_root: str,
+    head_sha: str,
+    lean_toolchain: str,
+    mathlib_rev: str | None,
+) -> str:
+    base = gcs_base_uri.strip().rstrip("/")
+    slug = re.sub(r"[^A-Za-z0-9._-]+", "_", f"{full_name}__{project_root or 'root'}").strip("_")[:72] or "proj"
+    sig = hashlib.sha256(
+        f"{full_name}|{project_root}|{head_sha}|{lean_toolchain}|{mathlib_rev or ''}".encode("utf-8")
+    ).hexdigest()[:16]
+    plat = f"{platform.system().lower()}-{platform.machine().lower()}"
+    return f"{base}/project-waves/v1/{plat}/{slug}__{head_sha[:12] or 'head'}__{sig}"
+
+
+def _find_gcs_storage_cli() -> tuple[str, str] | None:
+    env = _build_env()
+    for name in ("gcloud", "gsutil"):
+        found = shutil.which(name, path=env.get("PATH"))
+        if found:
+            return name, found
+    return None
+
+
+def _gcs_wave_exists(obj_uri: str, *, timeout_s: float = 15.0) -> bool:
+    cli = _find_gcs_storage_cli()
+    if cli is None:
+        return False
+    kind, bin_path = cli
+    cmd = (
+        [bin_path, "storage", "objects", "describe", obj_uri, "--format=value(size)"]
+        if kind == "gcloud"
+        else [bin_path, "-q", "stat", obj_uri]
+    )
+    try:
+        proc = subprocess.run(cmd, env=_build_env(), capture_output=True, text=True, timeout=timeout_s)
+        return proc.returncode == 0
+    except Exception:
+        return False
+
+
+def _collect_wave_artifact_rel_paths(proj_dir: Path, mod_names: list[str]) -> list[str]:
+    """Collect relative paths under `.lake/build` for modules that have complete `.olean` + `.trace`."""
+    from .t0_pools import _DEP_BUILD_IR_SUFFIXES, _DEP_BUILD_LIB_SUFFIXES
+
+    rel_paths: list[str] = []
+    seen: set[str] = set()
+    lib_bases = (
+        (Path(".lake") / "build" / "lib" / "lean", Path(".lake") / "build" / "ir"),
+        (Path(".lake") / "build" / "lib", Path(".lake") / "build" / "ir"),
+    )
+    for mn in mod_names:
+        parts = [p for p in mn.split(".") if p]
+        if not parts:
+            continue
+        mod_rel = Path(*parts)
+        for lib_base, ir_base in lib_bases:
+            trace_rel = lib_base / mod_rel.with_suffix(".trace")
+            olean_rel = lib_base / mod_rel.with_suffix(".olean")
+            if (proj_dir / trace_rel).is_file() and (proj_dir / olean_rel).is_file():
+                for suf in _DEP_BUILD_LIB_SUFFIXES:
+                    cand_rel = lib_base / (str(mod_rel) + suf)
+                    cand_abs = proj_dir / cand_rel
+                    if cand_abs.is_file() and not cand_abs.is_symlink():
+                        s = cand_rel.as_posix()
+                        if s not in seen:
+                            seen.add(s)
+                            rel_paths.append(s)
+                for suf in _DEP_BUILD_IR_SUFFIXES:
+                    cand_rel = ir_base / (str(mod_rel) + suf)
+                    cand_abs = proj_dir / cand_rel
+                    if cand_abs.is_file() and not cand_abs.is_symlink():
+                        s = cand_rel.as_posix()
+                        if s not in seen:
+                            seen.add(s)
+                            rel_paths.append(s)
+                break
+    return rel_paths
+
+
+def _upload_project_wave_tarball(
+    proj_dir: Path,
+    *,
+    mod_names: list[str],
+    clean_mods: set[str],
+    obj_uri: str,
+    timeout_s: float = 180.0,
+) -> tuple[bool, int, str]:
+    """Pack wave `.lake/build` artifacts + clean-module manifest into a `.tar.zst` and upload to GCS."""
+    cli = _find_gcs_storage_cli()
+    if cli is None:
+        return False, 0, "no gcloud/gsutil binary available"
+    kind, bin_path = cli
+    rel_paths = _collect_wave_artifact_rel_paths(proj_dir, mod_names)
+    zstd_bin = shutil.which("zstd", path=_build_env().get("PATH"))
+    manifest_name = ".gigalean_wave_manifest.json"
+    manifest_path = proj_dir / manifest_name
+    manifest_doc = {
+        "schema": "gigalean-wave-v1",
+        "module_count": len(mod_names),
+        "artifact_files": len(rel_paths),
+        "clean_mods": sorted(clean_mods),
+        "uploaded_at_utc": utcnow_iso(),
+    }
+    try:
+        manifest_path.write_text(json.dumps(manifest_doc, separators=(",", ":")), encoding="utf-8")
+        all_rel = [manifest_name, *rel_paths]
+        with tempfile.TemporaryDirectory(prefix="gigalean_wave_up_") as td:
+            td_p = Path(td)
+            files_list = td_p / "files.txt"
+            files_list.write_text("\n".join(all_rel) + "\n", encoding="utf-8")
+            archive_path = td_p / ("wave.tar.zst" if zstd_bin else "wave.tar.gz")
+            if zstd_bin:
+                tar_cmd = [
+                    "tar",
+                    "-C",
+                    str(proj_dir),
+                    "-T",
+                    str(files_list),
+                    "-cf",
+                    "-",
+                ]
+                p_tar = subprocess.Popen(tar_cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+                p_zst = subprocess.Popen(
+                    [zstd_bin, "-T0", "-1", "-q", "-f", "-o", str(archive_path)],
+                    stdin=p_tar.stdout,
+                    stderr=subprocess.PIPE,
+                )
+                assert p_tar.stdout is not None
+                p_tar.stdout.close()
+                _, z_err = p_zst.communicate(timeout=timeout_s)
+                _, t_err = p_tar.communicate(timeout=30.0)
+                if p_tar.returncode != 0 or p_zst.returncode != 0:
+                    return False, len(rel_paths), f"tar/zstd pack failed: {(t_err + z_err).decode('utf-8', errors='replace')[:240]}"
+            else:
+                proc = subprocess.run(
+                    [
+                        "tar",
+                        "-C",
+                        str(proj_dir),
+                        "-T",
+                        str(files_list),
+                        "-czf",
+                        str(archive_path),
+                    ],
+                    capture_output=True,
+                    text=True,
+                    timeout=timeout_s,
+                )
+                if proc.returncode != 0:
+                    return False, len(rel_paths), f"tar pack failed: {(proc.stderr or '')[:240]}"
+            up_cmd = (
+                [bin_path, "storage", "cp", "--quiet", str(archive_path), obj_uri]
+                if kind == "gcloud"
+                else [bin_path, "-q", "cp", str(archive_path), obj_uri]
+            )
+            up_proc = subprocess.run(up_cmd, env=_build_env(), capture_output=True, text=True, timeout=timeout_s)
+            if up_proc.returncode != 0:
+                return False, len(rel_paths), f"gcs upload failed: {(up_proc.stderr or up_proc.stdout)[:240]}"
+            return True, len(rel_paths), ""
+    except Exception as exc:
+        return False, len(rel_paths), str(exc)[:240]
+    finally:
+        try:
+            manifest_path.unlink(missing_ok=True)
+        except OSError:
+            pass
+
+
+def _download_and_extract_project_wave_tarball(
+    proj_dir: Path,
+    *,
+    obj_uri: str,
+    allowed_clean_mods: set[str],
+    timeout_s: float = 180.0,
+) -> tuple[bool, int, set[str], str]:
+    """Download a peer shard's wave `.tar.zst`, validate zero symlinks/traversal, and merge into `.lake/build`."""
+    cli = _find_gcs_storage_cli()
+    if cli is None:
+        return False, 0, set(), "no gcloud/gsutil binary available"
+    kind, bin_path = cli
+    zstd_bin = shutil.which("zstd", path=_build_env().get("PATH"))
+    with tempfile.TemporaryDirectory(prefix="gigalean_wave_dl_") as td:
+        td_p = Path(td)
+        archive_path = td_p / "wave.archive"
+        stage_dir = td_p / "stage"
+        stage_dir.mkdir(parents=True, exist_ok=True)
+        dl_cmd = (
+            [bin_path, "storage", "cp", "--quiet", obj_uri, str(archive_path)]
+            if kind == "gcloud"
+            else [bin_path, "-q", "cp", obj_uri, str(archive_path)]
+        )
+        try:
+            dl_proc = subprocess.run(dl_cmd, env=_build_env(), capture_output=True, text=True, timeout=timeout_s)
+            if dl_proc.returncode != 0:
+                return False, 0, set(), (dl_proc.stderr or dl_proc.stdout or "download failed")[:240]
+            # Detect zstd magic (28 b5 2f fd) vs gzip
+            magic = archive_path.read_bytes()[:4]
+            if magic == b"\x28\xb5\x2f\xfd" and zstd_bin:
+                p_zst = subprocess.Popen([zstd_bin, "-dc", str(archive_path)], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+                p_tar = subprocess.Popen(
+                    ["tar", "--no-same-owner", "--no-same-permissions", "-C", str(stage_dir), "-xf", "-"],
+                    stdin=p_zst.stdout,
+                    stderr=subprocess.PIPE,
+                )
+                assert p_zst.stdout is not None
+                p_zst.stdout.close()
+                _, t_err = p_tar.communicate(timeout=timeout_s)
+                _, z_err = p_zst.communicate(timeout=30.0)
+                if p_zst.returncode != 0 or p_tar.returncode != 0:
+                    return False, 0, set(), f"extract failed: {(z_err + t_err).decode('utf-8', errors='replace')[:240]}"
+            else:
+                ex_proc = subprocess.run(
+                    ["tar", "--no-same-owner", "--no-same-permissions", "-C", str(stage_dir), "-xzf", str(archive_path)],
+                    capture_output=True,
+                    text=True,
+                    timeout=timeout_s,
+                )
+                if ex_proc.returncode != 0:
+                    return False, 0, set(), f"gzip extract failed: {(ex_proc.stderr or '')[:240]}"
+
+            # Fail-closed validation: forbid symlinks and any path outside `.lake/build` or manifest
+            stage_res = stage_dir.resolve()
+            moved = 0
+            peer_clean: set[str] = set()
+            manifest_file = stage_res / ".gigalean_wave_manifest.json"
+            if manifest_file.is_file() and not manifest_file.is_symlink():
+                try:
+                    mdoc = json.loads(manifest_file.read_text(encoding="utf-8"))
+                    if isinstance(mdoc, dict) and isinstance(mdoc.get("clean_mods"), list):
+                        peer_clean = {str(m) for m in mdoc["clean_mods"] if str(m) in allowed_clean_mods}
+                except Exception:
+                    peer_clean = set()
+
+            stage_build = stage_res / ".lake" / "build"
+            if stage_build.is_dir() and not stage_build.is_symlink():
+                for dirpath, dirnames, filenames in os.walk(stage_build, followlinks=False):
+                    dp = Path(dirpath)
+                    for dn in dirnames:
+                        if (dp / dn).is_symlink():
+                            return False, 0, set(), f"symlink dir rejected in wave archive: {dn}"
+                    rel_dir = dp.relative_to(stage_res)
+                    dst_dir = proj_dir / rel_dir
+                    dst_dir.mkdir(parents=True, exist_ok=True)
+                    for fn in filenames:
+                        src_f = dp / fn
+                        if src_f.is_symlink() or not src_f.is_file():
+                            return False, 0, set(), f"symlink/non-file rejected in wave archive: {fn}"
+                        dst_f = dst_dir / fn
+                        if not dst_f.exists():
+                            try:
+                                os.replace(src_f, dst_f)
+                            except OSError:
+                                shutil.copy2(src_f, dst_f)
+                            moved += 1
+            return True, moved, peer_clean, ""
+        except Exception as exc:
+            return False, 0, set(), str(exc)[:240]
+
+
 def verify_lake_project_t0(
     repo_dir: Path,
     *,
@@ -3328,6 +3923,10 @@ def verify_lake_project_t0(
     build_chunk_size: int | None = None,
     on_chunk_receipts: Callable[[list[dict[str, Any]]], None] | None = None,
     stop_event: threading.Event | None = None,
+    preverified_cone_hashes: set[str] | None = None,
+    module_shard_index: int | None = None,
+    module_shard_count: int = 1,
+    project_cache_gcs_uri: str | None = None,
 ) -> dict[str, Any]:
     """Run T0 kernel verification on one Lake project inside `repo_dir` and record per-cone receipts.
 
@@ -3462,8 +4061,10 @@ def verify_lake_project_t0(
     if not eligible_files:
         return _finish("t0_cached", cached_cnt=0, error_summary="no t0_eligible files in project")
 
-    # Gate 2: Content-addressed cone cache short-circuit!
+    # Gate 2: Content-addressed cone cache short-circuit (local + optional remote preverified set)!
     already_verified = get_verified_cone_hashes(t0_db_path, (f["cone_sha256"] for f in eligible_files))
+    if preverified_cone_hashes:
+        already_verified |= {str(h) for h in preverified_cone_hashes if h}
     uncached_eligible = [f for f in eligible_files if f["cone_sha256"] not in already_verified]
     cached_cnt = len(eligible_files) - len(uncached_eligible)
     if not uncached_eligible:
@@ -3845,7 +4446,7 @@ def verify_lake_project_t0(
 
             Returns `(all_rows, verified_rows, verified_cnt, rejected_cnt, receipt_blake3, err_summary, sig_fatal)`.
             """
-            audit_script = proj_dir / "_gigalean_t0_audit.lean"
+            audit_script = proj_dir / f"_gigalean_t0_audit_{os.getpid()}_{threading.get_ident()}.lean"
             b_mod_names = list(dict.fromkeys(mn for _, mn, _ in batch_files))
             b_audit_results: dict[str, dict[str, Any]] = {}
             b_audit_err = ""
@@ -3863,6 +4464,71 @@ def verify_lake_project_t0(
                 audit_deadline = time.perf_counter() + audit_budget_s
                 max_subprocs = max(32, len(b_mod_names) * 2 + 8)
                 subproc_runs = 0
+
+                # Parallelize the initial wave of independent kernel-audit batches across multiple
+                # subprocesses so large chunks (1024-4096 modules) audit in seconds instead of stalling
+                # a 64-128 vCPU machine on 1 core. Any conflicting batch falls back to serial binary split.
+                eff_audit_par = min(
+                    8,
+                    max(1, (int(lean_num_threads) if lean_num_threads else int(os.cpu_count() or 4)) // 4),
+                )
+                if len(pending_batches) > 1 and eff_audit_par > 1:
+                    init_wave = list(pending_batches)
+                    pending_batches.clear()
+                    rem_budget_s = max(30.0, audit_deadline - time.perf_counter())
+                    init_timeout = max(120.0, min(240.0, rem_budget_s))
+
+                    def _run_one_audit(a_batch: list[str]) -> tuple[list[str], dict[str, dict[str, Any]], str, bool, str, int]:
+                        try:
+                            ap = _run_offline_bwrap_command(
+                                ["lake", "env", "lean", "--run", audit_script.name, *a_batch],
+                                proj_dir=proj_dir,
+                                bwrap_ok=bwrap_ok,
+                                elan_home=elan_home,
+                                lean_num_threads=min(4, int(lean_num_threads)) if lean_num_threads else 4,
+                                timeout_s=init_timeout,
+                                toolchain=tc_norm,
+                                writable_root=bwrap_writable_root,
+                            )
+                            parsed = _parse_kernel_audit_output(ap.stdout)
+                            c_mod, n_split, s_err = _parse_kernel_audit_signals(ap.stdout)
+                            if not parsed and not s_err:
+                                s_err = (ap.stderr.strip() or ap.stdout.strip() or "kernel audit returned no output")[:500]
+                            return a_batch, parsed, c_mod, n_split, s_err, ap.returncode
+                        except subprocess.TimeoutExpired as exc:
+                            p_out = exc.stdout.decode("utf-8", errors="replace") if isinstance(exc.stdout, bytes) else (exc.stdout or "")
+                            return a_batch, _parse_kernel_audit_output(p_out), "", False, "lane2 kernel axiom audit timed out", -1
+
+                    with ThreadPoolExecutor(max_workers=min(eff_audit_par, len(init_wave))) as a_pool:
+                        for a_batch, parsed, c_mod, n_split, s_err, rc in a_pool.map(
+                            lambda item: _run_one_audit(item[0]), init_wave
+                        ):
+                            subproc_runs += 1
+                            if parsed:
+                                b_audit_results.update(parsed)
+                            if n_split and len(a_batch) > 1:
+                                rem_mods = [m for m in a_batch if m not in b_audit_results]
+                                if len(rem_mods) == 1:
+                                    pending_batches.append((rem_mods, 0))
+                                elif len(rem_mods) > 1:
+                                    if c_mod and c_mod in rem_mods:
+                                        pending_batches.append(([c_mod], 1))
+                                        pending_batches.append(([m for m in rem_mods if m != c_mod], 1))
+                                    else:
+                                        mid = len(rem_mods) // 2
+                                        pending_batches.append((rem_mods[:mid], 0))
+                                        pending_batches.append((rem_mods[mid:], 0))
+                                if s_err and not b_audit_err:
+                                    b_audit_err = s_err[:500]
+                            elif not parsed and rc != 0 and len(a_batch) > 1:
+                                mid = len(a_batch) // 2
+                                pending_batches.append((a_batch[:mid], 0))
+                                pending_batches.append((a_batch[mid:], 0))
+                                if s_err and not b_audit_err:
+                                    b_audit_err = s_err[:500]
+                            elif not parsed and s_err and not b_audit_err:
+                                b_audit_err = s_err[:500]
+
                 while pending_batches:
                     if subproc_runs >= max_subprocs:
                         if not b_audit_err:
@@ -4130,7 +4796,13 @@ def verify_lake_project_t0(
         # multi-hour repos persist verified cones every chunk without losing progress on preemption).
         build_timed_out = False
         build_proc: subprocess.CompletedProcess[str] | None = None
-        chunked_mode = len(target_mods) > eff_chunk_size
+        eff_mod_shards = max(1, int(module_shard_count))
+        wave_fanout_active = (
+            eff_mod_shards > 1
+            and module_shard_index is not None
+            and 0 <= int(module_shard_index) < eff_mod_shards
+        )
+        chunked_mode = wave_fanout_active or (len(target_mods) > eff_chunk_size)
         streaming_enabled = chunked_mode and (on_chunk_receipts is not None)
         chunked_partial = False
         attempted_mods: set[str] = set()
@@ -4352,83 +5024,105 @@ def verify_lake_project_t0(
                         for fm in files_m:
                             stream_pending_files.append((fm, m, ol))
 
-            def _flush_stream_pending(*, force: bool = False) -> None:
+            flush_pool = ThreadPoolExecutor(max_workers=1) if streaming_enabled else None
+            pending_flush_fut: Future[None] | None = None
+
+            def _wait_pending_flush() -> None:
+                nonlocal pending_flush_fut
+                if pending_flush_fut is not None:
+                    fut = pending_flush_fut
+                    pending_flush_fut = None
+                    fut.result()
+
+            def _flush_stream_pending(*, force: bool = False, wait: bool = False) -> None:
                 nonlocal stream_verified_cnt, stream_rejected_cnt, stream_last_rcpt, stream_last_err, stream_sig_fatal
-                if not streaming_enabled or not stream_pending_files:
+                nonlocal pending_flush_fut
+                if not streaming_enabled:
+                    return
+                if not stream_pending_files:
+                    if wait:
+                        _wait_pending_flush()
                     return
                 if not force and len(stream_pending_files) < eff_chunk_size:
+                    if wait:
+                        _wait_pending_flush()
+                    return
+                _wait_pending_flush()
+                if stream_sig_fatal is not None:
                     return
                 to_flush = list(stream_pending_files)
                 stream_pending_files.clear()
                 stream_processed_mods.update(stream_pending_mods)
                 stream_pending_mods.clear()
-                b_all, b_ver, v_d, r_d, b_rcpt, b_err, sig_fatal = _audit_and_sign_batch(
-                    to_flush,
-                    audited_clean_mods=stream_audited_clean,
-                )
-                if sig_fatal:
-                    stream_sig_fatal = (b_rcpt, b_err)
-                    return
-                if persist and b_all:
-                    init_t0_receipts_db(t0_db_path)
-                    record_cone_receipts(t0_db_path, b_all)
-                stream_verified_cnt += v_d
-                stream_rejected_cnt += r_d
-                if b_rcpt:
-                    stream_last_rcpt = b_rcpt
-                if b_err and not stream_last_err:
-                    stream_last_err = b_err
-                if b_ver and on_chunk_receipts is not None:
-                    try:
-                        on_chunk_receipts(b_ver)
-                    except Exception:
-                        pass
 
-            for chunk_off in range(0, len(target_mods), eff_chunk_size):
-                if stop_event is not None and stop_event.is_set():
-                    chunked_partial = True
-                    break
-                if stream_sig_fatal is not None:
-                    break
-                rem_build = build_deadline - time.perf_counter()
-                if rem_build <= 5.0:
-                    build_timed_out = True
-                    chunked_partial = True
-                    break
-                raw_chunk = target_mods[chunk_off : chunk_off + eff_chunk_size]
-                pending_chunk = [m for m in raw_chunk if _locate_built_olean(proj_dir, m) is None]
-                if not pending_chunk:
-                    if streaming_enabled:
-                        _harvest_chunk_built(raw_chunk)
-                        _flush_stream_pending(force=False)
-                    continue
-                attempted_mods.update(pending_chunk)
-                chunk_cmd = ["lake", "build", *(["--offline"] if use_offline_flag else []), *pending_chunk]
-                try:
-                    c_proc = _run_offline_bwrap_command(
-                        chunk_cmd,
-                        proj_dir=proj_dir,
-                        bwrap_ok=bwrap_ok,
-                        elan_home=elan_home,
-                        lean_num_threads=lean_num_threads,
-                        timeout_s=max(10.0, rem_build),
-                        toolchain=tc_norm,
-                        header_snapshots=(active_snapshots if use_snaps_chunk else None),
-                        snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
-                        writable_root=bwrap_writable_root,
+                def _do_flush(batch_to_run: list[tuple[dict[str, Any], str, Path]]) -> None:
+                    nonlocal stream_verified_cnt, stream_rejected_cnt, stream_last_rcpt, stream_last_err, stream_sig_fatal
+                    b_all, b_ver, v_d, r_d, b_rcpt, b_err, sig_fatal = _audit_and_sign_batch(
+                        batch_to_run,
+                        audited_clean_mods=stream_audited_clean,
                     )
-                    build_proc = c_proc
-                    c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
-                    if c_proc.returncode != 0 and use_offline_flag and _is_offline_flag_unsupported(c_out):
-                        use_offline_flag = False
-                        rem_retry = max(10.0, build_deadline - time.perf_counter())
+                    if sig_fatal:
+                        stream_sig_fatal = (b_rcpt, b_err)
+                        return
+                    if persist and b_all:
+                        init_t0_receipts_db(t0_db_path)
+                        record_cone_receipts(t0_db_path, b_all)
+                    stream_verified_cnt += v_d
+                    stream_rejected_cnt += r_d
+                    if b_rcpt:
+                        stream_last_rcpt = b_rcpt
+                    if b_err and not stream_last_err:
+                        stream_last_err = b_err
+                    if b_ver and on_chunk_receipts is not None:
+                        try:
+                            on_chunk_receipts(b_ver)
+                        except Exception:
+                            pass
+
+                if flush_pool is not None and not wait:
+                    pending_flush_fut = flush_pool.submit(_do_flush, to_flush)
+                else:
+                    _do_flush(to_flush)
+
+            def _run_build_chunks(
+                mod_seq: list[str],
+                *,
+                sync_flush_at_end: bool = False,
+            ) -> bool:
+                """Build `mod_seq` in `eff_chunk_size` batches with overlapped streaming audit.
+
+                Returns True if completed without fatal stop/timeout, False if interrupted.
+                """
+                nonlocal build_proc, build_timed_out, chunked_partial, use_offline_flag, use_snaps_chunk
+                nonlocal consecutive_zero_progress, snap_stats
+                for chunk_off in range(0, len(mod_seq), eff_chunk_size):
+                    if stop_event is not None and stop_event.is_set():
+                        chunked_partial = True
+                        return False
+                    if stream_sig_fatal is not None:
+                        return False
+                    rem_build = build_deadline - time.perf_counter()
+                    if rem_build <= 5.0:
+                        build_timed_out = True
+                        chunked_partial = True
+                        return False
+                    raw_chunk = mod_seq[chunk_off : chunk_off + eff_chunk_size]
+                    pending_chunk = [m for m in raw_chunk if _locate_built_olean(proj_dir, m) is None]
+                    if not pending_chunk:
+                        if streaming_enabled:
+                            _harvest_chunk_built(raw_chunk)
+                            _flush_stream_pending(force=False, wait=False)
+                        continue
+                    attempted_mods.update(pending_chunk)
+                    chunk_cmd = ["lake", "build", *(["--offline"] if use_offline_flag else []), *pending_chunk]
+                    try:
                         c_proc = _run_offline_bwrap_command(
-                            ["lake", "build", *pending_chunk],
+                            chunk_cmd,
                             proj_dir=proj_dir,
                             bwrap_ok=bwrap_ok,
                             elan_home=elan_home,
                             lean_num_threads=lean_num_threads,
-                            timeout_s=rem_retry,
+                            timeout_s=max(10.0, rem_build),
                             toolchain=tc_norm,
                             header_snapshots=(active_snapshots if use_snaps_chunk else None),
                             snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
@@ -4436,155 +5130,388 @@ def verify_lake_project_t0(
                         )
                         build_proc = c_proc
                         c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
-                    elif c_proc.returncode != 0 and _needs_reconfigure_err(c_out):
-                        rem_retry = max(10.0, build_deadline - time.perf_counter())
-                        c_proc = _run_offline_bwrap_command(
-                            ["lake", "build", "-R", *(["--offline"] if use_offline_flag else []), *pending_chunk],
-                            proj_dir=proj_dir,
-                            bwrap_ok=bwrap_ok,
-                            elan_home=elan_home,
-                            lean_num_threads=lean_num_threads,
-                            timeout_s=rem_retry,
-                            toolchain=tc_norm,
-                            header_snapshots=(active_snapshots if use_snaps_chunk else None),
-                            snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
-                            writable_root=bwrap_writable_root,
-                        )
-                        build_proc = c_proc
-                        c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
-                    elif c_proc.returncode != 0 and _is_unknown_target_err(c_out):
-                        if not any(_locate_built_olean(proj_dir, m) is not None for m in pending_chunk):
-                            kept_chunk = list(pending_chunk)
-                            for _strip_round in range(12):
-                                next_chunk = _filter_unknown_targets(kept_chunk, c_out)
-                                if not next_chunk or len(next_chunk) >= len(kept_chunk):
-                                    kept_chunk = []
+                        if c_proc.returncode != 0 and use_offline_flag and _is_offline_flag_unsupported(c_out):
+                            use_offline_flag = False
+                            rem_retry = max(10.0, build_deadline - time.perf_counter())
+                            c_proc = _run_offline_bwrap_command(
+                                ["lake", "build", *pending_chunk],
+                                proj_dir=proj_dir,
+                                bwrap_ok=bwrap_ok,
+                                elan_home=elan_home,
+                                lean_num_threads=lean_num_threads,
+                                timeout_s=rem_retry,
+                                toolchain=tc_norm,
+                                header_snapshots=(active_snapshots if use_snaps_chunk else None),
+                                snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                                writable_root=bwrap_writable_root,
+                            )
+                            build_proc = c_proc
+                            c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
+                        elif c_proc.returncode != 0 and _needs_reconfigure_err(c_out):
+                            rem_retry = max(10.0, build_deadline - time.perf_counter())
+                            c_proc = _run_offline_bwrap_command(
+                                ["lake", "build", "-R", *(["--offline"] if use_offline_flag else []), *pending_chunk],
+                                proj_dir=proj_dir,
+                                bwrap_ok=bwrap_ok,
+                                elan_home=elan_home,
+                                lean_num_threads=lean_num_threads,
+                                timeout_s=rem_retry,
+                                toolchain=tc_norm,
+                                header_snapshots=(active_snapshots if use_snaps_chunk else None),
+                                snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                                writable_root=bwrap_writable_root,
+                            )
+                            build_proc = c_proc
+                            c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
+                        elif c_proc.returncode != 0 and _is_unknown_target_err(c_out):
+                            if not any(_locate_built_olean(proj_dir, m) is not None for m in pending_chunk):
+                                kept_chunk = list(pending_chunk)
+                                for _strip_round in range(12):
+                                    next_chunk = _filter_unknown_targets(kept_chunk, c_out)
+                                    if not next_chunk or len(next_chunk) >= len(kept_chunk):
+                                        kept_chunk = []
+                                        break
+                                    kept_chunk = next_chunk
+                                    rem_retry = max(10.0, build_deadline - time.perf_counter())
+                                    c_proc = _run_offline_bwrap_command(
+                                        ["lake", "build", *(["--offline"] if use_offline_flag else []), *kept_chunk],
+                                        proj_dir=proj_dir,
+                                        bwrap_ok=bwrap_ok,
+                                        elan_home=elan_home,
+                                        lean_num_threads=lean_num_threads,
+                                        timeout_s=rem_retry,
+                                        toolchain=tc_norm,
+                                        header_snapshots=(active_snapshots if use_snaps_chunk else None),
+                                        snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                                        writable_root=bwrap_writable_root,
+                                    )
+                                    build_proc = c_proc
+                                    c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
+                                    if c_proc.returncode == 0 or not _is_unknown_target_err(c_out):
+                                        break
+                                if (
+                                    c_proc.returncode != 0
+                                    and _is_unknown_target_err(c_out)
+                                    and chunk_off == 0
+                                    and not wave_fanout_active
+                                    and not any(_locate_built_olean(proj_dir, m) is not None for m in pending_chunk)
+                                ):
+                                    rem_retry = max(10.0, build_deadline - time.perf_counter())
+                                    c_proc = _run_offline_bwrap_command(
+                                        ["lake", "build", *(["--offline"] if use_offline_flag else [])],
+                                        proj_dir=proj_dir,
+                                        bwrap_ok=bwrap_ok,
+                                        elan_home=elan_home,
+                                        lean_num_threads=lean_num_threads,
+                                        timeout_s=rem_retry,
+                                        toolchain=tc_norm,
+                                        header_snapshots=(active_snapshots if use_snaps_chunk else None),
+                                        snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                                        writable_root=bwrap_writable_root,
+                                    )
+                                    build_proc = c_proc
                                     break
-                                kept_chunk = next_chunk
-                                rem_retry = max(10.0, build_deadline - time.perf_counter())
-                                c_proc = _run_offline_bwrap_command(
-                                    ["lake", "build", *(["--offline"] if use_offline_flag else []), *kept_chunk],
-                                    proj_dir=proj_dir,
-                                    bwrap_ok=bwrap_ok,
-                                    elan_home=elan_home,
-                                    lean_num_threads=lean_num_threads,
-                                    timeout_s=rem_retry,
-                                    toolchain=tc_norm,
-                                    header_snapshots=(active_snapshots if use_snaps_chunk else None),
-                                    snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
-                                    writable_root=bwrap_writable_root,
+
+                        if (
+                            dep_descs
+                            and dep_seed_stats.get("seeded_modules", 0) > 0
+                            and c_proc.returncode != 0
+                            and "read-only file system" in c_out.lower()
+                            and not any(_locate_built_olean(proj_dir, m) is not None for m in pending_chunk)
+                        ):
+                            for desc in dep_descs:
+                                shutil.rmtree(Path(desc["lake_dir"]) / "build", ignore_errors=True)
+                            dep_seed_stats["seeded_modules"] = 0
+                            rem_retry = max(10.0, build_deadline - time.perf_counter())
+                            c_proc = _run_offline_bwrap_command(
+                                ["lake", "build", *(["--offline"] if use_offline_flag else []), *pending_chunk],
+                                proj_dir=proj_dir,
+                                bwrap_ok=bwrap_ok,
+                                elan_home=elan_home,
+                                lean_num_threads=lean_num_threads,
+                                timeout_s=rem_retry,
+                                toolchain=tc_norm,
+                                header_snapshots=(active_snapshots if use_snaps_chunk else None),
+                                snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
+                                writable_root=bwrap_writable_root,
+                            )
+                            build_proc = c_proc
+                            c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
+
+                        if (
+                            use_snaps_chunk
+                            and snap_stats.get("hits", 0) > 0
+                            and c_proc.returncode != 0
+                            and (
+                                "incr-load" in c_out.lower()
+                                or "snapshot" in c_out.lower()
+                                or (chunk_off == 0 and not any(_locate_built_olean(proj_dir, m) is not None for m in pending_chunk))
+                            )
+                        ):
+                            use_snaps_chunk = False
+                            snap_stats = {"hits": 0, "misses": 0}
+                            rem_retry = max(10.0, build_deadline - time.perf_counter())
+                            c_proc = _run_offline_bwrap_command(
+                                ["lake", "build", *(["--offline"] if use_offline_flag else []), *pending_chunk],
+                                proj_dir=proj_dir,
+                                bwrap_ok=bwrap_ok,
+                                elan_home=elan_home,
+                                lean_num_threads=lean_num_threads,
+                                timeout_s=rem_retry,
+                                toolchain=tc_norm,
+                                header_snapshots=None,
+                                writable_root=bwrap_writable_root,
+                            )
+                            build_proc = c_proc
+
+                        newly_built = sum(1 for m in pending_chunk if _locate_built_olean(proj_dir, m) is not None)
+                        if streaming_enabled:
+                            _harvest_chunk_built(raw_chunk)
+                            _flush_stream_pending(force=False, wait=False)
+                            if stream_sig_fatal is not None:
+                                return False
+                        if newly_built > 0 or c_proc.returncode == 0:
+                            consecutive_zero_progress = 0
+                        else:
+                            consecutive_zero_progress += 1
+                            if consecutive_zero_progress >= max_zero_progress:
+                                chunked_partial = (chunk_off + eff_chunk_size) < len(mod_seq)
+                                return False
+                    except subprocess.TimeoutExpired:
+                        if streaming_enabled:
+                            _harvest_chunk_built(raw_chunk)
+                        build_timed_out = True
+                        chunked_partial = True
+                        return False
+                if sync_flush_at_end and streaming_enabled:
+                    _flush_stream_pending(force=True, wait=True)
+                return True
+
+            try:
+                if wave_fanout_active:
+                    assert module_shard_index is not None
+                    sh_idx = int(module_shard_index)
+                    gcs_base = (
+                        (project_cache_gcs_uri or "").strip()
+                        or (os.environ.get("GIGALEAN_T0_PROJECT_CACHE_GCS_URI") or "").strip()
+                        or (os.environ.get("GIGALEAN_T0_POOL_GCS_URI") or "").strip()
+                    )
+                    wave_prefix = (
+                        _project_wave_cache_prefix(
+                            gcs_base,
+                            full_name=full_name,
+                            project_root=pr_norm,
+                            head_sha=eff_sha,
+                            lean_toolchain=tc_norm,
+                            mathlib_rev=effective_mrev,
+                        )
+                        if gcs_base
+                        else ""
+                    )
+                    try:
+                        min_wide_mods = max(
+                            eff_mod_shards * 4,
+                            int(os.environ.get("GIGALEAN_T0_WAVE_MIN_SHARD_MODS", "256")),
+                        )
+                    except ValueError:
+                        min_wide_mods = 256
+                    try:
+                        wave_wait_sec = max(
+                            30.0,
+                            float(os.environ.get("GIGALEAN_T0_WAVE_WAIT_SEC", "420")),
+                        )
+                    except ValueError:
+                        wave_wait_sec = 420.0
+
+                    all_elig_mod_names = {
+                        str(f.get("module_name") or "").strip()
+                        for f in eligible_files
+                        if str(f.get("module_name") or "").strip()
+                    }
+                    allowed_tmods = (
+                        {
+                            mn
+                            for mn in all_elig_mod_names
+                            if any(mn == r or mn.startswith(r + ".") for r in declared_roots)
+                        }
+                        if declared_roots
+                        else all_elig_mod_names
+                    )
+                    if not allowed_tmods:
+                        allowed_tmods = all_elig_mod_names
+
+                    waves = build_project_dag_waves(
+                        eligible_files,
+                        uncached_mod_names=set(target_mods),
+                        allowed_target_mods=allowed_tmods,
+                        shard_count=eff_mod_shards,
+                        min_shard_wave_mods=min_wide_mods,
+                    )
+                    print(
+                        f"[t0-wave] {full_name} ({pr_norm or '.'}) shard {sh_idx}/{eff_mod_shards}: "
+                        f"{len(waves)} waves (gcs={'on' if wave_prefix else 'off'})",
+                        flush=True,
+                    )
+
+                    def _pull_peer_wave(peer_uri: str, label: str) -> None:
+                        if not peer_uri:
+                            return
+                        t_w0 = time.monotonic()
+                        while True:
+                            if stop_event is not None and stop_event.is_set():
+                                return
+                            if time.perf_counter() >= build_deadline - 10.0:
+                                return
+                            if _gcs_wave_exists(peer_uri):
+                                ok_dl, n_mv, peer_clean, dl_err = _download_and_extract_project_wave_tarball(
+                                    proj_dir,
+                                    obj_uri=peer_uri,
+                                    allowed_clean_mods=all_elig_mod_names,
                                 )
-                                build_proc = c_proc
-                                c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
-                                if c_proc.returncode == 0 or not _is_unknown_target_err(c_out):
-                                    break
-                            if (
-                                c_proc.returncode != 0
-                                and _is_unknown_target_err(c_out)
-                                and chunk_off == 0
-                                and not any(_locate_built_olean(proj_dir, m) is not None for m in pending_chunk)
-                            ):
-                                rem_retry = max(10.0, build_deadline - time.perf_counter())
-                                c_proc = _run_offline_bwrap_command(
-                                    ["lake", "build", *(["--offline"] if use_offline_flag else [])],
-                                    proj_dir=proj_dir,
-                                    bwrap_ok=bwrap_ok,
-                                    elan_home=elan_home,
-                                    lean_num_threads=lean_num_threads,
-                                    timeout_s=rem_retry,
-                                    toolchain=tc_norm,
-                                    header_snapshots=(active_snapshots if use_snaps_chunk else None),
-                                    snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
-                                    writable_root=bwrap_writable_root,
+                                if ok_dl:
+                                    stream_audited_clean.update(peer_clean)
+                                    print(
+                                        f"[t0-wave] {full_name} s{sh_idx}: pulled {label} "
+                                        f"({n_mv} files, {len(peer_clean)} clean mods, {time.monotonic() - t_w0:.1f}s)",
+                                        flush=True,
+                                    )
+                                    return
+                                print(f"[t0-wave] WARN {label} download failed: {dl_err}", flush=True)
+                                return
+                            if time.monotonic() - t_w0 >= wave_wait_sec:
+                                print(
+                                    f"[t0-wave] WARN timed out after {int(wave_wait_sec)}s waiting for {label}; "
+                                    f"continuing (Lake will build any needed deps locally).",
+                                    flush=True,
                                 )
-                                build_proc = c_proc
-                                break
+                                return
+                            time.sleep(5.0)
 
-                    if (
-                        dep_descs
-                        and dep_seed_stats.get("seeded_modules", 0) > 0
-                        and c_proc.returncode != 0
-                        and "read-only file system" in c_out.lower()
-                        and not any(_locate_built_olean(proj_dir, m) is not None for m in pending_chunk)
-                    ):
-                        for desc in dep_descs:
-                            shutil.rmtree(Path(desc["lake_dir"]) / "build", ignore_errors=True)
-                        dep_seed_stats["seeded_modules"] = 0
-                        rem_retry = max(10.0, build_deadline - time.perf_counter())
-                        c_proc = _run_offline_bwrap_command(
-                            ["lake", "build", *(["--offline"] if use_offline_flag else []), *pending_chunk],
-                            proj_dir=proj_dir,
-                            bwrap_ok=bwrap_ok,
-                            elan_home=elan_home,
-                            lean_num_threads=lean_num_threads,
-                            timeout_s=rem_retry,
-                            toolchain=tc_norm,
-                            header_snapshots=(active_snapshots if use_snaps_chunk else None),
-                            snapshot_stats_out=(snap_stats if use_snaps_chunk else None),
-                            writable_root=bwrap_writable_root,
-                        )
-                        build_proc = c_proc
-                        c_out = (c_proc.stderr or "") + "\n" + (c_proc.stdout or "")
-
-                    if (
-                        use_snaps_chunk
-                        and snap_stats.get("hits", 0) > 0
-                        and c_proc.returncode != 0
-                        and (
-                            "incr-load" in c_out.lower()
-                            or "snapshot" in c_out.lower()
-                            or (chunk_off == 0 and not any(_locate_built_olean(proj_dir, m) is not None for m in pending_chunk))
-                        )
-                    ):
-                        use_snaps_chunk = False
-                        snap_stats = {"hits": 0, "misses": 0}
-                        rem_retry = max(10.0, build_deadline - time.perf_counter())
-                        c_proc = _run_offline_bwrap_command(
-                            ["lake", "build", *(["--offline"] if use_offline_flag else []), *pending_chunk],
-                            proj_dir=proj_dir,
-                            bwrap_ok=bwrap_ok,
-                            elan_home=elan_home,
-                            lean_num_threads=lean_num_threads,
-                            timeout_s=rem_retry,
-                            toolchain=tc_norm,
-                            header_snapshots=None,
-                            writable_root=bwrap_writable_root,
-                        )
-                        build_proc = c_proc
-
-                    newly_built = sum(1 for m in pending_chunk if _locate_built_olean(proj_dir, m) is not None)
-                    if streaming_enabled:
-                        _harvest_chunk_built(raw_chunk)
-                        _flush_stream_pending(force=False)
-                        if stream_sig_fatal is not None:
+                    for wave in waves:
+                        if stop_event is not None and stop_event.is_set():
+                            chunked_partial = True
                             break
-                    if newly_built > 0 or c_proc.returncode == 0:
-                        consecutive_zero_progress = 0
-                    else:
-                        consecutive_zero_progress += 1
-                        if consecutive_zero_progress >= max_zero_progress:
-                            chunked_partial = (chunk_off + eff_chunk_size) < len(target_mods)
+                        if stream_sig_fatal is not None or time.perf_counter() >= build_deadline - 10.0:
                             break
-                except subprocess.TimeoutExpired:
-                    if streaming_enabled:
-                        _harvest_chunk_built(raw_chunk)
-                    build_timed_out = True
-                    chunked_partial = True
-                    break
-
-            if streaming_enabled and stream_sig_fatal is None:
-                if (len(uncached_eligible) <= 10000 or not stream_any_built) and not (stop_event is not None and stop_event.is_set()):
-                    for f in uncached_eligible:
-                        mn = str(f.get("module_name") or "").strip()
-                        if not mn or mn in stream_processed_mods or mn in stream_pending_mods:
+                        wid = int(wave["wave_id"])
+                        wkind = str(wave["kind"])
+                        if wkind == "leaves":
+                            my_leaves = list(wave["shards"][sh_idx])
+                            if my_leaves:
+                                print(
+                                    f"[t0-wave] {full_name} s{sh_idx}: final parallel leaf wave "
+                                    f"({len(my_leaves)} modules, zero GCS sync)",
+                                    flush=True,
+                                )
+                                _run_build_chunks(my_leaves, sync_flush_at_end=True)
                             continue
-                        ol = _locate_built_olean(proj_dir, mn)
-                        if ol is not None:
-                            stream_pending_mods.add(mn)
-                            stream_any_built = True
-                            for fm in uncached_by_mod.get(mn, [f]):
-                                stream_pending_files.append((fm, mn, ol))
-                _flush_stream_pending(force=True)
+
+                        if wkind == "single":
+                            owner = int(wave["owner"])
+                            w_mods = list(wave["mods"])
+                            single_uri = f"{wave_prefix}/w{wid:04d}/single.tar.zst" if wave_prefix else ""
+                            if single_uri and _gcs_wave_exists(single_uri):
+                                _pull_peer_wave(single_uri, f"w{wid}/single(cached)")
+                                continue
+                            if owner == sh_idx:
+                                ok_w = _run_build_chunks(w_mods, sync_flush_at_end=True)
+                                if single_uri and ok_w:
+                                    w_clean = {
+                                        m
+                                        for m in w_mods
+                                        if m in stream_audited_clean or m in verified_cached_mods
+                                    }
+                                    ok_up, n_up, up_err = _upload_project_wave_tarball(
+                                        proj_dir,
+                                        mod_names=w_mods,
+                                        clean_mods=w_clean,
+                                        obj_uri=single_uri,
+                                    )
+                                    if ok_up:
+                                        print(
+                                            f"[t0-wave] {full_name} s{sh_idx}: uploaded w{wid}/single "
+                                            f"({len(w_mods)} mods, {n_up} files)",
+                                            flush=True,
+                                        )
+                                    else:
+                                        print(f"[t0-wave] WARN upload w{wid}/single failed: {up_err}", flush=True)
+                            else:
+                                _pull_peer_wave(single_uri, f"w{wid}/single(s{owner})")
+                            continue
+
+                        if wkind == "parallel":
+                            my_mods = list(wave["shards"][sh_idx])
+                            my_uri = (
+                                f"{wave_prefix}/w{wid:04d}/s{sh_idx:02d}_of_{eff_mod_shards:02d}.tar.zst"
+                                if wave_prefix
+                                else ""
+                            )
+                            need_uncached = any(m in uncached_by_mod for m in my_mods)
+                            if my_uri and not need_uncached and _gcs_wave_exists(my_uri):
+                                _pull_peer_wave(my_uri, f"w{wid}/s{sh_idx}(cached)")
+                            elif my_mods:
+                                ok_w = _run_build_chunks(my_mods, sync_flush_at_end=True)
+                                if my_uri and ok_w:
+                                    w_clean = {
+                                        m
+                                        for m in my_mods
+                                        if m in stream_audited_clean or m in verified_cached_mods
+                                    }
+                                    ok_up, n_up, up_err = _upload_project_wave_tarball(
+                                        proj_dir,
+                                        mod_names=my_mods,
+                                        clean_mods=w_clean,
+                                        obj_uri=my_uri,
+                                    )
+                                    if ok_up:
+                                        print(
+                                            f"[t0-wave] {full_name} s{sh_idx}: uploaded w{wid}/s{sh_idx} "
+                                            f"(d={wave['depths']}, {len(my_mods)} mods, {n_up} files)",
+                                            flush=True,
+                                        )
+                                    else:
+                                        print(f"[t0-wave] WARN upload w{wid}/s{sh_idx} failed: {up_err}", flush=True)
+                            elif my_uri:
+                                _upload_project_wave_tarball(
+                                    proj_dir,
+                                    mod_names=[],
+                                    clean_mods=set(),
+                                    obj_uri=my_uri,
+                                )
+
+                            if wave_prefix:
+                                for peer_idx in range(eff_mod_shards):
+                                    if peer_idx == sh_idx or not wave["shards"][peer_idx]:
+                                        continue
+                                    peer_uri = f"{wave_prefix}/w{wid:04d}/s{peer_idx:02d}_of_{eff_mod_shards:02d}.tar.zst"
+                                    _pull_peer_wave(peer_uri, f"w{wid}/s{peer_idx}")
+                else:
+                    _run_build_chunks(target_mods, sync_flush_at_end=False)
+
+                if streaming_enabled and stream_sig_fatal is None:
+                    _wait_pending_flush()
+                    if (
+                        not wave_fanout_active
+                        and (len(uncached_eligible) <= 10000 or not stream_any_built)
+                        and not (stop_event is not None and stop_event.is_set())
+                    ):
+                        for f in uncached_eligible:
+                            mn = str(f.get("module_name") or "").strip()
+                            if not mn or mn in stream_processed_mods or mn in stream_pending_mods:
+                                continue
+                            ol = _locate_built_olean(proj_dir, mn)
+                            if ol is not None:
+                                stream_pending_mods.add(mn)
+                                stream_any_built = True
+                                for fm in uncached_by_mod.get(mn, [f]):
+                                    stream_pending_files.append((fm, mn, ol))
+                    _flush_stream_pending(force=True, wait=True)
+            finally:
+                try:
+                    _wait_pending_flush()
+                finally:
+                    if flush_pool is not None:
+                        flush_pool.shutdown(wait=True)
 
         if streaming_enabled:
             if stream_sig_fatal is not None:
@@ -4654,7 +5581,7 @@ def verify_lake_project_t0(
                 build_err_tail = f"partial timeout after {int(timeout_s)}s"
             elif build_proc is not None:
                 build_err_tail = (build_proc.stderr.strip() or build_proc.stdout.strip())[-300:]
-            skip_unattempted_rows = (chunked_partial or len(uncached_eligible) > 10000) and stream_verified_cnt > 0
+            skip_unattempted_rows = wave_fanout_active or ((chunked_partial or len(uncached_eligible) > 10000) and stream_verified_cnt > 0)
             for f in uncached_eligible:
                 mn = str(f.get("module_name") or "").strip()
                 if mn and mn in stream_processed_mods:
