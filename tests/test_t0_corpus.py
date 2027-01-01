@@ -888,3 +888,32 @@ def test_t0_queue_swr_cache_and_repos_metadata_cache(
     q5 = rt.t0_queue_cached(limit=8)
     assert q5 == [{"repo": "org/call_3"}]
     assert calls["n"] == 3
+
+
+def test_cone_lookup_query_plans_use_primary_key_not_status_scan(tmp_path: Path) -> None:
+    """Prevent SQLite query-planner regression where `status = 't0_verified' AND cone_sha256 IN (...)`
+    scans the entire `idx_t0_cone_status_tc` index instead of seeking PRIMARY KEY `cone_sha256`.
+    """
+    import sqlite3
+
+    t0_db = tmp_path / "t0.db"
+    init_t0_receipts_db(t0_db)
+    con = sqlite3.connect(str(t0_db))
+    try:
+        plan_in = con.execute(
+            "EXPLAIN QUERY PLAN SELECT cone_sha256, lane, kernel_engine FROM t0_cone_receipts WHERE cone_sha256 IN (?, ?) AND +status = 't0_verified'",
+            ("a" * 64, "b" * 64),
+        ).fetchall()
+        plan_in_txt = " ".join(str(r[-1]) for r in plan_in)
+        assert "idx_t0_cone_status_tc" not in plan_in_txt
+        assert "cone_sha256=?" in plan_in_txt
+
+        plan_delta = con.execute(
+            "EXPLAIN QUERY PLAN SELECT rowid, cone_sha256 FROM t0_cone_receipts WHERE rowid > ? AND +status = 't0_verified'",
+            (10,),
+        ).fetchall()
+        plan_delta_txt = " ".join(str(r[-1]) for r in plan_delta)
+        assert "idx_t0_cone_status_tc" not in plan_delta_txt
+        assert "rowid>?" in plan_delta_txt
+    finally:
+        con.close()

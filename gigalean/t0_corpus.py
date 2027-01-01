@@ -1510,7 +1510,7 @@ def get_verified_cone_hashes(db_path: Path, cone_hashes: Iterable[str]) -> set[s
             chunk = uniq[i : i + 500]
             ph = ",".join("?" for _ in chunk)
             for (c_hash,) in conn.execute(
-                f"SELECT cone_sha256 FROM t0_cone_receipts WHERE status = 't0_verified' AND cone_sha256 IN ({ph})",
+                f"SELECT cone_sha256 FROM t0_cone_receipts WHERE cone_sha256 IN ({ph}) AND +status = 't0_verified'",
                 chunk,
             ).fetchall():
                 found.add(str(c_hash))
@@ -1782,7 +1782,7 @@ def lookup_files_assurance(
                         f"""
                         SELECT cone_sha256, lane, kernel_engine
                         FROM t0_cone_receipts
-                        WHERE status = 't0_verified' AND cone_sha256 IN ({ph})
+                        WHERE cone_sha256 IN ({ph}) AND +status = 't0_verified'
                         """,
                         chunk,
                     ).fetchall():
