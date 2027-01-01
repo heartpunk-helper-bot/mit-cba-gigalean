@@ -758,6 +758,7 @@ class GigaLeanProfileStore:
         self.db_path = Path(db_path).resolve() if db_path else _default_db_path(self.repo_root)
         self.db_path.parent.mkdir(parents=True, exist_ok=True)
         self._repo_cache: dict[str, dict[str, Any]] | None = None
+        self._decl_counts_cache: dict[str, int] | None = None
         self._paper_by_id: dict[str, list[dict[str, Any]]] | None = None
         self._init_schema()
         self._schedule_seed()
@@ -965,6 +966,40 @@ class GigaLeanProfileStore:
             self._repo_cache = {r["full_name"]: r for r in doc.get("repositories", [])}
         return self._repo_cache
 
+    def _decl_counts_map(self) -> dict[str, int]:
+        if self._decl_counts_cache is None:
+            out: dict[str, int] = {}
+            manifest = read_json(self.repo_root / "index" / "decls_manifest.json", {}) or {}
+            for r in manifest.get("repositories") or []:
+                rname = str(r.get("repo") or "")
+                dc = int(r.get("decl_count") or 0)
+                if rname and dc > 0:
+                    out[rname] = dc
+            self._decl_counts_cache = out
+        return self._decl_counts_cache
+
+    def _decl_count_for_repo(
+        self,
+        rname: str,
+        rmeta: dict[str, Any] | None = None,
+        conn: sqlite3.Connection | None = None,
+    ) -> int:
+        if not rname:
+            return 0
+        if rmeta is None:
+            rmeta = self._repo_map().get(rname)
+        dc = int((rmeta or {}).get("total_decls") or (rmeta or {}).get("decl_count") or 0)
+        if dc <= 0:
+            dc = int(self._decl_counts_map().get(rname, 0))
+        if dc <= 0 and conn is not None:
+            row = conn.execute(
+                "SELECT MAX(decl_count) FROM proof_attributions WHERE repo = ? AND path = ''",
+                (rname,),
+            ).fetchone()
+            if row and row[0]:
+                dc = int(row[0] or 0)
+        return dc
+
     def _papers_by_id(self) -> dict[str, list[dict[str, Any]]]:
         if self._paper_by_id is None:
             out: dict[str, list[dict[str, Any]]] = {}
@@ -993,7 +1028,7 @@ class GigaLeanProfileStore:
         seed_doc = read_json(self.repo_root / "api" / "profiles.json", {}) or {}
         seeded_profiles = seed_doc.get("profiles") or []
         sig = (
-            f"{seed_doc.get('generated_at_utc', '')}:"
+            f"v2:{seed_doc.get('generated_at_utc', '')}:"
             f"{seed_doc.get('profile_count', len(seeded_profiles))}:"
             f"{seed_doc.get('attribution_count', 0)}"
         )
@@ -1066,19 +1101,28 @@ class GigaLeanProfileStore:
                     (handle, owner, owner, f"https://github.com/{owner}", now),
                 )
                 for r in rlist:
+                    rname = r["full_name"]
+                    dc = self._decl_count_for_repo(rname, r)
                     conn.execute(
                         """
                         INSERT OR IGNORE INTO proof_attributions
                           (profile_handle, role, repo, path, paper_id, file_count, decl_count, verified, evidence, updated_at)
-                        VALUES (?, 'repo_owner', ?, '', '', ?, 0, 1, 'GitHub repository owner', ?)
+                        VALUES (?, 'repo_owner', ?, '', '', ?, ?, 1, 'GitHub repository owner', ?)
                         """,
-                        (handle, r["full_name"], int(r.get("formal_files") or 0), now),
+                        (handle, rname, int(r.get("formal_files") or 0), dc, now),
                     )
 
     def import_snapshot(self, profiles_list: list[dict[str, Any]]) -> int:
         """Upsert pre-built researcher profiles from a snapshot list without overwriting user-claimed data."""
         now = utcnow_iso()
         count = 0
+        repo_stats: dict[str, tuple[int, int]] = {}
+        owner_attrs: dict[str, list[dict[str, Any]]] = {}
+        for rname, rmeta in self._repo_map().items():
+            fc = int(rmeta.get("formal_files") or 0)
+            dc = self._decl_count_for_repo(rname, rmeta)
+            if fc > 0 or dc > 0:
+                repo_stats[rname] = (fc, dc)
         with self._connect() as conn:
             for item in profiles_list:
                 handle = normalize_handle(item.get("handle") or "")
@@ -1189,6 +1233,23 @@ class GigaLeanProfileStore:
                         role = "contributor" if role == "contributor" else "formalizer"
                         if role not in VALID_ROLES:
                             role = "formalizer"
+                    repo_name = str(attr.get("repo") or "")
+                    attr_path = str(attr.get("path") or "")
+                    attr_fc = int(attr.get("file_count") or 0)
+                    attr_dc = int(attr.get("decl_count") or 0)
+                    if repo_name and not attr_path:
+                        prev_fc, prev_dc = repo_stats.get(repo_name, (0, 0))
+                        repo_stats[repo_name] = (max(prev_fc, attr_fc), max(prev_dc, attr_dc))
+                        if role == "repo_owner" and "/" in repo_name:
+                            owner_low = repo_name.split("/", 1)[0].lower()
+                            owner_attrs.setdefault(owner_low, []).append(
+                                {
+                                    "repo": repo_name,
+                                    "file_count": max(prev_fc, attr_fc),
+                                    "decl_count": max(prev_dc, attr_dc),
+                                    "evidence": str(attr.get("evidence") or f"GitHub owner @{repo_name.split('/', 1)[0]}"),
+                                }
+                            )
                     conn.execute(
                         """
                         INSERT INTO proof_attributions
@@ -1204,17 +1265,65 @@ class GigaLeanProfileStore:
                         (
                             handle,
                             role,
-                            str(attr.get("repo") or ""),
-                            str(attr.get("path") or ""),
+                            repo_name,
+                            attr_path,
                             str(attr.get("paper_id") or ""),
-                            int(attr.get("file_count") or 0),
-                            int(attr.get("decl_count") or 0),
+                            attr_fc,
+                            attr_dc,
                             int(bool(attr.get("verified", False))),
                             str(attr.get("evidence") or ""),
                             now,
                         ),
                     )
                 count += 1
+
+            # Propagate snapshot repo_owner attributions to claimed profiles that connected
+            # the repo owner's GitHub login under a different custom GigaLean handle (e.g. @ooutwire -> github:dbccpage).
+            if owner_attrs:
+                claimed_gh = conn.execute(
+                    """
+                    SELECT ca.profile_handle, LOWER(ca.external_handle) AS gh_low, ca.verified
+                    FROM connected_accounts ca
+                    JOIN profiles p ON p.handle = ca.profile_handle
+                    WHERE ca.provider = 'github' AND ca.external_handle != '' AND p.claimed = 1
+                    """
+                ).fetchall()
+                for cg in claimed_gh:
+                    ph = cg["profile_handle"]
+                    gh_low = cg["gh_low"]
+                    if ph == gh_low:
+                        continue
+                    for oattr in owner_attrs.get(gh_low) or []:
+                        fc_val, dc_val = repo_stats.get(
+                            oattr["repo"], (int(oattr["file_count"]), int(oattr["decl_count"]))
+                        )
+                        conn.execute(
+                            """
+                            INSERT INTO proof_attributions
+                              (profile_handle, role, repo, path, paper_id, file_count, decl_count, verified, evidence, updated_at)
+                            VALUES (?, 'repo_owner', ?, '', '', ?, ?, ?, ?, ?)
+                            ON CONFLICT(profile_handle, role, repo, path, paper_id) DO UPDATE SET
+                              file_count = MAX(proof_attributions.file_count, excluded.file_count),
+                              decl_count = MAX(proof_attributions.decl_count, excluded.decl_count),
+                              verified = MAX(proof_attributions.verified, excluded.verified),
+                              updated_at = excluded.updated_at
+                            """,
+                            (ph, oattr["repo"], fc_val, dc_val, int(bool(cg["verified"])), oattr["evidence"], now),
+                        )
+
+            # Backfill fresh file_count and decl_count across ALL repo-level attributions
+            # (keeps claimed custom-handle profiles in sync with latest repo/decl snapshots).
+            for rname, (fc_val, dc_val) in repo_stats.items():
+                conn.execute(
+                    """
+                    UPDATE proof_attributions
+                    SET file_count = MAX(file_count, ?),
+                        decl_count = MAX(decl_count, ?),
+                        updated_at = CASE WHEN file_count < ? OR decl_count < ? THEN ? ELSE updated_at END
+                    WHERE repo = ? AND path = ''
+                    """,
+                    (fc_val, dc_val, fc_val, dc_val, now, rname),
+                )
         return count
 
     def _hydrate_profile_row(self, conn: sqlite3.Connection, row: sqlite3.Row, *, include_details: bool = False) -> dict[str, Any]:
@@ -1255,8 +1364,11 @@ class GigaLeanProfileStore:
             fc = int(a["file_count"] or 0)
             dc = int(a["decl_count"] or 0)
             rmeta = repo_map.get(rname) if rname else None
-            if rmeta and fc == 0:
-                fc = int(rmeta.get("formal_files") or 0)
+            if not a["path"] and rname:
+                if fc == 0 and rmeta:
+                    fc = int(rmeta.get("formal_files") or 0)
+                if dc == 0:
+                    dc = self._decl_count_for_repo(rname, rmeta, conn=conn)
             if rname:
                 if rname not in repo_entries:
                     repo_entries[rname] = {
@@ -1278,6 +1390,12 @@ class GigaLeanProfileStore:
                 else:
                     if role not in repo_entries[rname]["roles"]:
                         repo_entries[rname]["roles"].append(role)
+                    if fc > repo_entries[rname]["file_count"]:
+                        total_files += fc - repo_entries[rname]["file_count"]
+                        repo_entries[rname]["file_count"] = fc
+                    if dc > repo_entries[rname]["decl_count"]:
+                        total_decls += dc - repo_entries[rname]["decl_count"]
+                        repo_entries[rname]["decl_count"] = dc
                     repo_entries[rname]["verified"] = repo_entries[rname]["verified"] or bool(a["verified"])
             if pid:
                 if pid not in paper_entries:
@@ -1395,10 +1513,37 @@ class GigaLeanProfileStore:
             return None
         with self._connect() as conn:
             row = conn.execute("SELECT * FROM profiles WHERE handle = ?", (norm,)).fetchone()
+            if row and not int(row["claimed"] or 0) and (row["entity_type"] or "researcher") == "researcher":
+                # If an unclaimed auto-generated researcher profile is superseded by a claimed
+                # researcher profile that connected this GitHub login, resolve to the claimed profile.
+                claimed_alias = conn.execute(
+                    """
+                    SELECT p2.*
+                    FROM connected_accounts ca
+                    JOIN profiles p2 ON p2.handle = ca.profile_handle
+                    WHERE ca.provider = 'github'
+                      AND LOWER(ca.external_handle) = LOWER(?)
+                      AND p2.claimed = 1
+                      AND p2.entity_type = 'researcher'
+                      AND p2.handle != ?
+                    ORDER BY ca.verified DESC, p2.updated_at DESC
+                    LIMIT 1
+                    """,
+                    (row["handle"], row["handle"]),
+                ).fetchone()
+                if claimed_alias:
+                    row = claimed_alias
             if not row:
                 # Also try lookup by connected external handle (e.g. github login or alphaxiv handle)
                 acc = conn.execute(
-                    "SELECT profile_handle FROM connected_accounts WHERE LOWER(external_handle) = ? LIMIT 1",
+                    """
+                    SELECT ca.profile_handle
+                    FROM connected_accounts ca
+                    JOIN profiles p ON p.handle = ca.profile_handle
+                    WHERE LOWER(ca.external_handle) = ?
+                    ORDER BY p.claimed DESC, ca.verified DESC
+                    LIMIT 1
+                    """,
                     (norm,),
                 ).fetchone()
                 if acc:
@@ -1430,8 +1575,24 @@ class GigaLeanProfileStore:
         limit = max(1, min(200, int(limit)))
         offset = max(0, int(offset))
 
+        shadow_filter = """
+            AND NOT (
+                p.claimed = 0
+                AND p.entity_type = 'researcher'
+                AND LOWER(p.handle) IN (
+                    SELECT LOWER(ca_s.external_handle)
+                    FROM connected_accounts ca_s
+                    JOIN profiles p_s ON p_s.handle = ca_s.profile_handle
+                    WHERE ca_s.provider = 'github'
+                      AND ca_s.external_handle != ''
+                      AND p_s.claimed = 1
+                      AND p_s.entity_type = 'researcher'
+                )
+            )
+        """
+
         with self._connect() as conn:
-            sql = """
+            sql = f"""
                 SELECT
                     p.*,
                     COALESCE((SELECT SUM(sub.fc) FROM (SELECT MAX(file_count) AS fc FROM proof_attributions WHERE profile_handle = p.handle AND repo != '' GROUP BY repo) sub), 0) AS total_files,
@@ -1441,6 +1602,7 @@ class GigaLeanProfileStore:
                     (SELECT COUNT(*) FROM follows WHERE following_handle = p.handle) AS total_followers
                 FROM profiles p
                 WHERE 1=1
+                {shadow_filter}
             """
             params: list[Any] = []
             if entity_type and entity_type in ("researcher", "lab", "org"):
@@ -1485,13 +1647,15 @@ class GigaLeanProfileStore:
             items = [self._hydrate_profile_row(conn, r, include_details=False) for r in rows]
 
             stats_row = conn.execute(
-                """
+                f"""
                 SELECT
                     COUNT(*) AS total_profiles,
-                    SUM(CASE WHEN claimed = 1 THEN 1 ELSE 0 END) AS claimed_profiles,
+                    SUM(CASE WHEN p.claimed = 1 THEN 1 ELSE 0 END) AS claimed_profiles,
                     (SELECT COUNT(*) FROM proof_attributions) AS total_attributions,
                     (SELECT COUNT(*) FROM follows) AS total_follows
-                FROM profiles
+                FROM profiles p
+                WHERE 1=1
+                {shadow_filter}
                 """
             ).fetchone()
 
@@ -1685,7 +1849,7 @@ class GigaLeanProfileStore:
         discovered_avatar = ""
         discovered_website = ""
         discovered_metrics: dict[str, Any] = {}
-        matched_repos: list[tuple[str, str, int, int, str]] = []
+        matched_repos: list[tuple[str, str, int, int, int, str]] = []
         matched_papers: list[tuple[str, str, str, int, int, str]] = []
 
         with self._connect() as conn:
@@ -1744,7 +1908,14 @@ class GigaLeanProfileStore:
                         owner = rname.split("/")[0].lower()
                         if owner == gh_low and int(rmeta.get("formal_files") or 0) > 0:
                             matched_repos.append(
-                                (rname, "repo_owner", int(rmeta.get("formal_files") or 0), gh_verified, f"GitHub owner @{gh_login}")
+                                (
+                                    rname,
+                                    "repo_owner",
+                                    int(rmeta.get("formal_files") or 0),
+                                    self._decl_count_for_repo(rname, rmeta),
+                                    gh_verified,
+                                    f"GitHub owner @{gh_login}",
+                                )
                             )
                             repo_matches += 1
                     log.append({"provider": "github", "handle": gh_login, "matched_repos": repo_matches, "enriched": bool(gh_meta)})
@@ -2096,31 +2267,41 @@ class GigaLeanProfileStore:
             )
 
             # Insert auto-matched proof attributions
-            for rname, role, fc, ver, ev in matched_repos:
+            for rname, role, fc, dc, ver, ev in matched_repos:
+                existing_stats = conn.execute(
+                    "SELECT MAX(file_count), MAX(decl_count) FROM proof_attributions WHERE repo = ? AND path = ''",
+                    (rname,),
+                ).fetchone()
+                if existing_stats:
+                    fc = max(fc, int(existing_stats[0] or 0))
+                    dc = max(dc, int(existing_stats[1] or 0))
                 conn.execute(
                     """
                     INSERT INTO proof_attributions
                       (profile_handle, role, repo, path, paper_id, file_count, decl_count, verified, evidence, updated_at)
-                    VALUES (?, ?, ?, '', '', ?, 0, ?, ?, ?)
+                    VALUES (?, ?, ?, '', '', ?, ?, ?, ?, ?)
                     ON CONFLICT(profile_handle, role, repo, path, paper_id) DO UPDATE SET
                       file_count=MAX(proof_attributions.file_count, excluded.file_count),
+                      decl_count=MAX(proof_attributions.decl_count, excluded.decl_count),
                       verified=MAX(proof_attributions.verified, excluded.verified),
                       updated_at=excluded.updated_at
                     """,
-                    (norm, role, rname, fc, ver, ev, now),
+                    (norm, role, rname, fc, dc, ver, ev, now),
                 )
             for pid, rname, role, fc, ver, ev in matched_papers:
+                p_dc = self._decl_count_for_repo(rname, conn=conn) if rname else 0
                 conn.execute(
                     """
                     INSERT INTO proof_attributions
                       (profile_handle, role, repo, path, paper_id, file_count, decl_count, verified, evidence, updated_at)
-                    VALUES (?, ?, ?, '', ?, ?, 0, ?, ?, ?)
+                    VALUES (?, ?, ?, '', ?, ?, ?, ?, ?, ?)
                     ON CONFLICT(profile_handle, role, repo, path, paper_id) DO UPDATE SET
                       file_count=MAX(proof_attributions.file_count, excluded.file_count),
+                      decl_count=MAX(proof_attributions.decl_count, excluded.decl_count),
                       verified=MAX(proof_attributions.verified, excluded.verified),
                       updated_at=excluded.updated_at
                     """,
-                    (norm, role, rname, pid, fc, ver, ev, now),
+                    (norm, role, rname, pid, fc, p_dc, ver, ev, now),
                 )
             # The session may have been revoked during a remote lookup before the first write.
             self._require_owner(conn, session_token, norm)
@@ -2150,11 +2331,14 @@ class GigaLeanProfileStore:
 
         rmeta = self._repo_map().get(repo) if repo else None
         fc = int((rmeta or {}).get("formal_files") or 0)
+        dc = self._decl_count_for_repo(repo, rmeta) if (repo and not path) else 0
         if paper_id and not repo:
             entries = self._papers_by_id().get(paper_id) or []
             if entries:
                 repo = str(entries[0].get("repo") or "")
                 fc = int(entries[0].get("file_count") or 0)
+                if repo and not path:
+                    dc = self._decl_count_for_repo(repo)
 
         now = utcnow_iso()
         with self._connect() as conn:
@@ -2163,6 +2347,15 @@ class GigaLeanProfileStore:
             row = conn.execute("SELECT handle FROM profiles WHERE handle = ?", (norm,)).fetchone()
             if not row:
                 return False, f"Profile @{norm} not found", None
+            # Backfill fresh repo-level counts from existing snapshot attributions if needed
+            if repo and not path:
+                existing_stats = conn.execute(
+                    "SELECT MAX(file_count), MAX(decl_count) FROM proof_attributions WHERE repo = ? AND path = ''",
+                    (repo,),
+                ).fetchone()
+                if existing_stats:
+                    fc = max(fc, int(existing_stats[0] or 0))
+                    dc = max(dc, int(existing_stats[1] or 0))
             # Check if connected GitHub matches repo owner for automatic verification
             verified = 0
             if repo:
@@ -2177,14 +2370,15 @@ class GigaLeanProfileStore:
                 """
                 INSERT INTO proof_attributions
                   (profile_handle, role, repo, path, paper_id, file_count, decl_count, verified, evidence, updated_at)
-                VALUES (?, ?, ?, ?, ?, ?, 0, ?, ?, ?)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 ON CONFLICT(profile_handle, role, repo, path, paper_id) DO UPDATE SET
                   file_count=MAX(proof_attributions.file_count, excluded.file_count),
+                  decl_count=MAX(proof_attributions.decl_count, excluded.decl_count),
                   verified=MAX(proof_attributions.verified, excluded.verified),
                   evidence=CASE WHEN excluded.evidence != '' THEN excluded.evidence ELSE proof_attributions.evidence END,
                   updated_at=excluded.updated_at
                 """,
-                (norm, role, repo, path, paper_id, fc, verified, evidence or "Researcher-claimed attribution", now),
+                (norm, role, repo, path, paper_id, fc, dc, verified, evidence or "Researcher-claimed attribution", now),
             )
         return True, "", self.get_profile(norm)
 
@@ -2320,7 +2514,20 @@ class GigaLeanProfileStore:
                        a.role, a.verified, a.evidence
                 FROM proof_attributions a
                 JOIN profiles p ON p.handle = a.profile_handle
-                WHERE {' OR '.join(clauses)}
+                WHERE ({' OR '.join(clauses)})
+                  AND NOT (
+                      p.claimed = 0
+                      AND p.entity_type = 'researcher'
+                      AND LOWER(p.handle) IN (
+                          SELECT LOWER(ca_s.external_handle)
+                          FROM connected_accounts ca_s
+                          JOIN profiles p_s ON p_s.handle = ca_s.profile_handle
+                          WHERE ca_s.provider = 'github'
+                            AND ca_s.external_handle != ''
+                            AND p_s.claimed = 1
+                            AND p_s.entity_type = 'researcher'
+                      )
+                  )
                 ORDER BY a.verified DESC, p.claimed DESC, p.handle ASC
                 """,
                 params,
@@ -2353,6 +2560,19 @@ class GigaLeanProfileStore:
                 FROM proof_attributions a
                 JOIN profiles p ON p.handle = a.profile_handle
                 WHERE a.repo != ''
+                  AND NOT (
+                      p.claimed = 0
+                      AND p.entity_type = 'researcher'
+                      AND LOWER(p.handle) IN (
+                          SELECT LOWER(ca_s.external_handle)
+                          FROM connected_accounts ca_s
+                          JOIN profiles p_s ON p_s.handle = ca_s.profile_handle
+                          WHERE ca_s.provider = 'github'
+                            AND ca_s.external_handle != ''
+                            AND p_s.claimed = 1
+                            AND p_s.entity_type = 'researcher'
+                      )
+                  )
                 ORDER BY a.verified DESC, p.claimed DESC, p.handle ASC
                 """
             ).fetchall()

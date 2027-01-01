@@ -221,3 +221,138 @@ def test_ensure_seeded_merges_updated_snapshot_without_overwriting_claimed(tmp_p
     assert newlab["display_name"] == "New Lab"
     assert newlab["bio"] == "Formal verification lab"
     assert len(newlab["attributions"]) == 1
+
+
+def test_claimed_custom_handle_gets_decls_syncs_stats_and_hides_unclaimed_shadow(tmp_path: Path):
+    api_dir = tmp_path / "api"
+    api_dir.mkdir(parents=True)
+    repos_doc = {
+        "repositories": [
+            {
+                "full_name": "dbccpage/omega_codex",
+                "formal_files": 228671,
+                "total_decls": 4758153,
+                "primary_domain": "tactics-meta-infrastructure",
+                "tier": "community-discovered",
+            }
+        ]
+    }
+    (api_dir / "repos.json").write_text(json.dumps(repos_doc), encoding="utf-8")
+    snap1 = {
+        "generated_at_utc": "2026-12-28T00:00:00Z",
+        "profile_count": 1,
+        "attribution_count": 1,
+        "profiles": [
+            {
+                "handle": "dbccpage",
+                "display_name": "Jeremy Carroll",
+                "entity_type": "researcher",
+                "claimed": False,
+                "verified_level": "unclaimed",
+                "connected_accounts": [
+                    {
+                        "provider": "github",
+                        "external_id": "dbccpage",
+                        "external_handle": "dbccpage",
+                        "external_url": "https://github.com/dbccpage",
+                        "verified": False,
+                    }
+                ],
+                "attributions": [
+                    {
+                        "role": "repo_owner",
+                        "repo": "dbccpage/omega_codex",
+                        "path": "",
+                        "paper_id": "",
+                        "file_count": 228671,
+                        "decl_count": 4758153,
+                        "verified": True,
+                        "evidence": "GitHub repository owner (@dbccpage)",
+                    }
+                ],
+            }
+        ],
+    }
+    (api_dir / "profiles.json").write_text(json.dumps(snap1), encoding="utf-8")
+
+    db_path = tmp_path / "profiles.db"
+    store = GigaLeanProfileStore(repo_root=tmp_path, db_path=db_path)
+    store.ensure_seeded()
+
+    ok, errs, claimed = store.create_or_claim_profile(
+        {
+            "handle": "ooutwire",
+            "display_name": "Jeremy Carroll",
+            "github": "dbccpage",
+            "bio": "Custom bio",
+        },
+        auto_enrich=False,
+    )
+    assert ok and not errs and claimed is not None
+    prof = claimed.get("profile", claimed)
+    # Claimed profile immediately receives both formal_files AND decl_count
+    assert prof["stats"]["formal_files"] == 228671
+    assert prof["stats"]["decl_count"] == 4758153
+
+    # Directory deduplicates unclaimed @dbccpage shadow profile once claimed @ooutwire links github:dbccpage
+    listed = store.list_profiles(sort="decls")
+    assert listed["total"] == 1
+    assert listed["summary"]["total_profiles"] == 1
+    assert [p["handle"] for p in listed["profiles"]] == ["ooutwire"]
+    assert listed["profiles"][0]["stats"]["decl_count"] == 4758153
+
+    # Direct lookup of unclaimed @dbccpage resolves to claimed @ooutwire
+    resolved = store.get_profile("dbccpage")
+    assert resolved is not None and resolved["handle"] == "ooutwire"
+
+    # Repo attribution chips also show only @ooutwire (no duplicate @dbccpage)
+    assert [a["handle"] for a in store.get_attributions(repo="dbccpage/omega_codex")] == ["ooutwire"]
+    assert [a["handle"] for a in store.get_repo_researcher_index()["dbccpage/omega_codex"]] == ["ooutwire"]
+
+    # Later snapshot updates repo file/decl counts and adds a second repo under @dbccpage
+    repos_doc["repositories"][0]["formal_files"] = 230356
+    repos_doc["repositories"][0]["total_decls"] = 4790803
+    (api_dir / "repos.json").write_text(json.dumps(repos_doc), encoding="utf-8")
+    snap2 = {
+        "generated_at_utc": "2026-12-30T04:50:22Z",
+        "profile_count": 1,
+        "attribution_count": 2,
+        "profiles": [
+            {
+                **snap1["profiles"][0],
+                "attributions": [
+                    {
+                        **snap1["profiles"][0]["attributions"][0],
+                        "file_count": 230356,
+                        "decl_count": 4790803,
+                    },
+                    {
+                        "role": "repo_owner",
+                        "repo": "dbccpage/omega_extras",
+                        "path": "",
+                        "paper_id": "",
+                        "file_count": 50,
+                        "decl_count": 500,
+                        "verified": True,
+                        "evidence": "GitHub repository owner (@dbccpage)",
+                    },
+                ],
+            }
+        ],
+    }
+    (api_dir / "profiles.json").write_text(json.dumps(snap2), encoding="utf-8")
+
+    # Simulate legacy stale row with decl_count=0 on @ooutwire before snapshot re-sync
+    with store._connect() as conn:
+        conn.execute("UPDATE proof_attributions SET file_count = 228671, decl_count = 0 WHERE profile_handle = 'ooutwire'")
+
+    store2 = GigaLeanProfileStore(repo_root=tmp_path, db_path=db_path)
+    store2.ensure_seeded()
+
+    refreshed = store2.get_profile("ooutwire")
+    assert refreshed is not None
+    assert refreshed["bio"] == "Custom bio"
+    assert refreshed["stats"]["formal_files"] == 230406
+    assert refreshed["stats"]["decl_count"] == 4791303
+    assert refreshed["stats"]["repo_count"] == 2
+    assert store2.list_profiles()["total"] == 1
