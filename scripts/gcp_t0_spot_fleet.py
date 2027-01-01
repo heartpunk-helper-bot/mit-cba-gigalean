@@ -138,8 +138,8 @@ SPOT_MACHINE_CATALOG: dict[str, dict[str, Any]] = {
     "n2-standard-128": {
         "vcpus": 128,
         "memory_gb": 512,
-        "local_ssd_gb": 3000,
-        "local_ssd_count": 8,
+        "local_ssd_gb": 6000,
+        "local_ssd_count": 16,
         "lssd_builtin": False,
         "spot_usd_per_hr": 1.56,
         "default_concurrency": 1,
