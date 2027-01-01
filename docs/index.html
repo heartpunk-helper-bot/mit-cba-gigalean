@@ -1193,7 +1193,7 @@ GigaLeanSpecAudit["theorem sub_add (n : Nat) : n - 1 + 1 = n := by sorry"]
 
 (* Headless Lean 4.37.1 + Mathlib 4 verification &amp; VBM DAG as a Wolfram Graph *)
 VBMVerifyLean[
-  "theorem Stored.GaussSum (n : Nat) : 2 * (n * (n + 1) / 2) = n * (n + 1) := by omega",
+  "theorem Stored.GaussSum (n : Nat) : 2 * (n * (n + 1) / 2) = n * (n + 1) := Nat.mul_div_cancel' (Nat.even_mul_succ_self n).two_dvd",
   "SessionID" -&gt; "wolfram_demo_01", "Admit" -&gt; True
 ]
 VBMDag["wolfram_demo_01", "Format" -&gt; "Graph"]</pre>
