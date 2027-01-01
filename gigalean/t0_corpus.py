@@ -1150,13 +1150,317 @@ def list_base_pools(t0_db_path: Path) -> list[dict[str, Any]]:
         conn.close()
 
 
+def _verification_mode_for_receipt(lane: str, kernel_engine: str) -> str:
+    l_low = (lane or "").strip().lower()
+    k_low = (kernel_engine or "").strip().lower()
+    if l_low == "federated_replay" or "replay" in k_low:
+        return "t0_replayed"
+    return "t0_elaborated"
+
+
+def assurance_rank_boost(assurance_level: str | None) -> float:
+    """Soft ranking boost for T0-verified and transitively-clean T3 hits."""
+    if assurance_level == "T0":
+        return 0.25
+    if assurance_level == "T3-transitive-clean":
+        return 0.08
+    return 0.0
+
+
+def lookup_files_assurance(
+    t3_db_path: Path,
+    t0_db_path: Path,
+    pairs: Iterable[tuple[str, str]],
+) -> dict[tuple[str, str], dict[str, Any]]:
+    """Sub-millisecond batched lookup of `(repo, path)` assurance levels across T3 and T0 SQLite DBs.
+
+    Returns a mapping `(repo, norm_path) -> assurance_dict` with:
+      - `assurance_level`: `"T0"` | `"T3-transitive-clean"` | `"T3-sorry"` | `"T5"`
+      - `t0_verified`: bool
+      - `t0_receipt_url`: `"/api/v1/t0/receipt?cone=<cone_sha256>"` when T0 else `None`
+      - `t0_lane`: verification lane when T0 else `None`
+      - `t0_verification_mode`: `"t0_elaborated"` | `"t0_replayed"` when T0 else `None`
+      - `cone_sha256`: cone hash when audited in T3 else `None`
+      - `transitive_clean`: bool when audited in T3 else `None`
+      - `transitive_status`: `"t0_verified"` | `"transitive_clean"` | `"transitive_sorry"` | `"transitive_axiom"` | `"unknown"`
+    """
+    norm_pairs: list[tuple[str, str]] = []
+    seen: set[tuple[str, str]] = set()
+    for raw_r, raw_p in pairs:
+        r = str(raw_r or "").strip()
+        p = str(raw_p or "").replace("\\", "/").lstrip("./")
+        if not r or not p:
+            continue
+        key = (r, p)
+        if key not in seen:
+            seen.add(key)
+            norm_pairs.append(key)
+    if not norm_pairs:
+        return {}
+
+    t3_p = Path(t3_db_path)
+    t0_p = Path(t0_db_path)
+    t3_rows: dict[tuple[str, str], tuple[str, str, int, int, int, int, int, int]] = {}
+    cones_needed: set[str] = set()
+
+    if t3_p.is_file():
+        try:
+            conn3 = _connect_ro(t3_p)
+            try:
+                for off in range(0, len(norm_pairs), 400):
+                    chunk = norm_pairs[off : off + 400]
+                    vals = ",".join("(?, ?)" for _ in chunk)
+                    flat: list[str] = []
+                    for r, p in chunk:
+                        flat.extend((r, p))
+                    rows = conn3.execute(
+                        f"""
+                        SELECT
+                            repo, path, cone_sha256, t3_status,
+                            local_sorry, transitive_sorry,
+                            local_custom_axiom, transitive_custom_axiom,
+                            local_unsafe_or_extern, transitive_unsafe_or_extern
+                        FROM file_t3_audit
+                        WHERE (repo, path) IN (VALUES {vals})
+                        """,
+                        flat,
+                    ).fetchall()
+                    for row in rows:
+                        key = (str(row[0]), str(row[1]).replace("\\", "/").lstrip("./"))
+                        cone = str(row[2] or "").strip()
+                        t3_rows[key] = (
+                            cone,
+                            str(row[3] or ""),
+                            int(row[4] or 0),
+                            int(row[5] or 0),
+                            int(row[6] or 0),
+                            int(row[7] or 0),
+                            int(row[8] or 0),
+                            int(row[9] or 0),
+                        )
+                        if cone:
+                            cones_needed.add(cone)
+            finally:
+                conn3.close()
+        except sqlite3.Error:
+            pass
+
+    t0_map: dict[str, tuple[str, str]] = {}
+    if cones_needed and t0_p.is_file():
+        try:
+            conn0 = _connect_ro(t0_p)
+            try:
+                cone_list = sorted(cones_needed)
+                for off in range(0, len(cone_list), 500):
+                    chunk = cone_list[off : off + 500]
+                    ph = ",".join("?" for _ in chunk)
+                    for c_hash, lane, k_eng in conn0.execute(
+                        f"""
+                        SELECT cone_sha256, lane, kernel_engine
+                        FROM t0_cone_receipts
+                        WHERE status = 't0_verified' AND cone_sha256 IN ({ph})
+                        """,
+                        chunk,
+                    ).fetchall():
+                        t0_map[str(c_hash)] = (str(lane or "lane1_lake"), str(k_eng or "standard"))
+            finally:
+                conn0.close()
+        except sqlite3.Error:
+            pass
+
+    out: dict[tuple[str, str], dict[str, Any]] = {}
+    for key in norm_pairs:
+        info = t3_rows.get(key)
+        if info is None:
+            out[key] = {
+                "assurance_level": "T5",
+                "t0_verified": False,
+                "t0_receipt_url": None,
+                "t0_lane": None,
+                "t0_verification_mode": None,
+                "cone_sha256": None,
+                "transitive_clean": None,
+                "transitive_status": "unknown",
+            }
+            continue
+        cone, t3_st, l_sorry, t_sorry, l_ax, t_ax, l_uns, t_uns = info
+        t_clean = t3_st == "t3_clean"
+        t0_hit = t0_map.get(cone) if cone else None
+        if t0_hit is not None:
+            lane, k_eng = t0_hit
+            out[key] = {
+                "assurance_level": "T0",
+                "t0_verified": True,
+                "t0_receipt_url": f"/api/v1/t0/receipt?cone={cone}",
+                "t0_lane": lane,
+                "t0_verification_mode": _verification_mode_for_receipt(lane, k_eng),
+                "cone_sha256": cone,
+                "transitive_clean": True,
+                "transitive_status": "t0_verified",
+            }
+        elif t_clean:
+            out[key] = {
+                "assurance_level": "T3-transitive-clean",
+                "t0_verified": False,
+                "t0_receipt_url": None,
+                "t0_lane": None,
+                "t0_verification_mode": None,
+                "cone_sha256": cone or None,
+                "transitive_clean": True,
+                "transitive_status": "transitive_clean",
+            }
+        else:
+            if l_sorry or t_sorry:
+                t_status = "transitive_sorry"
+            elif l_uns or t_uns:
+                t_status = "transitive_unsafe"
+            elif l_ax or t_ax:
+                t_status = "transitive_axiom"
+            else:
+                t_status = "t3_flagged"
+            out[key] = {
+                "assurance_level": "T3-sorry",
+                "t0_verified": False,
+                "t0_receipt_url": None,
+                "t0_lane": None,
+                "t0_verification_mode": None,
+                "cone_sha256": cone or None,
+                "transitive_clean": False,
+                "transitive_status": t_status,
+            }
+    return out
+
+
+def enrich_hits_with_assurance(
+    hits: list[dict[str, Any]],
+    *,
+    t3_db_path: Path,
+    t0_db_path: Path,
+) -> list[dict[str, Any]]:
+    """Attach `assurance_level`, `t0_verified`, `t0_receipt_url`, and `cone_sha256` to a list of hit dicts in-place."""
+    if not hits:
+        return hits
+    pairs = [
+        (str(h.get("repo") or ""), str(h.get("path") or ""))
+        for h in hits
+        if h.get("repo") and h.get("path")
+    ]
+    amap = lookup_files_assurance(t3_db_path, t0_db_path, pairs)
+    for h in hits:
+        r = str(h.get("repo") or "").strip()
+        p = str(h.get("path") or "").replace("\\", "/").lstrip("./")
+        a = amap.get((r, p))
+        if a is not None:
+            h["assurance_level"] = a["assurance_level"]
+            h["t0_verified"] = a["t0_verified"]
+            h["t0_receipt_url"] = a["t0_receipt_url"]
+            if a["t0_lane"]:
+                h["t0_lane"] = a["t0_lane"]
+            if a["t0_verification_mode"]:
+                h["t0_verification_mode"] = a["t0_verification_mode"]
+            if a["cone_sha256"]:
+                h["cone_sha256"] = a["cone_sha256"]
+            h["transitive_status"] = a["transitive_status"]
+        else:
+            h.setdefault("assurance_level", "T5")
+            h.setdefault("t0_verified", False)
+            h.setdefault("t0_receipt_url", None)
+    return hits
+
+
+_REPO_T0_CACHE_LOCK = threading.Lock()
+_REPO_T0_CACHE: dict[tuple[str, str], tuple[float, float, float, dict[str, dict[str, Any]]]] = {}
+
+
+def lookup_repos_t0_summary(t3_db_path: Path, t0_db_path: Path, *, ttl_s: float = 30.0) -> dict[str, dict[str, Any]]:
+    """Cached per-repository T3/T0 summary for `/api/v1/repos` enrichment."""
+    t3_p = Path(t3_db_path).resolve()
+    t0_p = Path(t0_db_path).resolve()
+    if not t3_p.is_file():
+        return {}
+    try:
+        t3_mt = t3_p.stat().st_mtime
+    except OSError:
+        return {}
+    t0_mt = t0_p.stat().st_mtime if t0_p.is_file() else -1.0
+    now = time.monotonic()
+    ckey = (str(t3_p), str(t0_p))
+    with _REPO_T0_CACHE_LOCK:
+        cached = _REPO_T0_CACHE.get(ckey)
+        if cached is not None and (now - cached[0]) < ttl_s and cached[1] == t3_mt and cached[2] == t0_mt:
+            return cached[3]
+
+    summary: dict[str, dict[str, Any]] = {}
+    try:
+        conn = _connect_ro(t3_p)
+        try:
+            for repo, tot, clean, elig in conn.execute(
+                """
+                SELECT repo, total_files, transitive_clean_files, t0_eligible_files
+                FROM repo_t3_state
+                """
+            ).fetchall():
+                summary[str(repo)] = {
+                    "t3_audited_files": int(tot or 0),
+                    "t3_transitive_clean_files": int(clean or 0),
+                    "t0_eligible_files": int(elig or 0),
+                    "t0_verified_files": 0,
+                    "t0_verified_pct": 0.0,
+                    "assurance_level": "T3-transitive-clean" if int(clean or 0) > 0 else ("T3-sorry" if int(tot or 0) > 0 else "T5"),
+                }
+            if t0_p.is_file():
+                conn.execute("ATTACH DATABASE ? AS t0db", (t0_p.as_uri() + "?mode=ro",))
+                try:
+                    for repo, ver_cnt in conn.execute(
+                        """
+                        SELECT f.repo, COUNT(*)
+                        FROM file_t3_audit f
+                        INNER JOIN t0db.t0_cone_receipts r
+                            ON r.cone_sha256 = f.cone_sha256
+                           AND r.status = 't0_verified'
+                        GROUP BY f.repo
+                        """
+                    ).fetchall():
+                        r_name = str(repo)
+                        vc = int(ver_cnt or 0)
+                        rec = summary.setdefault(
+                            r_name,
+                            {
+                                "t3_audited_files": vc,
+                                "t3_transitive_clean_files": vc,
+                                "t0_eligible_files": vc,
+                                "t0_verified_files": 0,
+                                "t0_verified_pct": 0.0,
+                                "assurance_level": "T5",
+                            },
+                        )
+                        rec["t0_verified_files"] = vc
+                        denom = max(rec["t0_eligible_files"], vc)
+                        rec["t0_verified_pct"] = round(100.0 * vc / denom, 2) if denom > 0 else 0.0
+                        if vc > 0:
+                            rec["assurance_level"] = (
+                                "T0" if (rec["t0_eligible_files"] > 0 and vc >= rec["t0_eligible_files"]) else "T0-partial"
+                            )
+                finally:
+                    conn.execute("DETACH DATABASE t0db")
+        finally:
+            conn.close()
+    except sqlite3.Error:
+        return {}
+
+    with _REPO_T0_CACHE_LOCK:
+        _REPO_T0_CACHE[ckey] = (now, t3_mt, t0_mt, summary)
+    return summary
+
+
 def query_t0_coverage(
     t3_db_path: Path,
     t0_db_path: Path,
     *,
+    analytics_db_path: Path | None = None,
     top_pools: int = 20,
 ) -> dict[str, Any]:
-    """Compute corpus-wide T0 verification coverage by joining `t3_audit.db` and `t0_receipts.db`."""
+    """Compute corpus-wide T0 verification coverage by joining `t3_audit.db`, `t0_receipts.db`, and optional `analytics.db`."""
     t3_p = Path(t3_db_path)
     t0_p = Path(t0_db_path)
     has_t3 = t3_p.is_file()
@@ -1172,10 +1476,28 @@ def query_t0_coverage(
             "t0_verified_files": 0,
             "t0_eligible_files": 0,
             "total_audited_files": 0,
+            "t3_audited_repos": 0,
+            "t3_transitive_clean_files": 0,
+            "t3_transitive_sorry_files": 0,
+            "t3_transitive_axiom_files": 0,
+            "t3_transitive_unsafe_files": 0,
+            "t3_clean_pct_of_audited": 0.0,
+            "t0_verified_repos": 0,
+            "t0_fully_verified_repos": 0,
             "t0_verified_pct_of_eligible": 0.0,
             "t0_verified_pct_of_audited": 0.0,
+            "repo_weighted_t0_pct": 0.0,
+            "repo_fully_verified_pct": 0.0,
+            "hot_files_tracked": 0,
+            "hot_file_hits_total": 0,
+            "hot_file_hits_t0_verified": 0,
+            "hot_file_hits_t3_clean": 0,
+            "query_weighted_t0_pct": 0.0,
+            "query_weighted_t3_clean_pct": 0.0,
             "dedup_amplification_ratio": 1.0,
             "receipt_status_counts": {},
+            "verified_by_lane": {},
+            "verified_by_mode": {},
             "pools_ready": 0,
             "top_pools_coverage": [],
         }
@@ -1183,6 +1505,7 @@ def query_t0_coverage(
     # Base T0 receipt counts (works even before T3 DB exists)
     receipt_counts: dict[str, int] = {}
     lane_counts: dict[str, int] = {}
+    mode_counts: dict[str, int] = {"t0_elaborated": 0, "t0_replayed": 0}
     project_run_counts: dict[str, int] = {}
     pools_ready = 0
     pools_total = 0
@@ -1198,10 +1521,14 @@ def query_t0_coverage(
                 "SELECT status, COUNT(*) FROM t0_cone_receipts GROUP BY status"
             ).fetchall():
                 receipt_counts[str(st)] = int(cnt or 0)
-            for lane, cnt in conn0.execute(
-                "SELECT lane, COUNT(*) FROM t0_cone_receipts WHERE status = 't0_verified' GROUP BY lane"
+            for lane, k_eng, cnt in conn0.execute(
+                "SELECT lane, kernel_engine, COUNT(*) FROM t0_cone_receipts WHERE status = 't0_verified' GROUP BY lane, kernel_engine"
             ).fetchall():
-                lane_counts[str(lane)] = int(cnt or 0)
+                l_str = str(lane or "lane1_lake")
+                c_int = int(cnt or 0)
+                lane_counts[l_str] = lane_counts.get(l_str, 0) + c_int
+                vm = _verification_mode_for_receipt(l_str, str(k_eng or ""))
+                mode_counts[vm] = mode_counts.get(vm, 0) + c_int
             for st, cnt in conn0.execute(
                 "SELECT status, COUNT(*) FROM t0_project_runs GROUP BY status"
             ).fetchall():
@@ -1223,12 +1550,18 @@ def query_t0_coverage(
     verified_unique_cones = int(receipt_counts.get("t0_verified", 0))
 
     total_audited_files = 0
+    t3_audited_repos = 0
+    t3_clean_files = 0
+    t3_sorry_files = 0
+    t3_axiom_files = 0
+    t3_unsafe_files = 0
     t0_eligible_files = 0
     unique_eligible_cones = 0
     t0_verified_files = 0
     t0_verified_eligible_files = 0
     t0_verified_eligible_cones = 0
     t0_verified_repos = 0
+    t0_fully_verified_repos = 0
     top_pools_cov: list[dict[str, Any]] = []
 
     if has_t3:
@@ -1237,13 +1570,23 @@ def query_t0_coverage(
             agg_t3 = conn.execute(
                 """
                 SELECT
+                    COUNT(*),
                     COALESCE(SUM(total_files), 0),
+                    COALESCE(SUM(transitive_clean_files), 0),
+                    COALESCE(SUM(transitive_sorry_files), 0),
+                    COALESCE(SUM(transitive_axiom_files), 0),
+                    COALESCE(SUM(transitive_unsafe_files), 0),
                     COALESCE(SUM(t0_eligible_files), 0)
                 FROM repo_t3_state
                 """
             ).fetchone()
-            total_audited_files = int(agg_t3[0] or 0)
-            t0_eligible_files = int(agg_t3[1] or 0)
+            t3_audited_repos = int(agg_t3[0] or 0)
+            total_audited_files = int(agg_t3[1] or 0)
+            t3_clean_files = int(agg_t3[2] or 0)
+            t3_sorry_files = int(agg_t3[3] or 0)
+            t3_axiom_files = int(agg_t3[4] or 0)
+            t3_unsafe_files = int(agg_t3[5] or 0)
+            t0_eligible_files = int(agg_t3[6] or 0)
             unique_eligible_cones = int(
                 conn.execute("SELECT COUNT(DISTINCT cone_sha256) FROM file_t3_audit WHERE t0_eligible = 1").fetchone()[0] or 0
             )
@@ -1269,6 +1612,30 @@ def query_t0_coverage(
                     t0_verified_eligible_files = int(jrow[1] or 0)
                     t0_verified_eligible_cones = int(jrow[2] or 0)
                     t0_verified_repos = int(jrow[3] or 0)
+
+                    # Count repositories where 100% of t0_eligible_files are T0 verified
+                    t0_fully_verified_repos = int(
+                        conn.execute(
+                            """
+                            SELECT COUNT(*)
+                            FROM (
+                                SELECT
+                                    rs.repo,
+                                    rs.t0_eligible_files,
+                                    COUNT(r.cone_sha256) AS verified_elig
+                                FROM repo_t3_state rs
+                                INNER JOIN file_t3_audit f
+                                    ON f.repo = rs.repo AND f.t0_eligible = 1
+                                LEFT JOIN t0db.t0_cone_receipts r
+                                    ON r.cone_sha256 = f.cone_sha256 AND r.status = 't0_verified'
+                                WHERE rs.t0_eligible_files > 0
+                                GROUP BY rs.repo
+                                HAVING verified_elig >= rs.t0_eligible_files
+                            )
+                            """
+                        ).fetchone()[0]
+                        or 0
+                    )
 
                     # Pool-level coverage + readiness
                     ready_keys = {
@@ -1320,8 +1687,36 @@ def query_t0_coverage(
         finally:
             conn.close()
 
+    # Query-weighted T0% from live hot_file_hits in analytics.db
+    hot_files_tracked = 0
+    hot_hits_total = 0
+    hot_hits_t0 = 0
+    hot_hits_t3_clean = 0
+    if analytics_db_path is not None:
+        from .analytics import query_hot_files
+
+        hot_map = query_hot_files(analytics_db_path, limit=10000)
+        if hot_map:
+            hot_files_tracked = len(hot_map)
+            hot_hits_total = sum(hot_map.values())
+            amap = lookup_files_assurance(t3_p, t0_p, hot_map.keys())
+            for pair, cnt in hot_map.items():
+                a = amap.get(pair)
+                if not a:
+                    continue
+                if a["assurance_level"] == "T0":
+                    hot_hits_t0 += cnt
+                    hot_hits_t3_clean += cnt
+                elif a["assurance_level"] == "T3-transitive-clean":
+                    hot_hits_t3_clean += cnt
+
     pct_eligible = round(100.0 * t0_verified_eligible_files / t0_eligible_files, 2) if t0_eligible_files > 0 else 0.0
     pct_audited = round(100.0 * t0_verified_files / total_audited_files, 2) if total_audited_files > 0 else 0.0
+    t3_clean_pct = round(100.0 * t3_clean_files / total_audited_files, 2) if total_audited_files > 0 else 0.0
+    repo_weighted_pct = round(100.0 * t0_verified_repos / t3_audited_repos, 2) if t3_audited_repos > 0 else 0.0
+    repo_full_pct = round(100.0 * t0_fully_verified_repos / t3_audited_repos, 2) if t3_audited_repos > 0 else 0.0
+    query_weighted_t0_pct = round(100.0 * hot_hits_t0 / hot_hits_total, 2) if hot_hits_total > 0 else 0.0
+    query_weighted_t3_clean_pct = round(100.0 * hot_hits_t3_clean / hot_hits_total, 2) if hot_hits_total > 0 else 0.0
     amplification = (
         round(t0_verified_files / t0_verified_eligible_cones, 2)
         if t0_verified_eligible_cones > 0
@@ -1335,6 +1730,12 @@ def query_t0_coverage(
         "schema_version": T0_RECEIPTS_SCHEMA_VERSION,
         "updated_at_utc": t0_updated,
         "total_audited_files": total_audited_files,
+        "t3_audited_repos": t3_audited_repos,
+        "t3_transitive_clean_files": t3_clean_files,
+        "t3_transitive_sorry_files": t3_sorry_files,
+        "t3_transitive_axiom_files": t3_axiom_files,
+        "t3_transitive_unsafe_files": t3_unsafe_files,
+        "t3_clean_pct_of_audited": t3_clean_pct,
         "t0_eligible_files": t0_eligible_files,
         "unique_eligible_cones": unique_eligible_cones,
         "t0_verified_unique_cones": verified_unique_cones,
@@ -1342,17 +1743,65 @@ def query_t0_coverage(
         "t0_verified_files": t0_verified_files,
         "t0_verified_eligible_files": t0_verified_eligible_files,
         "t0_verified_repos": t0_verified_repos,
+        "t0_fully_verified_repos": t0_fully_verified_repos,
         "t0_verified_pct_of_eligible": pct_eligible,
         "t0_verified_pct_of_audited": pct_audited,
+        "repo_weighted_t0_pct": repo_weighted_pct,
+        "repo_fully_verified_pct": repo_full_pct,
+        "hot_files_tracked": hot_files_tracked,
+        "hot_file_hits_total": hot_hits_total,
+        "hot_file_hits_t0_verified": hot_hits_t0,
+        "hot_file_hits_t3_clean": hot_hits_t3_clean,
+        "query_weighted_t0_pct": query_weighted_t0_pct,
+        "query_weighted_t3_clean_pct": query_weighted_t3_clean_pct,
         "dedup_amplification_ratio": amplification,
         "receipt_status_counts": receipt_counts,
         "verified_by_lane": lane_counts,
+        "verified_by_mode": mode_counts,
         "project_runs": project_run_counts,
         "pools_total": pools_total,
         "pools_ready": pools_ready,
         "pools_ready_bytes": pools_bytes,
         "top_pools_coverage": top_pools_cov,
     }
+
+
+PRIORITY_LANE_LABELS: dict[int, str] = {
+    0: "lane0_hot_demand",
+    1: "lane1_core_curated_papers",
+    2: "lane2_small_community",
+    3: "lane3_large_community",
+}
+
+
+def _load_repos_priority_metadata(repos_json_path: Path | None) -> dict[str, dict[str, Any]]:
+    """Load lightweight `{repo: {trust_level, paper_count}}` from `api/repos.json` if present."""
+    if repos_json_path is None:
+        return {}
+    rp = Path(repos_json_path)
+    if not rp.is_file():
+        return {}
+    try:
+        doc = json.loads(rp.read_text(encoding="utf-8"))
+        entries = doc.get("repositories") if isinstance(doc, dict) else (doc if isinstance(doc, list) else [])
+        out: dict[str, dict[str, Any]] = {}
+        for item in entries or []:
+            if not isinstance(item, dict):
+                continue
+            name = str(item.get("full_name") or item.get("repo") or "").strip()
+            if not name:
+                continue
+            papers = item.get("paper_count")
+            if papers is None:
+                papers = len(item.get("paper_ids") or []) if isinstance(item.get("paper_ids"), list) else 0
+            out[name] = {
+                "trust_level": str(item.get("trust_level") or "community"),
+                "paper_count": int(papers or 0),
+                "tier": str(item.get("tier") or ""),
+            }
+        return out
+    except (OSError, json.JSONDecodeError, ValueError):
+        return {}
 
 
 def select_unverified_t0_work_queue(
@@ -1366,13 +1815,21 @@ def select_unverified_t0_work_queue(
     installed_toolchains_only: bool = False,
     shard_index: int | None = None,
     shard_count: int = 1,
+    analytics_db_path: Path | None = None,
+    repos_json_path: Path | None = None,
+    priority_lane: int | None = None,
 ) -> list[dict[str, Any]]:
-    """Select Lake projects with remaining unverified `t0_eligible` cones, boosting warmed pools.
+    """Select Lake projects with remaining unverified `t0_eligible` cones using the 4-lane priority scheduler.
 
-    When `shard_count > 1` and `shard_index` is set (`0 <= shard_index < shard_count`),
-    partitions the full unverified queue across `shard_count` disjoint pool-affine shards
-    via `assign_queue_shards()` before applying `limit`, so parallel Spot VMs never duplicate
-    work and each VM warms only its own Mathlib `.olean` pools.
+    Priority lanes:
+      - Lane 0 (`lane0_hot_demand`): Projects containing files returned in live search/MCP queries.
+      - Lane 1 (`lane1_core_curated_papers`): `verified_core`, `curated`, or `paper_count > 0` repositories.
+      - Lane 2 (`lane2_small_community`): Small clean community projects (`lean_file_count <= 100`) for rapid repo-weighted coverage.
+      - Lane 3 (`lane3_large_community`): Remaining larger community projects.
+
+    Within each lane, prioritizes already-warmed pools (when `prefer_warmed_pools=True`),
+    larger shared pools, and highest unverified unique cone counts. When `shard_count > 1`
+    and `shard_index` is set, partitions via `assign_queue_shards()` before applying `limit`.
     """
     t3_p = Path(t3_db_path)
     t0_p = Path(t0_db_path)
@@ -1380,6 +1837,18 @@ def select_unverified_t0_work_queue(
         return []
 
     installed_set = set(discover_installed_toolchains()) if installed_toolchains_only else None
+    repos_meta = _load_repos_priority_metadata(repos_json_path)
+
+    # Load live search/MCP hot-file demand for Lane 0 priority
+    hot_file_map: dict[tuple[str, str], int] = {}
+    hot_repo_totals: dict[str, int] = {}
+    if analytics_db_path is not None:
+        from .analytics import query_hot_files
+
+        hot_file_map = query_hot_files(analytics_db_path, limit=10000)
+        for (h_repo, _h_path), cnt in hot_file_map.items():
+            hot_repo_totals[h_repo] = hot_repo_totals.get(h_repo, 0) + cnt
+
     conn = _connect_ro(t3_p)
     try:
         has_t0 = t0_p.is_file()
@@ -1393,6 +1862,28 @@ def select_unverified_t0_work_queue(
                 }
             except sqlite3.Error:
                 ready_keys = set()
+
+        # Map exact hot (repo, path) hits to their exact (repo, project_root) in file_t3_audit
+        hot_project_hits: dict[tuple[str, str], int] = {}
+        if hot_file_map:
+            hot_pairs = list(hot_file_map.keys())
+            for off in range(0, len(hot_pairs), 400):
+                chunk = hot_pairs[off : off + 400]
+                vals = ",".join("(?, ?)" for _ in chunk)
+                flat: list[str] = []
+                for r, p in chunk:
+                    flat.extend((r, p))
+                try:
+                    for h_repo, h_path, h_proj in conn.execute(
+                        f"SELECT repo, path, project_root FROM file_t3_audit WHERE (repo, path) IN (VALUES {vals})",
+                        flat,
+                    ).fetchall():
+                        pk_pair = (str(h_repo), str(h_proj or ""))
+                        cnt = hot_file_map.get((str(h_repo), str(h_path).replace("\\", "/").lstrip("./")), 0)
+                        if cnt > 0:
+                            hot_project_hits[pk_pair] = hot_project_hits.get(pk_pair, 0) + cnt
+                except sqlite3.Error:
+                    break
 
         where = ["lp.lakefile_alert = 0", "COALESCE(lp.lean_toolchain, '') != ''", "f.t0_eligible = 1"]
         params: list[Any] = []
@@ -1452,10 +1943,6 @@ def select_unverified_t0_work_queue(
         if has_t0:
             conn.execute("DETACH DATABASE t0db")
 
-        # Rank projects:
-        #   1. Already-warmed pool (or mathlib-free Lane 0/1) first when prefer_warmed_pools=True
-        #   2. Larger shared pool size first (maximizes base-pool amortization)
-        #   3. Highest unverified_unique_cones count
         pool_totals: dict[str, int] = {}
         items: list[dict[str, Any]] = []
         for r in raw_rows:
@@ -1465,34 +1952,65 @@ def select_unverified_t0_work_queue(
                 continue
             if installed_set is not None and normalize_toolchain_id(tc) not in installed_set:
                 continue
+            repo_name = str(r[0])
+            proj_root = str(r[1] or "")
             mrev = r[4] or None
             pk = make_pool_key(tc, mrev)
             is_mathlib_free = mrev is None
             pool_ready = (pk in ready_keys) or is_mathlib_free
+            lean_file_count = int(r[8] or 0)
             unv_cones = int(r[11] or 0)
             pool_totals[pk] = pool_totals.get(pk, 0) + unv_cones
+
+            # Determine 4-lane priority
+            hot_hits = int(hot_project_hits.get((repo_name, proj_root), 0))
+            if hot_hits == 0 and not proj_root:
+                hot_hits = int(hot_repo_totals.get(repo_name, 0))
+            rmeta = repos_meta.get(repo_name, {})
+            trust_level = str(rmeta.get("trust_level") or "community")
+            paper_count = int(rmeta.get("paper_count") or 0)
+
+            if hot_hits > 0:
+                p_lane = 0
+            elif trust_level in ("verified_core", "curated") or paper_count > 0:
+                p_lane = 1
+            elif lean_file_count <= 100:
+                p_lane = 2
+            else:
+                p_lane = 3
+
+            if priority_lane is not None and p_lane != int(priority_lane):
+                continue
+
             items.append(
                 {
-                    "repo": str(r[0]),
-                    "project_root": str(r[1]),
+                    "repo": repo_name,
+                    "project_root": proj_root,
                     "lakefile_path": str(r[2]),
                     "lean_toolchain": tc,
                     "mathlib_rev": mrev,
                     "batteries_rev": r[5] or None,
                     "manifest_deps_hash": str(r[6] or ""),
                     "head_sha": str(r[7] or ""),
-                    "lean_file_count": int(r[8] or 0),
+                    "lean_file_count": lean_file_count,
                     "t0_eligible_files": int(r[9] or 0),
                     "unverified_files": int(r[10] or 0),
                     "unverified_unique_cones": unv_cones,
                     "pool_key": pk,
                     "pool_ready": pool_ready,
                     "lane": "lane1_lake" if is_mathlib_free else "lane2_mathlib",
+                    "priority_lane": p_lane,
+                    "priority_label": PRIORITY_LANE_LABELS.get(p_lane, f"lane{p_lane}"),
+                    "hot_hit_count": hot_hits,
+                    "trust_level": trust_level,
+                    "paper_count": paper_count,
                 }
             )
 
         items.sort(
             key=lambda x: (
+                x["priority_lane"],
+                -x["hot_hit_count"] if x["priority_lane"] == 0 else 0,
                 0 if (prefer_warmed_pools and x["pool_ready"]) else 1,
                 -pool_totals.get(x["pool_key"], 0),
                 -x["unverified_unique_cones"],

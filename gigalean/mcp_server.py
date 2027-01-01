@@ -99,6 +99,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "verified_only": {"type": "boolean", "default": False, "description": "If true, exclude auto-discovered community repos and search only verified_core/curated repos."},
                 "exclude_flagged": {"type": "boolean", "default": False, "description": "If true, exclude repositories with high-severity Layer-1 integrity alerts (e.g. axiom : False, prompt injection, hidden bidi Unicode, lakefile shell exec)."},
                 "sorry_free": {"type": "boolean", "default": True, "description": "Default true: exclude modules containing indexed sorry/admit/sorryAx declarations. Pass false to include incomplete proofs."},
+                "t0_only": {"type": "boolean", "default": False, "description": "If true, return only T0 kernel-verified modules carrying a valid cryptographic cone receipt."},
                 "lean_version": {"type": "string", "description": "Optional Lean version filter (e.g. '4.28.0' or '4.37.1')."},
                 "commit_sha": {"type": "string", "description": "Optional commit SHA prefix filter."},
                 "limit": {"type": "integer", "minimum": 1, "maximum": 100, "default": 20},
@@ -208,6 +209,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "verified_only": {"type": "boolean", "default": False},
                 "exclude_flagged": {"type": "boolean", "default": False, "description": "If true, exclude repositories with high-severity Layer-1 integrity alerts."},
                 "sorry_free": {"type": "boolean", "default": False, "description": "If true, return only repositories with zero indexed sorry/admit/sorryAx declarations."},
+                "t0_only": {"type": "boolean", "default": False, "description": "If true, return only repositories with at least one T0 kernel-verified file."},
                 "max_sorry_ratio": {"type": "number", "minimum": 0, "maximum": 1, "description": "Optional maximum allowed fraction of sorry declarations in a repository."},
             },
         },
@@ -225,6 +227,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "exclude_private": {"type": "boolean", "default": False, "description": "If true, filter out private declarations (e.g. private Init.Omega.IntList collisions)."},
                 "prefer_mathlib": {"type": "boolean", "default": False, "description": "If true, prioritize directly importable Mathlib 4 / Lean 4 core / Batteries declarations ahead of community repos."},
                 "sorry_free": {"type": "boolean", "default": True, "description": "Default true: exclude declarations containing sorry/admit/sorryAx. Pass false to include incomplete declarations."},
+                "t0_only": {"type": "boolean", "default": False, "description": "If true, return only T0 kernel-verified declarations carrying a valid cone receipt."},
                 "lean_version": {"type": "string", "description": "Optional Lean toolchain version filter (e.g. '4.37.1')."},
                 "commit_sha": {"type": "string", "description": "Optional commit SHA prefix filter."},
                 "include_upstream": {"type": "boolean", "default": True, "description": "Also merge live Mathlib4 .olean type-unification matches from external upstream."},
@@ -246,6 +249,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "exclude_private": {"type": "boolean", "default": True},
                 "prefer_mathlib": {"type": "boolean", "default": True},
                 "sorry_free": {"type": "boolean", "default": True, "description": "Default true: exclude declarations containing sorry/admit/sorryAx. Pass false to include them."},
+                "t0_only": {"type": "boolean", "default": False, "description": "If true, return only T0 kernel-verified declarations."},
                 "lean_version": {"type": "string"},
                 "commit_sha": {"type": "string"},
                 "snapshot_id": {"type": "string"},
@@ -269,6 +273,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "prefer_mathlib": {"type": "boolean", "default": True},
                 "exclude_private": {"type": "boolean", "default": True},
                 "sorry_free": {"type": "boolean", "default": True, "description": "Default true: exclude declarations and modules containing sorry/admit/sorryAx. Pass false to include them."},
+                "t0_only": {"type": "boolean", "default": False, "description": "If true, return only T0 kernel-verified declarations and modules."},
                 "lean_version": {"type": "string"},
                 "commit_sha": {"type": "string"},
                 "snapshot_id": {"type": "string"},
@@ -296,6 +301,7 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 "prefer_mathlib": {"type": "boolean", "default": True},
                 "exclude_private": {"type": "boolean", "default": True},
                 "sorry_free": {"type": "boolean", "default": True},
+                "t0_only": {"type": "boolean", "default": False, "description": "If true, return only T0 kernel-verified declarations."},
                 "lean_version": {"type": "string"},
                 "commit_sha": {"type": "string"},
                 "snapshot_id": {"type": "string"},
@@ -330,6 +336,8 @@ MCP_TOOLS: list[dict[str, Any]] = [
                 },
                 "proof_notes": {"type": "string", "default": ""},
                 "megatheorem_free": {"type": "boolean", "default": True},
+                "cone_sha256": {"type": "string", "description": "Optional Merkle dependency cone SHA-256 for opt-in T0 corpus receipt write-back."},
+                "t0_receipt": {"type": "object", "description": "Optional Ed25519-signed T0 receipt validated fail-closed before writing to corpus receipts DB."},
             },
             "required": ["statement_title", "lean_statement", "domain", "dependencies"],
         },
@@ -477,6 +485,28 @@ MCP_TOOLS: list[dict[str, Any]] = [
             "required": ["source"],
         },
     },
+    {
+        "name": "gigalean_t0_coverage",
+        "description": "Return live corpus-wide T0 kernel verification coverage: file-weighted, repo-weighted, and query-weighted T0%, deduplication amplification, lane breakdown, and transitive-T3 audit breakdown.",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "top_pools": {"type": "integer", "minimum": 1, "maximum": 100, "default": 20},
+            },
+        },
+    },
+    {
+        "name": "gigalean_t0_receipt",
+        "description": "Fetch a cryptographic T0 kernel verification receipt by cone_sha256 or by pinned (repo, path).",
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "cone_sha256": {"type": "string", "description": "64-hex Merkle dependency cone SHA-256."},
+                "repo": {"type": "string", "description": "Repository full name (owner/repo) when looking up by file."},
+                "path": {"type": "string", "description": "Relative file path inside the repository."},
+            },
+        },
+    },
 ]
 
 MCP_RESOURCES: list[dict[str, Any]] = [
@@ -588,6 +618,7 @@ class GigaLeanMCPCore:
                 verified_only=bool(args.get("verified_only", False)),
                 exclude_flagged=bool(args.get("exclude_flagged", False)),
                 sorry_free=bool(args.get("sorry_free", True)),
+                t0_only=bool(args.get("t0_only", False)),
                 lean_version=args.get("lean_version"),
                 commit_sha=args.get("commit_sha"),
                 limit=int(args.get("limit", 20)),
@@ -645,6 +676,7 @@ class GigaLeanMCPCore:
                 verified_only=bool(args.get("verified_only", False)),
                 exclude_flagged=bool(args.get("exclude_flagged", False)),
                 sorry_free=bool(args.get("sorry_free", False)),
+                t0_only=bool(args.get("t0_only", False)),
                 max_sorry_ratio=float(args["max_sorry_ratio"]) if args.get("max_sorry_ratio") is not None else None,
             )
         if name in ("gigalean_type_search", "gigalean_loogle"):
@@ -659,6 +691,7 @@ class GigaLeanMCPCore:
                 exclude_private=bool(args.get("exclude_private", False)),
                 prefer_mathlib=bool(args.get("prefer_mathlib", False)),
                 sorry_free=bool(args.get("sorry_free", True)),
+                t0_only=bool(args.get("t0_only", False)),
                 lean_version=args.get("lean_version"),
                 commit_sha=args.get("commit_sha"),
                 include_upstream=bool(inc),
@@ -678,6 +711,7 @@ class GigaLeanMCPCore:
                     exclude_private=bool(args.get("exclude_private", True)),
                     prefer_mathlib=bool(args.get("prefer_mathlib", True)),
                     sorry_free=bool(args.get("sorry_free", True)),
+                    t0_only=bool(args.get("t0_only", False)),
                     lean_version=args.get("lean_version"),
                     commit_sha=args.get("commit_sha"),
                     snapshot_id=args.get("snapshot_id"),
@@ -700,6 +734,7 @@ class GigaLeanMCPCore:
                     prefer_mathlib=bool(args.get("prefer_mathlib", True)),
                     exclude_private=bool(args.get("exclude_private", True)),
                     sorry_free=bool(args.get("sorry_free", True)),
+                    t0_only=bool(args.get("t0_only", False)),
                     lean_version=args.get("lean_version"),
                     commit_sha=args.get("commit_sha"),
                     snapshot_id=args.get("snapshot_id"),
@@ -726,6 +761,7 @@ class GigaLeanMCPCore:
                     prefer_mathlib=bool(args.get("prefer_mathlib", True)),
                     exclude_private=bool(args.get("exclude_private", True)),
                     sorry_free=bool(args.get("sorry_free", True)),
+                    t0_only=bool(args.get("t0_only", False)),
                     lean_version=args.get("lean_version"),
                     commit_sha=args.get("commit_sha"),
                     snapshot_id=args.get("snapshot_id"),
@@ -738,6 +774,35 @@ class GigaLeanMCPCore:
                 return {**read_error("stale_snapshot"), "active_snapshot_id": exc.active_snapshot_id}
             except ValueError as exc:
                 return {"ok": False, "error": str(exc)}
+        if name == "gigalean_t0_coverage":
+            from .analytics import resolve_analytics_db_path
+            from .t0_corpus import query_t0_coverage, resolve_t0_receipts_db_path
+            from .t3_audit import resolve_t3_db_path
+
+            t3_p = resolve_t3_db_path(self.repo_root)
+            t0_p = resolve_t0_receipts_db_path(self.repo_root, t3_db_path=t3_p)
+            return query_t0_coverage(
+                t3_p,
+                t0_p,
+                analytics_db_path=resolve_analytics_db_path(self.repo_root),
+                top_pools=int(args.get("top_pools", 20)),
+            )
+        if name == "gigalean_t0_receipt":
+            from .t0_corpus import query_cone_receipt, query_file_t0, resolve_t0_receipts_db_path
+            from .t3_audit import resolve_t3_db_path
+
+            t3_p = resolve_t3_db_path(self.repo_root)
+            t0_p = resolve_t0_receipts_db_path(self.repo_root, t3_db_path=t3_p)
+            cone_q = str(args.get("cone_sha256") or args.get("cone") or "").strip()
+            if cone_q:
+                rec = query_cone_receipt(t0_p, cone_q)
+                return rec if rec is not None else {"ok": False, "error": "not_found", "cone_sha256": cone_q}
+            r_q = str(args.get("repo") or "").strip()
+            p_q = str(args.get("path") or "").strip()
+            if r_q and p_q:
+                rec = query_file_t0(t3_p, t0_p, r_q, p_q)
+                return rec if rec is not None else {"ok": False, "error": "not_found", "repo": r_q, "path": p_q}
+            return {"ok": False, "error": "Provide either cone_sha256 or both repo and path"}
         if name in ("gigalean_vbm_register", "gigalean_clm_register"):
             auth_ok, _auth_handle = self.authorize_researcher_write(api_key, auth_token)
             if not auth_ok:
@@ -751,7 +816,7 @@ class GigaLeanMCPCore:
             lean_tc = str(args.get("lean_toolchain") or DEFAULT_LEAN_TOOLCHAIN)
             lean_commit = str(args.get("lean_commit") or "")
             spec_audit = audit_statement_alignment(lean_stmt, informal_statement=title, run_turbo_lean=False)
-            return self.clm.register_block(
+            reg_out = self.clm.register_block(
                 block_id=block_id,
                 statement=title,
                 lean_code=lean_stmt,
@@ -764,6 +829,33 @@ class GigaLeanMCPCore:
                     "findings": spec_audit.get("findings"),
                 },
             )
+            wb_rcpt = args.get("t0_receipt") if isinstance(args.get("t0_receipt"), dict) else None
+            if wb_rcpt is not None:
+                from .t0_corpus import resolve_t0_receipts_db_path
+                from .t0_replay import writeback_t0_receipt_for_vbm
+                from .t3_audit import resolve_t3_db_path
+
+                t3_p = resolve_t3_db_path(self.repo_root)
+                t0_p = resolve_t0_receipts_db_path(self.repo_root, t3_db_path=t3_p)
+                deps_list = list(args["dependencies"])
+                first_dep = deps_list[0] if deps_list and isinstance(deps_list[0], dict) else {}
+                trusted_pubs_raw = os.environ.get("GIGALEAN_T0_TRUSTED_PUBKEYS", "").strip()
+                trusted_pubs = {p.strip() for p in trusted_pubs_raw.split(",") if p.strip()} if trusted_pubs_raw else None
+                wb_res = writeback_t0_receipt_for_vbm(
+                    t0_db_path=t0_p,
+                    t3_db_path=t3_p,
+                    cone_sha256=str(args.get("cone_sha256") or "") or None,
+                    repo=str(args.get("repo") or first_dep.get("repo") or ""),
+                    path=str(args.get("path") or first_dep.get("path") or ""),
+                    head_sha=str(args.get("head_sha") or lean_commit or first_dep.get("pinned_sha") or ""),
+                    lean_toolchain=lean_tc,
+                    t0_receipt=wb_rcpt,
+                    trusted_pubkeys=trusted_pubs,
+                    lane="vbm_writeback",
+                )
+                if isinstance(reg_out, dict):
+                    reg_out = {**reg_out, "t0_writeback": wb_res}
+            return reg_out
         if name in ("gigalean_vbm_audit", "gigalean_clm_audit"):
             if args.get("retract") and not (verify_write_key(api_key) or verify_write_key(auth_token)):
                 return {"ok": False, "error": "Unauthorized: valid X-GigaLean-Key header required for VBM retraction."}

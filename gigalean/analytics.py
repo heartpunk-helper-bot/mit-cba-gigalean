@@ -161,10 +161,19 @@ def _init_schema(conn: sqlite3.Connection) -> None:
             updated_at TEXT NOT NULL
         );
 
+        CREATE TABLE IF NOT EXISTS hot_file_hits (
+            repo TEXT NOT NULL,
+            path TEXT NOT NULL,
+            hit_count INTEGER NOT NULL DEFAULT 0,
+            last_hit_utc TEXT NOT NULL,
+            PRIMARY KEY (repo, path)
+        );
+
         CREATE INDEX IF NOT EXISTS idx_daily_endpoints_day ON daily_endpoints(day);
         CREATE INDEX IF NOT EXISTS idx_daily_clients_day ON daily_clients(day);
         CREATE INDEX IF NOT EXISTS idx_daily_pageviews_day ON daily_pageviews(day);
         CREATE INDEX IF NOT EXISTS idx_daily_uniques_day_scope ON daily_uniques(day, scope);
+        CREATE INDEX IF NOT EXISTS idx_hot_file_hits_count ON hot_file_hits(hit_count DESC);
         """
     )
 
@@ -790,6 +799,133 @@ def query_analytics_summary(
         "top_pages": top_pages,
         "top_referrers": top_referrers,
     }
+
+
+def record_search_hits(
+    db_path: Path,
+    pairs: list[tuple[str, str]] | tuple[tuple[str, str], ...],
+    *,
+    max_pairs: int = 25,
+) -> int:
+    """Best-effort, non-throwing counter of queried `(repo, path)` hits for Lane 0 T0 scheduling & query-weighted T0%."""
+    flag = (os.environ.get("GIGALEAN_RECORD_HOT_HITS", "1") or "1").strip().lower()
+    if flag in {"0", "false", "no", "off"}:
+        return 0
+    if not pairs:
+        return 0
+
+    counts: dict[tuple[str, str], int] = {}
+    for raw_repo, raw_path in pairs:
+        repo = str(raw_repo or "").strip()
+        rel_path = str(raw_path or "").replace("\\", "/").lstrip("./")
+        if not repo or not rel_path or "/" not in repo:
+            continue
+        key = (repo, rel_path)
+        if key not in counts and len(counts) >= max(1, int(max_pairs)):
+            continue
+        counts[key] = counts.get(key, 0) + 1
+    if not counts:
+        return 0
+
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    try:
+        db_p = Path(db_path)
+        db_p.parent.mkdir(parents=True, exist_ok=True)
+        conn = sqlite3.connect(str(db_p), timeout=2.0)
+        try:
+            conn.execute("PRAGMA journal_mode=WAL")
+            conn.execute("PRAGMA synchronous=NORMAL")
+            conn.execute("PRAGMA busy_timeout=1500")
+            conn.execute(
+                """
+                CREATE TABLE IF NOT EXISTS hot_file_hits (
+                    repo TEXT NOT NULL,
+                    path TEXT NOT NULL,
+                    hit_count INTEGER NOT NULL DEFAULT 0,
+                    last_hit_utc TEXT NOT NULL,
+                    PRIMARY KEY (repo, path)
+                )
+                """
+            )
+            conn.executemany(
+                """
+                INSERT INTO hot_file_hits (repo, path, hit_count, last_hit_utc)
+                VALUES (?, ?, ?, ?)
+                ON CONFLICT(repo, path) DO UPDATE SET
+                    hit_count = hit_count + excluded.hit_count,
+                    last_hit_utc = excluded.last_hit_utc
+                """,
+                [(r, p, cnt, now) for (r, p), cnt in counts.items()],
+            )
+            conn.commit()
+            return sum(counts.values())
+        finally:
+            conn.close()
+    except (sqlite3.Error, OSError):
+        return 0
+
+
+def query_hot_files(db_path: Path | None, *, limit: int = 10000) -> dict[tuple[str, str], int]:
+    """Read-only lookup of top queried `(repo, path) -> hit_count` pairs from `analytics.db`."""
+    if db_path is None:
+        return {}
+    db_p = Path(db_path)
+    if not db_p.is_file():
+        return {}
+    try:
+        conn = sqlite3.connect(db_p.resolve().as_uri() + "?mode=ro", uri=True, timeout=3.0)
+        conn.execute("PRAGMA query_only=ON")
+        conn.execute("PRAGMA busy_timeout=3000")
+    except sqlite3.Error:
+        return {}
+    try:
+        rows = conn.execute(
+            """
+            SELECT repo, path, hit_count
+            FROM hot_file_hits
+            WHERE hit_count > 0
+            ORDER BY hit_count DESC
+            LIMIT ?
+            """,
+            (max(1, min(int(limit), 100000)),),
+        ).fetchall()
+        return {(str(r[0]), str(r[1]).replace("\\", "/").lstrip("./")): int(r[2] or 0) for r in rows}
+    except sqlite3.Error:
+        return {}
+    finally:
+        conn.close()
+
+
+def query_hot_repo_hits(db_path: Path | None, *, limit: int = 5000) -> dict[str, int]:
+    """Read-only lookup of total queried hit counts aggregated per repository."""
+    if db_path is None:
+        return {}
+    db_p = Path(db_path)
+    if not db_p.is_file():
+        return {}
+    try:
+        conn = sqlite3.connect(db_p.resolve().as_uri() + "?mode=ro", uri=True, timeout=3.0)
+        conn.execute("PRAGMA query_only=ON")
+        conn.execute("PRAGMA busy_timeout=3000")
+    except sqlite3.Error:
+        return {}
+    try:
+        rows = conn.execute(
+            """
+            SELECT repo, SUM(hit_count) AS total_hits
+            FROM hot_file_hits
+            WHERE hit_count > 0
+            GROUP BY repo
+            ORDER BY total_hits DESC
+            LIMIT ?
+            """,
+            (max(1, min(int(limit), 50000)),),
+        ).fetchall()
+        return {str(r[0]): int(r[1] or 0) for r in rows}
+    except sqlite3.Error:
+        return {}
+    finally:
+        conn.close()
 
 
 def main(argv: list[str] | None = None) -> int:

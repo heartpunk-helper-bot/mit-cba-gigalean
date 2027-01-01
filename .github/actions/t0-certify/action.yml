@@ -1,0 +1,107 @@
+name: "GigaLean Federated T0 Kernel Certification"
+description: "Elaborate a Lean 4 Lake project in your own GitHub Actions CI and submit .olean witnesses to GigaLean for zero-trust offline T0 kernel replay."
+branding:
+  icon: "shield"
+  color: "red"
+
+inputs:
+  project-dir:
+    description: "Relative path to the Lake project root inside the repository"
+    required: false
+    default: "."
+  modules:
+    description: "Optional comma-separated list of Lean modules to build and certify (defaults to all built .olean modules)"
+    required: false
+    default: ""
+  skip-build:
+    description: "Set to 'true' if your workflow already ran `lake build`"
+    required: false
+    default: "false"
+  fetch-mathlib-cache:
+    description: "Run `lake exe cache get` before building when Mathlib is present"
+    required: false
+    default: "true"
+  include-sources:
+    description: "Include .lean source files so GigaLean also cross-checks declared headers against replayed .olean exports"
+    required: false
+    default: "true"
+  api-base:
+    description: "GigaLean API base URL"
+    required: false
+    default: "https://api.gigalean.org"
+  api-key:
+    description: "GigaLean API / researcher / worker key (store in repository secrets as GIGALEAN_API_KEY)"
+    required: true
+  gigalean-ref:
+    description: "Git ref of ricfulop/mit-cba-gigalean to use for the submission helper"
+    required: false
+    default: "main"
+
+outputs:
+  receipt-blake3:
+    description: "BLAKE3 digest of GigaLean's signed Ed25519 T0 replay receipt"
+    value: ${{ steps.submit.outputs.receipt_blake3 }}
+  verified-count:
+    description: "Number of Lean modules certified to T0 via server-side kernel replay"
+    value: ${{ steps.submit.outputs.verified_count }}
+
+runs:
+  using: "composite"
+  steps:
+    - name: Ensure elan / Lean 4 toolchain is available
+      shell: bash
+      run: |
+        if ! command -v lake >/dev/null 2>&1; then
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+        fi
+
+    - name: Fetch Mathlib cache and build Lake project
+      if: inputs.skip-build != 'true'
+      shell: bash
+      working-directory: ${{ inputs.project-dir }}
+      run: |
+        if [ "${{ inputs.fetch-mathlib-cache }}" = "true" ] && [ -f lake-manifest.json ] && grep -qi mathlib lake-manifest.json; then
+          lake exe cache get || true
+        fi
+        if [ -n "${{ inputs.modules }}" ]; then
+          IFS=',' read -ra MODS <<< "${{ inputs.modules }}"
+          lake build "${MODS[@]}"
+        else
+          lake build
+        fi
+
+    - name: Fetch GigaLean federated replay helper
+      shell: bash
+      run: |
+        rm -rf "${RUNNER_TEMP}/gigalean-t0-helper"
+        git clone --depth 1 --branch "${{ inputs.gigalean-ref }}" \
+          https://github.com/ricfulop/mit-cba-gigalean.git "${RUNNER_TEMP}/gigalean-t0-helper"
+
+    - name: Submit .olean witness bundle for zero-trust T0 kernel replay
+      id: submit
+      shell: bash
+      env:
+        GIGALEAN_API_KEY: ${{ inputs.api-key }}
+        GIGALEAN_API_BASE: ${{ inputs.api-base }}
+      run: |
+        ARGS=(
+          --project-dir "${{ inputs.project-dir }}"
+          --repo "${GITHUB_REPOSITORY}"
+          --head-sha "${GITHUB_SHA}"
+        )
+        if [ "${{ inputs.project-dir }}" != "." ] && [ "${{ inputs.project-dir }}" != "" ]; then
+          ARGS+=(--project-root "${{ inputs.project-dir }}")
+        fi
+        if [ -n "${{ inputs.modules }}" ]; then
+          ARGS+=(--modules "${{ inputs.modules }}")
+        fi
+        if [ "${{ inputs.include-sources }}" = "true" ]; then
+          ARGS+=(--include-sources)
+        fi
+        RESP="$(python3 "${RUNNER_TEMP}/gigalean-t0-helper/scripts/submit_t0_replay.py" "${ARGS[@]}")"
+        echo "$RESP"
+        RECEIPT_B3="$(echo "$RESP" | python3 -c "import json,sys; d=json.load(sys.stdin); print(d.get('receipt_blake3',''))")"
+        VER_CNT="$(echo "$RESP" | python3 -c "import json,sys; d=json.load(sys.stdin); print(d.get('verified_count',0))")"
+        echo "receipt_blake3=${RECEIPT_B3}" >> "$GITHUB_OUTPUT"
+        echo "verified_count=${VER_CNT}" >> "$GITHUB_OUTPUT"

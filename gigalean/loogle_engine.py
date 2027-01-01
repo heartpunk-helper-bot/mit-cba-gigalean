@@ -2281,6 +2281,14 @@ class GigaLeanLoogleEngine:
         except Exception:
             return {"decl_count": 0, "repo_count": 0, "built_at_utc": None, "snapshot_id": None}
 
+    def _t3_t0_paths(self) -> tuple[Path, Path]:
+        from .t0_corpus import resolve_t0_receipts_db_path
+        from .t3_audit import resolve_t3_db_path
+
+        t3_p = resolve_t3_db_path(self.repo_root)
+        t0_p = resolve_t0_receipts_db_path(self.repo_root, t3_db_path=t3_p)
+        return t3_p, t0_p
+
     def search_local_decls(
         self,
         query: str,
@@ -2291,6 +2299,7 @@ class GigaLeanLoogleEngine:
         exclude_private: bool = False,
         prefer_mathlib: bool = False,
         sorry_free: bool = False,
+        t0_only: bool = False,
         lean_version: str | None = None,
         commit_sha: str | None = None,
         limit: int = 25,
@@ -2303,7 +2312,7 @@ class GigaLeanLoogleEngine:
         compiled_type = [_pattern_to_regex(p) for p in parsed["type_patterns"]]
         fts_expr = _build_fts_narrowing_expr(parsed)
 
-        fetch_cap = max(250, min(limit * 15, 1000))
+        fetch_cap = max(500, min(limit * 25, 1500)) if t0_only else max(250, min(limit * 15, 1000))
         names = parsed["constants"] + parsed["name_substrings"]
         qualified = None
         short_exact = None
@@ -2408,6 +2417,8 @@ class GigaLeanLoogleEngine:
                 if sorry_free and handle.has_sorry_free_col:
                     index_extra_sql.append("sorry_free = 1")
                 sf_overfetch = 3 if (sorry_free and not handle.has_sorry_free_col) else 1
+                if t0_only:
+                    sf_overfetch = max(sf_overfetch, 4)
 
                 def _fetch_from_index(where_sql: str, where_params: list[Any], cap: int) -> int:
                     clauses_i = [where_sql, *index_extra_sql]
@@ -2664,6 +2675,20 @@ class GigaLeanLoogleEngine:
                 rec["is_mathlib_core"] = is_mathlib_core_repo(rec.get("repo"))
                 scored.append((sc, rec))
 
+            # Batch-enrich candidates with real T3/T0 assurance status, apply soft T0 boost,
+            # and enforce strict `t0_only=True` filtering before truncation.
+            from .t0_corpus import assurance_rank_boost, enrich_hits_with_assurance
+
+            t3_p, t0_p = self._t3_t0_paths()
+            if scored:
+                enrich_hits_with_assurance([r for _, r in scored], t3_db_path=t3_p, t0_db_path=t0_p)
+                boosted: list[tuple[float, dict[str, Any]]] = []
+                for sc, rec in scored:
+                    if t0_only and not rec.get("t0_verified"):
+                        continue
+                    boosted.append((sc + assurance_rank_boost(rec.get("assurance_level")), rec))
+                scored = boosted
+
             def rank(pair: tuple[float, dict[str, Any]]) -> tuple:
                 score, hit = pair
                 exact_q = bool(qualified and hit["name"] == qualified)
@@ -2684,7 +2709,7 @@ class GigaLeanLoogleEngine:
                     self._remember_row(key, rowid)
                 hit["pinned"] = hit["decl_id"] is not None
                 hit["sorry_scan_scope"] = "indexed_syntax_window"
-                hit["transitive_status"] = "unknown"
+                hit.setdefault("transitive_status", "unknown")
                 paper_link = self.paper_resolver.resolve(
                     hit["repo"],
                     hit["path"],
@@ -2706,6 +2731,7 @@ class GigaLeanLoogleEngine:
         exclude_private: bool = False,
         prefer_mathlib: bool = False,
         sorry_free: bool = False,
+        t0_only: bool = False,
         lean_version: str | None = None,
         commit_sha: str | None = None,
         snapshot_id: str | None = None,
@@ -2725,6 +2751,8 @@ class GigaLeanLoogleEngine:
                 "query": q,
                 "parsed": parse_loogle_query(q),
                 "snapshot_id": stats.get("snapshot_id"),
+                "sorry_free": bool(sorry_free),
+                "t0_only": bool(t0_only),
                 "count": 0,
                 "local_count": 0,
                 "loogle_count": 0,
@@ -2735,6 +2763,7 @@ class GigaLeanLoogleEngine:
 
         should_call_loogle = (
             include_loogle
+            and not t0_only
             and (not repo or repo in ("leanprover-community/mathlib4", "leanprover-community/batteries", "leanprover/lean4"))
             and not domain
             and not commit_sha
@@ -2754,6 +2783,7 @@ class GigaLeanLoogleEngine:
                     exclude_private=exclude_private,
                     prefer_mathlib=prefer_mathlib,
                     sorry_free=sorry_free,
+                    t0_only=t0_only,
                     lean_version=lean_version,
                     commit_sha=commit_sha,
                     limit=limit,
@@ -2771,6 +2801,7 @@ class GigaLeanLoogleEngine:
                 exclude_private=exclude_private,
                 prefer_mathlib=prefer_mathlib,
                 sorry_free=sorry_free,
+                t0_only=t0_only,
                 lean_version=lean_version,
                 commit_sha=commit_sha,
                 limit=limit,
@@ -2789,6 +2820,13 @@ class GigaLeanLoogleEngine:
             h_copy = dict(h)
             h_copy.setdefault("is_mathlib_core", is_mathlib_core_repo(h_copy.get("repo")))
             loogle_hits.append(h_copy)
+        if loogle_hits:
+            from .t0_corpus import enrich_hits_with_assurance
+
+            t3_p, t0_p = self._t3_t0_paths()
+            enrich_hits_with_assurance(loogle_hits, t3_db_path=t3_p, t0_db_path=t0_p)
+            if t0_only:
+                loogle_hits = [h for h in loogle_hits if h.get("t0_verified")]
 
         def _append_unique(hit: dict[str, Any]) -> bool:
             k = (hit["repo"].lower(), hit["name"])
@@ -2837,19 +2875,32 @@ class GigaLeanLoogleEngine:
                     if ok:
                         break
 
+        final_hits = merged[:limit]
+        if final_hits:
+            try:
+                from .analytics import record_search_hits, resolve_analytics_db_path
+
+                record_search_hits(
+                    resolve_analytics_db_path(self.repo_root),
+                    [(str(h.get("repo") or ""), str(h.get("path") or "")) for h in final_hits],
+                )
+            except Exception:
+                pass
+
         return {
             "query": q,
             "parsed": parse_loogle_query(q),
             "snapshot_id": stats.get("snapshot_id"),
             "sorry_free": bool(sorry_free),
-            "count": len(merged[:limit]),
+            "t0_only": bool(t0_only),
+            "count": len(final_hits),
             "local_count": len(local_hits),
             "loogle_count": len(loogle_hits),
             "loogle_total_upstream": int(loogle_resp.get("count") or 0),
             "loogle_header": loogle_resp.get("header"),
             "loogle_ok": bool(loogle_resp.get("ok")),
             "index_stats": stats,
-            "hits": merged[:limit],
+            "hits": final_hits,
         }
 
     def batch_search(
@@ -2863,6 +2914,7 @@ class GigaLeanLoogleEngine:
         exclude_private: bool = True,
         prefer_mathlib: bool = True,
         sorry_free: bool = False,
+        t0_only: bool = False,
         lean_version: str | None = None,
         commit_sha: str | None = None,
         snapshot_id: str | None = None,
@@ -2909,6 +2961,7 @@ class GigaLeanLoogleEngine:
                 exclude_private=exclude_private,
                 prefer_mathlib=prefer_mathlib,
                 sorry_free=sorry_free,
+                t0_only=t0_only,
                 lean_version=lean_version,
                 commit_sha=commit_sha,
                 limit=per_q_limit,
@@ -2945,9 +2998,10 @@ class GigaLeanLoogleEngine:
         def _merge_key(item: tuple[int, dict[str, Any]]) -> tuple:
             idx, h = item
             core_rank = 0 if (prefer_mathlib and h.get("is_mathlib_core")) else 1
+            t0_rank = 0 if h.get("t0_verified") else (1 if h.get("assurance_level") == "T3-transitive-clean" else 2)
             sf_rank = 0 if h.get("sorry_free") is True else 1
             pub_rank = 0 if not h.get("is_private") else 1
-            return (core_rank, pub_rank, sf_rank, idx)
+            return (core_rank, pub_rank, t0_rank, sf_rank, idx)
 
         ranked = [h for _, h in sorted(enumerate(flat_hits), key=_merge_key)][:final_limit]
         mathlib_count = sum(1 for h in ranked if h.get("is_mathlib_core"))
@@ -2962,6 +3016,7 @@ class GigaLeanLoogleEngine:
             "prefer_mathlib": bool(prefer_mathlib),
             "exclude_private": bool(exclude_private),
             "sorry_free": bool(sorry_free),
+            "t0_only": bool(t0_only),
             "count": len(ranked),
             "merged_count": len(ranked),
             "mathlib_core_count": mathlib_count,
@@ -3045,6 +3100,13 @@ class GigaLeanLoogleEngine:
                         exact = [h for h in hits if h["name"] == qn]
                         if exact:
                             matches_by_pair[(r, qn)] = exact
+
+            if matches_by_pair:
+                from .t0_corpus import enrich_hits_with_assurance
+
+                all_matched_hits = [h for lst in matches_by_pair.values() for h in lst]
+                t3_p, t0_p = self._t3_t0_paths()
+                enrich_hits_with_assurance(all_matched_hits, t3_db_path=t3_p, t0_db_path=t0_p)
 
             db_ms = round((time.monotonic() - t0) * 1000.0, 2)
             results: list[dict[str, Any]] = []

@@ -358,6 +358,7 @@
     tierFilter: "",
     searchQuery: "",
     sorryFree: localStorage.getItem("gigalean_sorry_free") !== "0",
+    t0Only: localStorage.getItem("gigalean_t0_only") === "1",
     repoSorryFreeOnly: false,
     apiBase: localStorage.getItem("gigalean_api_base") || "",
     apiOnline: false,
@@ -1023,17 +1024,27 @@
     if (q) {
       // If local/hosted FTS5 API is connected, run sub-10ms live FTS5 search!
       if (state.apiOnline) {
-        statusEl.textContent = `Searching ${fmt(state.summary?.grand_total_formal_files || 0)} modules via SQLite FTS5 for "${q}"${state.sorryFree ? " (sorry-free only)" : " (including sorry)"}...`;
+        const filterParts = [];
+        if (state.t0Only) filterParts.push("T0 verified only");
+        else if (state.sorryFree) filterParts.push("sorry-free only");
+        else filterParts.push("including sorry");
+        const filterNote = filterParts.join(", ");
+        statusEl.textContent = `Searching ${fmt(state.summary?.grand_total_formal_files || 0)} modules via SQLite FTS5 for "${q}" (${filterNote})...`;
         try {
-          const params = new URLSearchParams({ q, limit: "25", sorry_free: state.sorryFree ? "true" : "false" });
+          const params = new URLSearchParams({
+            q,
+            limit: "25",
+            sorry_free: state.sorryFree ? "true" : "false",
+            t0_only: state.t0Only ? "true" : "false",
+          });
           if (tier) params.set("tier", tier);
           const resp = await fetch(`${getApiBase()}/api/v1/search?${params.toString()}`);
           const data = await resp.json();
           const hits = data.results || [];
-          statusEl.textContent = `FTS5 returned ${hits.length} ranked formal proof hits for "${q}" (${state.sorryFree ? "sorry-free only" : "including sorry"}).`;
+          statusEl.textContent = `FTS5 returned ${hits.length} ranked formal proof hits for "${q}" (${filterNote}).`;
           feedEl.innerHTML = hits.length
             ? hits.map((h) => renderFtsHitCard(h)).join("")
-            : `<div class="panel-card">No FTS5 hits found for <strong>${esc(q)}</strong>${state.sorryFree ? ` with <strong>Sorry-free only</strong> enabled. <button class="btn sm" type="button" data-disable-sorry-free style="margin-left:8px;">Include proofs with sorry</button>` : ". Try switching to Formal Papers or clearing tier filters."}</div>`;
+            : `<div class="panel-card">No FTS5 hits found for <strong>${esc(q)}</strong>${state.t0Only ? ` with <strong>T0 verified only</strong> enabled. <button class="btn sm" type="button" data-disable-t0-only style="margin-left:8px;">Show all indexed proofs</button>` : state.sorryFree ? ` with <strong>Sorry-free only</strong> enabled. <button class="btn sm" type="button" data-disable-sorry-free style="margin-left:8px;">Include proofs with sorry</button>` : ". Try switching to Formal Papers or clearing tier filters."}</div>`;
           return;
         } catch {
           // fallback to static client search
@@ -1244,6 +1255,31 @@
     return "";
   }
 
+  function renderAssuranceBadge(h) {
+    if (!h) return "";
+    const lvl = h.assurance_level || "";
+    if (lvl === "T0" || h.t0_verified) {
+      const apiBase = getApiBase() || "https://api.gigalean.org";
+      const rel = h.t0_receipt_url || (h.cone_sha256 ? `/api/v1/t0/receipt?cone=${encodeURIComponent(h.cone_sha256)}` : "");
+      const href = rel ? (rel.startsWith("http") ? rel : `${apiBase}${rel}`) : "";
+      const mode = h.t0_verification_mode === "t0_replayed" ? "T0 Replayed" : "T0 Verified";
+      const lane = h.t0_lane ? ` · ${h.t0_lane}` : "";
+      const coneTip = h.cone_sha256 ? ` · cone ${String(h.cone_sha256).slice(0, 12)}…` : "";
+      const tip = `Lean 4 kernel verified (${mode}${lane}${coneTip}) — click to inspect signed Ed25519 receipt`;
+      if (href) {
+        return `<a class="tag t0-verified" href="${esc(href)}" target="_blank" rel="noopener" title="${esc(tip)}">✓ ${esc(mode)} ↗</a>`;
+      }
+      return `<span class="tag t0-verified" title="${esc(tip)}">✓ ${esc(mode)}</span>`;
+    }
+    if (lvl === "T3-transitive-clean") {
+      return `<span class="tag t3-clean" title="Transitive import DAG audited clean (zero local or transitive sorry/axiom/unsafe)">T3 Clean</span>`;
+    }
+    if (lvl === "T3-sorry") {
+      return `<span class="tag warn" title="Transitive import DAG contains a local or imported sorry, non-standard axiom, or unsafe declaration">T3 Sorry/Axiom</span>`;
+    }
+    return "";
+  }
+
   function renderFtsHitCard(h) {
     const sha = (h.head_sha || "").slice(0, 8);
     const id = `${h.repo}:${h.path}`;
@@ -1254,6 +1290,7 @@
       <h3 class="card-title"><a href="${esc(h.blob_url)}" target="_blank" rel="noopener"><code>${esc(h.module || h.path)}</code></a></h3>
       <div class="card-meta">
         <span class="tag crimson">${esc((h.assistant || "lean4").toUpperCase())}</span>
+        ${renderAssuranceBadge(h)}
         ${renderPalomarBadge(repoRec)}
         ${renderDiffoBadge(repoRec)}
         ${renderIntegrityBadge(repoRec)}
@@ -1653,6 +1690,7 @@
       <h3 class="card-title"><a href="${esc(h.url)}" target="_blank" rel="noopener"><code>${esc(h.name)}</code></a></h3>
       <div class="card-meta">
         <span class="tag ${isOlean ? "good" : "crimson"}">${isOlean ? "Mathlib4 .olean" : "GigaLean Decl"}</span>
+        ${renderAssuranceBadge(h)}
         ${renderPalomarBadge(repoRec)}
         ${renderDiffoBadge(repoRec)}
         ${renderIntegrityBadge(repoRec)}
@@ -1696,10 +1734,12 @@
     const kind = document.getElementById("typesearch-kind")?.value || "";
     const includeUpstream = document.getElementById("typesearch-include-upstream")?.checked !== false;
     const sorryFree = Boolean(state.sorryFree);
+    const t0Only = Boolean(state.t0Only);
     const reqId = (state.typeSearchReqId = (state.typeSearchReqId || 0) + 1);
 
-    statusEl.textContent = `Running Type Search for ${q}${sorryFree ? " (sorry-free only)" : " (including sorry)"}...`;
-    listEl.innerHTML = `<div style="padding:20px;text-align:center;color:var(--taste-ink-soft);">Searching GigaLean declaration shards${includeUpstream ? " + Mathlib4 (.olean)" : ""}…</div>`;
+    const filterLabel = t0Only ? "T0 verified only" : sorryFree ? "sorry-free only" : "including sorry";
+    statusEl.textContent = `Running Type Search for ${q} (${filterLabel})...`;
+    listEl.innerHTML = `<div style="padding:20px;text-align:center;color:var(--taste-ink-soft);">Searching GigaLean declaration shards${includeUpstream && !t0Only ? " + Mathlib4 (.olean)" : ""}…</div>`;
 
     const apiBase = getApiBase();
     let data = null;
@@ -1709,8 +1749,9 @@
         const params = new URLSearchParams({
           q,
           limit: "30",
-          include_upstream: includeUpstream ? "true" : "false",
+          include_upstream: includeUpstream && !t0Only ? "true" : "false",
           sorry_free: sorryFree ? "true" : "false",
+          t0_only: t0Only ? "true" : "false",
         });
         if (repo) params.set("repo", repo);
         if (kind) params.set("kind", kind);
@@ -1775,11 +1816,11 @@
     const hits = data.hits || [];
     const idxStats = data.index_stats || {};
     const statsNote = idxStats.decl_count ? ` · ${fmt(idxStats.decl_count)} local decls across ${idxStats.repo_count} repos` : "";
-    const sfLabel = sorryFree ? "sorry-free only" : "including sorry";
+    const sfLabel = t0Only ? "T0 verified only" : sorryFree ? "sorry-free only" : "including sorry";
     statusEl.textContent = `Found ${fmt(hits.length)} matching declarations (${data.local_count || 0} GigaLean cross-repo, ${data.loogle_count || 0} Mathlib4 .olean · ${sfLabel}${statsNote}).${data.loogle_header ? ` ${data.loogle_header}` : ""}`;
 
     if (!hits.length) {
-      listEl.innerHTML = `<div style="padding:20px;text-align:center;color:var(--taste-ink-soft);">No declarations matched <code>${esc(q)}</code>${sorryFree ? ` with <strong>Sorry-free only</strong> enabled. <button class="btn sm" type="button" data-disable-sorry-free style="margin-left:8px;">Include declarations with sorry</button>` : `. Try a broader constant name, <code>|- ...</code> conclusion pattern, or <code>"substring"</code>.`}</div>`;
+      listEl.innerHTML = `<div style="padding:20px;text-align:center;color:var(--taste-ink-soft);">No declarations matched <code>${esc(q)}</code>${t0Only ? ` with <strong>T0 verified only</strong> enabled. <button class="btn sm" type="button" data-disable-t0-only style="margin-left:8px;">Show all indexed declarations</button>` : sorryFree ? ` with <strong>Sorry-free only</strong> enabled. <button class="btn sm" type="button" data-disable-sorry-free style="margin-left:8px;">Include declarations with sorry</button>` : `. Try a broader constant name, <code>|- ...</code> conclusion pattern, or <code>"substring"</code>.`}</div>`;
       return;
     }
     listEl.innerHTML = hits.map(renderTypeSearchHitCard).join("");
@@ -2336,6 +2377,120 @@
 
     drawMain(state.statsMode || "linear");
     drawRepos();
+    renderT0CoveragePanel();
+  }
+
+  async function renderT0CoveragePanel() {
+    const subEl = document.getElementById("t0-cov-subtitle");
+    const laneBarsEl = document.getElementById("t0-cov-lane-bars");
+    const t3BarsEl = document.getElementById("t0-cov-t3-bars");
+    const jsonLink = document.getElementById("t0-cov-json-link");
+    const apiBase = getApiBase() || "https://api.gigalean.org";
+    if (jsonLink) jsonLink.href = `${apiBase}/api/v1/t0/coverage`;
+
+    let cov = null;
+    try {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 12000);
+      const resp = await fetch(`${apiBase}/api/v1/t0/coverage`, { signal: ctrl.signal });
+      clearTimeout(timer);
+      if (resp.ok) cov = await resp.json();
+    } catch {
+      cov = null;
+    }
+
+    const setKpi = (id, val) => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = val;
+    };
+
+    if (!cov || !cov.available) {
+      if (subEl) subEl.textContent = "Live T0 receipt telemetry is available when connected to api.gigalean.org.";
+      if (laneBarsEl) laneBarsEl.innerHTML = `<div style="font-size:12px;color:var(--taste-ink-muted);">Offline / static CDN mode — connect live API for real-time T0 coverage.</div>`;
+      if (t3BarsEl) t3BarsEl.innerHTML = `<div style="font-size:12px;color:var(--taste-ink-muted);">—</div>`;
+      return;
+    }
+
+    const elig = Number(cov.t0_eligible_files || 0);
+    const verFiles = Number(cov.t0_verified_files || 0);
+    const verCones = Number(cov.t0_verified_unique_cones || 0);
+    const audRepos = Number(cov.t3_audited_repos || 0);
+    const verRepos = Number(cov.t0_verified_repos || 0);
+    const hotTot = Number(cov.hot_file_hits_total || 0);
+    const hotT0 = Number(cov.hot_file_hits_t0_verified || 0);
+    const t3Clean = Number(cov.t3_transitive_clean_files || 0);
+    const t3Sorry = Number(cov.t3_transitive_sorry_files || 0);
+    const t3Axiom = Number(cov.t3_transitive_axiom_files || 0);
+    const audFiles = Number(cov.total_audited_files || 0);
+
+    setKpi("t0-kpi-file-pct", `${Number(cov.t0_verified_pct_of_eligible || 0).toFixed(2)}%`);
+    setKpi("t0-kpi-repo-pct", `${Number(cov.repo_weighted_t0_pct || 0).toFixed(1)}%`);
+    setKpi("t0-kpi-query-pct", hotTot > 0 ? `${Number(cov.query_weighted_t0_pct || 0).toFixed(1)}%` : "—");
+    setKpi("t0-kpi-cones", fmt(verCones));
+    setKpi("t0-kpi-amp", `${Number(cov.dedup_amplification_ratio || 1).toFixed(2)}×`);
+    setKpi("t0-kpi-t3-clean", fmt(t3Clean));
+
+    if (subEl) {
+      const upd = cov.updated_at_utc ? ` · updated ${cov.updated_at_utc.replace("T", " ").replace("Z", " UTC")}` : "";
+      const qNote = hotTot > 0 ? ` · ${fmt(hotT0)}/${fmt(hotTot)} hot query hits T0` : "";
+      subEl.textContent = `${fmt(verFiles)} T0-verified files across ${fmt(verRepos)}/${fmt(audRepos)} audited repos (${fmt(elig)} T0-eligible files)${qNote}${upd}`;
+    }
+
+    const renderBar = (label, count, maxVal, color, extra = "") => {
+      const pct = maxVal > 0 ? Math.max(count > 0 ? 3 : 0, (100 * count) / maxVal) : 0;
+      return `
+        <div class="stats-bar-row">
+          <div class="stats-bar-meta">
+            <span class="stats-bar-name">${esc(label)}</span>
+            <span class="stats-bar-num">${fmt(count)}${extra ? ` · ${esc(extra)}` : ""}</span>
+          </div>
+          <div class="stats-bar-track">
+            <div class="stats-bar-fill" style="width:${pct.toFixed(1)}%;background:${color};"></div>
+          </div>
+        </div>`;
+    };
+
+    if (laneBarsEl) {
+      const lanes = cov.verified_by_lane || {};
+      const laneLabels = {
+        lane1_lake: ["Lane 1 · turbo-lean Lake", "#0f766e"],
+        lane2_kernel_bwrap: ["Lane 2 · Lean 4 Kernel (bwrap)", "#2563eb"],
+        lane2_mathlib: ["Lane 2 · Mathlib Base Pools", "#7c3aed"],
+        federated_replay: ["Federated .olean Replay", "#d97706"],
+        vbm_writeback: ["VBM / Local Write-Back", "#059669"],
+      };
+      const rows = Object.entries(lanes)
+        .filter(([, v]) => Number(v) > 0)
+        .sort((a, b) => Number(b[1]) - Number(a[1]));
+      const maxL = rows.length ? Math.max(1, ...rows.map(([, v]) => Number(v))) : 1;
+      laneBarsEl.innerHTML = rows.length
+        ? rows
+            .map(([k, v]) => {
+              const meta = laneLabels[k] || [k, "#0f766e"];
+              return renderBar(meta[0], Number(v), maxL, meta[1]);
+            })
+            .join("")
+        : `<div style="font-size:12px;color:var(--taste-ink-muted);">No verified cones recorded yet.</div>`;
+    }
+
+    if (t3BarsEl) {
+      const modes = cov.verified_by_mode || {};
+      const maxT = Math.max(1, audFiles, t3Clean, t3Sorry, t3Axiom, verFiles);
+      const bars = [
+        renderBar("T0 Kernel Verified Files", verFiles, maxT, "#0f766e", `${Number(cov.t0_verified_pct_of_audited || 0).toFixed(2)}%`),
+        renderBar("T3 Transitive-Clean Files", t3Clean, maxT, "#2563eb", `${Number(cov.t3_clean_pct_of_audited || 0).toFixed(1)}%`),
+        renderBar("T3 Transitive-Sorry Files", t3Sorry, maxT, "#d97706"),
+        renderBar("T3 Transitive-Axiom Files", t3Axiom, maxT, "#b31b1b"),
+      ];
+      const elab = Number(modes.t0_elaborated || 0);
+      const repl = Number(modes.t0_replayed || 0);
+      if (elab > 0 || repl > 0) {
+        bars.push(
+          `<div style="font-size:11.5px;color:var(--taste-ink-soft);margin-top:6px;">Provenance: <strong>${fmt(elab)}</strong> elaborated locally/Spot · <strong>${fmt(repl)}</strong> kernel-replayed (federated)</div>`
+        );
+      }
+      t3BarsEl.innerHTML = bars.join("");
+    }
   }
 
   /* Repositories View */
@@ -3683,6 +3838,45 @@
       if (btn) {
         setSorryFree(false);
         showToast("Sorry-free filter OFF — showing all proofs");
+      }
+    });
+
+    // Global & Type Search T0-only toggle (synced across Explore + Type Search)
+    function syncT0OnlyControls() {
+      const on = Boolean(state.t0Only);
+      const pill = document.getElementById("global-t0-only-toggle");
+      if (pill) {
+        pill.classList.toggle("active", on);
+        pill.setAttribute("aria-pressed", on ? "true" : "false");
+        pill.textContent = on ? "✓ T0 verified only" : "T0 verified only";
+      }
+      const tsCb = document.getElementById("typesearch-t0-only");
+      if (tsCb) tsCb.checked = on;
+    }
+
+    function setT0Only(enabled) {
+      state.t0Only = Boolean(enabled);
+      localStorage.setItem("gigalean_t0_only", state.t0Only ? "1" : "0");
+      syncT0OnlyControls();
+      if (state.activeView === "explore" && state.searchQuery.trim()) renderExplore();
+      if (state.activeView === "typesearch" && (document.getElementById("typesearch-q")?.value || "").trim()) {
+        runTypeSearch();
+      }
+    }
+
+    syncT0OnlyControls();
+    document.getElementById("global-t0-only-toggle")?.addEventListener("click", () => {
+      setT0Only(!state.t0Only);
+      showToast(state.t0Only ? "T0 kernel-verified filter ON" : "T0 filter OFF (showing all indexed proofs)");
+    });
+    document.getElementById("typesearch-t0-only")?.addEventListener("change", (e) => {
+      setT0Only(Boolean(e.currentTarget.checked));
+    });
+    document.addEventListener("click", (e) => {
+      const btn = e.target?.closest?.("[data-disable-t0-only]");
+      if (btn) {
+        setT0Only(false);
+        showToast("T0 filter OFF — showing all indexed proofs");
       }
     });
 

@@ -539,6 +539,33 @@ def verify_submission_by_id(
     if t0_info.get("verified"):
         record["verification_tier"] = "t0_kernel_verified"
         record["status"] = "t0_verified"
+        # Optional opt-in write-back into corpus `gigalean_t0_receipts.db` when the submission
+        # carries an explicit cone_sha256 or pinned (repo, path) matching an indexed cone.
+        wb_cone = str(record.get("cone_sha256") or "").strip()
+        wb_repo = str(record.get("repo") or "").strip()
+        wb_path = str(record.get("path") or "").strip()
+        if receipt is not None and (wb_cone or (wb_repo and wb_path)) and record.get("writeback_t0", True):
+            try:
+                from .t0_corpus import resolve_t0_receipts_db_path
+                from .t0_replay import writeback_t0_receipt_for_vbm
+                from .t3_audit import resolve_t3_db_path
+
+                t3_p = resolve_t3_db_path()
+                t0_p = resolve_t0_receipts_db_path(t3_db_path=t3_p)
+                wb_res = writeback_t0_receipt_for_vbm(
+                    t0_db_path=t0_p,
+                    t3_db_path=t3_p,
+                    cone_sha256=wb_cone or None,
+                    repo=wb_repo,
+                    path=wb_path,
+                    head_sha=str(record.get("head_sha") or ""),
+                    lean_toolchain=str(t0_info.get("toolchain") or requested_toolchain),
+                    t0_receipt=receipt,
+                    lane="submission_writeback",
+                )
+                t0_info["corpus_writeback"] = wb_res
+            except Exception:
+                pass
     elif t0_info.get("status") == "t0_rejected":
         record["verification_tier"] = "t0_rejected"
         record["status"] = "t0_rejected"

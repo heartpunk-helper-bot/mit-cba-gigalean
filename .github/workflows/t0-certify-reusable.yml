@@ -1,0 +1,56 @@
+name: GigaLean Reusable T0 Kernel Certification
+
+on:
+  workflow_call:
+    inputs:
+      project-dir:
+        description: "Relative path to the Lake project root"
+        required: false
+        type: string
+        default: "."
+      modules:
+        description: "Optional comma-separated module names to build and certify"
+        required: false
+        type: string
+        default: ""
+      fetch-mathlib-cache:
+        description: "Run `lake exe cache get` before building"
+        required: false
+        type: boolean
+        default: true
+      include-sources:
+        description: "Bundle .lean sources for server-side declaration header verification"
+        required: false
+        type: boolean
+        default: true
+      api-base:
+        description: "GigaLean API base URL"
+        required: false
+        type: string
+        default: "https://api.gigalean.org"
+    secrets:
+      GIGALEAN_API_KEY:
+        description: "GigaLean API key for submitting .olean witnesses to /api/v1/t0/replay"
+        required: true
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  t0-certify:
+    name: Elaborate & Submit T0 Witness to GigaLean
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run GigaLean T0 Certification Action
+        uses: ricfulop/mit-cba-gigalean/.github/actions/t0-certify@main
+        with:
+          project-dir: ${{ inputs.project-dir }}
+          modules: ${{ inputs.modules }}
+          fetch-mathlib-cache: ${{ inputs.fetch-mathlib-cache }}
+          include-sources: ${{ inputs.include-sources }}
+          api-base: ${{ inputs.api-base }}
+          api-key: ${{ secrets.GIGALEAN_API_KEY }}

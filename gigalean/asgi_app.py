@@ -10,6 +10,7 @@ Designed for multi-worker Uvicorn (uvloop + httptools) on Fly.io behind Cloudfla
 from __future__ import annotations
 
 import asyncio
+import base64
 import fcntl
 import gzip
 import hashlib
@@ -39,6 +40,7 @@ from .mcp_server import (
     READ_ROUTES,
     SERVER_INFO,
     read_request,
+    write_auth_enforced,
 )
 from .profiles import ProfileAuthError
 from .snapshot import lean_version_matches
@@ -50,10 +52,17 @@ from .submissions import (
     render_formalization_yaml,
     save_submission,
 )
-from .analytics import query_analytics_summary, record_site_event, resolve_analytics_db_path
+from .analytics import (
+    query_analytics_summary,
+    record_search_hits,
+    record_site_event,
+    resolve_analytics_db_path,
+)
 from .clm_bridge import DEFAULT_LEAN_TOOLCHAIN
 from .spec_alignment import audit_statement_alignment
 from .t0_corpus import (
+    assurance_rank_boost,
+    enrich_hits_with_assurance,
     list_base_pools,
     query_cone_receipt,
     query_file_t0,
@@ -63,6 +72,7 @@ from .t0_corpus import (
     select_unverified_t0_work_queue,
     validate_receipt_soundness,
 )
+from .t0_replay import replay_olean_bundle_t0, writeback_t0_receipt_for_vbm
 from .t0_verifier import find_turbo_lean_binary, read_verifier_status, resolve_t0_state_dir
 from .t3_audit import (
     export_t0_work_queue,
@@ -76,6 +86,7 @@ REPO_ROOT = Path(os.environ.get("GIGALEAN_ROOT", Path(__file__).resolve().parent
 MIRROR_ROOT = os.environ.get("GIGALEAN_MIRROR_ROOT") or None
 MAX_POST_BYTES = int(os.environ.get("GIGALEAN_MAX_POST_BYTES", str(512 * 1024)))
 T0_MAX_POST_BYTES = int(os.environ.get("GIGALEAN_T0_MAX_POST_BYTES", str(8 * 1024 * 1024)))
+T0_REPLAY_MAX_POST_BYTES = int(os.environ.get("GIGALEAN_T0_REPLAY_MAX_POST_BYTES", str(96 * 1024 * 1024)))
 DECL_CACHE_MAX = int(os.environ.get("GIGALEAN_DECL_CACHE_MAX", "2048"))
 MAX_QUERY_CHARS = int(os.environ.get("GIGALEAN_MAX_QUERY_CHARS", "300"))
 MAX_LIMIT = int(os.environ.get("GIGALEAN_MAX_LIMIT", "100"))
@@ -746,6 +757,7 @@ class ProductionGigaLeanRuntime:
         assistant: str | None = None,
         tier: str | None = None,
         sorry_free: bool = True,
+        t0_only: bool = False,
         lean_version: str | None = None,
         commit_sha: str | None = None,
         limit: int = 25,
@@ -767,7 +779,7 @@ class ProductionGigaLeanRuntime:
             clauses.append("tier = ?")
             params.append(tier)
         lim = max(1, min(MAX_LIMIT, int(limit)))
-        fetch_lim = min(500, lim * 6) if (lean_version or commit_sha or sorry_free) else lim
+        fetch_lim = min(600, lim * 10) if t0_only else (min(500, lim * 6) if (lean_version or commit_sha or sorry_free) else lim)
 
         timeout_sec = max(0.2, float(os.environ.get("GIGALEAN_SQLITE_QUERY_TIMEOUT_SEC", "3.0") or "3.0"))
         t_db = time.monotonic()
@@ -804,7 +816,7 @@ class ProductionGigaLeanRuntime:
                 timing_out["db_ms"] = round((time.monotonic() - t_db) * 1000.0, 2)
             rmap = self.core.env._repo_map()
             csha_filter = (commit_sha or "").strip().lower()
-            results: list[dict[str, Any]] = []
+            candidates: list[dict[str, Any]] = []
             for r_name, path, module, ext, dom, sub, pid, t, a, row_sf, rank in rows:
                 file_sorry_cnt = int(sorry_map.get((str(r_name), str(path)), 0))
                 is_file_sorry_free = (file_sorry_cnt == 0) and (str(row_sf) != "0")
@@ -817,7 +829,7 @@ class ProductionGigaLeanRuntime:
                     continue
                 if csha_filter and not (sha.lower() == csha_filter or sha.lower().startswith(csha_filter)):
                     continue
-                results.append(
+                candidates.append(
                     {
                         "repo": r_name,
                         "path": path,
@@ -839,8 +851,25 @@ class ProductionGigaLeanRuntime:
                         "raw_url": raw_github_url(r_name, sha, path),
                     }
                 )
-                if len(results) >= lim:
-                    break
+            t3_p = resolve_t3_db_path(self.repo_root)
+            t0_p = resolve_t0_receipts_db_path(self.repo_root, t3_db_path=t3_p)
+            enrich_hits_with_assurance(candidates, t3_db_path=t3_p, t0_db_path=t0_p)
+            if t0_only:
+                candidates = [h for h in candidates if h.get("t0_verified")]
+            for h in candidates:
+                boost = assurance_rank_boost(h.get("assurance_level"))
+                if boost:
+                    h["rank"] = round(float(h["rank"]) - boost, 4)
+            candidates.sort(key=lambda h: float(h.get("rank") or 0.0))
+            results = candidates[:lim]
+            if results:
+                try:
+                    record_search_hits(
+                        resolve_analytics_db_path(self.repo_root),
+                        [(str(h.get("repo") or ""), str(h.get("path") or "")) for h in results],
+                    )
+                except Exception:
+                    pass
             return results
 
     def papers_fast(
@@ -1106,7 +1135,12 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
 
         if method == "POST":
             norm_path = path.rstrip("/")
-            body_limit = T0_MAX_POST_BYTES if norm_path == "/api/v1/t0/receipts" else MAX_POST_BYTES
+            if norm_path == "/api/v1/t0/replay":
+                body_limit = T0_REPLAY_MAX_POST_BYTES
+            elif norm_path in {"/api/v1/t0/receipts", "/api/v1/vbm/register", "/api/v1/vbm/blocks"}:
+                body_limit = T0_MAX_POST_BYTES
+            else:
+                body_limit = MAX_POST_BYTES
             try:
                 raw_body = await _read_body(receive, max_bytes=body_limit)
                 payload = json.loads(raw_body.decode("utf-8")) if raw_body else {}
@@ -1193,6 +1227,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         exclude_private=bool(payload.get("exclude_private", True)),
                         prefer_mathlib=bool(payload.get("prefer_mathlib", True)),
                         sorry_free=bool(payload.get("sorry_free", True)),
+                        t0_only=bool(payload.get("t0_only", False)),
                         lean_version=payload.get("lean_version"),
                         commit_sha=payload.get("commit_sha"),
                         snapshot_id=payload.get("snapshot_id"),
@@ -1246,6 +1281,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         prefer_mathlib=bool(payload.get("prefer_mathlib", True)),
                         exclude_private=bool(payload.get("exclude_private", True)),
                         sorry_free=bool(payload.get("sorry_free", True)),
+                        t0_only=bool(payload.get("t0_only", False)),
                         lean_version=payload.get("lean_version"),
                         commit_sha=payload.get("commit_sha"),
                         snapshot_id=payload.get("snapshot_id"),
@@ -1298,6 +1334,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         prefer_mathlib=bool(payload.get("prefer_mathlib", True)),
                         exclude_private=bool(payload.get("exclude_private", True)),
                         sorry_free=bool(payload.get("sorry_free", True)),
+                        t0_only=bool(payload.get("t0_only", False)),
                         lean_version=payload.get("lean_version"),
                         commit_sha=payload.get("commit_sha"),
                         snapshot_id=payload.get("snapshot_id"),
@@ -1498,6 +1535,104 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 await _send_bytes(send, 200, runtime._encode_json(ingest_res), cache_control=b"no-store")
                 return
 
+            if norm_path == "/api/v1/t0/replay":
+                worker_keys = {
+                    k.strip()
+                    for k in (
+                        os.environ.get("GIGALEAN_T0_WORKER_KEYS", "")
+                        + ","
+                        + os.environ.get("GIGALEAN_API_KEYS", "")
+                    ).split(",")
+                    if k.strip()
+                }
+                presented_key = (header_api_key or req_bearer).strip()
+                worker_authed = bool(worker_keys and presented_key and presented_key in worker_keys)
+                if not worker_authed:
+                    res_authed, auth_handle = await asyncio.to_thread(
+                        runtime.core.authorize_researcher_write, header_api_key, req_bearer
+                    )
+                    # Fail-closed whenever worker keys are configured: only an explicit write key
+                    # or an authenticated researcher credential may bypass worker_keys.
+                    explicit_res_ok = bool(res_authed and (write_auth_enforced() or auth_handle is not None))
+                    if (worker_keys and not explicit_res_ok) or (not worker_keys and not res_authed):
+                        await _send_bytes(
+                            send,
+                            401,
+                            runtime._encode_json(
+                                {
+                                    "ok": False,
+                                    "error": "Unauthorized: valid worker X-GigaLean-Key or GigaLean researcher auth required for .olean kernel replay.",
+                                }
+                            ),
+                        )
+                        return
+                if not isinstance(payload, dict):
+                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": "Expected a JSON object."}))
+                    return
+                b64_bundle = str(payload.get("olean_bundle_b64") or "").strip()
+                r_repo = str(payload.get("repo") or "").strip()
+                r_tc = str(payload.get("lean_toolchain") or "").strip()
+                if not b64_bundle or not r_repo or not r_tc:
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json(
+                            {"ok": False, "error": "Required fields: repo, lean_toolchain, olean_bundle_b64."}
+                        ),
+                    )
+                    return
+                try:
+                    raw_bundle = base64.b64decode(b64_bundle, validate=True)
+                except Exception as exc:
+                    await _send_bytes(
+                        send,
+                        400,
+                        runtime._encode_json({"ok": False, "error": f"Invalid base64 olean_bundle_b64: {exc}"}),
+                    )
+                    return
+                req_sandbox_env = (os.environ.get("GIGALEAN_T0_REPLAY_REQUIRE_SANDBOX", "0") or "0").strip().lower()
+                req_sandbox = req_sandbox_env in {"1", "true", "yes", "on"}
+                auto_inst_tc = (os.environ.get("GIGALEAN_T0_REPLAY_AUTO_INSTALL", "0") or "0").strip().lower() in {
+                    "1",
+                    "true",
+                    "yes",
+                    "on",
+                }
+                pools_env = (os.environ.get("GIGALEAN_T0_POOLS_DIR") or "").strip()
+                pools_p = Path(pools_env).resolve() if pools_env else None
+                t3_p = resolve_t3_db_path(runtime.repo_root)
+                t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
+                st_dir = resolve_t0_state_dir(runtime.repo_root)
+                replay_res = await asyncio.to_thread(
+                    replay_olean_bundle_t0,
+                    raw_bundle,
+                    repo=r_repo,
+                    lean_toolchain=r_tc,
+                    modules=payload.get("modules") if isinstance(payload.get("modules"), list) else None,
+                    project_root=str(payload.get("project_root") or ""),
+                    head_sha=str(payload.get("head_sha") or ""),
+                    mathlib_rev=payload.get("mathlib_rev") or None,
+                    cone_hashes=payload.get("cone_hashes") if isinstance(payload.get("cone_hashes"), dict) else None,
+                    source_files=payload.get("source_files") if isinstance(payload.get("source_files"), dict) else None,
+                    t0_db_path=t0_p,
+                    t3_db_path=t3_p,
+                    state_dir=st_dir,
+                    pools_dir=pools_p,
+                    require_sandbox=req_sandbox,
+                    auto_install_toolchains=auto_inst_tc,
+                    github_oidc=payload.get("github_oidc") if isinstance(payload.get("github_oidc"), dict) else None,
+                    oidc_token=str(payload.get("oidc_token") or "") or None,
+                    persist=bool(payload.get("persist", True)),
+                )
+                if replay_res.get("ok"):
+                    http_st = 200
+                elif replay_res.get("status") in {"t0_toolchain_missing", "t0_timeout"}:
+                    http_st = 503
+                else:
+                    http_st = 422
+                await _send_bytes(send, http_st, runtime._encode_json(replay_res), cache_control=b"no-store")
+                return
+
             if norm_path in {"/api/v1/vbm/blocks", "/api/v1/vbm/register"}:
                 auth_ok, _auth_handle = await asyncio.to_thread(
                     runtime.core.authorize_researcher_write, header_api_key, req_bearer
@@ -1547,7 +1682,37 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     },
                 )
                 receipt = await asyncio.to_thread(runtime.core.get_vbm_block, block_id)
-                await _send_bytes(send, 201, runtime._encode_json(receipt or {"ok": True, "block_id": block_id}))
+                out_body: dict[str, Any] = dict(receipt or {"ok": True, "block_id": block_id})
+                # Opt-in fail-closed T0 receipt / .olean replay write-back into corpus `gigalean_t0_receipts.db`
+                wb_rcpt = payload.get("t0_receipt") if isinstance(payload.get("t0_receipt"), dict) else None
+                wb_olean = str(payload.get("olean_bundle_b64") or "").strip() or None
+                if wb_rcpt is not None or wb_olean is not None:
+                    trusted_pubs_raw = os.environ.get("GIGALEAN_T0_TRUSTED_PUBKEYS", "").strip()
+                    trusted_pubs = {p.strip() for p in trusted_pubs_raw.split(",") if p.strip()} if trusted_pubs_raw else None
+                    t3_p = resolve_t3_db_path(runtime.repo_root)
+                    t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
+                    first_dep = deps[0] if deps and isinstance(deps[0], dict) else {}
+                    wb_res = await asyncio.to_thread(
+                        writeback_t0_receipt_for_vbm,
+                        t0_db_path=t0_p,
+                        t3_db_path=t3_p,
+                        state_dir=resolve_t0_state_dir(runtime.repo_root),
+                        cone_sha256=str(payload.get("cone_sha256") or "") or None,
+                        repo=str(payload.get("repo") or first_dep.get("repo") or ""),
+                        path=str(payload.get("path") or first_dep.get("path") or ""),
+                        head_sha=str(payload.get("head_sha") or lean_commit or first_dep.get("pinned_sha") or ""),
+                        lean_toolchain=lean_tc,
+                        t0_receipt=wb_rcpt,
+                        olean_bundle_b64=wb_olean,
+                        modules=payload.get("modules") if isinstance(payload.get("modules"), list) else None,
+                        trusted_pubkeys=trusted_pubs,
+                        lane="vbm_writeback",
+                    )
+                    out_body["t0_writeback"] = wb_res
+                    if bool(payload.get("require_t0_writeback", False)) and not wb_res.get("ok"):
+                        await _send_bytes(send, 422, runtime._encode_json({"ok": False, **out_body}))
+                        return
+                await _send_bytes(send, 201, runtime._encode_json(out_body))
                 return
 
             if norm_path == "/api/v1/vbm/audit-toolchain":
@@ -1976,7 +2141,10 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             top_pools = _clamp_int(q1("top_pools"), 20, 1, 100)
             t3_p = resolve_t3_db_path(runtime.repo_root)
             t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
-            cov = await asyncio.to_thread(query_t0_coverage, t3_p, t0_p, top_pools=top_pools)
+            analytics_p = resolve_analytics_db_path(runtime.repo_root)
+            cov = await asyncio.to_thread(
+                query_t0_coverage, t3_p, t0_p, analytics_db_path=analytics_p, top_pools=top_pools
+            )
             await _send_bytes(
                 send,
                 200,
@@ -2059,8 +2227,14 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             shard_index_q: int | None = None
             if raw_shard_idx is not None and str(raw_shard_idx).strip() != "":
                 shard_index_q = _clamp_int(raw_shard_idx, 0, 0, max(0, shard_count_q - 1))
+            raw_pl = q1("priority_lane")
+            priority_lane_q: int | None = None
+            if raw_pl is not None and str(raw_pl).strip() != "":
+                priority_lane_q = _clamp_int(raw_pl, 0, 0, 3)
             t3_p = resolve_t3_db_path(runtime.repo_root)
             t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
+            analytics_p = resolve_analytics_db_path(runtime.repo_root)
+            repos_json_p = runtime.repo_root / "api" / "repos.json"
             queue = await asyncio.to_thread(
                 select_unverified_t0_work_queue,
                 t3_p,
@@ -2071,6 +2245,9 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 prefer_warmed_pools=pref_warm,
                 shard_index=shard_index_q,
                 shard_count=shard_count_q,
+                analytics_db_path=analytics_p,
+                repos_json_path=repos_json_p,
+                priority_lane=priority_lane_q,
             )
             await _send_bytes(
                 send,
@@ -2080,6 +2257,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         "count": len(queue),
                         "shard_index": shard_index_q,
                         "shard_count": shard_count_q,
+                        "priority_lane": priority_lane_q,
                         "queue": queue,
                     }
                 ),
@@ -2145,6 +2323,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 verified_only=(q1("verified_only", "false") or "false").lower() in ("1", "true", "yes"),
                 exclude_flagged=(q1("exclude_flagged", "false") or "false").lower() in ("1", "true", "yes"),
                 sorry_free=(q1("sorry_free", "false") or "false").lower() in ("1", "true", "yes"),
+                t0_only=(q1("t0_only", "false") or "false").lower() in ("1", "true", "yes"),
                 max_sorry_ratio=msr,
             )
             await _send_bytes(
@@ -2174,6 +2353,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     prefer_mathlib=(q1("prefer_mathlib", "true") or "true").lower() not in ("0", "false", "no"),
                     exclude_private=(q1("exclude_private", "true") or "true").lower() not in ("0", "false", "no"),
                     sorry_free=(q1("sorry_free", "true") or "true").lower() not in ("0", "false", "no", "off"),
+                    t0_only=(q1("t0_only", "false") or "false").lower() in ("1", "true", "yes"),
                     lean_version=q1("lean_version"),
                     commit_sha=q1("commit_sha"),
                     snapshot_id=q1("snapshot_id"),
@@ -2207,6 +2387,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 return
             limit = _clamp_int(q1("limit"), 25, 1, MAX_LIMIT)
             sorry_free = (q1("sorry_free", "true") or "true").lower() not in ("0", "false", "no", "off")
+            t0_only = (q1("t0_only", "false") or "false").lower() in ("1", "true", "yes")
             hits = await asyncio.to_thread(
                 runtime.search_fast,
                 query,
@@ -2215,6 +2396,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 assistant=q1("assistant"),
                 tier=q1("tier"),
                 sorry_free=sorry_free,
+                t0_only=t0_only,
                 lean_version=q1("lean_version"),
                 commit_sha=q1("commit_sha"),
                 limit=limit,
@@ -2228,6 +2410,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         "query": query,
                         "snapshot_id": runtime.snapshot_id(),
                         "sorry_free": sorry_free,
+                        "t0_only": t0_only,
                         "count": len(hits),
                         "results": hits,
                     }
@@ -2404,6 +2587,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             exclude_private = (q1("exclude_private", "0") or "0").lower() in ("1", "true", "yes")
             prefer_mathlib = (q1("prefer_mathlib", "0") or "0").lower() in ("1", "true", "yes")
             sorry_free = (q1("sorry_free", "true") or "true").lower() not in ("0", "false", "no", "off")
+            t0_only = (q1("t0_only", "false") or "false").lower() in ("1", "true", "yes")
             res = await asyncio.to_thread(
                 runtime.core.env.type_search,
                 query,
@@ -2413,6 +2597,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 exclude_private=exclude_private,
                 prefer_mathlib=prefer_mathlib,
                 sorry_free=sorry_free,
+                t0_only=t0_only,
                 lean_version=q1("lean_version"),
                 commit_sha=q1("commit_sha"),
                 include_upstream=include_upstream,

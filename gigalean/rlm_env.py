@@ -142,6 +142,14 @@ class GigaLeanRLMEnv:
             return {**base, "head_sha": active_sha, "commit_sha": active_sha}
         return base
 
+    def _t3_t0_paths(self) -> tuple[Path, Path]:
+        from .t0_corpus import resolve_t0_receipts_db_path
+        from .t3_audit import resolve_t3_db_path
+
+        t3_p = resolve_t3_db_path(self.repo_root)
+        t0_p = resolve_t0_receipts_db_path(self.repo_root, t3_db_path=t3_p)
+        return t3_p, t0_p
+
     def repos(
         self,
         *,
@@ -152,10 +160,15 @@ class GigaLeanRLMEnv:
         verified_only: bool = False,
         exclude_flagged: bool = False,
         sorry_free: bool = False,
+        t0_only: bool = False,
         max_sorry_ratio: float | None = None,
     ) -> list[dict[str, Any]]:
-        """List repositories matching optional tier, domain, assistant, trust, integrity, or sorry-free filters."""
+        """List repositories matching optional tier, domain, assistant, trust, integrity, sorry-free, or T0-only filters."""
+        from .t0_corpus import lookup_repos_t0_summary
+
         sorry_map = self.loogle.repo_sorry_stats_map()
+        t3_p, t0_p = self._t3_t0_paths()
+        t0_map = lookup_repos_t0_summary(t3_p, t0_p)
         out = []
         for r in self._repo_map().values():
             if tier and r.get("tier") != tier:
@@ -181,7 +194,16 @@ class GigaLeanRLMEnv:
                     continue
                 item = {**r, **sstats}
             else:
-                item = r
+                item = dict(r)
+            t0_info = t0_map.get(r["full_name"])
+            if t0_info:
+                item.update(t0_info)
+            else:
+                item.setdefault("t0_verified_files", 0)
+                item.setdefault("t0_verified_pct", 0.0)
+                item.setdefault("assurance_level", "T5")
+            if t0_only and int(item.get("t0_verified_files") or 0) <= 0:
+                continue
             out.append(item)
         return sorted(out, key=lambda r: (-r.get("formal_files", 0), r["full_name"]))
 
@@ -197,6 +219,7 @@ class GigaLeanRLMEnv:
         verified_only: bool = False,
         exclude_flagged: bool = False,
         sorry_free: bool = True,
+        t0_only: bool = False,
         lean_version: str | None = None,
         commit_sha: str | None = None,
         limit: int = 25,
@@ -224,8 +247,8 @@ class GigaLeanRLMEnv:
             params.append(trust_level)
         if verified_only:
             clauses.append("trust_level IN ('verified_core', 'curated')")
-        needs_post_filter = bool(exclude_flagged or lean_version or commit_sha or sorry_free)
-        fetch_limit = min(500, int(limit) * 6) if needs_post_filter else int(limit)
+        needs_post_filter = bool(exclude_flagged or lean_version or commit_sha or sorry_free or t0_only)
+        fetch_limit = min(600, int(limit) * 10) if t0_only else (min(500, int(limit) * 6) if needs_post_filter else int(limit))
 
         t_db = time.monotonic()
         with self.snapshots.acquire() as handle:
@@ -255,7 +278,7 @@ class GigaLeanRLMEnv:
 
             rmap = self._repo_map()
             csha_filter = (commit_sha or "").strip().lower()
-            results: list[dict[str, Any]] = []
+            candidates: list[dict[str, Any]] = []
             for r_name, path, module, ext, dom, sub, pid, t, a, tl, row_sf, rank in rows:
                 rmeta = rmap.get(r_name, {})
                 if exclude_flagged and rmeta.get("integrity_status") == "alert":
@@ -294,9 +317,31 @@ class GigaLeanRLMEnv:
                     hit["integrity_status"] = rmeta["integrity_status"]
                     if rmeta.get("integrity_flags"):
                         hit["integrity_flags"] = rmeta["integrity_flags"]
-                results.append(hit)
-                if len(results) >= int(limit):
-                    break
+                candidates.append(hit)
+
+            from .t0_corpus import assurance_rank_boost, enrich_hits_with_assurance
+
+            t3_p, t0_p = self._t3_t0_paths()
+            enrich_hits_with_assurance(candidates, t3_db_path=t3_p, t0_db_path=t0_p)
+            if t0_only:
+                candidates = [h for h in candidates if h.get("t0_verified")]
+            for h in candidates:
+                boost = assurance_rank_boost(h.get("assurance_level"))
+                if boost:
+                    h["score"] = round(float(h["score"]) + boost, 4)
+            candidates.sort(key=lambda h: -float(h.get("score") or 0.0))
+            results = candidates[: int(limit)]
+
+            if results:
+                try:
+                    from .analytics import record_search_hits, resolve_analytics_db_path
+
+                    record_search_hits(
+                        resolve_analytics_db_path(self.repo_root),
+                        [(str(h.get("repo") or ""), str(h.get("path") or "")) for h in results],
+                    )
+                except Exception:
+                    pass
             return results
 
     def papers(
@@ -536,7 +581,9 @@ class GigaLeanRLMEnv:
             self.repo_info(key.repo),
             decl_name=key.name,
         )
-        return {
+        from .t0_corpus import enrich_hits_with_assurance
+
+        decl_out = {
             "ok": True, "decl_id": decl_id, "pinned": True,
             "repo": key.repo, "path": key.path, "head_sha": key.sha, "commit_sha": key.sha,
             "lean_toolchain": handle.toolchain_for(key.repo),
@@ -550,6 +597,9 @@ class GigaLeanRLMEnv:
             "transitive_status": "unknown",
             **(paper_link or {}),
         }
+        t3_p, t0_p = self._t3_t0_paths()
+        enrich_hits_with_assurance([decl_out], t3_db_path=t3_p, t0_db_path=t0_p)
+        return decl_out
 
     def _read_source(self, repo: str, path: str, text: str | None) -> dict[str, Any]:
         if text is not None:
@@ -612,7 +662,9 @@ class GigaLeanRLMEnv:
             rel_path,
             self.repo_info(full_name),
         )
-        return {
+        from .t0_corpus import enrich_hits_with_assurance
+
+        out_doc = {
             "repo": full_name,
             "path": rel_path,
             "head_sha": head_sha,
@@ -637,6 +689,9 @@ class GigaLeanRLMEnv:
             "axiom_free": audit["axiom_free"] if audit else True,
             "declarations": decls,
         }
+        t3_p, t0_p = self._t3_t0_paths()
+        enrich_hits_with_assurance([out_doc], t3_db_path=t3_p, t0_db_path=t0_p)
+        return out_doc
 
     def imports(self, full_name: str, rel_path: str, *, text: str | None = None) -> dict[str, Any]:
         """Preserve repeated imports, source order, line numbers and visibility modifiers."""
