@@ -546,6 +546,31 @@ def main(argv: list[str] | None = None) -> int:
         if not args.turbo_lean_gcs and not args.turbo_lean_url:
             parser.error("Provide --turbo-lean-gcs or --turbo-lean-url so Spot VMs can install turbo-lean")
 
+        if not args.dry_run:
+            auth_ok, auth_err = _check_gcloud_auth(args.project)
+            if not auth_ok:
+                print(f"ERROR: gcloud not authenticated for project '{args.project}': {auth_err}", file=sys.stderr)
+                print("Run `gcloud auth login` and re-run this command.", file=sys.stderr)
+                return 2
+
+            if not args.force:
+                active_vms, active_err = _list_active_spot_vms(args.project, running_only=True)
+                if active_err:
+                    print(f"ERROR: failed to check active Spot VMs: {active_err}", file=sys.stderr)
+                    return 1
+                if active_vms:
+                    print(
+                        json.dumps(
+                            {
+                                "launched": 0,
+                                "skipped_reason": "active_fleet_running",
+                                "active_spot_vms": active_vms,
+                            },
+                            indent=2,
+                        )
+                    )
+                    return 0
+
         vm_count = max(1, min(int(args.count), 16))
         scale_info: dict[str, Any] | None = None
         plan: dict[str, Any] | None = None
@@ -605,30 +630,6 @@ def main(argv: list[str] | None = None) -> int:
                 )
             )
             return 0
-
-        auth_ok, auth_err = _check_gcloud_auth(args.project)
-        if not auth_ok:
-            print(f"ERROR: gcloud not authenticated for project '{args.project}': {auth_err}", file=sys.stderr)
-            print("Run `gcloud auth login` and re-run this command.", file=sys.stderr)
-            return 2
-
-        if not args.force:
-            active_vms, active_err = _list_active_spot_vms(args.project, running_only=True)
-            if active_err:
-                print(f"ERROR: failed to check active Spot VMs: {active_err}", file=sys.stderr)
-                return 1
-            if active_vms:
-                print(
-                    json.dumps(
-                        {
-                            "launched": 0,
-                            "skipped_reason": "active_fleet_running",
-                            "active_spot_vms": active_vms,
-                        },
-                        indent=2,
-                    )
-                )
-                return 0
 
         env = {**os.environ, "CLOUDSDK_CORE_DISABLE_PROMPTS": "1"}
         launched: list[dict[str, Any]] = []
