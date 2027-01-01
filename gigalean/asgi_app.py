@@ -96,7 +96,8 @@ class TieredRateLimiter:
 
     MAX_BUCKETS = 10000
 
-    def __init__(self) -> None:
+    def __init__(self, *, clock: Callable[[], float] | None = None) -> None:
+        self._clock = time.monotonic if clock is None else clock
         self.enabled = os.environ.get("GIGALEAN_RATE_LIMIT_ENABLED", "1").strip().lower() not in (
             "0",
             "false",
@@ -186,7 +187,7 @@ class TieredRateLimiter:
 
         rpm, burst = self.tiers[tier]
         refill_per_sec = rpm / 60.0
-        now = time.monotonic()
+        now = self._clock()
         bkey = (tier, identity)
 
         with self._lock:
