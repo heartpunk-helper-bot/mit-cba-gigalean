@@ -32,7 +32,7 @@ retire_temp_t0_coordinator_if_ready() {
   echo "[catalog-sync] gigalean-api now serves /api/v1/t0/* and gigalean-t0-coordinator is idle; retiring temporary coordinator..."
   docker rm -f gigalean-t0-coordinator >/dev/null 2>&1 || true
   rm -f "${DATA_DIR}/.t0_coordinator.env"
-  rm -rf "${DATA_DIR}/t0-coord-root" "${DATA_DIR}/t0-coord-src"
+  rm -rf "${DATA_DIR}/t0-coord-root" "${DATA_DIR}/t0-coordinator-src"
   echo "[catalog-sync] Retired temporary gigalean-t0-coordinator cleanly."
 }
 
