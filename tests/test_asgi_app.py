@@ -243,3 +243,52 @@ def test_mcp_streamable_http_compliance_and_persistent_env_paths(tmp_path: Path,
     assert "gigalean_type_search" in skill_main
     assert "400,000+" not in skill_main
 
+
+def test_asgi_client_disconnect_mid_body_does_not_hang() -> None:
+    """Regression: http.disconnect during chunked POST body must abort cleanly, not spin forever."""
+    app = create_asgi_app(REPO_ROOT)
+
+    async def _run_case(events: list[dict[str, Any]]) -> list[dict[str, Any]]:
+        sent: list[dict[str, Any]] = []
+        idx = 0
+
+        async def receive() -> dict[str, Any]:
+            nonlocal idx
+            if idx < len(events):
+                ev = events[idx]
+                idx += 1
+                return ev
+            return {"type": "http.disconnect"}
+
+        async def send(msg: dict[str, Any]) -> None:
+            sent.append(msg)
+
+        scope = {
+            "type": "http",
+            "asgi": {"version": "3.0"},
+            "http_version": "1.1",
+            "method": "POST",
+            "scheme": "https",
+            "path": "/api/v1/t0/receipts",
+            "query_string": b"",
+            "headers": [(b"content-type", b"application/json")],
+        }
+        await asyncio.wait_for(app(scope, receive, send), timeout=1.0)
+        return sent
+
+    # 1. Disconnect after partial chunked body
+    sent1 = asyncio.run(
+        _run_case(
+            [
+                {"type": "http.request", "body": b'{"receipts": [', "more_body": True},
+                {"type": "http.disconnect"},
+            ]
+        )
+    )
+    assert sent1 == []
+
+    # 2. Immediate disconnect before any body chunk
+    sent2 = asyncio.run(_run_case([{"type": "http.disconnect"}]))
+    assert sent2 == []
+
+

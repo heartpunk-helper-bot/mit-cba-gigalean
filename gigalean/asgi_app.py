@@ -1263,12 +1263,19 @@ async def _send_bytes(
     await send({"type": "http.response.body", "body": b"" if head_only else body, "more_body": False})
 
 
+class _ClientDisconnectError(Exception):
+    """Raised when the ASGI client disconnects while streaming a request body."""
+
+
 async def _read_body(receive: Callable[[], Awaitable[dict[str, Any]]], max_bytes: int = MAX_POST_BYTES) -> bytes:
     chunks: list[bytes] = []
     total = 0
     while True:
         msg = await receive()
-        if msg["type"] != "http.request":
+        msg_type = msg.get("type")
+        if msg_type == "http.disconnect":
+            raise _ClientDisconnectError("Client disconnected while reading request body")
+        if msg_type != "http.request":
             continue
         chunk = msg.get("body", b"")
         total += len(chunk)
@@ -1437,6 +1444,8 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
             try:
                 raw_body = await _read_body(receive, max_bytes=body_limit)
                 payload = json.loads(raw_body.decode("utf-8")) if raw_body else {}
+            except _ClientDisconnectError:
+                return
             except ValueError as exc:
                 await _send_bytes(send, 413, runtime._encode_json({"error": str(exc)}))
                 return
