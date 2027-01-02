@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `edcd3104f1eaf6b2eba9d2fc7ecb0f09aa7f606f`
 - **Formal Proof Files:** `153` (out of `166` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Lean-MoDS__StatsMLlib.jsonl.gz` (2.6 KB)
-- **Upstream Git Size:** `3.53 MB` | **Stars:** `33` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.53 MB` | **Stars:** `34` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-05T08:40:19Z`
 - **Notes:** Verified probability, statistics, and learning theory in Lean 4.
 

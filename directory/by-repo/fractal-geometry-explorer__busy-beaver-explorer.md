@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9783741a35c9fece27ffdcff12f375048cddea31`
 - **Formal Proof Files:** `7,343` (out of `28,559` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fractal-geometry-explorer__busy-beaver-explorer.jsonl.gz` (79.8 KB)
-- **Upstream Git Size:** `235.33 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T08:42:54Z`
+- **Upstream Git Size:** `235.46 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-31T10:09:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

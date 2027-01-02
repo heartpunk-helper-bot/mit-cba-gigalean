@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e3e744ae822369672adf779aad7b7ec2e4a43b3f`
 - **Formal Proof Files:** `3,499` (out of `3,565` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/slef__lean-unfoldings.jsonl.gz` (38.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `65.73 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-28T20:20:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

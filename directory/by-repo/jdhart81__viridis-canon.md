@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jdhart81/viridis-canon
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `04afefb047fe5a1d5111f00a8c5388807b962182`
-- **Formal Proof Files:** `368` (out of `3,907` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `dc2920d760c1ad290981bb0bea4f684b4ff78079`
+- **Formal Proof Files:** `368` (out of `3,924` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jdhart81__viridis-canon.jsonl.gz` (5.0 KB)
-- **Upstream Git Size:** `62.92 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-12-29T14:05:08Z`
+- **Upstream Git Size:** `63.10 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2027-01-01T07:08:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -53,18 +53,18 @@ python3 scripts/gigalean.py fetch jdhart81/viridis-canon --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`series/SBB/PaperFormalization/Algebra.lean`](https://github.com/jdhart81/viridis-canon/blob/04afefb047fe5a1d5111f00a8c5388807b962182/series/SBB/PaperFormalization/Algebra.lean)
-- `analysis`: [`Book_HeatAndDisorder.lean`](https://github.com/jdhart81/viridis-canon/blob/04afefb047fe5a1d5111f00a8c5388807b962182/Book_HeatAndDisorder.lean)
-- `analysis`: [`ConservationOperator.lean`](https://github.com/jdhart81/viridis-canon/blob/04afefb047fe5a1d5111f00a8c5388807b962182/ConservationOperator.lean)
-- `analysis`: [`series/HarmonicEarlyWarning.lean`](https://github.com/jdhart81/viridis-canon/blob/04afefb047fe5a1d5111f00a8c5388807b962182/series/HarmonicEarlyWarning.lean)
-- `geometry-topology`: [`GeodesicSaturation.lean`](https://github.com/jdhart81/viridis-canon/blob/04afefb047fe5a1d5111f00a8c5388807b962182/GeodesicSaturation.lean)
-- `geometry-topology`: [`PSIT_Symplectic.lean`](https://github.com/jdhart81/viridis-canon/blob/04afefb047fe5a1d5111f00a8c5388807b962182/PSIT_Symplectic.lean)
-- `information-game-theory`: [`EffortlessEquilibrium.lean`](https://github.com/jdhart81/viridis-canon/blob/04afefb047fe5a1d5111f00a8c5388807b962182/EffortlessEquilibrium.lean)
-- `information-game-theory`: [`series/CapacityHarmonization.lean`](https://github.com/jdhart81/viridis-canon/blob/04afefb047fe5a1d5111f00a8c5388807b962182/series/CapacityHarmonization.lean)
-- `information-game-theory`: [`series/ICC/PaperFormalization/Entropy.lean`](https://github.com/jdhart81/viridis-canon/blob/04afefb047fe5a1d5111f00a8c5388807b962182/series/ICC/PaperFormalization/Entropy.lean)
-- `optimization-numerical`: [`series/S6_CognitionLearning/HarmonizedDescent.lean`](https://github.com/jdhart81/viridis-canon/blob/04afefb047fe5a1d5111f00a8c5388807b962182/series/S6_CognitionLearning/HarmonizedDescent.lean)
-- `probability-statistics`: [`00_lab_infrastructure/gates/fixtures/inv9_dependency_scope/candidate.lean`](https://github.com/jdhart81/viridis-canon/blob/04afefb047fe5a1d5111f00a8c5388807b962182/00_lab_infrastructure/gates/fixtures/inv9_dependency_scope/candidate.lean)
-- `probability-statistics`: [`00_lab_infrastructure/gates/fixtures/inv9_dependency_scope/formal.lean`](https://github.com/jdhart81/viridis-canon/blob/04afefb047fe5a1d5111f00a8c5388807b962182/00_lab_infrastructure/gates/fixtures/inv9_dependency_scope/formal.lean)
-- `probability-statistics`: [`00_lab_infrastructure/gates/fixtures/scoped_release/CANDIDATE.lean`](https://github.com/jdhart81/viridis-canon/blob/04afefb047fe5a1d5111f00a8c5388807b962182/00_lab_infrastructure/gates/fixtures/scoped_release/CANDIDATE.lean)
-- `tensors-ml-gpu`: [`releases/2026-08-08/Robustness_Before_Performance/lean/RobustnessKernelV1.lean`](https://github.com/jdhart81/viridis-canon/blob/04afefb047fe5a1d5111f00a8c5388807b962182/releases/2026-08-08/Robustness_Before_Performance/lean/RobustnessKernelV1.lean)
-- `theoretical-physics-quantum-gravity`: [`series/ACC/PaperFormalization/NullMartingale.lean`](https://github.com/jdhart81/viridis-canon/blob/04afefb047fe5a1d5111f00a8c5388807b962182/series/ACC/PaperFormalization/NullMartingale.lean)
+- `algebra`: [`series/SBB/PaperFormalization/Algebra.lean`](https://github.com/jdhart81/viridis-canon/blob/dc2920d760c1ad290981bb0bea4f684b4ff78079/series/SBB/PaperFormalization/Algebra.lean)
+- `analysis`: [`Book_HeatAndDisorder.lean`](https://github.com/jdhart81/viridis-canon/blob/dc2920d760c1ad290981bb0bea4f684b4ff78079/Book_HeatAndDisorder.lean)
+- `analysis`: [`ConservationOperator.lean`](https://github.com/jdhart81/viridis-canon/blob/dc2920d760c1ad290981bb0bea4f684b4ff78079/ConservationOperator.lean)
+- `analysis`: [`series/HarmonicEarlyWarning.lean`](https://github.com/jdhart81/viridis-canon/blob/dc2920d760c1ad290981bb0bea4f684b4ff78079/series/HarmonicEarlyWarning.lean)
+- `geometry-topology`: [`GeodesicSaturation.lean`](https://github.com/jdhart81/viridis-canon/blob/dc2920d760c1ad290981bb0bea4f684b4ff78079/GeodesicSaturation.lean)
+- `geometry-topology`: [`PSIT_Symplectic.lean`](https://github.com/jdhart81/viridis-canon/blob/dc2920d760c1ad290981bb0bea4f684b4ff78079/PSIT_Symplectic.lean)
+- `information-game-theory`: [`EffortlessEquilibrium.lean`](https://github.com/jdhart81/viridis-canon/blob/dc2920d760c1ad290981bb0bea4f684b4ff78079/EffortlessEquilibrium.lean)
+- `information-game-theory`: [`series/CapacityHarmonization.lean`](https://github.com/jdhart81/viridis-canon/blob/dc2920d760c1ad290981bb0bea4f684b4ff78079/series/CapacityHarmonization.lean)
+- `information-game-theory`: [`series/ICC/PaperFormalization/Entropy.lean`](https://github.com/jdhart81/viridis-canon/blob/dc2920d760c1ad290981bb0bea4f684b4ff78079/series/ICC/PaperFormalization/Entropy.lean)
+- `optimization-numerical`: [`series/S6_CognitionLearning/HarmonizedDescent.lean`](https://github.com/jdhart81/viridis-canon/blob/dc2920d760c1ad290981bb0bea4f684b4ff78079/series/S6_CognitionLearning/HarmonizedDescent.lean)
+- `probability-statistics`: [`00_lab_infrastructure/gates/fixtures/inv9_dependency_scope/candidate.lean`](https://github.com/jdhart81/viridis-canon/blob/dc2920d760c1ad290981bb0bea4f684b4ff78079/00_lab_infrastructure/gates/fixtures/inv9_dependency_scope/candidate.lean)
+- `probability-statistics`: [`00_lab_infrastructure/gates/fixtures/inv9_dependency_scope/formal.lean`](https://github.com/jdhart81/viridis-canon/blob/dc2920d760c1ad290981bb0bea4f684b4ff78079/00_lab_infrastructure/gates/fixtures/inv9_dependency_scope/formal.lean)
+- `probability-statistics`: [`00_lab_infrastructure/gates/fixtures/scoped_release/CANDIDATE.lean`](https://github.com/jdhart81/viridis-canon/blob/dc2920d760c1ad290981bb0bea4f684b4ff78079/00_lab_infrastructure/gates/fixtures/scoped_release/CANDIDATE.lean)
+- `tensors-ml-gpu`: [`releases/2026-08-08/Robustness_Before_Performance/lean/RobustnessKernelV1.lean`](https://github.com/jdhart81/viridis-canon/blob/dc2920d760c1ad290981bb0bea4f684b4ff78079/releases/2026-08-08/Robustness_Before_Performance/lean/RobustnessKernelV1.lean)
+- `theoretical-physics-quantum-gravity`: [`series/ACC/PaperFormalization/NullMartingale.lean`](https://github.com/jdhart81/viridis-canon/blob/dc2920d760c1ad290981bb0bea4f684b4ff78079/series/ACC/PaperFormalization/NullMartingale.lean)

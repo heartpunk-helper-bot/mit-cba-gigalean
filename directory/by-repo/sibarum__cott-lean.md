@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `c8be6339cebc6f6a2b722981ad9c080c68cb86fe`
 - **Formal Proof Files:** `276` (out of `396` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sibarum__cott-lean.jsonl.gz` (3.2 KB)
-- **Upstream Git Size:** `4.72 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-30T00:49:29Z`
+- **Upstream Git Size:** `7.15 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-01T21:33:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

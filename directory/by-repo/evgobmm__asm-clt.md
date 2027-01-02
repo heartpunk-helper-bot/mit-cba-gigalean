@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/evgobmm/asm-clt
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `aadcde72ddbdae28aef7c105f5d1705ebbf64e0a`
+- **Pinned Commit (`main`):** `09cf34dde04ce8600b4370fadbee2909c36e2fab`
 - **Formal Proof Files:** `619` (out of `627` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/evgobmm__asm-clt.jsonl.gz` (6.8 KB)
 - **Upstream Git Size:** `1.95 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T11:10:30Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T10:51:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Global and one-point fluctuations of uniform alternating sign matrices.
 
 ## Agent Commands
@@ -57,21 +57,21 @@ python3 scripts/gigalean.py fetch evgobmm/asm-clt --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ASMLimitShape/ChargeField.lean`](https://github.com/evgobmm/asm-clt/blob/aadcde72ddbdae28aef7c105f5d1705ebbf64e0a/ASMLimitShape/ChargeField.lean)
-- `algebra`: [`ASMLimitShape/ConjugateFields.lean`](https://github.com/evgobmm/asm-clt/blob/aadcde72ddbdae28aef7c105f5d1705ebbf64e0a/ASMLimitShape/ConjugateFields.lean)
-- `algebra`: [`ASMLimitShape/DiskFields.lean`](https://github.com/evgobmm/asm-clt/blob/aadcde72ddbdae28aef7c105f5d1705ebbf64e0a/ASMLimitShape/DiskFields.lean)
-- `analysis`: [`ASMCLT/Heat/ArcLabel.lean`](https://github.com/evgobmm/asm-clt/blob/aadcde72ddbdae28aef7c105f5d1705ebbf64e0a/ASMCLT/Heat/ArcLabel.lean)
-- `analysis`: [`ASMCLT/Heat/BoardMoment.lean`](https://github.com/evgobmm/asm-clt/blob/aadcde72ddbdae28aef7c105f5d1705ebbf64e0a/ASMCLT/Heat/BoardMoment.lean)
-- `analysis`: [`ASMCLT/Heat/BoardRank.lean`](https://github.com/evgobmm/asm-clt/blob/aadcde72ddbdae28aef7c105f5d1705ebbf64e0a/ASMCLT/Heat/BoardRank.lean)
-- `combinatorics`: [`ASMLimitShape/LatticeFrames.lean`](https://github.com/evgobmm/asm-clt/blob/aadcde72ddbdae28aef7c105f5d1705ebbf64e0a/ASMLimitShape/LatticeFrames.lean)
-- `combinatorics`: [`ASMLimitShape/LatticeHeight.lean`](https://github.com/evgobmm/asm-clt/blob/aadcde72ddbdae28aef7c105f5d1705ebbf64e0a/ASMLimitShape/LatticeHeight.lean)
-- `combinatorics`: [`ASMLimitShape/LatticeSteps.lean`](https://github.com/evgobmm/asm-clt/blob/aadcde72ddbdae28aef7c105f5d1705ebbf64e0a/ASMLimitShape/LatticeSteps.lean)
-- `geometry-topology`: [`ASMLimitShape/AffineCollar.lean`](https://github.com/evgobmm/asm-clt/blob/aadcde72ddbdae28aef7c105f5d1705ebbf64e0a/ASMLimitShape/AffineCollar.lean)
-- `geometry-topology`: [`ASMPoint/Metric.lean`](https://github.com/evgobmm/asm-clt/blob/aadcde72ddbdae28aef7c105f5d1705ebbf64e0a/ASMPoint/Metric.lean)
-- `information-game-theory`: [`ASMCLT/Heat/EntropyClip.lean`](https://github.com/evgobmm/asm-clt/blob/aadcde72ddbdae28aef7c105f5d1705ebbf64e0a/ASMCLT/Heat/EntropyClip.lean)
-- `information-game-theory`: [`ASMLimitShape/BoundaryEntropy.lean`](https://github.com/evgobmm/asm-clt/blob/aadcde72ddbdae28aef7c105f5d1705ebbf64e0a/ASMLimitShape/BoundaryEntropy.lean)
-- `information-game-theory`: [`ASMLimitShape/EntropyConcavity.lean`](https://github.com/evgobmm/asm-clt/blob/aadcde72ddbdae28aef7c105f5d1705ebbf64e0a/ASMLimitShape/EntropyConcavity.lean)
-- `linear-representation`: [`ASMLimitShape/GramSpectrum.lean`](https://github.com/evgobmm/asm-clt/blob/aadcde72ddbdae28aef7c105f5d1705ebbf64e0a/ASMLimitShape/GramSpectrum.lean)
-- `linear-representation`: [`ASMLimitShape/SpinHeight.lean`](https://github.com/evgobmm/asm-clt/blob/aadcde72ddbdae28aef7c105f5d1705ebbf64e0a/ASMLimitShape/SpinHeight.lean)
-- `linear-representation`: [`ASMLimitShape/SpinPaths.lean`](https://github.com/evgobmm/asm-clt/blob/aadcde72ddbdae28aef7c105f5d1705ebbf64e0a/ASMLimitShape/SpinPaths.lean)
-- `measure-dynamics`: [`ASMPoint/SubErgodic.lean`](https://github.com/evgobmm/asm-clt/blob/aadcde72ddbdae28aef7c105f5d1705ebbf64e0a/ASMPoint/SubErgodic.lean)
+- `algebra`: [`ASMLimitShape/ChargeField.lean`](https://github.com/evgobmm/asm-clt/blob/09cf34dde04ce8600b4370fadbee2909c36e2fab/ASMLimitShape/ChargeField.lean)
+- `algebra`: [`ASMLimitShape/ConjugateFields.lean`](https://github.com/evgobmm/asm-clt/blob/09cf34dde04ce8600b4370fadbee2909c36e2fab/ASMLimitShape/ConjugateFields.lean)
+- `algebra`: [`ASMLimitShape/DiskFields.lean`](https://github.com/evgobmm/asm-clt/blob/09cf34dde04ce8600b4370fadbee2909c36e2fab/ASMLimitShape/DiskFields.lean)
+- `analysis`: [`ASMCLT/Heat/ArcLabel.lean`](https://github.com/evgobmm/asm-clt/blob/09cf34dde04ce8600b4370fadbee2909c36e2fab/ASMCLT/Heat/ArcLabel.lean)
+- `analysis`: [`ASMCLT/Heat/BoardMoment.lean`](https://github.com/evgobmm/asm-clt/blob/09cf34dde04ce8600b4370fadbee2909c36e2fab/ASMCLT/Heat/BoardMoment.lean)
+- `analysis`: [`ASMCLT/Heat/BoardRank.lean`](https://github.com/evgobmm/asm-clt/blob/09cf34dde04ce8600b4370fadbee2909c36e2fab/ASMCLT/Heat/BoardRank.lean)
+- `combinatorics`: [`ASMLimitShape/LatticeFrames.lean`](https://github.com/evgobmm/asm-clt/blob/09cf34dde04ce8600b4370fadbee2909c36e2fab/ASMLimitShape/LatticeFrames.lean)
+- `combinatorics`: [`ASMLimitShape/LatticeHeight.lean`](https://github.com/evgobmm/asm-clt/blob/09cf34dde04ce8600b4370fadbee2909c36e2fab/ASMLimitShape/LatticeHeight.lean)
+- `combinatorics`: [`ASMLimitShape/LatticeSteps.lean`](https://github.com/evgobmm/asm-clt/blob/09cf34dde04ce8600b4370fadbee2909c36e2fab/ASMLimitShape/LatticeSteps.lean)
+- `geometry-topology`: [`ASMLimitShape/AffineCollar.lean`](https://github.com/evgobmm/asm-clt/blob/09cf34dde04ce8600b4370fadbee2909c36e2fab/ASMLimitShape/AffineCollar.lean)
+- `geometry-topology`: [`ASMPoint/Metric.lean`](https://github.com/evgobmm/asm-clt/blob/09cf34dde04ce8600b4370fadbee2909c36e2fab/ASMPoint/Metric.lean)
+- `information-game-theory`: [`ASMCLT/Heat/EntropyClip.lean`](https://github.com/evgobmm/asm-clt/blob/09cf34dde04ce8600b4370fadbee2909c36e2fab/ASMCLT/Heat/EntropyClip.lean)
+- `information-game-theory`: [`ASMLimitShape/BoundaryEntropy.lean`](https://github.com/evgobmm/asm-clt/blob/09cf34dde04ce8600b4370fadbee2909c36e2fab/ASMLimitShape/BoundaryEntropy.lean)
+- `information-game-theory`: [`ASMLimitShape/EntropyConcavity.lean`](https://github.com/evgobmm/asm-clt/blob/09cf34dde04ce8600b4370fadbee2909c36e2fab/ASMLimitShape/EntropyConcavity.lean)
+- `linear-representation`: [`ASMLimitShape/GramSpectrum.lean`](https://github.com/evgobmm/asm-clt/blob/09cf34dde04ce8600b4370fadbee2909c36e2fab/ASMLimitShape/GramSpectrum.lean)
+- `linear-representation`: [`ASMLimitShape/SpinHeight.lean`](https://github.com/evgobmm/asm-clt/blob/09cf34dde04ce8600b4370fadbee2909c36e2fab/ASMLimitShape/SpinHeight.lean)
+- `linear-representation`: [`ASMLimitShape/SpinPaths.lean`](https://github.com/evgobmm/asm-clt/blob/09cf34dde04ce8600b4370fadbee2909c36e2fab/ASMLimitShape/SpinPaths.lean)
+- `measure-dynamics`: [`ASMPoint/SubErgodic.lean`](https://github.com/evgobmm/asm-clt/blob/09cf34dde04ce8600b4370fadbee2909c36e2fab/ASMPoint/SubErgodic.lean)

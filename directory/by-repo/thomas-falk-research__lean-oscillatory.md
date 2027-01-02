@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/thomas-falk-research/lean-oscillatory
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9e246368359bc79d11c3b5b079a34adb068b11bf`
-- **Formal Proof Files:** `430` (out of `6,013` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ff842cdbc75cddd82d08de9d20bceeb584955299`
+- **Formal Proof Files:** `430` (out of `6,015` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/thomas-falk-research__lean-oscillatory.jsonl.gz` (4.7 KB)
-- **Upstream Git Size:** `14.03 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-30T00:00:03Z`
+- **Upstream Git Size:** `17.19 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T15:48:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -51,21 +51,21 @@ python3 scripts/gigalean.py fetch thomas-falk-research/lean-oscillatory --dest .
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Blueprint/FiniteRing.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/9e246368359bc79d11c3b5b079a34adb068b11bf/Blueprint/FiniteRing.lean)
-- `algebra`: [`Blueprint/LatticeGroup.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/9e246368359bc79d11c3b5b079a34adb068b11bf/Blueprint/LatticeGroup.lean)
-- `algebra`: [`Challenge/FiniteRing.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/9e246368359bc79d11c3b5b079a34adb068b11bf/Challenge/FiniteRing.lean)
-- `analysis`: [`Axioms.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/9e246368359bc79d11c3b5b079a34adb068b11bf/Axioms.lean)
-- `analysis`: [`Blueprint.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/9e246368359bc79d11c3b5b079a34adb068b11bf/Blueprint.lean)
-- `analysis`: [`Blueprint/ChebPropagation.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/9e246368359bc79d11c3b5b079a34adb068b11bf/Blueprint/ChebPropagation.lean)
-- `combinatorics`: [`Blueprint/LatticeCubeRoot.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/9e246368359bc79d11c3b5b079a34adb068b11bf/Blueprint/LatticeCubeRoot.lean)
-- `combinatorics`: [`Blueprint/LatticeExplicit.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/9e246368359bc79d11c3b5b079a34adb068b11bf/Blueprint/LatticeExplicit.lean)
-- `combinatorics`: [`Challenge/LatticeCubeRoot.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/9e246368359bc79d11c3b5b079a34adb068b11bf/Challenge/LatticeCubeRoot.lean)
-- `formalized-papers-general`: [`examples/api/Snippets.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/9e246368359bc79d11c3b5b079a34adb068b11bf/examples/api/Snippets.lean)
-- `formalized-papers-general`: [`examples/consumer-release/ConsumerRelease.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/9e246368359bc79d11c3b5b079a34adb068b11bf/examples/consumer-release/ConsumerRelease.lean)
-- `formalized-papers-general`: [`examples/consumer/Consumer.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/9e246368359bc79d11c3b5b079a34adb068b11bf/examples/consumer/Consumer.lean)
-- `number-theory`: [`OscInt/StationaryPhase/Partition.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/9e246368359bc79d11c3b5b079a34adb068b11bf/OscInt/StationaryPhase/Partition.lean)
-- `probability-statistics`: [`OscInt/D4/Covariance.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/9e246368359bc79d11c3b5b079a34adb068b11bf/OscInt/D4/Covariance.lean)
-- `tactics-meta-infrastructure`: [`tools/lean/CommitEnv.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/9e246368359bc79d11c3b5b079a34adb068b11bf/tools/lean/CommitEnv.lean)
-- `tensors-ml-gpu`: [`OscInt/Front/FiniteRingKernel.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/9e246368359bc79d11c3b5b079a34adb068b11bf/OscInt/Front/FiniteRingKernel.lean)
-- `tensors-ml-gpu`: [`OscInt/Front/HadamardWalkKernelBound.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/9e246368359bc79d11c3b5b079a34adb068b11bf/OscInt/Front/HadamardWalkKernelBound.lean)
-- `tensors-ml-gpu`: [`OscInt/Front/HadamardWalkKernelRec.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/9e246368359bc79d11c3b5b079a34adb068b11bf/OscInt/Front/HadamardWalkKernelRec.lean)
+- `algebra`: [`Blueprint/FiniteRing.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/ff842cdbc75cddd82d08de9d20bceeb584955299/Blueprint/FiniteRing.lean)
+- `algebra`: [`Blueprint/LatticeGroup.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/ff842cdbc75cddd82d08de9d20bceeb584955299/Blueprint/LatticeGroup.lean)
+- `algebra`: [`Challenge/FiniteRing.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/ff842cdbc75cddd82d08de9d20bceeb584955299/Challenge/FiniteRing.lean)
+- `analysis`: [`Axioms.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/ff842cdbc75cddd82d08de9d20bceeb584955299/Axioms.lean)
+- `analysis`: [`Blueprint.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/ff842cdbc75cddd82d08de9d20bceeb584955299/Blueprint.lean)
+- `analysis`: [`Blueprint/ChebPropagation.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/ff842cdbc75cddd82d08de9d20bceeb584955299/Blueprint/ChebPropagation.lean)
+- `combinatorics`: [`Blueprint/LatticeCubeRoot.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/ff842cdbc75cddd82d08de9d20bceeb584955299/Blueprint/LatticeCubeRoot.lean)
+- `combinatorics`: [`Blueprint/LatticeExplicit.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/ff842cdbc75cddd82d08de9d20bceeb584955299/Blueprint/LatticeExplicit.lean)
+- `combinatorics`: [`Challenge/LatticeCubeRoot.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/ff842cdbc75cddd82d08de9d20bceeb584955299/Challenge/LatticeCubeRoot.lean)
+- `formalized-papers-general`: [`examples/api/Snippets.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/ff842cdbc75cddd82d08de9d20bceeb584955299/examples/api/Snippets.lean)
+- `formalized-papers-general`: [`examples/consumer-release/ConsumerRelease.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/ff842cdbc75cddd82d08de9d20bceeb584955299/examples/consumer-release/ConsumerRelease.lean)
+- `formalized-papers-general`: [`examples/consumer/Consumer.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/ff842cdbc75cddd82d08de9d20bceeb584955299/examples/consumer/Consumer.lean)
+- `number-theory`: [`OscInt/StationaryPhase/Partition.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/ff842cdbc75cddd82d08de9d20bceeb584955299/OscInt/StationaryPhase/Partition.lean)
+- `probability-statistics`: [`OscInt/D4/Covariance.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/ff842cdbc75cddd82d08de9d20bceeb584955299/OscInt/D4/Covariance.lean)
+- `tactics-meta-infrastructure`: [`tools/lean/CommitEnv.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/ff842cdbc75cddd82d08de9d20bceeb584955299/tools/lean/CommitEnv.lean)
+- `tensors-ml-gpu`: [`OscInt/Front/FiniteRingKernel.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/ff842cdbc75cddd82d08de9d20bceeb584955299/OscInt/Front/FiniteRingKernel.lean)
+- `tensors-ml-gpu`: [`OscInt/Front/HadamardWalkKernelBound.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/ff842cdbc75cddd82d08de9d20bceeb584955299/OscInt/Front/HadamardWalkKernelBound.lean)
+- `tensors-ml-gpu`: [`OscInt/Front/HadamardWalkKernelRec.lean`](https://github.com/thomas-falk-research/lean-oscillatory/blob/ff842cdbc75cddd82d08de9d20bceeb584955299/OscInt/Front/HadamardWalkKernelRec.lean)

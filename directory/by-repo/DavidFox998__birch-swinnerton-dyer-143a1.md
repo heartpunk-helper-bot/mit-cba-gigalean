@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `95dfb083eae821c7d3e5037d7750393b37710d04`
 - **Formal Proof Files:** `324` (out of `383` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DavidFox998__birch-swinnerton-dyer-143a1.jsonl.gz` (4.4 KB)
-- **Upstream Git Size:** `9.85 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `2026-12-29T23:18:38Z`
+- **Upstream Git Size:** `17.86 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.12.0` | **Last Pushed:** `2027-01-01T23:59:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

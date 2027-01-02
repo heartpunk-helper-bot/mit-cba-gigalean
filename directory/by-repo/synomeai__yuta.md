@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/synomeai/yuta
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9b5595514d7bca8d9ca4082c973ff49d0d3cf242`
-- **Formal Proof Files:** `912` (out of `1,863` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/synomeai__yuta.jsonl.gz` (9.4 KB)
-- **Upstream Git Size:** `11.58 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T17:13:52Z`
+- **Pinned Commit (`main`):** `fcc00bc104162186ec0a3c2664c08a3a664b16ab`
+- **Formal Proof Files:** `1,172` (out of `1,548` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/synomeai__yuta.jsonl.gz` (11.9 KB)
+- **Upstream Git Size:** `22.04 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T17:53:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,55 +18,60 @@ python3 scripts/gigalean.py fetch synomeai/yuta --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 594 |
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 167 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 138 |
-| [`number-theory`](../by-domain/number-theory.md) | 4 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 614 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 408 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 121 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 8 |
+| [`algebra`](../by-domain/algebra.md) | 6 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 3 |
-| [`algebra`](../by-domain/algebra.md) | 2 |
-| [`linear-representation`](../by-domain/linear-representation.md) | 2 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 1 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 3 |
+| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 3 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 2 |
+| [`number-theory`](../by-domain/number-theory.md) | 2 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 1 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `research` | 389 |
-| `tensors-ml-gpu` | `Yuta` | 163 |
-| `formalized-papers-general` | `Yuta` | 131 |
-| `computer-science-verification` | `Yuta` | 98 |
-| `formalized-papers-general` | `Tests` | 74 |
-| `computer-science-verification` | `Tests` | 27 |
-| `computer-science-verification` | `research` | 13 |
-| `geometry-topology` | `research` | 3 |
-| `tensors-ml-gpu` | `research` | 3 |
-| `number-theory` | `research` | 2 |
-| `linear-representation` | `research` | 2 |
-| `number-theory` | `Tests` | 1 |
+| `tensors-ml-gpu` | `Yuta` | 403 |
+| `formalized-papers-general` | `Yuta` | 356 |
+| `formalized-papers-general` | `Tests` | 258 |
+| `computer-science-verification` | `Yuta` | 95 |
+| `computer-science-verification` | `Tests` | 26 |
+| `tensors-ml-gpu` | `Tests` | 5 |
+| `optimization-numerical` | `Yuta` | 5 |
+| `algebra` | `Yuta` | 5 |
+| `optimization-numerical` | `Tests` | 3 |
+| `geometry-topology` | `Yuta` | 3 |
+| `combinatorics` | `Yuta` | 2 |
+| `measure-dynamics` | `Yuta` | 2 |
+| `hardware-circuits-zk` | `Yuta` | 2 |
+| `algebra` | `Tests` | 1 |
 | `probability-statistics` | `Tests` | 1 |
-| `tensors-ml-gpu` | `Tests` | 1 |
+| `measure-dynamics` | `Tests` | 1 |
+| `linear-representation` | `Tests` | 1 |
+| `number-theory` | `Tests` | 1 |
+| `hardware-circuits-zk` | `Tests` | 1 |
 | `number-theory` | `Yuta` | 1 |
-| `algebra` | `Yuta` | 1 |
-| `combinatorics` | `Yuta` | 1 |
-| `algebra` | `research` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Yuta/Surface/Group.lean`](https://github.com/synomeai/yuta/blob/9b5595514d7bca8d9ca4082c973ff49d0d3cf242/Yuta/Surface/Group.lean)
-- `algebra`: [`research/MeaningAcceptanceFields.lean`](https://github.com/synomeai/yuta/blob/9b5595514d7bca8d9ca4082c973ff49d0d3cf242/research/MeaningAcceptanceFields.lean)
-- `combinatorics`: [`Yuta/Surface/WasmMemory/BorrowGraph.lean`](https://github.com/synomeai/yuta/blob/9b5595514d7bca8d9ca4082c973ff49d0d3cf242/Yuta/Surface/WasmMemory/BorrowGraph.lean)
-- `computer-science-verification`: [`Tests/Host/Wasm.lean`](https://github.com/synomeai/yuta/blob/9b5595514d7bca8d9ca4082c973ff49d0d3cf242/Tests/Host/Wasm.lean)
-- `computer-science-verification`: [`Tests/LambdaHints.lean`](https://github.com/synomeai/yuta/blob/9b5595514d7bca8d9ca4082c973ff49d0d3cf242/Tests/LambdaHints.lean)
-- `computer-science-verification`: [`Tests/OneLexer.lean`](https://github.com/synomeai/yuta/blob/9b5595514d7bca8d9ca4082c973ff49d0d3cf242/Tests/OneLexer.lean)
-- `formalized-papers-general`: [`Tests/AfterNames.lean`](https://github.com/synomeai/yuta/blob/9b5595514d7bca8d9ca4082c973ff49d0d3cf242/Tests/AfterNames.lean)
-- `formalized-papers-general`: [`Tests/Certified.lean`](https://github.com/synomeai/yuta/blob/9b5595514d7bca8d9ca4082c973ff49d0d3cf242/Tests/Certified.lean)
-- `formalized-papers-general`: [`Tests/CertifiedExamples.lean`](https://github.com/synomeai/yuta/blob/9b5595514d7bca8d9ca4082c973ff49d0d3cf242/Tests/CertifiedExamples.lean)
-- `geometry-topology`: [`research/CheckerRuleFundamental.lean`](https://github.com/synomeai/yuta/blob/9b5595514d7bca8d9ca4082c973ff49d0d3cf242/research/CheckerRuleFundamental.lean)
-- `geometry-topology`: [`research/MemoryReuse/Fundamental.lean`](https://github.com/synomeai/yuta/blob/9b5595514d7bca8d9ca4082c973ff49d0d3cf242/research/MemoryReuse/Fundamental.lean)
-- `geometry-topology`: [`research/MemoryReuse/FundamentalLimits.lean`](https://github.com/synomeai/yuta/blob/9b5595514d7bca8d9ca4082c973ff49d0d3cf242/research/MemoryReuse/FundamentalLimits.lean)
-- `linear-representation`: [`research/CheckerUsageMatrix.lean`](https://github.com/synomeai/yuta/blob/9b5595514d7bca8d9ca4082c973ff49d0d3cf242/research/CheckerUsageMatrix.lean)
-- `linear-representation`: [`research/ExchangeStateRepresentation.lean`](https://github.com/synomeai/yuta/blob/9b5595514d7bca8d9ca4082c973ff49d0d3cf242/research/ExchangeStateRepresentation.lean)
-- `number-theory`: [`Tests/ArithmeticForms.lean`](https://github.com/synomeai/yuta/blob/9b5595514d7bca8d9ca4082c973ff49d0d3cf242/Tests/ArithmeticForms.lean)
-- `number-theory`: [`Yuta/Surface/Arithmetic.lean`](https://github.com/synomeai/yuta/blob/9b5595514d7bca8d9ca4082c973ff49d0d3cf242/Yuta/Surface/Arithmetic.lean)
-- `number-theory`: [`research/CheckerTotalPrimeTests.lean`](https://github.com/synomeai/yuta/blob/9b5595514d7bca8d9ca4082c973ff49d0d3cf242/research/CheckerTotalPrimeTests.lean)
-- `probability-statistics`: [`Tests/CertifiedRandom.lean`](https://github.com/synomeai/yuta/blob/9b5595514d7bca8d9ca4082c973ff49d0d3cf242/Tests/CertifiedRandom.lean)
+- `algebra`: [`Tests/C3_Fields.lean`](https://github.com/synomeai/yuta/blob/fcc00bc104162186ec0a3c2664c08a3a664b16ab/Tests/C3_Fields.lean)
+- `algebra`: [`Yuta/Ownership_Copyable_FamilyAlgebra.lean`](https://github.com/synomeai/yuta/blob/fcc00bc104162186ec0a3c2664c08a3a664b16ab/Yuta/Ownership_Copyable_FamilyAlgebra.lean)
+- `algebra`: [`Yuta/Ownership_Copyable_FieldOperations.lean`](https://github.com/synomeai/yuta/blob/fcc00bc104162186ec0a3c2664c08a3a664b16ab/Yuta/Ownership_Copyable_FieldOperations.lean)
+- `combinatorics`: [`Yuta/Lab_NativeCell_Graph.lean`](https://github.com/synomeai/yuta/blob/fcc00bc104162186ec0a3c2664c08a3a664b16ab/Yuta/Lab_NativeCell_Graph.lean)
+- `combinatorics`: [`Yuta/Surface_WasmMemory_BorrowGraph.lean`](https://github.com/synomeai/yuta/blob/fcc00bc104162186ec0a3c2664c08a3a664b16ab/Yuta/Surface_WasmMemory_BorrowGraph.lean)
+- `computer-science-verification`: [`Tests/LambdaHints.lean`](https://github.com/synomeai/yuta/blob/fcc00bc104162186ec0a3c2664c08a3a664b16ab/Tests/LambdaHints.lean)
+- `computer-science-verification`: [`Tests/OneLexer.lean`](https://github.com/synomeai/yuta/blob/fcc00bc104162186ec0a3c2664c08a3a664b16ab/Tests/OneLexer.lean)
+- `computer-science-verification`: [`Tests/OneParser.lean`](https://github.com/synomeai/yuta/blob/fcc00bc104162186ec0a3c2664c08a3a664b16ab/Tests/OneParser.lean)
+- `formalized-papers-general`: [`Tests/AdmissionLayerTests.lean`](https://github.com/synomeai/yuta/blob/fcc00bc104162186ec0a3c2664c08a3a664b16ab/Tests/AdmissionLayerTests.lean)
+- `formalized-papers-general`: [`Tests/AdmissionPreconditions.lean`](https://github.com/synomeai/yuta/blob/fcc00bc104162186ec0a3c2664c08a3a664b16ab/Tests/AdmissionPreconditions.lean)
+- `formalized-papers-general`: [`Tests/AdmissionPreservationTests.lean`](https://github.com/synomeai/yuta/blob/fcc00bc104162186ec0a3c2664c08a3a664b16ab/Tests/AdmissionPreservationTests.lean)
+- `geometry-topology`: [`Yuta/Ownership_Binding_Fundamental.lean`](https://github.com/synomeai/yuta/blob/fcc00bc104162186ec0a3c2664c08a3a664b16ab/Yuta/Ownership_Binding_Fundamental.lean)
+- `geometry-topology`: [`Yuta/Ownership_MemoryReuse_Fundamental.lean`](https://github.com/synomeai/yuta/blob/fcc00bc104162186ec0a3c2664c08a3a664b16ab/Yuta/Ownership_MemoryReuse_Fundamental.lean)
+- `geometry-topology`: [`Yuta/Ownership_MemoryReuse_FundamentalLimits.lean`](https://github.com/synomeai/yuta/blob/fcc00bc104162186ec0a3c2664c08a3a664b16ab/Yuta/Ownership_MemoryReuse_FundamentalLimits.lean)
+- `hardware-circuits-zk`: [`Tests/ShortCircuit.lean`](https://github.com/synomeai/yuta/blob/fcc00bc104162186ec0a3c2664c08a3a664b16ab/Tests/ShortCircuit.lean)
+- `hardware-circuits-zk`: [`Yuta/Surface_ShortCircuit.lean`](https://github.com/synomeai/yuta/blob/fcc00bc104162186ec0a3c2664c08a3a664b16ab/Yuta/Surface_ShortCircuit.lean)
+- `hardware-circuits-zk`: [`Yuta/Surface_ShortCircuitSound.lean`](https://github.com/synomeai/yuta/blob/fcc00bc104162186ec0a3c2664c08a3a664b16ab/Yuta/Surface_ShortCircuitSound.lean)
+- `linear-representation`: [`Tests/ModeMatrixTests.lean`](https://github.com/synomeai/yuta/blob/fcc00bc104162186ec0a3c2664c08a3a664b16ab/Tests/ModeMatrixTests.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mkutay/libafl-llm
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `39bee4c93b72b67ef6ada25d555716796abdc31c`
-- **Formal Proof Files:** `1,753` (out of `1,810` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `8b1ae4108a0557543685f35b1e718ded0d61cf8b`
+- **Formal Proof Files:** `1,753` (out of `1,814` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mkutay__libafl-llm.jsonl.gz` (18.6 KB)
-- **Upstream Git Size:** `14.96 MB` | **Stars:** `3` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T19:11:51Z`
+- **Upstream Git Size:** `15.05 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:nightly-2026-12-26` | **Last Pushed:** `2026-12-31T21:51:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -46,21 +46,21 @@ python3 scripts/gigalean.py fetch mkutay/libafl-llm --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`seeds/lean-tests/computedFields.lean`](https://github.com/mkutay/libafl-llm/blob/39bee4c93b72b67ef6ada25d555716796abdc31c/seeds/lean-tests/computedFields.lean)
-- `algebra`: [`seeds/lean-tests/computedFieldsCode.lean`](https://github.com/mkutay/libafl-llm/blob/39bee4c93b72b67ef6ada25d555716796abdc31c/seeds/lean-tests/computedFieldsCode.lean)
-- `algebra`: [`seeds/lean-tests/deprecated_quot_precheck_field.lean`](https://github.com/mkutay/libafl-llm/blob/39bee4c93b72b67ef6ada25d555716796abdc31c/seeds/lean-tests/deprecated_quot_precheck_field.lean)
-- `algebraic-geometry`: [`seeds/lean-tests/ppMotives.lean`](https://github.com/mkutay/libafl-llm/blob/39bee4c93b72b67ef6ada25d555716796abdc31c/seeds/lean-tests/ppMotives.lean)
-- `computer-science-verification`: [`seeds/lean-tests/appParserIssue.lean`](https://github.com/mkutay/libafl-llm/blob/39bee4c93b72b67ef6ada25d555716796abdc31c/seeds/lean-tests/appParserIssue.lean)
-- `computer-science-verification`: [`seeds/lean-tests/compiler_bug_neutral.lean`](https://github.com/mkutay/libafl-llm/blob/39bee4c93b72b67ef6ada25d555716796abdc31c/seeds/lean-tests/compiler_bug_neutral.lean)
-- `computer-science-verification`: [`seeds/lean-tests/compiler_erase_bug.lean`](https://github.com/mkutay/libafl-llm/blob/39bee4c93b72b67ef6ada25d555716796abdc31c/seeds/lean-tests/compiler_erase_bug.lean)
-- `hardware-circuits-zk`: [`seeds/perf/short-circuit-and.lean`](https://github.com/mkutay/libafl-llm/blob/39bee4c93b72b67ef6ada25d555716796abdc31c/seeds/perf/short-circuit-and.lean)
-- `information-game-theory`: [`seeds/lean-tests/arrowDot.lean`](https://github.com/mkutay/libafl-llm/blob/39bee4c93b72b67ef6ada25d555716796abdc31c/seeds/lean-tests/arrowDot.lean)
-- `information-game-theory`: [`seeds/lean-tests/decEqMutualInductives.lean`](https://github.com/mkutay/libafl-llm/blob/39bee4c93b72b67ef6ada25d555716796abdc31c/seeds/lean-tests/decEqMutualInductives.lean)
-- `information-game-theory`: [`seeds/lean-tests/derivingBEqMutualOnce.lean`](https://github.com/mkutay/libafl-llm/blob/39bee4c93b72b67ef6ada25d555716796abdc31c/seeds/lean-tests/derivingBEqMutualOnce.lean)
-- `linear-representation`: [`seeds/lean-tests/irreducibleIssue.lean`](https://github.com/mkutay/libafl-llm/blob/39bee4c93b72b67ef6ada25d555716796abdc31c/seeds/lean-tests/irreducibleIssue.lean)
-- `linear-representation`: [`seeds/lean-tests/matrix.lean`](https://github.com/mkutay/libafl-llm/blob/39bee4c93b72b67ef6ada25d555716796abdc31c/seeds/lean-tests/matrix.lean)
-- `linear-representation`: [`seeds/perf/gf3-matrix-product.lean`](https://github.com/mkutay/libafl-llm/blob/39bee4c93b72b67ef6ada25d555716796abdc31c/seeds/perf/gf3-matrix-product.lean)
-- `number-theory`: [`seeds/lean-tests/convZetaLetExt.lean`](https://github.com/mkutay/libafl-llm/blob/39bee4c93b72b67ef6ada25d555716796abdc31c/seeds/lean-tests/convZetaLetExt.lean)
-- `number-theory`: [`seeds/lean-tests/grind_primes.lean`](https://github.com/mkutay/libafl-llm/blob/39bee4c93b72b67ef6ada25d555716796abdc31c/seeds/lean-tests/grind_primes.lean)
-- `number-theory`: [`seeds/lean-tests/simpZetaFalse.lean`](https://github.com/mkutay/libafl-llm/blob/39bee4c93b72b67ef6ada25d555716796abdc31c/seeds/lean-tests/simpZetaFalse.lean)
-- `probability-statistics`: [`seeds/lean-tests/12172_regression.lean`](https://github.com/mkutay/libafl-llm/blob/39bee4c93b72b67ef6ada25d555716796abdc31c/seeds/lean-tests/12172_regression.lean)
+- `algebra`: [`seeds/lean-tests/computedFields.lean`](https://github.com/mkutay/libafl-llm/blob/8b1ae4108a0557543685f35b1e718ded0d61cf8b/seeds/lean-tests/computedFields.lean)
+- `algebra`: [`seeds/lean-tests/computedFieldsCode.lean`](https://github.com/mkutay/libafl-llm/blob/8b1ae4108a0557543685f35b1e718ded0d61cf8b/seeds/lean-tests/computedFieldsCode.lean)
+- `algebra`: [`seeds/lean-tests/deprecated_quot_precheck_field.lean`](https://github.com/mkutay/libafl-llm/blob/8b1ae4108a0557543685f35b1e718ded0d61cf8b/seeds/lean-tests/deprecated_quot_precheck_field.lean)
+- `algebraic-geometry`: [`seeds/lean-tests/ppMotives.lean`](https://github.com/mkutay/libafl-llm/blob/8b1ae4108a0557543685f35b1e718ded0d61cf8b/seeds/lean-tests/ppMotives.lean)
+- `computer-science-verification`: [`seeds/lean-tests/appParserIssue.lean`](https://github.com/mkutay/libafl-llm/blob/8b1ae4108a0557543685f35b1e718ded0d61cf8b/seeds/lean-tests/appParserIssue.lean)
+- `computer-science-verification`: [`seeds/lean-tests/compiler_bug_neutral.lean`](https://github.com/mkutay/libafl-llm/blob/8b1ae4108a0557543685f35b1e718ded0d61cf8b/seeds/lean-tests/compiler_bug_neutral.lean)
+- `computer-science-verification`: [`seeds/lean-tests/compiler_erase_bug.lean`](https://github.com/mkutay/libafl-llm/blob/8b1ae4108a0557543685f35b1e718ded0d61cf8b/seeds/lean-tests/compiler_erase_bug.lean)
+- `hardware-circuits-zk`: [`seeds/perf/short-circuit-and.lean`](https://github.com/mkutay/libafl-llm/blob/8b1ae4108a0557543685f35b1e718ded0d61cf8b/seeds/perf/short-circuit-and.lean)
+- `information-game-theory`: [`seeds/lean-tests/arrowDot.lean`](https://github.com/mkutay/libafl-llm/blob/8b1ae4108a0557543685f35b1e718ded0d61cf8b/seeds/lean-tests/arrowDot.lean)
+- `information-game-theory`: [`seeds/lean-tests/decEqMutualInductives.lean`](https://github.com/mkutay/libafl-llm/blob/8b1ae4108a0557543685f35b1e718ded0d61cf8b/seeds/lean-tests/decEqMutualInductives.lean)
+- `information-game-theory`: [`seeds/lean-tests/derivingBEqMutualOnce.lean`](https://github.com/mkutay/libafl-llm/blob/8b1ae4108a0557543685f35b1e718ded0d61cf8b/seeds/lean-tests/derivingBEqMutualOnce.lean)
+- `linear-representation`: [`seeds/lean-tests/irreducibleIssue.lean`](https://github.com/mkutay/libafl-llm/blob/8b1ae4108a0557543685f35b1e718ded0d61cf8b/seeds/lean-tests/irreducibleIssue.lean)
+- `linear-representation`: [`seeds/lean-tests/matrix.lean`](https://github.com/mkutay/libafl-llm/blob/8b1ae4108a0557543685f35b1e718ded0d61cf8b/seeds/lean-tests/matrix.lean)
+- `linear-representation`: [`seeds/perf/gf3-matrix-product.lean`](https://github.com/mkutay/libafl-llm/blob/8b1ae4108a0557543685f35b1e718ded0d61cf8b/seeds/perf/gf3-matrix-product.lean)
+- `number-theory`: [`seeds/lean-tests/convZetaLetExt.lean`](https://github.com/mkutay/libafl-llm/blob/8b1ae4108a0557543685f35b1e718ded0d61cf8b/seeds/lean-tests/convZetaLetExt.lean)
+- `number-theory`: [`seeds/lean-tests/grind_primes.lean`](https://github.com/mkutay/libafl-llm/blob/8b1ae4108a0557543685f35b1e718ded0d61cf8b/seeds/lean-tests/grind_primes.lean)
+- `number-theory`: [`seeds/lean-tests/simpZetaFalse.lean`](https://github.com/mkutay/libafl-llm/blob/8b1ae4108a0557543685f35b1e718ded0d61cf8b/seeds/lean-tests/simpZetaFalse.lean)
+- `probability-statistics`: [`seeds/lean-tests/12172_regression.lean`](https://github.com/mkutay/libafl-llm/blob/8b1ae4108a0557543685f35b1e718ded0d61cf8b/seeds/lean-tests/12172_regression.lean)

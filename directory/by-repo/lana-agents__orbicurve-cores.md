@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3b87316331fa6c62ce63539ab6fd892edb7cc18f`
 - **Formal Proof Files:** `135` (out of `161` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lana-agents__orbicurve-cores.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `721.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-23T09:40:13Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via AnabLab/section-conjecture.
 
 ## Agent Commands

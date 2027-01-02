@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/tokengr1nder/Erdos1172
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7f82f613ec0489ed3e73282f3bfe75edddb037aa`
-- **Formal Proof Files:** `649` (out of `663` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0`
+- **Formal Proof Files:** `649` (out of `664` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tokengr1nder__Erdos1172.jsonl.gz` (7.9 KB)
-- **Upstream Git Size:** `2.87 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-11-21T23:08:30Z`
+- **Upstream Git Size:** `3.32 MB` | **Stars:** `1` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T16:38:01Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős 1172: GCH ordinal partition relations on ω₂ and ω₃ and huge-cardinal consistency of ω₂ → (ω₁ + ω)²₂.
 
 ## Agent Commands
@@ -44,21 +44,21 @@ python3 scripts/gigalean.py fetch tokengr1nder/Erdos1172 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Erdos1172/NeighborhoodDerivedIdeal.lean`](https://github.com/tokengr1nder/Erdos1172/blob/7f82f613ec0489ed3e73282f3bfe75edddb037aa/Erdos1172/NeighborhoodDerivedIdeal.lean)
-- `algebra`: [`Erdos1172/NeighborhoodIdeal.lean`](https://github.com/tokengr1nder/Erdos1172/blob/7f82f613ec0489ed3e73282f3bfe75edddb037aa/Erdos1172/NeighborhoodIdeal.lean)
-- `algebra`: [`Erdos1172/NeighborhoodIdealCore.lean`](https://github.com/tokengr1nder/Erdos1172/blob/7f82f613ec0489ed3e73282f3bfe75edddb037aa/Erdos1172/NeighborhoodIdealCore.lean)
-- `algebraic-geometry`: [`Erdos1172/Part3FiniteTraceSchemes.lean`](https://github.com/tokengr1nder/Erdos1172/blob/7f82f613ec0489ed3e73282f3bfe75edddb037aa/Erdos1172/Part3FiniteTraceSchemes.lean)
-- `algebraic-geometry`: [`Erdos1172/Part3TraceScheme.lean`](https://github.com/tokengr1nder/Erdos1172/blob/7f82f613ec0489ed3e73282f3bfe75edddb037aa/Erdos1172/Part3TraceScheme.lean)
-- `combinatorics`: [`Erdos1172/ForMathlib/Combinatorics/SimpleGraph/CliqueFamilyUnion.lean`](https://github.com/tokengr1nder/Erdos1172/blob/7f82f613ec0489ed3e73282f3bfe75edddb037aa/Erdos1172/ForMathlib/Combinatorics/SimpleGraph/CliqueFamilyUnion.lean)
-- `combinatorics`: [`Erdos1172/Part4BooleanFactorPoset.lean`](https://github.com/tokengr1nder/Erdos1172/blob/7f82f613ec0489ed3e73282f3bfe75edddb037aa/Erdos1172/Part4BooleanFactorPoset.lean)
-- `combinatorics`: [`Erdos1172/Part4InternalGraphNeighborhood.lean`](https://github.com/tokengr1nder/Erdos1172/blob/7f82f613ec0489ed3e73282f3bfe75edddb037aa/Erdos1172/Part4InternalGraphNeighborhood.lean)
-- `computer-science-verification`: [`Erdos1172/Part4AnonymousInternalLevyCodingCompression.lean`](https://github.com/tokengr1nder/Erdos1172/blob/7f82f613ec0489ed3e73282f3bfe75edddb037aa/Erdos1172/Part4AnonymousInternalLevyCodingCompression.lean)
-- `information-game-theory`: [`Erdos1172/Part4InternalMutualCardinalDichotomy.lean`](https://github.com/tokengr1nder/Erdos1172/blob/7f82f613ec0489ed3e73282f3bfe75edddb037aa/Erdos1172/Part4InternalMutualCardinalDichotomy.lean)
-- `linear-representation`: [`Erdos1172/Part4CollapseMatrix.lean`](https://github.com/tokengr1nder/Erdos1172/blob/7f82f613ec0489ed3e73282f3bfe75edddb037aa/Erdos1172/Part4CollapseMatrix.lean)
-- `linear-representation`: [`Erdos1172/Part4CompletionAntichainRepresentation.lean`](https://github.com/tokengr1nder/Erdos1172/blob/7f82f613ec0489ed3e73282f3bfe75edddb037aa/Erdos1172/Part4CompletionAntichainRepresentation.lean)
-- `linear-representation`: [`Erdos1172/Part4CountableMatrixName.lean`](https://github.com/tokengr1nder/Erdos1172/blob/7f82f613ec0489ed3e73282f3bfe75edddb037aa/Erdos1172/Part4CountableMatrixName.lean)
-- `logic-foundations`: [`Challenge.lean`](https://github.com/tokengr1nder/Erdos1172/blob/7f82f613ec0489ed3e73282f3bfe75edddb037aa/Challenge.lean)
-- `logic-foundations`: [`Erdos1172.lean`](https://github.com/tokengr1nder/Erdos1172/blob/7f82f613ec0489ed3e73282f3bfe75edddb037aa/Erdos1172.lean)
-- `logic-foundations`: [`Erdos1172/BHTAsymmetricEndpointFavorableOrder.lean`](https://github.com/tokengr1nder/Erdos1172/blob/7f82f613ec0489ed3e73282f3bfe75edddb037aa/Erdos1172/BHTAsymmetricEndpointFavorableOrder.lean)
-- `number-theory`: [`Erdos1172/Part4InternalBlockPoolCongruence.lean`](https://github.com/tokengr1nder/Erdos1172/blob/7f82f613ec0489ed3e73282f3bfe75edddb037aa/Erdos1172/Part4InternalBlockPoolCongruence.lean)
-- `number-theory`: [`Erdos1172/Part4InternalFusionChoiceCongruence.lean`](https://github.com/tokengr1nder/Erdos1172/blob/7f82f613ec0489ed3e73282f3bfe75edddb037aa/Erdos1172/Part4InternalFusionChoiceCongruence.lean)
+- `algebra`: [`Erdos1172/NeighborhoodDerivedIdeal.lean`](https://github.com/tokengr1nder/Erdos1172/blob/3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0/Erdos1172/NeighborhoodDerivedIdeal.lean)
+- `algebra`: [`Erdos1172/NeighborhoodIdeal.lean`](https://github.com/tokengr1nder/Erdos1172/blob/3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0/Erdos1172/NeighborhoodIdeal.lean)
+- `algebra`: [`Erdos1172/NeighborhoodIdealCore.lean`](https://github.com/tokengr1nder/Erdos1172/blob/3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0/Erdos1172/NeighborhoodIdealCore.lean)
+- `algebraic-geometry`: [`Erdos1172/Part3FiniteTraceSchemes.lean`](https://github.com/tokengr1nder/Erdos1172/blob/3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0/Erdos1172/Part3FiniteTraceSchemes.lean)
+- `algebraic-geometry`: [`Erdos1172/Part3TraceScheme.lean`](https://github.com/tokengr1nder/Erdos1172/blob/3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0/Erdos1172/Part3TraceScheme.lean)
+- `combinatorics`: [`Erdos1172/ForMathlib/Combinatorics/SimpleGraph/CliqueFamilyUnion.lean`](https://github.com/tokengr1nder/Erdos1172/blob/3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0/Erdos1172/ForMathlib/Combinatorics/SimpleGraph/CliqueFamilyUnion.lean)
+- `combinatorics`: [`Erdos1172/Part4BooleanFactorPoset.lean`](https://github.com/tokengr1nder/Erdos1172/blob/3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0/Erdos1172/Part4BooleanFactorPoset.lean)
+- `combinatorics`: [`Erdos1172/Part4InternalGraphNeighborhood.lean`](https://github.com/tokengr1nder/Erdos1172/blob/3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0/Erdos1172/Part4InternalGraphNeighborhood.lean)
+- `computer-science-verification`: [`Erdos1172/Part4AnonymousInternalLevyCodingCompression.lean`](https://github.com/tokengr1nder/Erdos1172/blob/3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0/Erdos1172/Part4AnonymousInternalLevyCodingCompression.lean)
+- `information-game-theory`: [`Erdos1172/Part4InternalMutualCardinalDichotomy.lean`](https://github.com/tokengr1nder/Erdos1172/blob/3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0/Erdos1172/Part4InternalMutualCardinalDichotomy.lean)
+- `linear-representation`: [`Erdos1172/Part4CollapseMatrix.lean`](https://github.com/tokengr1nder/Erdos1172/blob/3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0/Erdos1172/Part4CollapseMatrix.lean)
+- `linear-representation`: [`Erdos1172/Part4CompletionAntichainRepresentation.lean`](https://github.com/tokengr1nder/Erdos1172/blob/3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0/Erdos1172/Part4CompletionAntichainRepresentation.lean)
+- `linear-representation`: [`Erdos1172/Part4CountableMatrixName.lean`](https://github.com/tokengr1nder/Erdos1172/blob/3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0/Erdos1172/Part4CountableMatrixName.lean)
+- `logic-foundations`: [`Challenge.lean`](https://github.com/tokengr1nder/Erdos1172/blob/3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0/Challenge.lean)
+- `logic-foundations`: [`Erdos1172.lean`](https://github.com/tokengr1nder/Erdos1172/blob/3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0/Erdos1172.lean)
+- `logic-foundations`: [`Erdos1172/BHTAsymmetricEndpointFavorableOrder.lean`](https://github.com/tokengr1nder/Erdos1172/blob/3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0/Erdos1172/BHTAsymmetricEndpointFavorableOrder.lean)
+- `number-theory`: [`Erdos1172/Part4InternalBlockPoolCongruence.lean`](https://github.com/tokengr1nder/Erdos1172/blob/3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0/Erdos1172/Part4InternalBlockPoolCongruence.lean)
+- `number-theory`: [`Erdos1172/Part4InternalFusionChoiceCongruence.lean`](https://github.com/tokengr1nder/Erdos1172/blob/3d6e66b8c8dc7b89d17bc5399d44ce0ed3b7ead0/Erdos1172/Part4InternalFusionChoiceCongruence.lean)

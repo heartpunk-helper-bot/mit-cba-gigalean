@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathvet/mathvet
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9dde6a96a4bef1fa3cac647aaf05f28bdc354916`
-- **Formal Proof Files:** `55` (out of `3,587` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `31da612b2dc59ab3f4500bc46dec0da2d9b560bc`
+- **Formal Proof Files:** `55` (out of `3,589` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathvet__mathvet.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `13.24 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T12:31:27Z`
+- **Upstream Git Size:** `13.93 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T12:31:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -42,18 +42,18 @@ python3 scripts/gigalean.py fetch mathvet/mathvet --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`reviews/openai-math/referee/families/197/GroupRingDeterminant.lean`](https://github.com/mathvet/mathvet/blob/9dde6a96a4bef1fa3cac647aaf05f28bdc354916/reviews/openai-math/referee/families/197/GroupRingDeterminant.lean)
-- `algebra`: [`reviews/openai-math/referee/families/247/PeriodicGroup.lean`](https://github.com/mathvet/mathvet/blob/9dde6a96a4bef1fa3cac647aaf05f28bdc354916/reviews/openai-math/referee/families/247/PeriodicGroup.lean)
-- `algebraic-geometry`: [`reviews/openai-math/referee/families/312/GrothendieckElementaryExpansion.lean`](https://github.com/mathvet/mathvet/blob/9dde6a96a4bef1fa3cac647aaf05f28bdc354916/reviews/openai-math/referee/families/312/GrothendieckElementaryExpansion.lean)
-- `analysis`: [`reviews/openai-math/referee/families/098/CompactBanach.lean`](https://github.com/mathvet/mathvet/blob/9dde6a96a4bef1fa3cac647aaf05f28bdc354916/reviews/openai-math/referee/families/098/CompactBanach.lean)
-- `analysis`: [`reviews/openai-math/referee/families/098/DoublingHilbert.lean`](https://github.com/mathvet/mathvet/blob/9dde6a96a4bef1fa3cac647aaf05f28bdc354916/reviews/openai-math/referee/families/098/DoublingHilbert.lean)
-- `combinatorics`: [`reviews/openai-math/referee/families/159/ErdosReciprocal.lean`](https://github.com/mathvet/mathvet/blob/9dde6a96a4bef1fa3cac647aaf05f28bdc354916/reviews/openai-math/referee/families/159/ErdosReciprocal.lean)
-- `combinatorics`: [`reviews/openai-math/referee/families/167/PlanarUnitDistances.lean`](https://github.com/mathvet/mathvet/blob/9dde6a96a4bef1fa3cac647aaf05f28bdc354916/reviews/openai-math/referee/families/167/PlanarUnitDistances.lean)
-- `combinatorics`: [`reviews/openai-math/referee/families/261/PlanarAndersonSpectrum.lean`](https://github.com/mathvet/mathvet/blob/9dde6a96a4bef1fa3cac647aaf05f28bdc354916/reviews/openai-math/referee/families/261/PlanarAndersonSpectrum.lean)
-- `linear-representation`: [`reviews/openai-math/referee/families/299/CharacterCriterion.lean`](https://github.com/mathvet/mathvet/blob/9dde6a96a4bef1fa3cac647aaf05f28bdc354916/reviews/openai-math/referee/families/299/CharacterCriterion.lean)
-- `probability-statistics`: [`reviews/openai-math/referee/families/096/GaussianPropeller.lean`](https://github.com/mathvet/mathvet/blob/9dde6a96a4bef1fa3cac647aaf05f28bdc354916/reviews/openai-math/referee/families/096/GaussianPropeller.lean)
-- `tactics-meta-infrastructure`: [`checker/CmpLib.lean`](https://github.com/mathvet/mathvet/blob/9dde6a96a4bef1fa3cac647aaf05f28bdc354916/checker/CmpLib.lean)
-- `tactics-meta-infrastructure`: [`reviews/openai-math/referee/families/033/LogKodairaFiberNegative.lean`](https://github.com/mathvet/mathvet/blob/9dde6a96a4bef1fa3cac647aaf05f28bdc354916/reviews/openai-math/referee/families/033/LogKodairaFiberNegative.lean)
-- `tactics-meta-infrastructure`: [`reviews/openai-math/referee/families/047/ComplexCancellation.lean`](https://github.com/mathvet/mathvet/blob/9dde6a96a4bef1fa3cac647aaf05f28bdc354916/reviews/openai-math/referee/families/047/ComplexCancellation.lean)
-- `theoretical-physics-quantum-gravity`: [`reviews/openai-math/referee/families/091/LogBrunnMinkowski.lean`](https://github.com/mathvet/mathvet/blob/9dde6a96a4bef1fa3cac647aaf05f28bdc354916/reviews/openai-math/referee/families/091/LogBrunnMinkowski.lean)
-- `theoretical-physics-quantum-gravity`: [`reviews/openai-math/referee/families/362/VlasovMaxwell.lean`](https://github.com/mathvet/mathvet/blob/9dde6a96a4bef1fa3cac647aaf05f28bdc354916/reviews/openai-math/referee/families/362/VlasovMaxwell.lean)
+- `algebra`: [`reviews/openai-math/referee/families/197/GroupRingDeterminant.lean`](https://github.com/mathvet/mathvet/blob/31da612b2dc59ab3f4500bc46dec0da2d9b560bc/reviews/openai-math/referee/families/197/GroupRingDeterminant.lean)
+- `algebra`: [`reviews/openai-math/referee/families/247/PeriodicGroup.lean`](https://github.com/mathvet/mathvet/blob/31da612b2dc59ab3f4500bc46dec0da2d9b560bc/reviews/openai-math/referee/families/247/PeriodicGroup.lean)
+- `algebraic-geometry`: [`reviews/openai-math/referee/families/312/GrothendieckElementaryExpansion.lean`](https://github.com/mathvet/mathvet/blob/31da612b2dc59ab3f4500bc46dec0da2d9b560bc/reviews/openai-math/referee/families/312/GrothendieckElementaryExpansion.lean)
+- `analysis`: [`reviews/openai-math/referee/families/098/CompactBanach.lean`](https://github.com/mathvet/mathvet/blob/31da612b2dc59ab3f4500bc46dec0da2d9b560bc/reviews/openai-math/referee/families/098/CompactBanach.lean)
+- `analysis`: [`reviews/openai-math/referee/families/098/DoublingHilbert.lean`](https://github.com/mathvet/mathvet/blob/31da612b2dc59ab3f4500bc46dec0da2d9b560bc/reviews/openai-math/referee/families/098/DoublingHilbert.lean)
+- `combinatorics`: [`reviews/openai-math/referee/families/159/ErdosReciprocal.lean`](https://github.com/mathvet/mathvet/blob/31da612b2dc59ab3f4500bc46dec0da2d9b560bc/reviews/openai-math/referee/families/159/ErdosReciprocal.lean)
+- `combinatorics`: [`reviews/openai-math/referee/families/167/PlanarUnitDistances.lean`](https://github.com/mathvet/mathvet/blob/31da612b2dc59ab3f4500bc46dec0da2d9b560bc/reviews/openai-math/referee/families/167/PlanarUnitDistances.lean)
+- `combinatorics`: [`reviews/openai-math/referee/families/261/PlanarAndersonSpectrum.lean`](https://github.com/mathvet/mathvet/blob/31da612b2dc59ab3f4500bc46dec0da2d9b560bc/reviews/openai-math/referee/families/261/PlanarAndersonSpectrum.lean)
+- `linear-representation`: [`reviews/openai-math/referee/families/299/CharacterCriterion.lean`](https://github.com/mathvet/mathvet/blob/31da612b2dc59ab3f4500bc46dec0da2d9b560bc/reviews/openai-math/referee/families/299/CharacterCriterion.lean)
+- `probability-statistics`: [`reviews/openai-math/referee/families/096/GaussianPropeller.lean`](https://github.com/mathvet/mathvet/blob/31da612b2dc59ab3f4500bc46dec0da2d9b560bc/reviews/openai-math/referee/families/096/GaussianPropeller.lean)
+- `tactics-meta-infrastructure`: [`checker/CmpLib.lean`](https://github.com/mathvet/mathvet/blob/31da612b2dc59ab3f4500bc46dec0da2d9b560bc/checker/CmpLib.lean)
+- `tactics-meta-infrastructure`: [`reviews/openai-math/referee/families/033/LogKodairaFiberNegative.lean`](https://github.com/mathvet/mathvet/blob/31da612b2dc59ab3f4500bc46dec0da2d9b560bc/reviews/openai-math/referee/families/033/LogKodairaFiberNegative.lean)
+- `tactics-meta-infrastructure`: [`reviews/openai-math/referee/families/047/ComplexCancellation.lean`](https://github.com/mathvet/mathvet/blob/31da612b2dc59ab3f4500bc46dec0da2d9b560bc/reviews/openai-math/referee/families/047/ComplexCancellation.lean)
+- `theoretical-physics-quantum-gravity`: [`reviews/openai-math/referee/families/091/LogBrunnMinkowski.lean`](https://github.com/mathvet/mathvet/blob/31da612b2dc59ab3f4500bc46dec0da2d9b560bc/reviews/openai-math/referee/families/091/LogBrunnMinkowski.lean)
+- `theoretical-physics-quantum-gravity`: [`reviews/openai-math/referee/families/362/VlasovMaxwell.lean`](https://github.com/mathvet/mathvet/blob/31da612b2dc59ab3f4500bc46dec0da2d9b560bc/reviews/openai-math/referee/families/362/VlasovMaxwell.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/SofiaSL/ellipsoid_CLT
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `463a8fddc5aaf95772ff0eb7815255ac1f74478c`
+- **Pinned Commit (`main`):** `d5f3dc4f33d05420fc5376ed114211fe580e134c`
 - **Formal Proof Files:** `550` (out of `606` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SofiaSL__ellipsoid_CLT.jsonl.gz` (5.8 KB)
-- **Upstream Git Size:** `523.32 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T02:59:22Z`
+- **Upstream Git Size:** `530.76 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-31T19:45:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -48,21 +48,21 @@ python3 scripts/gigalean.py fetch SofiaSL/ellipsoid_CLT --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Ellipsoid/CLT/goe_polynomial.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/463a8fddc5aaf95772ff0eb7815255ac1f74478c/Ellipsoid/CLT/goe_polynomial.lean)
-- `algebra`: [`Ellipsoid/CLT/late_polynomial.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/463a8fddc5aaf95772ff0eb7815255ac1f74478c/Ellipsoid/CLT/late_polynomial.lean)
-- `algebra`: [`Ellipsoid/CLT/row_polynomial.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/463a8fddc5aaf95772ff0eb7815255ac1f74478c/Ellipsoid/CLT/row_polynomial.lean)
-- `analysis`: [`Ellipsoid/CLT/empirical_spectral.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/463a8fddc5aaf95772ff0eb7815255ac1f74478c/Ellipsoid/CLT/empirical_spectral.lean)
-- `analysis`: [`Ellipsoid/CLT/fourier_correction.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/463a8fddc5aaf95772ff0eb7815255ac1f74478c/Ellipsoid/CLT/fourier_correction.lean)
-- `analysis`: [`Ellipsoid/CLT/fourier_frequency.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/463a8fddc5aaf95772ff0eb7815255ac1f74478c/Ellipsoid/CLT/fourier_frequency.lean)
-- `combinatorics`: [`Ellipsoid/CLT/row_catalan.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/463a8fddc5aaf95772ff0eb7815255ac1f74478c/Ellipsoid/CLT/row_catalan.lean)
-- `combinatorics`: [`Ellipsoid/Library/graph/offdiag/lift.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/463a8fddc5aaf95772ff0eb7815255ac1f74478c/Ellipsoid/Library/graph/offdiag/lift.lean)
-- `combinatorics`: [`Ellipsoid/Library/graph/semicircle/coarse_moment_transfer.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/463a8fddc5aaf95772ff0eb7815255ac1f74478c/Ellipsoid/Library/graph/semicircle/coarse_moment_transfer.lean)
-- `formalized-papers-general`: [`Ellipsoid/CLT.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/463a8fddc5aaf95772ff0eb7815255ac1f74478c/Ellipsoid/CLT.lean)
-- `formalized-papers-general`: [`Ellipsoid/CLT/adaptive.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/463a8fddc5aaf95772ff0eb7815255ac1f74478c/Ellipsoid/CLT/adaptive.lean)
-- `formalized-papers-general`: [`Ellipsoid/CLT/capped.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/463a8fddc5aaf95772ff0eb7815255ac1f74478c/Ellipsoid/CLT/capped.lean)
-- `information-game-theory`: [`Ellipsoid/CLT/game_derivatives.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/463a8fddc5aaf95772ff0eb7815255ac1f74478c/Ellipsoid/CLT/game_derivatives.lean)
-- `information-game-theory`: [`Ellipsoid/CLT/game_discrete.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/463a8fddc5aaf95772ff0eb7815255ac1f74478c/Ellipsoid/CLT/game_discrete.lean)
-- `information-game-theory`: [`Ellipsoid/CLT/game_rows.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/463a8fddc5aaf95772ff0eb7815255ac1f74478c/Ellipsoid/CLT/game_rows.lean)
-- `linear-representation`: [`Ellipsoid/Library/proof/radial/matrix_stein_moment_bound.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/463a8fddc5aaf95772ff0eb7815255ac1f74478c/Ellipsoid/Library/proof/radial/matrix_stein_moment_bound.lean)
-- `number-theory`: [`Ellipsoid/CLT/covariance_quadratic.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/463a8fddc5aaf95772ff0eb7815255ac1f74478c/Ellipsoid/CLT/covariance_quadratic.lean)
-- `number-theory`: [`Ellipsoid/CLT/empirical_quadratic.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/463a8fddc5aaf95772ff0eb7815255ac1f74478c/Ellipsoid/CLT/empirical_quadratic.lean)
+- `algebra`: [`Ellipsoid/CLT/goe_polynomial.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/d5f3dc4f33d05420fc5376ed114211fe580e134c/Ellipsoid/CLT/goe_polynomial.lean)
+- `algebra`: [`Ellipsoid/CLT/late_polynomial.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/d5f3dc4f33d05420fc5376ed114211fe580e134c/Ellipsoid/CLT/late_polynomial.lean)
+- `algebra`: [`Ellipsoid/CLT/row_polynomial.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/d5f3dc4f33d05420fc5376ed114211fe580e134c/Ellipsoid/CLT/row_polynomial.lean)
+- `analysis`: [`Ellipsoid/CLT/empirical_spectral.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/d5f3dc4f33d05420fc5376ed114211fe580e134c/Ellipsoid/CLT/empirical_spectral.lean)
+- `analysis`: [`Ellipsoid/CLT/fourier_correction.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/d5f3dc4f33d05420fc5376ed114211fe580e134c/Ellipsoid/CLT/fourier_correction.lean)
+- `analysis`: [`Ellipsoid/CLT/fourier_frequency.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/d5f3dc4f33d05420fc5376ed114211fe580e134c/Ellipsoid/CLT/fourier_frequency.lean)
+- `combinatorics`: [`Ellipsoid/CLT/row_catalan.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/d5f3dc4f33d05420fc5376ed114211fe580e134c/Ellipsoid/CLT/row_catalan.lean)
+- `combinatorics`: [`Ellipsoid/Library/graph/offdiag/lift.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/d5f3dc4f33d05420fc5376ed114211fe580e134c/Ellipsoid/Library/graph/offdiag/lift.lean)
+- `combinatorics`: [`Ellipsoid/Library/graph/semicircle/coarse_moment_transfer.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/d5f3dc4f33d05420fc5376ed114211fe580e134c/Ellipsoid/Library/graph/semicircle/coarse_moment_transfer.lean)
+- `formalized-papers-general`: [`Ellipsoid/CLT.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/d5f3dc4f33d05420fc5376ed114211fe580e134c/Ellipsoid/CLT.lean)
+- `formalized-papers-general`: [`Ellipsoid/CLT/adaptive.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/d5f3dc4f33d05420fc5376ed114211fe580e134c/Ellipsoid/CLT/adaptive.lean)
+- `formalized-papers-general`: [`Ellipsoid/CLT/capped.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/d5f3dc4f33d05420fc5376ed114211fe580e134c/Ellipsoid/CLT/capped.lean)
+- `information-game-theory`: [`Ellipsoid/CLT/game_derivatives.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/d5f3dc4f33d05420fc5376ed114211fe580e134c/Ellipsoid/CLT/game_derivatives.lean)
+- `information-game-theory`: [`Ellipsoid/CLT/game_discrete.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/d5f3dc4f33d05420fc5376ed114211fe580e134c/Ellipsoid/CLT/game_discrete.lean)
+- `information-game-theory`: [`Ellipsoid/CLT/game_rows.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/d5f3dc4f33d05420fc5376ed114211fe580e134c/Ellipsoid/CLT/game_rows.lean)
+- `linear-representation`: [`Ellipsoid/Library/proof/radial/matrix_stein_moment_bound.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/d5f3dc4f33d05420fc5376ed114211fe580e134c/Ellipsoid/Library/proof/radial/matrix_stein_moment_bound.lean)
+- `number-theory`: [`Ellipsoid/CLT/covariance_quadratic.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/d5f3dc4f33d05420fc5376ed114211fe580e134c/Ellipsoid/CLT/covariance_quadratic.lean)
+- `number-theory`: [`Ellipsoid/CLT/empirical_quadratic.lean`](https://github.com/SofiaSL/ellipsoid_CLT/blob/d5f3dc4f33d05420fc5376ed114211fe580e134c/Ellipsoid/CLT/empirical_quadratic.lean)

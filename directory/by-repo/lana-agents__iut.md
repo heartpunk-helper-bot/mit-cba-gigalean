@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lana-agents/iut
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c61eda8bf5175d0f9b0669afc7017ad427112433`
-- **Formal Proof Files:** `1,042` (out of `1,131` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/lana-agents__iut.jsonl.gz` (11.8 KB)
-- **Upstream Git Size:** `26.17 MB` | **Stars:** `24` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-30T00:25:40Z`
+- **Pinned Commit (`main`):** `22117d6ce9247680c3b14ade9bfbb5b8a9dc0410`
+- **Formal Proof Files:** `1,102` (out of `1,191` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/lana-agents__iut.jsonl.gz` (12.5 KB)
+- **Upstream Git Size:** `26.72 MB` | **Stars:** `25` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2027-01-02T01:09:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,61 +18,61 @@ python3 scripts/gigalean.py fetch lana-agents/iut --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 656 |
-| [`number-theory`](../by-domain/number-theory.md) | 165 |
-| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 122 |
-| [`langlands-automorphic`](../by-domain/langlands-automorphic.md) | 26 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 677 |
+| [`number-theory`](../by-domain/number-theory.md) | 181 |
+| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 137 |
+| [`langlands-automorphic`](../by-domain/langlands-automorphic.md) | 30 |
 | [`algebra`](../by-domain/algebra.md) | 23 |
 | [`analysis`](../by-domain/analysis.md) | 22 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 13 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 5 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 4 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 3 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 3 |
 | [`category-theory`](../by-domain/category-theory.md) | 2 |
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2 |
-| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 1 |
+| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 2 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `Iut` | 643 |
-| `number-theory` | `Iut` | 164 |
-| `algebraic-geometry` | `Iut` | 122 |
-| `langlands-automorphic` | `Iut` | 26 |
+| `formalized-papers-general` | `Iut` | 664 |
+| `number-theory` | `Iut` | 180 |
+| `algebraic-geometry` | `Iut` | 137 |
+| `langlands-automorphic` | `Iut` | 30 |
 | `algebra` | `Iut` | 22 |
 | `analysis` | `Iut` | 22 |
 | `combinatorics` | `Iut` | 11 |
 | `formalized-papers-general` | `scripts` | 6 |
+| `tactics-meta-infrastructure` | `Iut` | 5 |
 | `linear-representation` | `Iut` | 4 |
 | `formalized-papers-general` | `Root` | 3 |
 | `tensors-ml-gpu` | `Iut` | 3 |
 | `optimization-numerical` | `Iut` | 3 |
 | `formalized-papers-general` | `Comparator` | 2 |
 | `category-theory` | `Iut` | 2 |
-| `tactics-meta-infrastructure` | `Iut` | 2 |
+| `measure-dynamics` | `Iut` | 2 |
 | `combinatorics` | `Iut4Sec1` | 2 |
 | `formalized-papers-general` | `Iut4Sec1` | 2 |
-| `measure-dynamics` | `Iut` | 1 |
 | `number-theory` | `Iut4Sec1` | 1 |
 | `algebra` | `Iut4Sec1` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Iut/Abc/FunctionFieldSzpiro.lean`](https://github.com/lana-agents/iut/blob/c61eda8bf5175d0f9b0669afc7017ad427112433/Iut/Abc/FunctionFieldSzpiro.lean)
-- `algebra`: [`Iut/Arakelov/FractionalIdeal.lean`](https://github.com/lana-agents/iut/blob/c61eda8bf5175d0f9b0669afc7017ad427112433/Iut/Arakelov/FractionalIdeal.lean)
-- `algebra`: [`Iut/Concrete/LocalConstruct/LocalField.lean`](https://github.com/lana-agents/iut/blob/c61eda8bf5175d0f9b0669afc7017ad427112433/Iut/Concrete/LocalConstruct/LocalField.lean)
-- `algebraic-geometry`: [`Iut/EtaleTheta/CoverEtaleProof.lean`](https://github.com/lana-agents/iut/blob/c61eda8bf5175d0f9b0669afc7017ad427112433/Iut/EtaleTheta/CoverEtaleProof.lean)
-- `algebraic-geometry`: [`Iut/EtaleTheta/CurveDivisorAux.lean`](https://github.com/lana-agents/iut/blob/c61eda8bf5175d0f9b0669afc7017ad427112433/Iut/EtaleTheta/CurveDivisorAux.lean)
-- `algebraic-geometry`: [`Iut/EtaleTheta/CuspCount.lean`](https://github.com/lana-agents/iut/blob/c61eda8bf5175d0f9b0669afc7017ad427112433/Iut/EtaleTheta/CuspCount.lean)
-- `analysis`: [`Iut/AutHolomorphic/Basic.lean`](https://github.com/lana-agents/iut/blob/c61eda8bf5175d0f9b0669afc7017ad427112433/Iut/AutHolomorphic/Basic.lean)
-- `analysis`: [`Iut/AutHolomorphic/CAF.lean`](https://github.com/lana-agents/iut/blob/c61eda8bf5175d0f9b0669afc7017ad427112433/Iut/AutHolomorphic/CAF.lean)
-- `analysis`: [`Iut/AutHolomorphic/Cusp.lean`](https://github.com/lana-agents/iut/blob/c61eda8bf5175d0f9b0669afc7017ad427112433/Iut/AutHolomorphic/Cusp.lean)
-- `category-theory`: [`Iut/Frobenioid/Angular/Category.lean`](https://github.com/lana-agents/iut/blob/c61eda8bf5175d0f9b0669afc7017ad427112433/Iut/Frobenioid/Angular/Category.lean)
-- `category-theory`: [`Iut/Reconstruction/Local/AbelianZHat.lean`](https://github.com/lana-agents/iut/blob/c61eda8bf5175d0f9b0669afc7017ad427112433/Iut/Reconstruction/Local/AbelianZHat.lean)
-- `combinatorics`: [`Iut/Concrete/LocalConstruct/LatticeSandwich.lean`](https://github.com/lana-agents/iut/blob/c61eda8bf5175d0f9b0669afc7017ad427112433/Iut/Concrete/LocalConstruct/LatticeSandwich.lean)
-- `combinatorics`: [`Iut/Concrete/LocalConstruct/LogLattice.lean`](https://github.com/lana-agents/iut/blob/c61eda8bf5175d0f9b0669afc7017ad427112433/Iut/Concrete/LocalConstruct/LogLattice.lean)
-- `combinatorics`: [`Iut/Concrete/LocalConstruct/Prop14Lattice.lean`](https://github.com/lana-agents/iut/blob/c61eda8bf5175d0f9b0669afc7017ad427112433/Iut/Concrete/LocalConstruct/Prop14Lattice.lean)
-- `formalized-papers-general`: [`CheckDecls.lean`](https://github.com/lana-agents/iut/blob/c61eda8bf5175d0f9b0669afc7017ad427112433/CheckDecls.lean)
-- `formalized-papers-general`: [`Comparator/Challenge.lean`](https://github.com/lana-agents/iut/blob/c61eda8bf5175d0f9b0669afc7017ad427112433/Comparator/Challenge.lean)
-- `formalized-papers-general`: [`Comparator/Solution.lean`](https://github.com/lana-agents/iut/blob/c61eda8bf5175d0f9b0669afc7017ad427112433/Comparator/Solution.lean)
-- `langlands-automorphic`: [`Iut/Anabelian/AdicCompletion.lean`](https://github.com/lana-agents/iut/blob/c61eda8bf5175d0f9b0669afc7017ad427112433/Iut/Anabelian/AdicCompletion.lean)
+- `algebra`: [`Iut/Abc/FunctionFieldSzpiro.lean`](https://github.com/lana-agents/iut/blob/22117d6ce9247680c3b14ade9bfbb5b8a9dc0410/Iut/Abc/FunctionFieldSzpiro.lean)
+- `algebra`: [`Iut/Arakelov/FractionalIdeal.lean`](https://github.com/lana-agents/iut/blob/22117d6ce9247680c3b14ade9bfbb5b8a9dc0410/Iut/Arakelov/FractionalIdeal.lean)
+- `algebra`: [`Iut/Concrete/LocalConstruct/LocalField.lean`](https://github.com/lana-agents/iut/blob/22117d6ce9247680c3b14ade9bfbb5b8a9dc0410/Iut/Concrete/LocalConstruct/LocalField.lean)
+- `algebraic-geometry`: [`Iut/EtaleTheta/CoverEtaleProof.lean`](https://github.com/lana-agents/iut/blob/22117d6ce9247680c3b14ade9bfbb5b8a9dc0410/Iut/EtaleTheta/CoverEtaleProof.lean)
+- `algebraic-geometry`: [`Iut/EtaleTheta/CurveDivisorAux.lean`](https://github.com/lana-agents/iut/blob/22117d6ce9247680c3b14ade9bfbb5b8a9dc0410/Iut/EtaleTheta/CurveDivisorAux.lean)
+- `algebraic-geometry`: [`Iut/EtaleTheta/CuspCount.lean`](https://github.com/lana-agents/iut/blob/22117d6ce9247680c3b14ade9bfbb5b8a9dc0410/Iut/EtaleTheta/CuspCount.lean)
+- `analysis`: [`Iut/AutHolomorphic/Basic.lean`](https://github.com/lana-agents/iut/blob/22117d6ce9247680c3b14ade9bfbb5b8a9dc0410/Iut/AutHolomorphic/Basic.lean)
+- `analysis`: [`Iut/AutHolomorphic/CAF.lean`](https://github.com/lana-agents/iut/blob/22117d6ce9247680c3b14ade9bfbb5b8a9dc0410/Iut/AutHolomorphic/CAF.lean)
+- `analysis`: [`Iut/AutHolomorphic/Cusp.lean`](https://github.com/lana-agents/iut/blob/22117d6ce9247680c3b14ade9bfbb5b8a9dc0410/Iut/AutHolomorphic/Cusp.lean)
+- `category-theory`: [`Iut/Frobenioid/Angular/Category.lean`](https://github.com/lana-agents/iut/blob/22117d6ce9247680c3b14ade9bfbb5b8a9dc0410/Iut/Frobenioid/Angular/Category.lean)
+- `category-theory`: [`Iut/Reconstruction/Local/AbelianZHat.lean`](https://github.com/lana-agents/iut/blob/22117d6ce9247680c3b14ade9bfbb5b8a9dc0410/Iut/Reconstruction/Local/AbelianZHat.lean)
+- `combinatorics`: [`Iut/Concrete/LocalConstruct/LatticeSandwich.lean`](https://github.com/lana-agents/iut/blob/22117d6ce9247680c3b14ade9bfbb5b8a9dc0410/Iut/Concrete/LocalConstruct/LatticeSandwich.lean)
+- `combinatorics`: [`Iut/Concrete/LocalConstruct/LogLattice.lean`](https://github.com/lana-agents/iut/blob/22117d6ce9247680c3b14ade9bfbb5b8a9dc0410/Iut/Concrete/LocalConstruct/LogLattice.lean)
+- `combinatorics`: [`Iut/Concrete/LocalConstruct/Prop14Lattice.lean`](https://github.com/lana-agents/iut/blob/22117d6ce9247680c3b14ade9bfbb5b8a9dc0410/Iut/Concrete/LocalConstruct/Prop14Lattice.lean)
+- `formalized-papers-general`: [`CheckDecls.lean`](https://github.com/lana-agents/iut/blob/22117d6ce9247680c3b14ade9bfbb5b8a9dc0410/CheckDecls.lean)
+- `formalized-papers-general`: [`Comparator/Challenge.lean`](https://github.com/lana-agents/iut/blob/22117d6ce9247680c3b14ade9bfbb5b8a9dc0410/Comparator/Challenge.lean)
+- `formalized-papers-general`: [`Comparator/Solution.lean`](https://github.com/lana-agents/iut/blob/22117d6ce9247680c3b14ade9bfbb5b8a9dc0410/Comparator/Solution.lean)
+- `langlands-automorphic`: [`Iut/Anabelian/AdicCompletion.lean`](https://github.com/lana-agents/iut/blob/22117d6ce9247680c3b14ade9bfbb5b8a9dc0410/Iut/Anabelian/AdicCompletion.lean)

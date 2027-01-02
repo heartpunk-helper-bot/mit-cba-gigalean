@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9794bb3fa1e5654324c91a69db8149cf6b4365f3`
 - **Formal Proof Files:** `911` (out of `1,738` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/anoma__geb.jsonl.gz` (11.0 KB)
-- **Upstream Git Size:** `51.51 MB` | **Stars:** `40` | **License:** `GPL-3.0`
+- **Upstream Git Size:** `51.55 MB` | **Stars:** `40` | **License:** `GPL-3.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T23:58:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

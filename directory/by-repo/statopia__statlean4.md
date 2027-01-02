@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `dd2c4bbc72b7c643e62985d77c84755b31aec9f5`
 - **Formal Proof Files:** `227` (out of `246` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/statopia__statlean4.jsonl.gz` (3.8 KB)
-- **Upstream Git Size:** `34.32 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Upstream Git Size:** `34.32 MB` | **Stars:** `6` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2026-05-17T13:53:54Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
