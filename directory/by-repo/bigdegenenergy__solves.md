@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/bigdegenenergy/solves
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `361e1adcacbd343698fa2ce8ee04ce3bcee68350`
-- **Formal Proof Files:** `11,493` (out of `11,540` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/bigdegenenergy__solves.jsonl.gz` (87.9 KB)
-- **Upstream Git Size:** `517.02 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:45:12Z`
+- **Pinned Commit (`main`):** `16013834dacec97f6ca5634f7d7c9ef7ab6495f7`
+- **Formal Proof Files:** `14,273` (out of `14,320` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/bigdegenenergy__solves.jsonl.gz` (107.5 KB)
+- **Upstream Git Size:** `886.28 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T00:45:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,12 +18,12 @@ python3 scripts/gigalean.py fetch bigdegenenergy/solves --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 6,313 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 4,939 |
-| [`number-theory`](../by-domain/number-theory.md) | 174 |
-| [`analysis`](../by-domain/analysis.md) | 29 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 7,213 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 6,800 |
+| [`number-theory`](../by-domain/number-theory.md) | 189 |
+| [`analysis`](../by-domain/analysis.md) | 30 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 18 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 7 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 10 |
 | [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 3 |
 | [`langlands-automorphic`](../by-domain/langlands-automorphic.md) | 2 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 2 |
@@ -36,12 +36,12 @@ python3 scripts/gigalean.py fetch bigdegenenergy/solves --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `proofs` | 5,848 |
-| `combinatorics` | `proofs` | 4,939 |
-| `number-theory` | `proofs` | 128 |
-| `number-theory` | `arXiv:2107.12475` | 46 |
+| `combinatorics` | `proofs` | 7,213 |
+| `formalized-papers-general` | `proofs` | 6,318 |
+| `number-theory` | `proofs` | 142 |
+| `number-theory` | `arXiv:2107.12475` | 47 |
 | `formalized-papers-general` | `arXiv:2009.08622` | 33 |
-| `analysis` | `proofs` | 29 |
+| `analysis` | `proofs` | 30 |
 | `formalized-papers-general` | `arXiv:0805.3777` | 25 |
 | `formalized-papers-general` | `arXiv:2607.05739` | 25 |
 | `formalized-papers-general` | `arXiv:2607.06396` | 24 |
@@ -50,30 +50,30 @@ python3 scripts/gigalean.py fetch bigdegenenergy/solves --dest .cache/checkouts
 | `formalized-papers-general` | `arXiv:2607.08366` | 12 |
 | `theoretical-physics-quantum-gravity` | `arXiv:2607.27197` | 12 |
 | `formalized-papers-general` | `arXiv:2511.05603` | 12 |
+| `geometry-topology` | `proofs` | 10 |
 | `formalized-papers-general` | `arXiv:2608.27058` | 10 |
 | `formalized-papers-general` | `arXiv:2411.07234` | 7 |
-| `geometry-topology` | `proofs` | 7 |
 | `formalized-papers-general` | `arXiv:1601.03081` | 6 |
 | `formalized-papers-general` | `arXiv:2501.03234` | 6 |
 | `theoretical-physics-quantum-gravity` | `proofs` | 6 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`proofs/aist-complex-grothendieck-constant.R2.H1.lean`](https://github.com/bigdegenenergy/solves/blob/361e1adcacbd343698fa2ce8ee04ce3bcee68350/proofs/aist-complex-grothendieck-constant.R2.H1.lean)
-- `algebraic-geometry`: [`proofs/wp-monomial-conjecture-on-noetherian-local-rings.R2.H1.lean`](https://github.com/bigdegenenergy/solves/blob/361e1adcacbd343698fa2ce8ee04ce3bcee68350/proofs/wp-monomial-conjecture-on-noetherian-local-rings.R2.H1.lean)
-- `algebraic-geometry`: [`proofs/wp-varieties.R3.H2.lean`](https://github.com/bigdegenenergy/solves/blob/361e1adcacbd343698fa2ce8ee04ce3bcee68350/proofs/wp-varieties.R3.H2.lean)
-- `analysis`: [`proofs/HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H1.lean`](https://github.com/bigdegenenergy/solves/blob/361e1adcacbd343698fa2ce8ee04ce3bcee68350/proofs/HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H1.lean)
-- `analysis`: [`proofs/HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H2.R1.H1.lean`](https://github.com/bigdegenenergy/solves/blob/361e1adcacbd343698fa2ce8ee04ce3bcee68350/proofs/HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H2.R1.H1.lean)
-- `analysis`: [`proofs/HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H2.R1.H2.lean`](https://github.com/bigdegenenergy/solves/blob/361e1adcacbd343698fa2ce8ee04ce3bcee68350/proofs/HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H2.R1.H2.lean)
-- `category-theory`: [`proofs/Green31.green_31.variants.abelian.R3.H1.lean`](https://github.com/bigdegenenergy/solves/blob/361e1adcacbd343698fa2ce8ee04ce3bcee68350/proofs/Green31.green_31.variants.abelian.R3.H1.lean)
-- `combinatorics`: [`proofs/Erdos100.erdos_100.variants.strong.R1.H2.R1.H1.R1.H1.lean`](https://github.com/bigdegenenergy/solves/blob/361e1adcacbd343698fa2ce8ee04ce3bcee68350/proofs/Erdos100.erdos_100.variants.strong.R1.H2.R1.H1.R1.H1.lean)
-- `combinatorics`: [`proofs/Erdos100.erdos_100.variants.strong.R1.H2.R1.H1.R1.H2.lean`](https://github.com/bigdegenenergy/solves/blob/361e1adcacbd343698fa2ce8ee04ce3bcee68350/proofs/Erdos100.erdos_100.variants.strong.R1.H2.R1.H1.R1.H2.lean)
-- `combinatorics`: [`proofs/Erdos100.erdos_100.variants.strong.R1.H2.R1.H1.R1.H3.R1.H1.lean`](https://github.com/bigdegenenergy/solves/blob/361e1adcacbd343698fa2ce8ee04ce3bcee68350/proofs/Erdos100.erdos_100.variants.strong.R1.H2.R1.H1.R1.H3.R1.H1.lean)
-- `computer-science-verification`: [`proofs/wp-is-every-reversible-cellular-automaton-in-three-or-more-dimensions-locally-rever.R1.H1.lean`](https://github.com/bigdegenenergy/solves/blob/361e1adcacbd343698fa2ce8ee04ce3bcee68350/proofs/wp-is-every-reversible-cellular-automaton-in-three-or-more-dimensions-locally-rever.R1.H1.lean)
-- `formalized-papers-general`: [`proofs/ABC.abc.R1.H2.R2.H3.R1.H1.lean`](https://github.com/bigdegenenergy/solves/blob/361e1adcacbd343698fa2ce8ee04ce3bcee68350/proofs/ABC.abc.R1.H2.R2.H3.R1.H1.lean)
-- `formalized-papers-general`: [`proofs/AgrawalConjecture.agrawal_conjecture.variants.popovych.R2.H1.lean`](https://github.com/bigdegenenergy/solves/blob/361e1adcacbd343698fa2ce8ee04ce3bcee68350/proofs/AgrawalConjecture.agrawal_conjecture.variants.popovych.R2.H1.lean)
-- `formalized-papers-general`: [`proofs/AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1.lean`](https://github.com/bigdegenenergy/solves/blob/361e1adcacbd343698fa2ce8ee04ce3bcee68350/proofs/AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1.lean)
-- `geometry-topology`: [`proofs/g-dmn-metric-regularity.R1.H1.lean`](https://github.com/bigdegenenergy/solves/blob/361e1adcacbd343698fa2ce8ee04ce3bcee68350/proofs/g-dmn-metric-regularity.R1.H1.lean)
-- `geometry-topology`: [`proofs/opg-unsolvability-of-word-problem-for-2-knot-complements.R1.H2.R1.H2.R1.H2.R1.H1.lean`](https://github.com/bigdegenenergy/solves/blob/361e1adcacbd343698fa2ce8ee04ce3bcee68350/proofs/opg-unsolvability-of-word-problem-for-2-knot-complements.R1.H2.R1.H2.R1.H2.R1.H1.lean)
-- `geometry-topology`: [`proofs/opg-unsolvability-of-word-problem-for-2-knot-complements.R1.H2.R1.H2.R1.H2.R1.H2.lean`](https://github.com/bigdegenenergy/solves/blob/361e1adcacbd343698fa2ce8ee04ce3bcee68350/proofs/opg-unsolvability-of-word-problem-for-2-knot-complements.R1.H2.R1.H2.R1.H2.R1.H2.lean)
-- `langlands-automorphic`: [`proofs/wp-generalized-riemann-hypothesis-for-selberg-class.R2.H1.lean`](https://github.com/bigdegenenergy/solves/blob/361e1adcacbd343698fa2ce8ee04ce3bcee68350/proofs/wp-generalized-riemann-hypothesis-for-selberg-class.R2.H1.lean)
+- `algebraic-geometry`: [`proofs/aist-complex-grothendieck-constant.R2.H1.lean`](https://github.com/bigdegenenergy/solves/blob/16013834dacec97f6ca5634f7d7c9ef7ab6495f7/proofs/aist-complex-grothendieck-constant.R2.H1.lean)
+- `algebraic-geometry`: [`proofs/wp-monomial-conjecture-on-noetherian-local-rings.R2.H1.lean`](https://github.com/bigdegenenergy/solves/blob/16013834dacec97f6ca5634f7d7c9ef7ab6495f7/proofs/wp-monomial-conjecture-on-noetherian-local-rings.R2.H1.lean)
+- `algebraic-geometry`: [`proofs/wp-varieties.R3.H2.lean`](https://github.com/bigdegenenergy/solves/blob/16013834dacec97f6ca5634f7d7c9ef7ab6495f7/proofs/wp-varieties.R3.H2.lean)
+- `analysis`: [`proofs/HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H1.lean`](https://github.com/bigdegenenergy/solves/blob/16013834dacec97f6ca5634f7d7c9ef7ab6495f7/proofs/HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H1.lean)
+- `analysis`: [`proofs/HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H2.R1.H1.lean`](https://github.com/bigdegenenergy/solves/blob/16013834dacec97f6ca5634f7d7c9ef7ab6495f7/proofs/HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H2.R1.H1.lean)
+- `analysis`: [`proofs/HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H2.R1.H2.lean`](https://github.com/bigdegenenergy/solves/blob/16013834dacec97f6ca5634f7d7c9ef7ab6495f7/proofs/HardyLittlewood.second_hardy_littlewood_conjecture.R1.H2.R1.H2.R1.H2.R1.H2.lean)
+- `category-theory`: [`proofs/Green31.green_31.variants.abelian.R3.H1.lean`](https://github.com/bigdegenenergy/solves/blob/16013834dacec97f6ca5634f7d7c9ef7ab6495f7/proofs/Green31.green_31.variants.abelian.R3.H1.lean)
+- `combinatorics`: [`proofs/Erdos100.erdos_100.variants.strong.R1.H2.R1.H1.R1.H1.lean`](https://github.com/bigdegenenergy/solves/blob/16013834dacec97f6ca5634f7d7c9ef7ab6495f7/proofs/Erdos100.erdos_100.variants.strong.R1.H2.R1.H1.R1.H1.lean)
+- `combinatorics`: [`proofs/Erdos100.erdos_100.variants.strong.R1.H2.R1.H1.R1.H2.lean`](https://github.com/bigdegenenergy/solves/blob/16013834dacec97f6ca5634f7d7c9ef7ab6495f7/proofs/Erdos100.erdos_100.variants.strong.R1.H2.R1.H1.R1.H2.lean)
+- `combinatorics`: [`proofs/Erdos100.erdos_100.variants.strong.R1.H2.R1.H1.R1.H3.R1.H1.lean`](https://github.com/bigdegenenergy/solves/blob/16013834dacec97f6ca5634f7d7c9ef7ab6495f7/proofs/Erdos100.erdos_100.variants.strong.R1.H2.R1.H1.R1.H3.R1.H1.lean)
+- `computer-science-verification`: [`proofs/wp-is-every-reversible-cellular-automaton-in-three-or-more-dimensions-locally-rever.R1.H1.lean`](https://github.com/bigdegenenergy/solves/blob/16013834dacec97f6ca5634f7d7c9ef7ab6495f7/proofs/wp-is-every-reversible-cellular-automaton-in-three-or-more-dimensions-locally-rever.R1.H1.lean)
+- `formalized-papers-general`: [`proofs/ABC.abc.R1.H2.R2.H3.R1.H1.lean`](https://github.com/bigdegenenergy/solves/blob/16013834dacec97f6ca5634f7d7c9ef7ab6495f7/proofs/ABC.abc.R1.H2.R2.H3.R1.H1.lean)
+- `formalized-papers-general`: [`proofs/AgrawalConjecture.agrawal_conjecture.variants.popovych.R2.H1.lean`](https://github.com/bigdegenenergy/solves/blob/16013834dacec97f6ca5634f7d7c9ef7ab6495f7/proofs/AgrawalConjecture.agrawal_conjecture.variants.popovych.R2.H1.lean)
+- `formalized-papers-general`: [`proofs/AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1.lean`](https://github.com/bigdegenenergy/solves/blob/16013834dacec97f6ca5634f7d7c9ef7ab6495f7/proofs/AlspachConjecture.alspach_conjecture.variants.oberwolfach.R2.H1.lean)
+- `geometry-topology`: [`proofs/WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H3.R1.H3.R1.H1.lean`](https://github.com/bigdegenenergy/solves/blob/16013834dacec97f6ca5634f7d7c9ef7ab6495f7/proofs/WeierstrassCurve.Affine.NumberField.weakBSD.R3.H3.R3.H3.R1.H3.R1.H1.lean)
+- `geometry-topology`: [`proofs/WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R1.H3.R3.H3.R2.H1.R1.H1.lean`](https://github.com/bigdegenenergy/solves/blob/16013834dacec97f6ca5634f7d7c9ef7ab6495f7/proofs/WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R1.H3.R3.H3.R2.H1.R1.H1.lean)
+- `geometry-topology`: [`proofs/g-dmn-metric-regularity.R1.H1.lean`](https://github.com/bigdegenenergy/solves/blob/16013834dacec97f6ca5634f7d7c9ef7ab6495f7/proofs/g-dmn-metric-regularity.R1.H1.lean)
+- `langlands-automorphic`: [`proofs/wp-generalized-riemann-hypothesis-for-selberg-class.R2.H1.lean`](https://github.com/bigdegenenergy/solves/blob/16013834dacec97f6ca5634f7d7c9ef7ab6495f7/proofs/wp-generalized-riemann-hypothesis-for-selberg-class.R2.H1.lean)

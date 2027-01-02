@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `cf0904e34a7c146a9f312f601e3707dca4a87697`
 - **Formal Proof Files:** `855` (out of `954` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xiyin137__OSreconstruction.jsonl.gz` (13.4 KB)
-- **Upstream Git Size:** `20.74 MB` | **Stars:** `15` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `20.74 MB` | **Stars:** `16` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-03T04:24:21Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 

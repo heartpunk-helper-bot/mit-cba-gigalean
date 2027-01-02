@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `96fddfbc260ae200ef2796ad1af672c6315b38c1`
 - **Formal Proof Files:** `1,052` (out of `2,000` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LFDT-Nightstream__SuperNeo-deprecated.jsonl.gz` (13.5 KB)
-- **Upstream Git Size:** `515.15 MB` | **Stars:** `42` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `515.15 MB` | **Stars:** `41` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-03T20:55:40Z`
 - **Notes:** Auto-discovered via daily GitHub Lean 4 ecosystem sweep.
 
