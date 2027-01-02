@@ -1,13 +1,13 @@
 # carlok/openai-math-v436-four-exp
 
 - **Upstream URL:** https://github.com/carlok/openai-math-v436-four-exp
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `3bb0872f83a7bba389ef0c916a871212cde12fdd`
 - **Formal Proof Files:** `5,988` (out of `6,013` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/carlok__openai-math-v436-four-exp.jsonl.gz` (62.3 KB)
 - **Upstream Git Size:** `17.85 MB` | **Stars:** `0` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T19:39:30Z`
-- **Notes:** Port of openai/math (OpenAI, Apache-2.0) to Lean v4.36.0. The files under `OAI/` are OpenAI's; `OAIDiazBridge/` is by carlok.
+- **Notes:** Port of openai/math (OpenAI, Apache-2.0) to Lean v4.36.0. The files under OAI/ are OpenAI's; OAIDiazBridge/ is by carlok.
 
 ## Agent Commands
 ```bash
