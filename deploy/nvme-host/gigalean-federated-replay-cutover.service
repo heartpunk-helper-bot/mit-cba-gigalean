@@ -1,0 +1,11 @@
+[Unit]
+Description=GigaLean Unattended Post-Backfill Federated Replay Cutover (self-disables once live)
+After=network-online.target docker.service gigalean-t0-replay.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+WorkingDirectory=/opt/gigalean
+ExecStart=/usr/bin/env bash /opt/gigalean/deploy/nvme-host/enable_federated_replay.sh --auto-cutover
+Nice=10

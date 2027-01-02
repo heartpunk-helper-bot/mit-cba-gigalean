@@ -1,0 +1,11 @@
+[Unit]
+Description=Poll every 5 min on gigalean-api-host until Spot backfill drains, then cut over federated T0 replay once
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=5min
+AccuracySec=15s
+Unit=gigalean-federated-replay-cutover.service
+
+[Install]
+WantedBy=timers.target
