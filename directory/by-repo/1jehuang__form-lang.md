@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/1jehuang/form-lang
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `9177c9e9b2d9877147872bd85fa4fd8a9086b282`
-- **Formal Proof Files:** `5,588` (out of `17,138` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `ad866eea4a8319b857044d5903b44d770d2b7b06`
+- **Formal Proof Files:** `5,588` (out of `18,178` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/1jehuang__form-lang.jsonl.gz` (49.3 KB)
-- **Upstream Git Size:** `48.83 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T20:07:52Z`
+- **Upstream Git Size:** `56.09 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T12:36:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -58,21 +58,21 @@ python3 scripts/gigalean.py fetch 1jehuang/form-lang --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`FormLang/Architecture/ServicePilotIretFields.lean`](https://github.com/1jehuang/form-lang/blob/9177c9e9b2d9877147872bd85fa4fd8a9086b282/FormLang/Architecture/ServicePilotIretFields.lean)
-- `algebra`: [`FormLang/Architecture/ServicePlatformFrontFields.lean`](https://github.com/1jehuang/form-lang/blob/9177c9e9b2d9877147872bd85fa4fd8a9086b282/FormLang/Architecture/ServicePlatformFrontFields.lean)
-- `algebra`: [`FormLang/Architecture/ServiceResidentDoneField.lean`](https://github.com/1jehuang/form-lang/blob/9177c9e9b2d9877147872bd85fa4fd8a9086b282/FormLang/Architecture/ServiceResidentDoneField.lean)
-- `combinatorics`: [`FormLang/Machine/DepthGraph.lean`](https://github.com/1jehuang/form-lang/blob/9177c9e9b2d9877147872bd85fa4fd8a9086b282/FormLang/Machine/DepthGraph.lean)
-- `combinatorics`: [`FormLang/Stage2/TermHeapGraph.lean`](https://github.com/1jehuang/form-lang/blob/9177c9e9b2d9877147872bd85fa4fd8a9086b282/FormLang/Stage2/TermHeapGraph.lean)
-- `computer-science-verification`: [`Audit.lean`](https://github.com/1jehuang/form-lang/blob/9177c9e9b2d9877147872bd85fa4fd8a9086b282/Audit.lean)
-- `computer-science-verification`: [`FormLang.lean`](https://github.com/1jehuang/form-lang/blob/9177c9e9b2d9877147872bd85fa4fd8a9086b282/FormLang.lean)
-- `computer-science-verification`: [`FormLang/Architecture.lean`](https://github.com/1jehuang/form-lang/blob/9177c9e9b2d9877147872bd85fa4fd8a9086b282/FormLang/Architecture.lean)
-- `geometry-topology`: [`FormLang/Experiments/Utf8Affine.lean`](https://github.com/1jehuang/form-lang/blob/9177c9e9b2d9877147872bd85fa4fd8a9086b282/FormLang/Experiments/Utf8Affine.lean)
-- `geometry-topology`: [`FormLang/Stage2/AffineCheck.lean`](https://github.com/1jehuang/form-lang/blob/9177c9e9b2d9877147872bd85fa4fd8a9086b282/FormLang/Stage2/AffineCheck.lean)
-- `geometry-topology`: [`FormLang/Stage2/AffineGuest.lean`](https://github.com/1jehuang/form-lang/blob/9177c9e9b2d9877147872bd85fa4fd8a9086b282/FormLang/Stage2/AffineGuest.lean)
-- `hardware-circuits-zk`: [`FormLang/Architecture/Lookup.lean`](https://github.com/1jehuang/form-lang/blob/9177c9e9b2d9877147872bd85fa4fd8a9086b282/FormLang/Architecture/Lookup.lean)
-- `hardware-circuits-zk`: [`FormLang/Architecture/ServicePlatformInstallLookup.lean`](https://github.com/1jehuang/form-lang/blob/9177c9e9b2d9877147872bd85fa4fd8a9086b282/FormLang/Architecture/ServicePlatformInstallLookup.lean)
-- `hardware-circuits-zk`: [`FormLang/Architecture/ServiceResidentInterleaveLatch.lean`](https://github.com/1jehuang/form-lang/blob/9177c9e9b2d9877147872bd85fa4fd8a9086b282/FormLang/Architecture/ServiceResidentInterleaveLatch.lean)
-- `information-game-theory`: [`FormLang/Experiments/MyersHamming.lean`](https://github.com/1jehuang/form-lang/blob/9177c9e9b2d9877147872bd85fa4fd8a9086b282/FormLang/Experiments/MyersHamming.lean)
-- `information-game-theory`: [`FormLang/Machine/RawEntropy.lean`](https://github.com/1jehuang/form-lang/blob/9177c9e9b2d9877147872bd85fa4fd8a9086b282/FormLang/Machine/RawEntropy.lean)
-- `information-game-theory`: [`FormLang/Stage2/RegisterGuestExprCapacity.lean`](https://github.com/1jehuang/form-lang/blob/9177c9e9b2d9877147872bd85fa4fd8a9086b282/FormLang/Stage2/RegisterGuestExprCapacity.lean)
-- `linear-representation`: [`FormLang/Architecture/ServicePilotProbeSpin.lean`](https://github.com/1jehuang/form-lang/blob/9177c9e9b2d9877147872bd85fa4fd8a9086b282/FormLang/Architecture/ServicePilotProbeSpin.lean)
+- `algebra`: [`FormLang/Architecture/ServicePilotIretFields.lean`](https://github.com/1jehuang/form-lang/blob/ad866eea4a8319b857044d5903b44d770d2b7b06/FormLang/Architecture/ServicePilotIretFields.lean)
+- `algebra`: [`FormLang/Architecture/ServicePlatformFrontFields.lean`](https://github.com/1jehuang/form-lang/blob/ad866eea4a8319b857044d5903b44d770d2b7b06/FormLang/Architecture/ServicePlatformFrontFields.lean)
+- `algebra`: [`FormLang/Architecture/ServiceResidentDoneField.lean`](https://github.com/1jehuang/form-lang/blob/ad866eea4a8319b857044d5903b44d770d2b7b06/FormLang/Architecture/ServiceResidentDoneField.lean)
+- `combinatorics`: [`FormLang/Machine/DepthGraph.lean`](https://github.com/1jehuang/form-lang/blob/ad866eea4a8319b857044d5903b44d770d2b7b06/FormLang/Machine/DepthGraph.lean)
+- `combinatorics`: [`FormLang/Stage2/TermHeapGraph.lean`](https://github.com/1jehuang/form-lang/blob/ad866eea4a8319b857044d5903b44d770d2b7b06/FormLang/Stage2/TermHeapGraph.lean)
+- `computer-science-verification`: [`Audit.lean`](https://github.com/1jehuang/form-lang/blob/ad866eea4a8319b857044d5903b44d770d2b7b06/Audit.lean)
+- `computer-science-verification`: [`FormLang.lean`](https://github.com/1jehuang/form-lang/blob/ad866eea4a8319b857044d5903b44d770d2b7b06/FormLang.lean)
+- `computer-science-verification`: [`FormLang/Architecture.lean`](https://github.com/1jehuang/form-lang/blob/ad866eea4a8319b857044d5903b44d770d2b7b06/FormLang/Architecture.lean)
+- `geometry-topology`: [`FormLang/Experiments/Utf8Affine.lean`](https://github.com/1jehuang/form-lang/blob/ad866eea4a8319b857044d5903b44d770d2b7b06/FormLang/Experiments/Utf8Affine.lean)
+- `geometry-topology`: [`FormLang/Stage2/AffineCheck.lean`](https://github.com/1jehuang/form-lang/blob/ad866eea4a8319b857044d5903b44d770d2b7b06/FormLang/Stage2/AffineCheck.lean)
+- `geometry-topology`: [`FormLang/Stage2/AffineGuest.lean`](https://github.com/1jehuang/form-lang/blob/ad866eea4a8319b857044d5903b44d770d2b7b06/FormLang/Stage2/AffineGuest.lean)
+- `hardware-circuits-zk`: [`FormLang/Architecture/Lookup.lean`](https://github.com/1jehuang/form-lang/blob/ad866eea4a8319b857044d5903b44d770d2b7b06/FormLang/Architecture/Lookup.lean)
+- `hardware-circuits-zk`: [`FormLang/Architecture/ServicePlatformInstallLookup.lean`](https://github.com/1jehuang/form-lang/blob/ad866eea4a8319b857044d5903b44d770d2b7b06/FormLang/Architecture/ServicePlatformInstallLookup.lean)
+- `hardware-circuits-zk`: [`FormLang/Architecture/ServiceResidentInterleaveLatch.lean`](https://github.com/1jehuang/form-lang/blob/ad866eea4a8319b857044d5903b44d770d2b7b06/FormLang/Architecture/ServiceResidentInterleaveLatch.lean)
+- `information-game-theory`: [`FormLang/Experiments/MyersHamming.lean`](https://github.com/1jehuang/form-lang/blob/ad866eea4a8319b857044d5903b44d770d2b7b06/FormLang/Experiments/MyersHamming.lean)
+- `information-game-theory`: [`FormLang/Machine/RawEntropy.lean`](https://github.com/1jehuang/form-lang/blob/ad866eea4a8319b857044d5903b44d770d2b7b06/FormLang/Machine/RawEntropy.lean)
+- `information-game-theory`: [`FormLang/Stage2/RegisterGuestExprCapacity.lean`](https://github.com/1jehuang/form-lang/blob/ad866eea4a8319b857044d5903b44d770d2b7b06/FormLang/Stage2/RegisterGuestExprCapacity.lean)
+- `linear-representation`: [`FormLang/Architecture/ServicePilotProbeSpin.lean`](https://github.com/1jehuang/form-lang/blob/ad866eea4a8319b857044d5903b44d770d2b7b06/FormLang/Architecture/ServicePilotProbeSpin.lean)

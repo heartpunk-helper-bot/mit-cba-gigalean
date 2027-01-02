@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `13cdcc0b53a4752591d412c2d183b41b57d7e089`
-- **Formal Proof Files:** `1,146` (out of `3,416` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/DakeBU__Auto-Bandit-RL-Proof-In-Sleep.jsonl.gz` (15.4 KB)
-- **Upstream Git Size:** `356.01 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-28T13:12:43Z`
+- **Pinned Commit (`main`):** `1d3e7832cddecca7dd93f0db34b3cbfc4aebf91d`
+- **Formal Proof Files:** `3,184` (out of `8,483` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/DakeBU__Auto-Bandit-RL-Proof-In-Sleep.jsonl.gz` (37.0 KB)
+- **Upstream Git Size:** `371.56 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2027-01-01T06:20:50Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,58 +18,63 @@ python3 scripts/gigalean.py fetch DakeBU/Auto-Bandit-RL-Proof-In-Sleep --dest .c
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 733 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 229 |
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 106 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 44 |
-| [`number-theory`](../by-domain/number-theory.md) | 16 |
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 7 |
-| [`information-game-theory`](../by-domain/information-game-theory.md) | 6 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 3 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 1 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 2,660 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 233 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 140 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 45 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 29 |
+| [`number-theory`](../by-domain/number-theory.md) | 26 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 17 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 10 |
+| [`analysis`](../by-domain/analysis.md) | 6 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 6 |
+| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 6 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 3 |
+| [`algebra`](../by-domain/algebra.md) | 1 |
+| [`logic-foundations`](../by-domain/logic-foundations.md) | 1 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `optimization-numerical` | `BanditRLProof` | 539 |
-| `computer-science-verification` | `BanditRLProof` | 226 |
-| `optimization-numerical` | `Tests` | 170 |
-| `probability-statistics` | `BanditRLProof` | 98 |
-| `theoretical-physics-quantum-gravity` | `BanditRLProof` | 33 |
+| `optimization-numerical` | `BanditRLProof` | 1,532 |
+| `optimization-numerical` | `Tests` | 1,104 |
+| `computer-science-verification` | `BanditRLProof` | 228 |
+| `probability-statistics` | `BanditRLProof` | 115 |
+| `theoretical-physics-quantum-gravity` | `BanditRLProof` | 34 |
+| `probability-statistics` | `Tests` | 23 |
+| `tensors-ml-gpu` | `BanditRLProof` | 18 |
+| `geometry-topology` | `Tests` | 17 |
+| `number-theory` | `BanditRLProof` | 15 |
 | `optimization-numerical` | `runs` | 15 |
 | `theoretical-physics-quantum-gravity` | `Tests` | 11 |
-| `number-theory` | `BanditRLProof` | 10 |
-| `tensors-ml-gpu` | `BanditRLProof` | 7 |
-| `probability-statistics` | `Tests` | 6 |
-| `information-game-theory` | `Tests` | 6 |
-| `number-theory` | `Tests` | 6 |
+| `tensors-ml-gpu` | `Tests` | 11 |
+| `number-theory` | `Tests` | 11 |
+| `information-game-theory` | `Tests` | 10 |
+| `measure-dynamics` | `Tests` | 6 |
+| `analysis` | `Tests` | 6 |
+| `linear-representation` | `Tests` | 6 |
+| `computer-science-verification` | `Tests` | 5 |
 | `optimization-numerical` | `Root` | 3 |
-| `geometry-topology` | `Tests` | 3 |
-| `computer-science-verification` | `Tests` | 3 |
 | `optimization-numerical` | `benchmarks` | 2 |
-| `tactics-meta-infrastructure` | `benchmarks` | 1 |
-| `optimization-numerical` | `docs` | 1 |
-| `optimization-numerical` | `evaluation` | 1 |
-| `probability-statistics` | `proof-attempts` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`tools/ProofGraphExport.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/13cdcc0b53a4752591d412c2d183b41b57d7e089/tools/ProofGraphExport.lean)
-- `computer-science-verification`: [`BanditRLProof/Algorithms/ArmStreamPolicy.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/13cdcc0b53a4752591d412c2d183b41b57d7e089/BanditRLProof/Algorithms/ArmStreamPolicy.lean)
-- `computer-science-verification`: [`BanditRLProof/Algorithms/CUCBActualReward.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/13cdcc0b53a4752591d412c2d183b41b57d7e089/BanditRLProof/Algorithms/CUCBActualReward.lean)
-- `computer-science-verification`: [`BanditRLProof/Algorithms/CUCBCharge.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/13cdcc0b53a4752591d412c2d183b41b57d7e089/BanditRLProof/Algorithms/CUCBCharge.lean)
-- `geometry-topology`: [`Tests/CurvatureNoiseGapGeometry.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/13cdcc0b53a4752591d412c2d183b41b57d7e089/Tests/CurvatureNoiseGapGeometry.lean)
-- `geometry-topology`: [`Tests/OnlineAffineSubgradientCanary.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/13cdcc0b53a4752591d412c2d183b41b57d7e089/Tests/OnlineAffineSubgradientCanary.lean)
-- `geometry-topology`: [`Tests/TextbookPartIVChapter14NonMetricCanary.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/13cdcc0b53a4752591d412c2d183b41b57d7e089/Tests/TextbookPartIVChapter14NonMetricCanary.lean)
-- `information-game-theory`: [`Tests/OnlineEntropyKLBoundaryCanary.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/13cdcc0b53a4752591d412c2d183b41b57d7e089/Tests/OnlineEntropyKLBoundaryCanary.lean)
-- `information-game-theory`: [`Tests/OnlineEntropyL1Canary.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/13cdcc0b53a4752591d412c2d183b41b57d7e089/Tests/OnlineEntropyL1Canary.lean)
-- `information-game-theory`: [`Tests/OnlineEntropyScalarGapCanary.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/13cdcc0b53a4752591d412c2d183b41b57d7e089/Tests/OnlineEntropyScalarGapCanary.lean)
-- `number-theory`: [`BanditRLProof/ConcentrationQuadraticFixedMGF.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/13cdcc0b53a4752591d412c2d183b41b57d7e089/BanditRLProof/ConcentrationQuadraticFixedMGF.lean)
-- `number-theory`: [`BanditRLProof/ConcentrationQuadraticMaximal.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/13cdcc0b53a4752591d412c2d183b41b57d7e089/BanditRLProof/ConcentrationQuadraticMaximal.lean)
-- `number-theory`: [`BanditRLProof/ConcentrationQuadraticScheduled.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/13cdcc0b53a4752591d412c2d183b41b57d7e089/BanditRLProof/ConcentrationQuadraticScheduled.lean)
-- `optimization-numerical`: [`BanditRLProof.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/13cdcc0b53a4752591d412c2d183b41b57d7e089/BanditRLProof.lean)
-- `optimization-numerical`: [`BanditRLProof/Automation.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/13cdcc0b53a4752591d412c2d183b41b57d7e089/BanditRLProof/Automation.lean)
-- `optimization-numerical`: [`BanditRLProof/BudgetStoppingTime.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/13cdcc0b53a4752591d412c2d183b41b57d7e089/BanditRLProof/BudgetStoppingTime.lean)
-- `probability-statistics`: [`BanditRLProof/ConcentrationCappedOccupancy.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/13cdcc0b53a4752591d412c2d183b41b57d7e089/BanditRLProof/ConcentrationCappedOccupancy.lean)
-- `probability-statistics`: [`BanditRLProof/ConcentrationConditionalMGF.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/13cdcc0b53a4752591d412c2d183b41b57d7e089/BanditRLProof/ConcentrationConditionalMGF.lean)
+- `algebra`: [`Tests/OnlineGroupPower.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/1d3e7832cddecca7dd93f0db34b3cbfc4aebf91d/Tests/OnlineGroupPower.lean)
+- `analysis`: [`Tests/CompleteOperator.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/1d3e7832cddecca7dd93f0db34b3cbfc4aebf91d/Tests/CompleteOperator.lean)
+- `analysis`: [`Tests/HarmonicLogCost.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/1d3e7832cddecca7dd93f0db34b3cbfc4aebf91d/Tests/HarmonicLogCost.lean)
+- `analysis`: [`Tests/OnlineAsymptoticWindow.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/1d3e7832cddecca7dd93f0db34b3cbfc4aebf91d/Tests/OnlineAsymptoticWindow.lean)
+- `combinatorics`: [`BanditRLProof/OnlineStirlingBounds.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/1d3e7832cddecca7dd93f0db34b3cbfc4aebf91d/BanditRLProof/OnlineStirlingBounds.lean)
+- `combinatorics`: [`Tests/OnlineStirlingBounds.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/1d3e7832cddecca7dd93f0db34b3cbfc4aebf91d/Tests/OnlineStirlingBounds.lean)
+- `combinatorics`: [`tools/ProofGraphExport.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/1d3e7832cddecca7dd93f0db34b3cbfc4aebf91d/tools/ProofGraphExport.lean)
+- `computer-science-verification`: [`BanditRLProof/Algorithms/ArmStreamPolicy.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/1d3e7832cddecca7dd93f0db34b3cbfc4aebf91d/BanditRLProof/Algorithms/ArmStreamPolicy.lean)
+- `computer-science-verification`: [`BanditRLProof/Algorithms/CUCBActualReward.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/1d3e7832cddecca7dd93f0db34b3cbfc4aebf91d/BanditRLProof/Algorithms/CUCBActualReward.lean)
+- `computer-science-verification`: [`BanditRLProof/Algorithms/CUCBCharge.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/1d3e7832cddecca7dd93f0db34b3cbfc4aebf91d/BanditRLProof/Algorithms/CUCBCharge.lean)
+- `geometry-topology`: [`Tests/AffineFactor.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/1d3e7832cddecca7dd93f0db34b3cbfc4aebf91d/Tests/AffineFactor.lean)
+- `geometry-topology`: [`Tests/AffineProduct.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/1d3e7832cddecca7dd93f0db34b3cbfc4aebf91d/Tests/AffineProduct.lean)
+- `geometry-topology`: [`Tests/CurvatureNoiseGapGeometry.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/1d3e7832cddecca7dd93f0db34b3cbfc4aebf91d/Tests/CurvatureNoiseGapGeometry.lean)
+- `information-game-theory`: [`Tests/OnlineBinomialEntropy.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/1d3e7832cddecca7dd93f0db34b3cbfc4aebf91d/Tests/OnlineBinomialEntropy.lean)
+- `information-game-theory`: [`Tests/OnlineEntropyEdge.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/1d3e7832cddecca7dd93f0db34b3cbfc4aebf91d/Tests/OnlineEntropyEdge.lean)
+- `information-game-theory`: [`Tests/OnlineEntropyKLBoundaryCanary.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/1d3e7832cddecca7dd93f0db34b3cbfc4aebf91d/Tests/OnlineEntropyKLBoundaryCanary.lean)
+- `linear-representation`: [`Tests/OnlineGramSpectrum.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/1d3e7832cddecca7dd93f0db34b3cbfc4aebf91d/Tests/OnlineGramSpectrum.lean)
+- `linear-representation`: [`Tests/OnlineLocalMatrix.lean`](https://github.com/DakeBU/Auto-Bandit-RL-Proof-In-Sleep/blob/1d3e7832cddecca7dd93f0db34b3cbfc4aebf91d/Tests/OnlineLocalMatrix.lean)

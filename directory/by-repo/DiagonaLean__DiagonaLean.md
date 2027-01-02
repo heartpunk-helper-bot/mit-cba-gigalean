@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `082d1fb083ff67c4825206ced3dd9218c5d74719`
 - **Formal Proof Files:** `343` (out of `432` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DiagonaLean__DiagonaLean.jsonl.gz` (4.4 KB)
-- **Upstream Git Size:** `891.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T06:24:58Z`
+- **Upstream Git Size:** `971.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-30T22:02:48Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

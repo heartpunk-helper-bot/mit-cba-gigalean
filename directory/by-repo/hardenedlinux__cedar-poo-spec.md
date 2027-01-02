@@ -1,12 +1,12 @@
 # hardenedlinux/cedar-poo-spec
 
-- **Upstream URL:** https://github.com/hardenedlinux/cedar-poo-spec
+- **Upstream URL:** https://github.com/hardenedlinux/vertical-poo-spec
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cd832a51b669b5faa744f8683ea429136ff72b7b`
-- **Formal Proof Files:** `397` (out of `1,133` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/hardenedlinux__cedar-poo-spec.jsonl.gz` (5.7 KB)
-- **Upstream Git Size:** `38.94 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-26T08:43:00Z`
+- **Pinned Commit (`main`):** `ed2ae6694e10da5532fa289b6800cdc6412812f8`
+- **Formal Proof Files:** `418` (out of `1,158` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/hardenedlinux__cedar-poo-spec.jsonl.gz` (6.0 KB)
+- **Upstream Git Size:** `41.11 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T01:15:40Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -18,11 +18,12 @@ python3 scripts/gigalean.py fetch hardenedlinux/cedar-poo-spec --dest .cache/che
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`algebra`](../by-domain/algebra.md) | 222 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 138 |
+| [`algebra`](../by-domain/algebra.md) | 239 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 139 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 23 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 7 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 4 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 3 |
 | [`information-game-theory`](../by-domain/information-game-theory.md) | 1 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 1 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 1 |
@@ -30,41 +31,44 @@ python3 scripts/gigalean.py fetch hardenedlinux/cedar-poo-spec --dest .cache/che
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `algebra` | `CedarPooSpec` | 138 |
-| `formalized-papers-general` | `Examples` | 138 |
-| `algebra` | `Tests` | 71 |
-| `tactics-meta-infrastructure` | `CedarPooSpec` | 13 |
-| `algebra` | `Productions` | 7 |
+| `algebra` | `VerticalPooSpec` | 143 |
+| `formalized-papers-general` | `Examples` | 139 |
+| `algebra` | `Tests` | 77 |
+| `algebra` | `Productions` | 13 |
+| `tactics-meta-infrastructure` | `VerticalPooSpec` | 13 |
 | `tactics-meta-infrastructure` | `Productions` | 6 |
 | `algebra` | `Benchmarks` | 5 |
-| `hardware-circuits-zk` | `CedarPooSpec` | 5 |
+| `hardware-circuits-zk` | `VerticalPooSpec` | 5 |
 | `tactics-meta-infrastructure` | `Tests` | 4 |
 | `computer-science-verification` | `Productions` | 2 |
 | `hardware-circuits-zk` | `Tests` | 2 |
-| `algebra` | `Root` | 1 |
-| `computer-science-verification` | `CedarPooSpec` | 1 |
-| `information-game-theory` | `CedarPooSpec` | 1 |
+| `theoretical-physics-quantum-gravity` | `Productions` | 1 |
 | `optimization-numerical` | `Tests` | 1 |
+| `theoretical-physics-quantum-gravity` | `Tests` | 1 |
 | `measure-dynamics` | `Tests` | 1 |
 | `computer-science-verification` | `Tests` | 1 |
+| `algebra` | `Root` | 1 |
+| `theoretical-physics-quantum-gravity` | `VerticalPooSpec` | 1 |
+| `computer-science-verification` | `VerticalPooSpec` | 1 |
+| `information-game-theory` | `VerticalPooSpec` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Benchmarks/CatalogLifecycle.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/cd832a51b669b5faa744f8683ea429136ff72b7b/Benchmarks/CatalogLifecycle.lean)
-- `algebra`: [`Benchmarks/FunctionalReuse.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/cd832a51b669b5faa744f8683ea429136ff72b7b/Benchmarks/FunctionalReuse.lean)
-- `algebra`: [`Benchmarks/ManifestInitialization.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/cd832a51b669b5faa744f8683ea429136ff72b7b/Benchmarks/ManifestInitialization.lean)
-- `computer-science-verification`: [`CedarPooSpec/Gateway/EffectProtocol.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/cd832a51b669b5faa744f8683ea429136ff72b7b/CedarPooSpec/Gateway/EffectProtocol.lean)
-- `computer-science-verification`: [`Productions/Gateway/EffectProtocol.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/cd832a51b669b5faa744f8683ea429136ff72b7b/Productions/Gateway/EffectProtocol.lean)
-- `computer-science-verification`: [`Productions/Gateway/EffectProtocolMain.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/cd832a51b669b5faa744f8683ea429136ff72b7b/Productions/Gateway/EffectProtocolMain.lean)
-- `formalized-papers-general`: [`Examples/AuthorizationSoundness.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/cd832a51b669b5faa744f8683ea429136ff72b7b/Examples/AuthorizationSoundness.lean)
-- `formalized-papers-general`: [`Examples/Cloud/DataProtection/FixtureMain.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/cd832a51b669b5faa744f8683ea429136ff72b7b/Examples/Cloud/DataProtection/FixtureMain.lean)
-- `formalized-papers-general`: [`Examples/Cloud/DataProtection/GoogleSdpRelease.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/cd832a51b669b5faa744f8683ea429136ff72b7b/Examples/Cloud/DataProtection/GoogleSdpRelease.lean)
-- `hardware-circuits-zk`: [`CedarPooSpec/Cloud/Pipeline/DeploymentBoundary.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/cd832a51b669b5faa744f8683ea429136ff72b7b/CedarPooSpec/Cloud/Pipeline/DeploymentBoundary.lean)
-- `hardware-circuits-zk`: [`CedarPooSpec/Cloud/Pipeline/Evidence.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/cd832a51b669b5faa744f8683ea429136ff72b7b/CedarPooSpec/Cloud/Pipeline/Evidence.lean)
-- `hardware-circuits-zk`: [`CedarPooSpec/Cloud/Pipeline/ReleaseBoundary.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/cd832a51b669b5faa744f8683ea429136ff72b7b/CedarPooSpec/Cloud/Pipeline/ReleaseBoundary.lean)
-- `information-game-theory`: [`CedarPooSpec/Vertical/Health/DisclosureChannel.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/cd832a51b669b5faa744f8683ea429136ff72b7b/CedarPooSpec/Vertical/Health/DisclosureChannel.lean)
-- `measure-dynamics`: [`Tests/Enterprise/Agent/DataFlow/Dispatch.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/cd832a51b669b5faa744f8683ea429136ff72b7b/Tests/Enterprise/Agent/DataFlow/Dispatch.lean)
-- `optimization-numerical`: [`Tests/Cloud/DataProtection/GoogleSdpRelease.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/cd832a51b669b5faa744f8683ea429136ff72b7b/Tests/Cloud/DataProtection/GoogleSdpRelease.lean)
-- `tactics-meta-infrastructure`: [`CedarPooSpec/Data/ArtifactAssessment.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/cd832a51b669b5faa744f8683ea429136ff72b7b/CedarPooSpec/Data/ArtifactAssessment.lean)
-- `tactics-meta-infrastructure`: [`CedarPooSpec/Data/CumulativeDisclosure.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/cd832a51b669b5faa744f8683ea429136ff72b7b/CedarPooSpec/Data/CumulativeDisclosure.lean)
-- `tactics-meta-infrastructure`: [`CedarPooSpec/Data/DerivedArtifact.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/cd832a51b669b5faa744f8683ea429136ff72b7b/CedarPooSpec/Data/DerivedArtifact.lean)
+- `algebra`: [`Benchmarks/CatalogLifecycle.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/ed2ae6694e10da5532fa289b6800cdc6412812f8/Benchmarks/CatalogLifecycle.lean)
+- `algebra`: [`Benchmarks/FunctionalReuse.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/ed2ae6694e10da5532fa289b6800cdc6412812f8/Benchmarks/FunctionalReuse.lean)
+- `algebra`: [`Benchmarks/ManifestInitialization.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/ed2ae6694e10da5532fa289b6800cdc6412812f8/Benchmarks/ManifestInitialization.lean)
+- `computer-science-verification`: [`Productions/Gateway/EffectProtocol.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/ed2ae6694e10da5532fa289b6800cdc6412812f8/Productions/Gateway/EffectProtocol.lean)
+- `computer-science-verification`: [`Productions/Gateway/EffectProtocolMain.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/ed2ae6694e10da5532fa289b6800cdc6412812f8/Productions/Gateway/EffectProtocolMain.lean)
+- `computer-science-verification`: [`Tests/Gateway/EffectProtocol.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/ed2ae6694e10da5532fa289b6800cdc6412812f8/Tests/Gateway/EffectProtocol.lean)
+- `formalized-papers-general`: [`Examples/AuthorizationSoundness.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/ed2ae6694e10da5532fa289b6800cdc6412812f8/Examples/AuthorizationSoundness.lean)
+- `formalized-papers-general`: [`Examples/Cloud/DataProtection/FixtureMain.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/ed2ae6694e10da5532fa289b6800cdc6412812f8/Examples/Cloud/DataProtection/FixtureMain.lean)
+- `formalized-papers-general`: [`Examples/Cloud/DataProtection/GoogleSdpRelease.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/ed2ae6694e10da5532fa289b6800cdc6412812f8/Examples/Cloud/DataProtection/GoogleSdpRelease.lean)
+- `hardware-circuits-zk`: [`Tests/Cloud/Pipeline/DeploymentCase.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/ed2ae6694e10da5532fa289b6800cdc6412812f8/Tests/Cloud/Pipeline/DeploymentCase.lean)
+- `hardware-circuits-zk`: [`Tests/Cloud/Pipeline/GoogleThreatCase.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/ed2ae6694e10da5532fa289b6800cdc6412812f8/Tests/Cloud/Pipeline/GoogleThreatCase.lean)
+- `hardware-circuits-zk`: [`VerticalPooSpec/Cloud/Pipeline/DeploymentBoundary.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/ed2ae6694e10da5532fa289b6800cdc6412812f8/VerticalPooSpec/Cloud/Pipeline/DeploymentBoundary.lean)
+- `information-game-theory`: [`VerticalPooSpec/Vertical/Health/DisclosureChannel.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/ed2ae6694e10da5532fa289b6800cdc6412812f8/VerticalPooSpec/Vertical/Health/DisclosureChannel.lean)
+- `measure-dynamics`: [`Tests/Enterprise/Agent/DataFlow/Dispatch.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/ed2ae6694e10da5532fa289b6800cdc6412812f8/Tests/Enterprise/Agent/DataFlow/Dispatch.lean)
+- `optimization-numerical`: [`Tests/Cloud/DataProtection/GoogleSdpRelease.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/ed2ae6694e10da5532fa289b6800cdc6412812f8/Tests/Cloud/DataProtection/GoogleSdpRelease.lean)
+- `tactics-meta-infrastructure`: [`Productions/Data/ProtectedStorageFixture.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/ed2ae6694e10da5532fa289b6800cdc6412812f8/Productions/Data/ProtectedStorageFixture.lean)
+- `tactics-meta-infrastructure`: [`Productions/Data/ProtectedStorageFixtureMain.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/ed2ae6694e10da5532fa289b6800cdc6412812f8/Productions/Data/ProtectedStorageFixtureMain.lean)
+- `tactics-meta-infrastructure`: [`Productions/Data/StorageEffectFixture.lean`](https://github.com/hardenedlinux/cedar-poo-spec/blob/ed2ae6694e10da5532fa289b6800cdc6412812f8/Productions/Data/StorageEffectFixture.lean)

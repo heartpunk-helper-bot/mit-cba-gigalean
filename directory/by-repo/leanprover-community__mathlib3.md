@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `65a1391a0106c9204fe45bc73a039f056558cb83`
 - **Formal Proof Files:** `3,468` (out of `3,572` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__mathlib3.jsonl.gz` (40.3 KB)
-- **Upstream Git Size:** `217.32 MB` | **Stars:** `1,666` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `217.32 MB` | **Stars:** `1,665` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-06T14:33:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

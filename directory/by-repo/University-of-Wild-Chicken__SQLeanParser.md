@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/University-of-Wild-Chicken/SQLeanParser
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb`
-- **Formal Proof Files:** `1,696` (out of `7,710` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/University-of-Wild-Chicken__SQLeanParser.jsonl.gz` (18.1 KB)
-- **Upstream Git Size:** `31.24 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-29T12:07:55Z`
+- **Pinned Commit (`main`):** `459c69bbb3d94880c54395ff093d55a4d27b309b`
+- **Formal Proof Files:** `1,776` (out of `8,248` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/University-of-Wild-Chicken__SQLeanParser.jsonl.gz` (18.9 KB)
+- **Upstream Git Size:** `36.87 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-02T01:01:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,9 +18,9 @@ python3 scripts/gigalean.py fetch University-of-Wild-Chicken/SQLeanParser --dest
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1,595 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 1,673 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 53 |
-| [`algebra`](../by-domain/algebra.md) | 15 |
+| [`algebra`](../by-domain/algebra.md) | 17 |
 | [`analysis`](../by-domain/analysis.md) | 15 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 5 |
 | [`number-theory`](../by-domain/number-theory.md) | 4 |
@@ -33,12 +33,12 @@ python3 scripts/gigalean.py fetch University-of-Wild-Chicken/SQLeanParser --dest
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `SQLean` | 1,103 |
-| `computer-science-verification` | `Tests` | 486 |
+| `computer-science-verification` | `SQLean` | 1,166 |
+| `computer-science-verification` | `Tests` | 501 |
 | `hardware-circuits-zk` | `SQLean` | 40 |
 | `hardware-circuits-zk` | `Tests` | 13 |
+| `algebra` | `SQLean` | 12 |
 | `analysis` | `SQLean` | 12 |
-| `algebra` | `SQLean` | 10 |
 | `computer-science-verification` | `Root` | 6 |
 | `algebra` | `Tests` | 5 |
 | `number-theory` | `SQLean` | 3 |
@@ -55,21 +55,21 @@ python3 scripts/gigalean.py fetch University-of-Wild-Chicken/SQLeanParser --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`SQLean/CopyContract/FieldChecker.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb/SQLean/CopyContract/FieldChecker.lean)
-- `algebra`: [`SQLean/CopyContract/FieldSpec.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb/SQLean/CopyContract/FieldSpec.lean)
-- `algebra`: [`SQLean/InitialCatalog/UnexpandedModule.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb/SQLean/InitialCatalog/UnexpandedModule.lean)
-- `analysis`: [`SQLean/InitialCatalog/ExtensionOperator.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb/SQLean/InitialCatalog/ExtensionOperator.lean)
-- `analysis`: [`SQLean/InitialCatalog/OperatorDDL.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb/SQLean/InitialCatalog/OperatorDDL.lean)
-- `analysis`: [`SQLean/OperatorFamilyDefinitionContract/Checker.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb/SQLean/OperatorFamilyDefinitionContract/Checker.lean)
-- `combinatorics`: [`SQLean/ObjectDropContract/GraphReuse.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb/SQLean/ObjectDropContract/GraphReuse.lean)
-- `combinatorics`: [`SQLean/RoleContract/MembershipGraph.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb/SQLean/RoleContract/MembershipGraph.lean)
-- `combinatorics`: [`Tests/DropGraphReuse.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb/Tests/DropGraphReuse.lean)
-- `computer-science-verification`: [`Main.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb/Main.lean)
-- `computer-science-verification`: [`PostgresGrammarMain.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb/PostgresGrammarMain.lean)
-- `computer-science-verification`: [`SQLean.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb/SQLean.lean)
-- `hardware-circuits-zk`: [`SQLean/CatalogObjectContract/Lookup.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb/SQLean/CatalogObjectContract/Lookup.lean)
-- `hardware-circuits-zk`: [`SQLean/CopyContract/TargetLookup.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb/SQLean/CopyContract/TargetLookup.lean)
-- `hardware-circuits-zk`: [`SQLean/CursorContract/DependencyLookup.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb/SQLean/CursorContract/DependencyLookup.lean)
-- `information-game-theory`: [`SQLean/InitialCatalog/ChannelAnalysis.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb/SQLean/InitialCatalog/ChannelAnalysis.lean)
-- `information-game-theory`: [`Tests/ChannelAnalysis.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb/Tests/ChannelAnalysis.lean)
-- `linear-representation`: [`Tests/PLTriggerCharacter.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/d2de6d22bdb7df66e1e622ba39f9fc6ebf2c34bb/Tests/PLTriggerCharacter.lean)
+- `algebra`: [`SQLean/CopyContract/FieldChecker.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/459c69bbb3d94880c54395ff093d55a4d27b309b/SQLean/CopyContract/FieldChecker.lean)
+- `algebra`: [`SQLean/CopyContract/FieldSpec.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/459c69bbb3d94880c54395ff093d55a4d27b309b/SQLean/CopyContract/FieldSpec.lean)
+- `algebra`: [`SQLean/InitialCatalog/UnexpandedModule.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/459c69bbb3d94880c54395ff093d55a4d27b309b/SQLean/InitialCatalog/UnexpandedModule.lean)
+- `analysis`: [`SQLean/InitialCatalog/ExtensionOperator.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/459c69bbb3d94880c54395ff093d55a4d27b309b/SQLean/InitialCatalog/ExtensionOperator.lean)
+- `analysis`: [`SQLean/InitialCatalog/OperatorDDL.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/459c69bbb3d94880c54395ff093d55a4d27b309b/SQLean/InitialCatalog/OperatorDDL.lean)
+- `analysis`: [`SQLean/OperatorFamilyDefinitionContract/Checker.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/459c69bbb3d94880c54395ff093d55a4d27b309b/SQLean/OperatorFamilyDefinitionContract/Checker.lean)
+- `combinatorics`: [`SQLean/ObjectDropContract/GraphReuse.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/459c69bbb3d94880c54395ff093d55a4d27b309b/SQLean/ObjectDropContract/GraphReuse.lean)
+- `combinatorics`: [`SQLean/RoleContract/MembershipGraph.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/459c69bbb3d94880c54395ff093d55a4d27b309b/SQLean/RoleContract/MembershipGraph.lean)
+- `combinatorics`: [`Tests/DropGraphReuse.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/459c69bbb3d94880c54395ff093d55a4d27b309b/Tests/DropGraphReuse.lean)
+- `computer-science-verification`: [`Main.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/459c69bbb3d94880c54395ff093d55a4d27b309b/Main.lean)
+- `computer-science-verification`: [`PostgresGrammarMain.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/459c69bbb3d94880c54395ff093d55a4d27b309b/PostgresGrammarMain.lean)
+- `computer-science-verification`: [`SQLean.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/459c69bbb3d94880c54395ff093d55a4d27b309b/SQLean.lean)
+- `hardware-circuits-zk`: [`SQLean/CatalogObjectContract/Lookup.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/459c69bbb3d94880c54395ff093d55a4d27b309b/SQLean/CatalogObjectContract/Lookup.lean)
+- `hardware-circuits-zk`: [`SQLean/CopyContract/TargetLookup.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/459c69bbb3d94880c54395ff093d55a4d27b309b/SQLean/CopyContract/TargetLookup.lean)
+- `hardware-circuits-zk`: [`SQLean/CursorContract/DependencyLookup.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/459c69bbb3d94880c54395ff093d55a4d27b309b/SQLean/CursorContract/DependencyLookup.lean)
+- `information-game-theory`: [`SQLean/InitialCatalog/ChannelAnalysis.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/459c69bbb3d94880c54395ff093d55a4d27b309b/SQLean/InitialCatalog/ChannelAnalysis.lean)
+- `information-game-theory`: [`Tests/ChannelAnalysis.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/459c69bbb3d94880c54395ff093d55a4d27b309b/Tests/ChannelAnalysis.lean)
+- `linear-representation`: [`Tests/PLTriggerCharacter.lean`](https://github.com/University-of-Wild-Chicken/SQLeanParser/blob/459c69bbb3d94880c54395ff093d55a4d27b309b/Tests/PLTriggerCharacter.lean)
