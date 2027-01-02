@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8f87414de69a5b5a72b85a6d15d4e00d92f109b4`
 - **Formal Proof Files:** `157` (out of `181` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lana-agents__belyi.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `873.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-22T16:21:51Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via AnabLab/section-conjecture.
 
 ## Agent Commands

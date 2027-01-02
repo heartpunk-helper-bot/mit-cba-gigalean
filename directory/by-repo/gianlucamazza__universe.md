@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/gianlucamazza/universe
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b4d8d581389e03cf10be0b9e1149bce00b8581e6`
-- **Formal Proof Files:** `120` (out of `522` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `74ed1ae4996abe7cc78a984dd762352711a5e3e7`
+- **Formal Proof Files:** `120` (out of `530` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gianlucamazza__universe.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `7.16 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-30T00:46:26Z`
+- **Upstream Git Size:** `7.54 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-30T13:30:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -43,20 +43,20 @@ python3 scripts/gigalean.py fetch gianlucamazza/universe --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Universe/Ring.lean`](https://github.com/gianlucamazza/universe/blob/b4d8d581389e03cf10be0b9e1149bce00b8581e6/Universe/Ring.lean)
-- `analysis`: [`Universe/CollectiveHarmonic.lean`](https://github.com/gianlucamazza/universe/blob/b4d8d581389e03cf10be0b9e1149bce00b8581e6/Universe/CollectiveHarmonic.lean)
-- `analysis`: [`Universe/SpectralCut.lean`](https://github.com/gianlucamazza/universe/blob/b4d8d581389e03cf10be0b9e1149bce00b8581e6/Universe/SpectralCut.lean)
-- `analysis`: [`audits/spectral-review/Statements.lean`](https://github.com/gianlucamazza/universe/blob/b4d8d581389e03cf10be0b9e1149bce00b8581e6/audits/spectral-review/Statements.lean)
-- `information-game-theory`: [`Universe/ChannelOptimum.lean`](https://github.com/gianlucamazza/universe/blob/b4d8d581389e03cf10be0b9e1149bce00b8581e6/Universe/ChannelOptimum.lean)
-- `information-game-theory`: [`Universe/ShapleyReaders.lean`](https://github.com/gianlucamazza/universe/blob/b4d8d581389e03cf10be0b9e1149bce00b8581e6/Universe/ShapleyReaders.lean)
-- `optimization-numerical`: [`descent/Audit.lean`](https://github.com/gianlucamazza/universe/blob/b4d8d581389e03cf10be0b9e1149bce00b8581e6/descent/Audit.lean)
-- `optimization-numerical`: [`descent/Descent.lean`](https://github.com/gianlucamazza/universe/blob/b4d8d581389e03cf10be0b9e1149bce00b8581e6/descent/Descent.lean)
-- `optimization-numerical`: [`descent/Descent/AttainmentContracts.lean`](https://github.com/gianlucamazza/universe/blob/b4d8d581389e03cf10be0b9e1149bce00b8581e6/descent/Descent/AttainmentContracts.lean)
-- `probability-statistics`: [`Universe/PhaseEstimator.lean`](https://github.com/gianlucamazza/universe/blob/b4d8d581389e03cf10be0b9e1149bce00b8581e6/Universe/PhaseEstimator.lean)
-- `quantum-computation-info`: [`Universe/ChoiKraus.lean`](https://github.com/gianlucamazza/universe/blob/b4d8d581389e03cf10be0b9e1149bce00b8581e6/Universe/ChoiKraus.lean)
-- `quantum-computation-info`: [`Universe/KrausChannels.lean`](https://github.com/gianlucamazza/universe/blob/b4d8d581389e03cf10be0b9e1149bce00b8581e6/Universe/KrausChannels.lean)
-- `quantum-computation-info`: [`Universe/Qubit.lean`](https://github.com/gianlucamazza/universe/blob/b4d8d581389e03cf10be0b9e1149bce00b8581e6/Universe/Qubit.lean)
-- `tactics-meta-infrastructure`: [`audits/2026-12-28-independent/lean/Restate.lean`](https://github.com/gianlucamazza/universe/blob/b4d8d581389e03cf10be0b9e1149bce00b8581e6/audits/2026-12-28-independent/lean/Restate.lean)
-- `theoretical-physics-quantum-gravity`: [`Audit.lean`](https://github.com/gianlucamazza/universe/blob/b4d8d581389e03cf10be0b9e1149bce00b8581e6/Audit.lean)
-- `theoretical-physics-quantum-gravity`: [`Contracts.lean`](https://github.com/gianlucamazza/universe/blob/b4d8d581389e03cf10be0b9e1149bce00b8581e6/Contracts.lean)
-- `theoretical-physics-quantum-gravity`: [`Main.lean`](https://github.com/gianlucamazza/universe/blob/b4d8d581389e03cf10be0b9e1149bce00b8581e6/Main.lean)
+- `algebra`: [`Universe/Ring.lean`](https://github.com/gianlucamazza/universe/blob/74ed1ae4996abe7cc78a984dd762352711a5e3e7/Universe/Ring.lean)
+- `analysis`: [`Universe/CollectiveHarmonic.lean`](https://github.com/gianlucamazza/universe/blob/74ed1ae4996abe7cc78a984dd762352711a5e3e7/Universe/CollectiveHarmonic.lean)
+- `analysis`: [`Universe/SpectralCut.lean`](https://github.com/gianlucamazza/universe/blob/74ed1ae4996abe7cc78a984dd762352711a5e3e7/Universe/SpectralCut.lean)
+- `analysis`: [`audits/spectral-review/Statements.lean`](https://github.com/gianlucamazza/universe/blob/74ed1ae4996abe7cc78a984dd762352711a5e3e7/audits/spectral-review/Statements.lean)
+- `information-game-theory`: [`Universe/ChannelOptimum.lean`](https://github.com/gianlucamazza/universe/blob/74ed1ae4996abe7cc78a984dd762352711a5e3e7/Universe/ChannelOptimum.lean)
+- `information-game-theory`: [`Universe/ShapleyReaders.lean`](https://github.com/gianlucamazza/universe/blob/74ed1ae4996abe7cc78a984dd762352711a5e3e7/Universe/ShapleyReaders.lean)
+- `optimization-numerical`: [`descent/Audit.lean`](https://github.com/gianlucamazza/universe/blob/74ed1ae4996abe7cc78a984dd762352711a5e3e7/descent/Audit.lean)
+- `optimization-numerical`: [`descent/Descent.lean`](https://github.com/gianlucamazza/universe/blob/74ed1ae4996abe7cc78a984dd762352711a5e3e7/descent/Descent.lean)
+- `optimization-numerical`: [`descent/Descent/AttainmentContracts.lean`](https://github.com/gianlucamazza/universe/blob/74ed1ae4996abe7cc78a984dd762352711a5e3e7/descent/Descent/AttainmentContracts.lean)
+- `probability-statistics`: [`Universe/PhaseEstimator.lean`](https://github.com/gianlucamazza/universe/blob/74ed1ae4996abe7cc78a984dd762352711a5e3e7/Universe/PhaseEstimator.lean)
+- `quantum-computation-info`: [`Universe/ChoiKraus.lean`](https://github.com/gianlucamazza/universe/blob/74ed1ae4996abe7cc78a984dd762352711a5e3e7/Universe/ChoiKraus.lean)
+- `quantum-computation-info`: [`Universe/KrausChannels.lean`](https://github.com/gianlucamazza/universe/blob/74ed1ae4996abe7cc78a984dd762352711a5e3e7/Universe/KrausChannels.lean)
+- `quantum-computation-info`: [`Universe/Qubit.lean`](https://github.com/gianlucamazza/universe/blob/74ed1ae4996abe7cc78a984dd762352711a5e3e7/Universe/Qubit.lean)
+- `tactics-meta-infrastructure`: [`audits/2026-12-28-independent/lean/Restate.lean`](https://github.com/gianlucamazza/universe/blob/74ed1ae4996abe7cc78a984dd762352711a5e3e7/audits/2026-12-28-independent/lean/Restate.lean)
+- `theoretical-physics-quantum-gravity`: [`Audit.lean`](https://github.com/gianlucamazza/universe/blob/74ed1ae4996abe7cc78a984dd762352711a5e3e7/Audit.lean)
+- `theoretical-physics-quantum-gravity`: [`Contracts.lean`](https://github.com/gianlucamazza/universe/blob/74ed1ae4996abe7cc78a984dd762352711a5e3e7/Contracts.lean)
+- `theoretical-physics-quantum-gravity`: [`Main.lean`](https://github.com/gianlucamazza/universe/blob/74ed1ae4996abe7cc78a984dd762352711a5e3e7/Main.lean)

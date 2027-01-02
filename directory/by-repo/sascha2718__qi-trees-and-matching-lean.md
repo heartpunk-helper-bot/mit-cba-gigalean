@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sascha2718/qi-trees-and-matching-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `35e78969d036b4f663fc9a96d8c22750834a6ac4`
-- **Formal Proof Files:** `210` (out of `224` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/sascha2718__qi-trees-and-matching-lean.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `5.48 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-09-29T20:43:35Z`
+- **Pinned Commit (`main`):** `1093f1a435346fa69ab1fc1a5936874bcff7e054`
+- **Formal Proof Files:** `302` (out of `316` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/sascha2718__qi-trees-and-matching-lean.jsonl.gz` (3.9 KB)
+- **Upstream Git Size:** `6.68 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-30T11:21:50Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The quasi-isometry classes of Galton–Watson trees: Lean formalisation.
 
 ## Agent Commands
@@ -18,40 +18,48 @@ python3 scripts/gigalean.py fetch sascha2718/qi-trees-and-matching-lean --dest .
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 125 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 78 |
-| [`algebra`](../by-domain/algebra.md) | 3 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 3 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 207 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 79 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 8 |
+| [`algebra`](../by-domain/algebra.md) | 5 |
+| [`analysis`](../by-domain/analysis.md) | 1 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 1 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `probability-statistics` | `ChainClasses` | 104 |
-| `combinatorics` | `GraphMarkovMatching` | 55 |
-| `combinatorics` | `GraphMatching` | 19 |
-| `probability-statistics` | `BranchingProcess` | 13 |
+| `probability-statistics` | `ChainClasses` | 158 |
+| `combinatorics` | `GraphMarkovMatching` | 52 |
+| `probability-statistics` | `BranchingProcess` | 39 |
+| `combinatorics` | `GraphMatching` | 23 |
+| `probability-statistics` | `Solution` | 6 |
 | `probability-statistics` | `Root` | 4 |
-| `probability-statistics` | `Solution` | 4 |
-| `geometry-topology` | `ChainClasses` | 3 |
+| `geometry-topology` | `BranchingProcess` | 4 |
+| `geometry-topology` | `ChainClasses` | 4 |
+| `algebra` | `ChainClasses` | 3 |
 | `combinatorics` | `ChainClasses` | 2 |
-| `algebra` | `ChainClasses` | 2 |
 | `combinatorics` | `Root` | 2 |
 | `algebra` | `BranchingProcess` | 1 |
+| `information-game-theory` | `ChainClasses` | 1 |
+| `analysis` | `ChainClasses` | 1 |
 | `tensors-ml-gpu` | `ChainClasses` | 1 |
+| `algebra` | `Solution` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`BranchingProcess/Field.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/35e78969d036b4f663fc9a96d8c22750834a6ac4/BranchingProcess/Field.lean)
-- `algebra`: [`ChainClasses/General/GeneralLabelField.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/35e78969d036b4f663fc9a96d8c22750834a6ac4/ChainClasses/General/GeneralLabelField.lean)
-- `algebra`: [`ChainClasses/Regime/UniformField.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/35e78969d036b4f663fc9a96d8c22750834a6ac4/ChainClasses/Regime/UniformField.lean)
-- `combinatorics`: [`ChainClasses/Chain/WordGraph.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/35e78969d036b4f663fc9a96d8c22750834a6ac4/ChainClasses/Chain/WordGraph.lean)
-- `combinatorics`: [`ChainClasses/Engine/ProfileMatching.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/35e78969d036b4f663fc9a96d8c22750834a6ac4/ChainClasses/Engine/ProfileMatching.lean)
-- `combinatorics`: [`GraphMarkovMatching.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/35e78969d036b4f663fc9a96d8c22750834a6ac4/GraphMarkovMatching.lean)
-- `geometry-topology`: [`ChainClasses/General/GeneralShapeMetric.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/35e78969d036b4f663fc9a96d8c22750834a6ac4/ChainClasses/General/GeneralShapeMetric.lean)
-- `geometry-topology`: [`ChainClasses/Shape/AddrMetric.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/35e78969d036b4f663fc9a96d8c22750834a6ac4/ChainClasses/Shape/AddrMetric.lean)
-- `geometry-topology`: [`ChainClasses/Shape/ShapeMetric.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/35e78969d036b4f663fc9a96d8c22750834a6ac4/ChainClasses/Shape/ShapeMetric.lean)
-- `probability-statistics`: [`BranchingProcess.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/35e78969d036b4f663fc9a96d8c22750834a6ac4/BranchingProcess.lean)
-- `probability-statistics`: [`BranchingProcess/Conditioned.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/35e78969d036b4f663fc9a96d8c22750834a6ac4/BranchingProcess/Conditioned.lean)
-- `probability-statistics`: [`BranchingProcess/Decorated.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/35e78969d036b4f663fc9a96d8c22750834a6ac4/BranchingProcess/Decorated.lean)
-- `tensors-ml-gpu`: [`ChainClasses/Engine/ProfileKernel.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/35e78969d036b4f663fc9a96d8c22750834a6ac4/ChainClasses/Engine/ProfileKernel.lean)
+- `algebra`: [`BranchingProcess/Field.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/1093f1a435346fa69ab1fc1a5936874bcff7e054/BranchingProcess/Field.lean)
+- `algebra`: [`ChainClasses/General/GeneralLabelField.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/1093f1a435346fa69ab1fc1a5936874bcff7e054/ChainClasses/General/GeneralLabelField.lean)
+- `algebra`: [`ChainClasses/General/GeneralShapeField.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/1093f1a435346fa69ab1fc1a5936874bcff7e054/ChainClasses/General/GeneralShapeField.lean)
+- `analysis`: [`ChainClasses/Classification/Semigroup.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/1093f1a435346fa69ab1fc1a5936874bcff7e054/ChainClasses/Classification/Semigroup.lean)
+- `combinatorics`: [`ChainClasses/Chain/WordGraph.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/1093f1a435346fa69ab1fc1a5936874bcff7e054/ChainClasses/Chain/WordGraph.lean)
+- `combinatorics`: [`ChainClasses/Engine/ProfileMatching.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/1093f1a435346fa69ab1fc1a5936874bcff7e054/ChainClasses/Engine/ProfileMatching.lean)
+- `combinatorics`: [`GraphMarkovMatching.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/1093f1a435346fa69ab1fc1a5936874bcff7e054/GraphMarkovMatching.lean)
+- `geometry-topology`: [`BranchingProcess/Hyperbolic/VisualMetric.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/1093f1a435346fa69ab1fc1a5936874bcff7e054/BranchingProcess/Hyperbolic/VisualMetric.lean)
+- `geometry-topology`: [`BranchingProcess/MetricBiLipschitz.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/1093f1a435346fa69ab1fc1a5936874bcff7e054/BranchingProcess/MetricBiLipschitz.lean)
+- `geometry-topology`: [`BranchingProcess/MetricQI.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/1093f1a435346fa69ab1fc1a5936874bcff7e054/BranchingProcess/MetricQI.lean)
+- `information-game-theory`: [`ChainClasses/Classification/MutualEmbeddability.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/1093f1a435346fa69ab1fc1a5936874bcff7e054/ChainClasses/Classification/MutualEmbeddability.lean)
+- `probability-statistics`: [`BranchingProcess.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/1093f1a435346fa69ab1fc1a5936874bcff7e054/BranchingProcess.lean)
+- `probability-statistics`: [`BranchingProcess/BinarySubtree.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/1093f1a435346fa69ab1fc1a5936874bcff7e054/BranchingProcess/BinarySubtree.lean)
+- `probability-statistics`: [`BranchingProcess/BinarySubtreeProbability.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/1093f1a435346fa69ab1fc1a5936874bcff7e054/BranchingProcess/BinarySubtreeProbability.lean)
+- `tensors-ml-gpu`: [`ChainClasses/Engine/ProfileKernel.lean`](https://github.com/sascha2718/qi-trees-and-matching-lean/blob/1093f1a435346fa69ab1fc1a5936874bcff7e054/ChainClasses/Engine/ProfileKernel.lean)

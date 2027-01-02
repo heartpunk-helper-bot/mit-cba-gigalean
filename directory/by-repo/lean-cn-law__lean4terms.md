@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/lean-cn-law/lean4terms
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5273107c414dd70116991f6638c6ca519eb7989c`
-- **Formal Proof Files:** `984` (out of `3,003` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3b69014450336eb70b1c4a2e837215c0665e6f46`
+- **Formal Proof Files:** `984` (out of `3,022` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lean-cn-law__lean4terms.jsonl.gz` (16.2 KB)
-- **Upstream Git Size:** `10.62 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T10:36:18Z`
+- **Upstream Git Size:** `10.67 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T15:10:46Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -41,16 +41,16 @@ python3 scripts/gigalean.py fetch lean-cn-law/lean4terms --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Lean4Terms/Corporations/Alibaba/Amap/CN/Group/Effective20230925H18119677/Agreement.lean`](https://github.com/lean-cn-law/lean4terms/blob/5273107c414dd70116991f6638c6ca519eb7989c/Lean4Terms/Corporations/Alibaba/Amap/CN/Group/Effective20230925H18119677/Agreement.lean)
-- `analysis`: [`Lean4Terms/Analysis/AccountProcess.lean`](https://github.com/lean-cn-law/lean4terms/blob/5273107c414dd70116991f6638c6ca519eb7989c/Lean4Terms/Analysis/AccountProcess.lean)
-- `analysis`: [`Lean4Terms/Analysis/AgreementEvidence.lean`](https://github.com/lean-cn-law/lean4terms/blob/5273107c414dd70116991f6638c6ca519eb7989c/Lean4Terms/Analysis/AgreementEvidence.lean)
-- `analysis`: [`Lean4Terms/Analysis/Alibaba/AccioAuthorization.lean`](https://github.com/lean-cn-law/lean4terms/blob/5273107c414dd70116991f6638c6ca519eb7989c/Lean4Terms/Analysis/Alibaba/AccioAuthorization.lean)
-- `computer-science-verification`: [`Lean4Terms/Corporations/ByteDance/Coze/CN/Terms/Updated20240510H786ba6b8/Security.lean`](https://github.com/lean-cn-law/lean4terms/blob/5273107c414dd70116991f6638c6ca519eb7989c/Lean4Terms/Corporations/ByteDance/Coze/CN/Terms/Updated20240510H786ba6b8/Security.lean)
-- `computer-science-verification`: [`Lean4Terms/Corporations/ByteDance/Hongguo/CN/UserAgreement/Effective20260813H5a39740a/Security.lean`](https://github.com/lean-cn-law/lean4terms/blob/5273107c414dd70116991f6638c6ca519eb7989c/Lean4Terms/Corporations/ByteDance/Hongguo/CN/UserAgreement/Effective20260813H5a39740a/Security.lean)
-- `computer-science-verification`: [`Lean4Terms/Corporations/ByteDance/Jianying/CN/UserAgreement/Updated20250829H5fe246ae/Security.lean`](https://github.com/lean-cn-law/lean4terms/blob/5273107c414dd70116991f6638c6ca519eb7989c/Lean4Terms/Corporations/ByteDance/Jianying/CN/UserAgreement/Updated20250829H5fe246ae/Security.lean)
-- `formalized-papers-general`: [`Lean4Terms.lean`](https://github.com/lean-cn-law/lean4terms/blob/5273107c414dd70116991f6638c6ca519eb7989c/Lean4Terms.lean)
-- `formalized-papers-general`: [`Lean4Terms/Analysis.lean`](https://github.com/lean-cn-law/lean4terms/blob/5273107c414dd70116991f6638c6ca519eb7989c/Lean4Terms/Analysis.lean)
-- `formalized-papers-general`: [`Lean4Terms/AxiomAudit.lean`](https://github.com/lean-cn-law/lean4terms/blob/5273107c414dd70116991f6638c6ca519eb7989c/Lean4Terms/AxiomAudit.lean)
-- `information-game-theory`: [`Lean4Terms/Corporations/Alibaba/AlibabaCom/US/ChannelTerms/Effective20260317Hc8f1c014/Agreement.lean`](https://github.com/lean-cn-law/lean4terms/blob/5273107c414dd70116991f6638c6ca519eb7989c/Lean4Terms/Corporations/Alibaba/AlibabaCom/US/ChannelTerms/Effective20260317Hc8f1c014/Agreement.lean)
-- `linear-representation`: [`research/articles/baidu/Matrix.lean`](https://github.com/lean-cn-law/lean4terms/blob/5273107c414dd70116991f6638c6ca519eb7989c/research/articles/baidu/Matrix.lean)
-- `tensors-ml-gpu`: [`research/law_links/Kernel.lean`](https://github.com/lean-cn-law/lean4terms/blob/5273107c414dd70116991f6638c6ca519eb7989c/research/law_links/Kernel.lean)
+- `algebra`: [`Lean4Terms/Corporations/Alibaba/Amap/CN/Group/Effective20230925H18119677/Agreement.lean`](https://github.com/lean-cn-law/lean4terms/blob/3b69014450336eb70b1c4a2e837215c0665e6f46/Lean4Terms/Corporations/Alibaba/Amap/CN/Group/Effective20230925H18119677/Agreement.lean)
+- `analysis`: [`Lean4Terms/Analysis/AccountProcess.lean`](https://github.com/lean-cn-law/lean4terms/blob/3b69014450336eb70b1c4a2e837215c0665e6f46/Lean4Terms/Analysis/AccountProcess.lean)
+- `analysis`: [`Lean4Terms/Analysis/AgreementEvidence.lean`](https://github.com/lean-cn-law/lean4terms/blob/3b69014450336eb70b1c4a2e837215c0665e6f46/Lean4Terms/Analysis/AgreementEvidence.lean)
+- `analysis`: [`Lean4Terms/Analysis/Alibaba/AccioAuthorization.lean`](https://github.com/lean-cn-law/lean4terms/blob/3b69014450336eb70b1c4a2e837215c0665e6f46/Lean4Terms/Analysis/Alibaba/AccioAuthorization.lean)
+- `computer-science-verification`: [`Lean4Terms/Corporations/ByteDance/Coze/CN/Terms/Updated20240510H786ba6b8/Security.lean`](https://github.com/lean-cn-law/lean4terms/blob/3b69014450336eb70b1c4a2e837215c0665e6f46/Lean4Terms/Corporations/ByteDance/Coze/CN/Terms/Updated20240510H786ba6b8/Security.lean)
+- `computer-science-verification`: [`Lean4Terms/Corporations/ByteDance/Hongguo/CN/UserAgreement/Effective20260813H5a39740a/Security.lean`](https://github.com/lean-cn-law/lean4terms/blob/3b69014450336eb70b1c4a2e837215c0665e6f46/Lean4Terms/Corporations/ByteDance/Hongguo/CN/UserAgreement/Effective20260813H5a39740a/Security.lean)
+- `computer-science-verification`: [`Lean4Terms/Corporations/ByteDance/Jianying/CN/UserAgreement/Updated20250829H5fe246ae/Security.lean`](https://github.com/lean-cn-law/lean4terms/blob/3b69014450336eb70b1c4a2e837215c0665e6f46/Lean4Terms/Corporations/ByteDance/Jianying/CN/UserAgreement/Updated20250829H5fe246ae/Security.lean)
+- `formalized-papers-general`: [`Lean4Terms.lean`](https://github.com/lean-cn-law/lean4terms/blob/3b69014450336eb70b1c4a2e837215c0665e6f46/Lean4Terms.lean)
+- `formalized-papers-general`: [`Lean4Terms/Analysis.lean`](https://github.com/lean-cn-law/lean4terms/blob/3b69014450336eb70b1c4a2e837215c0665e6f46/Lean4Terms/Analysis.lean)
+- `formalized-papers-general`: [`Lean4Terms/AxiomAudit.lean`](https://github.com/lean-cn-law/lean4terms/blob/3b69014450336eb70b1c4a2e837215c0665e6f46/Lean4Terms/AxiomAudit.lean)
+- `information-game-theory`: [`Lean4Terms/Corporations/Alibaba/AlibabaCom/US/ChannelTerms/Effective20260317Hc8f1c014/Agreement.lean`](https://github.com/lean-cn-law/lean4terms/blob/3b69014450336eb70b1c4a2e837215c0665e6f46/Lean4Terms/Corporations/Alibaba/AlibabaCom/US/ChannelTerms/Effective20260317Hc8f1c014/Agreement.lean)
+- `linear-representation`: [`research/articles/baidu/Matrix.lean`](https://github.com/lean-cn-law/lean4terms/blob/3b69014450336eb70b1c4a2e837215c0665e6f46/research/articles/baidu/Matrix.lean)
+- `tensors-ml-gpu`: [`research/law_links/Kernel.lean`](https://github.com/lean-cn-law/lean4terms/blob/3b69014450336eb70b1c4a2e837215c0665e6f46/research/law_links/Kernel.lean)

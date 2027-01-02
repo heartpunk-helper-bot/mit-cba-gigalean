@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `439` (out of `455` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tunaovul__erdos643-uniform-palomar.jsonl.gz` (4.0 KB)
 - **Upstream Git Size:** `601.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T18:58:48Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T14:20:12Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Distinct unions of disjoint pairs for every n ≥ 2t + 1 (Erdős #643).
 
 ## Agent Commands

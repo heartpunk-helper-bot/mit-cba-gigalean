@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `8db79f13cf211b570e3116301d91379fbc01cf3e`
 - **Formal Proof Files:** `75` (out of `95` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Aaron1011__gromov.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.63 MB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0-rc2` | **Last Pushed:** `2026-08-05T00:32:24Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via AnabLab/section-conjecture.
 
 ## Agent Commands

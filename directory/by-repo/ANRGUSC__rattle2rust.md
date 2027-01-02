@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `394` (out of `3,905` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ANRGUSC__rattle2rust.jsonl.gz` (4.0 KB)
 - **Upstream Git Size:** `5.71 MB` | **Stars:** `5` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T05:41:37Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T08:02:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

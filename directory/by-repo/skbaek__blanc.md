@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3771ad108f4f272e378066c6079f0047f90f23c6`
 - **Formal Proof Files:** `2,257` (out of `2,507` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/skbaek__blanc.jsonl.gz` (22.2 KB)
-- **Upstream Git Size:** `67.35 MB` | **Stars:** `7` | **License:** `MIT`
+- **Upstream Git Size:** `67.35 MB` | **Stars:** `10` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-26T03:09:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

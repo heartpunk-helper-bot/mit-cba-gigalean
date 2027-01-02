@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `45f5cdc002c1032f17fce41aa25411ab6f04dc58`
 - **Formal Proof Files:** `68` (out of `96` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lana-agents__heights.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.46 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-23T06:16:29Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via AnabLab/section-conjecture.
 
 ## Agent Commands

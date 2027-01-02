@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e360b6c44dd64265d8db01078a754aacab26e4bd`
 - **Formal Proof Files:** `286` (out of `2,225` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PieroBorgatta__Collatz.jsonl.gz` (4.7 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `25.90 MB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-02T16:13:29Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

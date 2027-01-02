@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/CODEPhylo/phylolean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `63bc3a2cd31da4d8e0f64ae24a94780260543f46`
-- **Formal Proof Files:** `224` (out of `290` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/CODEPhylo__phylolean.jsonl.gz` (2.6 KB)
-- **Upstream Git Size:** `3.14 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T07:28:46Z`
+- **Pinned Commit (`main`):** `2aa07c7a2e4bed3fc6b2259cdc7f1f67821f39a7`
+- **Formal Proof Files:** `241` (out of `310` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/CODEPhylo__phylolean.jsonl.gz` (2.8 KB)
+- **Upstream Git Size:** `2.58 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-02T00:20:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch CODEPhylo/phylolean --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 199 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 216 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 13 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 4 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 3 |
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch CODEPhylo/phylolean --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `PhyloLean` | 195 |
+| `tactics-meta-infrastructure` | `PhyloLean` | 212 |
 | `probability-statistics` | `PhyloLean` | 13 |
 | `tensors-ml-gpu` | `PhyloLean` | 4 |
 | `tactics-meta-infrastructure` | `Root` | 3 |
@@ -43,20 +43,20 @@ python3 scripts/gigalean.py fetch CODEPhylo/phylolean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`PhyloLean/BirthDeath/Forward/Planar.lean`](https://github.com/CODEPhylo/phylolean/blob/63bc3a2cd31da4d8e0f64ae24a94780260543f46/PhyloLean/BirthDeath/Forward/Planar.lean)
-- `combinatorics`: [`PhyloLean/BirthDeath/Forward/RootPlanar.lean`](https://github.com/CODEPhylo/phylolean/blob/63bc3a2cd31da4d8e0f64ae24a94780260543f46/PhyloLean/BirthDeath/Forward/RootPlanar.lean)
-- `combinatorics`: [`PhyloLean/BirthDeath/Forward/RootPlanarSA.lean`](https://github.com/CODEPhylo/phylolean/blob/63bc3a2cd31da4d8e0f64ae24a94780260543f46/PhyloLean/BirthDeath/Forward/RootPlanarSA.lean)
-- `geometry-topology`: [`PhyloLean/TreeTopology/TimeTreeMetric.lean`](https://github.com/CODEPhylo/phylolean/blob/63bc3a2cd31da4d8e0f64ae24a94780260543f46/PhyloLean/TreeTopology/TimeTreeMetric.lean)
-- `linear-representation`: [`PhyloLean/Substitution/RateMatrix.lean`](https://github.com/CODEPhylo/phylolean/blob/63bc3a2cd31da4d8e0f64ae24a94780260543f46/PhyloLean/Substitution/RateMatrix.lean)
-- `measure-dynamics`: [`PhyloLean/Coalescent/AttachMeasurable.lean`](https://github.com/CODEPhylo/phylolean/blob/63bc3a2cd31da4d8e0f64ae24a94780260543f46/PhyloLean/Coalescent/AttachMeasurable.lean)
-- `measure-dynamics`: [`PhyloLean/Substitution/Measurable.lean`](https://github.com/CODEPhylo/phylolean/blob/63bc3a2cd31da4d8e0f64ae24a94780260543f46/PhyloLean/Substitution/Measurable.lean)
-- `number-theory`: [`PhyloLean/Spec/WeightedDirichlet.lean`](https://github.com/CODEPhylo/phylolean/blob/63bc3a2cd31da4d8e0f64ae24a94780260543f46/PhyloLean/Spec/WeightedDirichlet.lean)
-- `probability-statistics`: [`PhyloLean/Coalescent/Markov.lean`](https://github.com/CODEPhylo/phylolean/blob/63bc3a2cd31da4d8e0f64ae24a94780260543f46/PhyloLean/Coalescent/Markov.lean)
-- `probability-statistics`: [`PhyloLean/Coalescent/MarkovIntegral.lean`](https://github.com/CODEPhylo/phylolean/blob/63bc3a2cd31da4d8e0f64ae24a94780260543f46/PhyloLean/Coalescent/MarkovIntegral.lean)
-- `probability-statistics`: [`PhyloLean/Exec/PoissonTaxa.lean`](https://github.com/CODEPhylo/phylolean/blob/63bc3a2cd31da4d8e0f64ae24a94780260543f46/PhyloLean/Exec/PoissonTaxa.lean)
-- `tactics-meta-infrastructure`: [`PhyloLean.lean`](https://github.com/CODEPhylo/phylolean/blob/63bc3a2cd31da4d8e0f64ae24a94780260543f46/PhyloLean.lean)
-- `tactics-meta-infrastructure`: [`PhyloLean/BirthDeath/BDTaxa.lean`](https://github.com/CODEPhylo/phylolean/blob/63bc3a2cd31da4d8e0f64ae24a94780260543f46/PhyloLean/BirthDeath/BDTaxa.lean)
-- `tactics-meta-infrastructure`: [`PhyloLean/BirthDeath/Forward/BDTaxaLaw.lean`](https://github.com/CODEPhylo/phylolean/blob/63bc3a2cd31da4d8e0f64ae24a94780260543f46/PhyloLean/BirthDeath/Forward/BDTaxaLaw.lean)
-- `tensors-ml-gpu`: [`PhyloLean/BirthDeath/Forward/RootAgesKernelSA.lean`](https://github.com/CODEPhylo/phylolean/blob/63bc3a2cd31da4d8e0f64ae24a94780260543f46/PhyloLean/BirthDeath/Forward/RootAgesKernelSA.lean)
-- `tensors-ml-gpu`: [`PhyloLean/BirthDeath/ParamKernel.lean`](https://github.com/CODEPhylo/phylolean/blob/63bc3a2cd31da4d8e0f64ae24a94780260543f46/PhyloLean/BirthDeath/ParamKernel.lean)
-- `tensors-ml-gpu`: [`PhyloLean/BirthDeath/SamplingKernel.lean`](https://github.com/CODEPhylo/phylolean/blob/63bc3a2cd31da4d8e0f64ae24a94780260543f46/PhyloLean/BirthDeath/SamplingKernel.lean)
+- `combinatorics`: [`PhyloLean/BirthDeath/Forward/Planar.lean`](https://github.com/CODEPhylo/phylolean/blob/2aa07c7a2e4bed3fc6b2259cdc7f1f67821f39a7/PhyloLean/BirthDeath/Forward/Planar.lean)
+- `combinatorics`: [`PhyloLean/BirthDeath/Forward/RootPlanar.lean`](https://github.com/CODEPhylo/phylolean/blob/2aa07c7a2e4bed3fc6b2259cdc7f1f67821f39a7/PhyloLean/BirthDeath/Forward/RootPlanar.lean)
+- `combinatorics`: [`PhyloLean/BirthDeath/Forward/RootPlanarSA.lean`](https://github.com/CODEPhylo/phylolean/blob/2aa07c7a2e4bed3fc6b2259cdc7f1f67821f39a7/PhyloLean/BirthDeath/Forward/RootPlanarSA.lean)
+- `geometry-topology`: [`PhyloLean/TreeTopology/TimeTreeMetric.lean`](https://github.com/CODEPhylo/phylolean/blob/2aa07c7a2e4bed3fc6b2259cdc7f1f67821f39a7/PhyloLean/TreeTopology/TimeTreeMetric.lean)
+- `linear-representation`: [`PhyloLean/Substitution/RateMatrix.lean`](https://github.com/CODEPhylo/phylolean/blob/2aa07c7a2e4bed3fc6b2259cdc7f1f67821f39a7/PhyloLean/Substitution/RateMatrix.lean)
+- `measure-dynamics`: [`PhyloLean/Coalescent/AttachMeasurable.lean`](https://github.com/CODEPhylo/phylolean/blob/2aa07c7a2e4bed3fc6b2259cdc7f1f67821f39a7/PhyloLean/Coalescent/AttachMeasurable.lean)
+- `measure-dynamics`: [`PhyloLean/Substitution/Measurable.lean`](https://github.com/CODEPhylo/phylolean/blob/2aa07c7a2e4bed3fc6b2259cdc7f1f67821f39a7/PhyloLean/Substitution/Measurable.lean)
+- `number-theory`: [`PhyloLean/Spec/WeightedDirichlet.lean`](https://github.com/CODEPhylo/phylolean/blob/2aa07c7a2e4bed3fc6b2259cdc7f1f67821f39a7/PhyloLean/Spec/WeightedDirichlet.lean)
+- `probability-statistics`: [`PhyloLean/Coalescent/Markov.lean`](https://github.com/CODEPhylo/phylolean/blob/2aa07c7a2e4bed3fc6b2259cdc7f1f67821f39a7/PhyloLean/Coalescent/Markov.lean)
+- `probability-statistics`: [`PhyloLean/Coalescent/MarkovIntegral.lean`](https://github.com/CODEPhylo/phylolean/blob/2aa07c7a2e4bed3fc6b2259cdc7f1f67821f39a7/PhyloLean/Coalescent/MarkovIntegral.lean)
+- `probability-statistics`: [`PhyloLean/Exec/PoissonTaxa.lean`](https://github.com/CODEPhylo/phylolean/blob/2aa07c7a2e4bed3fc6b2259cdc7f1f67821f39a7/PhyloLean/Exec/PoissonTaxa.lean)
+- `tactics-meta-infrastructure`: [`PhyloLean.lean`](https://github.com/CODEPhylo/phylolean/blob/2aa07c7a2e4bed3fc6b2259cdc7f1f67821f39a7/PhyloLean.lean)
+- `tactics-meta-infrastructure`: [`PhyloLean/BirthDeath/BDTaxa.lean`](https://github.com/CODEPhylo/phylolean/blob/2aa07c7a2e4bed3fc6b2259cdc7f1f67821f39a7/PhyloLean/BirthDeath/BDTaxa.lean)
+- `tactics-meta-infrastructure`: [`PhyloLean/BirthDeath/EpochSampledAncestors.lean`](https://github.com/CODEPhylo/phylolean/blob/2aa07c7a2e4bed3fc6b2259cdc7f1f67821f39a7/PhyloLean/BirthDeath/EpochSampledAncestors.lean)
+- `tensors-ml-gpu`: [`PhyloLean/BirthDeath/Forward/RootAgesKernelSA.lean`](https://github.com/CODEPhylo/phylolean/blob/2aa07c7a2e4bed3fc6b2259cdc7f1f67821f39a7/PhyloLean/BirthDeath/Forward/RootAgesKernelSA.lean)
+- `tensors-ml-gpu`: [`PhyloLean/BirthDeath/ParamKernel.lean`](https://github.com/CODEPhylo/phylolean/blob/2aa07c7a2e4bed3fc6b2259cdc7f1f67821f39a7/PhyloLean/BirthDeath/ParamKernel.lean)
+- `tensors-ml-gpu`: [`PhyloLean/BirthDeath/SamplingKernel.lean`](https://github.com/CODEPhylo/phylolean/blob/2aa07c7a2e4bed3fc6b2259cdc7f1f67821f39a7/PhyloLean/BirthDeath/SamplingKernel.lean)

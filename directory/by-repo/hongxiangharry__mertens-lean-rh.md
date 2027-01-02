@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `71e0416635c3283161fa99436a2a89f5350acd92`
 - **Formal Proof Files:** `730` (out of `913` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hongxiangharry__mertens-lean-rh.jsonl.gz` (9.6 KB)
-- **Upstream Git Size:** `5.43 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `5.43 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T08:32:08Z`
 - **Notes:** Auto-discovered from arXiv:2612.43941 — A Fewer-Zeta-Zeros Proof of an Explicit Mertens Lower Bound for Lean Using the Riemann Hypothesis
 

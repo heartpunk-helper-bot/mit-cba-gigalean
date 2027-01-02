@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Grativy6/rh_proof_redteam
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d68debfd48ce67bdaf03eb0a256198c9a7b9f82d`
-- **Formal Proof Files:** `186` (out of `844` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `371254d883c14609752d7efbd186a8f75c83f62b`
+- **Formal Proof Files:** `186` (out of `847` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Grativy6__rh_proof_redteam.jsonl.gz` (3.0 KB)
-- **Upstream Git Size:** `21.67 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T19:40:14Z`
+- **Upstream Git Size:** `21.72 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-30T11:55:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -45,19 +45,19 @@ python3 scripts/gigalean.py fetch Grativy6/rh_proof_redteam --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`receipt-archives/gemini-neon/sources/hostOfFieldOf.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/d68debfd48ce67bdaf03eb0a256198c9a7b9f82d/receipt-archives/gemini-neon/sources/hostOfFieldOf.lean)
-- `algebraic-geometry`: [`receipt-archives/gemini-neon/sources/Etale_Lefschetz.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/d68debfd48ce67bdaf03eb0a256198c9a7b9f82d/receipt-archives/gemini-neon/sources/Etale_Lefschetz.lean)
-- `algebraic-geometry`: [`receipt-archives/gemini-neon/sources/LefschetzFixedPointFiniteEtaleCorrespondence.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/d68debfd48ce67bdaf03eb0a256198c9a7b9f82d/receipt-archives/gemini-neon/sources/LefschetzFixedPointFiniteEtaleCorrespondence.lean)
-- `analysis`: [`receipt-archives/SpectralFrameControls.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/d68debfd48ce67bdaf03eb0a256198c9a7b9f82d/receipt-archives/SpectralFrameControls.lean)
-- `analysis`: [`receipt-archives/gemini-neon/sources/Analytic.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/d68debfd48ce67bdaf03eb0a256198c9a7b9f82d/receipt-archives/gemini-neon/sources/Analytic.lean)
-- `formalized-papers-general`: [`corpus/Interface.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/d68debfd48ce67bdaf03eb0a256198c9a7b9f82d/corpus/Interface.lean)
-- `formalized-papers-general`: [`pal-rh/PALRH.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/d68debfd48ce67bdaf03eb0a256198c9a7b9f82d/pal-rh/PALRH.lean)
-- `formalized-papers-general`: [`pal-rh/PALRH/AlternatingRead.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/d68debfd48ce67bdaf03eb0a256198c9a7b9f82d/pal-rh/PALRH/AlternatingRead.lean)
-- `linear-representation`: [`pal-rh/PALRH/CoreMatrix.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/d68debfd48ce67bdaf03eb0a256198c9a7b9f82d/pal-rh/PALRH/CoreMatrix.lean)
-- `linear-representation`: [`receipt-archives/gemini-neon/sources/EveryCharacter.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/d68debfd48ce67bdaf03eb0a256198c9a7b9f82d/receipt-archives/gemini-neon/sources/EveryCharacter.lean)
-- `linear-representation`: [`receipt-archives/gemini-neon/sources/EveryCharacterOfLiteratureOfVWin.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/d68debfd48ce67bdaf03eb0a256198c9a7b9f82d/receipt-archives/gemini-neon/sources/EveryCharacterOfLiteratureOfVWin.lean)
-- `number-theory`: [`pal-rh/PALRH/CarriedPrime.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/d68debfd48ce67bdaf03eb0a256198c9a7b9f82d/pal-rh/PALRH/CarriedPrime.lean)
-- `number-theory`: [`pal-rh/PALRH/PrimeOpening.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/d68debfd48ce67bdaf03eb0a256198c9a7b9f82d/pal-rh/PALRH/PrimeOpening.lean)
-- `number-theory`: [`pal-rh/PALRH/Sieve.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/d68debfd48ce67bdaf03eb0a256198c9a7b9f82d/pal-rh/PALRH/Sieve.lean)
-- `optimization-numerical`: [`pal-rh/PALRH/TaperedNewton.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/d68debfd48ce67bdaf03eb0a256198c9a7b9f82d/pal-rh/PALRH/TaperedNewton.lean)
-- `probability-statistics`: [`receipt-archives/TwoRowBernoulli.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/d68debfd48ce67bdaf03eb0a256198c9a7b9f82d/receipt-archives/TwoRowBernoulli.lean)
+- `algebra`: [`receipt-archives/gemini-neon/sources/hostOfFieldOf.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/371254d883c14609752d7efbd186a8f75c83f62b/receipt-archives/gemini-neon/sources/hostOfFieldOf.lean)
+- `algebraic-geometry`: [`receipt-archives/gemini-neon/sources/Etale_Lefschetz.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/371254d883c14609752d7efbd186a8f75c83f62b/receipt-archives/gemini-neon/sources/Etale_Lefschetz.lean)
+- `algebraic-geometry`: [`receipt-archives/gemini-neon/sources/LefschetzFixedPointFiniteEtaleCorrespondence.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/371254d883c14609752d7efbd186a8f75c83f62b/receipt-archives/gemini-neon/sources/LefschetzFixedPointFiniteEtaleCorrespondence.lean)
+- `analysis`: [`receipt-archives/SpectralFrameControls.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/371254d883c14609752d7efbd186a8f75c83f62b/receipt-archives/SpectralFrameControls.lean)
+- `analysis`: [`receipt-archives/gemini-neon/sources/Analytic.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/371254d883c14609752d7efbd186a8f75c83f62b/receipt-archives/gemini-neon/sources/Analytic.lean)
+- `formalized-papers-general`: [`corpus/Interface.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/371254d883c14609752d7efbd186a8f75c83f62b/corpus/Interface.lean)
+- `formalized-papers-general`: [`pal-rh/PALRH.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/371254d883c14609752d7efbd186a8f75c83f62b/pal-rh/PALRH.lean)
+- `formalized-papers-general`: [`pal-rh/PALRH/AlternatingRead.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/371254d883c14609752d7efbd186a8f75c83f62b/pal-rh/PALRH/AlternatingRead.lean)
+- `linear-representation`: [`pal-rh/PALRH/CoreMatrix.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/371254d883c14609752d7efbd186a8f75c83f62b/pal-rh/PALRH/CoreMatrix.lean)
+- `linear-representation`: [`receipt-archives/gemini-neon/sources/EveryCharacter.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/371254d883c14609752d7efbd186a8f75c83f62b/receipt-archives/gemini-neon/sources/EveryCharacter.lean)
+- `linear-representation`: [`receipt-archives/gemini-neon/sources/EveryCharacterOfLiteratureOfVWin.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/371254d883c14609752d7efbd186a8f75c83f62b/receipt-archives/gemini-neon/sources/EveryCharacterOfLiteratureOfVWin.lean)
+- `number-theory`: [`pal-rh/PALRH/CarriedPrime.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/371254d883c14609752d7efbd186a8f75c83f62b/pal-rh/PALRH/CarriedPrime.lean)
+- `number-theory`: [`pal-rh/PALRH/PrimeOpening.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/371254d883c14609752d7efbd186a8f75c83f62b/pal-rh/PALRH/PrimeOpening.lean)
+- `number-theory`: [`pal-rh/PALRH/Sieve.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/371254d883c14609752d7efbd186a8f75c83f62b/pal-rh/PALRH/Sieve.lean)
+- `optimization-numerical`: [`pal-rh/PALRH/TaperedNewton.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/371254d883c14609752d7efbd186a8f75c83f62b/pal-rh/PALRH/TaperedNewton.lean)
+- `probability-statistics`: [`receipt-archives/TwoRowBernoulli.lean`](https://github.com/Grativy6/rh_proof_redteam/blob/371254d883c14609752d7efbd186a8f75c83f62b/receipt-archives/TwoRowBernoulli.lean)

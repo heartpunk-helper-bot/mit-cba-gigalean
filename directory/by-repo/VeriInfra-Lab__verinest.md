@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e9b221c5135349d9cdc6e5841019d5f2d0a8a698`
 - **Formal Proof Files:** `910` (out of `5,602` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/VeriInfra-Lab__verinest.jsonl.gz` (12.3 KB)
-- **Upstream Git Size:** `39.48 MB` | **Stars:** `5` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2026-12-28T05:03:33Z`
+- **Upstream Git Size:** `41.32 MB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.31.0` | **Last Pushed:** `2027-01-01T12:52:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

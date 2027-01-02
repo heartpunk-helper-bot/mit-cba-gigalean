@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0743c8ec283575c65f5d7f3664dd7e761f8d39c9`
 - **Formal Proof Files:** `89` (out of `98` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ooovi__Polyhedral.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `1.96 MB` | **Stars:** `16` | **License:** `Unknown`
+- **Upstream Git Size:** `1.96 MB` | **Stars:** `17` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-22T19:01:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

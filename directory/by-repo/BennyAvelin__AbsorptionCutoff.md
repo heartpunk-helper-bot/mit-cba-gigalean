@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0f4e03fb6c08abbf6464bdaa2de0210f71eb4483`
 - **Formal Proof Files:** `102` (out of `165` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BennyAvelin__AbsorptionCutoff.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.28 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-08T14:38:15Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via AnabLab/section-conjecture.
 
 ## Agent Commands
