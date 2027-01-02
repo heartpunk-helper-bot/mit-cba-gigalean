@@ -1,0 +1,34 @@
+[Unit]
+Description=GigaLean Isolated Federated T0 Kernel Replay Daemon (bwrap + elan + GCS Mathlib pools)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ricfulop
+Group=ricfulop
+WorkingDirectory=/opt/gigalean
+Environment=PYTHONUNBUFFERED=1
+Environment=ELAN_HOME=/mnt/gigalean-data/elan
+Environment=GIGALEAN_T0_POOL_GCS_URI=gs://yoloneer-gigalean-t0-pools
+Environment=PATH=/mnt/gigalean-data/bin:/mnt/gigalean-data/elan/bin:/snap/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/python3 -m gigalean.t0_replay --daemon \
+  --socket /mnt/gigalean-data/t0-replay.sock \
+  --t0-db /mnt/gigalean-data/gigalean_t0_receipts.db \
+  --t3-db /mnt/gigalean-data/gigalean_t3_audit.db \
+  --state-dir /mnt/gigalean-data/t0-verifier \
+  --pools-dir /mnt/gigalean-data/t0-pools \
+  --pool-gcs-bucket gs://yoloneer-gigalean-t0-pools \
+  --require-sandbox \
+  --auto-install-toolchains \
+  --max-concurrency 2 \
+  --timeout-s 120
+Restart=always
+RestartSec=3
+Nice=10
+CPUQuota=200%
+MemoryMax=8G
+UMask=0000
+
+[Install]
+WantedBy=multi-user.target

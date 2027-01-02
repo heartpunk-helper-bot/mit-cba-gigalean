@@ -193,6 +193,13 @@ def main(argv: list[str] | None = None) -> int:
     }
     if args.api_key:
         headers["X-GigaLean-Key"] = args.api_key
+    elif oidc_token:
+        headers["Authorization"] = f"Bearer {oidc_token}"
+    else:
+        print(
+            "Warning: neither --api-key nor GitHub Actions OIDC (permissions: id-token: write) detected; request may be rejected with 401.",
+            file=sys.stderr,
+        )
 
     req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=headers, method="POST")
     try:

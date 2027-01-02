@@ -983,10 +983,12 @@ class GigaLeanMCPCore:
             if wb_rcpt is not None:
                 from .t0_corpus import resolve_t0_receipts_db_path
                 from .t0_replay import writeback_t0_receipt_for_vbm
+                from .t0_verifier import resolve_t0_state_dir
                 from .t3_audit import resolve_t3_db_path
 
                 t3_p = resolve_t3_db_path(self.repo_root)
                 t0_p = resolve_t0_receipts_db_path(self.repo_root, t3_db_path=t3_p)
+                st_p = resolve_t0_state_dir(self.repo_root)
                 deps_list = list(args["dependencies"])
                 first_dep = deps_list[0] if deps_list and isinstance(deps_list[0], dict) else {}
                 trusted_pubs_raw = os.environ.get("GIGALEAN_T0_TRUSTED_PUBKEYS", "").strip()
@@ -994,6 +996,7 @@ class GigaLeanMCPCore:
                 wb_res = writeback_t0_receipt_for_vbm(
                     t0_db_path=t0_p,
                     t3_db_path=t3_p,
+                    state_dir=st_p,
                     cone_sha256=str(args.get("cone_sha256") or "") or None,
                     repo=str(args.get("repo") or first_dep.get("repo") or ""),
                     path=str(args.get("path") or first_dep.get("path") or ""),
@@ -1001,6 +1004,7 @@ class GigaLeanMCPCore:
                     lean_toolchain=lean_tc,
                     t0_receipt=wb_rcpt,
                     trusted_pubkeys=trusted_pubs,
+                    replay_socket=(os.environ.get("GIGALEAN_T0_REPLAY_SOCKET") or "").strip() or None,
                     lane="vbm_writeback",
                 )
                 if isinstance(reg_out, dict):

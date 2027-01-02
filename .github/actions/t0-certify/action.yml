@@ -30,8 +30,13 @@ inputs:
     required: false
     default: "https://api.gigalean.org"
   api-key:
-    description: "GigaLean API / researcher / worker key (store in repository secrets as GIGALEAN_API_KEY)"
-    required: true
+    description: "Optional GigaLean API / researcher / worker key. Omit for zero-secret GitHub Actions OIDC certification (requires `permissions: id-token: write`)."
+    required: false
+    default: ""
+  oidc-audience:
+    description: "GitHub Actions OIDC token audience (defaults to https://api.gigalean.org)"
+    required: false
+    default: "https://api.gigalean.org"
   gigalean-ref:
     description: "Git ref of ricfulop/mit-cba-gigalean to use for the submission helper"
     required: false
@@ -89,6 +94,7 @@ runs:
           --project-dir "${{ inputs.project-dir }}"
           --repo "${GITHUB_REPOSITORY}"
           --head-sha "${GITHUB_SHA}"
+          --oidc-audience "${{ inputs.oidc-audience }}"
         )
         if [ "${{ inputs.project-dir }}" != "." ] && [ "${{ inputs.project-dir }}" != "" ]; then
           ARGS+=(--project-root "${{ inputs.project-dir }}")

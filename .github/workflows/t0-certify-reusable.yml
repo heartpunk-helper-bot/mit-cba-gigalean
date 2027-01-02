@@ -30,8 +30,8 @@ on:
         default: "https://api.gigalean.org"
     secrets:
       GIGALEAN_API_KEY:
-        description: "GigaLean API key for submitting .olean witnesses to /api/v1/t0/replay"
-        required: true
+        description: "Optional GigaLean API key (omit for zero-secret GitHub Actions OIDC certification)"
+        required: false
 
 permissions:
   contents: read

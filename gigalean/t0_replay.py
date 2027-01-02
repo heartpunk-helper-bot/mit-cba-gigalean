@@ -29,6 +29,9 @@ from __future__ import annotations
 import base64
 from datetime import datetime, timezone
 import hashlib
+import hmac
+import http.client
+from http.server import BaseHTTPRequestHandler, HTTPServer
 import io
 import json
 import os
@@ -36,14 +39,19 @@ from pathlib import Path
 import platform
 import re
 import shutil
+import socket
+import socketserver
 import subprocess
 import tarfile
 import tempfile
+import threading
 import time
+import urllib.error
+import urllib.request
 from typing import Any
 
 from .common import utcnow_iso
-from .ed25519 import sign_gigalean_receipt
+from .ed25519 import ed25519_pubkey_from_seed, sign_gigalean_receipt
 from .loogle_engine import extract_lean_declarations
 from .t0_corpus import (
     STANDARD_LEAN_AXIOMS,
@@ -65,7 +73,7 @@ from .t0_verifier import (
     normalize_toolchain_id,
     resolve_t0_state_dir,
 )
-from .t3_audit import query_file_t3
+from .t3_audit import parse_lake_manifest, query_file_t3
 
 MAX_REPLAY_COMPRESSED_BYTES = 64 * 1024 * 1024   # 64 MiB compressed upload cap
 MAX_REPLAY_UNCOMPRESSED_BYTES = 256 * 1024 * 1024  # 256 MiB decompressed zip-bomb cap
@@ -341,11 +349,231 @@ def build_olean_replay_bundle(
     return buf.getvalue()
 
 
+_GITHUB_OIDC_ISSUER = "https://token.actions.githubusercontent.com"
+_GITHUB_OIDC_JWKS_URL = "https://token.actions.githubusercontent.com/.well-known/jwks"
+_DEFAULT_OIDC_AUDIENCES: frozenset[str] = frozenset({"https://api.gigalean.org", "gigalean"})
+# RFC 8017 Section 9.2 DigestInfo DER prefix for SHA-256
+_SHA256_DER_PREFIX = bytes.fromhex("3031300d060960864801650304020105000420")
+
+_JWKS_CACHE_LOCK = threading.Lock()
+_JWKS_CACHE: dict[str, tuple[float, list[dict[str, Any]]]] = {}
+_JWKS_LAST_REFRESH: dict[str, float] = {}
+_JWKS_TTL_SEC = 3600.0
+_JWKS_MIN_REFRESH_SEC = 30.0
+
+
+def _b64url_decode(raw: str) -> bytes:
+    s = (raw or "").strip()
+    if not s:
+        raise ValueError("empty base64url segment")
+    padded = s + "=" * (-len(s) % 4)
+    return base64.urlsafe_b64decode(padded.encode("ascii"))
+
+
+def _verify_rs256_jwk(signing_input: bytes, signature: bytes, jwk: dict[str, Any]) -> bool:
+    """Pure-Python RFC 8017 RSASSA-PKCS1-v1_5 + SHA-256 signature verification against an RSA JWK."""
+    if not isinstance(jwk, dict) or str(jwk.get("kty") or "").upper() != "RSA":
+        return False
+    try:
+        n_bytes = _b64url_decode(str(jwk.get("n") or ""))
+        e_bytes = _b64url_decode(str(jwk.get("e") or ""))
+    except Exception:
+        return False
+    n = int.from_bytes(n_bytes, "big")
+    e = int.from_bytes(e_bytes, "big")
+    if n.bit_length() < 2048 or e < 3 or (e & 1) == 0 or e >= n:
+        return False
+    k = (n.bit_length() + 7) // 8
+    if len(signature) != k:
+        return False
+    sig_int = int.from_bytes(signature, "big")
+    if sig_int >= n:
+        return False
+
+    em = pow(sig_int, e, n).to_bytes(k, "big")
+    digest_info = _SHA256_DER_PREFIX + hashlib.sha256(signing_input).digest()
+    ps_len = k - 3 - len(digest_info)
+    if ps_len < 8:
+        return False
+    expected = b"\x00\x01" + (b"\xff" * ps_len) + b"\x00" + digest_info
+    return hmac.compare_digest(em, expected)
+
+
+def _fetch_github_oidc_jwks(
+    jwks_url: str = _GITHUB_OIDC_JWKS_URL,
+    *,
+    force_refresh: bool = False,
+    timeout_s: float = 10.0,
+) -> list[dict[str, Any]]:
+    """Fetch and TTL-cache GitHub Actions OIDC JWKS public keys."""
+    now = time.time()
+    with _JWKS_CACHE_LOCK:
+        cached = _JWKS_CACHE.get(jwks_url)
+        if cached is not None and not force_refresh and (now - cached[0]) < _JWKS_TTL_SEC:
+            return list(cached[1])
+        last_ref = _JWKS_LAST_REFRESH.get(jwks_url, 0.0)
+        if force_refresh and cached is not None and (now - last_ref) < _JWKS_MIN_REFRESH_SEC:
+            return list(cached[1])
+
+    req = urllib.request.Request(
+        jwks_url,
+        headers={"Accept": "application/json", "User-Agent": "gigalean-oidc-verifier/1.0"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=timeout_s) as resp:
+            doc = json.loads(resp.read().decode("utf-8"))
+        keys = [k for k in (doc.get("keys") or []) if isinstance(k, dict)]
+        if keys:
+            with _JWKS_CACHE_LOCK:
+                _JWKS_CACHE[jwks_url] = (now, keys)
+                _JWKS_LAST_REFRESH[jwks_url] = now
+            return keys
+    except Exception:
+        with _JWKS_CACHE_LOCK:
+            cached = _JWKS_CACHE.get(jwks_url)
+            if cached is not None:
+                return list(cached[1])
+    return []
+
+
+def verify_github_oidc_jwt(
+    token: str,
+    *,
+    expected_repo: str | None = None,
+    expected_sha: str | None = None,
+    allowed_audiences: set[str] | frozenset[str] | None = None,
+    allowed_orgs: set[str] | frozenset[str] | None = None,
+    jwks_keys: list[dict[str, Any]] | None = None,
+    jwks_url: str = _GITHUB_OIDC_JWKS_URL,
+    now_ts: float | None = None,
+    clock_skew_s: float = 30.0,
+) -> tuple[bool, dict[str, Any], str]:
+    """Cryptographically verify a GitHub Actions OIDC JWT (RS256 + JWKS + repo/sha binding) fail-closed."""
+    tok = (token or "").strip()
+    parts = tok.split(".")
+    if len(parts) != 3 or any(not p for p in parts):
+        return False, {}, "malformed OIDC JWT"
+    hdr_b64, pay_b64, sig_b64 = parts
+    try:
+        header = json.loads(_b64url_decode(hdr_b64).decode("utf-8"))
+        payload = json.loads(_b64url_decode(pay_b64).decode("utf-8"))
+        sig_bytes = _b64url_decode(sig_b64)
+    except Exception:
+        return False, {}, "invalid base64url/JSON in OIDC JWT"
+
+    if not isinstance(header, dict) or not isinstance(payload, dict):
+        return False, {}, "OIDC JWT header/payload must be JSON objects"
+    if str(header.get("alg") or "") != "RS256":
+        return False, {}, f"unsupported OIDC JWT alg: {header.get('alg')!r}"
+
+    kid = str(header.get("kid") or "").strip()
+    keys = list(jwks_keys) if jwks_keys is not None else _fetch_github_oidc_jwks(jwks_url)
+    candidates = [k for k in keys if (not kid or str(k.get("kid") or "") == kid)]
+    if not candidates and jwks_keys is None:
+        keys = _fetch_github_oidc_jwks(jwks_url, force_refresh=True)
+        candidates = [k for k in keys if (not kid or str(k.get("kid") or "") == kid)]
+    if not candidates:
+        return False, {}, "no matching GitHub OIDC JWKS key found for token kid"
+
+    signing_input = f"{hdr_b64}.{pay_b64}".encode("ascii")
+    if not any(_verify_rs256_jwk(signing_input, sig_bytes, jwk) for jwk in candidates):
+        return False, {}, "OIDC JWT RS256 signature verification failed"
+
+    if str(payload.get("iss") or "") != _GITHUB_OIDC_ISSUER:
+        return False, {}, f"unexpected OIDC issuer: {payload.get('iss')!r}"
+
+    eff_now = time.time() if now_ts is None else float(now_ts)
+    exp = payload.get("exp")
+    if not isinstance(exp, (int, float)) or eff_now > float(exp) + clock_skew_s:
+        return False, {}, "OIDC JWT is expired or missing exp"
+    nbf = payload.get("nbf")
+    if isinstance(nbf, (int, float)) and eff_now < float(nbf) - clock_skew_s:
+        return False, {}, "OIDC JWT not yet valid (nbf)"
+    iat = payload.get("iat")
+    if isinstance(iat, (int, float)) and eff_now < float(iat) - clock_skew_s:
+        return False, {}, "OIDC JWT issued in the future (iat)"
+
+    if allowed_audiences is None:
+        env_auds = {
+            a.strip()
+            for a in (os.environ.get("GIGALEAN_GITHUB_OIDC_AUDIENCES") or "").split(",")
+            if a.strip()
+        }
+        eff_auds: set[str] | frozenset[str] = env_auds or _DEFAULT_OIDC_AUDIENCES
+    else:
+        eff_auds = allowed_audiences
+
+    raw_aud = payload.get("aud")
+    token_auds = [str(a) for a in raw_aud] if isinstance(raw_aud, list) else ([str(raw_aud)] if raw_aud else [])
+    if not any(a in eff_auds for a in token_auds):
+        return False, {}, f"OIDC JWT audience {token_auds!r} not in allowed audiences"
+
+    tok_repo = str(payload.get("repository") or "").strip()
+    if not tok_repo or "/" not in tok_repo:
+        return False, {}, "OIDC JWT missing repository claim"
+    if expected_repo and tok_repo.lower() != expected_repo.strip().lower():
+        return False, {}, f"OIDC JWT repository '{tok_repo}' does not match submitted repo '{expected_repo}'"
+
+    if allowed_orgs is None:
+        env_orgs = {
+            o.strip().lower()
+            for o in (os.environ.get("GIGALEAN_GITHUB_OIDC_ALLOWED_ORGS") or "").split(",")
+            if o.strip()
+        }
+        eff_orgs: set[str] | frozenset[str] | None = env_orgs or None
+    else:
+        eff_orgs = {o.strip().lower() for o in allowed_orgs if o.strip()} or None
+
+    if eff_orgs is not None:
+        repo_owner = tok_repo.split("/", 1)[0].lower()
+        if repo_owner not in eff_orgs:
+            return False, {}, f"OIDC repository owner '{repo_owner}' not in allowed orgs"
+
+    tok_sha = str(payload.get("sha") or "").strip().lower()
+    exp_sha = (expected_sha or "").strip().lower()
+    if exp_sha and tok_sha:
+        if len(exp_sha) >= 40 and len(tok_sha) >= 40:
+            if tok_sha != exp_sha:
+                return False, {}, "OIDC JWT sha claim does not match submitted head_sha"
+        elif not (tok_sha.startswith(exp_sha) or exp_sha.startswith(tok_sha)):
+            return False, {}, "OIDC JWT sha claim does not match submitted head_sha"
+
+    verified_claims: dict[str, Any] = {}
+    for k in (
+        "iss",
+        "sub",
+        "aud",
+        "repository",
+        "repository_owner",
+        "sha",
+        "ref",
+        "workflow_ref",
+        "job_workflow_ref",
+        "run_id",
+        "run_attempt",
+        "actor",
+        "event_name",
+        "exp",
+    ):
+        if k in payload and payload[k] is not None:
+            verified_claims[k] = payload[k]
+    return True, verified_claims, ""
+
+
 def _parse_github_oidc_metadata(
     github_oidc: dict[str, Any] | None = None,
     oidc_token: str | None = None,
+    *,
+    verified_claims: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
-    """Parse optional GitHub Actions OIDC metadata (fail-closed: never claims JWT verified without signature check)."""
+    """Parse GitHub Actions OIDC metadata (only marks `oidc_jwt_verified=True` when cryptographically verified)."""
+    if isinstance(verified_claims, dict) and verified_claims.get("repository"):
+        claims = dict(verified_claims)
+        return {
+            "oidc_claims": claims,
+            "oidc_jwt_present": True,
+            "oidc_jwt_verified": True,
+        }
     claims: dict[str, Any] = {}
     jwt_parsed = False
     if oidc_token and isinstance(oidc_token, str) and oidc_token.count(".") == 2:
@@ -354,7 +582,7 @@ def _parse_github_oidc_metadata(
             padded = payload_b64 + "=" * (-len(payload_b64) % 4)
             decoded = json.loads(base64.urlsafe_b64decode(padded.encode("ascii")).decode("utf-8"))
             if isinstance(decoded, dict):
-                if decoded.get("iss") == "https://token.actions.githubusercontent.com":
+                if decoded.get("iss") == _GITHUB_OIDC_ISSUER:
                     jwt_parsed = True
                     for k in ("repository", "sha", "ref", "workflow_ref", "run_id", "actor", "aud", "exp"):
                         if k in decoded:
@@ -368,9 +596,6 @@ def _parse_github_oidc_metadata(
     return {
         "oidc_claims": claims,
         "oidc_jwt_present": jwt_parsed,
-        # Fail-closed: full RS256 JWKS signature verification requires online JWKS fetch;
-        # we only mark `oidc_attested` when valid claims match the submitted repo + head_sha
-        # (and record `oidc_jwt_verified=False` unless verified against JWKS).
         "oidc_jwt_verified": False,
     }
 
@@ -518,11 +743,13 @@ def replay_olean_bundle_t0(
     t3_db_path: Path | None = None,
     state_dir: Path | None = None,
     pools_dir: Path | None = None,
+    pool_gcs_uri: str | None = None,
     require_sandbox: bool = False,
     auto_install_toolchains: bool = False,
     timeout_s: float = 120.0,
     github_oidc: dict[str, Any] | None = None,
     oidc_token: str | None = None,
+    oidc_verified_claims: dict[str, Any] | None = None,
     persist: bool = True,
 ) -> dict[str, Any]:
     """Run zero-trust offline Lean 4 kernel replay (`trustLevel := 0`, `loadExts := false`) on a `.olean` bundle.
@@ -564,8 +791,10 @@ def replay_olean_bundle_t0(
                 "installed_toolchains": sorted(installed),
             }
 
-    oidc_info = _parse_github_oidc_metadata(github_oidc, oidc_token)
+    oidc_info = _parse_github_oidc_metadata(github_oidc, oidc_token, verified_claims=oidc_verified_claims)
     oidc_claims = oidc_info["oidc_claims"]
+    if not head_sha and oidc_info["oidc_jwt_verified"] and oidc_claims.get("sha"):
+        head_sha = str(oidc_claims["sha"]).strip()
     oidc_matches_repo = bool(
         oidc_claims.get("repository")
         and str(oidc_claims["repository"]).strip().lower() == repo.strip().lower()
@@ -612,22 +841,63 @@ def replay_olean_bundle_t0(
         else:
             target_mods = sorted(discovered_oleans.keys())
 
-        # Resolve optional pre-warmed Mathlib `.olean` base pool (strictly read-only LEAN_PATH)
+        # Auto-detect mathlib_rev from bundled lake-manifest.json if caller omitted it
+        eff_mathlib_rev = (mathlib_rev or "").strip() or None
+        manifest_path = work_dir / "lake-manifest.json"
+        if not eff_mathlib_rev and manifest_path.is_file():
+            try:
+                m_info = parse_lake_manifest(manifest_path)
+                if m_info and m_info.get("mathlib_rev"):
+                    eff_mathlib_rev = str(m_info["mathlib_rev"]).strip() or None
+            except Exception:
+                pass
+        mentions_mathlib = bool(eff_mathlib_rev) or any(m.startswith("Mathlib") for m in target_mods)
+        if not mentions_mathlib:
+            for lf_name in ("lakefile.toml", "lakefile.lean", "lake-manifest.json"):
+                lf_p = work_dir / lf_name
+                if lf_p.is_file() and "mathlib" in lf_p.read_text(encoding="utf-8", errors="ignore").lower():
+                    mentions_mathlib = True
+                    break
+
+        # Resolve optional pre-warmed Mathlib `.olean` base pool (strictly read-only LEAN_PATH),
+        # with optional on-demand restore from GCS base pool cache when configured.
         lean_paths = [str(lib_root)]
         pool_hit = False
         if pools_dir is not None and t0_db_path is not None:
-            from .t0_pools import find_ready_pool_dir, find_ready_pool_for_toolchain
+            from .t0_pools import (
+                find_or_restore_gcs_pool_for_toolchain,
+                find_ready_pool_dir,
+                find_ready_pool_for_toolchain,
+                pool_dir_for_key,
+                restore_mathlib_pool_from_gcs,
+            )
 
+            eff_gcs_uri = (pool_gcs_uri or os.environ.get("GIGALEAN_T0_POOL_GCS_URI") or "").strip() or None
             ready_pool: Path | None = None
-            if mathlib_rev:
-                ready_pool = find_ready_pool_dir(t0_db_path, pools_dir, lean_toolchain=tc_norm, mathlib_rev=mathlib_rev)
-            elif any(m.startswith("Mathlib") for m in target_mods):
-                match = find_ready_pool_for_toolchain(t0_db_path, pools_dir, lean_toolchain=tc_norm)
+            if eff_mathlib_rev:
+                ready_pool = find_ready_pool_dir(
+                    t0_db_path, pools_dir, lean_toolchain=tc_norm, mathlib_rev=eff_mathlib_rev
+                )
+                if ready_pool is None and eff_gcs_uri:
+                    pk = make_pool_key(tc_norm, eff_mathlib_rev)
+                    target_pool_dir = pool_dir_for_key(pools_dir, pk)
+                    rest = restore_mathlib_pool_from_gcs(target_pool_dir, gcs_cache_uri=eff_gcs_uri)
+                    if rest.get("hit") and target_pool_dir.is_dir():
+                        ready_pool = target_pool_dir
+            elif mentions_mathlib:
+                match = (
+                    find_or_restore_gcs_pool_for_toolchain(
+                        t0_db_path, pools_dir, lean_toolchain=tc_norm, gcs_cache_uri=eff_gcs_uri
+                    )
+                    if eff_gcs_uri
+                    else find_ready_pool_for_toolchain(t0_db_path, pools_dir, lean_toolchain=tc_norm)
+                )
                 if match is not None:
                     ready_pool = match[0]
             if ready_pool is not None:
                 lean_paths.extend(_collect_pool_lean_paths(ready_pool))
                 pool_hit = True
+        mathlib_rev = eff_mathlib_rev
 
         # Execute offline kernel replay + transitive axiom & unsafe audit
         audit_script = work_dir / "_gigalean_replay_audit.lean"
@@ -895,6 +1165,7 @@ def replay_olean_bundle_t0(
             "head_sha": head_sha,
             "source_header_checked": any_source_checked,
             "oidc_attested": oidc_matches_repo,
+            "oidc_jwt_verified": oidc_info["oidc_jwt_verified"],
             "receipt_blake3": rcpt_b3,
             "ed25519_pubkey": pubkey,
             "verified_count": len(verified_entries),
@@ -905,6 +1176,41 @@ def replay_olean_bundle_t0(
             "db": db_stats,
             "elapsed_ms": elapsed_ms,
         }
+
+
+def _resolve_default_trusted_pubkeys(
+    state_dir: Path | None,
+    explicit_trusted: set[str] | None,
+) -> set[str] | None:
+    """Resolve fail-closed Ed25519 pubkey allowlist for VBM signed-receipt write-back.
+
+    When `explicit_trusted` is omitted, falls back to `GIGALEAN_T0_TRUSTED_PUBKEYS` plus
+    GigaLean's own signing pubkey from `state_dir` (`pubkey.hex` or derived from `signing.key`),
+    preventing arbitrary self-signed receipts from writing into `gigalean_t0_receipts.db`.
+    """
+    if explicit_trusted is not None:
+        return set(explicit_trusted)
+    pubs: set[str] = {
+        p.strip()
+        for p in (os.environ.get("GIGALEAN_T0_TRUSTED_PUBKEYS") or "").split(",")
+        if p.strip()
+    }
+    eff_state = Path(state_dir) if state_dir is not None else resolve_t0_state_dir()
+    if eff_state.is_dir():
+        pub_file = eff_state / "pubkey.hex"
+        if pub_file.is_file():
+            val = pub_file.read_text(encoding="utf-8", errors="ignore").strip()
+            if len(val) >= 32:
+                pubs.add(val)
+        key_file = eff_state / "signing.key"
+        if key_file.is_file():
+            seed_hex = key_file.read_text(encoding="utf-8", errors="ignore").strip()
+            if len(seed_hex) == 64:
+                try:
+                    pubs.add(ed25519_pubkey_from_seed(bytes.fromhex(seed_hex)).hex())
+                except Exception:
+                    pass
+    return pubs or None
 
 
 def writeback_t0_receipt_for_vbm(
@@ -922,15 +1228,18 @@ def writeback_t0_receipt_for_vbm(
     modules: list[str] | None = None,
     trusted_pubkeys: set[str] | None = None,
     require_sandbox: bool = False,
+    replay_socket: str | None = None,
     lane: str = "vbm_writeback",
 ) -> dict[str, Any]:
     """Fail-closed opt-in T0 write-back from VBM registrations or local `turbo-lean` runs.
 
     Supports two strictly verified write-back paths:
-      1. `t0_receipt`: Cryptographically verifies Ed25519 signature + zero forbidden constructs +
-         standard axioms only (`{propext, Classical.choice, Quot.sound}`) before writing to `t0_db_path`.
+      1. `t0_receipt`: Cryptographically verifies Ed25519 signature + trusted pubkey + zero
+         forbidden constructs + standard axioms only (`{propext, Classical.choice, Quot.sound}`)
+         before writing to `t0_db_path`.
       2. `olean_bundle_b64`: Base64-decodes a `.tar.gz` `.olean` bundle and runs server-side
-         offline kernel replay via `replay_olean_bundle_t0(...)`.
+         offline kernel replay via `replay_olean_bundle_t0(...)` (or forwards to the isolated
+         host replay daemon over `replay_socket`).
     """
     eff_cone = (cone_sha256 or "").strip().lower()
     src_sha = ""
@@ -940,26 +1249,40 @@ def writeback_t0_receipt_for_vbm(
             eff_cone = str(t3_rec["cone_sha256"]).lower()
             src_sha = str(t3_rec.get("source_sha256") or "")
 
-    # Path A: Server-side .olean kernel replay
+    # Path A: Server-side .olean kernel replay (direct or via isolated host replay socket)
     if olean_bundle_b64:
-        try:
-            raw_bytes = base64.b64decode(olean_bundle_b64, validate=True)
-        except Exception as exc:
-            return {"ok": False, "written": 0, "status": "t0_rejected", "errors": [f"invalid base64 olean_bundle_b64: {exc}"]}
         cone_map = {modules[0]: eff_cone} if (eff_cone and modules and len(modules) == 1) else ({path: eff_cone} if (eff_cone and path) else None)
-        res = replay_olean_bundle_t0(
-            raw_bytes,
-            repo=repo or "vbm/local",
-            lean_toolchain=lean_toolchain,
-            modules=modules,
-            head_sha=head_sha,
-            cone_hashes=cone_map,
-            t0_db_path=t0_db_path,
-            t3_db_path=t3_db_path,
-            state_dir=state_dir,
-            require_sandbox=require_sandbox,
-            persist=True,
-        )
+        if replay_socket:
+            _st, res = forward_replay_over_unix_socket(
+                replay_socket,
+                {
+                    "repo": repo or "vbm/local",
+                    "lean_toolchain": lean_toolchain,
+                    "modules": modules,
+                    "head_sha": head_sha,
+                    "cone_hashes": cone_map,
+                    "olean_bundle_b64": olean_bundle_b64,
+                    "persist": True,
+                },
+            )
+        else:
+            try:
+                raw_bytes = base64.b64decode(olean_bundle_b64, validate=True)
+            except Exception as exc:
+                return {"ok": False, "written": 0, "status": "t0_rejected", "errors": [f"invalid base64 olean_bundle_b64: {exc}"]}
+            res = replay_olean_bundle_t0(
+                raw_bytes,
+                repo=repo or "vbm/local",
+                lean_toolchain=lean_toolchain,
+                modules=modules,
+                head_sha=head_sha,
+                cone_hashes=cone_map,
+                t0_db_path=t0_db_path,
+                t3_db_path=t3_db_path,
+                state_dir=state_dir,
+                require_sandbox=require_sandbox,
+                persist=True,
+            )
         return {
             "ok": bool(res.get("ok")),
             "mode": "olean_kernel_replay",
@@ -969,17 +1292,18 @@ def writeback_t0_receipt_for_vbm(
             "errors": [] if res.get("ok") else [str(res.get("error") or "replay failed")],
         }
 
-    # Path B: Signed T0 receipt write-back (strict fail-closed signature + soundness gate)
+    # Path B: Signed T0 receipt write-back (strict fail-closed signature + trusted pubkey + soundness gate)
     if not isinstance(t0_receipt, dict) or not t0_receipt:
         return {"ok": False, "written": 0, "status": "skipped", "errors": ["no t0_receipt or olean_bundle_b64 provided"]}
 
     if len(eff_cone) < 32:
         return {"ok": False, "written": 0, "status": "t0_rejected", "errors": ["valid cone_sha256 (or indexed repo+path) required for T0 write-back"]}
 
+    eff_trusted = _resolve_default_trusted_pubkeys(state_dir, trusted_pubkeys)
     ok_sound, errs = validate_receipt_soundness(
         t0_receipt,
         verify_signature=True,
-        trusted_pubkeys=trusted_pubkeys,
+        trusted_pubkeys=eff_trusted,
     )
     if not ok_sound:
         return {"ok": False, "written": 0, "status": "t0_rejected", "errors": errs}
@@ -1024,3 +1348,317 @@ def writeback_t0_receipt_for_vbm(
         "db": db_stats,
         "errors": [],
     }
+
+
+# ---------------------------------------------------------------------------
+# Isolated Host Replay Daemon (Unix Domain Socket) & Container Forwarding
+# ---------------------------------------------------------------------------
+
+
+class _UnixHTTPConnection(http.client.HTTPConnection):
+    """Stdlib HTTPConnection bound to a local AF_UNIX stream socket."""
+
+    def __init__(self, socket_path: str, timeout: float = 180.0) -> None:
+        super().__init__("localhost", timeout=timeout)
+        self._socket_path = socket_path
+
+    def connect(self) -> None:
+        sock = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+        sock.settimeout(self.timeout)
+        sock.connect(self._socket_path)
+        self.sock = sock
+
+
+def forward_replay_over_unix_socket(
+    socket_path: str | Path,
+    payload: dict[str, Any],
+    *,
+    timeout_s: float = 180.0,
+) -> tuple[int, dict[str, Any]]:
+    """Forward a validated `/api/v1/t0/replay` JSON payload to the isolated host replay daemon."""
+    sock_p = str(socket_path)
+    if not os.path.exists(sock_p):
+        return 503, {
+            "ok": False,
+            "status": "t0_replay_unavailable",
+            "error": "isolated T0 replay daemon socket not ready",
+        }
+    body_bytes = json.dumps(payload).encode("utf-8")
+    conn = _UnixHTTPConnection(sock_p, timeout=timeout_s)
+    try:
+        conn.request(
+            "POST",
+            "/replay",
+            body=body_bytes,
+            headers={"Content-Type": "application/json", "Content-Length": str(len(body_bytes))},
+        )
+        resp = conn.getresponse()
+        raw = resp.read()
+        try:
+            doc = json.loads(raw.decode("utf-8"))
+        except Exception:
+            doc = {"ok": False, "status": "t0_replay_error", "error": raw.decode("utf-8", errors="replace")[:400]}
+        return int(resp.status), doc if isinstance(doc, dict) else {"ok": False, "error": "invalid daemon response"}
+    except (OSError, http.client.HTTPException) as exc:
+        return 503, {
+            "ok": False,
+            "status": "t0_replay_unavailable",
+            "error": f"isolated T0 replay daemon unreachable: {exc}",
+        }
+    finally:
+        try:
+            conn.close()
+        except Exception:
+            pass
+
+
+def query_replay_daemon_health(
+    socket_path: str | Path,
+    *,
+    timeout_s: float = 5.0,
+) -> tuple[int, dict[str, Any]]:
+    """Query `GET /health` on the isolated host replay daemon."""
+    sock_p = str(socket_path)
+    if not os.path.exists(sock_p):
+        return 503, {"ok": False, "error": "replay socket not found"}
+    conn = _UnixHTTPConnection(sock_p, timeout=timeout_s)
+    try:
+        conn.request("GET", "/health")
+        resp = conn.getresponse()
+        doc = json.loads(resp.read().decode("utf-8"))
+        return int(resp.status), doc if isinstance(doc, dict) else {"ok": False}
+    except Exception as exc:
+        return 503, {"ok": False, "error": str(exc)}
+    finally:
+        try:
+            conn.close()
+        except Exception:
+            pass
+
+
+class _ThreadingUnixHTTPServer(socketserver.ThreadingMixIn, HTTPServer):
+    address_family = socket.AF_UNIX
+    daemon_threads = True
+    allow_reuse_address = True
+
+    def server_bind(self) -> None:
+        self.socket.bind(self.server_address)
+        self.server_name = "gigalean-t0-replay"
+        self.server_port = 0
+
+
+def create_replay_daemon_server(
+    socket_path: str | Path,
+    *,
+    t0_db_path: Path,
+    t3_db_path: Path | None = None,
+    state_dir: Path | None = None,
+    pools_dir: Path | None = None,
+    pool_gcs_uri: str | None = None,
+    require_sandbox: bool = True,
+    auto_install_toolchains: bool = False,
+    max_concurrency: int = 2,
+    timeout_s: float = 120.0,
+    socket_mode: int = 0o666,
+) -> _ThreadingUnixHTTPServer:
+    """Create an isolated Unix-socket HTTP server for zero-trust `.olean` kernel replay."""
+    sock_p = Path(socket_path)
+    sock_p.parent.mkdir(parents=True, exist_ok=True)
+    if sock_p.exists():
+        sock_p.unlink()
+
+    eff_max_conc = max(1, int(max_concurrency))
+    sem = threading.BoundedSemaphore(eff_max_conc)
+    inflight_lock = threading.Lock()
+    inflight = {"count": 0}
+    max_body = MAX_REPLAY_COMPRESSED_BYTES * 2 + 1024 * 1024
+
+    class _ReplayHandler(BaseHTTPRequestHandler):
+        protocol_version = "HTTP/1.1"
+
+        def log_message(self, format: str, *args: Any) -> None:  # noqa: A002
+            return
+
+        def _send_json(self, status: int, doc: dict[str, Any]) -> None:
+            raw = json.dumps(doc).encode("utf-8")
+            self.send_response(status)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Content-Length", str(len(raw)))
+            self.end_headers()
+            self.wfile.write(raw)
+
+        def do_GET(self) -> None:  # noqa: N802
+            if self.path.rstrip("/") == "/health":
+                with inflight_lock:
+                    cur_in = inflight["count"]
+                self._send_json(
+                    200,
+                    {
+                        "ok": True,
+                        "bwrap": _has_bwrap(),
+                        "require_sandbox": require_sandbox,
+                        "auto_install_toolchains": auto_install_toolchains,
+                        "max_concurrency": eff_max_conc,
+                        "in_flight": cur_in,
+                        "installed_toolchains": discover_installed_toolchains(),
+                        "pools_dir": str(pools_dir) if pools_dir else "",
+                        "pool_gcs_uri": pool_gcs_uri or "",
+                    },
+                )
+                return
+            self._send_json(404, {"ok": False, "error": "not found"})
+
+        def do_POST(self) -> None:  # noqa: N802
+            if self.path.rstrip("/") != "/replay":
+                self._send_json(404, {"ok": False, "error": "not found"})
+                return
+            try:
+                clen = int(self.headers.get("Content-Length") or "0")
+            except ValueError:
+                self._send_json(400, {"ok": False, "error": "invalid Content-Length"})
+                return
+            if clen <= 0 or clen > max_body:
+                self._send_json(413, {"ok": False, "error": "replay request exceeds body limit"})
+                return
+            try:
+                payload = json.loads(self.rfile.read(clen).decode("utf-8"))
+            except Exception as exc:
+                self._send_json(400, {"ok": False, "error": f"invalid JSON: {exc}"})
+                return
+            if not isinstance(payload, dict):
+                self._send_json(400, {"ok": False, "error": "expected JSON object"})
+                return
+
+            b64_bundle = str(payload.get("olean_bundle_b64") or "").strip()
+            try:
+                raw_bundle = base64.b64decode(b64_bundle, validate=True)
+            except Exception as exc:
+                self._send_json(400, {"ok": False, "error": f"invalid base64 olean_bundle_b64: {exc}"})
+                return
+
+            if not sem.acquire(timeout=5.0):
+                self._send_json(
+                    503,
+                    {
+                        "ok": False,
+                        "status": "t0_busy",
+                        "error": f"replay worker at capacity ({eff_max_conc}); retry shortly",
+                    },
+                )
+                return
+            with inflight_lock:
+                inflight["count"] += 1
+            try:
+                res = replay_olean_bundle_t0(
+                    raw_bundle,
+                    repo=str(payload.get("repo") or ""),
+                    lean_toolchain=str(payload.get("lean_toolchain") or ""),
+                    modules=payload.get("modules") if isinstance(payload.get("modules"), list) else None,
+                    project_root=str(payload.get("project_root") or ""),
+                    head_sha=str(payload.get("head_sha") or ""),
+                    mathlib_rev=payload.get("mathlib_rev") or None,
+                    cone_hashes=payload.get("cone_hashes") if isinstance(payload.get("cone_hashes"), dict) else None,
+                    source_files=payload.get("source_files") if isinstance(payload.get("source_files"), dict) else None,
+                    t0_db_path=t0_db_path,
+                    t3_db_path=t3_db_path,
+                    state_dir=state_dir,
+                    pools_dir=pools_dir,
+                    pool_gcs_uri=pool_gcs_uri,
+                    require_sandbox=require_sandbox,
+                    auto_install_toolchains=auto_install_toolchains,
+                    timeout_s=timeout_s,
+                    github_oidc=payload.get("github_oidc") if isinstance(payload.get("github_oidc"), dict) else None,
+                    oidc_token=str(payload.get("oidc_token") or "") or None,
+                    oidc_verified_claims=payload.get("oidc_verified_claims")
+                    if isinstance(payload.get("oidc_verified_claims"), dict)
+                    else None,
+                    persist=bool(payload.get("persist", True)),
+                )
+            finally:
+                with inflight_lock:
+                    inflight["count"] -= 1
+                sem.release()
+
+            if res.get("ok"):
+                http_st = 200
+            elif res.get("status") in {"t0_toolchain_missing", "t0_timeout", "t0_busy"}:
+                http_st = 503
+            else:
+                http_st = 422
+            self._send_json(http_st, res)
+
+    srv = _ThreadingUnixHTTPServer(str(sock_p), _ReplayHandler)
+    try:
+        os.chmod(sock_p, socket_mode)
+    except OSError:
+        pass
+    return srv
+
+
+def _daemon_main(argv: list[str] | None = None) -> int:
+    import argparse
+    import signal
+
+    parser = argparse.ArgumentParser(description="GigaLean isolated T0 .olean kernel replay daemon")
+    parser.add_argument("--daemon", action="store_true", help="Run the Unix-socket replay server")
+    parser.add_argument("--socket", default="/mnt/gigalean-data/t0-replay.sock", help="Unix socket path")
+    parser.add_argument("--t0-db", default="/mnt/gigalean-data/gigalean_t0_receipts.db", help="Path to gigalean_t0_receipts.db")
+    parser.add_argument("--t3-db", default="/mnt/gigalean-data/gigalean_t3_audit.db", help="Path to gigalean_t3_audit.db")
+    parser.add_argument("--state-dir", default="/mnt/gigalean-data/t0-verifier", help="Directory containing signing.key")
+    parser.add_argument("--pools-dir", default="/mnt/gigalean-data/t0-pools", help="Directory for cached Mathlib .olean pools")
+    parser.add_argument("--pool-gcs-bucket", default="", help="Optional GCS pool bucket (e.g. gs://yoloneer-gigalean-t0-pools)")
+    parser.add_argument("--require-sandbox", action="store_true", help="Require bubblewrap (--unshare-all) isolation")
+    parser.add_argument("--auto-install-toolchains", action="store_true", help="Auto-install missing official Lean 4 toolchains")
+    parser.add_argument("--max-concurrency", type=int, default=2, help="Max concurrent replay jobs")
+    parser.add_argument("--timeout-s", type=float, default=120.0, help="Per-bundle kernel replay timeout")
+    args = parser.parse_args(argv)
+
+    if not args.daemon:
+        parser.print_help()
+        return 2
+
+    t0_p = Path(args.t0_db).resolve()
+    t3_p = Path(args.t3_db).resolve() if args.t3_db else None
+    st_p = Path(args.state_dir).resolve()
+    pools_p = Path(args.pools_dir).resolve() if args.pools_dir else None
+    if pools_p is not None:
+        pools_p.mkdir(parents=True, exist_ok=True)
+    gcs_uri = (args.pool_gcs_bucket or os.environ.get("GIGALEAN_T0_POOL_GCS_URI") or "").strip() or None
+
+    srv = create_replay_daemon_server(
+        args.socket,
+        t0_db_path=t0_p,
+        t3_db_path=t3_p,
+        state_dir=st_p,
+        pools_dir=pools_p,
+        pool_gcs_uri=gcs_uri,
+        require_sandbox=bool(args.require_sandbox),
+        auto_install_toolchains=bool(args.auto_install_toolchains),
+        max_concurrency=int(args.max_concurrency),
+        timeout_s=float(args.timeout_s),
+    )
+
+    def _shutdown(_signum: int, _frame: Any) -> None:
+        threading.Thread(target=srv.shutdown, daemon=True).start()
+
+    signal.signal(signal.SIGTERM, _shutdown)
+    signal.signal(signal.SIGINT, _shutdown)
+    print(
+        f"[t0-replay-daemon] Listening on unix://{args.socket} "
+        f"(bwrap={_has_bwrap()}, require_sandbox={args.require_sandbox}, "
+        f"max_concurrency={args.max_concurrency}, pools={pools_p}, gcs={gcs_uri or 'off'})",
+        flush=True,
+    )
+    try:
+        srv.serve_forever(poll_interval=0.5)
+    finally:
+        srv.server_close()
+        try:
+            Path(args.socket).unlink(missing_ok=True)
+        except OSError:
+            pass
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(_daemon_main())

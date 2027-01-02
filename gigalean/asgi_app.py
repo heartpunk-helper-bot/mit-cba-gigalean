@@ -77,7 +77,12 @@ from .t0_corpus import (
     select_unverified_t0_work_queue,
     validate_receipt_soundness,
 )
-from .t0_replay import replay_olean_bundle_t0, writeback_t0_receipt_for_vbm
+from .t0_replay import (
+    forward_replay_over_unix_socket,
+    replay_olean_bundle_t0,
+    verify_github_oidc_jwt,
+    writeback_t0_receipt_for_vbm,
+)
 from .t0_verifier import find_turbo_lean_binary, read_verifier_status, resolve_t0_state_dir
 from .t3_audit import (
     export_t0_work_queue,
@@ -141,6 +146,10 @@ class TieredRateLimiter:
                 max(1.0, float(os.environ.get("GIGALEAN_RATE_LIMIT_VBM_RPM", "60") or "60")),
                 max(1.0, float(os.environ.get("GIGALEAN_RATE_LIMIT_VBM_BURST", "20") or "20")),
             ),
+            "replay": (
+                max(1.0, float(os.environ.get("GIGALEAN_RATE_LIMIT_REPLAY_RPM", "30") or "30")),
+                max(1.0, float(os.environ.get("GIGALEAN_RATE_LIMIT_REPLAY_BURST", "10") or "10")),
+            ),
             "write": (
                 max(1.0, float(os.environ.get("GIGALEAN_RATE_LIMIT_WRITE_RPM", "12") or "12")),
                 max(1.0, float(os.environ.get("GIGALEAN_RATE_LIMIT_WRITE_BURST", "6") or "6")),
@@ -160,6 +169,8 @@ class TieredRateLimiter:
             return "exempt"
         if method == "POST" and norm in {"/api/v1/vbm/register", "/api/v1/vbm/blocks"}:
             return "vbm"
+        if method == "POST" and norm == "/api/v1/t0/replay":
+            return "replay"
         if method == "POST" and norm in {
             "/mcp",
             "/mcp/v1",
@@ -2160,6 +2171,12 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 return
 
             if norm_path == "/api/v1/t0/replay":
+                if not isinstance(payload, dict):
+                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": "Expected a JSON object."}))
+                    return
+                r_repo = str(payload.get("repo") or "").strip()
+                r_head_sha = str(payload.get("head_sha") or "").strip()
+
                 worker_keys = {
                     k.strip()
                     for k in (
@@ -2171,31 +2188,80 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 }
                 presented_key = (header_api_key or req_bearer).strip()
                 worker_authed = bool(worker_keys and presented_key and presented_key in worker_keys)
+                oidc_verified_claims: dict[str, Any] | None = None
+                oidc_err = ""
+
                 if not worker_authed:
                     res_authed, auth_handle = await asyncio.to_thread(
                         runtime.core.authorize_researcher_write, header_api_key, req_bearer
                     )
-                    # Fail-closed whenever worker keys are configured: only an explicit write key
-                    # or an authenticated researcher credential may bypass worker_keys.
+                    # Fail-closed whenever worker keys are configured: only an explicit write key,
+                    # an authenticated researcher credential, or a cryptographically verified GitHub
+                    # Actions OIDC JWT bound to `repo` + `head_sha` may invoke kernel replay.
                     explicit_res_ok = bool(res_authed and (write_auth_enforced() or auth_handle is not None))
-                    if (worker_keys and not explicit_res_ok) or (not worker_keys and not res_authed):
+                    key_authed = explicit_res_ok if worker_keys else bool(res_authed)
+
+                    if not key_authed:
+                        allow_oidc = (os.environ.get("GIGALEAN_T0_REPLAY_ALLOW_OIDC", "1") or "1").strip().lower() in {
+                            "1",
+                            "true",
+                            "yes",
+                            "on",
+                        }
+                        cand_jwt = str(payload.get("oidc_token") or "").strip()
+                        if not cand_jwt and req_bearer and req_bearer.count(".") == 2:
+                            cand_jwt = req_bearer.strip()
+                        if allow_oidc and cand_jwt:
+                            ok_oidc, v_claims, oidc_err = await asyncio.to_thread(
+                                verify_github_oidc_jwt,
+                                cand_jwt,
+                                expected_repo=r_repo or None,
+                                expected_sha=r_head_sha or None,
+                            )
+                            if ok_oidc:
+                                oidc_verified_claims = v_claims
+                                # Enforce per-repository rate limit on keyless OIDC callers
+                                o_repo = str(v_claims.get("repository") or r_repo).lower()
+                                rl_ok, rl_meta = runtime.rate_limiter.check(
+                                    client_ip=f"oidc:{o_repo}",
+                                    method="POST",
+                                    path="/api/v1/t0/replay",
+                                )
+                                if not rl_ok:
+                                    await _send_bytes(
+                                        send,
+                                        429,
+                                        runtime._encode_json(
+                                            {
+                                                "ok": False,
+                                                "error": f"Rate limit exceeded for OIDC repo '{o_repo}'.",
+                                                "retry_after": rl_meta.get("retry_after", 10),
+                                            }
+                                        ),
+                                        cache_control=b"no-store",
+                                    )
+                                    return
+                                key_authed = True
+
+                    if not key_authed:
+                        err_msg = (
+                            f"Unauthorized: GitHub OIDC verification failed ({oidc_err})."
+                            if oidc_err
+                            else "Unauthorized: valid X-GigaLean-Key, GigaLean researcher auth, or GitHub Actions OIDC token required for .olean kernel replay."
+                        )
                         await _send_bytes(
                             send,
                             401,
-                            runtime._encode_json(
-                                {
-                                    "ok": False,
-                                    "error": "Unauthorized: valid worker X-GigaLean-Key or GigaLean researcher auth required for .olean kernel replay.",
-                                }
-                            ),
+                            runtime._encode_json({"ok": False, "error": err_msg}),
                         )
                         return
-                if not isinstance(payload, dict):
-                    await _send_bytes(send, 400, runtime._encode_json({"ok": False, "error": "Expected a JSON object."}))
-                    return
+
                 b64_bundle = str(payload.get("olean_bundle_b64") or "").strip()
-                r_repo = str(payload.get("repo") or "").strip()
                 r_tc = str(payload.get("lean_toolchain") or "").strip()
+                if not r_repo and oidc_verified_claims and oidc_verified_claims.get("repository"):
+                    r_repo = str(oidc_verified_claims["repository"]).strip()
+                if not r_head_sha and oidc_verified_claims and oidc_verified_claims.get("sha"):
+                    r_head_sha = str(oidc_verified_claims["sha"]).strip()
                 if not b64_bundle or not r_repo or not r_tc:
                     await _send_bytes(
                         send,
@@ -2205,6 +2271,32 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         ),
                     )
                     return
+
+                replay_sock = (os.environ.get("GIGALEAN_T0_REPLAY_SOCKET") or "").strip()
+                if replay_sock:
+                    fwd_payload: dict[str, Any] = {
+                        "repo": r_repo,
+                        "project_root": str(payload.get("project_root") or ""),
+                        "head_sha": r_head_sha,
+                        "lean_toolchain": r_tc,
+                        "mathlib_rev": payload.get("mathlib_rev") or None,
+                        "modules": payload.get("modules") if isinstance(payload.get("modules"), list) else None,
+                        "cone_hashes": payload.get("cone_hashes") if isinstance(payload.get("cone_hashes"), dict) else None,
+                        "source_files": payload.get("source_files") if isinstance(payload.get("source_files"), dict) else None,
+                        "olean_bundle_b64": b64_bundle,
+                        "github_oidc": payload.get("github_oidc") if isinstance(payload.get("github_oidc"), dict) else None,
+                        "oidc_token": str(payload.get("oidc_token") or "") or None,
+                        "oidc_verified_claims": oidc_verified_claims,
+                        "persist": bool(payload.get("persist", True)),
+                    }
+                    http_st, replay_res = await asyncio.to_thread(
+                        forward_replay_over_unix_socket, replay_sock, fwd_payload
+                    )
+                    if replay_res.get("ok"):
+                        runtime.invalidate_t0_coverage_cache()
+                    await _send_bytes(send, http_st, runtime._encode_json(replay_res), cache_control=b"no-store")
+                    return
+
                 try:
                     raw_bundle = base64.b64decode(b64_bundle, validate=True)
                 except Exception as exc:
@@ -2224,6 +2316,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                 }
                 pools_env = (os.environ.get("GIGALEAN_T0_POOLS_DIR") or "").strip()
                 pools_p = Path(pools_env).resolve() if pools_env else None
+                pool_gcs = (os.environ.get("GIGALEAN_T0_POOL_GCS_URI") or "").strip() or None
                 t3_p = resolve_t3_db_path(runtime.repo_root)
                 t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
                 st_dir = resolve_t0_state_dir(runtime.repo_root)
@@ -2234,7 +2327,7 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     lean_toolchain=r_tc,
                     modules=payload.get("modules") if isinstance(payload.get("modules"), list) else None,
                     project_root=str(payload.get("project_root") or ""),
-                    head_sha=str(payload.get("head_sha") or ""),
+                    head_sha=r_head_sha,
                     mathlib_rev=payload.get("mathlib_rev") or None,
                     cone_hashes=payload.get("cone_hashes") if isinstance(payload.get("cone_hashes"), dict) else None,
                     source_files=payload.get("source_files") if isinstance(payload.get("source_files"), dict) else None,
@@ -2242,16 +2335,18 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     t3_db_path=t3_p,
                     state_dir=st_dir,
                     pools_dir=pools_p,
+                    pool_gcs_uri=pool_gcs,
                     require_sandbox=req_sandbox,
                     auto_install_toolchains=auto_inst_tc,
                     github_oidc=payload.get("github_oidc") if isinstance(payload.get("github_oidc"), dict) else None,
                     oidc_token=str(payload.get("oidc_token") or "") or None,
+                    oidc_verified_claims=oidc_verified_claims,
                     persist=bool(payload.get("persist", True)),
                 )
                 if replay_res.get("ok"):
                     runtime.invalidate_t0_coverage_cache()
                     http_st = 200
-                elif replay_res.get("status") in {"t0_toolchain_missing", "t0_timeout"}:
+                elif replay_res.get("status") in {"t0_toolchain_missing", "t0_timeout", "t0_busy"}:
                     http_st = 503
                 else:
                     http_st = 422
@@ -2332,9 +2427,12 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                         olean_bundle_b64=wb_olean,
                         modules=payload.get("modules") if isinstance(payload.get("modules"), list) else None,
                         trusted_pubkeys=trusted_pubs,
+                        replay_socket=(os.environ.get("GIGALEAN_T0_REPLAY_SOCKET") or "").strip() or None,
                         lane="vbm_writeback",
                     )
                     out_body["t0_writeback"] = wb_res
+                    if wb_res.get("ok") and int(wb_res.get("written") or 0) > 0:
+                        runtime.invalidate_t0_coverage_cache()
                     if bool(payload.get("require_t0_writeback", False)) and not wb_res.get("ok"):
                         await _send_bytes(send, 422, runtime._encode_json({"ok": False, **out_body}))
                         return
