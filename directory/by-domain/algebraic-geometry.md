@@ -2,8 +2,8 @@
 
 Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomology.
 
-- **Total Formal Files:** `384,023`
-- **Contributing Repositories:** `602`
+- **Total Formal Files:** `402,051`
+- **Contributing Repositories:** `651`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain algebraic-geometry`
 
 ## Contributing Repositories
@@ -14,21 +14,21 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | 45,821 | 64,216 | `d759079e` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | 23,024 | 38,418 | `35194a3e` |
 | [`formal-arithmetic-geometry/weil-conjectures`](../by-repo/formal-arithmetic-geometry__weil-conjectures.md) | 16,529 | 28,129 | `87f502c3` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 12,551 | 456,414 | `92cce024` |
-| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 8,750 | 122,853 | `30a6e437` |
-| [`lankp/Formalization-Project`](../by-repo/lankp__Formalization-Project.md) | 8,730 | 15,602 | `bcf6618e` |
-| [`AxelHu/math-research`](../by-repo/AxelHu__math-research.md) | 8,720 | 11,592 | `7407c6b0` |
-| [`birationalclass/shengmeng`](../by-repo/birationalclass__shengmeng.md) | 8,672 | 49,931 | `273ed10d` |
-| [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 7,496 | 356,344 | `650d67a3` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 12,715 | 506,739 | `48482e06` |
+| [`AxelHu/math-research`](../by-repo/AxelHu__math-research.md) | 8,969 | 14,287 | `03cdba07` |
+| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 8,836 | 138,424 | `d73f1510` |
+| [`lankp/Formalization-Project`](../by-repo/lankp__Formalization-Project.md) | 8,766 | 15,373 | `e6858ccc` |
+| [`birationalclass/shengmeng`](../by-repo/birationalclass__shengmeng.md) | 8,672 | 49,931 | `591c55e2` |
 | [`alpha-squared-labs/Lean-Dimension-Growth`](../by-repo/alpha-squared-labs__Lean-Dimension-Growth.md) | 7,439 | 30,964 | `801ca897` |
 | [`AndrewVSutherland/alpoge-anon-claude`](../by-repo/AndrewVSutherland__alpoge-anon-claude.md) | 7,397 | 100,752 | `d4095ece` |
-| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 6,181 | 103,354 | `e2c8ac29` |
-| [`n-yamaguchi-0729/NYLL`](../by-repo/n-yamaguchi-0729__NYLL.md) | 4,320 | 16,305 | `62bbd45d` |
+| [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 7,316 | 356,344 | `cc485809` |
+| [`TauCetiProject/TauCeti`](../by-repo/TauCetiProject__TauCeti.md) | 6,796 | 111,225 | `390dc8c5` |
+| [`n-yamaguchi-0729/NYLL`](../by-repo/n-yamaguchi-0729__NYLL.md) | 6,114 | 21,963 | `5e626201` |
+| [`dan-blank/gln-compact`](../by-repo/dan-blank__gln-compact.md) | 5,077 | 87,467 | `5e84f115` |
+| [`alizeisnotalice/Lean-Formalizations`](../by-repo/alizeisnotalice__Lean-Formalizations.md) | 4,685 | 17,915 | `6e6b2dee` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 4,384 | 116,469 | `97ec02d0` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | 3,919 | 60,478 | `6e837e75` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 3,197 | 78,648 | `6c564e59` |
-| [`frenzymath/FormalPantheon`](../by-repo/frenzymath__FormalPantheon.md) | 2,763 | 12,734 | `5b7e1288` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 2,614 | 74,857 | `59c15124` |
-| [`MichaelDevine/Alpoge-Anonymous-Claude`](../by-repo/MichaelDevine__Alpoge-Anonymous-Claude.md) | 2,085 | 100,481 | `26fd7862` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
@@ -36,35 +36,35 @@ Schemes, varieties, condensed mathematics, commutative algebra, and sheaf cohomo
 | `_ports` | 83,411 |
 | `Development` | 83,156 |
 | `StacksFrontier` | 45,817 |
+| `library` | 21,098 |
 | `Desingularization` | 19,910 |
-| `library` | 19,476 |
 | `WeilConjectures` | 16,529 |
-| `formalization` | 8,748 |
+| `AlgebraicGeometry` | 10,728 |
+| `formalization` | 8,817 |
 | `formal` | 8,572 |
-| `AlgebraicGeometry` | 7,673 |
-| `Ports` | 7,542 |
+| `Nyll` | 7,807 |
+| `Ports` | 7,626 |
 | `DimensionGrowth` | 7,439 |
 | `projects` | 7,425 |
-| `Nyll` | 4,743 |
-| `fermats-last-theorem` | 3,907 |
-| `TauCeti` | 3,894 |
+| `paper:sharp-multiscale-directional-maximal-bounds-on-semialgebraic-varieties` | 4,666 |
+| `paper:fermats-last-theorem` | 3,907 |
+| `paper:TauCeti` | 3,894 |
 | `GRWTSK` | 3,197 |
 | `MordellLang` | 2,759 |
 | `resolutionOfSingularities` | 2,678 |
 | `OAI` | 2,250 |
-| `Foliation` | 2,119 |
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/AbelianVariety.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/AlgebraicGeometry/AbelianScheme/AbelianVariety.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/BaseChange.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/AlgebraicGeometry/AbelianScheme/BaseChange.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/AlgebraicGeometry/AbelianScheme/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Biproduct.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/AlgebraicGeometry/AbelianScheme/Biproduct.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/CommGrp.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/AlgebraicGeometry/AbelianScheme/CommGrp.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/DimensionOne.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/AlgebraicGeometry/AbelianScheme/DimensionOne.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Divisibility.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/AlgebraicGeometry/AbelianScheme/Divisibility.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Etale.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/AlgebraicGeometry/AbelianScheme/Etale.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Formal.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/AlgebraicGeometry/AbelianScheme/Formal.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Frobenius.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/AlgebraicGeometry/AbelianScheme/Frobenius.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/GlobalSections.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/AlgebraicGeometry/AbelianScheme/GlobalSections.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/AlgebraicGeometry/AbelianScheme/Idempotent.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/AlgebraicGeometry/AbelianScheme/Idempotent.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Indexing/SearchSchemes.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Bioinformatics/Indexing/SearchSchemes.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/SearchSchemesPigeonhole.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Bioinformatics/SearchSchemesPigeonhole.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/ToricCode.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/ToricCode.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/ComputerScience/BitwiseEncryptionPubCPASecureBitwiseSchemeDirect.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/ComputerScience/BitwiseEncryptionPubCPASecureBitwiseSchemeDirect.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Logics/FirstOrder/NonAbelianVarietyElementaryTheoryKourovka4Problem63.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Logics/FirstOrder/NonAbelianVarietyElementaryTheoryKourovka4Problem63.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Logics/FirstOrder/NonAbelianVarietyElementaryTheoryKourovka4Problem63/Patterns.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Logics/FirstOrder/NonAbelianVarietyElementaryTheoryKourovka4Problem63/Patterns.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Logics/FirstOrder/NonAbelianVarietyElementaryTheoryKourovka4Problem63/Prenex.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Logics/FirstOrder/NonAbelianVarietyElementaryTheoryKourovka4Problem63/Prenex.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Logics/FirstOrder/NonAbelianVarietyElementaryTheoryKourovka4Problem63/Registers.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Logics/FirstOrder/NonAbelianVarietyElementaryTheoryKourovka4Problem63/Registers.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Logics/FirstOrder/NonAbelianVarietyElementaryTheoryKourovka4Problem63/Support.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Logics/FirstOrder/NonAbelianVarietyElementaryTheoryKourovka4Problem63/Support.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Logics/FirstOrder/NonAbelianVarietyElementaryTheoryKourovka4Problem63/Templates.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Logics/FirstOrder/NonAbelianVarietyElementaryTheoryKourovka4Problem63/Templates.lean)
+- [`facebookresearch/atlas-lean` `library/Domains/Biology/Biophysics/ToricDynamicalSystems.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/Domains/Biology/Biophysics/ToricDynamicalSystems.lean)
+- [`facebookresearch/atlas-lean` `library/Domains/Biology/Biophysics/ToricDynamicalSystemsModuliIdealEqToricIdeal.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/Domains/Biology/Biophysics/ToricDynamicalSystemsModuliIdealEqToricIdeal.lean)

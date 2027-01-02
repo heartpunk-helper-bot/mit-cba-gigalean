@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1f3ea1cc64a2ba1c061b0a02fadb241770ce90ed`
 - **Formal Proof Files:** `1,106` (out of `1,124` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lana-agents__tempered-fundamental-groups.jsonl.gz` (11.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `6.81 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-29T12:44:14Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via AnabLab/section-conjecture.
 
 ## Agent Commands

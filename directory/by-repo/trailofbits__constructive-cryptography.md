@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/trailofbits/constructive-cryptography
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cf9f7a4e8eb2275ef63c60b72328f887e1188d57`
+- **Pinned Commit (`main`):** `573b8a1bf5e8e5f45327ec458f56bb03c7543b1c`
 - **Formal Proof Files:** `465` (out of `501` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/trailofbits__constructive-cryptography.jsonl.gz` (6.1 KB)
 - **Upstream Git Size:** `7.49 MB` | **Stars:** `5` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T05:43:51Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T15:25:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch trailofbits/constructive-cryptography --dest .
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Exercises/PRGLengthExtension.lean`](https://github.com/trailofbits/constructive-cryptography/blob/cf9f7a4e8eb2275ef63c60b72328f887e1188d57/Exercises/PRGLengthExtension.lean)
-- `algebra`: [`lakefile.lean`](https://github.com/trailofbits/constructive-cryptography/blob/cf9f7a4e8eb2275ef63c60b72328f887e1188d57/lakefile.lean)
-- `algebra`: [`scripts/AxiomAudit.lean`](https://github.com/trailofbits/constructive-cryptography/blob/cf9f7a4e8eb2275ef63c60b72328f887e1188d57/scripts/AxiomAudit.lean)
-- `algebraic-geometry`: [`src/Commons/Schemes/Bytes.lean`](https://github.com/trailofbits/constructive-cryptography/blob/cf9f7a4e8eb2275ef63c60b72328f887e1188d57/src/Commons/Schemes/Bytes.lean)
-- `algebraic-geometry`: [`src/Commons/Schemes/Cipher/Context.lean`](https://github.com/trailofbits/constructive-cryptography/blob/cf9f7a4e8eb2275ef63c60b72328f887e1188d57/src/Commons/Schemes/Cipher/Context.lean)
-- `algebraic-geometry`: [`src/Commons/Schemes/Cipher/DaviesMeyer.lean`](https://github.com/trailofbits/constructive-cryptography/blob/cf9f7a4e8eb2275ef63c60b72328f887e1188d57/src/Commons/Schemes/Cipher/DaviesMeyer.lean)
-- `category-theory`: [`src/ConstructiveCryptography/Instances/Category.lean`](https://github.com/trailofbits/constructive-cryptography/blob/cf9f7a4e8eb2275ef63c60b72328f887e1188d57/src/ConstructiveCryptography/Instances/Category.lean)
-- `category-theory`: [`src/ConstructiveCryptography/Instances/Monoidal.lean`](https://github.com/trailofbits/constructive-cryptography/blob/cf9f7a4e8eb2275ef63c60b72328f887e1188d57/src/ConstructiveCryptography/Instances/Monoidal.lean)
-- `combinatorics`: [`src/Commons/Definitions/LazyPermutation.lean`](https://github.com/trailofbits/constructive-cryptography/blob/cf9f7a4e8eb2275ef63c60b72328f887e1188d57/src/Commons/Definitions/LazyPermutation.lean)
-- `combinatorics`: [`src/Commons/Definitions/PermutationTableGame.lean`](https://github.com/trailofbits/constructive-cryptography/blob/cf9f7a4e8eb2275ef63c60b72328f887e1188d57/src/Commons/Definitions/PermutationTableGame.lean)
-- `combinatorics`: [`src/Commons/Schemes/Lattice/Core.lean`](https://github.com/trailofbits/constructive-cryptography/blob/cf9f7a4e8eb2275ef63c60b72328f887e1188d57/src/Commons/Schemes/Lattice/Core.lean)
-- `computer-science-verification`: [`src/Commons/Constructions/HashAndSign.lean`](https://github.com/trailofbits/constructive-cryptography/blob/cf9f7a4e8eb2275ef63c60b72328f887e1188d57/src/Commons/Constructions/HashAndSign.lean)
-- `computer-science-verification`: [`src/Commons/Definitions/Hash.lean`](https://github.com/trailofbits/constructive-cryptography/blob/cf9f7a4e8eb2275ef63c60b72328f887e1188d57/src/Commons/Definitions/Hash.lean)
-- `computer-science-verification`: [`src/Commons/Definitions/Hash/Keyed.lean`](https://github.com/trailofbits/constructive-cryptography/blob/cf9f7a4e8eb2275ef63c60b72328f887e1188d57/src/Commons/Definitions/Hash/Keyed.lean)
-- `formalized-papers-general`: [`src/Examples/AuthenticatedEncryption/Collision.lean`](https://github.com/trailofbits/constructive-cryptography/blob/cf9f7a4e8eb2275ef63c60b72328f887e1188d57/src/Examples/AuthenticatedEncryption/Collision.lean)
-- `formalized-papers-general`: [`src/Examples/AuthenticatedEncryption/Hybrid.lean`](https://github.com/trailofbits/constructive-cryptography/blob/cf9f7a4e8eb2275ef63c60b72328f887e1188d57/src/Examples/AuthenticatedEncryption/Hybrid.lean)
-- `formalized-papers-general`: [`src/Examples/AuthenticatedEncryption/Oracle.lean`](https://github.com/trailofbits/constructive-cryptography/blob/cf9f7a4e8eb2275ef63c60b72328f887e1188d57/src/Examples/AuthenticatedEncryption/Oracle.lean)
-- `geometry-topology`: [`src/ConstructiveCryptography/CryptographicAlgebra/PseudoMetric.lean`](https://github.com/trailofbits/constructive-cryptography/blob/cf9f7a4e8eb2275ef63c60b72328f887e1188d57/src/ConstructiveCryptography/CryptographicAlgebra/PseudoMetric.lean)
+- `algebra`: [`Exercises/PRGLengthExtension.lean`](https://github.com/trailofbits/constructive-cryptography/blob/573b8a1bf5e8e5f45327ec458f56bb03c7543b1c/Exercises/PRGLengthExtension.lean)
+- `algebra`: [`lakefile.lean`](https://github.com/trailofbits/constructive-cryptography/blob/573b8a1bf5e8e5f45327ec458f56bb03c7543b1c/lakefile.lean)
+- `algebra`: [`scripts/AxiomAudit.lean`](https://github.com/trailofbits/constructive-cryptography/blob/573b8a1bf5e8e5f45327ec458f56bb03c7543b1c/scripts/AxiomAudit.lean)
+- `algebraic-geometry`: [`src/Commons/Schemes/Bytes.lean`](https://github.com/trailofbits/constructive-cryptography/blob/573b8a1bf5e8e5f45327ec458f56bb03c7543b1c/src/Commons/Schemes/Bytes.lean)
+- `algebraic-geometry`: [`src/Commons/Schemes/Cipher/Context.lean`](https://github.com/trailofbits/constructive-cryptography/blob/573b8a1bf5e8e5f45327ec458f56bb03c7543b1c/src/Commons/Schemes/Cipher/Context.lean)
+- `algebraic-geometry`: [`src/Commons/Schemes/Cipher/DaviesMeyer.lean`](https://github.com/trailofbits/constructive-cryptography/blob/573b8a1bf5e8e5f45327ec458f56bb03c7543b1c/src/Commons/Schemes/Cipher/DaviesMeyer.lean)
+- `category-theory`: [`src/ConstructiveCryptography/Instances/Category.lean`](https://github.com/trailofbits/constructive-cryptography/blob/573b8a1bf5e8e5f45327ec458f56bb03c7543b1c/src/ConstructiveCryptography/Instances/Category.lean)
+- `category-theory`: [`src/ConstructiveCryptography/Instances/Monoidal.lean`](https://github.com/trailofbits/constructive-cryptography/blob/573b8a1bf5e8e5f45327ec458f56bb03c7543b1c/src/ConstructiveCryptography/Instances/Monoidal.lean)
+- `combinatorics`: [`src/Commons/Definitions/LazyPermutation.lean`](https://github.com/trailofbits/constructive-cryptography/blob/573b8a1bf5e8e5f45327ec458f56bb03c7543b1c/src/Commons/Definitions/LazyPermutation.lean)
+- `combinatorics`: [`src/Commons/Definitions/PermutationTableGame.lean`](https://github.com/trailofbits/constructive-cryptography/blob/573b8a1bf5e8e5f45327ec458f56bb03c7543b1c/src/Commons/Definitions/PermutationTableGame.lean)
+- `combinatorics`: [`src/Commons/Schemes/Lattice/Core.lean`](https://github.com/trailofbits/constructive-cryptography/blob/573b8a1bf5e8e5f45327ec458f56bb03c7543b1c/src/Commons/Schemes/Lattice/Core.lean)
+- `computer-science-verification`: [`src/Commons/Constructions/HashAndSign.lean`](https://github.com/trailofbits/constructive-cryptography/blob/573b8a1bf5e8e5f45327ec458f56bb03c7543b1c/src/Commons/Constructions/HashAndSign.lean)
+- `computer-science-verification`: [`src/Commons/Definitions/Hash.lean`](https://github.com/trailofbits/constructive-cryptography/blob/573b8a1bf5e8e5f45327ec458f56bb03c7543b1c/src/Commons/Definitions/Hash.lean)
+- `computer-science-verification`: [`src/Commons/Definitions/Hash/Keyed.lean`](https://github.com/trailofbits/constructive-cryptography/blob/573b8a1bf5e8e5f45327ec458f56bb03c7543b1c/src/Commons/Definitions/Hash/Keyed.lean)
+- `formalized-papers-general`: [`src/Examples/AuthenticatedEncryption/Collision.lean`](https://github.com/trailofbits/constructive-cryptography/blob/573b8a1bf5e8e5f45327ec458f56bb03c7543b1c/src/Examples/AuthenticatedEncryption/Collision.lean)
+- `formalized-papers-general`: [`src/Examples/AuthenticatedEncryption/Hybrid.lean`](https://github.com/trailofbits/constructive-cryptography/blob/573b8a1bf5e8e5f45327ec458f56bb03c7543b1c/src/Examples/AuthenticatedEncryption/Hybrid.lean)
+- `formalized-papers-general`: [`src/Examples/AuthenticatedEncryption/Oracle.lean`](https://github.com/trailofbits/constructive-cryptography/blob/573b8a1bf5e8e5f45327ec458f56bb03c7543b1c/src/Examples/AuthenticatedEncryption/Oracle.lean)
+- `geometry-topology`: [`src/ConstructiveCryptography/CryptographicAlgebra/PseudoMetric.lean`](https://github.com/trailofbits/constructive-cryptography/blob/573b8a1bf5e8e5f45327ec458f56bb03c7543b1c/src/ConstructiveCryptography/CryptographicAlgebra/PseudoMetric.lean)

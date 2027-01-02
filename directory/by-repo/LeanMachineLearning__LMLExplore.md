@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/LeanMachineLearning/LMLExplore
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `59f3eb737dad973dcb0de6188c8bfcad3dbd90cb`
-- **Formal Proof Files:** `1,571` (out of `1,620` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/LeanMachineLearning__LMLExplore.jsonl.gz` (21.7 KB)
-- **Upstream Git Size:** `18.97 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-29T21:50:34Z`
+- **Pinned Commit (`main`):** `3a63f6bd62d4b44820d2f09fb63159ba65d4afb8`
+- **Formal Proof Files:** `1,615` (out of `1,665` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/LeanMachineLearning__LMLExplore.jsonl.gz` (22.2 KB)
+- **Upstream Git Size:** `20.92 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-01T20:39:18Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Machine Learning for Theorem Proving).
 
 ## Agent Commands
@@ -18,65 +18,63 @@ python3 scripts/gigalean.py fetch LeanMachineLearning/LMLExplore --dest .cache/c
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 542 |
-| [`probability-statistics`](../by-domain/probability-statistics.md) | 368 |
-| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 181 |
-| [`analysis`](../by-domain/analysis.md) | 153 |
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 68 |
-| [`information-game-theory`](../by-domain/information-game-theory.md) | 62 |
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 49 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 572 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 370 |
+| [`measure-dynamics`](../by-domain/measure-dynamics.md) | 185 |
+| [`analysis`](../by-domain/analysis.md) | 156 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 69 |
+| [`information-game-theory`](../by-domain/information-game-theory.md) | 65 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 52 |
 | [`algebra`](../by-domain/algebra.md) | 44 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 40 |
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 34 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 41 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 31 |
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 9 |
+| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 6 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 6 |
 | [`number-theory`](../by-domain/number-theory.md) | 5 |
-| [`logic-foundations`](../by-domain/logic-foundations.md) | 4 |
-| [`algebraic-geometry`](../by-domain/algebraic-geometry.md) | 3 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 2 |
+| [`logic-foundations`](../by-domain/logic-foundations.md) | 3 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `LMLExplore` | 537 |
-| `probability-statistics` | `LMLExplore` | 368 |
-| `measure-dynamics` | `LMLExplore` | 181 |
-| `analysis` | `LMLExplore` | 153 |
-| `optimization-numerical` | `LMLExplore` | 68 |
-| `information-game-theory` | `LMLExplore` | 62 |
-| `theoretical-physics-quantum-gravity` | `LMLExplore` | 49 |
+| `formalized-papers-general` | `LMLExplore` | 567 |
+| `probability-statistics` | `LMLExplore` | 370 |
+| `measure-dynamics` | `LMLExplore` | 185 |
+| `analysis` | `LMLExplore` | 156 |
+| `optimization-numerical` | `LMLExplore` | 69 |
+| `information-game-theory` | `LMLExplore` | 65 |
+| `theoretical-physics-quantum-gravity` | `LMLExplore` | 52 |
 | `algebra` | `LMLExplore` | 43 |
-| `geometry-topology` | `LMLExplore` | 40 |
-| `tactics-meta-infrastructure` | `LMLExplore` | 34 |
+| `geometry-topology` | `LMLExplore` | 41 |
+| `tactics-meta-infrastructure` | `LMLExplore` | 31 |
 | `computer-science-verification` | `LMLExplore` | 9 |
+| `algebraic-geometry` | `LMLExplore` | 6 |
 | `linear-representation` | `LMLExplore` | 6 |
 | `number-theory` | `LMLExplore` | 5 |
-| `logic-foundations` | `LMLExplore` | 4 |
 | `formalized-papers-general` | `scripts` | 4 |
-| `algebraic-geometry` | `LMLExplore` | 3 |
-| `combinatorics` | `LMLExplore` | 2 |
+| `logic-foundations` | `LMLExplore` | 3 |
 | `formalized-papers-general` | `Root` | 1 |
 | `tensors-ml-gpu` | `LMLExplore` | 1 |
 | `algebra` | `scripts` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LMLExplore/Algebra/BigOperators/Field.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/59f3eb737dad973dcb0de6188c8bfcad3dbd90cb/LMLExplore/Algebra/BigOperators/Field.lean)
-- `algebra`: [`LMLExplore/Algebra/BigOperators/Fin.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/59f3eb737dad973dcb0de6188c8bfcad3dbd90cb/LMLExplore/Algebra/BigOperators/Fin.lean)
-- `algebra`: [`LMLExplore/Algebra/BigOperators/Group/Finset/Defs.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/59f3eb737dad973dcb0de6188c8bfcad3dbd90cb/LMLExplore/Algebra/BigOperators/Group/Finset/Defs.lean)
-- `algebraic-geometry`: [`LMLExplore/EValues/GuessingScheme/Basic.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/59f3eb737dad973dcb0de6188c8bfcad3dbd90cb/LMLExplore/EValues/GuessingScheme/Basic.lean)
-- `algebraic-geometry`: [`LMLExplore/EValues/GuessingScheme/SeveralGuesses.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/59f3eb737dad973dcb0de6188c8bfcad3dbd90cb/LMLExplore/EValues/GuessingScheme/SeveralGuesses.lean)
-- `algebraic-geometry`: [`LMLExplore/EValues/MultipleTesting/Rounding/Scheme.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/59f3eb737dad973dcb0de6188c8bfcad3dbd90cb/LMLExplore/EValues/MultipleTesting/Rounding/Scheme.lean)
-- `analysis`: [`LMLExplore/Analysis/Analytic/ConvergenceRadius.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/59f3eb737dad973dcb0de6188c8bfcad3dbd90cb/LMLExplore/Analysis/Analytic/ConvergenceRadius.lean)
-- `analysis`: [`LMLExplore/Analysis/Analytic/ImplicitLevel.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/59f3eb737dad973dcb0de6188c8bfcad3dbd90cb/LMLExplore/Analysis/Analytic/ImplicitLevel.lean)
-- `analysis`: [`LMLExplore/Analysis/Analytic/ParametricIntegral.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/59f3eb737dad973dcb0de6188c8bfcad3dbd90cb/LMLExplore/Analysis/Analytic/ParametricIntegral.lean)
-- `combinatorics`: [`LMLExplore/Combinatorics/Enumerative/SuccessorArray.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/59f3eb737dad973dcb0de6188c8bfcad3dbd90cb/LMLExplore/Combinatorics/Enumerative/SuccessorArray.lean)
-- `combinatorics`: [`LMLExplore/Combinatorics/SimpleGraph/MotzkinStraus.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/59f3eb737dad973dcb0de6188c8bfcad3dbd90cb/LMLExplore/Combinatorics/SimpleGraph/MotzkinStraus.lean)
-- `computer-science-verification`: [`LMLExplore/Computability/Hyperarithmetical/Basic.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/59f3eb737dad973dcb0de6188c8bfcad3dbd90cb/LMLExplore/Computability/Hyperarithmetical/Basic.lean)
-- `computer-science-verification`: [`LMLExplore/Computability/Hyperarithmetical/ENNReal.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/59f3eb737dad973dcb0de6188c8bfcad3dbd90cb/LMLExplore/Computability/Hyperarithmetical/ENNReal.lean)
-- `computer-science-verification`: [`LMLExplore/Computability/Hyperarithmetical/Limit.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/59f3eb737dad973dcb0de6188c8bfcad3dbd90cb/LMLExplore/Computability/Hyperarithmetical/Limit.lean)
-- `formalized-papers-general`: [`LMLExplore.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/59f3eb737dad973dcb0de6188c8bfcad3dbd90cb/LMLExplore.lean)
-- `formalized-papers-general`: [`LMLExplore/Bandits/Adversarial/LowerBound.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/59f3eb737dad973dcb0de6188c8bfcad3dbd90cb/LMLExplore/Bandits/Adversarial/LowerBound.lean)
-- `formalized-papers-general`: [`LMLExplore/Bandits/ArrayModel/AlgEnvSeq.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/59f3eb737dad973dcb0de6188c8bfcad3dbd90cb/LMLExplore/Bandits/ArrayModel/AlgEnvSeq.lean)
-- `geometry-topology`: [`LMLExplore/Geometry/Convex/Cone/Pointed.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/59f3eb737dad973dcb0de6188c8bfcad3dbd90cb/LMLExplore/Geometry/Convex/Cone/Pointed.lean)
+- `algebra`: [`LMLExplore/Algebra/BigOperators/Field.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/3a63f6bd62d4b44820d2f09fb63159ba65d4afb8/LMLExplore/Algebra/BigOperators/Field.lean)
+- `algebra`: [`LMLExplore/Algebra/BigOperators/Fin.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/3a63f6bd62d4b44820d2f09fb63159ba65d4afb8/LMLExplore/Algebra/BigOperators/Fin.lean)
+- `algebra`: [`LMLExplore/Algebra/BigOperators/Group/Finset/Indicator.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/3a63f6bd62d4b44820d2f09fb63159ba65d4afb8/LMLExplore/Algebra/BigOperators/Group/Finset/Indicator.lean)
+- `algebraic-geometry`: [`LMLExplore/EValues/GuessingScheme/Alarm.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/3a63f6bd62d4b44820d2f09fb63159ba65d4afb8/LMLExplore/EValues/GuessingScheme/Alarm.lean)
+- `algebraic-geometry`: [`LMLExplore/EValues/GuessingScheme/Basic.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/3a63f6bd62d4b44820d2f09fb63159ba65d4afb8/LMLExplore/EValues/GuessingScheme/Basic.lean)
+- `algebraic-geometry`: [`LMLExplore/EValues/GuessingScheme/BipolarRate.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/3a63f6bd62d4b44820d2f09fb63159ba65d4afb8/LMLExplore/EValues/GuessingScheme/BipolarRate.lean)
+- `analysis`: [`LMLExplore/Analysis/Analytic/ConvergenceRadius.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/3a63f6bd62d4b44820d2f09fb63159ba65d4afb8/LMLExplore/Analysis/Analytic/ConvergenceRadius.lean)
+- `analysis`: [`LMLExplore/Analysis/Analytic/ImplicitLevel.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/3a63f6bd62d4b44820d2f09fb63159ba65d4afb8/LMLExplore/Analysis/Analytic/ImplicitLevel.lean)
+- `analysis`: [`LMLExplore/Analysis/Analytic/ParametricIntegral.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/3a63f6bd62d4b44820d2f09fb63159ba65d4afb8/LMLExplore/Analysis/Analytic/ParametricIntegral.lean)
+- `computer-science-verification`: [`LMLExplore/Computability/Hyperarithmetical/Basic.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/3a63f6bd62d4b44820d2f09fb63159ba65d4afb8/LMLExplore/Computability/Hyperarithmetical/Basic.lean)
+- `computer-science-verification`: [`LMLExplore/Computability/Hyperarithmetical/ENNReal.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/3a63f6bd62d4b44820d2f09fb63159ba65d4afb8/LMLExplore/Computability/Hyperarithmetical/ENNReal.lean)
+- `computer-science-verification`: [`LMLExplore/Computability/Hyperarithmetical/Limit.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/3a63f6bd62d4b44820d2f09fb63159ba65d4afb8/LMLExplore/Computability/Hyperarithmetical/Limit.lean)
+- `formalized-papers-general`: [`LMLExplore.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/3a63f6bd62d4b44820d2f09fb63159ba65d4afb8/LMLExplore.lean)
+- `formalized-papers-general`: [`LMLExplore/Bandits/Adversarial/LowerBound.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/3a63f6bd62d4b44820d2f09fb63159ba65d4afb8/LMLExplore/Bandits/Adversarial/LowerBound.lean)
+- `formalized-papers-general`: [`LMLExplore/Bandits/ArrayModel/AlgEnvSeq.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/3a63f6bd62d4b44820d2f09fb63159ba65d4afb8/LMLExplore/Bandits/ArrayModel/AlgEnvSeq.lean)
+- `geometry-topology`: [`LMLExplore/Geometry/Convex/Cone/Pointed.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/3a63f6bd62d4b44820d2f09fb63159ba65d4afb8/LMLExplore/Geometry/Convex/Cone/Pointed.lean)
+- `geometry-topology`: [`LMLExplore/Geometry/Convex/ConvexSpace/Defs.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/3a63f6bd62d4b44820d2f09fb63159ba65d4afb8/LMLExplore/Geometry/Convex/ConvexSpace/Defs.lean)
+- `geometry-topology`: [`LMLExplore/Topology/Algebra/InfiniteSum/NatInt.lean`](https://github.com/LeanMachineLearning/LMLExplore/blob/3a63f6bd62d4b44820d2f09fb63159ba65d4afb8/LMLExplore/Topology/Algebra/InfiniteSum/NatInt.lean)

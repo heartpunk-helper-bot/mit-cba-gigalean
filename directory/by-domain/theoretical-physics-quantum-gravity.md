@@ -2,57 +2,57 @@
 
 Null-cone quantum gravity, IKKT/BFSS matrices, QFT, gauge theory, relativity, and entanglement.
 
-- **Total Formal Files:** `444,990`
-- **Contributing Repositories:** `1198`
+- **Total Formal Files:** `495,745`
+- **Contributing Repositories:** `1267`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain theoretical-physics-quantum-gravity`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 206,789 | 356,344 | `650d67a3` |
-| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 30,592 | 72,889 | `25875ce4` |
+| [`formal-math-library/quantum-topology`](../by-repo/formal-math-library__quantum-topology.md) | 202,926 | 356,344 | `cc485809` |
+| [`math-proof/lemma`](../by-repo/math-proof__lemma.md) | 30,530 | 73,090 | `fb83c279` |
+| [`lbotao399-stack/AI-attempts-on-constructing-SUSY-gauge-theory`](../by-repo/lbotao399-stack__AI-attempts-on-constructing-SUSY-gauge-theory.md) | 21,716 | 30,316 | `e914e4b3` |
+| [`ealdent/quantum-clock-networks`](../by-repo/ealdent__quantum-clock-networks.md) | 15,485 | 18,778 | `b4c6f510` |
+| [`mischa-thisness/PhysProof`](../by-repo/mischa-thisness__PhysProof.md) | 13,066 | 17,860 | `c80d2515` |
 | [`ethanwsussman/Yang--Mills-LLM-experiment`](../by-repo/ethanwsussman__Yang--Mills-LLM-experiment.md) | 12,570 | 12,591 | `0507d38d` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 11,258 | 337,495 | `aabc7405` |
-| [`MettaMazza/SFT-v4-LEAN-VERIFIED`](../by-repo/MettaMazza__SFT-v4-LEAN-VERIFIED.md) | 7,918 | 25,897 | `966f5c3f` |
-| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,762 | 41,669 | `2e5364ac` |
+| [`MettaMazza/SFT-v4-LEAN-VERIFIED`](../by-repo/MettaMazza__SFT-v4-LEAN-VERIFIED.md) | 7,918 | 25,910 | `cf433237` |
+| [`the-omega-institute/trureturing`](../by-repo/the-omega-institute__trureturing.md) | 7,894 | 42,125 | `707c29a2` |
 | [`xishan2024/lean-formalizations-5`](../by-repo/xishan2024__lean-formalizations-5.md) | 7,739 | 7,740 | `963d2a3d` |
 | [`yang-mills-group/OpenAI-YM-20261028`](../by-repo/yang-mills-group__OpenAI-YM-20261028.md) | 7,618 | 9,477 | `3456e5e7` |
-| [`mischa-thisness/PhysProof`](../by-repo/mischa-thisness__PhysProof.md) | 7,185 | 11,954 | `09a639f3` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 6,146 | 456,414 | `92cce024` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 6,655 | 506,739 | `48482e06` |
+| [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 6,047 | 82,914 | `317c0011` |
 | [`Jiyuan-Tan/CausalSmith`](../by-repo/Jiyuan-Tan__CausalSmith.md) | 5,026 | 6,635 | `cf971ab5` |
-| [`michael-haufschild-gib/hgt`](../by-repo/michael-haufschild-gib__hgt.md) | 4,890 | 74,398 | `1bfed6b6` |
 | [`yimeng2026/TOE-SYLVA`](../by-repo/yimeng2026__TOE-SYLVA.md) | 4,052 | 22,453 | `a8d4ae82` |
 | [`caiusdfolkerts/research`](../by-repo/caiusdfolkerts__research.md) | 3,764 | 8,505 | `90fa9aba` |
+| [`latticedefect/rh-lean`](../by-repo/latticedefect__rh-lean.md) | 3,733 | 138,424 | `d73f1510` |
 | [`ad-he-nx/anderson-combined-lean`](../by-repo/ad-he-nx__anderson-combined-lean.md) | 3,435 | 3,824 | `ddeae9b9` |
+| [`LionSR/LGTLean`](../by-repo/LionSR__LGTLean.md) | 3,382 | 5,342 | `6493d84e` |
 | [`nickgou-nuke/info-geometry-lean`](../by-repo/nickgou-nuke__info-geometry-lean.md) | 3,244 | 58,522 | `73513a3e` |
-| [`leobon12/lean-formalizations`](../by-repo/leobon12__lean-formalizations.md) | 3,076 | 29,888 | `bd7b80b5` |
-| [`misakaw/landau-maxwell-lean`](../by-repo/misakaw__landau-maxwell-lean.md) | 2,867 | 3,470 | `efe7faa9` |
-| [`EgoFakeFantasy/InfinitaryCombinatorics`](../by-repo/EgoFakeFantasy__InfinitaryCombinatorics.md) | 2,717 | 9,451 | `235f9fc6` |
-| [`Chris4081/MAAT-SO10-Lean`](../by-repo/Chris4081__MAAT-SO10-Lean.md) | 2,701 | 2,961 | `aca96241` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `library` | 208,796 |
+| `library` | 205,436 |
+| `n1` | 21,701 |
 | `Theorem` | 16,225 |
+| `studies` | 13,945 |
 | `YM4 Lean` | 12,570 |
-| `Def` | 12,084 |
-| `model` | 8,833 |
-| `formal` | 8,719 |
+| `vendor` | 12,242 |
+| `Def` | 12,085 |
+| `formal` | 9,876 |
+| `model` | 8,876 |
 | `QuantumFormalizations` | 7,736 |
 | `YM` | 7,602 |
 | `openai` | 7,240 |
-| `vendor` | 6,515 |
-| `D5` | 5,824 |
+| `D5` | 5,942 |
 | `sylva_formalization` | 4,046 |
-| `research` | 3,957 |
+| `research` | 3,835 |
 | `CausalSmith` | 3,793 |
-| `openai-math` | 3,186 |
+| `LGTLean` | 3,363 |
+| `paper:openai-math` | 3,180 |
 | `_ports` | 2,816 |
 | `QuantumZipper` | 2,784 |
-| `Sharp` | 2,757 |
-| `Papers` | 2,673 |
-| `InfoGeometry` | 2,658 |
 
 ## Sample Indexed Modules
 

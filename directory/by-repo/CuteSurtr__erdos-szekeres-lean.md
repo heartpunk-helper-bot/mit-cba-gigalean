@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9230916b637453ee30b36722fb85b8c6ee2bd17d`
 - **Formal Proof Files:** `3,643` (out of `34,054` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CuteSurtr__erdos-szekeres-lean.jsonl.gz` (37.5 KB)
-- **Upstream Git Size:** `1.20 GB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.14 GB` | **Stars:** `0` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-30T00:01:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

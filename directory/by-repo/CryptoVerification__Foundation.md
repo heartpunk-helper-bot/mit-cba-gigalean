@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e31a1a35d98e49e1b47f8af0a3bd06ae2774f26e`
 - **Formal Proof Files:** `2,575` (out of `2,914` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CryptoVerification__Foundation.jsonl.gz` (30.0 KB)
-- **Upstream Git Size:** `17.62 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-30T00:47:14Z`
+- **Upstream Git Size:** `9.68 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-30T07:16:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

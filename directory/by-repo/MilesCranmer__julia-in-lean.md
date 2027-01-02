@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `704a840c904f8610eaf09da01aa688306d0cba49`
 - **Formal Proof Files:** `2,550` (out of `5,122` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MilesCranmer__julia-in-lean.jsonl.gz` (30.1 KB)
-- **Upstream Git Size:** `33.33 MB` | **Stars:** `51` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `33.33 MB` | **Stars:** `52` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T16:57:28Z`
 - **Notes:** Executable Lean 4 formalization of Julia semantics & numerical routines (1,821 .lean files; audited in Diffo benchmark).
 

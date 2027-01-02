@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/error-wtf/beweise
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ceb45cf4404e2c89d22c3dc9021b20b692928c65`
-- **Formal Proof Files:** `2,672` (out of `11,745` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/error-wtf__beweise.jsonl.gz` (45.1 KB)
-- **Upstream Git Size:** `72.38 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T20:09:25Z`
+- **Pinned Commit (`main`):** `fb12cdfa3b2bef69d86e3c7367879b93ba89fa25`
+- **Formal Proof Files:** `2,676` (out of `11,766` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/error-wtf__beweise.jsonl.gz` (45.2 KB)
+- **Upstream Git Size:** `72.44 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc4` | **Last Pushed:** `2027-01-01T07:05:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch error-wtf/beweise --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,480 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 1,484 |
 | [`number-theory`](../by-domain/number-theory.md) | 443 |
 | [`algebra`](../by-domain/algebra.md) | 175 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 106 |
@@ -45,7 +45,7 @@ python3 scripts/gigalean.py fetch error-wtf/beweise --dest .cache/checkouts
 | `number-theory` | `third-party` | 290 |
 | `formalized-papers-general` | `eigen` | 190 |
 | `algebra` | `third-party` | 165 |
-| `formalized-papers-general` | `docs` | 151 |
+| `formalized-papers-general` | `docs` | 155 |
 | `combinatorics` | `third-party` | 102 |
 | `langlands-automorphic` | `third-party` | 100 |
 | `formalized-papers-general` | `quellen` | 83 |
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch error-wtf/beweise --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`docs/ssz-v31/V31Field.lean`](https://github.com/error-wtf/beweise/blob/ceb45cf4404e2c89d22c3dc9021b20b692928c65/docs/ssz-v31/V31Field.lean)
-- `algebra`: [`docs/ssz-v35/V35Polynomial.lean`](https://github.com/error-wtf/beweise/blob/ceb45cf4404e2c89d22c3dc9021b20b692928c65/docs/ssz-v35/V35Polynomial.lean)
-- `algebra`: [`eigen/ssz/ergaenzungen/operatoren/2832fca2757d/CheckMultiField.lean`](https://github.com/error-wtf/beweise/blob/ceb45cf4404e2c89d22c3dc9021b20b692928c65/eigen/ssz/ergaenzungen/operatoren/2832fca2757d/CheckMultiField.lean)
-- `algebraic-geometry`: [`docs/rh-green-v7/TruncatedMoebiusDivisorSeam.lean`](https://github.com/error-wtf/beweise/blob/ceb45cf4404e2c89d22c3dc9021b20b692928c65/docs/rh-green-v7/TruncatedMoebiusDivisorSeam.lean)
-- `algebraic-geometry`: [`docs/rh-green-v8/LargeDivisorNoGoAndBridge.lean`](https://github.com/error-wtf/beweise/blob/ceb45cf4404e2c89d22c3dc9021b20b692928c65/docs/rh-green-v8/LargeDivisorNoGoAndBridge.lean)
-- `algebraic-geometry`: [`docs/rh-green-v8/SmallDivisorPowerClosure.lean`](https://github.com/error-wtf/beweise/blob/ceb45cf4404e2c89d22c3dc9021b20b692928c65/docs/rh-green-v8/SmallDivisorPowerClosure.lean)
-- `analysis`: [`docs/casu-casu-energy-addendum/B14WeightedHardyFlux.lean`](https://github.com/error-wtf/beweise/blob/ceb45cf4404e2c89d22c3dc9021b20b692928c65/docs/casu-casu-energy-addendum/B14WeightedHardyFlux.lean)
-- `analysis`: [`docs/casu-casu-energy-addendum/B15DirectedFourierBridge.lean`](https://github.com/error-wtf/beweise/blob/ceb45cf4404e2c89d22c3dc9021b20b692928c65/docs/casu-casu-energy-addendum/B15DirectedFourierBridge.lean)
-- `analysis`: [`docs/casu-casu-energy-addendum/BaselSpectralEnergy.lean`](https://github.com/error-wtf/beweise/blob/ceb45cf4404e2c89d22c3dc9021b20b692928c65/docs/casu-casu-energy-addendum/BaselSpectralEnergy.lean)
-- `combinatorics`: [`docs/rh-green-v11-b1/RationalTwistedLattice.lean`](https://github.com/error-wtf/beweise/blob/ceb45cf4404e2c89d22c3dc9021b20b692928c65/docs/rh-green-v11-b1/RationalTwistedLattice.lean)
-- `combinatorics`: [`docs/rh-green-v11-b2/GraphLiftPrimitive.lean`](https://github.com/error-wtf/beweise/blob/ceb45cf4404e2c89d22c3dc9021b20b692928c65/docs/rh-green-v11-b2/GraphLiftPrimitive.lean)
-- `combinatorics`: [`eigen/ssz-verwandt/abschluss-und-kondition/7c97ccf12681/GraphParity.lean`](https://github.com/error-wtf/beweise/blob/ceb45cf4404e2c89d22c3dc9021b20b692928c65/eigen/ssz-verwandt/abschluss-und-kondition/7c97ccf12681/GraphParity.lean)
-- `computer-science-verification`: [`docs/casu-casu-energy-addendum/B15ProductCompression.lean`](https://github.com/error-wtf/beweise/blob/ceb45cf4404e2c89d22c3dc9021b20b692928c65/docs/casu-casu-energy-addendum/B15ProductCompression.lean)
-- `formalized-papers-general`: [`docs/casu-casu-energy-addendum/A11BoundaryDecomposition.lean`](https://github.com/error-wtf/beweise/blob/ceb45cf4404e2c89d22c3dc9021b20b692928c65/docs/casu-casu-energy-addendum/A11BoundaryDecomposition.lean)
-- `formalized-papers-general`: [`docs/casu-casu-energy-addendum/A11CoprimeReduction.lean`](https://github.com/error-wtf/beweise/blob/ceb45cf4404e2c89d22c3dc9021b20b692928c65/docs/casu-casu-energy-addendum/A11CoprimeReduction.lean)
-- `formalized-papers-general`: [`docs/casu-casu-energy-addendum/A11CriticalAllPass.lean`](https://github.com/error-wtf/beweise/blob/ceb45cf4404e2c89d22c3dc9021b20b692928c65/docs/casu-casu-energy-addendum/A11CriticalAllPass.lean)
-- `geometry-topology`: [`docs/ssz-v27/V27Metric.lean`](https://github.com/error-wtf/beweise/blob/ceb45cf4404e2c89d22c3dc9021b20b692928c65/docs/ssz-v27/V27Metric.lean)
-- `geometry-topology`: [`docs/ssz-v32/V32Metric.lean`](https://github.com/error-wtf/beweise/blob/ceb45cf4404e2c89d22c3dc9021b20b692928c65/docs/ssz-v32/V32Metric.lean)
+- `algebra`: [`docs/ssz-v31/V31Field.lean`](https://github.com/error-wtf/beweise/blob/fb12cdfa3b2bef69d86e3c7367879b93ba89fa25/docs/ssz-v31/V31Field.lean)
+- `algebra`: [`docs/ssz-v35/V35Polynomial.lean`](https://github.com/error-wtf/beweise/blob/fb12cdfa3b2bef69d86e3c7367879b93ba89fa25/docs/ssz-v35/V35Polynomial.lean)
+- `algebra`: [`eigen/ssz/ergaenzungen/operatoren/2832fca2757d/CheckMultiField.lean`](https://github.com/error-wtf/beweise/blob/fb12cdfa3b2bef69d86e3c7367879b93ba89fa25/eigen/ssz/ergaenzungen/operatoren/2832fca2757d/CheckMultiField.lean)
+- `algebraic-geometry`: [`docs/rh-green-v7/TruncatedMoebiusDivisorSeam.lean`](https://github.com/error-wtf/beweise/blob/fb12cdfa3b2bef69d86e3c7367879b93ba89fa25/docs/rh-green-v7/TruncatedMoebiusDivisorSeam.lean)
+- `algebraic-geometry`: [`docs/rh-green-v8/LargeDivisorNoGoAndBridge.lean`](https://github.com/error-wtf/beweise/blob/fb12cdfa3b2bef69d86e3c7367879b93ba89fa25/docs/rh-green-v8/LargeDivisorNoGoAndBridge.lean)
+- `algebraic-geometry`: [`docs/rh-green-v8/SmallDivisorPowerClosure.lean`](https://github.com/error-wtf/beweise/blob/fb12cdfa3b2bef69d86e3c7367879b93ba89fa25/docs/rh-green-v8/SmallDivisorPowerClosure.lean)
+- `analysis`: [`docs/casu-casu-energy-addendum/B14WeightedHardyFlux.lean`](https://github.com/error-wtf/beweise/blob/fb12cdfa3b2bef69d86e3c7367879b93ba89fa25/docs/casu-casu-energy-addendum/B14WeightedHardyFlux.lean)
+- `analysis`: [`docs/casu-casu-energy-addendum/B15DirectedFourierBridge.lean`](https://github.com/error-wtf/beweise/blob/fb12cdfa3b2bef69d86e3c7367879b93ba89fa25/docs/casu-casu-energy-addendum/B15DirectedFourierBridge.lean)
+- `analysis`: [`docs/casu-casu-energy-addendum/BaselSpectralEnergy.lean`](https://github.com/error-wtf/beweise/blob/fb12cdfa3b2bef69d86e3c7367879b93ba89fa25/docs/casu-casu-energy-addendum/BaselSpectralEnergy.lean)
+- `combinatorics`: [`docs/rh-green-v11-b1/RationalTwistedLattice.lean`](https://github.com/error-wtf/beweise/blob/fb12cdfa3b2bef69d86e3c7367879b93ba89fa25/docs/rh-green-v11-b1/RationalTwistedLattice.lean)
+- `combinatorics`: [`docs/rh-green-v11-b2/GraphLiftPrimitive.lean`](https://github.com/error-wtf/beweise/blob/fb12cdfa3b2bef69d86e3c7367879b93ba89fa25/docs/rh-green-v11-b2/GraphLiftPrimitive.lean)
+- `combinatorics`: [`eigen/ssz-verwandt/abschluss-und-kondition/7c97ccf12681/GraphParity.lean`](https://github.com/error-wtf/beweise/blob/fb12cdfa3b2bef69d86e3c7367879b93ba89fa25/eigen/ssz-verwandt/abschluss-und-kondition/7c97ccf12681/GraphParity.lean)
+- `computer-science-verification`: [`docs/casu-casu-energy-addendum/B15ProductCompression.lean`](https://github.com/error-wtf/beweise/blob/fb12cdfa3b2bef69d86e3c7367879b93ba89fa25/docs/casu-casu-energy-addendum/B15ProductCompression.lean)
+- `formalized-papers-general`: [`docs/casu-casu-energy-addendum/A11BoundaryDecomposition.lean`](https://github.com/error-wtf/beweise/blob/fb12cdfa3b2bef69d86e3c7367879b93ba89fa25/docs/casu-casu-energy-addendum/A11BoundaryDecomposition.lean)
+- `formalized-papers-general`: [`docs/casu-casu-energy-addendum/A11CoprimeReduction.lean`](https://github.com/error-wtf/beweise/blob/fb12cdfa3b2bef69d86e3c7367879b93ba89fa25/docs/casu-casu-energy-addendum/A11CoprimeReduction.lean)
+- `formalized-papers-general`: [`docs/casu-casu-energy-addendum/A11CriticalAllPass.lean`](https://github.com/error-wtf/beweise/blob/fb12cdfa3b2bef69d86e3c7367879b93ba89fa25/docs/casu-casu-energy-addendum/A11CriticalAllPass.lean)
+- `geometry-topology`: [`docs/ssz-v27/V27Metric.lean`](https://github.com/error-wtf/beweise/blob/fb12cdfa3b2bef69d86e3c7367879b93ba89fa25/docs/ssz-v27/V27Metric.lean)
+- `geometry-topology`: [`docs/ssz-v32/V32Metric.lean`](https://github.com/error-wtf/beweise/blob/fb12cdfa3b2bef69d86e3c7367879b93ba89fa25/docs/ssz-v32/V32Metric.lean)

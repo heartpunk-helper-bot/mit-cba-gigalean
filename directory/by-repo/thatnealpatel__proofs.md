@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `523bc69e76a9b500ea3fc45731b69bb0474a4dba`
 - **Formal Proof Files:** `1,922` (out of `2,297` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/thatnealpatel__proofs.jsonl.gz` (29.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `47.55 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-01T16:20:19Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

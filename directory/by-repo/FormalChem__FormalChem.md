@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/FormalChem/FormalChem
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a87b61af0511edc93adf8abd148279577d28de5b`
-- **Formal Proof Files:** `330` (out of `516` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `fccae6351c19d110dd6ebb19529bfe7b84d2c1f5`
+- **Formal Proof Files:** `332` (out of `526` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FormalChem__FormalChem.jsonl.gz` (6.3 KB)
-- **Upstream Git Size:** `30.71 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T10:03:15Z`
+- **Upstream Git Size:** `27.58 MB` | **Stars:** `20` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T21:52:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch FormalChem/FormalChem --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 211 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 213 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 49 |
 | [`measure-dynamics`](../by-domain/measure-dynamics.md) | 25 |
 | [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 8 |
@@ -38,7 +38,7 @@ python3 scripts/gigalean.py fetch FormalChem/FormalChem --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `FormalChem` | 201 |
+| `tactics-meta-infrastructure` | `FormalChem` | 203 |
 | `theoretical-physics-quantum-gravity` | `FormalChem` | 46 |
 | `measure-dynamics` | `FormalChem` | 24 |
 | `formalized-papers-general` | `Examples` | 8 |
@@ -61,21 +61,21 @@ python3 scripts/gigalean.py fetch FormalChem/FormalChem --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`FormalChem/Composition/GraphicalLinearAlgebra.lean`](https://github.com/FormalChem/FormalChem/blob/a87b61af0511edc93adf8abd148279577d28de5b/FormalChem/Composition/GraphicalLinearAlgebra.lean)
-- `algebra`: [`FormalChem/Composition/GraphicalLinearAlgebra/Diagrams.lean`](https://github.com/FormalChem/FormalChem/blob/a87b61af0511edc93adf8abd148279577d28de5b/FormalChem/Composition/GraphicalLinearAlgebra/Diagrams.lean)
-- `algebra`: [`FormalChem/ComputationalChemistry/MolecularMechanicsForceField.lean`](https://github.com/FormalChem/FormalChem/blob/a87b61af0511edc93adf8abd148279577d28de5b/FormalChem/ComputationalChemistry/MolecularMechanicsForceField.lean)
-- `algebraic-geometry`: [`FormalChem/Composition/RuleSchemes.lean`](https://github.com/FormalChem/FormalChem/blob/a87b61af0511edc93adf8abd148279577d28de5b/FormalChem/Composition/RuleSchemes.lean)
-- `analysis`: [`FormalChem/Foundations/CauchyBinet.lean`](https://github.com/FormalChem/FormalChem/blob/a87b61af0511edc93adf8abd148279577d28de5b/FormalChem/Foundations/CauchyBinet.lean)
-- `analysis`: [`FormalChem/Foundations/SpectralIndexBridges.lean`](https://github.com/FormalChem/FormalChem/blob/a87b61af0511edc93adf8abd148279577d28de5b/FormalChem/Foundations/SpectralIndexBridges.lean)
-- `analysis`: [`FormalChem/NuclearAndRadiochemistry/DecayHeat.lean`](https://github.com/FormalChem/FormalChem/blob/a87b61af0511edc93adf8abd148279577d28de5b/FormalChem/NuclearAndRadiochemistry/DecayHeat.lean)
-- `combinatorics`: [`FormalChem/Composition/HypergraphCategory.lean`](https://github.com/FormalChem/FormalChem/blob/a87b61af0511edc93adf8abd148279577d28de5b/FormalChem/Composition/HypergraphCategory.lean)
-- `combinatorics`: [`FormalChem/Composition/RuleSchemes/SiteGraphs.lean`](https://github.com/FormalChem/FormalChem/blob/a87b61af0511edc93adf8abd148279577d28de5b/FormalChem/Composition/RuleSchemes/SiteGraphs.lean)
-- `combinatorics`: [`FormalChem/OrganicAndInorganic/GraphGroupAdditivity.lean`](https://github.com/FormalChem/FormalChem/blob/a87b61af0511edc93adf8abd148279577d28de5b/FormalChem/OrganicAndInorganic/GraphGroupAdditivity.lean)
-- `formalized-papers-general`: [`Examples/DynamicalBifurcationWorkflow.lean`](https://github.com/FormalChem/FormalChem/blob/a87b61af0511edc93adf8abd148279577d28de5b/Examples/DynamicalBifurcationWorkflow.lean)
-- `formalized-papers-general`: [`Examples/ElectrochemicalTransportWorkflow.lean`](https://github.com/FormalChem/FormalChem/blob/a87b61af0511edc93adf8abd148279577d28de5b/Examples/ElectrochemicalTransportWorkflow.lean)
-- `formalized-papers-general`: [`Examples/MolecularGraphWorkflow.lean`](https://github.com/FormalChem/FormalChem/blob/a87b61af0511edc93adf8abd148279577d28de5b/Examples/MolecularGraphWorkflow.lean)
-- `hardware-circuits-zk`: [`FormalChem/Composition/PassiveNetworks/Circuit.lean`](https://github.com/FormalChem/FormalChem/blob/a87b61af0511edc93adf8abd148279577d28de5b/FormalChem/Composition/PassiveNetworks/Circuit.lean)
-- `information-game-theory`: [`FormalChem/Electrochemistry/DonnanEquilibrium.lean`](https://github.com/FormalChem/FormalChem/blob/a87b61af0511edc93adf8abd148279577d28de5b/FormalChem/Electrochemistry/DonnanEquilibrium.lean)
-- `information-game-theory`: [`FormalChem/PolymerAndSoftMatter/SedimentationEquilibrium.lean`](https://github.com/FormalChem/FormalChem/blob/a87b61af0511edc93adf8abd148279577d28de5b/FormalChem/PolymerAndSoftMatter/SedimentationEquilibrium.lean)
-- `linear-representation`: [`FormalChem/ComputationalChemistry/TensorNetworkDMRG.lean`](https://github.com/FormalChem/FormalChem/blob/a87b61af0511edc93adf8abd148279577d28de5b/FormalChem/ComputationalChemistry/TensorNetworkDMRG.lean)
-- `linear-representation`: [`FormalChem/Foundations/MatrixInversionUpdate.lean`](https://github.com/FormalChem/FormalChem/blob/a87b61af0511edc93adf8abd148279577d28de5b/FormalChem/Foundations/MatrixInversionUpdate.lean)
+- `algebra`: [`FormalChem/Composition/GraphicalLinearAlgebra.lean`](https://github.com/FormalChem/FormalChem/blob/fccae6351c19d110dd6ebb19529bfe7b84d2c1f5/FormalChem/Composition/GraphicalLinearAlgebra.lean)
+- `algebra`: [`FormalChem/Composition/GraphicalLinearAlgebra/Diagrams.lean`](https://github.com/FormalChem/FormalChem/blob/fccae6351c19d110dd6ebb19529bfe7b84d2c1f5/FormalChem/Composition/GraphicalLinearAlgebra/Diagrams.lean)
+- `algebra`: [`FormalChem/ComputationalChemistry/MolecularMechanicsForceField.lean`](https://github.com/FormalChem/FormalChem/blob/fccae6351c19d110dd6ebb19529bfe7b84d2c1f5/FormalChem/ComputationalChemistry/MolecularMechanicsForceField.lean)
+- `algebraic-geometry`: [`FormalChem/Composition/RuleSchemes.lean`](https://github.com/FormalChem/FormalChem/blob/fccae6351c19d110dd6ebb19529bfe7b84d2c1f5/FormalChem/Composition/RuleSchemes.lean)
+- `analysis`: [`FormalChem/Foundations/CauchyBinet.lean`](https://github.com/FormalChem/FormalChem/blob/fccae6351c19d110dd6ebb19529bfe7b84d2c1f5/FormalChem/Foundations/CauchyBinet.lean)
+- `analysis`: [`FormalChem/Foundations/SpectralIndexBridges.lean`](https://github.com/FormalChem/FormalChem/blob/fccae6351c19d110dd6ebb19529bfe7b84d2c1f5/FormalChem/Foundations/SpectralIndexBridges.lean)
+- `analysis`: [`FormalChem/NuclearAndRadiochemistry/DecayHeat.lean`](https://github.com/FormalChem/FormalChem/blob/fccae6351c19d110dd6ebb19529bfe7b84d2c1f5/FormalChem/NuclearAndRadiochemistry/DecayHeat.lean)
+- `combinatorics`: [`FormalChem/Composition/HypergraphCategory.lean`](https://github.com/FormalChem/FormalChem/blob/fccae6351c19d110dd6ebb19529bfe7b84d2c1f5/FormalChem/Composition/HypergraphCategory.lean)
+- `combinatorics`: [`FormalChem/Composition/RuleSchemes/SiteGraphs.lean`](https://github.com/FormalChem/FormalChem/blob/fccae6351c19d110dd6ebb19529bfe7b84d2c1f5/FormalChem/Composition/RuleSchemes/SiteGraphs.lean)
+- `combinatorics`: [`FormalChem/OrganicAndInorganic/GraphGroupAdditivity.lean`](https://github.com/FormalChem/FormalChem/blob/fccae6351c19d110dd6ebb19529bfe7b84d2c1f5/FormalChem/OrganicAndInorganic/GraphGroupAdditivity.lean)
+- `formalized-papers-general`: [`Examples/DynamicalBifurcationWorkflow.lean`](https://github.com/FormalChem/FormalChem/blob/fccae6351c19d110dd6ebb19529bfe7b84d2c1f5/Examples/DynamicalBifurcationWorkflow.lean)
+- `formalized-papers-general`: [`Examples/ElectrochemicalTransportWorkflow.lean`](https://github.com/FormalChem/FormalChem/blob/fccae6351c19d110dd6ebb19529bfe7b84d2c1f5/Examples/ElectrochemicalTransportWorkflow.lean)
+- `formalized-papers-general`: [`Examples/MolecularGraphWorkflow.lean`](https://github.com/FormalChem/FormalChem/blob/fccae6351c19d110dd6ebb19529bfe7b84d2c1f5/Examples/MolecularGraphWorkflow.lean)
+- `hardware-circuits-zk`: [`FormalChem/Composition/PassiveNetworks/Circuit.lean`](https://github.com/FormalChem/FormalChem/blob/fccae6351c19d110dd6ebb19529bfe7b84d2c1f5/FormalChem/Composition/PassiveNetworks/Circuit.lean)
+- `information-game-theory`: [`FormalChem/Electrochemistry/DonnanEquilibrium.lean`](https://github.com/FormalChem/FormalChem/blob/fccae6351c19d110dd6ebb19529bfe7b84d2c1f5/FormalChem/Electrochemistry/DonnanEquilibrium.lean)
+- `information-game-theory`: [`FormalChem/PolymerAndSoftMatter/SedimentationEquilibrium.lean`](https://github.com/FormalChem/FormalChem/blob/fccae6351c19d110dd6ebb19529bfe7b84d2c1f5/FormalChem/PolymerAndSoftMatter/SedimentationEquilibrium.lean)
+- `linear-representation`: [`FormalChem/ComputationalChemistry/TensorNetworkDMRG.lean`](https://github.com/FormalChem/FormalChem/blob/fccae6351c19d110dd6ebb19529bfe7b84d2c1f5/FormalChem/ComputationalChemistry/TensorNetworkDMRG.lean)
+- `linear-representation`: [`FormalChem/Foundations/MatrixInversionUpdate.lean`](https://github.com/FormalChem/FormalChem/blob/fccae6351c19d110dd6ebb19529bfe7b84d2c1f5/FormalChem/Foundations/MatrixInversionUpdate.lean)

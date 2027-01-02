@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/savarin/hlawka-schatten
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1c4524705be5983e93fd4c519f6e1e536a54a282`
-- **Formal Proof Files:** `5,432` (out of `5,582` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `978ac109fe735d82b8db5079b81117abf696ec2c`
+- **Formal Proof Files:** `5,432` (out of `5,585` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/savarin__hlawka-schatten.jsonl.gz` (45.1 KB)
-- **Upstream Git Size:** `80.49 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-19T19:11:07Z`
+- **Upstream Git Size:** `80.72 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-01T01:17:47Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Dimension-independent Hlawka constants for Schatten norms.
 
 ## Agent Commands
@@ -52,21 +52,21 @@ python3 scripts/gigalean.py fetch savarin/hlawka-schatten --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`HlawkaSchatten/AboveExponent/Calculus/CornerColumnAlgebra.lean`](https://github.com/savarin/hlawka-schatten/blob/1c4524705be5983e93fd4c519f6e1e536a54a282/HlawkaSchatten/AboveExponent/Calculus/CornerColumnAlgebra.lean)
-- `algebra`: [`HlawkaSchatten/AboveExponent/Calculus/DDDAngularAlgebra.lean`](https://github.com/savarin/hlawka-schatten/blob/1c4524705be5983e93fd4c519f6e1e536a54a282/HlawkaSchatten/AboveExponent/Calculus/DDDAngularAlgebra.lean)
-- `algebra`: [`HlawkaSchatten/AboveExponent/Calculus/TProjectionAlgebra.lean`](https://github.com/savarin/hlawka-schatten/blob/1c4524705be5983e93fd4c519f6e1e536a54a282/HlawkaSchatten/AboveExponent/Calculus/TProjectionAlgebra.lean)
-- `analysis`: [`ConstructionDiagonalBelowExponentChallenge.lean`](https://github.com/savarin/hlawka-schatten/blob/1c4524705be5983e93fd4c519f6e1e536a54a282/ConstructionDiagonalBelowExponentChallenge.lean)
-- `analysis`: [`ConstructionDiagonalBelowExponentSolution.lean`](https://github.com/savarin/hlawka-schatten/blob/1c4524705be5983e93fd4c519f6e1e536a54a282/ConstructionDiagonalBelowExponentSolution.lean)
-- `analysis`: [`ConstructionDiagonalChallenge.lean`](https://github.com/savarin/hlawka-schatten/blob/1c4524705be5983e93fd4c519f6e1e536a54a282/ConstructionDiagonalChallenge.lean)
-- `combinatorics`: [`HlawkaSchatten/AboveExponent/Checks/ExtraGraphGuardsV2.lean`](https://github.com/savarin/hlawka-schatten/blob/1c4524705be5983e93fd4c519f6e1e536a54a282/HlawkaSchatten/AboveExponent/Checks/ExtraGraphGuardsV2.lean)
-- `combinatorics`: [`HlawkaSchatten/AboveExponent/Checks/GraphPrefixSemanticsV2.lean`](https://github.com/savarin/hlawka-schatten/blob/1c4524705be5983e93fd4c519f6e1e536a54a282/HlawkaSchatten/AboveExponent/Checks/GraphPrefixSemanticsV2.lean)
-- `combinatorics`: [`HlawkaSchatten/AboveExponent/Checks/GraphWitnessErasure.lean`](https://github.com/savarin/hlawka-schatten/blob/1c4524705be5983e93fd4c519f6e1e536a54a282/HlawkaSchatten/AboveExponent/Checks/GraphWitnessErasure.lean)
-- `computer-science-verification`: [`HlawkaSchatten/AboveExponent/Checks/SourceTemplateCompilerPrimitives.lean`](https://github.com/savarin/hlawka-schatten/blob/1c4524705be5983e93fd4c519f6e1e536a54a282/HlawkaSchatten/AboveExponent/Checks/SourceTemplateCompilerPrimitives.lean)
-- `geometry-topology`: [`HlawkaSchatten/AboveExponent/Calculus/LowKnotChord.lean`](https://github.com/savarin/hlawka-schatten/blob/1c4524705be5983e93fd4c519f6e1e536a54a282/HlawkaSchatten/AboveExponent/Calculus/LowKnotChord.lean)
-- `geometry-topology`: [`HlawkaSchatten/AboveExponent/Calculus/NormSquareCurvature.lean`](https://github.com/savarin/hlawka-schatten/blob/1c4524705be5983e93fd4c519f6e1e536a54a282/HlawkaSchatten/AboveExponent/Calculus/NormSquareCurvature.lean)
-- `geometry-topology`: [`HlawkaSchatten/AboveExponent/Calculus/OriginalKnotConvexity.lean`](https://github.com/savarin/hlawka-schatten/blob/1c4524705be5983e93fd4c519f6e1e536a54a282/HlawkaSchatten/AboveExponent/Calculus/OriginalKnotConvexity.lean)
-- `hardware-circuits-zk`: [`HlawkaSchatten/BelowExponent/Vertex/CornerPowerLookup.lean`](https://github.com/savarin/hlawka-schatten/blob/1c4524705be5983e93fd4c519f6e1e536a54a282/HlawkaSchatten/BelowExponent/Vertex/CornerPowerLookup.lean)
-- `information-game-theory`: [`HlawkaSchatten/AboveExponent/Calculus/EntropyDriftBounds.lean`](https://github.com/savarin/hlawka-schatten/blob/1c4524705be5983e93fd4c519f6e1e536a54a282/HlawkaSchatten/AboveExponent/Calculus/EntropyDriftBounds.lean)
-- `information-game-theory`: [`HlawkaSchatten/AboveExponent/Calculus/EntropyDriftFoundations.lean`](https://github.com/savarin/hlawka-schatten/blob/1c4524705be5983e93fd4c519f6e1e536a54a282/HlawkaSchatten/AboveExponent/Calculus/EntropyDriftFoundations.lean)
-- `information-game-theory`: [`HlawkaSchatten/AboveExponent/Calculus/EntropyFirstMoment.lean`](https://github.com/savarin/hlawka-schatten/blob/1c4524705be5983e93fd4c519f6e1e536a54a282/HlawkaSchatten/AboveExponent/Calculus/EntropyFirstMoment.lean)
-- `linear-representation`: [`HlawkaSchatten/AboveExponent/Reduction/PlaneRepresentation.lean`](https://github.com/savarin/hlawka-schatten/blob/1c4524705be5983e93fd4c519f6e1e536a54a282/HlawkaSchatten/AboveExponent/Reduction/PlaneRepresentation.lean)
+- `algebra`: [`HlawkaSchatten/AboveExponent/Calculus/CornerColumnAlgebra.lean`](https://github.com/savarin/hlawka-schatten/blob/978ac109fe735d82b8db5079b81117abf696ec2c/HlawkaSchatten/AboveExponent/Calculus/CornerColumnAlgebra.lean)
+- `algebra`: [`HlawkaSchatten/AboveExponent/Calculus/DDDAngularAlgebra.lean`](https://github.com/savarin/hlawka-schatten/blob/978ac109fe735d82b8db5079b81117abf696ec2c/HlawkaSchatten/AboveExponent/Calculus/DDDAngularAlgebra.lean)
+- `algebra`: [`HlawkaSchatten/AboveExponent/Calculus/TProjectionAlgebra.lean`](https://github.com/savarin/hlawka-schatten/blob/978ac109fe735d82b8db5079b81117abf696ec2c/HlawkaSchatten/AboveExponent/Calculus/TProjectionAlgebra.lean)
+- `analysis`: [`ConstructionDiagonalBelowExponentChallenge.lean`](https://github.com/savarin/hlawka-schatten/blob/978ac109fe735d82b8db5079b81117abf696ec2c/ConstructionDiagonalBelowExponentChallenge.lean)
+- `analysis`: [`ConstructionDiagonalBelowExponentSolution.lean`](https://github.com/savarin/hlawka-schatten/blob/978ac109fe735d82b8db5079b81117abf696ec2c/ConstructionDiagonalBelowExponentSolution.lean)
+- `analysis`: [`ConstructionDiagonalChallenge.lean`](https://github.com/savarin/hlawka-schatten/blob/978ac109fe735d82b8db5079b81117abf696ec2c/ConstructionDiagonalChallenge.lean)
+- `combinatorics`: [`HlawkaSchatten/AboveExponent/Checks/ExtraGraphGuardsV2.lean`](https://github.com/savarin/hlawka-schatten/blob/978ac109fe735d82b8db5079b81117abf696ec2c/HlawkaSchatten/AboveExponent/Checks/ExtraGraphGuardsV2.lean)
+- `combinatorics`: [`HlawkaSchatten/AboveExponent/Checks/GraphPrefixSemanticsV2.lean`](https://github.com/savarin/hlawka-schatten/blob/978ac109fe735d82b8db5079b81117abf696ec2c/HlawkaSchatten/AboveExponent/Checks/GraphPrefixSemanticsV2.lean)
+- `combinatorics`: [`HlawkaSchatten/AboveExponent/Checks/GraphWitnessErasure.lean`](https://github.com/savarin/hlawka-schatten/blob/978ac109fe735d82b8db5079b81117abf696ec2c/HlawkaSchatten/AboveExponent/Checks/GraphWitnessErasure.lean)
+- `computer-science-verification`: [`HlawkaSchatten/AboveExponent/Checks/SourceTemplateCompilerPrimitives.lean`](https://github.com/savarin/hlawka-schatten/blob/978ac109fe735d82b8db5079b81117abf696ec2c/HlawkaSchatten/AboveExponent/Checks/SourceTemplateCompilerPrimitives.lean)
+- `geometry-topology`: [`HlawkaSchatten/AboveExponent/Calculus/LowKnotChord.lean`](https://github.com/savarin/hlawka-schatten/blob/978ac109fe735d82b8db5079b81117abf696ec2c/HlawkaSchatten/AboveExponent/Calculus/LowKnotChord.lean)
+- `geometry-topology`: [`HlawkaSchatten/AboveExponent/Calculus/NormSquareCurvature.lean`](https://github.com/savarin/hlawka-schatten/blob/978ac109fe735d82b8db5079b81117abf696ec2c/HlawkaSchatten/AboveExponent/Calculus/NormSquareCurvature.lean)
+- `geometry-topology`: [`HlawkaSchatten/AboveExponent/Calculus/OriginalKnotConvexity.lean`](https://github.com/savarin/hlawka-schatten/blob/978ac109fe735d82b8db5079b81117abf696ec2c/HlawkaSchatten/AboveExponent/Calculus/OriginalKnotConvexity.lean)
+- `hardware-circuits-zk`: [`HlawkaSchatten/BelowExponent/Vertex/CornerPowerLookup.lean`](https://github.com/savarin/hlawka-schatten/blob/978ac109fe735d82b8db5079b81117abf696ec2c/HlawkaSchatten/BelowExponent/Vertex/CornerPowerLookup.lean)
+- `information-game-theory`: [`HlawkaSchatten/AboveExponent/Calculus/EntropyDriftBounds.lean`](https://github.com/savarin/hlawka-schatten/blob/978ac109fe735d82b8db5079b81117abf696ec2c/HlawkaSchatten/AboveExponent/Calculus/EntropyDriftBounds.lean)
+- `information-game-theory`: [`HlawkaSchatten/AboveExponent/Calculus/EntropyDriftFoundations.lean`](https://github.com/savarin/hlawka-schatten/blob/978ac109fe735d82b8db5079b81117abf696ec2c/HlawkaSchatten/AboveExponent/Calculus/EntropyDriftFoundations.lean)
+- `information-game-theory`: [`HlawkaSchatten/AboveExponent/Calculus/EntropyFirstMoment.lean`](https://github.com/savarin/hlawka-schatten/blob/978ac109fe735d82b8db5079b81117abf696ec2c/HlawkaSchatten/AboveExponent/Calculus/EntropyFirstMoment.lean)
+- `linear-representation`: [`HlawkaSchatten/AboveExponent/Reduction/PlaneRepresentation.lean`](https://github.com/savarin/hlawka-schatten/blob/978ac109fe735d82b8db5079b81117abf696ec2c/HlawkaSchatten/AboveExponent/Reduction/PlaneRepresentation.lean)

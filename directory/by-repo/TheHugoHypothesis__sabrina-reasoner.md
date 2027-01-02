@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/TheHugoHypothesis/sabrina-reasoner
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9187a7ea0f5c5f769a41f748cb181c15324c882b`
+- **Pinned Commit (`main`):** `1cb38f03f107ad623db0acd8979c55673f2a99d8`
 - **Formal Proof Files:** `713` (out of `829` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TheHugoHypothesis__sabrina-reasoner.jsonl.gz` (9.9 KB)
-- **Upstream Git Size:** `12.08 MB` | **Stars:** `17` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T21:54:26Z`
+- **Upstream Git Size:** `12.52 MB` | **Stars:** `17` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-31T16:13:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -47,21 +47,21 @@ python3 scripts/gigalean.py fetch TheHugoHypothesis/sabrina-reasoner --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/ModuleAcyclic.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/9187a7ea0f5c5f769a41f748cb181c15324c882b/packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/ModuleAcyclic.lean)
-- `algebra`: [`packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/WiderDataAlgebra.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/9187a7ea0f5c5f769a41f748cb181c15324c882b/packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/WiderDataAlgebra.lean)
-- `algebra`: [`packages/sabrina/Proofs/Frontend/Preprocess/NormalizeModule.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/9187a7ea0f5c5f769a41f748cb181c15324c882b/packages/sabrina/Proofs/Frontend/Preprocess/NormalizeModule.lean)
-- `category-theory`: [`packages/sabrina/Proofs/Semantics/Data/Datatypes/UnicodeCategories.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/9187a7ea0f5c5f769a41f748cb181c15324c882b/packages/sabrina/Proofs/Semantics/Data/Datatypes/UnicodeCategories.lean)
-- `category-theory`: [`packages/sabrina/Sabrina/Semantics/Data/Datatypes/UnicodeCategories.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/9187a7ea0f5c5f769a41f748cb181c15324c882b/packages/sabrina/Sabrina/Semantics/Data/Datatypes/UnicodeCategories.lean)
-- `combinatorics`: [`packages/sabrina/Proofs/Engines/Saturation/Graph.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/9187a7ea0f5c5f769a41f748cb181c15324c882b/packages/sabrina/Proofs/Engines/Saturation/Graph.lean)
-- `combinatorics`: [`packages/sabrina/Proofs/Frontend/IO/RDF/Graph.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/9187a7ea0f5c5f769a41f748cb181c15324c882b/packages/sabrina/Proofs/Frontend/IO/RDF/Graph.lean)
-- `combinatorics`: [`packages/sabrina/Sabrina/Engines/Saturation/Graph.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/9187a7ea0f5c5f769a41f748cb181c15324c882b/packages/sabrina/Sabrina/Engines/Saturation/Graph.lean)
-- `computer-science-verification`: [`packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/Automata.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/9187a7ea0f5c5f769a41f748cb181c15324c882b/packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/Automata.lean)
-- `computer-science-verification`: [`packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/SourceImportConformance/Parser.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/9187a7ea0f5c5f769a41f748cb181c15324c882b/packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/SourceImportConformance/Parser.lean)
-- `computer-science-verification`: [`packages/sabrina/Proofs/Frontend/IO/FunctionalSyntaxLexer.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/9187a7ea0f5c5f769a41f748cb181c15324c882b/packages/sabrina/Proofs/Frontend/IO/FunctionalSyntaxLexer.lean)
-- `formalized-papers-general`: [`packages/sabrina/examples/SabrinaExamples/BuiltInDataPropsExamples.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/9187a7ea0f5c5f769a41f748cb181c15324c882b/packages/sabrina/examples/SabrinaExamples/BuiltInDataPropsExamples.lean)
-- `formalized-papers-general`: [`packages/sabrina/examples/SabrinaExamples/ExactQueryExamples.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/9187a7ea0f5c5f769a41f748cb181c15324c882b/packages/sabrina/examples/SabrinaExamples/ExactQueryExamples.lean)
-- `formalized-papers-general`: [`packages/sabrina/examples/SabrinaExamples/HierarchyExamples.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/9187a7ea0f5c5f769a41f748cb181c15324c882b/packages/sabrina/examples/SabrinaExamples/HierarchyExamples.lean)
-- `hardware-circuits-zk`: [`packages/sabrina/Proofs/Strategy/Pipeline/ClosureCheck.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/9187a7ea0f5c5f769a41f748cb181c15324c882b/packages/sabrina/Proofs/Strategy/Pipeline/ClosureCheck.lean)
-- `hardware-circuits-zk`: [`packages/sabrina/Proofs/Strategy/Pipeline/CompactEL.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/9187a7ea0f5c5f769a41f748cb181c15324c882b/packages/sabrina/Proofs/Strategy/Pipeline/CompactEL.lean)
-- `hardware-circuits-zk`: [`packages/sabrina/Proofs/Strategy/Pipeline/EL.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/9187a7ea0f5c5f769a41f748cb181c15324c882b/packages/sabrina/Proofs/Strategy/Pipeline/EL.lean)
-- `measure-dynamics`: [`packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/LexMeasure.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/9187a7ea0f5c5f769a41f748cb181c15324c882b/packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/LexMeasure.lean)
+- `algebra`: [`packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/ModuleAcyclic.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/1cb38f03f107ad623db0acd8979c55673f2a99d8/packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/ModuleAcyclic.lean)
+- `algebra`: [`packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/WiderDataAlgebra.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/1cb38f03f107ad623db0acd8979c55673f2a99d8/packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/WiderDataAlgebra.lean)
+- `algebra`: [`packages/sabrina/Proofs/Frontend/Preprocess/NormalizeModule.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/1cb38f03f107ad623db0acd8979c55673f2a99d8/packages/sabrina/Proofs/Frontend/Preprocess/NormalizeModule.lean)
+- `category-theory`: [`packages/sabrina/Proofs/Semantics/Data/Datatypes/UnicodeCategories.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/1cb38f03f107ad623db0acd8979c55673f2a99d8/packages/sabrina/Proofs/Semantics/Data/Datatypes/UnicodeCategories.lean)
+- `category-theory`: [`packages/sabrina/Sabrina/Semantics/Data/Datatypes/UnicodeCategories.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/1cb38f03f107ad623db0acd8979c55673f2a99d8/packages/sabrina/Sabrina/Semantics/Data/Datatypes/UnicodeCategories.lean)
+- `combinatorics`: [`packages/sabrina/Proofs/Engines/Saturation/Graph.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/1cb38f03f107ad623db0acd8979c55673f2a99d8/packages/sabrina/Proofs/Engines/Saturation/Graph.lean)
+- `combinatorics`: [`packages/sabrina/Proofs/Frontend/IO/RDF/Graph.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/1cb38f03f107ad623db0acd8979c55673f2a99d8/packages/sabrina/Proofs/Frontend/IO/RDF/Graph.lean)
+- `combinatorics`: [`packages/sabrina/Sabrina/Engines/Saturation/Graph.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/1cb38f03f107ad623db0acd8979c55673f2a99d8/packages/sabrina/Sabrina/Engines/Saturation/Graph.lean)
+- `computer-science-verification`: [`packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/Automata.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/1cb38f03f107ad623db0acd8979c55673f2a99d8/packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/Automata.lean)
+- `computer-science-verification`: [`packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/SourceImportConformance/Parser.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/1cb38f03f107ad623db0acd8979c55673f2a99d8/packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/SourceImportConformance/Parser.lean)
+- `computer-science-verification`: [`packages/sabrina/Proofs/Frontend/IO/FunctionalSyntaxLexer.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/1cb38f03f107ad623db0acd8979c55673f2a99d8/packages/sabrina/Proofs/Frontend/IO/FunctionalSyntaxLexer.lean)
+- `formalized-papers-general`: [`packages/sabrina/examples/SabrinaExamples/BuiltInDataPropsExamples.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/1cb38f03f107ad623db0acd8979c55673f2a99d8/packages/sabrina/examples/SabrinaExamples/BuiltInDataPropsExamples.lean)
+- `formalized-papers-general`: [`packages/sabrina/examples/SabrinaExamples/ExactQueryExamples.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/1cb38f03f107ad623db0acd8979c55673f2a99d8/packages/sabrina/examples/SabrinaExamples/ExactQueryExamples.lean)
+- `formalized-papers-general`: [`packages/sabrina/examples/SabrinaExamples/HierarchyExamples.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/1cb38f03f107ad623db0acd8979c55673f2a99d8/packages/sabrina/examples/SabrinaExamples/HierarchyExamples.lean)
+- `hardware-circuits-zk`: [`packages/sabrina/Proofs/Strategy/Pipeline/ClosureCheck.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/1cb38f03f107ad623db0acd8979c55673f2a99d8/packages/sabrina/Proofs/Strategy/Pipeline/ClosureCheck.lean)
+- `hardware-circuits-zk`: [`packages/sabrina/Proofs/Strategy/Pipeline/CompactEL.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/1cb38f03f107ad623db0acd8979c55673f2a99d8/packages/sabrina/Proofs/Strategy/Pipeline/CompactEL.lean)
+- `hardware-circuits-zk`: [`packages/sabrina/Proofs/Strategy/Pipeline/EL.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/1cb38f03f107ad623db0acd8979c55673f2a99d8/packages/sabrina/Proofs/Strategy/Pipeline/EL.lean)
+- `measure-dynamics`: [`packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/LexMeasure.lean`](https://github.com/TheHugoHypothesis/sabrina-reasoner/blob/1cb38f03f107ad623db0acd8979c55673f2a99d8/packages/sabrina/Proofs/Calculi/Tableau/SROIQD/Termination/LexMeasure.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `dc28b068ae07034466638d2910aff3bb85611385`
 - **Formal Proof Files:** `1,674` (out of `2,753` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xiyin137__PhysicsLogic.jsonl.gz` (20.9 KB)
-- **Upstream Git Size:** `145.87 MB` | **Stars:** `9` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `145.87 MB` | **Stars:** `11` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc1` | **Last Pushed:** `2026-10-26T21:43:50Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Lixiaoyiao/learning-theory-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b8fa69814fe4b49fb7a5795e247aec2e554878a1`
-- **Formal Proof Files:** `1,901` (out of `1,973` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `db37ce0059df11ec874ec4cff878ef4dc1ab075d`
+- **Formal Proof Files:** `1,901` (out of `1,986` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Lixiaoyiao__learning-theory-lean.jsonl.gz` (22.2 KB)
-- **Upstream Git Size:** `131.46 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-22T11:26:35Z`
+- **Upstream Git Size:** `136.55 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-31T15:02:04Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Machine Learning for Theorem Proving).
 
 ## Agent Commands
@@ -63,21 +63,21 @@ python3 scripts/gigalean.py fetch Lixiaoyiao/learning-theory-lean --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`JuntasLean/Juntas/GroupRelations.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/b8fa69814fe4b49fb7a5795e247aec2e554878a1/JuntasLean/Juntas/GroupRelations.lean)
-- `algebra`: [`JuntasLean/Juntas/Polynomial.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/b8fa69814fe4b49fb7a5795e247aec2e554878a1/JuntasLean/Juntas/Polynomial.lean)
-- `algebra`: [`JuntasLean/Juntas/XorIdeal.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/b8fa69814fe4b49fb7a5795e247aec2e554878a1/JuntasLean/Juntas/XorIdeal.lean)
-- `algebraic-geometry`: [`JuntasLean/Juntas/Moduli.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/b8fa69814fe4b49fb7a5795e247aec2e554878a1/JuntasLean/Juntas/Moduli.lean)
-- `algebraic-geometry`: [`JuntasLean/Juntas/Scheme.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/b8fa69814fe4b49fb7a5795e247aec2e554878a1/JuntasLean/Juntas/Scheme.lean)
-- `analysis`: [`JuntasLean/Juntas/Fourier.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/b8fa69814fe4b49fb7a5795e247aec2e554878a1/JuntasLean/Juntas/Fourier.lean)
-- `analysis`: [`JuntasLean/Juntas/FourierFactor.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/b8fa69814fe4b49fb7a5795e247aec2e554878a1/JuntasLean/Juntas/FourierFactor.lean)
-- `analysis`: [`JuntasLean/Juntas/Spectral.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/b8fa69814fe4b49fb7a5795e247aec2e554878a1/JuntasLean/Juntas/Spectral.lean)
-- `category-theory`: [`LeanPapers/DirectSums/OmegaOneCategoryTruth.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/b8fa69814fe4b49fb7a5795e247aec2e554878a1/LeanPapers/DirectSums/OmegaOneCategoryTruth.lean)
-- `combinatorics`: [`DecisionTreesLean/DT/Graph.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/b8fa69814fe4b49fb7a5795e247aec2e554878a1/DecisionTreesLean/DT/Graph.lean)
-- `combinatorics`: [`DecisionTreesLean/DT/GraphTest.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/b8fa69814fe4b49fb7a5795e247aec2e554878a1/DecisionTreesLean/DT/GraphTest.lean)
-- `combinatorics`: [`LeanPapers/DirectSums/FiniteSubsetRamsey.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/b8fa69814fe4b49fb7a5795e247aec2e554878a1/LeanPapers/DirectSums/FiniteSubsetRamsey.lean)
-- `computer-science-verification`: [`DecisionTreesLean/DT/Protocol.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/b8fa69814fe4b49fb7a5795e247aec2e554878a1/DecisionTreesLean/DT/Protocol.lean)
-- `computer-science-verification`: [`JuntasLean/Juntas/HashDecay.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/b8fa69814fe4b49fb7a5795e247aec2e554878a1/JuntasLean/Juntas/HashDecay.lean)
-- `computer-science-verification`: [`JuntasLean/Juntas/Protocol.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/b8fa69814fe4b49fb7a5795e247aec2e554878a1/JuntasLean/Juntas/Protocol.lean)
-- `geometry-topology`: [`JuntasLean/Juntas/Affine.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/b8fa69814fe4b49fb7a5795e247aec2e554878a1/JuntasLean/Juntas/Affine.lean)
-- `geometry-topology`: [`JuntasLean/Juntas/AffineIndices.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/b8fa69814fe4b49fb7a5795e247aec2e554878a1/JuntasLean/Juntas/AffineIndices.lean)
-- `geometry-topology`: [`JuntasLean/Juntas/AffineRows.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/b8fa69814fe4b49fb7a5795e247aec2e554878a1/JuntasLean/Juntas/AffineRows.lean)
+- `algebra`: [`JuntasLean/Juntas/GroupRelations.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/db37ce0059df11ec874ec4cff878ef4dc1ab075d/JuntasLean/Juntas/GroupRelations.lean)
+- `algebra`: [`JuntasLean/Juntas/Polynomial.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/db37ce0059df11ec874ec4cff878ef4dc1ab075d/JuntasLean/Juntas/Polynomial.lean)
+- `algebra`: [`JuntasLean/Juntas/XorIdeal.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/db37ce0059df11ec874ec4cff878ef4dc1ab075d/JuntasLean/Juntas/XorIdeal.lean)
+- `algebraic-geometry`: [`JuntasLean/Juntas/Moduli.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/db37ce0059df11ec874ec4cff878ef4dc1ab075d/JuntasLean/Juntas/Moduli.lean)
+- `algebraic-geometry`: [`JuntasLean/Juntas/Scheme.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/db37ce0059df11ec874ec4cff878ef4dc1ab075d/JuntasLean/Juntas/Scheme.lean)
+- `analysis`: [`JuntasLean/Juntas/Fourier.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/db37ce0059df11ec874ec4cff878ef4dc1ab075d/JuntasLean/Juntas/Fourier.lean)
+- `analysis`: [`JuntasLean/Juntas/FourierFactor.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/db37ce0059df11ec874ec4cff878ef4dc1ab075d/JuntasLean/Juntas/FourierFactor.lean)
+- `analysis`: [`JuntasLean/Juntas/Spectral.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/db37ce0059df11ec874ec4cff878ef4dc1ab075d/JuntasLean/Juntas/Spectral.lean)
+- `category-theory`: [`LeanPapers/DirectSums/OmegaOneCategoryTruth.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/db37ce0059df11ec874ec4cff878ef4dc1ab075d/LeanPapers/DirectSums/OmegaOneCategoryTruth.lean)
+- `combinatorics`: [`DecisionTreesLean/DT/Graph.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/db37ce0059df11ec874ec4cff878ef4dc1ab075d/DecisionTreesLean/DT/Graph.lean)
+- `combinatorics`: [`DecisionTreesLean/DT/GraphTest.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/db37ce0059df11ec874ec4cff878ef4dc1ab075d/DecisionTreesLean/DT/GraphTest.lean)
+- `combinatorics`: [`LeanPapers/DirectSums/FiniteSubsetRamsey.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/db37ce0059df11ec874ec4cff878ef4dc1ab075d/LeanPapers/DirectSums/FiniteSubsetRamsey.lean)
+- `computer-science-verification`: [`DecisionTreesLean/DT/Protocol.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/db37ce0059df11ec874ec4cff878ef4dc1ab075d/DecisionTreesLean/DT/Protocol.lean)
+- `computer-science-verification`: [`JuntasLean/Juntas/HashDecay.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/db37ce0059df11ec874ec4cff878ef4dc1ab075d/JuntasLean/Juntas/HashDecay.lean)
+- `computer-science-verification`: [`JuntasLean/Juntas/Protocol.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/db37ce0059df11ec874ec4cff878ef4dc1ab075d/JuntasLean/Juntas/Protocol.lean)
+- `geometry-topology`: [`JuntasLean/Juntas/Affine.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/db37ce0059df11ec874ec4cff878ef4dc1ab075d/JuntasLean/Juntas/Affine.lean)
+- `geometry-topology`: [`JuntasLean/Juntas/AffineIndices.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/db37ce0059df11ec874ec4cff878ef4dc1ab075d/JuntasLean/Juntas/AffineIndices.lean)
+- `geometry-topology`: [`JuntasLean/Juntas/AffineRows.lean`](https://github.com/Lixiaoyiao/learning-theory-lean/blob/db37ce0059df11ec874ec4cff878ef4dc1ab075d/JuntasLean/Juntas/AffineRows.lean)

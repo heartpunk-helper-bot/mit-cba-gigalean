@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/LeanMachineLearning/LML
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9234bb23be6214f3de8d437aaf93579053c988e9`
-- **Formal Proof Files:** `107` (out of `127` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `799037d47b5962867cf2c99bf4f3251d4f023cea`
+- **Formal Proof Files:** `107` (out of `128` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LeanMachineLearning__LML.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `7.48 MB` | **Stars:** `56` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-26T12:15:19Z`
+- **Upstream Git Size:** `7.51 MB` | **Stars:** `57` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-01T13:42:42Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -44,21 +44,21 @@ python3 scripts/gigalean.py fetch LeanMachineLearning/LML --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LeanMachineLearning/ForMathlib/Order/Interval/Finset/Basic.lean`](https://github.com/LeanMachineLearning/LML/blob/9234bb23be6214f3de8d437aaf93579053c988e9/LeanMachineLearning/ForMathlib/Order/Interval/Finset/Basic.lean)
-- `algebra`: [`LeanMachineLearning/ForMathlib/Order/Interval/Finset/Nat.lean`](https://github.com/LeanMachineLearning/LML/blob/9234bb23be6214f3de8d437aaf93579053c988e9/LeanMachineLearning/ForMathlib/Order/Interval/Finset/Nat.lean)
-- `analysis`: [`LeanMachineLearning/ForMathlib/Analysis/Complex/Exponential.lean`](https://github.com/LeanMachineLearning/LML/blob/9234bb23be6214f3de8d437aaf93579053c988e9/LeanMachineLearning/ForMathlib/Analysis/Complex/Exponential.lean)
-- `analysis`: [`LeanMachineLearning/ForMathlib/Analysis/Convex/Bregman/Basic.lean`](https://github.com/LeanMachineLearning/LML/blob/9234bb23be6214f3de8d437aaf93579053c988e9/LeanMachineLearning/ForMathlib/Analysis/Convex/Bregman/Basic.lean)
-- `analysis`: [`LeanMachineLearning/ForMathlib/Analysis/Convex/Integral.lean`](https://github.com/LeanMachineLearning/LML/blob/9234bb23be6214f3de8d437aaf93579053c988e9/LeanMachineLearning/ForMathlib/Analysis/Convex/Integral.lean)
-- `computer-science-verification`: [`LeanMachineLearning/SequentialLearning/Algorithms/Markov.lean`](https://github.com/LeanMachineLearning/LML/blob/9234bb23be6214f3de8d437aaf93579053c988e9/LeanMachineLearning/SequentialLearning/Algorithms/Markov.lean)
-- `computer-science-verification`: [`LeanMachineLearning/SequentialLearning/Algorithms/RandomSampling/Basic.lean`](https://github.com/LeanMachineLearning/LML/blob/9234bb23be6214f3de8d437aaf93579053c988e9/LeanMachineLearning/SequentialLearning/Algorithms/RandomSampling/Basic.lean)
-- `computer-science-verification`: [`LeanMachineLearning/SequentialLearning/Algorithms/RandomSampling/Tendsto.lean`](https://github.com/LeanMachineLearning/LML/blob/9234bb23be6214f3de8d437aaf93579053c988e9/LeanMachineLearning/SequentialLearning/Algorithms/RandomSampling/Tendsto.lean)
-- `formalized-papers-general`: [`LeanMachineLearning.lean`](https://github.com/LeanMachineLearning/LML/blob/9234bb23be6214f3de8d437aaf93579053c988e9/LeanMachineLearning.lean)
-- `formalized-papers-general`: [`LeanMachineLearning/SequentialLearning/ActionIndicator.lean`](https://github.com/LeanMachineLearning/LML/blob/9234bb23be6214f3de8d437aaf93579053c988e9/LeanMachineLearning/SequentialLearning/ActionIndicator.lean)
-- `formalized-papers-general`: [`LeanMachineLearning/SequentialLearning/Algorithm.lean`](https://github.com/LeanMachineLearning/LML/blob/9234bb23be6214f3de8d437aaf93579053c988e9/LeanMachineLearning/SequentialLearning/Algorithm.lean)
-- `information-game-theory`: [`LeanMachineLearning/ForMathlib/InformationTheory/KullbackLeibler/CompProd.lean`](https://github.com/LeanMachineLearning/LML/blob/9234bb23be6214f3de8d437aaf93579053c988e9/LeanMachineLearning/ForMathlib/InformationTheory/KullbackLeibler/CompProd.lean)
-- `information-game-theory`: [`LeanMachineLearning/ForMathlib/InformationTheory/KullbackLeibler/DataProcessing.lean`](https://github.com/LeanMachineLearning/LML/blob/9234bb23be6214f3de8d437aaf93579053c988e9/LeanMachineLearning/ForMathlib/InformationTheory/KullbackLeibler/DataProcessing.lean)
-- `information-game-theory`: [`LeanMachineLearning/ForMathlib/InformationTheory/KullbackLeibler/MapSequence.lean`](https://github.com/LeanMachineLearning/LML/blob/9234bb23be6214f3de8d437aaf93579053c988e9/LeanMachineLearning/ForMathlib/InformationTheory/KullbackLeibler/MapSequence.lean)
-- `measure-dynamics`: [`LeanMachineLearning/ForMathlib/MeasureTheory/Group/Arithmetic.lean`](https://github.com/LeanMachineLearning/LML/blob/9234bb23be6214f3de8d437aaf93579053c988e9/LeanMachineLearning/ForMathlib/MeasureTheory/Group/Arithmetic.lean)
-- `measure-dynamics`: [`LeanMachineLearning/ForMathlib/MeasureTheory/MeasurableSpace/Basic.lean`](https://github.com/LeanMachineLearning/LML/blob/9234bb23be6214f3de8d437aaf93579053c988e9/LeanMachineLearning/ForMathlib/MeasureTheory/MeasurableSpace/Basic.lean)
-- `measure-dynamics`: [`LeanMachineLearning/ForMathlib/MeasureTheory/MeasurableSpace/Constructions.lean`](https://github.com/LeanMachineLearning/LML/blob/9234bb23be6214f3de8d437aaf93579053c988e9/LeanMachineLearning/ForMathlib/MeasureTheory/MeasurableSpace/Constructions.lean)
-- `optimization-numerical`: [`LeanMachineLearning/Online/Bandit/Algorithms/ETC.lean`](https://github.com/LeanMachineLearning/LML/blob/9234bb23be6214f3de8d437aaf93579053c988e9/LeanMachineLearning/Online/Bandit/Algorithms/ETC.lean)
+- `algebra`: [`LeanMachineLearning/ForMathlib/Order/Interval/Finset/Basic.lean`](https://github.com/LeanMachineLearning/LML/blob/799037d47b5962867cf2c99bf4f3251d4f023cea/LeanMachineLearning/ForMathlib/Order/Interval/Finset/Basic.lean)
+- `algebra`: [`LeanMachineLearning/ForMathlib/Order/Interval/Finset/Nat.lean`](https://github.com/LeanMachineLearning/LML/blob/799037d47b5962867cf2c99bf4f3251d4f023cea/LeanMachineLearning/ForMathlib/Order/Interval/Finset/Nat.lean)
+- `analysis`: [`LeanMachineLearning/ForMathlib/Analysis/Complex/Exponential.lean`](https://github.com/LeanMachineLearning/LML/blob/799037d47b5962867cf2c99bf4f3251d4f023cea/LeanMachineLearning/ForMathlib/Analysis/Complex/Exponential.lean)
+- `analysis`: [`LeanMachineLearning/ForMathlib/Analysis/Convex/Bregman/Basic.lean`](https://github.com/LeanMachineLearning/LML/blob/799037d47b5962867cf2c99bf4f3251d4f023cea/LeanMachineLearning/ForMathlib/Analysis/Convex/Bregman/Basic.lean)
+- `analysis`: [`LeanMachineLearning/ForMathlib/Analysis/Convex/Integral.lean`](https://github.com/LeanMachineLearning/LML/blob/799037d47b5962867cf2c99bf4f3251d4f023cea/LeanMachineLearning/ForMathlib/Analysis/Convex/Integral.lean)
+- `computer-science-verification`: [`LeanMachineLearning/SequentialLearning/Algorithms/Markov.lean`](https://github.com/LeanMachineLearning/LML/blob/799037d47b5962867cf2c99bf4f3251d4f023cea/LeanMachineLearning/SequentialLearning/Algorithms/Markov.lean)
+- `computer-science-verification`: [`LeanMachineLearning/SequentialLearning/Algorithms/RandomSampling/Basic.lean`](https://github.com/LeanMachineLearning/LML/blob/799037d47b5962867cf2c99bf4f3251d4f023cea/LeanMachineLearning/SequentialLearning/Algorithms/RandomSampling/Basic.lean)
+- `computer-science-verification`: [`LeanMachineLearning/SequentialLearning/Algorithms/RandomSampling/Tendsto.lean`](https://github.com/LeanMachineLearning/LML/blob/799037d47b5962867cf2c99bf4f3251d4f023cea/LeanMachineLearning/SequentialLearning/Algorithms/RandomSampling/Tendsto.lean)
+- `formalized-papers-general`: [`LeanMachineLearning.lean`](https://github.com/LeanMachineLearning/LML/blob/799037d47b5962867cf2c99bf4f3251d4f023cea/LeanMachineLearning.lean)
+- `formalized-papers-general`: [`LeanMachineLearning/SequentialLearning/ActionIndicator.lean`](https://github.com/LeanMachineLearning/LML/blob/799037d47b5962867cf2c99bf4f3251d4f023cea/LeanMachineLearning/SequentialLearning/ActionIndicator.lean)
+- `formalized-papers-general`: [`LeanMachineLearning/SequentialLearning/Algorithm.lean`](https://github.com/LeanMachineLearning/LML/blob/799037d47b5962867cf2c99bf4f3251d4f023cea/LeanMachineLearning/SequentialLearning/Algorithm.lean)
+- `information-game-theory`: [`LeanMachineLearning/ForMathlib/InformationTheory/KullbackLeibler/CompProd.lean`](https://github.com/LeanMachineLearning/LML/blob/799037d47b5962867cf2c99bf4f3251d4f023cea/LeanMachineLearning/ForMathlib/InformationTheory/KullbackLeibler/CompProd.lean)
+- `information-game-theory`: [`LeanMachineLearning/ForMathlib/InformationTheory/KullbackLeibler/DataProcessing.lean`](https://github.com/LeanMachineLearning/LML/blob/799037d47b5962867cf2c99bf4f3251d4f023cea/LeanMachineLearning/ForMathlib/InformationTheory/KullbackLeibler/DataProcessing.lean)
+- `information-game-theory`: [`LeanMachineLearning/ForMathlib/InformationTheory/KullbackLeibler/MapSequence.lean`](https://github.com/LeanMachineLearning/LML/blob/799037d47b5962867cf2c99bf4f3251d4f023cea/LeanMachineLearning/ForMathlib/InformationTheory/KullbackLeibler/MapSequence.lean)
+- `measure-dynamics`: [`LeanMachineLearning/ForMathlib/MeasureTheory/Group/Arithmetic.lean`](https://github.com/LeanMachineLearning/LML/blob/799037d47b5962867cf2c99bf4f3251d4f023cea/LeanMachineLearning/ForMathlib/MeasureTheory/Group/Arithmetic.lean)
+- `measure-dynamics`: [`LeanMachineLearning/ForMathlib/MeasureTheory/MeasurableSpace/Basic.lean`](https://github.com/LeanMachineLearning/LML/blob/799037d47b5962867cf2c99bf4f3251d4f023cea/LeanMachineLearning/ForMathlib/MeasureTheory/MeasurableSpace/Basic.lean)
+- `measure-dynamics`: [`LeanMachineLearning/ForMathlib/MeasureTheory/MeasurableSpace/Constructions.lean`](https://github.com/LeanMachineLearning/LML/blob/799037d47b5962867cf2c99bf4f3251d4f023cea/LeanMachineLearning/ForMathlib/MeasureTheory/MeasurableSpace/Constructions.lean)
+- `optimization-numerical`: [`LeanMachineLearning/Online/Bandit/Algorithms/ETC.lean`](https://github.com/LeanMachineLearning/LML/blob/799037d47b5962867cf2c99bf4f3251d4f023cea/LeanMachineLearning/Online/Bandit/Algorithms/ETC.lean)
