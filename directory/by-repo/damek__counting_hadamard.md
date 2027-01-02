@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `032556ce31f100c011448b6bb8241ce4e3592acc`
 - **Formal Proof Files:** `22` (out of `143` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/damek__counting_hadamard.jsonl.gz` (452 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.49 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-04-02T16:46:47Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

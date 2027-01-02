@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/docxology/SynthOBS
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d6a05ca46d7dcbc2a7aa099bcbf2b502ac058474`
-- **Formal Proof Files:** `3` (out of `192` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `6f96d9c5503058af2dd729b37e3ac058d8bc4e6c`
+- **Formal Proof Files:** `3` (out of `195` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/docxology__SynthOBS.jsonl.gz` (184 B)
-- **Upstream Git Size:** `3.97 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T08:37:41Z`
+- **Upstream Git Size:** `4.16 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T02:06:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch docxology/SynthOBS --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/SynthOBS.lean`](https://github.com/docxology/SynthOBS/blob/d6a05ca46d7dcbc2a7aa099bcbf2b502ac058474/lean/SynthOBS.lean)
-- `tactics-meta-infrastructure`: [`lean/SynthOBS/Invariants.lean`](https://github.com/docxology/SynthOBS/blob/d6a05ca46d7dcbc2a7aa099bcbf2b502ac058474/lean/SynthOBS/Invariants.lean)
-- `tactics-meta-infrastructure`: [`lean/lakefile.lean`](https://github.com/docxology/SynthOBS/blob/d6a05ca46d7dcbc2a7aa099bcbf2b502ac058474/lean/lakefile.lean)
+- `tactics-meta-infrastructure`: [`lean/SynthOBS.lean`](https://github.com/docxology/SynthOBS/blob/6f96d9c5503058af2dd729b37e3ac058d8bc4e6c/lean/SynthOBS.lean)
+- `tactics-meta-infrastructure`: [`lean/SynthOBS/Invariants.lean`](https://github.com/docxology/SynthOBS/blob/6f96d9c5503058af2dd729b37e3ac058d8bc4e6c/lean/SynthOBS/Invariants.lean)
+- `tactics-meta-infrastructure`: [`lean/lakefile.lean`](https://github.com/docxology/SynthOBS/blob/6f96d9c5503058af2dd729b37e3ac058d8bc4e6c/lean/lakefile.lean)

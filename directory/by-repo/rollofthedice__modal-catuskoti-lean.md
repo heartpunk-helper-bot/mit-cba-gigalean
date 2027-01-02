@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b1b6e8a451ffbbaf2717f492cd532841c59e53bb`
 - **Formal Proof Files:** `1` (out of `2` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rollofthedice__modal-catuskoti-lean.jsonl.gz` (149 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `25.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-07-14T18:51:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

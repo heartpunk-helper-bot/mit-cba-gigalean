@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2103dd46c188d32abbcd48b7311fd8ba8e7deddf`
 - **Formal Proof Files:** `2` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/imbrem__ln-ssa.jsonl.gz` (167 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `15.0 KB` | **Stars:** `2` | **License:** `0BSD`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0-rc2` | **Last Pushed:** `2025-09-16T16:25:38Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c349e9d9bd2319fc37cfd80bcb99da42731bc8e4`
 - **Formal Proof Files:** `148` (out of `2,113` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Calhooon__bsv-script-lean.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `90.71 MB` | **Stars:** `8` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `90.71 MB` | **Stars:** `9` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:42:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

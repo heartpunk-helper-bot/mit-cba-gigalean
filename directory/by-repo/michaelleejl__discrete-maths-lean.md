@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `961b654559470f84cffc3edbf821ec05b26d7637`
 - **Formal Proof Files:** `3` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/michaelleejl__discrete-maths-lean.jsonl.gz` (181 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `38.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc2` | **Last Pushed:** `2026-03-14T08:20:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

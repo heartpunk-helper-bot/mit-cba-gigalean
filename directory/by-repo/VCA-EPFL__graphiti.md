@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/VCA-EPFL/graphiti
 - **Tier:** [`systems-hardware-physics`](../by-tier/systems-hardware-physics.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6fde142e1ded3b7ff214f1ecaa816b140e4ecb9a`
-- **Formal Proof Files:** `150` (out of `243` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/VCA-EPFL__graphiti.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `57.49 MB` | **Stars:** `31` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-29T19:56:01Z`
+- **Pinned Commit (`main`):** `bc521bde66c81d1f2fd8aff445fb2e801a7b6b83`
+- **Formal Proof Files:** `193` (out of `285` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/VCA-EPFL__graphiti.jsonl.gz` (2.3 KB)
+- **Upstream Git Size:** `58.00 MB` | **Stars:** `31` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T19:25:06Z`
 - **Notes:** Verified graph rewriting for asynchronous dataflow hardware circuits in Lean 4.
 
 ## Agent Commands
@@ -18,17 +18,17 @@ python3 scripts/gigalean.py fetch VCA-EPFL/graphiti --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 150 |
+| [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 193 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `hardware-circuits-zk` | `Graphiti` | 142 |
+| `hardware-circuits-zk` | `Graphiti` | 185 |
 | `hardware-circuits-zk` | `GraphitiTest` | 6 |
 | `hardware-circuits-zk` | `Root` | 2 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `hardware-circuits-zk`: [`Dataflow.lean`](https://github.com/VCA-EPFL/graphiti/blob/6fde142e1ded3b7ff214f1ecaa816b140e4ecb9a/Dataflow.lean)
-- `hardware-circuits-zk`: [`Graphiti.lean`](https://github.com/VCA-EPFL/graphiti/blob/6fde142e1ded3b7ff214f1ecaa816b140e4ecb9a/Graphiti.lean)
-- `hardware-circuits-zk`: [`Graphiti/Core/AssocList.lean`](https://github.com/VCA-EPFL/graphiti/blob/6fde142e1ded3b7ff214f1ecaa816b140e4ecb9a/Graphiti/Core/AssocList.lean)
+- `hardware-circuits-zk`: [`Dataflow.lean`](https://github.com/VCA-EPFL/graphiti/blob/bc521bde66c81d1f2fd8aff445fb2e801a7b6b83/Dataflow.lean)
+- `hardware-circuits-zk`: [`Graphiti.lean`](https://github.com/VCA-EPFL/graphiti/blob/bc521bde66c81d1f2fd8aff445fb2e801a7b6b83/Graphiti.lean)
+- `hardware-circuits-zk`: [`Graphiti/Core/AssocList.lean`](https://github.com/VCA-EPFL/graphiti/blob/bc521bde66c81d1f2fd8aff445fb2e801a7b6b83/Graphiti/Core/AssocList.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `560b2b6853cc61cb7a0bf6018827c9ce8be487cd`
 - **Formal Proof Files:** `3` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__ForAdem.jsonl.gz` (178 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.16.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `9.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.16.0-rc1` | **Last Pushed:** `2026-01-02T00:04:29Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/OVVO-Financial/NNS
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`NNS-Beta-Version`):** `104a2e8de318af5bcfe143c3fffa7db8a04a37eb`
+- **Pinned Commit (`NNS-Beta-Version`):** `1f4715467b173876258773cab5bf698daf857859`
 - **Formal Proof Files:** `36` (out of `482` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/OVVO-Financial__NNS.jsonl.gz` (549 B)
 - **Upstream Git Size:** `1.26 GB` | **Stars:** `117` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:43:42Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T18:00:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch OVVO-Financial/NNS --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/NNSProofs.lean`](https://github.com/OVVO-Financial/NNS/blob/104a2e8de318af5bcfe143c3fffa7db8a04a37eb/lean/NNSProofs.lean)
-- `tactics-meta-infrastructure`: [`lean/NNSProofs/Bounds.lean`](https://github.com/OVVO-Financial/NNS/blob/104a2e8de318af5bcfe143c3fffa7db8a04a37eb/lean/NNSProofs/Bounds.lean)
-- `tactics-meta-infrastructure`: [`lean/NNSProofs/CDF.lean`](https://github.com/OVVO-Financial/NNS/blob/104a2e8de318af5bcfe143c3fffa7db8a04a37eb/lean/NNSProofs/CDF.lean)
+- `tactics-meta-infrastructure`: [`lean/NNSProofs.lean`](https://github.com/OVVO-Financial/NNS/blob/1f4715467b173876258773cab5bf698daf857859/lean/NNSProofs.lean)
+- `tactics-meta-infrastructure`: [`lean/NNSProofs/Bounds.lean`](https://github.com/OVVO-Financial/NNS/blob/1f4715467b173876258773cab5bf698daf857859/lean/NNSProofs/Bounds.lean)
+- `tactics-meta-infrastructure`: [`lean/NNSProofs/CDF.lean`](https://github.com/OVVO-Financial/NNS/blob/1f4715467b173876258773cab5bf698daf857859/lean/NNSProofs/CDF.lean)

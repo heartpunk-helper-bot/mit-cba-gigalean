@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2ee8a7ea72f92a599ef19a90b98e74a1dfef8360`
 - **Formal Proof Files:** `2` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Suro-One__auro-zera_Erdos-Straus_proof.jsonl.gz` (193 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.88 MB` | **Stars:** `3` | **License:** `CC0-1.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-09-11T09:05:28Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

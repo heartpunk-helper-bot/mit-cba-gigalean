@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dc27243db6f5f8cb98005a5f33d8821751b20467`
 - **Formal Proof Files:** `15` (out of `3,514` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/worldfnd__BEEP.jsonl.gz` (296 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `299.61 MB` | **Stars:** `5` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T08:49:09Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via virtualsecureplatform/FormalProof4FHE.
 
 ## Agent Commands

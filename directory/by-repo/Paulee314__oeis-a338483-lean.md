@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Paulee314/oeis-a338483-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `873767ba147f2f6a4f3d1a59bd515b9c4a11fc5a`
+- **Pinned Commit (`main`):** `6232b86abf16ad5041c295f8ce0c5add373683e2`
 - **Formal Proof Files:** `6` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Paulee314__oeis-a338483-lean.jsonl.gz` (221 B)
-- **Upstream Git Size:** `38.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2026-12-27T01:15:27Z`
+- **Upstream Git Size:** `42.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc1` | **Last Pushed:** `2026-12-30T22:08:04Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — OEIS A338483 has no prime term greater than 31.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch Paulee314/oeis-a338483-lean --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `number-theory`: [`A338483.lean`](https://github.com/Paulee314/oeis-a338483-lean/blob/873767ba147f2f6a4f3d1a59bd515b9c4a11fc5a/A338483.lean)
-- `number-theory`: [`A338483/Defs.lean`](https://github.com/Paulee314/oeis-a338483-lean/blob/873767ba147f2f6a4f3d1a59bd515b9c4a11fc5a/A338483/Defs.lean)
-- `number-theory`: [`A338483/Proof.lean`](https://github.com/Paulee314/oeis-a338483-lean/blob/873767ba147f2f6a4f3d1a59bd515b9c4a11fc5a/A338483/Proof.lean)
+- `number-theory`: [`A338483.lean`](https://github.com/Paulee314/oeis-a338483-lean/blob/6232b86abf16ad5041c295f8ce0c5add373683e2/A338483.lean)
+- `number-theory`: [`A338483/Defs.lean`](https://github.com/Paulee314/oeis-a338483-lean/blob/6232b86abf16ad5041c295f8ce0c5add373683e2/A338483/Defs.lean)
+- `number-theory`: [`A338483/Proof.lean`](https://github.com/Paulee314/oeis-a338483-lean/blob/6232b86abf16ad5041c295f8ce0c5add373683e2/A338483/Proof.lean)

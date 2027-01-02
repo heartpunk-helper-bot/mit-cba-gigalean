@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6c7ab00a4a3f55c6549219421f7bcec6c15ee40d`
 - **Formal Proof Files:** `4` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/frenzymath__openai_client.jsonl.gz` (199 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `14.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2026-11-14T16:24:45Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

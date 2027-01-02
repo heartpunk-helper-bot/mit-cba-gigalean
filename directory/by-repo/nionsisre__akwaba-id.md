@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nionsisre/akwaba-id
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `32c82475f5c8c4477617897a218f85196cd94840`
-- **Formal Proof Files:** `7` (out of `172` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `2fd0e4559a46ab7c6db381afe6dd029815d1aaa5`
+- **Formal Proof Files:** `7` (out of `177` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nionsisre__akwaba-id.jsonl.gz` (242 B)
-- **Upstream Git Size:** `1.88 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T01:00:54Z`
+- **Upstream Git Size:** `2.04 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-31T03:41:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch nionsisre/akwaba-id --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`proofs/Authz.lean`](https://github.com/nionsisre/akwaba-id/blob/32c82475f5c8c4477617897a218f85196cd94840/proofs/Authz.lean)
-- `theoretical-physics-quantum-gravity`: [`proofs/Authz/Examples.lean`](https://github.com/nionsisre/akwaba-id/blob/32c82475f5c8c4477617897a218f85196cd94840/proofs/Authz/Examples.lean)
-- `theoretical-physics-quantum-gravity`: [`proofs/Authz/Links.lean`](https://github.com/nionsisre/akwaba-id/blob/32c82475f5c8c4477617897a218f85196cd94840/proofs/Authz/Links.lean)
+- `theoretical-physics-quantum-gravity`: [`proofs/Authz.lean`](https://github.com/nionsisre/akwaba-id/blob/2fd0e4559a46ab7c6db381afe6dd029815d1aaa5/proofs/Authz.lean)
+- `theoretical-physics-quantum-gravity`: [`proofs/Authz/Examples.lean`](https://github.com/nionsisre/akwaba-id/blob/2fd0e4559a46ab7c6db381afe6dd029815d1aaa5/proofs/Authz/Examples.lean)
+- `theoretical-physics-quantum-gravity`: [`proofs/Authz/Links.lean`](https://github.com/nionsisre/akwaba-id/blob/2fd0e4559a46ab7c6db381afe6dd029815d1aaa5/proofs/Authz/Links.lean)

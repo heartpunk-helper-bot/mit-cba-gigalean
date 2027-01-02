@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `222,898` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tamnd__math2.jsonl.gz` (241 B)
 - **Upstream Git Size:** `775.74 MB` | **Stars:** `7` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:17:56Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T23:18:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

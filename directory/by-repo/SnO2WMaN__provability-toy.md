@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fdf51dd065fe60e3c6b60c49afffe5c395bcfb5f`
 - **Formal Proof Files:** `1` (out of `7` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SnO2WMaN__provability-toy.jsonl.gz` (155 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.0 KB` | **Stars:** `3` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-01-18T22:29:06Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

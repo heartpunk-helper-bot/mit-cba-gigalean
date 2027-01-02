@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2c6ce46cc3a6c0e7134a6ab69b8fa318a34e699e`
 - **Formal Proof Files:** `4` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rexhaxyz__erdos-574-palomar.jsonl.gz` (204 B)
-- **Upstream Git Size:** `76.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-23T14:37:28Z`
+- **Upstream Git Size:** `79.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T04:55:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Disproof of Erdős Problem #574 in Lean 4.
 
 ## Agent Commands

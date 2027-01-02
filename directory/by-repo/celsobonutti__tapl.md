@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `78fdb6d4eb31898c40d5aff83e489641a110a915`
 - **Formal Proof Files:** `4` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/celsobonutti__tapl.jsonl.gz` (200 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `31.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-09-27T16:59:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `69075191d5145131204eed44a8d3e3a6befbee67`
 - **Formal Proof Files:** `3` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/imbrem__ln-stlc.jsonl.gz` (181 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.0 KB` | **Stars:** `2` | **License:** `0BSD`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-08-25T22:20:19Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

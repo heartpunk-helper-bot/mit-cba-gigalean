@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `398e2988f57739ea200c6488275c35362d1a3725`
 - **Formal Proof Files:** `3` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/metareflection__vickrey.jsonl.gz` (193 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc6` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `15.0 KB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0-rc6` | **Last Pushed:** `2026-03-22T04:05:44Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

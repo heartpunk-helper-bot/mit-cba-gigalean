@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/rbeauchamp/hard-to-vary
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `29e9a5eb23b7f80fb56aa545cd00ff34ab1730d4`
-- **Formal Proof Files:** `23` (out of `67` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `115c7c43e931aec90d93e7ed05183367f2cc51ab`
+- **Formal Proof Files:** `23` (out of `69` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rbeauchamp__hard-to-vary.jsonl.gz` (468 B)
-- **Upstream Git Size:** `801.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-30T00:16:57Z`
+- **Upstream Git Size:** `822.0 KB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-31T19:56:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch rbeauchamp/hard-to-vary --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `optimization-numerical`: [`HardToVary.lean`](https://github.com/rbeauchamp/hard-to-vary/blob/29e9a5eb23b7f80fb56aa545cd00ff34ab1730d4/HardToVary.lean)
-- `optimization-numerical`: [`HardToVary/CLI.lean`](https://github.com/rbeauchamp/hard-to-vary/blob/29e9a5eb23b7f80fb56aa545cd00ff34ab1730d4/HardToVary/CLI.lean)
-- `optimization-numerical`: [`HardToVary/Header.lean`](https://github.com/rbeauchamp/hard-to-vary/blob/29e9a5eb23b7f80fb56aa545cd00ff34ab1730d4/HardToVary/Header.lean)
+- `optimization-numerical`: [`HardToVary.lean`](https://github.com/rbeauchamp/hard-to-vary/blob/115c7c43e931aec90d93e7ed05183367f2cc51ab/HardToVary.lean)
+- `optimization-numerical`: [`HardToVary/CLI.lean`](https://github.com/rbeauchamp/hard-to-vary/blob/115c7c43e931aec90d93e7ed05183367f2cc51ab/HardToVary/CLI.lean)
+- `optimization-numerical`: [`HardToVary/Header.lean`](https://github.com/rbeauchamp/hard-to-vary/blob/115c7c43e931aec90d93e7ed05183367f2cc51ab/HardToVary/Header.lean)

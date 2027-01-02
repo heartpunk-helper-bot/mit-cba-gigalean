@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `63d33ed8c7754b2d253bf23709755a0330f98efe`
 - **Formal Proof Files:** `4` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/recurshawn__hat-guessing-fan5.jsonl.gz` (204 B)
-- **Upstream Git Size:** `37.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T10:12:36Z`
+- **Upstream Git Size:** `41.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-01T06:53:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The proper hat guessing number of the 5-vertex fan is 7.
 
 ## Agent Commands

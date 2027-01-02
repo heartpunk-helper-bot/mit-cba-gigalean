@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/AbhinavNigam123/finite-gabor-windows
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fd12b5fae25b277a72771661ce313354102c2236`
-- **Formal Proof Files:** `14` (out of `49` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `ca244166395602a34cc733a997dd2760b08e20b0`
+- **Formal Proof Files:** `14` (out of `50` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AbhinavNigam123__finite-gabor-windows.jsonl.gz` (312 B)
-- **Upstream Git Size:** `382.0 KB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T08:32:28Z`
+- **Upstream Git Size:** `386.0 KB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-31T00:20:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch AbhinavNigam123/finite-gabor-windows --dest .c
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Base.lean`](https://github.com/AbhinavNigam123/finite-gabor-windows/blob/fd12b5fae25b277a72771661ce313354102c2236/lean/Base.lean)
-- `tactics-meta-infrastructure`: [`lean/Bounds.lean`](https://github.com/AbhinavNigam123/finite-gabor-windows/blob/fd12b5fae25b277a72771661ce313354102c2236/lean/Bounds.lean)
-- `tactics-meta-infrastructure`: [`lean/Cells.lean`](https://github.com/AbhinavNigam123/finite-gabor-windows/blob/fd12b5fae25b277a72771661ce313354102c2236/lean/Cells.lean)
+- `tactics-meta-infrastructure`: [`lean/Base.lean`](https://github.com/AbhinavNigam123/finite-gabor-windows/blob/ca244166395602a34cc733a997dd2760b08e20b0/lean/Base.lean)
+- `tactics-meta-infrastructure`: [`lean/Bounds.lean`](https://github.com/AbhinavNigam123/finite-gabor-windows/blob/ca244166395602a34cc733a997dd2760b08e20b0/lean/Bounds.lean)
+- `tactics-meta-infrastructure`: [`lean/Cells.lean`](https://github.com/AbhinavNigam123/finite-gabor-windows/blob/ca244166395602a34cc733a997dd2760b08e20b0/lean/Cells.lean)

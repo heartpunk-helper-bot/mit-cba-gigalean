@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f62342723789fc84192ef0615ce983007a4cf895`
 - **Formal Proof Files:** `2` (out of `20` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/schmittj__balanced-vectors-blueprint.jsonl.gz` (180 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `53.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-11-24T11:56:30Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

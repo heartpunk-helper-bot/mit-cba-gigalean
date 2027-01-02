@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f5ecfa53ac7f96f65d91fa7f649c57534c51382f`
 - **Formal Proof Files:** `2` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kahlio76__a402155-lean.jsonl.gz` (170 B)
-- **Upstream Git Size:** `44.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-13T22:58:40Z`
+- **Upstream Git Size:** `43.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T18:47:31Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Opposite landings of a rotor walk (OEIS A402155).
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DmitryKorolev/kefir
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f9d0cdb137e91096616aaa3e8d84986e6d77fe81`
-- **Formal Proof Files:** `1` (out of `245` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `0862ad822e4946da3672b06ed7ac6cedbb781602`
+- **Formal Proof Files:** `1` (out of `248` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DmitryKorolev__kefir.jsonl.gz` (144 B)
-- **Upstream Git Size:** `5.37 MB` | **Stars:** `6` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T22:35:57Z`
+- **Upstream Git Size:** `5.54 MB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-31T08:08:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch DmitryKorolev/kefir --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `number-theory`: [`pgo/arithmetic.lean`](https://github.com/DmitryKorolev/kefir/blob/f9d0cdb137e91096616aaa3e8d84986e6d77fe81/pgo/arithmetic.lean)
+- `number-theory`: [`pgo/arithmetic.lean`](https://github.com/DmitryKorolev/kefir/blob/0862ad822e4946da3672b06ed7ac6cedbb781602/pgo/arithmetic.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `937e7f7ccf737151db79fa01724db3a0af040895`
 - **Formal Proof Files:** `3` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/QuixiAI__collatz.jsonl.gz` (181 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.17.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `253.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.17.0-rc1` | **Last Pushed:** `2025-04-21T15:27:26Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a38d6dbe29ead48ed581ae75291ef1c31339ccee`
 - **Formal Proof Files:** `1` (out of `5` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bio-ontology-research-group__FunEq.jsonl.gz` (161 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `13.0 KB` | **Stars:** `3` | **License:** `CC0-1.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2024-09-17T18:03:49Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

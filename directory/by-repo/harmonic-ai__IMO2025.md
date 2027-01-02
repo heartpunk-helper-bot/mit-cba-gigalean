@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `72b62405a176a7eaeadb335a7fa6ee80b6667161`
 - **Formal Proof Files:** `13` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/harmonic-ai__IMO2025.jsonl.gz` (268 B)
-- **Upstream Git Size:** `217.0 KB` | **Stars:** `73` | **License:** `Unknown`
+- **Upstream Git Size:** `217.0 KB` | **Stars:** `74` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.20.0-rc5` | **Last Pushed:** `2025-07-30T04:09:45Z`
 - **Notes:** Harmonic AI Lean 4 formal proofs for IMO 2025.
 

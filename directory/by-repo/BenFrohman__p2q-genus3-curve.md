@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `14` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__p2q-genus3-curve.jsonl.gz` (341 B)
 - **Upstream Git Size:** `174.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-12-29T09:38:14Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2027-01-01T07:15:00Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

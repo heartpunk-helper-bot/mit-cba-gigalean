@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `108e4702ff079e3af8aad13509407fd59d663bf9`
 - **Formal Proof Files:** `2` (out of `7` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/markusdemedeiros__bias.jsonl.gz` (169 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.10.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `37.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.10.0` | **Last Pushed:** `2025-08-01T03:13:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

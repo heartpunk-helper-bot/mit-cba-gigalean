@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `efb9d6155a139a34e0db851d009e3b2e5dae82b2`
 - **Formal Proof Files:** `17` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/eunomia-bpf__bpflean.jsonl.gz` (348 B)
-- **Upstream Git Size:** `30.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `30.0 KB` | **Stars:** `8` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T00:27:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

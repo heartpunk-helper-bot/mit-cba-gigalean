@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d4a89c05268c7741210c28e4052868e358552762`
 - **Formal Proof Files:** `2` (out of `6` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cymcymcymcym__ring_axioms_lean4.jsonl.gz` (170 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.10.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.10.0-rc2` | **Last Pushed:** `2024-09-02T14:59:03Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

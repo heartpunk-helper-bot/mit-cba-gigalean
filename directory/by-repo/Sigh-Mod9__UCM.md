@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Sigh-Mod9/UCM
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3383d50f80bdca96b2cebd806e9213348c338151`
-- **Formal Proof Files:** `7` (out of `95` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `637a3578789fcb5b7115c327646f8ba10e8eb51f`
+- **Formal Proof Files:** `7` (out of `105` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Sigh-Mod9__UCM.jsonl.gz` (302 B)
-- **Upstream Git Size:** `44.17 MB` | **Stars:** `7` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-30T00:07:21Z`
+- **Upstream Git Size:** `44.35 MB` | **Stars:** `9` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-01T21:23:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch Sigh-Mod9/UCM --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`archive/lean/Base9SelfSealing_v18.lean`](https://github.com/Sigh-Mod9/UCM/blob/3383d50f80bdca96b2cebd806e9213348c338151/archive/lean/Base9SelfSealing_v18.lean)
-- `tactics-meta-infrastructure`: [`archive/lean/Base9SelfSealing_v34.lean`](https://github.com/Sigh-Mod9/UCM/blob/3383d50f80bdca96b2cebd806e9213348c338151/archive/lean/Base9SelfSealing_v34.lean)
-- `tactics-meta-infrastructure`: [`lean/AtomicAndHinge_Standalone.lean`](https://github.com/Sigh-Mod9/UCM/blob/3383d50f80bdca96b2cebd806e9213348c338151/lean/AtomicAndHinge_Standalone.lean)
+- `tactics-meta-infrastructure`: [`archive/lean/Base9SelfSealing_v18.lean`](https://github.com/Sigh-Mod9/UCM/blob/637a3578789fcb5b7115c327646f8ba10e8eb51f/archive/lean/Base9SelfSealing_v18.lean)
+- `tactics-meta-infrastructure`: [`archive/lean/Base9SelfSealing_v34.lean`](https://github.com/Sigh-Mod9/UCM/blob/637a3578789fcb5b7115c327646f8ba10e8eb51f/archive/lean/Base9SelfSealing_v34.lean)
+- `tactics-meta-infrastructure`: [`lean/AtomicAndHinge_Standalone.lean`](https://github.com/Sigh-Mod9/UCM/blob/637a3578789fcb5b7115c327646f8ba10e8eb51f/lean/AtomicAndHinge_Standalone.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `78499dd3b9943b395385cfd39162a347c85f3223`
 - **Formal Proof Files:** `2` (out of `6` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/algebraic-dev__time.jsonl.gz` (160 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `v4.10.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `237.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `v4.10.0-rc2` | **Last Pushed:** `2024-12-26T18:32:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/metamath/set.mm
 - **Tier:** [`cross-assistant`](../by-tier/cross-assistant.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`metamath`](../by-assistant/metamath.md)
-- **Pinned Commit (`develop`):** `6241819f34d2089c104734185c45139c45956fa9`
+- **Pinned Commit (`develop`):** `08c56fb68d469e2e325a03f4265052352161fb1c`
 - **Formal Proof Files:** `9` (out of `104` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/metamath__set.mm.jsonl.gz` (215 B)
-- **Upstream Git Size:** `12.12 GB` | **Stars:** `344` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T15:04:49Z`
+- **Upstream Git Size:** `12.13 GB` | **Stars:** `345` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-31T23:05:04Z`
 - **Notes:** Metamath ZFC formal mathematics database.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch metamath/set.mm --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `logic-foundations`: [`peano.mm`](https://github.com/metamath/set.mm/blob/6241819f34d2089c104734185c45139c45956fa9/peano.mm)
-- `metamath-foundations`: [`big-unifier.mm`](https://github.com/metamath/set.mm/blob/6241819f34d2089c104734185c45139c45956fa9/big-unifier.mm)
-- `metamath-foundations`: [`demo0.mm`](https://github.com/metamath/set.mm/blob/6241819f34d2089c104734185c45139c45956fa9/demo0.mm)
-- `metamath-foundations`: [`hol.mm`](https://github.com/metamath/set.mm/blob/6241819f34d2089c104734185c45139c45956fa9/hol.mm)
+- `logic-foundations`: [`peano.mm`](https://github.com/metamath/set.mm/blob/08c56fb68d469e2e325a03f4265052352161fb1c/peano.mm)
+- `metamath-foundations`: [`big-unifier.mm`](https://github.com/metamath/set.mm/blob/08c56fb68d469e2e325a03f4265052352161fb1c/big-unifier.mm)
+- `metamath-foundations`: [`demo0.mm`](https://github.com/metamath/set.mm/blob/08c56fb68d469e2e325a03f4265052352161fb1c/demo0.mm)
+- `metamath-foundations`: [`hol.mm`](https://github.com/metamath/set.mm/blob/08c56fb68d469e2e325a03f4265052352161fb1c/hol.mm)

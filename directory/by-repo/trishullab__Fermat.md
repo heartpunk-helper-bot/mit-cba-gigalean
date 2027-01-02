@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `43c4c8d48cb6bf52b6ccb25419b5e2548cba237a`
 - **Formal Proof Files:** `5` (out of `244` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/trishullab__Fermat.jsonl.gz` (209 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.50 MB` | **Stars:** `10` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-04-29T15:14:58Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lean-toolchain leanprover/lean4).
 
 ## Agent Commands

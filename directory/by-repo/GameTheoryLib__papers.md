@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7cc283efbf7c58a037194a7ac521f496b0c80856`
 - **Formal Proof Files:** `8` (out of `66` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/GameTheoryLib__papers.jsonl.gz` (235 B)
-- **Upstream Git Size:** `5.14 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `5.14 MB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T23:01:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

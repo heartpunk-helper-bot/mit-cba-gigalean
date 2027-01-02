@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__StandardConjectures.jsonl.gz` (174 B)
 - **Upstream Git Size:** `179.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-12-29T05:51:03Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2027-01-01T07:15:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

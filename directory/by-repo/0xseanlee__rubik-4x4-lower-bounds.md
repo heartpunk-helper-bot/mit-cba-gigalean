@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c905536dfc7abb950cf096394f3cada3d0324533`
 - **Formal Proof Files:** `18` (out of `142` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/0xseanlee__rubik-4x4-lower-bounds.jsonl.gz` (332 B)
-- **Upstream Git Size:** `10.40 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:44:57Z`
+- **Upstream Git Size:** `10.75 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-31T10:23:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

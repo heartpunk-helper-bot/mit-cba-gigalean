@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c30ac5de2c3cac7fc15fbb06c144cef4d281b9df`
 - **Formal Proof Files:** `2` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ttuegel__HttpServer.lean.jsonl.gz` (163 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:4.5.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `4.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:4.5.0` | **Last Pushed:** `2024-02-04T03:18:31Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

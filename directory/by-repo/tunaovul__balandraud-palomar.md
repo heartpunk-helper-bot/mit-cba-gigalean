@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tunaovul__balandraud-palomar.jsonl.gz` (220 B)
 - **Upstream Git Size:** `51.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T03:57:10Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T12:03:27Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Balandraud's theorem: maximal zero-sum-free sets in Z/pZ (Selfridge's conjecture).
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/0thernes/unsolved-mathematics
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `79de1d971c343d4c1be787c6df38f1ae0ca6a5c4`
+- **Pinned Commit (`main`):** `11b412d25293d9ef218dd8b129b8ea0ee1c7e32b`
 - **Formal Proof Files:** `15` (out of `1,575` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/0thernes__unsolved-mathematics.jsonl.gz` (363 B)
-- **Upstream Git Size:** `24.79 MB` | **Stars:** `3` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T07:45:36Z`
+- **Compressed Shard(s):** `index/repos/0thernes__unsolved-mathematics.jsonl.gz` (379 B)
+- **Upstream Git Size:** `27.22 MB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T07:45:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -23,10 +23,10 @@ python3 scripts/gigalean.py fetch 0thernes/unsolved-mathematics --dest .cache/ch
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `lean` | 15 |
+| `tactics-meta-infrastructure` | `paper:lean` | 15 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Adversarial.lean`](https://github.com/0thernes/unsolved-mathematics/blob/79de1d971c343d4c1be787c6df38f1ae0ca6a5c4/lean/Adversarial.lean)
-- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/0thernes/unsolved-mathematics/blob/79de1d971c343d4c1be787c6df38f1ae0ca6a5c4/lean/Challenge.lean)
-- `tactics-meta-infrastructure`: [`lean/FormalAtlas.lean`](https://github.com/0thernes/unsolved-mathematics/blob/79de1d971c343d4c1be787c6df38f1ae0ca6a5c4/lean/FormalAtlas.lean)
+- `tactics-meta-infrastructure`: [`lean/Adversarial.lean`](https://github.com/0thernes/unsolved-mathematics/blob/11b412d25293d9ef218dd8b129b8ea0ee1c7e32b/lean/Adversarial.lean)
+- `tactics-meta-infrastructure`: [`lean/Challenge.lean`](https://github.com/0thernes/unsolved-mathematics/blob/11b412d25293d9ef218dd8b129b8ea0ee1c7e32b/lean/Challenge.lean)
+- `tactics-meta-infrastructure`: [`lean/FormalAtlas.lean`](https://github.com/0thernes/unsolved-mathematics/blob/11b412d25293d9ef218dd8b129b8ea0ee1c7e32b/lean/FormalAtlas.lean)

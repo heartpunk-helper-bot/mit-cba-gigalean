@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/8lall0/honk
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4db181ebae4d43e09d5089b537ed624e4d090c70`
-- **Formal Proof Files:** `33` (out of `3,265` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `70ec02cdd4285c6d2e9a20d2b87007bb973b055d`
+- **Formal Proof Files:** `33` (out of `3,738` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/8lall0__honk.jsonl.gz` (454 B)
-- **Upstream Git Size:** `274.02 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:31:44Z`
+- **Upstream Git Size:** `385.88 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T00:25:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch 8lall0/honk --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`proof/HonkProof.lean`](https://github.com/8lall0/honk/blob/4db181ebae4d43e09d5089b537ed624e4d090c70/proof/HonkProof.lean)
-- `formalized-papers-general`: [`proof/HonkProof/Borrows.lean`](https://github.com/8lall0/honk/blob/4db181ebae4d43e09d5089b537ed624e4d090c70/proof/HonkProof/Borrows.lean)
-- `formalized-papers-general`: [`proof/HonkProof/Conc.lean`](https://github.com/8lall0/honk/blob/4db181ebae4d43e09d5089b537ed624e4d090c70/proof/HonkProof/Conc.lean)
+- `formalized-papers-general`: [`proof/HonkProof.lean`](https://github.com/8lall0/honk/blob/70ec02cdd4285c6d2e9a20d2b87007bb973b055d/proof/HonkProof.lean)
+- `formalized-papers-general`: [`proof/HonkProof/Borrows.lean`](https://github.com/8lall0/honk/blob/70ec02cdd4285c6d2e9a20d2b87007bb973b055d/proof/HonkProof/Borrows.lean)
+- `formalized-papers-general`: [`proof/HonkProof/Conc.lean`](https://github.com/8lall0/honk/blob/70ec02cdd4285c6d2e9a20d2b87007bb973b055d/proof/HonkProof/Conc.lean)

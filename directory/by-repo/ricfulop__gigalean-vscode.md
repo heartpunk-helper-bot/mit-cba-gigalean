@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ricfulop/gigalean-vscode
 - **Tier:** [`mit-cba`](../by-tier/mit-cba.md) | **Trust:** `community` (`user_keyword`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ede184095fac7092e17231643005df35583fcf15`
+- **Pinned Commit (`main`):** `682befa884df8de1d14842a51ad1357ec75bcc10`
 - **Formal Proof Files:** `1` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ricfulop__gigalean-vscode.jsonl.gz` (161 B)
-- **Upstream Git Size:** `62.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T03:43:44Z`
+- **Upstream Git Size:** `114.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T23:02:34Z`
 - **Notes:** Auto-discovered MIT CBA Lean 4 repository under ricfulop.
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch ricfulop/gigalean-vscode --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`test/fixture/Example.lean`](https://github.com/ricfulop/gigalean-vscode/blob/ede184095fac7092e17231643005df35583fcf15/test/fixture/Example.lean)
+- `theoretical-physics-quantum-gravity`: [`test/fixture/Example.lean`](https://github.com/ricfulop/gigalean-vscode/blob/682befa884df8de1d14842a51ad1357ec75bcc10/test/fixture/Example.lean)

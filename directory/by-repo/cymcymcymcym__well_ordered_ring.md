@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `22f71d6674e6d91d4ebbcd2d1c21535a5f40d802`
 - **Formal Proof Files:** `2` (out of `6` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cymcymcymcym__well_ordered_ring.jsonl.gz` (155 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.10.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.10.0` | **Last Pushed:** `2024-08-14T08:05:11Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

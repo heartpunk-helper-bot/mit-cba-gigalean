@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0a127777d6d463b970d7804cd2c951739397a5e1`
 - **Formal Proof Files:** `3` (out of `4` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BryceT233__power-series-ring-is-noetherian-.jsonl.gz` (192 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `110.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-12-22T00:58:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

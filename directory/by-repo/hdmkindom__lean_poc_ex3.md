@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `69c4064816ba6f5dbeb2cddf75ee19d2c90a7460`
 - **Formal Proof Files:** `2` (out of `13` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hdmkindom__lean_poc_ex3.jsonl.gz` (179 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc4` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `324.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0-rc4` | **Last Pushed:** `2025-08-13T05:49:50Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

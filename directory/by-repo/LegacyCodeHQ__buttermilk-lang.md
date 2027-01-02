@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/LegacyCodeHQ/buttermilk-lang
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `372886c71a6d4c2e72ad57ed39a8de0a0890f5bc`
-- **Formal Proof Files:** `287` (out of `657` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `35d7435d6511df1a9d9003ff4064c8a7bd88d450`
+- **Formal Proof Files:** `287` (out of `685` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LegacyCodeHQ__buttermilk-lang.jsonl.gz` (3.0 KB)
-- **Upstream Git Size:** `8.29 MB` | **Stars:** `7` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T03:15:09Z`
+- **Upstream Git Size:** `8.32 MB` | **Stars:** `7` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-30T07:30:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch LegacyCodeHQ/buttermilk-lang --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Buttermilk.lean`](https://github.com/LegacyCodeHQ/buttermilk-lang/blob/372886c71a6d4c2e72ad57ed39a8de0a0890f5bc/lean/Buttermilk.lean)
-- `tactics-meta-infrastructure`: [`lean/Buttermilk/Batch.lean`](https://github.com/LegacyCodeHQ/buttermilk-lang/blob/372886c71a6d4c2e72ad57ed39a8de0a0890f5bc/lean/Buttermilk/Batch.lean)
-- `tactics-meta-infrastructure`: [`lean/Buttermilk/Bounds.lean`](https://github.com/LegacyCodeHQ/buttermilk-lang/blob/372886c71a6d4c2e72ad57ed39a8de0a0890f5bc/lean/Buttermilk/Bounds.lean)
+- `tactics-meta-infrastructure`: [`lean/Buttermilk.lean`](https://github.com/LegacyCodeHQ/buttermilk-lang/blob/35d7435d6511df1a9d9003ff4064c8a7bd88d450/lean/Buttermilk.lean)
+- `tactics-meta-infrastructure`: [`lean/Buttermilk/Batch.lean`](https://github.com/LegacyCodeHQ/buttermilk-lang/blob/35d7435d6511df1a9d9003ff4064c8a7bd88d450/lean/Buttermilk/Batch.lean)
+- `tactics-meta-infrastructure`: [`lean/Buttermilk/Bounds.lean`](https://github.com/LegacyCodeHQ/buttermilk-lang/blob/35d7435d6511df1a9d9003ff4064c8a7bd88d450/lean/Buttermilk/Bounds.lean)

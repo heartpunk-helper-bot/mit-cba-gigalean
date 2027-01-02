@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/NON-OS/ggfat
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cc284fb6fc50e029f2b462d9c32f6b0d5e391217`
-- **Formal Proof Files:** `6` (out of `285` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/NON-OS__ggfat.jsonl.gz` (210 B)
-- **Upstream Git Size:** `2.04 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T09:42:05Z`
+- **Pinned Commit (`main`):** `4d564907fd76be8a5565d048064715af07733691`
+- **Formal Proof Files:** `29` (out of `547` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/NON-OS__ggfat.jsonl.gz` (407 B)
+- **Upstream Git Size:** `2.99 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T22:11:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,15 +18,15 @@ python3 scripts/gigalean.py fetch NON-OS/ggfat --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 6 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 29 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tensors-ml-gpu` | `formal` | 6 |
+| `tensors-ml-gpu` | `formal` | 29 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `tensors-ml-gpu`: [`formal/Main.lean`](https://github.com/NON-OS/ggfat/blob/cc284fb6fc50e029f2b462d9c32f6b0d5e391217/formal/Main.lean)
-- `tensors-ml-gpu`: [`formal/NonosFormal.lean`](https://github.com/NON-OS/ggfat/blob/cc284fb6fc50e029f2b462d9c32f6b0d5e391217/formal/NonosFormal.lean)
-- `tensors-ml-gpu`: [`formal/NonosFormal/Approval.lean`](https://github.com/NON-OS/ggfat/blob/cc284fb6fc50e029f2b462d9c32f6b0d5e391217/formal/NonosFormal/Approval.lean)
+- `tensors-ml-gpu`: [`formal/Main.lean`](https://github.com/NON-OS/ggfat/blob/4d564907fd76be8a5565d048064715af07733691/formal/Main.lean)
+- `tensors-ml-gpu`: [`formal/NonosFormal.lean`](https://github.com/NON-OS/ggfat/blob/4d564907fd76be8a5565d048064715af07733691/formal/NonosFormal.lean)
+- `tensors-ml-gpu`: [`formal/NonosFormal/AgentCase.lean`](https://github.com/NON-OS/ggfat/blob/4d564907fd76be8a5565d048064715af07733691/formal/NonosFormal/AgentCase.lean)

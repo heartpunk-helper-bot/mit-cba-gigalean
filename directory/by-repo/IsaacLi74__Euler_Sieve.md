@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e4084b099cb79b7507381f7fb6cbf968ca47b858`
 - **Formal Proof Files:** `1` (out of `3` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/IsaacLi74__Euler_Sieve.jsonl.gz` (143 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `638.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-07-16T23:09:46Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

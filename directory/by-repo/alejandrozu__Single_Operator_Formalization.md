@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5d575fc1d2f03e2273fe0ee723b58bf9e4a522ca`
 - **Formal Proof Files:** `3` (out of `3` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alejandrozu__Single_Operator_Formalization.jsonl.gz` (193 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `7.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-04-14T08:37:01Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

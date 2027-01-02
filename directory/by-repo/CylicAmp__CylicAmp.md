@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1d8d48b33bb49178ac90f38b94ce379b31928c9c`
 - **Formal Proof Files:** `2` (out of `1,805` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CylicAmp__CylicAmp.jsonl.gz` (159 B)
-- **Upstream Git Size:** `110.62 MB` | **Stars:** `0` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:14:23Z`
+- **Upstream Git Size:** `129.53 MB` | **Stars:** `0` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T00:40:17Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.lean mathlib).
 
 ## Agent Commands

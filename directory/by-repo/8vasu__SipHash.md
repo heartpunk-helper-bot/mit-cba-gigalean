@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ca70e8dc55a82a002118f1317f3efe0e49fabc92`
 - **Formal Proof Files:** `3` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/8vasu__SipHash.jsonl.gz` (192 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `24.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-06-14T22:40:16Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

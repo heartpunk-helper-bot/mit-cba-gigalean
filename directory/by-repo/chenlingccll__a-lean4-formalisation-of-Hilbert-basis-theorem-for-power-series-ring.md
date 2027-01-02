@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3599301fbaeb4fca4776ab9ae586af815610bbcf`
 - **Formal Proof Files:** `1` (out of `2` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chenlingccll__a-lean4-formalisation-of-Hilbert-basis-theorem-for-power-series-ring.jsonl.gz` (174 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `18.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-08-05T03:16:00Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

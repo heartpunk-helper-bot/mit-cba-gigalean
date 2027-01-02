@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `758398779decc66d2830a70b02597b0f22030181`
 - **Formal Proof Files:** `3` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ChihChengLiang__arrow.jsonl.gz` (197 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `284.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-05-22T14:37:45Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `628b2d40a44f9675d24cceaa1170797b52f0d29b`
 - **Formal Proof Files:** `2` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kaiarasanen__lean4-collatz-proof-template.jsonl.gz` (179 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:4.4.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `44.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:4.4.0` | **Last Pushed:** `2025-07-13T14:09:01Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

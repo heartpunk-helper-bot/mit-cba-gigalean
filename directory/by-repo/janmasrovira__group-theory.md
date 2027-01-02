@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `355b274fd36334d58841809e0a7b43b1a1fad82d`
 - **Formal Proof Files:** `1` (out of `7` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/janmasrovira__group-theory.jsonl.gz` (137 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `5.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-01-19T12:24:45Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

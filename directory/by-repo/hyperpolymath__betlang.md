@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/hyperpolymath/betlang
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1d95561ea31376ad355d3013488a92599317a0d6`
+- **Pinned Commit (`main`):** `aa5cfac5033f2ad0c26414f9ced0289c921d735e`
 - **Formal Proof Files:** `2` (out of `389` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hyperpolymath__betlang.jsonl.gz` (178 B)
-- **Upstream Git Size:** `2.02 MB` | **Stars:** `4` | **License:** `MPL-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-12-28T02:44:15Z`
+- **Upstream Git Size:** `2.04 MB` | **Stars:** `4` | **License:** `MPL-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-12-30T22:52:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,5 +28,5 @@ python3 scripts/gigalean.py fetch hyperpolymath/betlang --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `probability-statistics`: [`lakefile.lean`](https://github.com/hyperpolymath/betlang/blob/1d95561ea31376ad355d3013488a92599317a0d6/lakefile.lean)
-- `probability-statistics`: [`proofs/BetLang.lean`](https://github.com/hyperpolymath/betlang/blob/1d95561ea31376ad355d3013488a92599317a0d6/proofs/BetLang.lean)
+- `probability-statistics`: [`lakefile.lean`](https://github.com/hyperpolymath/betlang/blob/aa5cfac5033f2ad0c26414f9ced0289c921d735e/lakefile.lean)
+- `probability-statistics`: [`proofs/BetLang.lean`](https://github.com/hyperpolymath/betlang/blob/aa5cfac5033f2ad0c26414f9ced0289c921d735e/proofs/BetLang.lean)

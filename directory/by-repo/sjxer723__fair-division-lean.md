@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `77b83e39d0312711d002f9900ad43d9862dbf6f5`
 - **Formal Proof Files:** `2` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sjxer723__fair-division-lean.jsonl.gz` (191 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `16.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-03-19T21:38:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

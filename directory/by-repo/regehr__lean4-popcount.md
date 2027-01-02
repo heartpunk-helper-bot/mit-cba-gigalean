@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `31765eea0e8fa7f478fbcfecce6b3803bb2fb7ec`
 - **Formal Proof Files:** `3` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/regehr__lean4-popcount.jsonl.gz` (180 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `15.0 KB` | **Stars:** `8` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-03-23T18:04:19Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

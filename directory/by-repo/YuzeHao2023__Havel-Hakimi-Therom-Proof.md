@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `80e86d1f54d642a6b877b35bb85e60d124a9bbd1`
 - **Formal Proof Files:** `2` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/YuzeHao2023__Havel-Hakimi-Therom-Proof.jsonl.gz` (192 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:nightly` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `84.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:nightly` | **Last Pushed:** `2026-03-04T08:48:34Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

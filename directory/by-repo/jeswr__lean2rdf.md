@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5ec22783aefb775ca60dffbdf862cf425d22ebce`
 - **Formal Proof Files:** `4` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jeswr__lean2rdf.jsonl.gz` (176 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.6.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `8.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.6.0-rc1` | **Last Pushed:** `2024-02-25T00:27:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

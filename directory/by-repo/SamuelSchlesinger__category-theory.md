@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `02386f03d738d74e8f5ab0caffcc5bdb9295d17a`
 - **Formal Proof Files:** `2` (out of `8` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SamuelSchlesinger__category-theory.jsonl.gz` (165 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `19.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-04-12T02:23:52Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

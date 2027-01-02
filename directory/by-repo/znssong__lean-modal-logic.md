@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e22d72d3eb4b58a52ff993aeee55c64f461252d4`
 - **Formal Proof Files:** `1` (out of `2` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/znssong__lean-modal-logic.jsonl.gz` (146 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `7.0 KB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2024-09-28T02:47:40Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

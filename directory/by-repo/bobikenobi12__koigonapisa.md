@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/bobikenobi12/koigonapisa
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8ac437a83bc7cb24812807c8286c3514943ee5d9`
-- **Formal Proof Files:** `16` (out of `2,699` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `93b6bd2c9dcdbd5edb116b847373cd1c6dc68945`
+- **Formal Proof Files:** `16` (out of `3,662` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bobikenobi12__koigonapisa.jsonl.gz` (342 B)
-- **Upstream Git Size:** `338.80 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:06:30Z`
+- **Upstream Git Size:** `400.68 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T21:04:26Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch bobikenobi12/koigonapisa --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `tensors-ml-gpu`: [`kernel/Murtvi.lean`](https://github.com/bobikenobi12/koigonapisa/blob/8ac437a83bc7cb24812807c8286c3514943ee5d9/kernel/Murtvi.lean)
-- `tensors-ml-gpu`: [`kernel/Murtvi/Core/Corpus.lean`](https://github.com/bobikenobi12/koigonapisa/blob/8ac437a83bc7cb24812807c8286c3514943ee5d9/kernel/Murtvi/Core/Corpus.lean)
-- `tensors-ml-gpu`: [`kernel/Murtvi/Core/Date.lean`](https://github.com/bobikenobi12/koigonapisa/blob/8ac437a83bc7cb24812807c8286c3514943ee5d9/kernel/Murtvi/Core/Date.lean)
+- `tensors-ml-gpu`: [`kernel/Murtvi.lean`](https://github.com/bobikenobi12/koigonapisa/blob/93b6bd2c9dcdbd5edb116b847373cd1c6dc68945/kernel/Murtvi.lean)
+- `tensors-ml-gpu`: [`kernel/Murtvi/Core/Corpus.lean`](https://github.com/bobikenobi12/koigonapisa/blob/93b6bd2c9dcdbd5edb116b847373cd1c6dc68945/kernel/Murtvi/Core/Corpus.lean)
+- `tensors-ml-gpu`: [`kernel/Murtvi/Core/Date.lean`](https://github.com/bobikenobi12/koigonapisa/blob/93b6bd2c9dcdbd5edb116b847373cd1c6dc68945/kernel/Murtvi/Core/Date.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `fa14d37110410f82b9b09d61cca2a00cb437d7d7`
 - **Formal Proof Files:** `3` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alok__LeanPlusPlus.jsonl.gz` (168 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `nightly` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `10.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `nightly` | **Last Pushed:** `2026-01-02T00:04:31Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

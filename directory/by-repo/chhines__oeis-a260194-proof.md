@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chhines__oeis-a260194-proof.jsonl.gz` (248 B)
 - **Upstream Git Size:** `73.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-01T00:53:27Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T00:53:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Disproof of the Jump Universality Conjecture for OEIS A260194.
 
 ## Agent Commands

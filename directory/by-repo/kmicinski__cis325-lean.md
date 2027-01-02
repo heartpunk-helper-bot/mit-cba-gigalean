@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f647952a77bcfd0b66a5fa896fc8a7d8ca91db59`
 - **Formal Proof Files:** `3` (out of `7` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kmicinski__cis325-lean.jsonl.gz` (187 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.19.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `7.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0-rc3` | **Last Pushed:** `2025-04-24T03:12:31Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `55` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__NoetherLefschetz.jsonl.gz` (208 B)
 - **Upstream Git Size:** `293.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-29T05:50:56Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-01T07:15:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

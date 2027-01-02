@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c56e1c60fd97595518e52e5ca83b0dbfed7dc371`
 - **Formal Proof Files:** `2` (out of `8` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SamuelSchlesinger__turing-machines.jsonl.gz` (178 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `12.0 KB` | **Stars:** `6` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-03-24T16:59:26Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

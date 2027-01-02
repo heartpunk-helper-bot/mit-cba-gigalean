@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b4c27c60892f0e1699edefdaa36bc30daf367d69`
 - **Formal Proof Files:** `2` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/corent1234__hairy-ball-theorem-lean.jsonl.gz` (183 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.13.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `172.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.13.0-rc3` | **Last Pushed:** `2025-02-17T16:56:30Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

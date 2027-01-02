@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nakanoasaservice/uuid58
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6a3fedaa1d3823385540cc490e8c85a1b10f1039`
+- **Pinned Commit (`main`):** `bbaa8be5edccbbc3d4bc2b6cee2ce0208f313413`
 - **Formal Proof Files:** `25` (out of `232` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nakanoasaservice__uuid58.jsonl.gz` (416 B)
-- **Upstream Git Size:** `2.40 MB` | **Stars:** `48` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T00:04:53Z`
+- **Upstream Git Size:** `2.45 MB` | **Stars:** `48` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-31T08:15:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch nakanoasaservice/uuid58 --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `linear-representation`: [`formal/Audit.lean`](https://github.com/nakanoasaservice/uuid58/blob/6a3fedaa1d3823385540cc490e8c85a1b10f1039/formal/Audit.lean)
-- `linear-representation`: [`formal/Bytes.lean`](https://github.com/nakanoasaservice/uuid58/blob/6a3fedaa1d3823385540cc490e8c85a1b10f1039/formal/Bytes.lean)
-- `linear-representation`: [`formal/Chunk.lean`](https://github.com/nakanoasaservice/uuid58/blob/6a3fedaa1d3823385540cc490e8c85a1b10f1039/formal/Chunk.lean)
+- `linear-representation`: [`formal/Audit.lean`](https://github.com/nakanoasaservice/uuid58/blob/bbaa8be5edccbbc3d4bc2b6cee2ce0208f313413/formal/Audit.lean)
+- `linear-representation`: [`formal/Bytes.lean`](https://github.com/nakanoasaservice/uuid58/blob/bbaa8be5edccbbc3d4bc2b6cee2ce0208f313413/formal/Bytes.lean)
+- `linear-representation`: [`formal/Chunk.lean`](https://github.com/nakanoasaservice/uuid58/blob/bbaa8be5edccbbc3d4bc2b6cee2ce0208f313413/formal/Chunk.lean)

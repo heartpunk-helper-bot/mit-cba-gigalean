@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `2` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__FermatQuinticJacobian.jsonl.gz` (190 B)
 - **Upstream Git Size:** `421.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2026-12-29T03:53:16Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2027-01-01T07:15:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

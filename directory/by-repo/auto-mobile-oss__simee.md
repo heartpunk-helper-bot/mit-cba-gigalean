@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/auto-mobile-oss/simee
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`polyglot_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `91d6ecab60d097334003fbcbfb894c9a7dce8ff0`
-- **Formal Proof Files:** `75` (out of `12,980` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/auto-mobile-oss__simee.jsonl.gz` (886 B)
-- **Upstream Git Size:** `265.07 MB` | **Stars:** `22` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:54:00Z`
+- **Pinned Commit (`main`):** `9f86de4cf6dd27600670e5eecb01f9cb5ec659db`
+- **Formal Proof Files:** `84` (out of `14,007` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/auto-mobile-oss__simee.jsonl.gz` (963 B)
+- **Upstream Git Size:** `283.41 MB` | **Stars:** `25` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T20:09:05Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.lean mathlib).
 
 ## Agent Commands
@@ -18,15 +18,15 @@ python3 scripts/gigalean.py fetch auto-mobile-oss/simee --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 75 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 84 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `verify` | 75 |
+| `formalized-papers-general` | `verify` | 84 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`verify/Simee.lean`](https://github.com/auto-mobile-oss/simee/blob/91d6ecab60d097334003fbcbfb894c9a7dce8ff0/verify/Simee.lean)
-- `formalized-papers-general`: [`verify/Simee/Aapframe/Code/Funs.lean`](https://github.com/auto-mobile-oss/simee/blob/91d6ecab60d097334003fbcbfb894c9a7dce8ff0/verify/Simee/Aapframe/Code/Funs.lean)
-- `formalized-papers-general`: [`verify/Simee/Aapframe/Code/Types.lean`](https://github.com/auto-mobile-oss/simee/blob/91d6ecab60d097334003fbcbfb894c9a7dce8ff0/verify/Simee/Aapframe/Code/Types.lean)
+- `formalized-papers-general`: [`verify/Simee.lean`](https://github.com/auto-mobile-oss/simee/blob/9f86de4cf6dd27600670e5eecb01f9cb5ec659db/verify/Simee.lean)
+- `formalized-papers-general`: [`verify/Simee/A64walk/Code/Funs.lean`](https://github.com/auto-mobile-oss/simee/blob/9f86de4cf6dd27600670e5eecb01f9cb5ec659db/verify/Simee/A64walk/Code/Funs.lean)
+- `formalized-papers-general`: [`verify/Simee/A64walk/Code/Types.lean`](https://github.com/auto-mobile-oss/simee/blob/9f86de4cf6dd27600670e5eecb01f9cb5ec659db/verify/Simee/A64walk/Code/Types.lean)

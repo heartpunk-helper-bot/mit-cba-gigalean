@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0c1b07d91f5431f06c176b07683022a48e47cb43`
 - **Formal Proof Files:** `4` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leoveanv__lean-mode.jsonl.gz` (194 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.30 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-05-18T18:05:59Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

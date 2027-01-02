@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `145f1089f3df1e9f0e0e373eab445d260e2d5061`
 - **Formal Proof Files:** `23` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NyxFoundation__minimmit-fv.jsonl.gz` (405 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `197.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-07-29T13:04:18Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

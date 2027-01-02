@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3` (out of `49` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__TateConjecture.jsonl.gz` (187 B)
 - **Upstream Git Size:** `343.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-29T05:50:59Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-01T07:15:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5d17bc09d5c361794e1632ce6913fb06eb6fd61b`
 - **Formal Proof Files:** `16` (out of `89` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/innov8ion__tokareva-derivative-n8.jsonl.gz` (327 B)
-- **Upstream Git Size:** `258.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-15T03:18:24Z`
+- **Upstream Git Size:** `261.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T18:18:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Bent-function certificates for Tokareva's derivative conjecture in dimension 8.
 
 ## Agent Commands

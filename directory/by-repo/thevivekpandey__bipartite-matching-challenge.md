@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `07b36ecc023d667aa2698c8d31daaec145b096d5`
 - **Formal Proof Files:** `5` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/thevivekpandey__bipartite-matching-challenge.jsonl.gz` (230 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `864.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-06-12T05:45:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

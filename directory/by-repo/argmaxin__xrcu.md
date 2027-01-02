@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/argmaxin/xrcu
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`unstable`):** `0719664be8c25dce8b49e248f03871c4517d2c727c081dbf05f3afad2baf0d93`
-- **Formal Proof Files:** `1` (out of `55` total files; `truncated: false`)
+- **Pinned Commit (`unstable`):** `3f8a01532b828e39f47869cf17b5430047b5f644d5aca7e9b835f0ffb564c7d9`
+- **Formal Proof Files:** `1` (out of `69` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/argmaxin__xrcu.jsonl.gz` (143 B)
-- **Upstream Git Size:** `212.0 KB` | **Stars:** `1` | **License:** `LGPL-2.1`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:55:51Z`
+- **Upstream Git Size:** `381.0 KB` | **Stars:** `1` | **License:** `LGPL-2.1`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T13:59:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch argmaxin/xrcu --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`verify/xrcu.lean`](https://github.com/argmaxin/xrcu/blob/0719664be8c25dce8b49e248f03871c4517d2c727c081dbf05f3afad2baf0d93/verify/xrcu.lean)
+- `computer-science-verification`: [`verify/xrcu.lean`](https://github.com/argmaxin/xrcu/blob/3f8a01532b828e39f47869cf17b5430047b5f644d5aca7e9b835f0ffb564c7d9/verify/xrcu.lean)

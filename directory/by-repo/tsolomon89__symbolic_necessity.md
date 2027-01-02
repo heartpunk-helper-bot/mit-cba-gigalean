@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `ab6dfa281d2ed479189fefa127a0823c0bc307de`
 - **Formal Proof Files:** `3` (out of `7` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tsolomon89__symbolic_necessity.jsonl.gz` (199 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `81.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-04-07T14:11:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

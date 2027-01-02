@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6586d182e0737506f6ad7ba62e2d42de9ee79210`
 - **Formal Proof Files:** `2` (out of `29` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jasondavies__floating-point-binary-gcd.jsonl.gz` (185 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `176.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2026-09-08T23:41:00Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

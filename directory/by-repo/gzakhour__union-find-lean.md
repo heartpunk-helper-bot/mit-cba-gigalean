@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `30b10fced437377aa7498cc14ccb1d531acd4c32`
 - **Formal Proof Files:** `4` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gzakhour__union-find-lean.jsonl.gz` (199 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.25.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `26.0 KB` | **Stars:** `2` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.25.0-rc2` | **Last Pushed:** `2026-07-22T11:06:54Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

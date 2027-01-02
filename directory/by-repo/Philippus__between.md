@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Philippus/between
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5d1113368850acd527348cff4e9cc46a9b8b340d`
-- **Formal Proof Files:** `10` (out of `45` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `72fddc2ffb65b7c329481bf3e87b139357dbe6a7`
+- **Formal Proof Files:** `10` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Philippus__between.jsonl.gz` (257 B)
-- **Upstream Git Size:** `569.0 KB` | **Stars:** `6` | **License:** `MPL-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T16:59:20Z`
+- **Upstream Git Size:** `574.0 KB` | **Stars:** `6` | **License:** `MPL-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.19.0` | **Last Pushed:** `2026-12-30T12:59:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch Philippus/between --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`formal/lean/Between.lean`](https://github.com/Philippus/between/blob/5d1113368850acd527348cff4e9cc46a9b8b340d/formal/lean/Between.lean)
-- `tactics-meta-infrastructure`: [`formal/lean/Between/Algebra.lean`](https://github.com/Philippus/between/blob/5d1113368850acd527348cff4e9cc46a9b8b340d/formal/lean/Between/Algebra.lean)
-- `tactics-meta-infrastructure`: [`formal/lean/Between/Axioms.lean`](https://github.com/Philippus/between/blob/5d1113368850acd527348cff4e9cc46a9b8b340d/formal/lean/Between/Axioms.lean)
+- `tactics-meta-infrastructure`: [`formal/lean/Between.lean`](https://github.com/Philippus/between/blob/72fddc2ffb65b7c329481bf3e87b139357dbe6a7/formal/lean/Between.lean)
+- `tactics-meta-infrastructure`: [`formal/lean/Between/Algebra.lean`](https://github.com/Philippus/between/blob/72fddc2ffb65b7c329481bf3e87b139357dbe6a7/formal/lean/Between/Algebra.lean)
+- `tactics-meta-infrastructure`: [`formal/lean/Between/Axioms.lean`](https://github.com/Philippus/between/blob/72fddc2ffb65b7c329481bf3e87b139357dbe6a7/formal/lean/Between/Axioms.lean)

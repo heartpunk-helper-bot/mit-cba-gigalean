@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `be662f1630ab8606ca13d705a9c2529ccff13143`
 - **Formal Proof Files:** `2` (out of `22` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Douris__erdos-611-cobipartite.jsonl.gz` (167 B)
-- **Upstream Git Size:** `39.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-17T00:28:56Z`
+- **Upstream Git Size:** `47.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-01T20:15:18Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 611, co-bipartite case: no bound depending only on c.
 
 ## Agent Commands

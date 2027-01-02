@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/douglaz/btc-policy-spec
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `253942be7e699dc5265d4d6b7cd06a93d1e46e3f`
-- **Formal Proof Files:** `58` (out of `179` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `12ba6e639c9d5fa9f6e08b7fd5c3eede068342e6`
+- **Formal Proof Files:** `58` (out of `184` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/douglaz__btc-policy-spec.jsonl.gz` (784 B)
-- **Upstream Git Size:** `29.16 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T23:14:05Z`
+- **Upstream Git Size:** `11.49 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T22:07:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch douglaz/btc-policy-spec --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`tools/formal/Gate.lean`](https://github.com/douglaz/btc-policy-spec/blob/253942be7e699dc5265d4d6b7cd06a93d1e46e3f/tools/formal/Gate.lean)
-- `computer-science-verification`: [`tools/formal/Render.lean`](https://github.com/douglaz/btc-policy-spec/blob/253942be7e699dc5265d4d6b7cd06a93d1e46e3f/tools/formal/Render.lean)
-- `computer-science-verification`: [`tools/formal/S25Core.lean`](https://github.com/douglaz/btc-policy-spec/blob/253942be7e699dc5265d4d6b7cd06a93d1e46e3f/tools/formal/S25Core.lean)
+- `computer-science-verification`: [`tools/formal/Gate.lean`](https://github.com/douglaz/btc-policy-spec/blob/12ba6e639c9d5fa9f6e08b7fd5c3eede068342e6/tools/formal/Gate.lean)
+- `computer-science-verification`: [`tools/formal/Render.lean`](https://github.com/douglaz/btc-policy-spec/blob/12ba6e639c9d5fa9f6e08b7fd5c3eede068342e6/tools/formal/Render.lean)
+- `computer-science-verification`: [`tools/formal/S25Core.lean`](https://github.com/douglaz/btc-policy-spec/blob/12ba6e639c9d5fa9f6e08b7fd5c3eede068342e6/tools/formal/S25Core.lean)

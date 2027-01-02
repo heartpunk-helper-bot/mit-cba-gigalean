@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `18ce580f5fa6a2175be9848bac290528f10cef16`
 - **Formal Proof Files:** `4` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wurtylex__LeanECC.jsonl.gz` (196 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `970.0 KB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-12-28T18:45:48Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

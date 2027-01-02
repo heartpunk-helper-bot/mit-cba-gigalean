@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `dff9bf131aede145b055c8249c8e3748c8612695`
 - **Formal Proof Files:** `98` (out of `171` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/figtracer__evm-golf.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `860.0 KB` | **Stars:** `14` | **License:** `MIT`
+- **Upstream Git Size:** `860.0 KB` | **Stars:** `15` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-29T08:50:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

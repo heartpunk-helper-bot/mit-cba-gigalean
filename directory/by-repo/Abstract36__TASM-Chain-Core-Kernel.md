@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `516856a2323eab1afde70012f7c7313125e791e8`
 - **Formal Proof Files:** `2` (out of `16` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Abstract36__TASM-Chain-Core-Kernel.jsonl.gz` (177 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `68.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-05T13:43:35Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

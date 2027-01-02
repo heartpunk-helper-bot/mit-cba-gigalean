@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `31` (out of `93` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/richardsondx__lean-alberta-law.jsonl.gz` (393 B)
 - **Upstream Git Size:** `1.25 MB` | **Stars:** `7` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-29T17:23:37Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-30T03:34:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

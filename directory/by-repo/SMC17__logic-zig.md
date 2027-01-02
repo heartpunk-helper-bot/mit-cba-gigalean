@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e470b0afa03b662fd842cb08dcda9837dbf21fb9`
 - **Formal Proof Files:** `3` (out of `429` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SMC17__logic-zig.jsonl.gz` (194 B)
-- **Upstream Git Size:** `908.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `909.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T23:50:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

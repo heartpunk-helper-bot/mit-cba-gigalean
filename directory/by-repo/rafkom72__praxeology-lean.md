@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `379ca67e1462f1fe854ee6331abe3b0ea79050cd`
 - **Formal Proof Files:** `1` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rafkom72__praxeology-lean.jsonl.gz` (150 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `108.0 KB` | **Stars:** `6` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-06-25T03:51:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

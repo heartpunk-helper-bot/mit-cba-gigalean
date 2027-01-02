@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/conao3/lean-leanact
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `ffae01a8ffd302e002dacecadd6159ca698d4f54`
+- **Pinned Commit (`master`):** `b3450ca5926e9c47dd4f5f427021638d5de9ef14`
 - **Formal Proof Files:** `10` (out of `50` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/conao3__lean-leanact.jsonl.gz` (276 B)
 - **Upstream Git Size:** `482.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
@@ -30,6 +30,6 @@ python3 scripts/gigalean.py fetch conao3/lean-leanact --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Leanact.lean`](https://github.com/conao3/lean-leanact/blob/ffae01a8ffd302e002dacecadd6159ca698d4f54/Leanact.lean)
-- `formalized-papers-general`: [`Leanact/Hiccup.lean`](https://github.com/conao3/lean-leanact/blob/ffae01a8ffd302e002dacecadd6159ca698d4f54/Leanact/Hiccup.lean)
-- `formalized-papers-general`: [`Leanact/Html.lean`](https://github.com/conao3/lean-leanact/blob/ffae01a8ffd302e002dacecadd6159ca698d4f54/Leanact/Html.lean)
+- `formalized-papers-general`: [`Leanact.lean`](https://github.com/conao3/lean-leanact/blob/b3450ca5926e9c47dd4f5f427021638d5de9ef14/Leanact.lean)
+- `formalized-papers-general`: [`Leanact/Hiccup.lean`](https://github.com/conao3/lean-leanact/blob/b3450ca5926e9c47dd4f5f427021638d5de9ef14/Leanact/Hiccup.lean)
+- `formalized-papers-general`: [`Leanact/Html.lean`](https://github.com/conao3/lean-leanact/blob/b3450ca5926e9c47dd4f5f427021638d5de9ef14/Leanact/Html.lean)

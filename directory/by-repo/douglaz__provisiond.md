@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/douglaz/provisiond
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `faa3d3e04c6377ce6ae703a92482a42c6d6a0371`
-- **Formal Proof Files:** `38` (out of `1,981` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `575443e7d475a277dace8d072b408e24888b9fad`
+- **Formal Proof Files:** `38` (out of `1,984` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/douglaz__provisiond.jsonl.gz` (550 B)
-- **Upstream Git Size:** `15.09 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:22:15Z`
+- **Upstream Git Size:** `17.66 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2027-01-01T18:42:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch douglaz/provisiond --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`tools/formal/Gate.lean`](https://github.com/douglaz/provisiond/blob/faa3d3e04c6377ce6ae703a92482a42c6d6a0371/tools/formal/Gate.lean)
-- `formalized-papers-general`: [`tools/formal/Provisiond.lean`](https://github.com/douglaz/provisiond/blob/faa3d3e04c6377ce6ae703a92482a42c6d6a0371/tools/formal/Provisiond.lean)
-- `formalized-papers-general`: [`tools/formal/Provisiond/AccountStatus.lean`](https://github.com/douglaz/provisiond/blob/faa3d3e04c6377ce6ae703a92482a42c6d6a0371/tools/formal/Provisiond/AccountStatus.lean)
+- `formalized-papers-general`: [`tools/formal/Gate.lean`](https://github.com/douglaz/provisiond/blob/575443e7d475a277dace8d072b408e24888b9fad/tools/formal/Gate.lean)
+- `formalized-papers-general`: [`tools/formal/Provisiond.lean`](https://github.com/douglaz/provisiond/blob/575443e7d475a277dace8d072b408e24888b9fad/tools/formal/Provisiond.lean)
+- `formalized-papers-general`: [`tools/formal/Provisiond/AccountStatus.lean`](https://github.com/douglaz/provisiond/blob/575443e7d475a277dace8d072b408e24888b9fad/tools/formal/Provisiond/AccountStatus.lean)

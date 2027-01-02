@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/trestoncuzzort/dawnr
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `38623d5baa601e0a79f2f64648216358b97e5989`
-- **Formal Proof Files:** `2` (out of `10,823` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `f5dacec0be4d223ce361bf0b081d822effd71ad7`
+- **Formal Proof Files:** `2` (out of `10,838` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/trestoncuzzort__dawnr.jsonl.gz` (199 B)
-- **Upstream Git Size:** `67.82 MB` | **Stars:** `5` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T20:10:01Z`
+- **Upstream Git Size:** `67.93 MB` | **Stars:** `5` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T12:03:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,5 +27,5 @@ python3 scripts/gigalean.py fetch trestoncuzzort/dawnr --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`tup/proofs/evidence/2026-10-10/boot_accept.lean`](https://github.com/trestoncuzzort/dawnr/blob/38623d5baa601e0a79f2f64648216358b97e5989/tup/proofs/evidence/2026-10-10/boot_accept.lean)
-- `formalized-papers-general`: [`tup/proofs/evidence/2026-10-10/boot_accept_twin.lean`](https://github.com/trestoncuzzort/dawnr/blob/38623d5baa601e0a79f2f64648216358b97e5989/tup/proofs/evidence/2026-10-10/boot_accept_twin.lean)
+- `formalized-papers-general`: [`tup/proofs/evidence/2026-10-10/boot_accept.lean`](https://github.com/trestoncuzzort/dawnr/blob/f5dacec0be4d223ce361bf0b081d822effd71ad7/tup/proofs/evidence/2026-10-10/boot_accept.lean)
+- `formalized-papers-general`: [`tup/proofs/evidence/2026-10-10/boot_accept_twin.lean`](https://github.com/trestoncuzzort/dawnr/blob/f5dacec0be4d223ce361bf0b081d822effd71ad7/tup/proofs/evidence/2026-10-10/boot_accept_twin.lean)

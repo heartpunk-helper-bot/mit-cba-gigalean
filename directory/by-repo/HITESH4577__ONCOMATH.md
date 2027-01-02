@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4914bd813eacb49abaec5558f917b9d000f3b468`
 - **Formal Proof Files:** `4` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HITESH4577__ONCOMATH.jsonl.gz` (208 B)
-- **Upstream Git Size:** `133.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-21T15:11:12Z`
+- **Upstream Git Size:** `136.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T15:37:32Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — ONCOMATH: concrete continuous-time treatment-order dominance.
 
 ## Agent Commands

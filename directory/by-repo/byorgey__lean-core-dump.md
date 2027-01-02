@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3d3ae19f83232dad5fe6bb9272f0ca8f0974f092`
 - **Formal Proof Files:** `1` (out of `6` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/byorgey__lean-core-dump.jsonl.gz` (147 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.15.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `1.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.15.0-rc1` | **Last Pushed:** `2024-12-05T16:28:04Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

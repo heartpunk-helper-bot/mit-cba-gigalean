@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/rbethencourt/erdos-64-proof
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `14039366b41cd0bf4e2955d953e550e2911fdc7a`
-- **Formal Proof Files:** `6` (out of `24` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `021694bb4416cbdd62f2878df5d308ac55e4fa01`
+- **Formal Proof Files:** `6` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rbethencourt__erdos-64-proof.jsonl.gz` (220 B)
-- **Upstream Git Size:** `41.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-13T01:05:48Z`
+- **Upstream Git Size:** `43.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-30T13:40:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem #64 (Diameter <= 3, Minimum Degree >= 3): Sharp Proof of C_4 or C_8 in Lean 4.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch rbethencourt/erdos-64-proof --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/rbethencourt/erdos-64-proof/blob/14039366b41cd0bf4e2955d953e550e2911fdc7a/Challenge.lean)
-- `combinatorics`: [`Erdos64.lean`](https://github.com/rbethencourt/erdos-64-proof/blob/14039366b41cd0bf4e2955d953e550e2911fdc7a/Erdos64.lean)
-- `combinatorics`: [`Erdos64/Basic.lean`](https://github.com/rbethencourt/erdos-64-proof/blob/14039366b41cd0bf4e2955d953e550e2911fdc7a/Erdos64/Basic.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/rbethencourt/erdos-64-proof/blob/021694bb4416cbdd62f2878df5d308ac55e4fa01/Challenge.lean)
+- `combinatorics`: [`Erdos64.lean`](https://github.com/rbethencourt/erdos-64-proof/blob/021694bb4416cbdd62f2878df5d308ac55e4fa01/Erdos64.lean)
+- `combinatorics`: [`Erdos64/Basic.lean`](https://github.com/rbethencourt/erdos-64-proof/blob/021694bb4416cbdd62f2878df5d308ac55e4fa01/Erdos64/Basic.lean)

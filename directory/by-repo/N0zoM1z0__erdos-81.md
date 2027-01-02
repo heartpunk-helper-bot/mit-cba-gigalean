@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `cbde8a0a0563372b23b1b39a44180d2c0fb02f44`
 - **Formal Proof Files:** `58` (out of `126` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/N0zoM1z0__erdos-81.jsonl.gz` (821 B)
-- **Upstream Git Size:** `3.19 MB` | **Stars:** `29` | **License:** `Unknown`
+- **Upstream Git Size:** `3.19 MB` | **Stars:** `30` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-09-08T12:53:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

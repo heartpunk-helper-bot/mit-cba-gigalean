@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `88e9c2877102b4984029874a8a51e37f9474dfa6`
 - **Formal Proof Files:** `3` (out of `180` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AxelDlv00__hgraph.jsonl.gz` (207 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.40 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-09-29T08:01:53Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:blueprint.tex leanblueprint).
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `14c35b124aa333a3bb37d2dfe08f24d254e0b037`
 - **Formal Proof Files:** `1` (out of `6` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Eduardogbg__zkinet.jsonl.gz` (152 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.21.0-rc3` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `7.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.21.0-rc3` | **Last Pushed:** `2025-07-11T04:34:09Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

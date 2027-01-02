@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1488422522f6a7f9dcb0288f7e44d51c3d515a5d`
 - **Formal Proof Files:** `3` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MixedMatched__juniper.jsonl.gz` (183 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `113.0 KB` | **Stars:** `27` | **License:** `MPL-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-01-15T03:55:32Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lean-toolchain leanprover/lean4).
 
 ## Agent Commands

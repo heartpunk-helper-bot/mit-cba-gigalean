@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/tonyfettes/pinwheel-scheduling
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cb0f65f30c7f9e1b82f2fce0bac3bc1250baf8d6`
-- **Formal Proof Files:** `56` (out of `824` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/tonyfettes__open-problems.jsonl.gz` (842 B)
-- **Upstream Git Size:** `9.23 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T21:02:25Z`
+- **Pinned Commit (`main`):** `d32ff86d06a3994cf523b48382ce01055c8d4875`
+- **Formal Proof Files:** `66` (out of `859` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/tonyfettes__open-problems.jsonl.gz` (954 B)
+- **Upstream Git Size:** `9.51 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-01T19:54:34Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,15 +18,15 @@ python3 scripts/gigalean.py fetch tonyfettes/open-problems --dest .cache/checkou
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 56 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 66 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `lean` | 56 |
+| `tactics-meta-infrastructure` | `lean` | 66 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Pinwheel.lean`](https://github.com/tonyfettes/open-problems/blob/cb0f65f30c7f9e1b82f2fce0bac3bc1250baf8d6/lean/Pinwheel.lean)
-- `tactics-meta-infrastructure`: [`lean/Pinwheel/Basic.lean`](https://github.com/tonyfettes/open-problems/blob/cb0f65f30c7f9e1b82f2fce0bac3bc1250baf8d6/lean/Pinwheel/Basic.lean)
-- `tactics-meta-infrastructure`: [`lean/Pinwheel/Calendar.lean`](https://github.com/tonyfettes/open-problems/blob/cb0f65f30c7f9e1b82f2fce0bac3bc1250baf8d6/lean/Pinwheel/Calendar.lean)
+- `tactics-meta-infrastructure`: [`lean/Pinwheel.lean`](https://github.com/tonyfettes/open-problems/blob/d32ff86d06a3994cf523b48382ce01055c8d4875/lean/Pinwheel.lean)
+- `tactics-meta-infrastructure`: [`lean/Pinwheel/Basic.lean`](https://github.com/tonyfettes/open-problems/blob/d32ff86d06a3994cf523b48382ce01055c8d4875/lean/Pinwheel/Basic.lean)
+- `tactics-meta-infrastructure`: [`lean/Pinwheel/Calendar.lean`](https://github.com/tonyfettes/open-problems/blob/d32ff86d06a3994cf523b48382ce01055c8d4875/lean/Pinwheel/Calendar.lean)

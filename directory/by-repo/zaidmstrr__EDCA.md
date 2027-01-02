@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1fdc9ad96bfc0de2f6b8696fc3bc600da37da417`
 - **Formal Proof Files:** `5` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/zaidmstrr__EDCA.jsonl.gz` (222 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `45.0 KB` | **Stars:** `5` | **License:** `CC-BY-SA-4.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-08-19T17:56:51Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

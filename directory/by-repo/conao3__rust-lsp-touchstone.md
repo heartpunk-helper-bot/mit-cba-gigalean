@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `44d2c771d19508f1cb6199f63874a3b529a1368a`
 - **Formal Proof Files:** `3` (out of `90` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/conao3__rust-lsp-touchstone.jsonl.gz` (193 B)
-- **Upstream Git Size:** `1.24 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T02:43:19Z`
+- **Upstream Git Size:** `1.26 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T05:36:29Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
