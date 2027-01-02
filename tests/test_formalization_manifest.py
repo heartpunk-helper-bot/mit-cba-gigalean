@@ -4,7 +4,10 @@ from __future__ import annotations
 
 import gzip
 import json
+import sqlite3
 from pathlib import Path
+
+import pytest
 
 from gigalean.formalization_manifest import (
     PaperLinkResolver,
@@ -168,3 +171,71 @@ def test_papers_fts_rich_metadata_and_declaration_paper_resolver(tmp_path: Path)
         decl_name="Comparison.boundaryCheck",
     )
     assert cmp_link is None
+
+
+@pytest.mark.parametrize("legacy_cache", [False, True])
+def test_search_papers_by_doi_in_source_url(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, legacy_cache: bool
+) -> None:
+    # Nested journal packages retain their path-derived paper ID, even when the
+    # source URL carries a DOI instead of the manifest's short source ID.
+    package = "journals/next-700-memory-models"
+    parsed = parse_formalization_yaml(
+        'version: "v0.4"\n'
+        'sources:\n'
+        '  - title: Compositional Symbolic Execution for the Next 700 Memory Models\n'
+        '    id: next-700-memory-models\n'
+        '    type: article\n'
+        '    relationship: formalizes\n'
+        '    url: https://doi.org/10.1145/3763151\n',
+        manifest_path=f"{package}/formalization.yaml",
+    )
+    assert parsed is not None
+    repo_cfg = {
+        "full_name": "heartpunk/formalized-papers",
+        "tier": "formalized-papers",
+        "proof_assistant": "lean4",
+        "default_domain": "computer-science-verification",
+        "manifest_paper_dirs": [package],
+        "manifest_papers": {package: parsed},
+    }
+    shard_info = write_repo_shards(tmp_path, repo_cfg, [f"{package}/Example.lean"])
+    repo_rec = {
+        **repo_cfg,
+        "head_sha": "8e83561cdafc31bc3a4213dae46872b6ba5ff128",
+        "default_branch": "main",
+        "formal_files": 1,
+        **shard_info,
+    }
+    _reconcile_all_shards(tmp_path, [repo_rec])
+    (tmp_path / "index" / "manifest.json").write_text(
+        json.dumps({
+            "papers_shard": "index/papers.jsonl.gz",
+            "shards": [{"repo": repo_cfg["full_name"], "trust_level": "curated",
+                        "files": shard_info["shard_files"]}],
+        }),
+        encoding="utf-8",
+    )
+    (tmp_path / "api").mkdir(exist_ok=True)
+    (tmp_path / "api" / "repos.json").write_text(
+        json.dumps({"repositories": [repo_rec]}), encoding="utf-8"
+    )
+    db_path = build_sqlite_fts(tmp_path, force=True)
+    if legacy_cache:
+        # Reproduce the old FTS schema with an unchanged manifest signature.
+        with sqlite3.connect(db_path) as conn:
+            schema = conn.execute("SELECT sql FROM sqlite_master WHERE name='papers_fts'").fetchone()[0]
+            rows = conn.execute("SELECT * FROM papers_fts").fetchall()
+            conn.execute("DROP TABLE papers_fts")
+            conn.execute(schema.replace("source_url,", "source_url UNINDEXED,"))
+            conn.executemany("INSERT INTO papers_fts VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", rows)
+
+    monkeypatch.setenv("GIGALEAN_ROOT", str(tmp_path))
+    from gigalean.asgi_app import ProductionGigaLeanRuntime
+
+    hits = ProductionGigaLeanRuntime(tmp_path).papers_fast("10.1145/3763151")
+    assert len(hits) == 1
+    assert hits[0]["repo"] == repo_cfg["full_name"]
+    assert hits[0]["paper_id"] == "journal:next-700-memory-models"
+    assert hits[0]["url"].endswith(f"/tree/{repo_rec['head_sha']}/{package}")
+    assert GigaLeanRLMEnv(tmp_path).papers("10.1145/3763151")[0]["paper_id"] == hits[0]["paper_id"]

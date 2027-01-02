@@ -657,8 +657,15 @@ def build_sqlite_fts(repo_root: Path, db_path: Path | None = None, force: bool =
             conn = sqlite3.connect(f"{db_path.resolve().as_uri()}?mode=ro", uri=True)
             row = conn.execute("SELECT value FROM meta WHERE key='manifest_sha256'").fetchone()
             cols = [c[1] for c in conn.execute("PRAGMA table_info(files_fts)").fetchall()]
+            paper_schema = conn.execute(
+                "SELECT sql FROM sqlite_master WHERE name = 'papers_fts'"
+            ).fetchone()
             conn.close()
-            if row and row[0] == manifest_sig and "trust_level" in cols and "sorry_free" in cols:
+            if (
+                row and row[0] == manifest_sig and "trust_level" in cols and "sorry_free" in cols
+                and paper_schema and "source_url" in paper_schema[0]
+                and "source_url UNINDEXED" not in paper_schema[0]
+            ):
                 return db_path
         except sqlite3.Error:
             pass
@@ -688,7 +695,7 @@ def build_sqlite_fts(repo_root: Path, db_path: Path | None = None, force: bool =
             """
             CREATE VIRTUAL TABLE papers_fts USING fts5(
                 paper_id, repo, primary_domain, subarea, file_count UNINDEXED, sample_path, url UNINDEXED,
-                title, authors, source_url UNINDEXED,
+                title, authors, source_url,
                 tokenize='unicode61'
             )
             """
