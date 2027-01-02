@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `43` (out of `140` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__hodge-counterexample-audit-schema.jsonl.gz` (852 B)
 - **Upstream Git Size:** `2.05 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2026-12-29T04:01:58Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2027-01-01T07:15:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

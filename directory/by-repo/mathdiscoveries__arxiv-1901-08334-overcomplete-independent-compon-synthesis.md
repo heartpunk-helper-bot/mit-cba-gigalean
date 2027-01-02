@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `fd267a8dd28e8bfa64cd8114cc2e15df78699092`
+- **Pinned Commit (`main`):** `d29931a745756149f3fa859a8c89b2ef7b36c397`
 - **Formal Proof Files:** `34` (out of `56` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-1901-08334-overcomplete-independent-compon-synthesis.jsonl.gz` (751 B)
-- **Upstream Git Size:** `930.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T04:08:45Z`
+- **Upstream Git Size:** `945.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-30T23:33:13Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Recovery Threshold Orders for the OverICA Semidefinite Program.
 
 ## Agent Commands
@@ -36,12 +36,12 @@ python3 scripts/gigalean.py fetch mathdiscoveries/arxiv-1901-08334-overcomplete-
 
 ## Sample Module Links (Pinned SHA)
 
-- `linear-representation`: [`OverICARecoveryThreshold/GramSquaredCore.lean`](https://github.com/mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis/blob/fd267a8dd28e8bfa64cd8114cc2e15df78699092/OverICARecoveryThreshold/GramSquaredCore.lean)
-- `linear-representation`: [`OverICARecoveryThreshold/GramSquaredOpNorm.lean`](https://github.com/mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis/blob/fd267a8dd28e8bfa64cd8114cc2e15df78699092/OverICARecoveryThreshold/GramSquaredOpNorm.lean)
-- `linear-representation`: [`OverICARecoveryThreshold/InverseGramFit.lean`](https://github.com/mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis/blob/fd267a8dd28e8bfa64cd8114cc2e15df78699092/OverICARecoveryThreshold/InverseGramFit.lean)
-- `measure-dynamics`: [`OverICARecoveryThreshold/MeasurableOrth.lean`](https://github.com/mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis/blob/fd267a8dd28e8bfa64cd8114cc2e15df78699092/OverICARecoveryThreshold/MeasurableOrth.lean)
-- `optimization-numerical`: [`OverICARecoveryThreshold/SimplexAndBoundary.lean`](https://github.com/mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis/blob/fd267a8dd28e8bfa64cd8114cc2e15df78699092/OverICARecoveryThreshold/SimplexAndBoundary.lean)
-- `probability-statistics`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis/blob/fd267a8dd28e8bfa64cd8114cc2e15df78699092/Challenge.lean)
-- `probability-statistics`: [`OverICARecoveryThreshold.lean`](https://github.com/mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis/blob/fd267a8dd28e8bfa64cd8114cc2e15df78699092/OverICARecoveryThreshold.lean)
-- `probability-statistics`: [`OverICARecoveryThreshold/BulkBridge.lean`](https://github.com/mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis/blob/fd267a8dd28e8bfa64cd8114cc2e15df78699092/OverICARecoveryThreshold/BulkBridge.lean)
-- `theoretical-physics-quantum-gravity`: [`OverICARecoveryThreshold/PolyNull.lean`](https://github.com/mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis/blob/fd267a8dd28e8bfa64cd8114cc2e15df78699092/OverICARecoveryThreshold/PolyNull.lean)
+- `linear-representation`: [`OverICARecoveryThreshold/GramSquaredCore.lean`](https://github.com/mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis/blob/d29931a745756149f3fa859a8c89b2ef7b36c397/OverICARecoveryThreshold/GramSquaredCore.lean)
+- `linear-representation`: [`OverICARecoveryThreshold/GramSquaredOpNorm.lean`](https://github.com/mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis/blob/d29931a745756149f3fa859a8c89b2ef7b36c397/OverICARecoveryThreshold/GramSquaredOpNorm.lean)
+- `linear-representation`: [`OverICARecoveryThreshold/InverseGramFit.lean`](https://github.com/mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis/blob/d29931a745756149f3fa859a8c89b2ef7b36c397/OverICARecoveryThreshold/InverseGramFit.lean)
+- `measure-dynamics`: [`OverICARecoveryThreshold/MeasurableOrth.lean`](https://github.com/mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis/blob/d29931a745756149f3fa859a8c89b2ef7b36c397/OverICARecoveryThreshold/MeasurableOrth.lean)
+- `optimization-numerical`: [`OverICARecoveryThreshold/SimplexAndBoundary.lean`](https://github.com/mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis/blob/d29931a745756149f3fa859a8c89b2ef7b36c397/OverICARecoveryThreshold/SimplexAndBoundary.lean)
+- `probability-statistics`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis/blob/d29931a745756149f3fa859a8c89b2ef7b36c397/Challenge.lean)
+- `probability-statistics`: [`OverICARecoveryThreshold.lean`](https://github.com/mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis/blob/d29931a745756149f3fa859a8c89b2ef7b36c397/OverICARecoveryThreshold.lean)
+- `probability-statistics`: [`OverICARecoveryThreshold/BulkBridge.lean`](https://github.com/mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis/blob/d29931a745756149f3fa859a8c89b2ef7b36c397/OverICARecoveryThreshold/BulkBridge.lean)
+- `theoretical-physics-quantum-gravity`: [`OverICARecoveryThreshold/PolyNull.lean`](https://github.com/mathdiscoveries/arxiv-1901-08334-overcomplete-independent-compon-synthesis/blob/d29931a745756149f3fa859a8c89b2ef7b36c397/OverICARecoveryThreshold/PolyNull.lean)

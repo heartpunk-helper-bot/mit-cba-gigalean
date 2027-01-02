@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `322` (out of `457` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xliu2022__transcendental-turan-lean.jsonl.gz` (4.4 KB)
 - **Upstream Git Size:** `1.20 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-01T00:21:17Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T00:18:26Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A Three-Graph with Transcendental Turán Density.
 
 ## Agent Commands

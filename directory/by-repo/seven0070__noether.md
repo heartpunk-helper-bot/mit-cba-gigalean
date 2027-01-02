@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/seven0070/noether
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `77a6e0430645d98ad3d5ae2e83fefe58966f2fcd`
-- **Formal Proof Files:** `33` (out of `1,251` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `fe754da6ed6382083945a2096d912db93c361871`
+- **Formal Proof Files:** `33` (out of `1,266` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/seven0070__noether.jsonl.gz` (826 B)
-- **Upstream Git Size:** `52.52 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:39:42Z`
+- **Upstream Git Size:** `52.90 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-30T11:38:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -36,14 +36,14 @@ python3 scripts/gigalean.py fetch seven0070/noether --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`substrate/NoetherSubstrate/AlgebraBasic.lean`](https://github.com/seven0070/noether/blob/77a6e0430645d98ad3d5ae2e83fefe58966f2fcd/substrate/NoetherSubstrate/AlgebraBasic.lean)
-- `combinatorics`: [`substrate/NoetherSubstrate/MordellErdosStraus.lean`](https://github.com/seven0070/noether/blob/77a6e0430645d98ad3d5ae2e83fefe58966f2fcd/substrate/NoetherSubstrate/MordellErdosStraus.lean)
-- `number-theory`: [`substrate/NoetherSubstrate/FermatAndMersenne.lean`](https://github.com/seven0070/noether/blob/77a6e0430645d98ad3d5ae2e83fefe58966f2fcd/substrate/NoetherSubstrate/FermatAndMersenne.lean)
-- `number-theory`: [`substrate/NoetherSubstrate/PrimeGapAndGoldbach.lean`](https://github.com/seven0070/noether/blob/77a6e0430645d98ad3d5ae2e83fefe58966f2fcd/substrate/NoetherSubstrate/PrimeGapAndGoldbach.lean)
-- `number-theory`: [`substrate/NoetherSubstrate/SieveAndResidue.lean`](https://github.com/seven0070/noether/blob/77a6e0430645d98ad3d5ae2e83fefe58966f2fcd/substrate/NoetherSubstrate/SieveAndResidue.lean)
-- `tactics-meta-infrastructure`: [`discoveries/autonomous/lean/d3_k1_n57.lean`](https://github.com/seven0070/noether/blob/77a6e0430645d98ad3d5ae2e83fefe58966f2fcd/discoveries/autonomous/lean/d3_k1_n57.lean)
-- `tactics-meta-infrastructure`: [`discoveries/autonomous/lean/d3_k2_n23.lean`](https://github.com/seven0070/noether/blob/77a6e0430645d98ad3d5ae2e83fefe58966f2fcd/discoveries/autonomous/lean/d3_k2_n23.lean)
-- `tactics-meta-infrastructure`: [`discoveries/autonomous/lean/d3_k3_n28.lean`](https://github.com/seven0070/noether/blob/77a6e0430645d98ad3d5ae2e83fefe58966f2fcd/discoveries/autonomous/lean/d3_k3_n28.lean)
-- `theoretical-physics-quantum-gravity`: [`discoveries/vade_v1/out/r3_shifted_schur_ord/infinite_lift/r3_shifted_schur_ord_exact.lean`](https://github.com/seven0070/noether/blob/77a6e0430645d98ad3d5ae2e83fefe58966f2fcd/discoveries/vade_v1/out/r3_shifted_schur_ord/infinite_lift/r3_shifted_schur_ord_exact.lean)
-- `theoretical-physics-quantum-gravity`: [`discoveries/vade_v1/out/r3_x_plus_2y_even_ord/infinite_lift/r3_x_plus_2y_even_ord_exact.lean`](https://github.com/seven0070/noether/blob/77a6e0430645d98ad3d5ae2e83fefe58966f2fcd/discoveries/vade_v1/out/r3_x_plus_2y_even_ord/infinite_lift/r3_x_plus_2y_even_ord_exact.lean)
-- `theoretical-physics-quantum-gravity`: [`discoveries/vade_v3/out/wr3_x_plus_2y_even_shift/infinite_lift/wr3_x_plus_2y_even_shift_exact.lean`](https://github.com/seven0070/noether/blob/77a6e0430645d98ad3d5ae2e83fefe58966f2fcd/discoveries/vade_v3/out/wr3_x_plus_2y_even_shift/infinite_lift/wr3_x_plus_2y_even_shift_exact.lean)
+- `algebra`: [`substrate/NoetherSubstrate/AlgebraBasic.lean`](https://github.com/seven0070/noether/blob/fe754da6ed6382083945a2096d912db93c361871/substrate/NoetherSubstrate/AlgebraBasic.lean)
+- `combinatorics`: [`substrate/NoetherSubstrate/MordellErdosStraus.lean`](https://github.com/seven0070/noether/blob/fe754da6ed6382083945a2096d912db93c361871/substrate/NoetherSubstrate/MordellErdosStraus.lean)
+- `number-theory`: [`substrate/NoetherSubstrate/FermatAndMersenne.lean`](https://github.com/seven0070/noether/blob/fe754da6ed6382083945a2096d912db93c361871/substrate/NoetherSubstrate/FermatAndMersenne.lean)
+- `number-theory`: [`substrate/NoetherSubstrate/PrimeGapAndGoldbach.lean`](https://github.com/seven0070/noether/blob/fe754da6ed6382083945a2096d912db93c361871/substrate/NoetherSubstrate/PrimeGapAndGoldbach.lean)
+- `number-theory`: [`substrate/NoetherSubstrate/SieveAndResidue.lean`](https://github.com/seven0070/noether/blob/fe754da6ed6382083945a2096d912db93c361871/substrate/NoetherSubstrate/SieveAndResidue.lean)
+- `tactics-meta-infrastructure`: [`discoveries/autonomous/lean/d3_k1_n57.lean`](https://github.com/seven0070/noether/blob/fe754da6ed6382083945a2096d912db93c361871/discoveries/autonomous/lean/d3_k1_n57.lean)
+- `tactics-meta-infrastructure`: [`discoveries/autonomous/lean/d3_k2_n23.lean`](https://github.com/seven0070/noether/blob/fe754da6ed6382083945a2096d912db93c361871/discoveries/autonomous/lean/d3_k2_n23.lean)
+- `tactics-meta-infrastructure`: [`discoveries/autonomous/lean/d3_k3_n28.lean`](https://github.com/seven0070/noether/blob/fe754da6ed6382083945a2096d912db93c361871/discoveries/autonomous/lean/d3_k3_n28.lean)
+- `theoretical-physics-quantum-gravity`: [`discoveries/vade_v1/out/r3_shifted_schur_ord/infinite_lift/r3_shifted_schur_ord_exact.lean`](https://github.com/seven0070/noether/blob/fe754da6ed6382083945a2096d912db93c361871/discoveries/vade_v1/out/r3_shifted_schur_ord/infinite_lift/r3_shifted_schur_ord_exact.lean)
+- `theoretical-physics-quantum-gravity`: [`discoveries/vade_v1/out/r3_x_plus_2y_even_ord/infinite_lift/r3_x_plus_2y_even_ord_exact.lean`](https://github.com/seven0070/noether/blob/fe754da6ed6382083945a2096d912db93c361871/discoveries/vade_v1/out/r3_x_plus_2y_even_ord/infinite_lift/r3_x_plus_2y_even_ord_exact.lean)
+- `theoretical-physics-quantum-gravity`: [`discoveries/vade_v3/out/wr3_x_plus_2y_even_shift/infinite_lift/wr3_x_plus_2y_even_shift_exact.lean`](https://github.com/seven0070/noether/blob/fe754da6ed6382083945a2096d912db93c361871/discoveries/vade_v3/out/wr3_x_plus_2y_even_shift/infinite_lift/wr3_x_plus_2y_even_shift_exact.lean)

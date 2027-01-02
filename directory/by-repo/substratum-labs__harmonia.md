@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `69b357656d71dd4f8c2adf533d435b07055760e7`
 - **Formal Proof Files:** `222` (out of `261` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/substratum-labs__harmonia.jsonl.gz` (2.8 KB)
-- **Upstream Git Size:** `516.0 KB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T19:48:33Z`
+- **Upstream Git Size:** `517.0 KB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-30T00:53:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e47e5b3349e4661e215265dd64c344cb2c6a9a3f`
 - **Formal Proof Files:** `486` (out of `502` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lana-agents__elliptic-curves.jsonl.gz` (5.4 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `9.79 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-22T14:21:49Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via AnabLab/section-conjecture.
 
 ## Agent Commands

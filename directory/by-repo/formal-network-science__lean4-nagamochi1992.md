@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `61dde3328f324766022ae026149372e159e9531f`
 - **Formal Proof Files:** `49` (out of `73` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/formal-network-science__lean4-nagamochi1992.jsonl.gz` (936 B)
-- **Upstream Git Size:** `337.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `337.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-26T21:07:05Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Nagamochi and Ibaraki 1992: computing edge-connectivity in multigraphs and capacitated graphs.
 

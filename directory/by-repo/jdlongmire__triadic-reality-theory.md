@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4855a68d9160c1292ab25915474a1bd62c7fdb3a`
 - **Formal Proof Files:** `32` (out of `510` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jdlongmire__triadic-reality-theory.jsonl.gz` (770 B)
-- **Upstream Git Size:** `3.73 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T15:05:06Z`
+- **Upstream Git Size:** `3.76 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T12:21:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

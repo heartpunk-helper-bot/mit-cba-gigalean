@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `2cbca29485c2e6f420c120365e00fe3b70db3acf`
 - **Formal Proof Files:** `97` (out of `106` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rzrn__ground_zero.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `3.63 MB` | **Stars:** `87` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.63 MB` | **Stars:** `86` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:4.28.0` | **Last Pushed:** `2026-02-17T11:37:41Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

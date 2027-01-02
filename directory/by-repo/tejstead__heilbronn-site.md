@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/tejstead/heilbronn-site
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `28489a6bd6df770d4eccd50f152e09b3c1c3ab89`
+- **Pinned Commit (`main`):** `df614b21e0c6f5fc97d6fe901ffd66c94e0c20fc`
 - **Formal Proof Files:** `437` (out of `2,028` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/tejstead__heilbronn-site.jsonl.gz` (5.1 KB)
-- **Upstream Git Size:** `40.09 MB` | **Stars:** `5` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T15:57:52Z`
+- **Compressed Shard(s):** `index/repos/tejstead__heilbronn-site.jsonl.gz` (5.7 KB)
+- **Upstream Git Size:** `40.85 MB` | **Stars:** `6` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-31T20:59:40Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — heilbronn-convex-3-8.
 
 ## Agent Commands
@@ -25,18 +25,18 @@ python3 scripts/gigalean.py fetch tejstead/heilbronn-site --dest .cache/checkout
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `optimization-numerical` | `proofs` | 430 |
-| `theoretical-physics-quantum-gravity` | `proofs` | 4 |
-| `combinatorics` | `proofs` | 3 |
+| `optimization-numerical` | `paper:proofs/palomar/heilbronn-convex` | 430 |
+| `theoretical-physics-quantum-gravity` | `paper:proofs/palomar/heilbronn-convex` | 4 |
+| `combinatorics` | `paper:proofs/palomar/heilbronn-convex` | 3 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`proofs/palomar/heilbronn-convex/Heil6/PlanarDet.lean`](https://github.com/tejstead/heilbronn-site/blob/28489a6bd6df770d4eccd50f152e09b3c1c3ab89/proofs/palomar/heilbronn-convex/Heil6/PlanarDet.lean)
-- `combinatorics`: [`proofs/palomar/heilbronn-convex/Heilbronn8/Survivors/Join/HullSixThreeThreeCornerSpanningXFrontier.lean`](https://github.com/tejstead/heilbronn-site/blob/28489a6bd6df770d4eccd50f152e09b3c1c3ab89/proofs/palomar/heilbronn-convex/Heilbronn8/Survivors/Join/HullSixThreeThreeCornerSpanningXFrontier.lean)
-- `combinatorics`: [`proofs/palomar/heilbronn-convex/Heilbronn8/TriHull/HullFiveOccupancyCombinatorics.lean`](https://github.com/tejstead/heilbronn-site/blob/28489a6bd6df770d4eccd50f152e09b3c1c3ab89/proofs/palomar/heilbronn-convex/Heilbronn8/TriHull/HullFiveOccupancyCombinatorics.lean)
-- `optimization-numerical`: [`proofs/palomar/heilbronn-convex/Heil5.lean`](https://github.com/tejstead/heilbronn-site/blob/28489a6bd6df770d4eccd50f152e09b3c1c3ab89/proofs/palomar/heilbronn-convex/Heil5.lean)
-- `optimization-numerical`: [`proofs/palomar/heilbronn-convex/Heil5/AnyTriple.lean`](https://github.com/tejstead/heilbronn-site/blob/28489a6bd6df770d4eccd50f152e09b3c1c3ab89/proofs/palomar/heilbronn-convex/Heil5/AnyTriple.lean)
-- `optimization-numerical`: [`proofs/palomar/heilbronn-convex/Heil5/Basic.lean`](https://github.com/tejstead/heilbronn-site/blob/28489a6bd6df770d4eccd50f152e09b3c1c3ab89/proofs/palomar/heilbronn-convex/Heil5/Basic.lean)
-- `theoretical-physics-quantum-gravity`: [`proofs/palomar/heilbronn-convex/Heil6/GaugeAlgebra.lean`](https://github.com/tejstead/heilbronn-site/blob/28489a6bd6df770d4eccd50f152e09b3c1c3ab89/proofs/palomar/heilbronn-convex/Heil6/GaugeAlgebra.lean)
-- `theoretical-physics-quantum-gravity`: [`proofs/palomar/heilbronn-convex/Heil6/HexagonGauge.lean`](https://github.com/tejstead/heilbronn-site/blob/28489a6bd6df770d4eccd50f152e09b3c1c3ab89/proofs/palomar/heilbronn-convex/Heil6/HexagonGauge.lean)
-- `theoretical-physics-quantum-gravity`: [`proofs/palomar/heilbronn-convex/Heilbronn8/Gauge.lean`](https://github.com/tejstead/heilbronn-site/blob/28489a6bd6df770d4eccd50f152e09b3c1c3ab89/proofs/palomar/heilbronn-convex/Heilbronn8/Gauge.lean)
+- `combinatorics`: [`proofs/palomar/heilbronn-convex/Heil6/PlanarDet.lean`](https://github.com/tejstead/heilbronn-site/blob/df614b21e0c6f5fc97d6fe901ffd66c94e0c20fc/proofs/palomar/heilbronn-convex/Heil6/PlanarDet.lean)
+- `combinatorics`: [`proofs/palomar/heilbronn-convex/Heilbronn8/Survivors/Join/HullSixThreeThreeCornerSpanningXFrontier.lean`](https://github.com/tejstead/heilbronn-site/blob/df614b21e0c6f5fc97d6fe901ffd66c94e0c20fc/proofs/palomar/heilbronn-convex/Heilbronn8/Survivors/Join/HullSixThreeThreeCornerSpanningXFrontier.lean)
+- `combinatorics`: [`proofs/palomar/heilbronn-convex/Heilbronn8/TriHull/HullFiveOccupancyCombinatorics.lean`](https://github.com/tejstead/heilbronn-site/blob/df614b21e0c6f5fc97d6fe901ffd66c94e0c20fc/proofs/palomar/heilbronn-convex/Heilbronn8/TriHull/HullFiveOccupancyCombinatorics.lean)
+- `optimization-numerical`: [`proofs/palomar/heilbronn-convex/Heil5.lean`](https://github.com/tejstead/heilbronn-site/blob/df614b21e0c6f5fc97d6fe901ffd66c94e0c20fc/proofs/palomar/heilbronn-convex/Heil5.lean)
+- `optimization-numerical`: [`proofs/palomar/heilbronn-convex/Heil5/AnyTriple.lean`](https://github.com/tejstead/heilbronn-site/blob/df614b21e0c6f5fc97d6fe901ffd66c94e0c20fc/proofs/palomar/heilbronn-convex/Heil5/AnyTriple.lean)
+- `optimization-numerical`: [`proofs/palomar/heilbronn-convex/Heil5/Basic.lean`](https://github.com/tejstead/heilbronn-site/blob/df614b21e0c6f5fc97d6fe901ffd66c94e0c20fc/proofs/palomar/heilbronn-convex/Heil5/Basic.lean)
+- `theoretical-physics-quantum-gravity`: [`proofs/palomar/heilbronn-convex/Heil6/GaugeAlgebra.lean`](https://github.com/tejstead/heilbronn-site/blob/df614b21e0c6f5fc97d6fe901ffd66c94e0c20fc/proofs/palomar/heilbronn-convex/Heil6/GaugeAlgebra.lean)
+- `theoretical-physics-quantum-gravity`: [`proofs/palomar/heilbronn-convex/Heil6/HexagonGauge.lean`](https://github.com/tejstead/heilbronn-site/blob/df614b21e0c6f5fc97d6fe901ffd66c94e0c20fc/proofs/palomar/heilbronn-convex/Heil6/HexagonGauge.lean)
+- `theoretical-physics-quantum-gravity`: [`proofs/palomar/heilbronn-convex/Heilbronn8/Gauge.lean`](https://github.com/tejstead/heilbronn-site/blob/df614b21e0c6f5fc97d6fe901ffd66c94e0c20fc/proofs/palomar/heilbronn-convex/Heilbronn8/Gauge.lean)

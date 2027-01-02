@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `60c60f2af44d6d57f8ec80889ae834064e0c7b72`
 - **Formal Proof Files:** `156` (out of `212` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ronut01__erdos1002-lean.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `3.68 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `3.68 MB` | **Stars:** `4` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-07T05:22:13Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 1002: a Cauchy limit for a sawtooth sum.
 

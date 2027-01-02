@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/catskillsresearch/MizarCCL
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `32051fcd1deedbbaf20f28d8270dd81efd167dd8`
-- **Formal Proof Files:** `378` (out of `815` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/catskillsresearch__MizarCCL.jsonl.gz` (3.0 KB)
-- **Upstream Git Size:** `22.86 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-27T12:14:19Z`
+- **Pinned Commit (`main`):** `410fe583f6d87deb2362c4717119eecb93cd03e1`
+- **Formal Proof Files:** `379` (out of `815` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/catskillsresearch__MizarCCL.jsonl.gz` (3.1 KB)
+- **Upstream Git Size:** `29.44 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-30T11:41:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch catskillsresearch/MizarCCL --dest .cache/check
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 361 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 362 |
 | [`algebra`](../by-domain/algebra.md) | 8 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 3 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 2 |
@@ -37,21 +37,22 @@ python3 scripts/gigalean.py fetch catskillsresearch/MizarCCL --dest .cache/check
 | `linear-representation` | `MizarCCL` | 2 |
 | `information-game-theory` | `MizarCCL` | 1 |
 | `optimization-numerical` | `MizarCCL` | 1 |
+| `formalized-papers-general` | `scripts` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`MizarCCL/GROUP_1.lean`](https://github.com/catskillsresearch/MizarCCL/blob/32051fcd1deedbbaf20f28d8270dd81efd167dd8/MizarCCL/GROUP_1.lean)
-- `algebra`: [`MizarCCL/GROUP_2.lean`](https://github.com/catskillsresearch/MizarCCL/blob/32051fcd1deedbbaf20f28d8270dd81efd167dd8/MizarCCL/GROUP_2.lean)
-- `algebra`: [`MizarCCL/GROUP_3.lean`](https://github.com/catskillsresearch/MizarCCL/blob/32051fcd1deedbbaf20f28d8270dd81efd167dd8/MizarCCL/GROUP_3.lean)
-- `combinatorics`: [`MizarCCL/GRAPH_1.lean`](https://github.com/catskillsresearch/MizarCCL/blob/32051fcd1deedbbaf20f28d8270dd81efd167dd8/MizarCCL/GRAPH_1.lean)
-- `combinatorics`: [`MizarCCL/GRAPH_2.lean`](https://github.com/catskillsresearch/MizarCCL/blob/32051fcd1deedbbaf20f28d8270dd81efd167dd8/MizarCCL/GRAPH_2.lean)
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/catskillsresearch/MizarCCL/blob/32051fcd1deedbbaf20f28d8270dd81efd167dd8/Challenge.lean)
-- `formalized-papers-general`: [`MizarCCL.lean`](https://github.com/catskillsresearch/MizarCCL/blob/32051fcd1deedbbaf20f28d8270dd81efd167dd8/MizarCCL.lean)
-- `formalized-papers-general`: [`MizarCCL/ABIAN.lean`](https://github.com/catskillsresearch/MizarCCL/blob/32051fcd1deedbbaf20f28d8270dd81efd167dd8/MizarCCL/ABIAN.lean)
-- `geometry-topology`: [`MizarCCL/METRIC_1.lean`](https://github.com/catskillsresearch/MizarCCL/blob/32051fcd1deedbbaf20f28d8270dd81efd167dd8/MizarCCL/METRIC_1.lean)
-- `geometry-topology`: [`MizarCCL/METRIC_3.lean`](https://github.com/catskillsresearch/MizarCCL/blob/32051fcd1deedbbaf20f28d8270dd81efd167dd8/MizarCCL/METRIC_3.lean)
-- `geometry-topology`: [`MizarCCL/METRIC_6.lean`](https://github.com/catskillsresearch/MizarCCL/blob/32051fcd1deedbbaf20f28d8270dd81efd167dd8/MizarCCL/METRIC_6.lean)
-- `information-game-theory`: [`MizarCCL/ARROW.lean`](https://github.com/catskillsresearch/MizarCCL/blob/32051fcd1deedbbaf20f28d8270dd81efd167dd8/MizarCCL/ARROW.lean)
-- `linear-representation`: [`MizarCCL/MATRIX_1.lean`](https://github.com/catskillsresearch/MizarCCL/blob/32051fcd1deedbbaf20f28d8270dd81efd167dd8/MizarCCL/MATRIX_1.lean)
-- `linear-representation`: [`MizarCCL/MATRIX_2.lean`](https://github.com/catskillsresearch/MizarCCL/blob/32051fcd1deedbbaf20f28d8270dd81efd167dd8/MizarCCL/MATRIX_2.lean)
-- `optimization-numerical`: [`MizarCCL/NEWTON.lean`](https://github.com/catskillsresearch/MizarCCL/blob/32051fcd1deedbbaf20f28d8270dd81efd167dd8/MizarCCL/NEWTON.lean)
+- `algebra`: [`MizarCCL/GROUP_1.lean`](https://github.com/catskillsresearch/MizarCCL/blob/410fe583f6d87deb2362c4717119eecb93cd03e1/MizarCCL/GROUP_1.lean)
+- `algebra`: [`MizarCCL/GROUP_2.lean`](https://github.com/catskillsresearch/MizarCCL/blob/410fe583f6d87deb2362c4717119eecb93cd03e1/MizarCCL/GROUP_2.lean)
+- `algebra`: [`MizarCCL/GROUP_3.lean`](https://github.com/catskillsresearch/MizarCCL/blob/410fe583f6d87deb2362c4717119eecb93cd03e1/MizarCCL/GROUP_3.lean)
+- `combinatorics`: [`MizarCCL/GRAPH_1.lean`](https://github.com/catskillsresearch/MizarCCL/blob/410fe583f6d87deb2362c4717119eecb93cd03e1/MizarCCL/GRAPH_1.lean)
+- `combinatorics`: [`MizarCCL/GRAPH_2.lean`](https://github.com/catskillsresearch/MizarCCL/blob/410fe583f6d87deb2362c4717119eecb93cd03e1/MizarCCL/GRAPH_2.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/catskillsresearch/MizarCCL/blob/410fe583f6d87deb2362c4717119eecb93cd03e1/Challenge.lean)
+- `formalized-papers-general`: [`MizarCCL.lean`](https://github.com/catskillsresearch/MizarCCL/blob/410fe583f6d87deb2362c4717119eecb93cd03e1/MizarCCL.lean)
+- `formalized-papers-general`: [`MizarCCL/ABIAN.lean`](https://github.com/catskillsresearch/MizarCCL/blob/410fe583f6d87deb2362c4717119eecb93cd03e1/MizarCCL/ABIAN.lean)
+- `geometry-topology`: [`MizarCCL/METRIC_1.lean`](https://github.com/catskillsresearch/MizarCCL/blob/410fe583f6d87deb2362c4717119eecb93cd03e1/MizarCCL/METRIC_1.lean)
+- `geometry-topology`: [`MizarCCL/METRIC_3.lean`](https://github.com/catskillsresearch/MizarCCL/blob/410fe583f6d87deb2362c4717119eecb93cd03e1/MizarCCL/METRIC_3.lean)
+- `geometry-topology`: [`MizarCCL/METRIC_6.lean`](https://github.com/catskillsresearch/MizarCCL/blob/410fe583f6d87deb2362c4717119eecb93cd03e1/MizarCCL/METRIC_6.lean)
+- `information-game-theory`: [`MizarCCL/ARROW.lean`](https://github.com/catskillsresearch/MizarCCL/blob/410fe583f6d87deb2362c4717119eecb93cd03e1/MizarCCL/ARROW.lean)
+- `linear-representation`: [`MizarCCL/MATRIX_1.lean`](https://github.com/catskillsresearch/MizarCCL/blob/410fe583f6d87deb2362c4717119eecb93cd03e1/MizarCCL/MATRIX_1.lean)
+- `linear-representation`: [`MizarCCL/MATRIX_2.lean`](https://github.com/catskillsresearch/MizarCCL/blob/410fe583f6d87deb2362c4717119eecb93cd03e1/MizarCCL/MATRIX_2.lean)
+- `optimization-numerical`: [`MizarCCL/NEWTON.lean`](https://github.com/catskillsresearch/MizarCCL/blob/410fe583f6d87deb2362c4717119eecb93cd03e1/MizarCCL/NEWTON.lean)

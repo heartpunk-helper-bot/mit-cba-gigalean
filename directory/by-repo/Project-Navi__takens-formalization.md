@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d05c1c0b20d916385059c8fbb9fd643bbaff0abf`
 - **Formal Proof Files:** `59` (out of `102` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Project-Navi__takens-formalization.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `632.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-10-01T13:47:23Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

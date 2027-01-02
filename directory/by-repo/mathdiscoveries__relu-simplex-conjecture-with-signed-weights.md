@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1501766c80f78e39563d5567b07e427ebc6902f1`
-- **Formal Proof Files:** `64` (out of `89` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `50f3c240559a3a46bd554b36ccde1c5767201e48`
+- **Formal Proof Files:** `64` (out of `90` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__relu-simplex-conjecture-with-signed-weights.jsonl.gz` (959 B)
-- **Upstream Git Size:** `469.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T17:10:22Z`
+- **Upstream Git Size:** `517.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-30T07:19:03Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A sharp simplex bound counting only positive weights in ReLU network compression.
 
 ## Agent Commands
@@ -32,11 +32,11 @@ python3 scripts/gigalean.py fetch mathdiscoveries/relu-simplex-conjecture-with-s
 
 ## Sample Module Links (Pinned SHA)
 
-- `optimization-numerical`: [`Challenge.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/1501766c80f78e39563d5567b07e427ebc6902f1/Challenge.lean)
-- `optimization-numerical`: [`ReluSimplexConjectureWithSignedWeights.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/1501766c80f78e39563d5567b07e427ebc6902f1/ReluSimplexConjectureWithSignedWeights.lean)
-- `optimization-numerical`: [`ReluSimplexConjectureWithSignedWeights/Affine.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/1501766c80f78e39563d5567b07e427ebc6902f1/ReluSimplexConjectureWithSignedWeights/Affine.lean)
-- `probability-statistics`: [`ReluSimplexConjectureWithSignedWeights/Concentration.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/1501766c80f78e39563d5567b07e427ebc6902f1/ReluSimplexConjectureWithSignedWeights/Concentration.lean)
-- `probability-statistics`: [`ReluSimplexConjectureWithSignedWeights/Gaussian.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/1501766c80f78e39563d5567b07e427ebc6902f1/ReluSimplexConjectureWithSignedWeights/Gaussian.lean)
-- `probability-statistics`: [`ReluSimplexConjectureWithSignedWeights/Regression.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/1501766c80f78e39563d5567b07e427ebc6902f1/ReluSimplexConjectureWithSignedWeights/Regression.lean)
-- `tensors-ml-gpu`: [`ReluSimplexConjectureWithSignedWeights/Kernel.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/1501766c80f78e39563d5567b07e427ebc6902f1/ReluSimplexConjectureWithSignedWeights/Kernel.lean)
-- `tensors-ml-gpu`: [`ReluSimplexConjectureWithSignedWeights/Tensor.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/1501766c80f78e39563d5567b07e427ebc6902f1/ReluSimplexConjectureWithSignedWeights/Tensor.lean)
+- `optimization-numerical`: [`Challenge.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/50f3c240559a3a46bd554b36ccde1c5767201e48/Challenge.lean)
+- `optimization-numerical`: [`ReluSimplexConjectureWithSignedWeights.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/50f3c240559a3a46bd554b36ccde1c5767201e48/ReluSimplexConjectureWithSignedWeights.lean)
+- `optimization-numerical`: [`ReluSimplexConjectureWithSignedWeights/Affine.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/50f3c240559a3a46bd554b36ccde1c5767201e48/ReluSimplexConjectureWithSignedWeights/Affine.lean)
+- `probability-statistics`: [`ReluSimplexConjectureWithSignedWeights/Concentration.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/50f3c240559a3a46bd554b36ccde1c5767201e48/ReluSimplexConjectureWithSignedWeights/Concentration.lean)
+- `probability-statistics`: [`ReluSimplexConjectureWithSignedWeights/Gaussian.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/50f3c240559a3a46bd554b36ccde1c5767201e48/ReluSimplexConjectureWithSignedWeights/Gaussian.lean)
+- `probability-statistics`: [`ReluSimplexConjectureWithSignedWeights/Regression.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/50f3c240559a3a46bd554b36ccde1c5767201e48/ReluSimplexConjectureWithSignedWeights/Regression.lean)
+- `tensors-ml-gpu`: [`ReluSimplexConjectureWithSignedWeights/Kernel.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/50f3c240559a3a46bd554b36ccde1c5767201e48/ReluSimplexConjectureWithSignedWeights/Kernel.lean)
+- `tensors-ml-gpu`: [`ReluSimplexConjectureWithSignedWeights/Tensor.lean`](https://github.com/mathdiscoveries/relu-simplex-conjecture-with-signed-weights/blob/50f3c240559a3a46bd554b36ccde1c5767201e48/ReluSimplexConjectureWithSignedWeights/Tensor.lean)

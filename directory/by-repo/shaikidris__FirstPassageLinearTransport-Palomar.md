@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `87` (out of `107` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/shaikidris__FirstPassageLinearTransport-Palomar.jsonl.gz` (1.2 KB)
 - **Upstream Git Size:** `433.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2026-12-02T06:38:00Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.0` | **Last Pushed:** `2027-01-01T23:16:09Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Polylogarithmic Descent for Almost All Collatz Orbits in Natural Density.
 
 ## Agent Commands

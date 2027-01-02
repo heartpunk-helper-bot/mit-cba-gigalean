@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `124` (out of `154` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hgoldstein95__basalt.jsonl.gz` (1.6 KB)
 - **Upstream Git Size:** `2.96 MB` | **Stars:** `10` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T22:04:28Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-31T13:20:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

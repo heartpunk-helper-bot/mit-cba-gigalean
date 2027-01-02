@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/hzyhhzy/column-ordinal-notations-hzy
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c661a684dab7905af3fdc3cc31ce1f1d77e7ade5`
-- **Formal Proof Files:** `1,357` (out of `3,906` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3653fb487cfce4c7da2ad4ea0ff5668dd1c81cbd`
+- **Formal Proof Files:** `1,357` (out of `3,936` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hzyhhzy__column-ordinal-notations-hzy.jsonl.gz` (14.2 KB)
 - **Upstream Git Size:** `52.74 MB` | **Stars:** `2` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T20:52:27Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-29T20:52:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,11 +34,11 @@ python3 scripts/gigalean.py fetch hzyhhzy/column-ordinal-notations-hzy --dest .c
 
 ## Sample Module Links (Pinned SHA)
 
-- `logic-foundations`: [`laver_table_lower_bounds/lower_endpoint_lean/K11/Bootstrap.lean`](https://github.com/hzyhhzy/column-ordinal-notations-hzy/blob/c661a684dab7905af3fdc3cc31ce1f1d77e7ade5/laver_table_lower_bounds/lower_endpoint_lean/K11/Bootstrap.lean)
-- `logic-foundations`: [`laver_table_lower_bounds/lower_endpoint_lean/K11/Core.lean`](https://github.com/hzyhhzy/column-ordinal-notations-hzy/blob/c661a684dab7905af3fdc3cc31ce1f1d77e7ade5/laver_table_lower_bounds/lower_endpoint_lean/K11/Core.lean)
-- `logic-foundations`: [`laver_table_lower_bounds/lower_endpoint_lean/K11/Counting.lean`](https://github.com/hzyhhzy/column-ordinal-notations-hzy/blob/c661a684dab7905af3fdc3cc31ce1f1d77e7ade5/laver_table_lower_bounds/lower_endpoint_lean/K11/Counting.lean)
-- `optimization-numerical`: [`research/zw-design/03-compact/ZW-h/regular/lean/Descent.lean`](https://github.com/hzyhhzy/column-ordinal-notations-hzy/blob/c661a684dab7905af3fdc3cc31ce1f1d77e7ade5/research/zw-design/03-compact/ZW-h/regular/lean/Descent.lean)
-- `optimization-numerical`: [`research/zw-design/04-variants/ZW-Delta/lean/DeltaDescent.lean`](https://github.com/hzyhhzy/column-ordinal-notations-hzy/blob/c661a684dab7905af3fdc3cc31ce1f1d77e7ade5/research/zw-design/04-variants/ZW-Delta/lean/DeltaDescent.lean)
-- `tactics-meta-infrastructure`: [`laver_table_lower_bounds/lean/LaverLowerBounds.lean`](https://github.com/hzyhhzy/column-ordinal-notations-hzy/blob/c661a684dab7905af3fdc3cc31ce1f1d77e7ade5/laver_table_lower_bounds/lean/LaverLowerBounds.lean)
-- `tactics-meta-infrastructure`: [`laver_table_lower_bounds/lean/LaverLowerBounds/BackgroundInvariant.lean`](https://github.com/hzyhhzy/column-ordinal-notations-hzy/blob/c661a684dab7905af3fdc3cc31ce1f1d77e7ade5/laver_table_lower_bounds/lean/LaverLowerBounds/BackgroundInvariant.lean)
-- `tactics-meta-infrastructure`: [`laver_table_lower_bounds/lean/LaverLowerBounds/BackgroundIteration.lean`](https://github.com/hzyhhzy/column-ordinal-notations-hzy/blob/c661a684dab7905af3fdc3cc31ce1f1d77e7ade5/laver_table_lower_bounds/lean/LaverLowerBounds/BackgroundIteration.lean)
+- `logic-foundations`: [`laver_table_lower_bounds/lower_endpoint_lean/K11/Bootstrap.lean`](https://github.com/hzyhhzy/column-ordinal-notations-hzy/blob/3653fb487cfce4c7da2ad4ea0ff5668dd1c81cbd/laver_table_lower_bounds/lower_endpoint_lean/K11/Bootstrap.lean)
+- `logic-foundations`: [`laver_table_lower_bounds/lower_endpoint_lean/K11/Core.lean`](https://github.com/hzyhhzy/column-ordinal-notations-hzy/blob/3653fb487cfce4c7da2ad4ea0ff5668dd1c81cbd/laver_table_lower_bounds/lower_endpoint_lean/K11/Core.lean)
+- `logic-foundations`: [`laver_table_lower_bounds/lower_endpoint_lean/K11/Counting.lean`](https://github.com/hzyhhzy/column-ordinal-notations-hzy/blob/3653fb487cfce4c7da2ad4ea0ff5668dd1c81cbd/laver_table_lower_bounds/lower_endpoint_lean/K11/Counting.lean)
+- `optimization-numerical`: [`research/zw-design/03-compact/ZW-h/regular/lean/Descent.lean`](https://github.com/hzyhhzy/column-ordinal-notations-hzy/blob/3653fb487cfce4c7da2ad4ea0ff5668dd1c81cbd/research/zw-design/03-compact/ZW-h/regular/lean/Descent.lean)
+- `optimization-numerical`: [`research/zw-design/04-variants/ZW-Delta/lean/DeltaDescent.lean`](https://github.com/hzyhhzy/column-ordinal-notations-hzy/blob/3653fb487cfce4c7da2ad4ea0ff5668dd1c81cbd/research/zw-design/04-variants/ZW-Delta/lean/DeltaDescent.lean)
+- `tactics-meta-infrastructure`: [`laver_table_lower_bounds/lean/LaverLowerBounds.lean`](https://github.com/hzyhhzy/column-ordinal-notations-hzy/blob/3653fb487cfce4c7da2ad4ea0ff5668dd1c81cbd/laver_table_lower_bounds/lean/LaverLowerBounds.lean)
+- `tactics-meta-infrastructure`: [`laver_table_lower_bounds/lean/LaverLowerBounds/BackgroundInvariant.lean`](https://github.com/hzyhhzy/column-ordinal-notations-hzy/blob/3653fb487cfce4c7da2ad4ea0ff5668dd1c81cbd/laver_table_lower_bounds/lean/LaverLowerBounds/BackgroundInvariant.lean)
+- `tactics-meta-infrastructure`: [`laver_table_lower_bounds/lean/LaverLowerBounds/BackgroundIteration.lean`](https://github.com/hzyhhzy/column-ordinal-notations-hzy/blob/3653fb487cfce4c7da2ad4ea0ff5668dd1c81cbd/laver_table_lower_bounds/lean/LaverLowerBounds/BackgroundIteration.lean)

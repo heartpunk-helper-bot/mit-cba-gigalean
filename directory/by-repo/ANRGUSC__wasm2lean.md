@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dcc55451859da36fc254bc8479abf9c200e5a23f`
 - **Formal Proof Files:** `260` (out of `2,894` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ANRGUSC__wasm2lean.jsonl.gz` (3.0 KB)
-- **Upstream Git Size:** `6.78 MB` | **Stars:** `1` | **License:** `BSD-3-Clause`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T05:41:59Z`
+- **Upstream Git Size:** `7.33 MB` | **Stars:** `1` | **License:** `BSD-3-Clause`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T21:43:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

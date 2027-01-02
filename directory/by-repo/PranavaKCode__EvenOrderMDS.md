@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e333be2f407d27de97dd8792b5c2c48b371992eb`
 - **Formal Proof Files:** `119` (out of `151` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PranavaKCode__EvenOrderMDS.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `480.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-20T10:35:50Z`
+- **Upstream Git Size:** `488.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T14:38:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The MDS conjecture over finite fields of even order.
 
 ## Agent Commands

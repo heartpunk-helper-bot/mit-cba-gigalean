@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Lean-Client/lean-amm
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `404885fb87c8d478d9f63cdc3acc03bb87bcdc68`
-- **Formal Proof Files:** `128` (out of `415` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `f47f126b7c4cf6c7257d5090c41986eef38f1f9b`
+- **Formal Proof Files:** `128` (out of `420` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Lean-Client__lean-amm.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `20.59 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-28T11:48:04Z`
+- **Upstream Git Size:** `20.77 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T18:40:14Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -39,13 +39,13 @@ python3 scripts/gigalean.py fetch Lean-Client/lean-amm --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`AmmSpec/Proofs/HashCheck.lean`](https://github.com/Lean-Client/lean-amm/blob/404885fb87c8d478d9f63cdc3acc03bb87bcdc68/AmmSpec/Proofs/HashCheck.lean)
-- `computer-science-verification`: [`verification/v2/Axioms.lean`](https://github.com/Lean-Client/lean-amm/blob/404885fb87c8d478d9f63cdc3acc03bb87bcdc68/verification/v2/Axioms.lean)
-- `computer-science-verification`: [`verification/v2/CheckCpiFrame.lean`](https://github.com/Lean-Client/lean-amm/blob/404885fb87c8d478d9f63cdc3acc03bb87bcdc68/verification/v2/CheckCpiFrame.lean)
-- `formalized-papers-general`: [`AmmProofs/Checks.lean`](https://github.com/Lean-Client/lean-amm/blob/404885fb87c8d478d9f63cdc3acc03bb87bcdc68/AmmProofs/Checks.lean)
-- `formalized-papers-general`: [`AmmProofs/Deployed.lean`](https://github.com/Lean-Client/lean-amm/blob/404885fb87c8d478d9f63cdc3acc03bb87bcdc68/AmmProofs/Deployed.lean)
-- `formalized-papers-general`: [`AmmProofs/Extensions.lean`](https://github.com/Lean-Client/lean-amm/blob/404885fb87c8d478d9f63cdc3acc03bb87bcdc68/AmmProofs/Extensions.lean)
-- `hardware-circuits-zk`: [`integrations/pipeline/Accounting.lean`](https://github.com/Lean-Client/lean-amm/blob/404885fb87c8d478d9f63cdc3acc03bb87bcdc68/integrations/pipeline/Accounting.lean)
-- `hardware-circuits-zk`: [`integrations/pipeline/Pipeline.lean`](https://github.com/Lean-Client/lean-amm/blob/404885fb87c8d478d9f63cdc3acc03bb87bcdc68/integrations/pipeline/Pipeline.lean)
-- `hardware-circuits-zk`: [`integrations/pipeline/Syscalls.lean`](https://github.com/Lean-Client/lean-amm/blob/404885fb87c8d478d9f63cdc3acc03bb87bcdc68/integrations/pipeline/Syscalls.lean)
-- `probability-statistics`: [`AmmSpec/Built/compiler_regression.lean`](https://github.com/Lean-Client/lean-amm/blob/404885fb87c8d478d9f63cdc3acc03bb87bcdc68/AmmSpec/Built/compiler_regression.lean)
+- `computer-science-verification`: [`AmmSpec/Proofs/HashCheck.lean`](https://github.com/Lean-Client/lean-amm/blob/f47f126b7c4cf6c7257d5090c41986eef38f1f9b/AmmSpec/Proofs/HashCheck.lean)
+- `computer-science-verification`: [`verification/v2/Axioms.lean`](https://github.com/Lean-Client/lean-amm/blob/f47f126b7c4cf6c7257d5090c41986eef38f1f9b/verification/v2/Axioms.lean)
+- `computer-science-verification`: [`verification/v2/CheckCpiFrame.lean`](https://github.com/Lean-Client/lean-amm/blob/f47f126b7c4cf6c7257d5090c41986eef38f1f9b/verification/v2/CheckCpiFrame.lean)
+- `formalized-papers-general`: [`AmmProofs/Checks.lean`](https://github.com/Lean-Client/lean-amm/blob/f47f126b7c4cf6c7257d5090c41986eef38f1f9b/AmmProofs/Checks.lean)
+- `formalized-papers-general`: [`AmmProofs/Deployed.lean`](https://github.com/Lean-Client/lean-amm/blob/f47f126b7c4cf6c7257d5090c41986eef38f1f9b/AmmProofs/Deployed.lean)
+- `formalized-papers-general`: [`AmmProofs/Extensions.lean`](https://github.com/Lean-Client/lean-amm/blob/f47f126b7c4cf6c7257d5090c41986eef38f1f9b/AmmProofs/Extensions.lean)
+- `hardware-circuits-zk`: [`integrations/pipeline/Accounting.lean`](https://github.com/Lean-Client/lean-amm/blob/f47f126b7c4cf6c7257d5090c41986eef38f1f9b/integrations/pipeline/Accounting.lean)
+- `hardware-circuits-zk`: [`integrations/pipeline/Pipeline.lean`](https://github.com/Lean-Client/lean-amm/blob/f47f126b7c4cf6c7257d5090c41986eef38f1f9b/integrations/pipeline/Pipeline.lean)
+- `hardware-circuits-zk`: [`integrations/pipeline/Syscalls.lean`](https://github.com/Lean-Client/lean-amm/blob/f47f126b7c4cf6c7257d5090c41986eef38f1f9b/integrations/pipeline/Syscalls.lean)
+- `probability-statistics`: [`AmmSpec/Built/compiler_regression.lean`](https://github.com/Lean-Client/lean-amm/blob/f47f126b7c4cf6c7257d5090c41986eef38f1f9b/AmmSpec/Built/compiler_regression.lean)

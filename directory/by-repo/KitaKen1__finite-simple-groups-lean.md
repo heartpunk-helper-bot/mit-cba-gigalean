@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7f09e33a9ceef6b59ce03e34cd4f0558c763e325`
 - **Formal Proof Files:** `4,016` (out of `4,118` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/KitaKen1__finite-simple-groups-lean.jsonl.gz` (27.5 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `9.96 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-08-06T13:45:43Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

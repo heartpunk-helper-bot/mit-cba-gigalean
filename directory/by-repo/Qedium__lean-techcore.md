@@ -2,9 +2,9 @@
 
 - **Upstream URL:** https://github.com/Qedium/lean-techcore
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3a645cc90d9c5224b65a56c62f0dce54cd9d2722`
-- **Formal Proof Files:** `10` (out of `41` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/Qedium__lean-techcore.jsonl.gz` (299 B)
+- **Pinned Commit (`main`):** `2d561aa482bd24639869046212a794caf4e53b18`
+- **Formal Proof Files:** `27` (out of `58` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/Qedium__lean-techcore.jsonl.gz` (606 B)
 - **Upstream Git Size:** `344.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-30T00:22:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
@@ -18,21 +18,41 @@ python3 scripts/gigalean.py fetch Qedium/lean-techcore --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`analysis`](../by-domain/analysis.md) | 7 |
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 3 |
+| [`analysis`](../by-domain/analysis.md) | 13 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 5 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 4 |
+| [`algebra`](../by-domain/algebra.md) | 1 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 1 |
+| [`linear-representation`](../by-domain/linear-representation.md) | 1 |
+| [`number-theory`](../by-domain/number-theory.md) | 1 |
+| [`probability-statistics`](../by-domain/probability-statistics.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `analysis` | `TechCore` | 7 |
-| `formalized-papers-general` | `TechCore` | 2 |
+| `analysis` | `TechCore` | 13 |
+| `formalized-papers-general` | `TechCore` | 4 |
+| `tactics-meta-infrastructure` | `TechCore` | 4 |
 | `formalized-papers-general` | `Root` | 1 |
+| `algebra` | `TechCore` | 1 |
+| `linear-representation` | `TechCore` | 1 |
+| `number-theory` | `TechCore` | 1 |
+| `probability-statistics` | `TechCore` | 1 |
+| `geometry-topology` | `TechCore` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`TechCore/Analysis/Nonstandard.lean`](https://github.com/Qedium/lean-techcore/blob/3a645cc90d9c5224b65a56c62f0dce54cd9d2722/TechCore/Analysis/Nonstandard.lean)
-- `analysis`: [`TechCore/Analysis/Nonstandard/Calculus.lean`](https://github.com/Qedium/lean-techcore/blob/3a645cc90d9c5224b65a56c62f0dce54cd9d2722/TechCore/Analysis/Nonstandard/Calculus.lean)
-- `analysis`: [`TechCore/Analysis/Nonstandard/Hypernat.lean`](https://github.com/Qedium/lean-techcore/blob/3a645cc90d9c5224b65a56c62f0dce54cd9d2722/TechCore/Analysis/Nonstandard/Hypernat.lean)
-- `formalized-papers-general`: [`TechCore.lean`](https://github.com/Qedium/lean-techcore/blob/3a645cc90d9c5224b65a56c62f0dce54cd9d2722/TechCore.lean)
-- `formalized-papers-general`: [`TechCore/Audit.lean`](https://github.com/Qedium/lean-techcore/blob/3a645cc90d9c5224b65a56c62f0dce54cd9d2722/TechCore/Audit.lean)
-- `formalized-papers-general`: [`TechCore/SpecCheck.lean`](https://github.com/Qedium/lean-techcore/blob/3a645cc90d9c5224b65a56c62f0dce54cd9d2722/TechCore/SpecCheck.lean)
+- `algebra`: [`TechCore/Algebra/Basic.lean`](https://github.com/Qedium/lean-techcore/blob/2d561aa482bd24639869046212a794caf4e53b18/TechCore/Algebra/Basic.lean)
+- `analysis`: [`TechCore/Analysis/ClassicalBridge.lean`](https://github.com/Qedium/lean-techcore/blob/2d561aa482bd24639869046212a794caf4e53b18/TechCore/Analysis/ClassicalBridge.lean)
+- `analysis`: [`TechCore/Analysis/Nonstandard.lean`](https://github.com/Qedium/lean-techcore/blob/2d561aa482bd24639869046212a794caf4e53b18/TechCore/Analysis/Nonstandard.lean)
+- `analysis`: [`TechCore/Analysis/Nonstandard/Calculus.lean`](https://github.com/Qedium/lean-techcore/blob/2d561aa482bd24639869046212a794caf4e53b18/TechCore/Analysis/Nonstandard/Calculus.lean)
+- `formalized-papers-general`: [`TechCore.lean`](https://github.com/Qedium/lean-techcore/blob/2d561aa482bd24639869046212a794caf4e53b18/TechCore.lean)
+- `formalized-papers-general`: [`TechCore/Audit.lean`](https://github.com/Qedium/lean-techcore/blob/2d561aa482bd24639869046212a794caf4e53b18/TechCore/Audit.lean)
+- `formalized-papers-general`: [`TechCore/SpecCheck.lean`](https://github.com/Qedium/lean-techcore/blob/2d561aa482bd24639869046212a794caf4e53b18/TechCore/SpecCheck.lean)
+- `geometry-topology`: [`TechCore/Topology/Metric.lean`](https://github.com/Qedium/lean-techcore/blob/2d561aa482bd24639869046212a794caf4e53b18/TechCore/Topology/Metric.lean)
+- `linear-representation`: [`TechCore/LinearAlgebra/Basic.lean`](https://github.com/Qedium/lean-techcore/blob/2d561aa482bd24639869046212a794caf4e53b18/TechCore/LinearAlgebra/Basic.lean)
+- `number-theory`: [`TechCore/NumberTheory/Basic.lean`](https://github.com/Qedium/lean-techcore/blob/2d561aa482bd24639869046212a794caf4e53b18/TechCore/NumberTheory/Basic.lean)
+- `probability-statistics`: [`TechCore/Probability/Finite.lean`](https://github.com/Qedium/lean-techcore/blob/2d561aa482bd24639869046212a794caf4e53b18/TechCore/Probability/Finite.lean)
+- `tactics-meta-infrastructure`: [`TechCore/Tactic/FieldSimp.lean`](https://github.com/Qedium/lean-techcore/blob/2d561aa482bd24639869046212a794caf4e53b18/TechCore/Tactic/FieldSimp.lean)
+- `tactics-meta-infrastructure`: [`TechCore/Tactic/Linarith.lean`](https://github.com/Qedium/lean-techcore/blob/2d561aa482bd24639869046212a794caf4e53b18/TechCore/Tactic/Linarith.lean)
+- `tactics-meta-infrastructure`: [`TechCore/Tactic/NormNum.lean`](https://github.com/Qedium/lean-techcore/blob/2d561aa482bd24639869046212a794caf4e53b18/TechCore/Tactic/NormNum.lean)

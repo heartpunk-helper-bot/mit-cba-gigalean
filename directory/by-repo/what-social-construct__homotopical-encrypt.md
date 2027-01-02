@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9a07dc9786a319efdfddca096df5cb3e145a08de`
 - **Formal Proof Files:** `594` (out of `1,072` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/what-social-construct__homotopical-encrypt.jsonl.gz` (7.1 KB)
-- **Upstream Git Size:** `29.48 MB` | **Stars:** `9` | **License:** `MIT`
+- **Upstream Git Size:** `29.48 MB` | **Stars:** `10` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T17:11:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

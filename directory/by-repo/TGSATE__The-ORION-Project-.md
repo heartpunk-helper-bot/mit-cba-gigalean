@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/TGSATE/The-ORION-Project-
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `06045cd6cb7bcae235ff20a83e0459d2c5cd84f5`
-- **Formal Proof Files:** `135` (out of `4,159` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `3d2845d7eb19bb581837e2292d91edf86d8c47f7`
+- **Formal Proof Files:** `135` (out of `4,161` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TGSATE__The-ORION-Project-.jsonl.gz` (2.4 KB)
-- **Upstream Git Size:** `501.18 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T22:16:17Z`
+- **Upstream Git Size:** `501.19 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0` | **Last Pushed:** `2027-01-02T00:49:06Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -37,12 +37,12 @@ python3 scripts/gigalean.py fetch TGSATE/The-ORION-Project- --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ORIONS-GATE/RequestProject/RoundTwelve/FieldCoreAndFieldSpace.lean`](https://github.com/TGSATE/The-ORION-Project-/blob/06045cd6cb7bcae235ff20a83e0459d2c5cd84f5/ORIONS-GATE/RequestProject/RoundTwelve/FieldCoreAndFieldSpace.lean)
-- `computer-science-verification`: [`ORIONS-GATE/RequestProject/Orion/Consensus.lean`](https://github.com/TGSATE/The-ORION-Project-/blob/06045cd6cb7bcae235ff20a83e0459d2c5cd84f5/ORIONS-GATE/RequestProject/Orion/Consensus.lean)
-- `formalized-papers-general`: [`ORIONS-GATE/RequestProject/Engine/GrokEngineMap.lean`](https://github.com/TGSATE/The-ORION-Project-/blob/06045cd6cb7bcae235ff20a83e0459d2c5cd84f5/ORIONS-GATE/RequestProject/Engine/GrokEngineMap.lean)
-- `formalized-papers-general`: [`ORIONS-GATE/RequestProject/Engine/OpenInquiries.lean`](https://github.com/TGSATE/The-ORION-Project-/blob/06045cd6cb7bcae235ff20a83e0459d2c5cd84f5/ORIONS-GATE/RequestProject/Engine/OpenInquiries.lean)
-- `formalized-papers-general`: [`ORIONS-GATE/RequestProject/Friction/Mechanics.lean`](https://github.com/TGSATE/The-ORION-Project-/blob/06045cd6cb7bcae235ff20a83e0459d2c5cd84f5/ORIONS-GATE/RequestProject/Friction/Mechanics.lean)
-- `information-game-theory`: [`ORIONS-GATE/RequestProject/Friction/Channel.lean`](https://github.com/TGSATE/The-ORION-Project-/blob/06045cd6cb7bcae235ff20a83e0459d2c5cd84f5/ORIONS-GATE/RequestProject/Friction/Channel.lean)
-- `linear-representation`: [`ORIONS-GATE/orion/r20/from_mike_fork/project-0f9b0981/RequestProject/Hub/RepresentationGrid.lean`](https://github.com/TGSATE/The-ORION-Project-/blob/06045cd6cb7bcae235ff20a83e0459d2c5cd84f5/ORIONS-GATE/orion/r20/from_mike_fork/project-0f9b0981/RequestProject/Hub/RepresentationGrid.lean)
-- `linear-representation`: [`ORIONS-GATE/orion/r20/from_mike_fork/project-0f9b0981/RequestProject/Submissions/BottCliffordCheck.lean`](https://github.com/TGSATE/The-ORION-Project-/blob/06045cd6cb7bcae235ff20a83e0459d2c5cd84f5/ORIONS-GATE/orion/r20/from_mike_fork/project-0f9b0981/RequestProject/Submissions/BottCliffordCheck.lean)
-- `number-theory`: [`ORIONS-GATE/RequestProject/RoundEleven/MonsterArithmeticEleven.lean`](https://github.com/TGSATE/The-ORION-Project-/blob/06045cd6cb7bcae235ff20a83e0459d2c5cd84f5/ORIONS-GATE/RequestProject/RoundEleven/MonsterArithmeticEleven.lean)
+- `algebra`: [`ORIONS-GATE/RequestProject/RoundTwelve/FieldCoreAndFieldSpace.lean`](https://github.com/TGSATE/The-ORION-Project-/blob/3d2845d7eb19bb581837e2292d91edf86d8c47f7/ORIONS-GATE/RequestProject/RoundTwelve/FieldCoreAndFieldSpace.lean)
+- `computer-science-verification`: [`ORIONS-GATE/RequestProject/Orion/Consensus.lean`](https://github.com/TGSATE/The-ORION-Project-/blob/3d2845d7eb19bb581837e2292d91edf86d8c47f7/ORIONS-GATE/RequestProject/Orion/Consensus.lean)
+- `formalized-papers-general`: [`ORIONS-GATE/RequestProject/Engine/GrokEngineMap.lean`](https://github.com/TGSATE/The-ORION-Project-/blob/3d2845d7eb19bb581837e2292d91edf86d8c47f7/ORIONS-GATE/RequestProject/Engine/GrokEngineMap.lean)
+- `formalized-papers-general`: [`ORIONS-GATE/RequestProject/Engine/OpenInquiries.lean`](https://github.com/TGSATE/The-ORION-Project-/blob/3d2845d7eb19bb581837e2292d91edf86d8c47f7/ORIONS-GATE/RequestProject/Engine/OpenInquiries.lean)
+- `formalized-papers-general`: [`ORIONS-GATE/RequestProject/Friction/Mechanics.lean`](https://github.com/TGSATE/The-ORION-Project-/blob/3d2845d7eb19bb581837e2292d91edf86d8c47f7/ORIONS-GATE/RequestProject/Friction/Mechanics.lean)
+- `information-game-theory`: [`ORIONS-GATE/RequestProject/Friction/Channel.lean`](https://github.com/TGSATE/The-ORION-Project-/blob/3d2845d7eb19bb581837e2292d91edf86d8c47f7/ORIONS-GATE/RequestProject/Friction/Channel.lean)
+- `linear-representation`: [`ORIONS-GATE/orion/r20/from_mike_fork/project-0f9b0981/RequestProject/Hub/RepresentationGrid.lean`](https://github.com/TGSATE/The-ORION-Project-/blob/3d2845d7eb19bb581837e2292d91edf86d8c47f7/ORIONS-GATE/orion/r20/from_mike_fork/project-0f9b0981/RequestProject/Hub/RepresentationGrid.lean)
+- `linear-representation`: [`ORIONS-GATE/orion/r20/from_mike_fork/project-0f9b0981/RequestProject/Submissions/BottCliffordCheck.lean`](https://github.com/TGSATE/The-ORION-Project-/blob/3d2845d7eb19bb581837e2292d91edf86d8c47f7/ORIONS-GATE/orion/r20/from_mike_fork/project-0f9b0981/RequestProject/Submissions/BottCliffordCheck.lean)
+- `number-theory`: [`ORIONS-GATE/RequestProject/RoundEleven/MonsterArithmeticEleven.lean`](https://github.com/TGSATE/The-ORION-Project-/blob/3d2845d7eb19bb581837e2292d91edf86d8c47f7/ORIONS-GATE/RequestProject/RoundEleven/MonsterArithmeticEleven.lean)

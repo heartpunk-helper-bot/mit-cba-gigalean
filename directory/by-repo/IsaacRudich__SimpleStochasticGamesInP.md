@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `444` (out of `466` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/IsaacRudich__SimpleStochasticGamesInP.jsonl.gz` (4.8 KB)
 - **Upstream Git Size:** `951.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-01T17:06:14Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T16:51:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — simple stochastic games in P.
 
 ## Agent Commands

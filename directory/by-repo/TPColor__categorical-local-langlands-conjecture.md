@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/TPColor/categorical-local-langlands-conjecture
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a101ce83fad1e895832c267b08b0d7f8a6397c01`
-- **Formal Proof Files:** `1` (out of `9` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `b354be21a312ef368361b4a28b579a536ad72756`
+- **Formal Proof Files:** `1` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TPColor__categorical-local-langlands-conjecture.jsonl.gz` (180 B)
-- **Upstream Git Size:** `2.48 MB` | **Stars:** `2` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-29T23:39:32Z`
+- **Upstream Git Size:** `15.11 MB` | **Stars:** `10` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-01T21:10:36Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,4 +27,4 @@ python3 scripts/gigalean.py fetch TPColor/categorical-local-langlands-conjecture
 
 ## Sample Module Links (Pinned SHA)
 
-- `number-theory`: [`PGL2_counterexample/PGL2AtTwo.lean`](https://github.com/TPColor/categorical-local-langlands-conjecture/blob/a101ce83fad1e895832c267b08b0d7f8a6397c01/PGL2_counterexample/PGL2AtTwo.lean)
+- `number-theory`: [`PGL2_counterexample/PGL2AtTwo.lean`](https://github.com/TPColor/categorical-local-langlands-conjecture/blob/b354be21a312ef368361b4a28b579a536ad72756/PGL2_counterexample/PGL2AtTwo.lean)

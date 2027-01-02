@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7d0ede82c54c0c0eec30a3c6408d187b0adbaa3c`
 - **Formal Proof Files:** `190` (out of `972` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tachyon-zcash__ragu.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `19.43 MB` | **Stars:** `65` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-04T23:27:58Z`
+- **Upstream Git Size:** `19.46 MB` | **Stars:** `66` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T00:47:09Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lean-toolchain leanprover/lean4).
 
 ## Agent Commands

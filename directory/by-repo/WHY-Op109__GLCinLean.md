@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/WHY-Op109/GLCinLean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `99877aa4f9c26bab20be78de03f8287d3078c4e9`
+- **Pinned Commit (`main`):** `4e5afa52d479a23eb6d52bdfb6d0490f02fcaf46`
 - **Formal Proof Files:** `31` (out of `425` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/WHY-Op109__GLCinLean.jsonl.gz` (795 B)
-- **Upstream Git Size:** `7.34 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-29T22:07:27Z`
+- **Upstream Git Size:** `7.36 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-30T03:10:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -35,14 +35,14 @@ python3 scripts/gigalean.py fetch WHY-Op109/GLCinLean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`GLCinLean/RingTheory/KoszulComplex/MvPolynomial.lean`](https://github.com/WHY-Op109/GLCinLean/blob/99877aa4f9c26bab20be78de03f8287d3078c4e9/GLCinLean/RingTheory/KoszulComplex/MvPolynomial.lean)
-- `algebra`: [`GLCinLean/RingTheory/KoszulComplex/ProjectiveResolution.lean`](https://github.com/WHY-Op109/GLCinLean/blob/99877aa4f9c26bab20be78de03f8287d3078c4e9/GLCinLean/RingTheory/KoszulComplex/ProjectiveResolution.lean)
-- `algebraic-geometry`: [`GLCinLean/AlgebraicGeometry/Curves/ProjectiveLine.lean`](https://github.com/WHY-Op109/GLCinLean/blob/99877aa4f9c26bab20be78de03f8287d3078c4e9/GLCinLean/AlgebraicGeometry/Curves/ProjectiveLine.lean)
-- `algebraic-geometry`: [`GLCinLean/AlgebraicGeometry/Curves/Theta.lean`](https://github.com/WHY-Op109/GLCinLean/blob/99877aa4f9c26bab20be78de03f8287d3078c4e9/GLCinLean/AlgebraicGeometry/Curves/Theta.lean)
-- `algebraic-geometry`: [`GLCinLean/AlgebraicGeometry/GroupActions/GradedAttractor.lean`](https://github.com/WHY-Op109/GLCinLean/blob/99877aa4f9c26bab20be78de03f8287d3078c4e9/GLCinLean/AlgebraicGeometry/GroupActions/GradedAttractor.lean)
-- `category-theory`: [`GLCinLean/CategoryTheory/Abelian/LeftDerived.lean`](https://github.com/WHY-Op109/GLCinLean/blob/99877aa4f9c26bab20be78de03f8287d3078c4e9/GLCinLean/CategoryTheory/Abelian/LeftDerived.lean)
-- `category-theory`: [`GLCinLean/CategoryTheory/Monoidal/Functor.lean`](https://github.com/WHY-Op109/GLCinLean/blob/99877aa4f9c26bab20be78de03f8287d3078c4e9/GLCinLean/CategoryTheory/Monoidal/Functor.lean)
-- `category-theory`: [`GLCinLean/CategoryTheory/Monoidal/InvertibleObject.lean`](https://github.com/WHY-Op109/GLCinLean/blob/99877aa4f9c26bab20be78de03f8287d3078c4e9/GLCinLean/CategoryTheory/Monoidal/InvertibleObject.lean)
-- `formalized-papers-general`: [`GLCinLean.lean`](https://github.com/WHY-Op109/GLCinLean/blob/99877aa4f9c26bab20be78de03f8287d3078c4e9/GLCinLean.lean)
-- `formalized-papers-general`: [`GLCinLean/Counterexamples/CompactGeneration.lean`](https://github.com/WHY-Op109/GLCinLean/blob/99877aa4f9c26bab20be78de03f8287d3078c4e9/GLCinLean/Counterexamples/CompactGeneration.lean)
-- `formalized-papers-general`: [`GLCinLean/Counterexamples/ConradRGS.lean`](https://github.com/WHY-Op109/GLCinLean/blob/99877aa4f9c26bab20be78de03f8287d3078c4e9/GLCinLean/Counterexamples/ConradRGS.lean)
+- `algebra`: [`GLCinLean/RingTheory/KoszulComplex/MvPolynomial.lean`](https://github.com/WHY-Op109/GLCinLean/blob/4e5afa52d479a23eb6d52bdfb6d0490f02fcaf46/GLCinLean/RingTheory/KoszulComplex/MvPolynomial.lean)
+- `algebra`: [`GLCinLean/RingTheory/KoszulComplex/ProjectiveResolution.lean`](https://github.com/WHY-Op109/GLCinLean/blob/4e5afa52d479a23eb6d52bdfb6d0490f02fcaf46/GLCinLean/RingTheory/KoszulComplex/ProjectiveResolution.lean)
+- `algebraic-geometry`: [`GLCinLean/AlgebraicGeometry/Curves/ProjectiveLine.lean`](https://github.com/WHY-Op109/GLCinLean/blob/4e5afa52d479a23eb6d52bdfb6d0490f02fcaf46/GLCinLean/AlgebraicGeometry/Curves/ProjectiveLine.lean)
+- `algebraic-geometry`: [`GLCinLean/AlgebraicGeometry/Curves/Theta.lean`](https://github.com/WHY-Op109/GLCinLean/blob/4e5afa52d479a23eb6d52bdfb6d0490f02fcaf46/GLCinLean/AlgebraicGeometry/Curves/Theta.lean)
+- `algebraic-geometry`: [`GLCinLean/AlgebraicGeometry/GroupActions/GradedAttractor.lean`](https://github.com/WHY-Op109/GLCinLean/blob/4e5afa52d479a23eb6d52bdfb6d0490f02fcaf46/GLCinLean/AlgebraicGeometry/GroupActions/GradedAttractor.lean)
+- `category-theory`: [`GLCinLean/CategoryTheory/Abelian/LeftDerived.lean`](https://github.com/WHY-Op109/GLCinLean/blob/4e5afa52d479a23eb6d52bdfb6d0490f02fcaf46/GLCinLean/CategoryTheory/Abelian/LeftDerived.lean)
+- `category-theory`: [`GLCinLean/CategoryTheory/Monoidal/Functor.lean`](https://github.com/WHY-Op109/GLCinLean/blob/4e5afa52d479a23eb6d52bdfb6d0490f02fcaf46/GLCinLean/CategoryTheory/Monoidal/Functor.lean)
+- `category-theory`: [`GLCinLean/CategoryTheory/Monoidal/InvertibleObject.lean`](https://github.com/WHY-Op109/GLCinLean/blob/4e5afa52d479a23eb6d52bdfb6d0490f02fcaf46/GLCinLean/CategoryTheory/Monoidal/InvertibleObject.lean)
+- `formalized-papers-general`: [`GLCinLean.lean`](https://github.com/WHY-Op109/GLCinLean/blob/4e5afa52d479a23eb6d52bdfb6d0490f02fcaf46/GLCinLean.lean)
+- `formalized-papers-general`: [`GLCinLean/Counterexamples/CompactGeneration.lean`](https://github.com/WHY-Op109/GLCinLean/blob/4e5afa52d479a23eb6d52bdfb6d0490f02fcaf46/GLCinLean/Counterexamples/CompactGeneration.lean)
+- `formalized-papers-general`: [`GLCinLean/Counterexamples/ConradRGS.lean`](https://github.com/WHY-Op109/GLCinLean/blob/4e5afa52d479a23eb6d52bdfb6d0490f02fcaf46/GLCinLean/Counterexamples/ConradRGS.lean)

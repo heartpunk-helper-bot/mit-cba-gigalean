@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `91f9b8fece62d2c2635dccb4c7eed9db11966581`
+- **Pinned Commit (`main`):** `bbf232f321ce208928b3cb0e8df558a4137db294`
 - **Formal Proof Files:** `107` (out of `131` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DICTOR-Master__heptahedra-carbon-cages-lean.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `1.32 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-24T14:27:02Z`
+- **Upstream Git Size:** `1.35 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T12:46:30Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The DICTO Heptahedra: every tetrahedron cut at three corners by a third tiles space.
 
 ## Agent Commands
@@ -38,15 +38,15 @@ python3 scripts/gigalean.py fetch DICTOR-Master/heptahedra-carbon-cages-lean --d
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`vendor/eulers-gem/EulersGem/EulerPoincare.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/91f9b8fece62d2c2635dccb4c7eed9db11966581/vendor/eulers-gem/EulersGem/EulerPoincare.lean)
-- `combinatorics`: [`Challenge.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/91f9b8fece62d2c2635dccb4c7eed9db11966581/Challenge.lean)
-- `combinatorics`: [`DictoHeptahedra.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/91f9b8fece62d2c2635dccb4c7eed9db11966581/DictoHeptahedra.lean)
-- `combinatorics`: [`DictoHeptahedra/AllSkins.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/91f9b8fece62d2c2635dccb4c7eed9db11966581/DictoHeptahedra/AllSkins.lean)
-- `geometry-topology`: [`vendor/euler-polyhedron/EulerPolyhedron.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/91f9b8fece62d2c2635dccb4c7eed9db11966581/vendor/euler-polyhedron/EulerPolyhedron.lean)
-- `geometry-topology`: [`vendor/euler-polyhedron/EulerPolyhedron/Elimination.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/91f9b8fece62d2c2635dccb4c7eed9db11966581/vendor/euler-polyhedron/EulerPolyhedron/Elimination.lean)
-- `geometry-topology`: [`vendor/euler-polyhedron/EulerPolyhedron/Halfspaces.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/91f9b8fece62d2c2635dccb4c7eed9db11966581/vendor/euler-polyhedron/EulerPolyhedron/Halfspaces.lean)
-- `measure-dynamics`: [`DictoHeptahedra/Fractal.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/91f9b8fece62d2c2635dccb4c7eed9db11966581/DictoHeptahedra/Fractal.lean)
-- `measure-dynamics`: [`DictoHeptahedra/FractalDim.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/91f9b8fece62d2c2635dccb4c7eed9db11966581/DictoHeptahedra/FractalDim.lean)
-- `optimization-numerical`: [`DictoHeptahedra/Canon/Dehn4Simplex.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/91f9b8fece62d2c2635dccb4c7eed9db11966581/DictoHeptahedra/Canon/Dehn4Simplex.lean)
-- `optimization-numerical`: [`DictoHeptahedra/ConvexFan.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/91f9b8fece62d2c2635dccb4c7eed9db11966581/DictoHeptahedra/ConvexFan.lean)
-- `optimization-numerical`: [`DictoHeptahedra/ConvexFanDiag.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/91f9b8fece62d2c2635dccb4c7eed9db11966581/DictoHeptahedra/ConvexFanDiag.lean)
+- `analysis`: [`vendor/eulers-gem/EulersGem/EulerPoincare.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/bbf232f321ce208928b3cb0e8df558a4137db294/vendor/eulers-gem/EulersGem/EulerPoincare.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/bbf232f321ce208928b3cb0e8df558a4137db294/Challenge.lean)
+- `combinatorics`: [`DictoHeptahedra.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/bbf232f321ce208928b3cb0e8df558a4137db294/DictoHeptahedra.lean)
+- `combinatorics`: [`DictoHeptahedra/AllSkins.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/bbf232f321ce208928b3cb0e8df558a4137db294/DictoHeptahedra/AllSkins.lean)
+- `geometry-topology`: [`vendor/euler-polyhedron/EulerPolyhedron.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/bbf232f321ce208928b3cb0e8df558a4137db294/vendor/euler-polyhedron/EulerPolyhedron.lean)
+- `geometry-topology`: [`vendor/euler-polyhedron/EulerPolyhedron/Elimination.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/bbf232f321ce208928b3cb0e8df558a4137db294/vendor/euler-polyhedron/EulerPolyhedron/Elimination.lean)
+- `geometry-topology`: [`vendor/euler-polyhedron/EulerPolyhedron/Halfspaces.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/bbf232f321ce208928b3cb0e8df558a4137db294/vendor/euler-polyhedron/EulerPolyhedron/Halfspaces.lean)
+- `measure-dynamics`: [`DictoHeptahedra/Fractal.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/bbf232f321ce208928b3cb0e8df558a4137db294/DictoHeptahedra/Fractal.lean)
+- `measure-dynamics`: [`DictoHeptahedra/FractalDim.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/bbf232f321ce208928b3cb0e8df558a4137db294/DictoHeptahedra/FractalDim.lean)
+- `optimization-numerical`: [`DictoHeptahedra/Canon/Dehn4Simplex.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/bbf232f321ce208928b3cb0e8df558a4137db294/DictoHeptahedra/Canon/Dehn4Simplex.lean)
+- `optimization-numerical`: [`DictoHeptahedra/ConvexFan.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/bbf232f321ce208928b3cb0e8df558a4137db294/DictoHeptahedra/ConvexFan.lean)
+- `optimization-numerical`: [`DictoHeptahedra/ConvexFanDiag.lean`](https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean/blob/bbf232f321ce208928b3cb0e8df558a4137db294/DictoHeptahedra/ConvexFanDiag.lean)

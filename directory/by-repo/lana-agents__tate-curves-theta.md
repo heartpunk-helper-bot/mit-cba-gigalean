@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `811ebd3a4cf08940aeccdb51ede5c84c8b2a4c2f`
 - **Formal Proof Files:** `79` (out of `95` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lana-agents__tate-curves-theta.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `614.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-22T14:21:54Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via AnabLab/section-conjecture.
 
 ## Agent Commands
