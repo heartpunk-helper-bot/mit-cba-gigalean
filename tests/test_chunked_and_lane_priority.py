@@ -146,6 +146,32 @@ def test_queue_giant_project_tiering_and_max_lane_and_max_files_filters(
     assert body["max_project_files"] == 5
     assert [x["repo"] for x in body["queue"]] == ["org/hot_small", "org/core_small", "org/comm_small"]
 
+    # Targeted only_repo/only_project_root filters BEFORE sorting & limit truncation so Lane 3 giants
+    # are never dropped behind thousands of higher-priority projects even when limit=1.
+    q_only = select_unverified_t0_work_queue(
+        t3_db,
+        t0_db,
+        analytics_db_path=analytics_db,
+        repos_json_path=repos_json,
+        limit=1,
+        only_repo="ORG/COMM_LARGE",
+        only_project_root=".",
+    )
+    assert [x["repo"] for x in q_only] == ["org/comm_large"]
+    assert select_unverified_t0_work_queue(
+        t3_db,
+        t0_db,
+        analytics_db_path=analytics_db,
+        repos_json_path=repos_json,
+        limit=1,
+        only_repo="org/comm_large",
+        only_project_root="nonexistent/subproj",
+    ) == []
+
+    st2, body2 = _run_asgi_get(app, "/api/v1/t0/queue", "limit=1&repo=org/comm_large&project_root=.")
+    assert st2 == 200
+    assert [x["repo"] for x in body2["queue"]] == ["org/comm_large"]
+
 
 def test_lane2_chunked_topological_build_partial_timeout_avoids_unattempted_flood(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch

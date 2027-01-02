@@ -2051,11 +2051,11 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                             and (only_pr_norm is None or str(it.get("project_root") or "").strip("/") == only_pr_norm)
                         ]
                         if not matched and len(cands) >= 5000:
-                            full_q = select_unverified_t0_work_queue(
+                            matched = select_unverified_t0_work_queue(
                                 t3_p,
                                 t0_p,
                                 analytics_db_path=resolve_analytics_db_path(runtime.repo_root),
-                                limit=200000,
+                                limit=max(limit_c, 5000),
                                 min_unverified_files=1,
                                 toolchain=tc_c,
                                 prefer_warmed_pools=pref_warm_c,
@@ -2065,14 +2065,10 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                                 max_priority_lane=mpl_c,
                                 min_project_files=minf_c,
                                 max_project_files=maxf_c,
+                                only_repo=only_repo_c,
+                                only_project_root=only_pr_norm,
                                 skip_failed_same_sha=skip_failed_c,
                             )
-                            matched = [
-                                it
-                                for it in full_q
-                                if str(it.get("repo") or "").lower() == only_repo_c.lower()
-                                and (only_pr_norm is None or str(it.get("project_root") or "").strip("/") == only_pr_norm)
-                            ]
                         cands = matched
                         if include_streaming_c:
                             return cands[:limit_c]
@@ -3005,11 +3001,11 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                     def _scan_full_queue_for_repo() -> list[dict[str, Any]]:
                         t3_p = resolve_t3_db_path(runtime.repo_root)
                         t0_p = resolve_t0_receipts_db_path(runtime.repo_root, t3_db_path=t3_p)
-                        full_q = select_unverified_t0_work_queue(
+                        return select_unverified_t0_work_queue(
                             t3_p,
                             t0_p,
                             analytics_db_path=resolve_analytics_db_path(runtime.repo_root),
-                            limit=200000,
+                            limit=max(limit_q, 5000),
                             min_unverified_files=min_unv,
                             toolchain=tc_filter,
                             prefer_warmed_pools=pref_warm,
@@ -3019,14 +3015,10 @@ def create_asgi_app(repo_root: Path | str = REPO_ROOT, mirror_root: str | None =
                             max_priority_lane=max_priority_lane_q,
                             min_project_files=min_project_files_q,
                             max_project_files=max_project_files_q,
+                            only_repo=only_repo_q,
+                            only_project_root=only_pr_q,
                             skip_failed_same_sha=skip_failed_q,
                         )
-                        return [
-                            it
-                            for it in full_q
-                            if str(it.get("repo") or "").lower() == only_repo_q.lower()
-                            and (only_pr_q is None or str(it.get("project_root") or "").strip("/") == only_pr_q)
-                        ]
 
                     matched_q = await asyncio.to_thread(_scan_full_queue_for_repo)
                 queue = matched_q[:limit_q]

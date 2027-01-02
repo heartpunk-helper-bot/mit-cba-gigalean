@@ -4005,6 +4005,8 @@ def select_unverified_t0_work_queue(
     max_priority_lane: int | None = None,
     min_project_files: int | None = None,
     max_project_files: int | None = None,
+    only_repo: str | None = None,
+    only_project_root: str | None = None,
     skip_failed_same_sha: bool = True,
     failed_retry_hours: float | None = None,
 ) -> list[dict[str, Any]]:
@@ -4134,6 +4136,12 @@ def select_unverified_t0_work_queue(
         tc_filter = toolchain.strip() if toolchain else None
         min_pf = int(min_project_files) if (min_project_files is not None and int(min_project_files) > 0) else None
         max_pf = int(max_project_files) if (max_project_files is not None and int(max_project_files) > 0) else None
+        only_repo_norm = only_repo.strip().lower() if (only_repo and only_repo.strip()) else None
+        only_pr_norm = (
+            ("" if only_project_root.strip() == "." else only_project_root.strip("/"))
+            if only_project_root is not None
+            else None
+        )
 
         # Rank projects:
         #   1. 4-lane priority (hot search hits -> verified_core/curated/papers -> small repos -> large)
@@ -4160,6 +4168,10 @@ def select_unverified_t0_work_queue(
             is_mathlib_free,
             affinity_key,
         ) in t3_snap.eligible_projects:
+            if only_repo_norm is not None and repo_name.lower() != only_repo_norm:
+                continue
+            if only_pr_norm is not None and proj_root.strip("/") != only_pr_norm:
+                continue
             if elig_files < eff_min_unv:
                 continue
             if tc_filter is not None and tc != tc_filter:
@@ -4266,7 +4278,7 @@ def select_unverified_t0_work_queue(
             if idx < 0 or idx >= eff_shards:
                 return []
             items = assign_queue_shards(items, eff_shards)[idx]
-        return items[: max(1, min(int(limit), 5000))]
+        return items[: max(1, min(int(limit), 200000))]
     finally:
         conn.close()
 
