@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `14` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/adii800__krohn-rhodes-lean.jsonl.gz` (383 B)
 - **Upstream Git Size:** `103.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-01T12:58:23Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T12:52:26Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Krohn–Rhodes decomposition of finite monoids into aperiodic and simple-group factors.
 
 ## Agent Commands

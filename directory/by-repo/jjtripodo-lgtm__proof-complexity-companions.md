@@ -1,13 +1,13 @@
 # jjtripodo-lgtm/proof-complexity-companions
 
 - **Upstream URL:** https://github.com/jjtripodo-lgtm/proof-complexity-companions
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `54a92c39f32701a4d45aa2b6324afbc5ba77f3f0`
 - **Formal Proof Files:** `92` (out of `103` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__proof-complexity-companions.jsonl.gz` (1.2 KB)
 - **Upstream Git Size:** `231.0 KB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-01T05:05:52Z`
-- **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A coefficient-mass separation for the pigeonhole principle.
+- **Notes:** John Tripodo (hexagon:2611.01187v1): Pigeonhole refutations and coefficient mass — proof complexity companions in Lean 4 (MIT).
 
 ## Agent Commands
 ```bash

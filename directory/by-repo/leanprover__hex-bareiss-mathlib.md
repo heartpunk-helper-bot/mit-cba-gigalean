@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a1cdd952d203cf8846b08a146a7dc0fef73c8c9b`
 - **Formal Proof Files:** `5` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__hex-bareiss-mathlib.jsonl.gz` (236 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `172.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-17T18:21:56Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via AnabLab/section-conjecture.
 
 ## Agent Commands

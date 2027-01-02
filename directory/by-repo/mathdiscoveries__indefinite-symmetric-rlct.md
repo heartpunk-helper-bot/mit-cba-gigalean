@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/indefinite-symmetric-rlct
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `1b5150fadb54f9ded30ac372d145ec651006f250`
+- **Pinned Commit (`main`):** `33528453c1441eab9bf841d78cf315a4cee20bd4`
 - **Formal Proof Files:** `14` (out of `37` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__indefinite-symmetric-rlct.jsonl.gz` (372 B)
 - **Upstream Git Size:** `351.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch mathdiscoveries/indefinite-symmetric-rlct --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`IndefiniteSymmetricRlct/LinearAlgebra.lean`](https://github.com/mathdiscoveries/indefinite-symmetric-rlct/blob/1b5150fadb54f9ded30ac372d145ec651006f250/IndefiniteSymmetricRlct/LinearAlgebra.lean)
-- `linear-representation`: [`Challenge.lean`](https://github.com/mathdiscoveries/indefinite-symmetric-rlct/blob/1b5150fadb54f9ded30ac372d145ec651006f250/Challenge.lean)
-- `linear-representation`: [`IndefiniteSymmetricRlct.lean`](https://github.com/mathdiscoveries/indefinite-symmetric-rlct/blob/1b5150fadb54f9ded30ac372d145ec651006f250/IndefiniteSymmetricRlct.lean)
-- `linear-representation`: [`IndefiniteSymmetricRlct/Corollaries.lean`](https://github.com/mathdiscoveries/indefinite-symmetric-rlct/blob/1b5150fadb54f9ded30ac372d145ec651006f250/IndefiniteSymmetricRlct/Corollaries.lean)
+- `algebra`: [`IndefiniteSymmetricRlct/LinearAlgebra.lean`](https://github.com/mathdiscoveries/indefinite-symmetric-rlct/blob/33528453c1441eab9bf841d78cf315a4cee20bd4/IndefiniteSymmetricRlct/LinearAlgebra.lean)
+- `linear-representation`: [`Challenge.lean`](https://github.com/mathdiscoveries/indefinite-symmetric-rlct/blob/33528453c1441eab9bf841d78cf315a4cee20bd4/Challenge.lean)
+- `linear-representation`: [`IndefiniteSymmetricRlct.lean`](https://github.com/mathdiscoveries/indefinite-symmetric-rlct/blob/33528453c1441eab9bf841d78cf315a4cee20bd4/IndefiniteSymmetricRlct.lean)
+- `linear-representation`: [`IndefiniteSymmetricRlct/Corollaries.lean`](https://github.com/mathdiscoveries/indefinite-symmetric-rlct/blob/33528453c1441eab9bf841d78cf315a4cee20bd4/IndefiniteSymmetricRlct/Corollaries.lean)

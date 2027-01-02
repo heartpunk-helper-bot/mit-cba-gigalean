@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DICTOR-Master/hecatogdoecontahedron-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5964ed46dd0e92d0465540df5479d48be4ae77af`
+- **Pinned Commit (`main`):** `a7d616b6d31b5e3b9910128d2a1cd24467d45443`
 - **Formal Proof Files:** `29` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DICTOR-Master__hecatogdoecontahedron-lean.jsonl.gz` (463 B)
-- **Upstream Git Size:** `710.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-22T09:33:50Z`
+- **Upstream Git Size:** `729.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T12:46:47Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The DICTO Hecatogdoecontahedron: the Hecatodihedron and the Ogdoecontahedron as one self-dual compound.
 
 ## Agent Commands
@@ -30,6 +30,6 @@ python3 scripts/gigalean.py fetch DICTOR-Master/hecatogdoecontahedron-lean --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/DICTOR-Master/hecatogdoecontahedron-lean/blob/5964ed46dd0e92d0465540df5479d48be4ae77af/Challenge.lean)
-- `formalized-papers-general`: [`DictoHeptahedra/ZPhi.lean`](https://github.com/DICTOR-Master/hecatogdoecontahedron-lean/blob/5964ed46dd0e92d0465540df5479d48be4ae77af/DictoHeptahedra/ZPhi.lean)
-- `formalized-papers-general`: [`DictoNesting/Basic.lean`](https://github.com/DICTOR-Master/hecatogdoecontahedron-lean/blob/5964ed46dd0e92d0465540df5479d48be4ae77af/DictoNesting/Basic.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/DICTOR-Master/hecatogdoecontahedron-lean/blob/a7d616b6d31b5e3b9910128d2a1cd24467d45443/Challenge.lean)
+- `formalized-papers-general`: [`DictoHeptahedra/ZPhi.lean`](https://github.com/DICTOR-Master/hecatogdoecontahedron-lean/blob/a7d616b6d31b5e3b9910128d2a1cd24467d45443/DictoHeptahedra/ZPhi.lean)
+- `formalized-papers-general`: [`DictoNesting/Basic.lean`](https://github.com/DICTOR-Master/hecatogdoecontahedron-lean/blob/a7d616b6d31b5e3b9910128d2a1cd24467d45443/DictoNesting/Basic.lean)

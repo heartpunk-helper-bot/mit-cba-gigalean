@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d6b1209a6b9e0348136cac1a11edda5a0b6bbba4`
 - **Formal Proof Files:** `4` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ahmedmalaa__conformal-metalearners-lean.jsonl.gz` (246 B)
-- **Upstream Git Size:** `144.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-29T20:04:31Z`
+- **Upstream Git Size:** `145.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T02:13:30Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Conformal meta-learners for predictive inference of individual treatment effects — selected Lean results.
 
 ## Agent Commands

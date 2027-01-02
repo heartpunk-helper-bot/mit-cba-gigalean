@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ProjectThreefold/ErdosStrausMordell
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d038f8ae3275fec6eebbee23a44b111c9c81411e`
+- **Pinned Commit (`main`):** `47607c031a904405fa0744bec2dda5bb5f35f70b`
 - **Formal Proof Files:** `4` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ProjectThreefold__ErdosStrausMordell.jsonl.gz` (221 B)
-- **Upstream Git Size:** `71.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-23T03:13:24Z`
+- **Upstream Git Size:** `82.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T06:45:12Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős–Straus outside Mordell's six congruence classes mod 840.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch ProjectThreefold/ErdosStrausMordell --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`ErdosStrausMordell.lean`](https://github.com/ProjectThreefold/ErdosStrausMordell/blob/d038f8ae3275fec6eebbee23a44b111c9c81411e/ErdosStrausMordell.lean)
-- `combinatorics`: [`ErdosStrausMordell/Basic.lean`](https://github.com/ProjectThreefold/ErdosStrausMordell/blob/d038f8ae3275fec6eebbee23a44b111c9c81411e/ErdosStrausMordell/Basic.lean)
-- `number-theory`: [`Challenge.lean`](https://github.com/ProjectThreefold/ErdosStrausMordell/blob/d038f8ae3275fec6eebbee23a44b111c9c81411e/Challenge.lean)
-- `number-theory`: [`Solution.lean`](https://github.com/ProjectThreefold/ErdosStrausMordell/blob/d038f8ae3275fec6eebbee23a44b111c9c81411e/Solution.lean)
+- `combinatorics`: [`ErdosStrausMordell.lean`](https://github.com/ProjectThreefold/ErdosStrausMordell/blob/47607c031a904405fa0744bec2dda5bb5f35f70b/ErdosStrausMordell.lean)
+- `combinatorics`: [`ErdosStrausMordell/Basic.lean`](https://github.com/ProjectThreefold/ErdosStrausMordell/blob/47607c031a904405fa0744bec2dda5bb5f35f70b/ErdosStrausMordell/Basic.lean)
+- `number-theory`: [`Challenge.lean`](https://github.com/ProjectThreefold/ErdosStrausMordell/blob/47607c031a904405fa0744bec2dda5bb5f35f70b/Challenge.lean)
+- `number-theory`: [`Solution.lean`](https://github.com/ProjectThreefold/ErdosStrausMordell/blob/47607c031a904405fa0744bec2dda5bb5f35f70b/Solution.lean)

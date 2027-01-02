@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/foldablezombie/REA-math
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `76b5f45e90f4b75f9a42c2baa11e2ffaf8b81371`
-- **Formal Proof Files:** `136` (out of `1,162` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `07b4d4ecf1f931484f8bcf3e8b75caec99213974`
+- **Formal Proof Files:** `136` (out of `1,175` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/foldablezombie__REA-math.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `14.14 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T11:50:10Z`
+- **Upstream Git Size:** `14.43 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-31T06:57:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -30,8 +30,8 @@ python3 scripts/gigalean.py fetch foldablezombie/REA-math --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`examples/order/Bridge.lean`](https://github.com/foldablezombie/REA-math/blob/76b5f45e90f4b75f9a42c2baa11e2ffaf8b81371/examples/order/Bridge.lean)
-- `algebra`: [`examples/order/Example.lean`](https://github.com/foldablezombie/REA-math/blob/76b5f45e90f4b75f9a42c2baa11e2ffaf8b81371/examples/order/Example.lean)
-- `tactics-meta-infrastructure`: [`output/i18n-test/chain-fixed/src/Bridge.lean`](https://github.com/foldablezombie/REA-math/blob/76b5f45e90f4b75f9a42c2baa11e2ffaf8b81371/output/i18n-test/chain-fixed/src/Bridge.lean)
-- `tactics-meta-infrastructure`: [`output/i18n-test/chain-fixed/src/Example.lean`](https://github.com/foldablezombie/REA-math/blob/76b5f45e90f4b75f9a42c2baa11e2ffaf8b81371/output/i18n-test/chain-fixed/src/Example.lean)
-- `tactics-meta-infrastructure`: [`output/i18n-test/chain/src/Bridge.lean`](https://github.com/foldablezombie/REA-math/blob/76b5f45e90f4b75f9a42c2baa11e2ffaf8b81371/output/i18n-test/chain/src/Bridge.lean)
+- `algebra`: [`examples/order/Bridge.lean`](https://github.com/foldablezombie/REA-math/blob/07b4d4ecf1f931484f8bcf3e8b75caec99213974/examples/order/Bridge.lean)
+- `algebra`: [`examples/order/Example.lean`](https://github.com/foldablezombie/REA-math/blob/07b4d4ecf1f931484f8bcf3e8b75caec99213974/examples/order/Example.lean)
+- `tactics-meta-infrastructure`: [`output/i18n-test/chain-fixed/src/Bridge.lean`](https://github.com/foldablezombie/REA-math/blob/07b4d4ecf1f931484f8bcf3e8b75caec99213974/output/i18n-test/chain-fixed/src/Bridge.lean)
+- `tactics-meta-infrastructure`: [`output/i18n-test/chain-fixed/src/Example.lean`](https://github.com/foldablezombie/REA-math/blob/07b4d4ecf1f931484f8bcf3e8b75caec99213974/output/i18n-test/chain-fixed/src/Example.lean)
+- `tactics-meta-infrastructure`: [`output/i18n-test/chain/src/Bridge.lean`](https://github.com/foldablezombie/REA-math/blob/07b4d4ecf1f931484f8bcf3e8b75caec99213974/output/i18n-test/chain/src/Bridge.lean)

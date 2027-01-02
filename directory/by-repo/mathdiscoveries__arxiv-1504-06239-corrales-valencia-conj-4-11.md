@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/arxiv-1504-06239-corrales-valencia-conj-4-11
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c41f646a521902dd7529c2a22ecde19668e530a8`
+- **Pinned Commit (`main`):** `5dfeb512040aaebd31ada2d3f0fef21081f5fb6c`
 - **Formal Proof Files:** `10` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-1504-06239-corrales-valencia-conj-4-11.jsonl.gz` (309 B)
 - **Upstream Git Size:** `174.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/arxiv-1504-06239-corrales-vale
 
 ## Sample Module Links (Pinned SHA)
 
-- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-1504-06239-corrales-valencia-conj-4-11/blob/c41f646a521902dd7529c2a22ecde19668e530a8/Challenge.lean)
-- `tensors-ml-gpu`: [`CorralesValenciaConj411.lean`](https://github.com/mathdiscoveries/arxiv-1504-06239-corrales-valencia-conj-4-11/blob/c41f646a521902dd7529c2a22ecde19668e530a8/CorralesValenciaConj411.lean)
-- `tensors-ml-gpu`: [`CorralesValenciaConj411/Defs.lean`](https://github.com/mathdiscoveries/arxiv-1504-06239-corrales-valencia-conj-4-11/blob/c41f646a521902dd7529c2a22ecde19668e530a8/CorralesValenciaConj411/Defs.lean)
+- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-1504-06239-corrales-valencia-conj-4-11/blob/5dfeb512040aaebd31ada2d3f0fef21081f5fb6c/Challenge.lean)
+- `tensors-ml-gpu`: [`CorralesValenciaConj411.lean`](https://github.com/mathdiscoveries/arxiv-1504-06239-corrales-valencia-conj-4-11/blob/5dfeb512040aaebd31ada2d3f0fef21081f5fb6c/CorralesValenciaConj411.lean)
+- `tensors-ml-gpu`: [`CorralesValenciaConj411/Defs.lean`](https://github.com/mathdiscoveries/arxiv-1504-06239-corrales-valencia-conj-4-11/blob/5dfeb512040aaebd31ada2d3f0fef21081f5fb6c/CorralesValenciaConj411/Defs.lean)

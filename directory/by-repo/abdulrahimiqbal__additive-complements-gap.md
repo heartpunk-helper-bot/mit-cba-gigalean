@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/abdulrahimiqbal/additive-complements-gap
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d01fd251cba80151e48523e64864f788f64652b0`
+- **Pinned Commit (`main`):** `f3251446dfaf773bd5697f317d0948d4781b5ff9`
 - **Formal Proof Files:** `10` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/abdulrahimiqbal__additive-complements-gap.jsonl.gz` (324 B)
 - **Upstream Git Size:** `1.09 MB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch abdulrahimiqbal/additive-complements-gap --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`AdditiveComplementsGap/PolynomialDoubling.lean`](https://github.com/abdulrahimiqbal/additive-complements-gap/blob/d01fd251cba80151e48523e64864f788f64652b0/AdditiveComplementsGap/PolynomialDoubling.lean)
-- `analysis`: [`AdditiveComplementsGap.lean`](https://github.com/abdulrahimiqbal/additive-complements-gap/blob/d01fd251cba80151e48523e64864f788f64652b0/AdditiveComplementsGap.lean)
-- `analysis`: [`AdditiveComplementsGap/Basic.lean`](https://github.com/abdulrahimiqbal/additive-complements-gap/blob/d01fd251cba80151e48523e64864f788f64652b0/AdditiveComplementsGap/Basic.lean)
-- `analysis`: [`AdditiveComplementsGap/BinaryLimit.lean`](https://github.com/abdulrahimiqbal/additive-complements-gap/blob/d01fd251cba80151e48523e64864f788f64652b0/AdditiveComplementsGap/BinaryLimit.lean)
+- `algebra`: [`AdditiveComplementsGap/PolynomialDoubling.lean`](https://github.com/abdulrahimiqbal/additive-complements-gap/blob/f3251446dfaf773bd5697f317d0948d4781b5ff9/AdditiveComplementsGap/PolynomialDoubling.lean)
+- `analysis`: [`AdditiveComplementsGap.lean`](https://github.com/abdulrahimiqbal/additive-complements-gap/blob/f3251446dfaf773bd5697f317d0948d4781b5ff9/AdditiveComplementsGap.lean)
+- `analysis`: [`AdditiveComplementsGap/Basic.lean`](https://github.com/abdulrahimiqbal/additive-complements-gap/blob/f3251446dfaf773bd5697f317d0948d4781b5ff9/AdditiveComplementsGap/Basic.lean)
+- `analysis`: [`AdditiveComplementsGap/BinaryLimit.lean`](https://github.com/abdulrahimiqbal/additive-complements-gap/blob/f3251446dfaf773bd5697f317d0948d4781b5ff9/AdditiveComplementsGap/BinaryLimit.lean)

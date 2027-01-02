@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/BenFrohman/p2q-regime2
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `46e265c2e11dd7799b8b0761032b46e6a75bb50e`
+- **Pinned Commit (`main`):** `0d664ea0dad8a2f756db46cd266ad429b8157ab5`
 - **Formal Proof Files:** `118` (out of `170` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__p2q-regime2.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `1.45 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-12-29T08:54:13Z`
+- **Upstream Git Size:** `1.46 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2027-01-01T21:22:49Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,6 +34,6 @@ python3 scripts/gigalean.py fetch BenFrohman/p2q-regime2 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`AbundancyCeiling.lean`](https://github.com/BenFrohman/p2q-regime2/blob/46e265c2e11dd7799b8b0761032b46e6a75bb50e/AbundancyCeiling.lean)
-- `formalized-papers-general`: [`AbundancyCeilingAxioms.lean`](https://github.com/BenFrohman/p2q-regime2/blob/46e265c2e11dd7799b8b0761032b46e6a75bb50e/AbundancyCeilingAxioms.lean)
-- `formalized-papers-general`: [`Axioms.lean`](https://github.com/BenFrohman/p2q-regime2/blob/46e265c2e11dd7799b8b0761032b46e6a75bb50e/Axioms.lean)
+- `formalized-papers-general`: [`AbundancyCeiling.lean`](https://github.com/BenFrohman/p2q-regime2/blob/0d664ea0dad8a2f756db46cd266ad429b8157ab5/AbundancyCeiling.lean)
+- `formalized-papers-general`: [`AbundancyCeilingAxioms.lean`](https://github.com/BenFrohman/p2q-regime2/blob/0d664ea0dad8a2f756db46cd266ad429b8157ab5/AbundancyCeilingAxioms.lean)
+- `formalized-papers-general`: [`Axioms.lean`](https://github.com/BenFrohman/p2q-regime2/blob/0d664ea0dad8a2f756db46cd266ad429b8157ab5/Axioms.lean)

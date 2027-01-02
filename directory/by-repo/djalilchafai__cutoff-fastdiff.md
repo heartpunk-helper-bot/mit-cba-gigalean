@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f5eabb300e29a0861553598b55c73a9bdb14cbe1`
 - **Formal Proof Files:** `20` (out of `54` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/djalilchafai__cutoff-fastdiff.jsonl.gz` (438 B)
-- **Upstream Git Size:** `1.12 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-01T12:15:32Z`
+- **Upstream Git Size:** `1.13 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T12:10:14Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Cutoff phenomenon for fast diffusion and porous medium equations.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2c4181819ca19d77a0571afa4f6b364c79fa9eb2`
 - **Formal Proof Files:** `15` (out of `19` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/archeart__parity-learning-lean.jsonl.gz` (361 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `505.0 KB` | **Stars:** `0` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-12-29T07:35:20Z`
 - **Notes:** Auto-discovered from arXiv:2612.45339 — Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning
 
 ## Agent Commands

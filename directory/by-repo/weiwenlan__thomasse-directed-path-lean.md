@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `48` (out of `66` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/weiwenlan__thomasse-directed-path-lean.jsonl.gz` (900 B)
 - **Upstream Git Size:** `373.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-11T20:18:07Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T12:37:33Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — thomasse-directed-path-lean.
 
 ## Agent Commands

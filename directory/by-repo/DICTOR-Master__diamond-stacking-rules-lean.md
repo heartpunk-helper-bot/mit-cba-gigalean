@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DICTOR-Master/diamond-stacking-rules-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `35800437df2a0f80290be9eef227ffb29e7f99eb`
+- **Pinned Commit (`main`):** `4f6de1d9d3e8861646558e052db04f0ccf26a525`
 - **Formal Proof Files:** `36` (out of `49` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DICTOR-Master__diamond-stacking-rules-lean.jsonl.gz` (521 B)
-- **Upstream Git Size:** `238.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-22T09:37:05Z`
+- **Upstream Git Size:** `244.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T12:46:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Hägg sum rule, the neighbour rule and the cell-contact rule for the c/h stackings.
 
 ## Agent Commands
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch DICTOR-Master/diamond-stacking-rules-lean --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`CellContact.lean`](https://github.com/DICTOR-Master/diamond-stacking-rules-lean/blob/35800437df2a0f80290be9eef227ffb29e7f99eb/CellContact.lean)
-- `theoretical-physics-quantum-gravity`: [`CellContactClosed.lean`](https://github.com/DICTOR-Master/diamond-stacking-rules-lean/blob/35800437df2a0f80290be9eef227ffb29e7f99eb/CellContactClosed.lean)
-- `theoretical-physics-quantum-gravity`: [`CellContactClosed/Base.lean`](https://github.com/DICTOR-Master/diamond-stacking-rules-lean/blob/35800437df2a0f80290be9eef227ffb29e7f99eb/CellContactClosed/Base.lean)
+- `theoretical-physics-quantum-gravity`: [`CellContact.lean`](https://github.com/DICTOR-Master/diamond-stacking-rules-lean/blob/4f6de1d9d3e8861646558e052db04f0ccf26a525/CellContact.lean)
+- `theoretical-physics-quantum-gravity`: [`CellContactClosed.lean`](https://github.com/DICTOR-Master/diamond-stacking-rules-lean/blob/4f6de1d9d3e8861646558e052db04f0ccf26a525/CellContactClosed.lean)
+- `theoretical-physics-quantum-gravity`: [`CellContactClosed/Base.lean`](https://github.com/DICTOR-Master/diamond-stacking-rules-lean/blob/4f6de1d9d3e8861646558e052db04f0ccf26a525/CellContactClosed/Base.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `50bee9bfb409bab17f4bbaeb71c210b7797a7f30`
 - **Formal Proof Files:** `16` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/matheusmonteiro15__property-b-three.jsonl.gz` (427 B)
-- **Upstream Git Size:** `174.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-22T11:25:38Z`
+- **Upstream Git Size:** `178.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T09:17:57Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Asymptotic, Local, and Extremal Bounds for Hypergraph Colouring and Property B (Erdős Problem #901).
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `3b9b8d7e6d078faaf4f921adad35305e4bd023a2`
 - **Formal Proof Files:** `44` (out of `56` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/siddhartha-gadgil__LeanLangur.jsonl.gz` (728 B)
-- **Upstream Git Size:** `1.66 MB` | **Stars:** `13` | **License:** `MIT`
+- **Upstream Git Size:** `1.66 MB` | **Stars:** `14` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-08-21T04:01:23Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

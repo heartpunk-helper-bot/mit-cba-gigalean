@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/posix4e/growing-verified-systems
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5e845bb76c7c08ba2ec0e88c66f5a7446948df59`
+- **Pinned Commit (`main`):** `32419739a03eb086af7342c0e2900935bca73b29`
 - **Formal Proof Files:** `62` (out of `100` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/posix4e__growing-verified-systems.jsonl.gz` (852 B)
 - **Upstream Git Size:** `1.38 MB` | **Stars:** `10` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T10:31:00Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T03:00:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch posix4e/growing-verified-systems --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`code/vouch/negative/seam/CoreModuleSwap.lean`](https://github.com/posix4e/growing-verified-systems/blob/5e845bb76c7c08ba2ec0e88c66f5a7446948df59/code/vouch/negative/seam/CoreModuleSwap.lean)
-- `formalized-papers-general`: [`code/vouch/Vouch.lean`](https://github.com/posix4e/growing-verified-systems/blob/5e845bb76c7c08ba2ec0e88c66f5a7446948df59/code/vouch/Vouch.lean)
-- `formalized-papers-general`: [`code/vouch/Vouch/Audit.lean`](https://github.com/posix4e/growing-verified-systems/blob/5e845bb76c7c08ba2ec0e88c66f5a7446948df59/code/vouch/Vouch/Audit.lean)
-- `formalized-papers-general`: [`code/vouch/Vouch/Fuzz.lean`](https://github.com/posix4e/growing-verified-systems/blob/5e845bb76c7c08ba2ec0e88c66f5a7446948df59/code/vouch/Vouch/Fuzz.lean)
+- `algebra`: [`code/vouch/negative/seam/CoreModuleSwap.lean`](https://github.com/posix4e/growing-verified-systems/blob/32419739a03eb086af7342c0e2900935bca73b29/code/vouch/negative/seam/CoreModuleSwap.lean)
+- `formalized-papers-general`: [`code/vouch/Vouch.lean`](https://github.com/posix4e/growing-verified-systems/blob/32419739a03eb086af7342c0e2900935bca73b29/code/vouch/Vouch.lean)
+- `formalized-papers-general`: [`code/vouch/Vouch/Audit.lean`](https://github.com/posix4e/growing-verified-systems/blob/32419739a03eb086af7342c0e2900935bca73b29/code/vouch/Vouch/Audit.lean)
+- `formalized-papers-general`: [`code/vouch/Vouch/Fuzz.lean`](https://github.com/posix4e/growing-verified-systems/blob/32419739a03eb086af7342c0e2900935bca73b29/code/vouch/Vouch/Fuzz.lean)

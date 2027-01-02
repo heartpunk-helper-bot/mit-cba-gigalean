@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/matching-query-complexity-sharp-constants-converse
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `26c6429b226698eb64d2eafb00df04bab8616dde`
+- **Pinned Commit (`main`):** `79ed78e0dbcb4863fa8801550053421c38dab3db`
 - **Formal Proof Files:** `11` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__matching-query-complexity-sharp-constants-converse.jsonl.gz` (323 B)
 - **Upstream Git Size:** `139.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/matching-query-complexity-shar
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/matching-query-complexity-sharp-constants-converse/blob/26c6429b226698eb64d2eafb00df04bab8616dde/Challenge.lean)
-- `combinatorics`: [`MatchingQueryComplexity.lean`](https://github.com/mathdiscoveries/matching-query-complexity-sharp-constants-converse/blob/26c6429b226698eb64d2eafb00df04bab8616dde/MatchingQueryComplexity.lean)
-- `combinatorics`: [`MatchingQueryComplexity/Analytics.lean`](https://github.com/mathdiscoveries/matching-query-complexity-sharp-constants-converse/blob/26c6429b226698eb64d2eafb00df04bab8616dde/MatchingQueryComplexity/Analytics.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/matching-query-complexity-sharp-constants-converse/blob/79ed78e0dbcb4863fa8801550053421c38dab3db/Challenge.lean)
+- `combinatorics`: [`MatchingQueryComplexity.lean`](https://github.com/mathdiscoveries/matching-query-complexity-sharp-constants-converse/blob/79ed78e0dbcb4863fa8801550053421c38dab3db/MatchingQueryComplexity.lean)
+- `combinatorics`: [`MatchingQueryComplexity/Analytics.lean`](https://github.com/mathdiscoveries/matching-query-complexity-sharp-constants-converse/blob/79ed78e0dbcb4863fa8801550053421c38dab3db/MatchingQueryComplexity/Analytics.lean)

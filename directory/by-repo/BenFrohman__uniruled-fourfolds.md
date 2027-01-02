@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `6` (out of `152` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__uniruled-fourfolds.jsonl.gz` (284 B)
 - **Upstream Git Size:** `2.13 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-29T02:39:38Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2027-01-01T07:15:20Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `a4a258b886cc0604cac2dbde8dca5d6d564a4437`
 - **Formal Proof Files:** `26` (out of `47` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/exusiaiwei__degree-sensitivity-lean.jsonl.gz` (490 B)
-- **Upstream Git Size:** `397.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-21T07:08:28Z`
+- **Upstream Git Size:** `399.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T18:17:45Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — DegreeSensitivity: Sharp Low-Degree Sensitivity Bounds for Boolean Functions.
 
 ## Agent Commands

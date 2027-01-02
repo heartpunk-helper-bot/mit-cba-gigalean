@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `ed89848e02778dd4031c978184476b49dfc6fa2b`
 - **Formal Proof Files:** `279` (out of `1,053` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/drcarney66__ecma-formal.jsonl.gz` (3.1 KB)
-- **Upstream Git Size:** `34.34 MB` | **Stars:** `6` | **License:** `Unknown`
+- **Upstream Git Size:** `34.34 MB` | **Stars:** `8` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-17T15:38:47Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/arxiv-2102-04417-identifiability-of-linear-compa-prove
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `037428557cf41e7dd123003ea313df181c1d795d`
+- **Pinned Commit (`main`):** `b05f4e8df806fb7c2510f0259a117e9f428a77dd`
 - **Formal Proof Files:** `11` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-2102-04417-identifiability-of-linear-compa-prove.jsonl.gz` (332 B)
 - **Upstream Git Size:** `213.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/arxiv-2102-04417-identifiabili
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-2102-04417-identifiability-of-linear-compa-prove/blob/037428557cf41e7dd123003ea313df181c1d795d/Challenge.lean)
-- `combinatorics`: [`DividingEdgeCounterexample.lean`](https://github.com/mathdiscoveries/arxiv-2102-04417-identifiability-of-linear-compa-prove/blob/037428557cf41e7dd123003ea313df181c1d795d/DividingEdgeCounterexample.lean)
-- `combinatorics`: [`DividingEdgeCounterexample/AttachmentInd.lean`](https://github.com/mathdiscoveries/arxiv-2102-04417-identifiability-of-linear-compa-prove/blob/037428557cf41e7dd123003ea313df181c1d795d/DividingEdgeCounterexample/AttachmentInd.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-2102-04417-identifiability-of-linear-compa-prove/blob/b05f4e8df806fb7c2510f0259a117e9f428a77dd/Challenge.lean)
+- `combinatorics`: [`DividingEdgeCounterexample.lean`](https://github.com/mathdiscoveries/arxiv-2102-04417-identifiability-of-linear-compa-prove/blob/b05f4e8df806fb7c2510f0259a117e9f428a77dd/DividingEdgeCounterexample.lean)
+- `combinatorics`: [`DividingEdgeCounterexample/AttachmentInd.lean`](https://github.com/mathdiscoveries/arxiv-2102-04417-identifiability-of-linear-compa-prove/blob/b05f4e8df806fb7c2510f0259a117e9f428a77dd/DividingEdgeCounterexample/AttachmentInd.lean)

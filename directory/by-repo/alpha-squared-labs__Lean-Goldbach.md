@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a6bda044bbd8c179aca1031c19e93a379beed934`
 - **Formal Proof Files:** `1,026` (out of `1,034` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alpha-squared-labs__Lean-Goldbach.jsonl.gz` (8.7 KB)
-- **Upstream Git Size:** `11.71 MB` | **Stars:** `21` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `11.71 MB` | **Stars:** `22` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-02T06:16:00Z`
 - **Notes:** AI-assisted Lean 4 formalizations around Goldbach-type additive number theory.
 

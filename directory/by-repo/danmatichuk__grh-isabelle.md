@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `96180147418f26cd65d8f20fe7a797d034a8441d`
 - **Formal Proof Files:** `33` (out of `134` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/danmatichuk__grh-isabelle.jsonl.gz` (567 B)
-- **Upstream Git Size:** `1.24 MB` | **Stars:** `6` | **License:** `BSD-3-Clause`
+- **Upstream Git Size:** `1.24 MB` | **Stars:** `7` | **License:** `BSD-3-Clause`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T23:24:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

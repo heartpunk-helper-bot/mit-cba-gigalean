@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ActiveInferenceInstitute/policy_entanglement
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `74b0fdc8700967cdd0a78a389acb3bf27c17740f`
-- **Formal Proof Files:** `44` (out of `619` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `595d11d3d3e9c7c7d9ffdaf1d6f0a177c92dd32c`
+- **Formal Proof Files:** `44` (out of `620` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ActiveInferenceInstitute__policy_entanglement.jsonl.gz` (794 B)
-- **Upstream Git Size:** `4.37 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T07:02:14Z`
+- **Upstream Git Size:** `3.03 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T00:54:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch ActiveInferenceInstitute/policy_entanglement -
 
 ## Sample Module Links (Pinned SHA)
 
-- `probability-statistics`: [`gnn/generated/BernoulliToyGnn.lean`](https://github.com/ActiveInferenceInstitute/policy_entanglement/blob/74b0fdc8700967cdd0a78a389acb3bf27c17740f/gnn/generated/BernoulliToyGnn.lean)
-- `tactics-meta-infrastructure`: [`lean/ActinfPolicyEntanglement.lean`](https://github.com/ActiveInferenceInstitute/policy_entanglement/blob/74b0fdc8700967cdd0a78a389acb3bf27c17740f/lean/ActinfPolicyEntanglement.lean)
-- `tactics-meta-infrastructure`: [`lean/ActinfPolicyEntanglement/Basic.lean`](https://github.com/ActiveInferenceInstitute/policy_entanglement/blob/74b0fdc8700967cdd0a78a389acb3bf27c17740f/lean/ActinfPolicyEntanglement/Basic.lean)
-- `tactics-meta-infrastructure`: [`lean/ActinfPolicyEntanglement/BernoulliToy.lean`](https://github.com/ActiveInferenceInstitute/policy_entanglement/blob/74b0fdc8700967cdd0a78a389acb3bf27c17740f/lean/ActinfPolicyEntanglement/BernoulliToy.lean)
+- `probability-statistics`: [`gnn/generated/BernoulliToyGnn.lean`](https://github.com/ActiveInferenceInstitute/policy_entanglement/blob/595d11d3d3e9c7c7d9ffdaf1d6f0a177c92dd32c/gnn/generated/BernoulliToyGnn.lean)
+- `tactics-meta-infrastructure`: [`lean/ActinfPolicyEntanglement.lean`](https://github.com/ActiveInferenceInstitute/policy_entanglement/blob/595d11d3d3e9c7c7d9ffdaf1d6f0a177c92dd32c/lean/ActinfPolicyEntanglement.lean)
+- `tactics-meta-infrastructure`: [`lean/ActinfPolicyEntanglement/Basic.lean`](https://github.com/ActiveInferenceInstitute/policy_entanglement/blob/595d11d3d3e9c7c7d9ffdaf1d6f0a177c92dd32c/lean/ActinfPolicyEntanglement/Basic.lean)
+- `tactics-meta-infrastructure`: [`lean/ActinfPolicyEntanglement/BernoulliToy.lean`](https://github.com/ActiveInferenceInstitute/policy_entanglement/blob/595d11d3d3e9c7c7d9ffdaf1d6f0a177c92dd32c/lean/ActinfPolicyEntanglement/BernoulliToy.lean)

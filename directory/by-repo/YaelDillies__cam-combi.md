@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `a6c2931d6d510ad5754618aefe7c13950694fa0a`
 - **Formal Proof Files:** `21` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/YaelDillies__cam-combi.jsonl.gz` (542 B)
-- **Upstream Git Size:** `1.05 MB` | **Stars:** `90` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.05 MB` | **Stars:** `89` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-18T16:25:40Z`
 - **Notes:** Formalization of Cambridge Part II and Part III Graph Theory and Combinatorics in Lean 4.
 

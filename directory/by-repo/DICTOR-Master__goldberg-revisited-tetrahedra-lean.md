@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DICTOR-Master/goldberg-revisited-tetrahedra-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f82d591067ad78d0eb65e01f13eb798069219a52`
+- **Pinned Commit (`main`):** `c059d9c818a7e7b648df66ce539014684844c4cb`
 - **Formal Proof Files:** `45` (out of `75` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DICTOR-Master__goldberg-revisited-tetrahedra-lean.jsonl.gz` (693 B)
-- **Upstream Git Size:** `451.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-29T13:14:54Z`
+- **Upstream Git Size:** `460.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T12:46:50Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Goldberg Revisited (including Hill); the Tetrahedra.
 
 ## Agent Commands
@@ -32,7 +32,7 @@ python3 scripts/gigalean.py fetch DICTOR-Master/goldberg-revisited-tetrahedra-le
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`GoldbergRevisited/Tiling.lean`](https://github.com/DICTOR-Master/goldberg-revisited-tetrahedra-lean/blob/f82d591067ad78d0eb65e01f13eb798069219a52/GoldbergRevisited/Tiling.lean)
-- `optimization-numerical`: [`Challenge.lean`](https://github.com/DICTOR-Master/goldberg-revisited-tetrahedra-lean/blob/f82d591067ad78d0eb65e01f13eb798069219a52/Challenge.lean)
-- `optimization-numerical`: [`DehnCanon/Dehn2Cut.lean`](https://github.com/DICTOR-Master/goldberg-revisited-tetrahedra-lean/blob/f82d591067ad78d0eb65e01f13eb798069219a52/DehnCanon/Dehn2Cut.lean)
-- `optimization-numerical`: [`DehnCanon/Dehn2Edges.lean`](https://github.com/DICTOR-Master/goldberg-revisited-tetrahedra-lean/blob/f82d591067ad78d0eb65e01f13eb798069219a52/DehnCanon/Dehn2Edges.lean)
+- `combinatorics`: [`GoldbergRevisited/Tiling.lean`](https://github.com/DICTOR-Master/goldberg-revisited-tetrahedra-lean/blob/c059d9c818a7e7b648df66ce539014684844c4cb/GoldbergRevisited/Tiling.lean)
+- `optimization-numerical`: [`Challenge.lean`](https://github.com/DICTOR-Master/goldberg-revisited-tetrahedra-lean/blob/c059d9c818a7e7b648df66ce539014684844c4cb/Challenge.lean)
+- `optimization-numerical`: [`DehnCanon/Dehn2Cut.lean`](https://github.com/DICTOR-Master/goldberg-revisited-tetrahedra-lean/blob/c059d9c818a7e7b648df66ce539014684844c4cb/DehnCanon/Dehn2Cut.lean)
+- `optimization-numerical`: [`DehnCanon/Dehn2Edges.lean`](https://github.com/DICTOR-Master/goldberg-revisited-tetrahedra-lean/blob/c059d9c818a7e7b648df66ce539014684844c4cb/DehnCanon/Dehn2Edges.lean)

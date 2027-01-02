@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/sharp-shrinkage-threshold-against-re-entry
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a5b0d76f5b291cdf3e3bdb683a61cecc531a94ea`
+- **Pinned Commit (`main`):** `3d39143bc735503bb9bac64305b6b611633d1abe`
 - **Formal Proof Files:** `19` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__sharp-shrinkage-threshold-against-re-entry.jsonl.gz` (425 B)
-- **Upstream Git Size:** `130.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-26T09:58:41Z`
+- **Upstream Git Size:** `132.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T19:50:25Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The sharp amount of correlation shrinkage that prevents re-entry under a common position limit.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/sharp-shrinkage-threshold-agai
 
 ## Sample Module Links (Pinned SHA)
 
-- `probability-statistics`: [`Challenge.lean`](https://github.com/mathdiscoveries/sharp-shrinkage-threshold-against-re-entry/blob/a5b0d76f5b291cdf3e3bdb683a61cecc531a94ea/Challenge.lean)
-- `probability-statistics`: [`ShrinkageThresholdReentryUnderPositionL.lean`](https://github.com/mathdiscoveries/sharp-shrinkage-threshold-against-re-entry/blob/a5b0d76f5b291cdf3e3bdb683a61cecc531a94ea/ShrinkageThresholdReentryUnderPositionL.lean)
-- `probability-statistics`: [`ShrinkageThresholdReentryUnderPositionL/Defs.lean`](https://github.com/mathdiscoveries/sharp-shrinkage-threshold-against-re-entry/blob/a5b0d76f5b291cdf3e3bdb683a61cecc531a94ea/ShrinkageThresholdReentryUnderPositionL/Defs.lean)
+- `probability-statistics`: [`Challenge.lean`](https://github.com/mathdiscoveries/sharp-shrinkage-threshold-against-re-entry/blob/3d39143bc735503bb9bac64305b6b611633d1abe/Challenge.lean)
+- `probability-statistics`: [`ShrinkageThresholdReentryUnderPositionL.lean`](https://github.com/mathdiscoveries/sharp-shrinkage-threshold-against-re-entry/blob/3d39143bc735503bb9bac64305b6b611633d1abe/ShrinkageThresholdReentryUnderPositionL.lean)
+- `probability-statistics`: [`ShrinkageThresholdReentryUnderPositionL/Defs.lean`](https://github.com/mathdiscoveries/sharp-shrinkage-threshold-against-re-entry/blob/3d39143bc735503bb9bac64305b6b611633d1abe/ShrinkageThresholdReentryUnderPositionL/Defs.lean)

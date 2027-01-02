@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/abdulrahimiqbal/vizing-bound
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4bc1268255d943218c12e9ed02b821b6ea7e24d0`
+- **Pinned Commit (`main`):** `a6bf7f349fe0cf191d5d5031f4427ded5d942e0b`
 - **Formal Proof Files:** `10` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/abdulrahimiqbal__vizing-bound.jsonl.gz` (309 B)
 - **Upstream Git Size:** `208.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -30,8 +30,8 @@ python3 scripts/gigalean.py fetch abdulrahimiqbal/vizing-bound --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/abdulrahimiqbal/vizing-bound/blob/4bc1268255d943218c12e9ed02b821b6ea7e24d0/Challenge.lean)
-- `combinatorics`: [`CheckAxioms.lean`](https://github.com/abdulrahimiqbal/vizing-bound/blob/4bc1268255d943218c12e9ed02b821b6ea7e24d0/CheckAxioms.lean)
-- `combinatorics`: [`Solution.lean`](https://github.com/abdulrahimiqbal/vizing-bound/blob/4bc1268255d943218c12e9ed02b821b6ea7e24d0/Solution.lean)
-- `optimization-numerical`: [`VizingBound/HouLu.lean`](https://github.com/abdulrahimiqbal/vizing-bound/blob/4bc1268255d943218c12e9ed02b821b6ea7e24d0/VizingBound/HouLu.lean)
-- `optimization-numerical`: [`VizingBound/Optimization.lean`](https://github.com/abdulrahimiqbal/vizing-bound/blob/4bc1268255d943218c12e9ed02b821b6ea7e24d0/VizingBound/Optimization.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/abdulrahimiqbal/vizing-bound/blob/a6bf7f349fe0cf191d5d5031f4427ded5d942e0b/Challenge.lean)
+- `combinatorics`: [`CheckAxioms.lean`](https://github.com/abdulrahimiqbal/vizing-bound/blob/a6bf7f349fe0cf191d5d5031f4427ded5d942e0b/CheckAxioms.lean)
+- `combinatorics`: [`Solution.lean`](https://github.com/abdulrahimiqbal/vizing-bound/blob/a6bf7f349fe0cf191d5d5031f4427ded5d942e0b/Solution.lean)
+- `optimization-numerical`: [`VizingBound/HouLu.lean`](https://github.com/abdulrahimiqbal/vizing-bound/blob/a6bf7f349fe0cf191d5d5031f4427ded5d942e0b/VizingBound/HouLu.lean)
+- `optimization-numerical`: [`VizingBound/Optimization.lean`](https://github.com/abdulrahimiqbal/vizing-bound/blob/a6bf7f349fe0cf191d5d5031f4427ded5d942e0b/VizingBound/Optimization.lean)

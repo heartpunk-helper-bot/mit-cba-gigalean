@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c889b0f08ae8b1ce7cecce94d8e5d7ebe328214f`
+- **Pinned Commit (`main`):** `7b599e3b7069f4570c820fea358eab14ef20c5c5`
 - **Formal Proof Files:** `15` (out of `42` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis.jsonl.gz` (365 B)
-- **Upstream Git Size:** `373.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T04:58:45Z`
+- **Upstream Git Size:** `409.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T14:31:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Effective Thresholds, Source-and-Sink-Free Extremal Theory, n = kr + 1 Classification, and n = 3k Non-Uniqueness for k-G.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/arxiv-2102-04957-turan-problem
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis/blob/c889b0f08ae8b1ce7cecce94d8e5d7ebe328214f/Challenge.lean)
-- `combinatorics`: [`KGeodeticTuran.lean`](https://github.com/mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis/blob/c889b0f08ae8b1ce7cecce94d8e5d7ebe328214f/KGeodeticTuran.lean)
-- `combinatorics`: [`KGeodeticTuran/Basic.lean`](https://github.com/mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis/blob/c889b0f08ae8b1ce7cecce94d8e5d7ebe328214f/KGeodeticTuran/Basic.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis/blob/7b599e3b7069f4570c820fea358eab14ef20c5c5/Challenge.lean)
+- `combinatorics`: [`KGeodeticTuran.lean`](https://github.com/mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis/blob/7b599e3b7069f4570c820fea358eab14ef20c5c5/KGeodeticTuran.lean)
+- `combinatorics`: [`KGeodeticTuran/Basic.lean`](https://github.com/mathdiscoveries/arxiv-2102-04957-turan-problems-for-k-geodetic-synthesis/blob/7b599e3b7069f4570c820fea358eab14ef20c5c5/KGeodeticTuran/Basic.lean)

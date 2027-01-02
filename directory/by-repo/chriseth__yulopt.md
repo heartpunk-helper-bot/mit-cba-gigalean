@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `be0cde9bcc142ae6acaab979876c2d2676eea25c`
 - **Formal Proof Files:** `43` (out of `50` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/chriseth__yulopt.jsonl.gz` (699 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `76.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc2` | **Last Pushed:** `2026-05-04T22:22:41Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `902c6d3dbbfebc1e37d06a348e8368eadf6743d4`
 - **Formal Proof Files:** `58` (out of `71` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RuoranXu__ViaLean.jsonl.gz` (886 B)
-- **Upstream Git Size:** `425.0 KB` | **Stars:** `20` | **License:** `MIT`
+- **Upstream Git Size:** `425.0 KB` | **Stars:** `19` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.27.0` | **Last Pushed:** `2026-10-21T08:21:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

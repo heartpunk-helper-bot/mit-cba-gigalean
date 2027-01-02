@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `abb8af20f26bddf7963bc889547b6d67b2566211`
 - **Formal Proof Files:** `82` (out of `94` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/elliotglazer__solid-lean.jsonl.gz` (1014 B)
-- **Upstream Git Size:** `547.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `547.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-09-30T19:18:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — solid-lean.
 

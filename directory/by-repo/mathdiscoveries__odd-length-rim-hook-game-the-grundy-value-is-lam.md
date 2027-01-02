@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/odd-length-rim-hook-game-the-grundy-value-is-lam
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c6dc3d8e5b4eb3c17a8d23a91c80d441e87286c0`
-- **Formal Proof Files:** `10` (out of `33` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `81d0cad6d359627e631af7a40fa571837cda87d5`
+- **Formal Proof Files:** `10` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__odd-length-rim-hook-game-the-grundy-value-is-lam.jsonl.gz` (328 B)
 - **Upstream Git Size:** `119.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T20:28:46Z`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/odd-length-rim-hook-game-the-g
 
 ## Sample Module Links (Pinned SHA)
 
-- `information-game-theory`: [`Challenge.lean`](https://github.com/mathdiscoveries/odd-length-rim-hook-game-the-grundy-value-is-lam/blob/c6dc3d8e5b4eb3c17a8d23a91c80d441e87286c0/Challenge.lean)
-- `information-game-theory`: [`OddLengthRimHookGameTheGrundyValueIsLam.lean`](https://github.com/mathdiscoveries/odd-length-rim-hook-game-the-grundy-value-is-lam/blob/c6dc3d8e5b4eb3c17a8d23a91c80d441e87286c0/OddLengthRimHookGameTheGrundyValueIsLam.lean)
-- `information-game-theory`: [`OddLengthRimHookGameTheGrundyValueIsLam/Abacus.lean`](https://github.com/mathdiscoveries/odd-length-rim-hook-game-the-grundy-value-is-lam/blob/c6dc3d8e5b4eb3c17a8d23a91c80d441e87286c0/OddLengthRimHookGameTheGrundyValueIsLam/Abacus.lean)
+- `information-game-theory`: [`Challenge.lean`](https://github.com/mathdiscoveries/odd-length-rim-hook-game-the-grundy-value-is-lam/blob/81d0cad6d359627e631af7a40fa571837cda87d5/Challenge.lean)
+- `information-game-theory`: [`OddLengthRimHookGameTheGrundyValueIsLam.lean`](https://github.com/mathdiscoveries/odd-length-rim-hook-game-the-grundy-value-is-lam/blob/81d0cad6d359627e631af7a40fa571837cda87d5/OddLengthRimHookGameTheGrundyValueIsLam.lean)
+- `information-game-theory`: [`OddLengthRimHookGameTheGrundyValueIsLam/Abacus.lean`](https://github.com/mathdiscoveries/odd-length-rim-hook-game-the-grundy-value-is-lam/blob/81d0cad6d359627e631af7a40fa571837cda87d5/OddLengthRimHookGameTheGrundyValueIsLam/Abacus.lean)

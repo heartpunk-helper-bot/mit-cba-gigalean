@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `56d83eb2392a9dc92404fba0c189dc1de1ce4817`
+- **Pinned Commit (`main`):** `bfacf581f7e0a9cb6fc981c3f152d0eff2bdc86f`
 - **Formal Proof Files:** `11` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-1711-04292-cyclic-deficiency-graphs.jsonl.gz` (341 B)
 - **Upstream Git Size:** `208.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch mathdiscoveries/arxiv-1711-04292-cyclic-defici
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`CyclicDeficiency/ExactAsymptoticUpper.lean`](https://github.com/mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs/blob/56d83eb2392a9dc92404fba0c189dc1de1ce4817/CyclicDeficiency/ExactAsymptoticUpper.lean)
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs/blob/56d83eb2392a9dc92404fba0c189dc1de1ce4817/Challenge.lean)
-- `combinatorics`: [`CyclicDeficiency.lean`](https://github.com/mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs/blob/56d83eb2392a9dc92404fba0c189dc1de1ce4817/CyclicDeficiency.lean)
-- `combinatorics`: [`CyclicDeficiency/ArcEquiv.lean`](https://github.com/mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs/blob/56d83eb2392a9dc92404fba0c189dc1de1ce4817/CyclicDeficiency/ArcEquiv.lean)
+- `analysis`: [`CyclicDeficiency/ExactAsymptoticUpper.lean`](https://github.com/mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs/blob/bfacf581f7e0a9cb6fc981c3f152d0eff2bdc86f/CyclicDeficiency/ExactAsymptoticUpper.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs/blob/bfacf581f7e0a9cb6fc981c3f152d0eff2bdc86f/Challenge.lean)
+- `combinatorics`: [`CyclicDeficiency.lean`](https://github.com/mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs/blob/bfacf581f7e0a9cb6fc981c3f152d0eff2bdc86f/CyclicDeficiency.lean)
+- `combinatorics`: [`CyclicDeficiency/ArcEquiv.lean`](https://github.com/mathdiscoveries/arxiv-1711-04292-cyclic-deficiency-graphs/blob/bfacf581f7e0a9cb6fc981c3f152d0eff2bdc86f/CyclicDeficiency/ArcEquiv.lean)

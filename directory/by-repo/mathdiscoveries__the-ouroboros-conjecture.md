@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/the-ouroboros-conjecture
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `91ca4a8d505fe9944fc42ca7a92bb6b2c5fd927a`
+- **Pinned Commit (`main`):** `4fdc9b3c3a8036bab4837b0d5dfbb69769ef5cf2`
 - **Formal Proof Files:** `130` (out of `157` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__the-ouroboros-conjecture.jsonl.gz` (1.2 KB)
 - **Upstream Git Size:** `2.71 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T23:13:04Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-30T16:50:00Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Ouroboros Conjecture: Competing Attractors in Base 10 Among Last-Digit Collatz Maps.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch mathdiscoveries/the-ouroboros-conjecture --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `number-theory`: [`Challenge.lean`](https://github.com/mathdiscoveries/the-ouroboros-conjecture/blob/91ca4a8d505fe9944fc42ca7a92bb6b2c5fd927a/Challenge.lean)
-- `number-theory`: [`Ouroboros.lean`](https://github.com/mathdiscoveries/the-ouroboros-conjecture/blob/91ca4a8d505fe9944fc42ca7a92bb6b2c5fd927a/Ouroboros.lean)
-- `number-theory`: [`Ouroboros/BaseFamily.lean`](https://github.com/mathdiscoveries/the-ouroboros-conjecture/blob/91ca4a8d505fe9944fc42ca7a92bb6b2c5fd927a/Ouroboros/BaseFamily.lean)
-- `optimization-numerical`: [`Ouroboros/DensityDescent.lean`](https://github.com/mathdiscoveries/the-ouroboros-conjecture/blob/91ca4a8d505fe9944fc42ca7a92bb6b2c5fd927a/Ouroboros/DensityDescent.lean)
+- `number-theory`: [`Challenge.lean`](https://github.com/mathdiscoveries/the-ouroboros-conjecture/blob/4fdc9b3c3a8036bab4837b0d5dfbb69769ef5cf2/Challenge.lean)
+- `number-theory`: [`Ouroboros.lean`](https://github.com/mathdiscoveries/the-ouroboros-conjecture/blob/4fdc9b3c3a8036bab4837b0d5dfbb69769ef5cf2/Ouroboros.lean)
+- `number-theory`: [`Ouroboros/BaseFamily.lean`](https://github.com/mathdiscoveries/the-ouroboros-conjecture/blob/4fdc9b3c3a8036bab4837b0d5dfbb69769ef5cf2/Ouroboros/BaseFamily.lean)
+- `optimization-numerical`: [`Ouroboros/DensityDescent.lean`](https://github.com/mathdiscoveries/the-ouroboros-conjecture/blob/4fdc9b3c3a8036bab4837b0d5dfbb69769ef5cf2/Ouroboros/DensityDescent.lean)

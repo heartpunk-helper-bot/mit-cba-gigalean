@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `94e9ef7938743c70c0320fe7215f1266b9e65036`
 - **Formal Proof Files:** `5` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/patators-commits__shannon-dmc-finite-memory-decoder.jsonl.gz` (236 B)
-- **Upstream Git Size:** `84.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T20:22:12Z`
+- **Upstream Git Size:** `89.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T16:14:01Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Operational Two-State BSC Reflection Resonator and Path-Confluence Error Floor for Finite-State Discrete Memoryless Chan.
 
 ## Agent Commands

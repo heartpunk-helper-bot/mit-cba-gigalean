@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/balanced-sequences-critical-exponent
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a74337cbe66b90789d9aa117f685a742b64f89bb`
+- **Pinned Commit (`main`):** `cfba22f29d14a2053a5c9d111340bea0cde63f99`
 - **Formal Proof Files:** `17` (out of `48` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__balanced-sequences-critical-exponent.jsonl.gz` (379 B)
-- **Upstream Git Size:** `195.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T23:37:41Z`
+- **Upstream Git Size:** `198.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-30T18:09:15Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Balanced-Sequence Repetition Threshold Refutation: Exact RTB(7) = 6/5, RTB(9) = 8/7, and RTB(10) = 9/8.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/balanced-sequences-critical-ex
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`BalancedRepetitionThreshold.lean`](https://github.com/mathdiscoveries/balanced-sequences-critical-exponent/blob/a74337cbe66b90789d9aa117f685a742b64f89bb/BalancedRepetitionThreshold.lean)
-- `tactics-meta-infrastructure`: [`BalancedRepetitionThreshold/Defs.lean`](https://github.com/mathdiscoveries/balanced-sequences-critical-exponent/blob/a74337cbe66b90789d9aa117f685a742b64f89bb/BalancedRepetitionThreshold/Defs.lean)
-- `tactics-meta-infrastructure`: [`BalancedRepetitionThreshold/LowerBound10.lean`](https://github.com/mathdiscoveries/balanced-sequences-critical-exponent/blob/a74337cbe66b90789d9aa117f685a742b64f89bb/BalancedRepetitionThreshold/LowerBound10.lean)
+- `tactics-meta-infrastructure`: [`BalancedRepetitionThreshold.lean`](https://github.com/mathdiscoveries/balanced-sequences-critical-exponent/blob/cfba22f29d14a2053a5c9d111340bea0cde63f99/BalancedRepetitionThreshold.lean)
+- `tactics-meta-infrastructure`: [`BalancedRepetitionThreshold/Defs.lean`](https://github.com/mathdiscoveries/balanced-sequences-critical-exponent/blob/cfba22f29d14a2053a5c9d111340bea0cde63f99/BalancedRepetitionThreshold/Defs.lean)
+- `tactics-meta-infrastructure`: [`BalancedRepetitionThreshold/LowerBound10.lean`](https://github.com/mathdiscoveries/balanced-sequences-critical-exponent/blob/cfba22f29d14a2053a5c9d111340bea0cde63f99/BalancedRepetitionThreshold/LowerBound10.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `77dd4db330094c0447ced1841254576b3ed886ff`
 - **Formal Proof Files:** `18,823` (out of `20,897` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sherrylixuecheng__atlas-coelestis.jsonl.gz` (267.2 KB)
-- **Upstream Git Size:** `161.69 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `161.69 MB` | **Stars:** `6` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc2` | **Last Pushed:** `2026-12-29T14:36:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

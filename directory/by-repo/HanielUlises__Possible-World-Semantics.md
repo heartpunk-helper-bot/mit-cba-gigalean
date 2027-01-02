@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7c44d35158aa54fdbe71ba880977c40f3e064e2f`
 - **Formal Proof Files:** `47` (out of `60` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HanielUlises__Possible-World-Semantics.jsonl.gz` (748 B)
-- **Upstream Git Size:** `4.68 MB` | **Stars:** `6` | **License:** `MIT`
+- **Upstream Git Size:** `4.68 MB` | **Stars:** `7` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-12-26T07:29:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

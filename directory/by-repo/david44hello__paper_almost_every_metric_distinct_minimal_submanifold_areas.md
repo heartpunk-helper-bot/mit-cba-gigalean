@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `182` (out of `226` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_almost_every_metric_distinct_minimal_submanifold_areas.jsonl.gz` (2.5 KB)
 - **Upstream Git Size:** `2.67 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T14:18:00Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T15:04:34Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — For almost every metric, different minimal submanifolds have different areas.
 
 ## Agent Commands

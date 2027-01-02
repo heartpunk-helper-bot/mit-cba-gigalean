@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `79` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__ns-riccati-estimate-counterexample.jsonl.gz` (274 B)
 - **Upstream Git Size:** `620.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T04:17:22Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T07:15:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

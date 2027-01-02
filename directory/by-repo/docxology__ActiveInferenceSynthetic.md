@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/docxology/ActiveInferenceSynthetic
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `01fa21e1b9c0c97dd3a1a98880505cfcb86e5724`
-- **Formal Proof Files:** `10` (out of `247` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `b2cbd98d74b133651339094aac0ec5fab55bb099`
+- **Formal Proof Files:** `10` (out of `251` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/docxology__ActiveInferenceSynthetic.jsonl.gz` (320 B)
 - **Upstream Git Size:** `53.45 MB` | **Stars:** `4` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T22:55:21Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T22:55:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch docxology/ActiveInferenceSynthetic --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `optimization-numerical`: [`formal/ActiveInferenceFormal.lean`](https://github.com/docxology/ActiveInferenceSynthetic/blob/01fa21e1b9c0c97dd3a1a98880505cfcb86e5724/formal/ActiveInferenceFormal.lean)
-- `optimization-numerical`: [`formal/ActiveInferenceFormal/Audit.lean`](https://github.com/docxology/ActiveInferenceSynthetic/blob/01fa21e1b9c0c97dd3a1a98880505cfcb86e5724/formal/ActiveInferenceFormal/Audit.lean)
-- `optimization-numerical`: [`formal/ActiveInferenceFormal/Bridge.lean`](https://github.com/docxology/ActiveInferenceSynthetic/blob/01fa21e1b9c0c97dd3a1a98880505cfcb86e5724/formal/ActiveInferenceFormal/Bridge.lean)
-- `probability-statistics`: [`formal/ActiveInferenceFormal/GaussianBlanket.lean`](https://github.com/docxology/ActiveInferenceSynthetic/blob/01fa21e1b9c0c97dd3a1a98880505cfcb86e5724/formal/ActiveInferenceFormal/GaussianBlanket.lean)
+- `optimization-numerical`: [`formal/ActiveInferenceFormal.lean`](https://github.com/docxology/ActiveInferenceSynthetic/blob/b2cbd98d74b133651339094aac0ec5fab55bb099/formal/ActiveInferenceFormal.lean)
+- `optimization-numerical`: [`formal/ActiveInferenceFormal/Audit.lean`](https://github.com/docxology/ActiveInferenceSynthetic/blob/b2cbd98d74b133651339094aac0ec5fab55bb099/formal/ActiveInferenceFormal/Audit.lean)
+- `optimization-numerical`: [`formal/ActiveInferenceFormal/Bridge.lean`](https://github.com/docxology/ActiveInferenceSynthetic/blob/b2cbd98d74b133651339094aac0ec5fab55bb099/formal/ActiveInferenceFormal/Bridge.lean)
+- `probability-statistics`: [`formal/ActiveInferenceFormal/GaussianBlanket.lean`](https://github.com/docxology/ActiveInferenceSynthetic/blob/b2cbd98d74b133651339094aac0ec5fab55bb099/formal/ActiveInferenceFormal/GaussianBlanket.lean)

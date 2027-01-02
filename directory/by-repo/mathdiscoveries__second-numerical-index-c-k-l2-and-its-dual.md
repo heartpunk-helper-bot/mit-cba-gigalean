@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/second-numerical-index-c-k-l2-and-its-dual
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `dee605d0d6305a3de054df72bfb068be4d516f84`
+- **Pinned Commit (`main`):** `55668d52f66f480c57e179150358222893cee333`
 - **Formal Proof Files:** `13` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__second-numerical-index-c-k-l2-and-its-dual.jsonl.gz` (363 B)
 - **Upstream Git Size:** `249.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/second-numerical-index-c-k-l2-
 
 ## Sample Module Links (Pinned SHA)
 
-- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/second-numerical-index-c-k-l2-and-its-dual/blob/dee605d0d6305a3de054df72bfb068be4d516f84/Challenge.lean)
-- `tensors-ml-gpu`: [`SecondNumericalIndexCKL2AndItsDual.lean`](https://github.com/mathdiscoveries/second-numerical-index-c-k-l2-and-its-dual/blob/dee605d0d6305a3de054df72bfb068be4d516f84/SecondNumericalIndexCKL2AndItsDual.lean)
-- `tensors-ml-gpu`: [`SecondNumericalIndexCKL2AndItsDual/Basic.lean`](https://github.com/mathdiscoveries/second-numerical-index-c-k-l2-and-its-dual/blob/dee605d0d6305a3de054df72bfb068be4d516f84/SecondNumericalIndexCKL2AndItsDual/Basic.lean)
+- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/second-numerical-index-c-k-l2-and-its-dual/blob/55668d52f66f480c57e179150358222893cee333/Challenge.lean)
+- `tensors-ml-gpu`: [`SecondNumericalIndexCKL2AndItsDual.lean`](https://github.com/mathdiscoveries/second-numerical-index-c-k-l2-and-its-dual/blob/55668d52f66f480c57e179150358222893cee333/SecondNumericalIndexCKL2AndItsDual.lean)
+- `tensors-ml-gpu`: [`SecondNumericalIndexCKL2AndItsDual/Basic.lean`](https://github.com/mathdiscoveries/second-numerical-index-c-k-l2-and-its-dual/blob/55668d52f66f480c57e179150358222893cee333/SecondNumericalIndexCKL2AndItsDual/Basic.lean)

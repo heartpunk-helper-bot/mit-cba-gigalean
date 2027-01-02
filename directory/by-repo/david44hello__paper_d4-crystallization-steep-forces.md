@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `347` (out of `391` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_d4-crystallization-steep-forces.jsonl.gz` (3.5 KB)
 - **Upstream Git Size:** `5.21 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T23:09:59Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:52:47Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Four-dimensional crystallization holds for steep forces.
 
 ## Agent Commands

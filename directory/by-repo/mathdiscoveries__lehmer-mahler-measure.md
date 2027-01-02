@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/lehmer-mahler-measure
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `12e31a8ef2bbe899c98de1884e9fd0209d3d6a6e`
-- **Formal Proof Files:** `12` (out of `39` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `f635f34ce9fa66a7f8886ae619b0d02178d6202f`
+- **Formal Proof Files:** `12` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__lehmer-mahler-measure.jsonl.gz` (330 B)
 - **Upstream Git Size:** `868.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T09:03:22Z`
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch mathdiscoveries/lehmer-mahler-measure --dest .
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`Challenge.lean`](https://github.com/mathdiscoveries/lehmer-mahler-measure/blob/12e31a8ef2bbe899c98de1884e9fd0209d3d6a6e/Challenge.lean)
-- `analysis`: [`LehmerMahler.lean`](https://github.com/mathdiscoveries/lehmer-mahler-measure/blob/12e31a8ef2bbe899c98de1884e9fd0209d3d6a6e/LehmerMahler.lean)
-- `analysis`: [`LehmerMahler/Basic.lean`](https://github.com/mathdiscoveries/lehmer-mahler-measure/blob/12e31a8ef2bbe899c98de1884e9fd0209d3d6a6e/LehmerMahler/Basic.lean)
-- `tensors-ml-gpu`: [`LehmerMahler/SmythKernel.lean`](https://github.com/mathdiscoveries/lehmer-mahler-measure/blob/12e31a8ef2bbe899c98de1884e9fd0209d3d6a6e/LehmerMahler/SmythKernel.lean)
+- `analysis`: [`Challenge.lean`](https://github.com/mathdiscoveries/lehmer-mahler-measure/blob/f635f34ce9fa66a7f8886ae619b0d02178d6202f/Challenge.lean)
+- `analysis`: [`LehmerMahler.lean`](https://github.com/mathdiscoveries/lehmer-mahler-measure/blob/f635f34ce9fa66a7f8886ae619b0d02178d6202f/LehmerMahler.lean)
+- `analysis`: [`LehmerMahler/Basic.lean`](https://github.com/mathdiscoveries/lehmer-mahler-measure/blob/f635f34ce9fa66a7f8886ae619b0d02178d6202f/LehmerMahler/Basic.lean)
+- `tensors-ml-gpu`: [`LehmerMahler/SmythKernel.lean`](https://github.com/mathdiscoveries/lehmer-mahler-measure/blob/f635f34ce9fa66a7f8886ae619b0d02178d6202f/LehmerMahler/SmythKernel.lean)

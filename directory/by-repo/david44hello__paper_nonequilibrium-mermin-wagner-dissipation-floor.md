@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `51` (out of `104` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_nonequilibrium-mermin-wagner-dissipation-floor.jsonl.gz` (781 B)
 - **Upstream Git Size:** `3.65 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T23:20:27Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:52:49Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Lower bounds for the entropy production of continuous-spin order in one and two dimensions.
 
 ## Agent Commands

@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/dobbins-lee-order-type-three-interior
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `183f2862af21098a9662cc237b8abe35fcf5cb33`
-- **Formal Proof Files:** `10` (out of `35` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `11ad435ff7de0286120fd9f29c9775c8c6d26313`
+- **Formal Proof Files:** `10` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__dobbins-lee-order-type-three-interior.jsonl.gz` (306 B)
 - **Upstream Git Size:** `131.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T14:35:42Z`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/dobbins-lee-order-type-three-i
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/dobbins-lee-order-type-three-interior/blob/183f2862af21098a9662cc237b8abe35fcf5cb33/Challenge.lean)
-- `combinatorics`: [`DobbinsLeeOrderTypeThreeInterior.lean`](https://github.com/mathdiscoveries/dobbins-lee-order-type-three-interior/blob/183f2862af21098a9662cc237b8abe35fcf5cb33/DobbinsLeeOrderTypeThreeInterior.lean)
-- `combinatorics`: [`DobbinsLeeOrderTypeThreeInterior/Certificate.lean`](https://github.com/mathdiscoveries/dobbins-lee-order-type-three-interior/blob/183f2862af21098a9662cc237b8abe35fcf5cb33/DobbinsLeeOrderTypeThreeInterior/Certificate.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/dobbins-lee-order-type-three-interior/blob/11ad435ff7de0286120fd9f29c9775c8c6d26313/Challenge.lean)
+- `combinatorics`: [`DobbinsLeeOrderTypeThreeInterior.lean`](https://github.com/mathdiscoveries/dobbins-lee-order-type-three-interior/blob/11ad435ff7de0286120fd9f29c9775c8c6d26313/DobbinsLeeOrderTypeThreeInterior.lean)
+- `combinatorics`: [`DobbinsLeeOrderTypeThreeInterior/Certificate.lean`](https://github.com/mathdiscoveries/dobbins-lee-order-type-three-interior/blob/11ad435ff7de0286120fd9f29c9775c8c6d26313/DobbinsLeeOrderTypeThreeInterior/Certificate.lean)

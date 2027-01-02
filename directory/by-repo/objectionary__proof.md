@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/objectionary/proof
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `4b830e562753aebc6dc601f42e155f5f3e13f070`
+- **Pinned Commit (`master`):** `ac2215c4899932f85def7db819a8485d9d335a47`
 - **Formal Proof Files:** `21` (out of `60` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/objectionary__proof.jsonl.gz` (445 B)
-- **Upstream Git Size:** `4.70 MB` | **Stars:** `8` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-12-20T18:03:34Z`
+- **Upstream Git Size:** `4.78 MB` | **Stars:** `8` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2027-01-01T13:30:01Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -31,7 +31,7 @@ python3 scripts/gigalean.py fetch objectionary/proof --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`.github/axioms.lean`](https://github.com/objectionary/proof/blob/4b830e562753aebc6dc601f42e155f5f3e13f070/.github/axioms.lean)
-- `formalized-papers-general`: [`Difftest.lean`](https://github.com/objectionary/proof/blob/4b830e562753aebc6dc601f42e155f5f3e13f070/Difftest.lean)
-- `formalized-papers-general`: [`Main.lean`](https://github.com/objectionary/proof/blob/4b830e562753aebc6dc601f42e155f5f3e13f070/Main.lean)
-- `theoretical-physics-quantum-gravity`: [`PhiConfluence/Diamond.lean`](https://github.com/objectionary/proof/blob/4b830e562753aebc6dc601f42e155f5f3e13f070/PhiConfluence/Diamond.lean)
+- `formalized-papers-general`: [`.github/axioms.lean`](https://github.com/objectionary/proof/blob/ac2215c4899932f85def7db819a8485d9d335a47/.github/axioms.lean)
+- `formalized-papers-general`: [`Difftest.lean`](https://github.com/objectionary/proof/blob/ac2215c4899932f85def7db819a8485d9d335a47/Difftest.lean)
+- `formalized-papers-general`: [`Main.lean`](https://github.com/objectionary/proof/blob/ac2215c4899932f85def7db819a8485d9d335a47/Main.lean)
+- `theoretical-physics-quantum-gravity`: [`PhiConfluence/Diamond.lean`](https://github.com/objectionary/proof/blob/ac2215c4899932f85def7db819a8485d9d335a47/PhiConfluence/Diamond.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c666da3ccd0ce0e6c00cb0a3dc77f9984066f3d1`
 - **Formal Proof Files:** `2,225` (out of `2,376` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kavanaghpatrick__us-tax-code-lean.jsonl.gz` (14.5 KB)
-- **Upstream Git Size:** `15.64 MB` | **Stars:** `6` | **License:** `Unknown`
+- **Upstream Git Size:** `15.64 MB` | **Stars:** `7` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2025-12-18T22:37:43Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

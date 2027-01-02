@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/badkobeh-ochem-word-b5
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2ea1d9732cb02d6ff08f41306fc9c37119f60cb4`
+- **Pinned Commit (`main`):** `d46c546a961f9c1be6ba63d11f7bc503498afda2`
 - **Formal Proof Files:** `13` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__badkobeh-ochem-word-b5.jsonl.gz` (350 B)
 - **Upstream Git Size:** `788.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/badkobeh-ochem-word-b5 --dest 
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`BadkobehOchemB5.lean`](https://github.com/mathdiscoveries/badkobeh-ochem-word-b5/blob/2ea1d9732cb02d6ff08f41306fc9c37119f60cb4/BadkobehOchemB5.lean)
-- `tactics-meta-infrastructure`: [`BadkobehOchemB5/ComplexityAndSturmian.lean`](https://github.com/mathdiscoveries/badkobeh-ochem-word-b5/blob/2ea1d9732cb02d6ff08f41306fc9c37119f60cb4/BadkobehOchemB5/ComplexityAndSturmian.lean)
-- `tactics-meta-infrastructure`: [`BadkobehOchemB5/CriticalExponent.lean`](https://github.com/mathdiscoveries/badkobeh-ochem-word-b5/blob/2ea1d9732cb02d6ff08f41306fc9c37119f60cb4/BadkobehOchemB5/CriticalExponent.lean)
+- `tactics-meta-infrastructure`: [`BadkobehOchemB5.lean`](https://github.com/mathdiscoveries/badkobeh-ochem-word-b5/blob/d46c546a961f9c1be6ba63d11f7bc503498afda2/BadkobehOchemB5.lean)
+- `tactics-meta-infrastructure`: [`BadkobehOchemB5/ComplexityAndSturmian.lean`](https://github.com/mathdiscoveries/badkobeh-ochem-word-b5/blob/d46c546a961f9c1be6ba63d11f7bc503498afda2/BadkobehOchemB5/ComplexityAndSturmian.lean)
+- `tactics-meta-infrastructure`: [`BadkobehOchemB5/CriticalExponent.lean`](https://github.com/mathdiscoveries/badkobeh-ochem-word-b5/blob/d46c546a961f9c1be6ba63d11f7bc503498afda2/BadkobehOchemB5/CriticalExponent.lean)

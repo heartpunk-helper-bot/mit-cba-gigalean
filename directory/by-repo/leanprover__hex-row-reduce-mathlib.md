@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0b646a4886c045dbc6b4cde05cd9a370f3da3f31`
 - **Formal Proof Files:** `6` (out of `15` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__hex-row-reduce-mathlib.jsonl.gz` (267 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `142.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-17T18:21:50Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via AnabLab/section-conjecture.
 
 ## Agent Commands

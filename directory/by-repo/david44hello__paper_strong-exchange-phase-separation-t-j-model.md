@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/david44hello/paper_strong-exchange-phase-separation-t-j-model
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e23f1bd0af66b95506c8a41862fd01765b0c6633`
-- **Formal Proof Files:** `15` (out of `48` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/david44hello__paper_strong-exchange-phase-separation-t-j-model.jsonl.gz` (426 B)
-- **Upstream Git Size:** `925.0 KB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T03:55:41Z`
+- **Pinned Commit (`main`):** `575bcb639c5339b365c1376f6660f7101b66f2d8`
+- **Formal Proof Files:** `15` (out of `55` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/david44hello__paper_strong-exchange-phase-separation-t-j-model.jsonl.gz` (443 B)
+- **Upstream Git Size:** `1.42 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T03:35:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Strong Exchange Separates Electrons and Holes in the t-J Model into Two Phases at Every Density.
 
 ## Agent Commands
@@ -23,10 +23,10 @@ python3 scripts/gigalean.py fetch david44hello/paper_strong-exchange-phase-separ
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `lean` | 15 |
+| `tactics-meta-infrastructure` | `paper:lean` | 15 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/PrintAxioms.lean`](https://github.com/david44hello/paper_strong-exchange-phase-separation-t-j-model/blob/e23f1bd0af66b95506c8a41862fd01765b0c6633/lean/PrintAxioms.lean)
-- `tactics-meta-infrastructure`: [`lean/RegistryChallenge.lean`](https://github.com/david44hello/paper_strong-exchange-phase-separation-t-j-model/blob/e23f1bd0af66b95506c8a41862fd01765b0c6633/lean/RegistryChallenge.lean)
-- `tactics-meta-infrastructure`: [`lean/RegistrySolution.lean`](https://github.com/david44hello/paper_strong-exchange-phase-separation-t-j-model/blob/e23f1bd0af66b95506c8a41862fd01765b0c6633/lean/RegistrySolution.lean)
+- `tactics-meta-infrastructure`: [`lean/PrintAxioms.lean`](https://github.com/david44hello/paper_strong-exchange-phase-separation-t-j-model/blob/575bcb639c5339b365c1376f6660f7101b66f2d8/lean/PrintAxioms.lean)
+- `tactics-meta-infrastructure`: [`lean/RegistryChallenge.lean`](https://github.com/david44hello/paper_strong-exchange-phase-separation-t-j-model/blob/575bcb639c5339b365c1376f6660f7101b66f2d8/lean/RegistryChallenge.lean)
+- `tactics-meta-infrastructure`: [`lean/RegistrySolution.lean`](https://github.com/david44hello/paper_strong-exchange-phase-separation-t-j-model/blob/575bcb639c5339b365c1376f6660f7101b66f2d8/lean/RegistrySolution.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7c447f133be3fe12fde0f6129565858d851da0a2`
 - **Formal Proof Files:** `90` (out of `125` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AndrewVSutherland__schoenfeld-rh-lean.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `300.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `300.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T19:21:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

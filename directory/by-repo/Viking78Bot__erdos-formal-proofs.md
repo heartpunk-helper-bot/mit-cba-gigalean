@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Viking78Bot__erdos-formal-proofs.jsonl.gz` (232 B)
 - **Upstream Git Size:** `40.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-05T05:11:51Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T14:00:47Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 1052: Subbarao–Warren Classification of Unitary Perfect Numbers with v₂(n) ≤ 2.
 
 ## Agent Commands

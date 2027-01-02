@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/cerny-synchronizing-automata
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `8fe8d9b768d15c5a421fe02e6d482152ba0209c7`
+- **Pinned Commit (`main`):** `c52aa288712acfe6e15a15bf5c974450739a91e8`
 - **Formal Proof Files:** `30` (out of `58` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__cerny-synchronizing-automata.jsonl.gz` (548 B)
 - **Upstream Git Size:** `1.08 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T16:07:09Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T09:13:05Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Explicit Finite-State Bounds, Linear-Algebraic Parity Sharpenings, and Exact Compression Laws for Synchronizing Automata.
 
 ## Agent Commands
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch mathdiscoveries/cerny-synchronizing-automata -
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`CernyAutomata.lean`](https://github.com/mathdiscoveries/cerny-synchronizing-automata/blob/8fe8d9b768d15c5a421fe02e6d482152ba0209c7/CernyAutomata.lean)
-- `computer-science-verification`: [`CernyAutomata/AutomatonBounds.lean`](https://github.com/mathdiscoveries/cerny-synchronizing-automata/blob/8fe8d9b768d15c5a421fe02e6d482152ba0209c7/CernyAutomata/AutomatonBounds.lean)
-- `computer-science-verification`: [`CernyAutomata/Basic.lean`](https://github.com/mathdiscoveries/cerny-synchronizing-automata/blob/8fe8d9b768d15c5a421fe02e6d482152ba0209c7/CernyAutomata/Basic.lean)
-- `number-theory`: [`CernyAutomata/ThreeRegimeQuadratic.lean`](https://github.com/mathdiscoveries/cerny-synchronizing-automata/blob/8fe8d9b768d15c5a421fe02e6d482152ba0209c7/CernyAutomata/ThreeRegimeQuadratic.lean)
+- `computer-science-verification`: [`CernyAutomata.lean`](https://github.com/mathdiscoveries/cerny-synchronizing-automata/blob/c52aa288712acfe6e15a15bf5c974450739a91e8/CernyAutomata.lean)
+- `computer-science-verification`: [`CernyAutomata/AutomatonBounds.lean`](https://github.com/mathdiscoveries/cerny-synchronizing-automata/blob/c52aa288712acfe6e15a15bf5c974450739a91e8/CernyAutomata/AutomatonBounds.lean)
+- `computer-science-verification`: [`CernyAutomata/Basic.lean`](https://github.com/mathdiscoveries/cerny-synchronizing-automata/blob/c52aa288712acfe6e15a15bf5c974450739a91e8/CernyAutomata/Basic.lean)
+- `number-theory`: [`CernyAutomata/ThreeRegimeQuadratic.lean`](https://github.com/mathdiscoveries/cerny-synchronizing-automata/blob/c52aa288712acfe6e15a15bf5c974450739a91e8/CernyAutomata/ThreeRegimeQuadratic.lean)

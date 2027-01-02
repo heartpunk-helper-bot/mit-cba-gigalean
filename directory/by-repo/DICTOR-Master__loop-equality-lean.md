@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DICTOR-Master/loop-equality-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `61ced777a5d4a3374c142531036a595241f50281`
+- **Pinned Commit (`main`):** `73c96f42f9be963c3daef375552d3f2eb5566c8b`
 - **Formal Proof Files:** `127` (out of `147` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DICTOR-Master__loop-equality-lean.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `885.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-23T19:38:08Z`
+- **Upstream Git Size:** `869.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T22:49:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Loop Equality: closed non-backtracking loops on every close-packed stacking.
 
 ## Agent Commands
@@ -30,8 +30,8 @@ python3 scripts/gigalean.py fetch DICTOR-Master/loop-equality-lean --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`LoopEquality/Graph.lean`](https://github.com/DICTOR-Master/loop-equality-lean/blob/61ced777a5d4a3374c142531036a595241f50281/LoopEquality/Graph.lean)
-- `combinatorics`: [`LoopEquality/Matching.lean`](https://github.com/DICTOR-Master/loop-equality-lean/blob/61ced777a5d4a3374c142531036a595241f50281/LoopEquality/Matching.lean)
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/DICTOR-Master/loop-equality-lean/blob/61ced777a5d4a3374c142531036a595241f50281/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`LoopEquality.lean`](https://github.com/DICTOR-Master/loop-equality-lean/blob/61ced777a5d4a3374c142531036a595241f50281/LoopEquality.lean)
-- `theoretical-physics-quantum-gravity`: [`LoopEquality/ArcCounts.lean`](https://github.com/DICTOR-Master/loop-equality-lean/blob/61ced777a5d4a3374c142531036a595241f50281/LoopEquality/ArcCounts.lean)
+- `combinatorics`: [`LoopEquality/Graph.lean`](https://github.com/DICTOR-Master/loop-equality-lean/blob/73c96f42f9be963c3daef375552d3f2eb5566c8b/LoopEquality/Graph.lean)
+- `combinatorics`: [`LoopEquality/Matching.lean`](https://github.com/DICTOR-Master/loop-equality-lean/blob/73c96f42f9be963c3daef375552d3f2eb5566c8b/LoopEquality/Matching.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/DICTOR-Master/loop-equality-lean/blob/73c96f42f9be963c3daef375552d3f2eb5566c8b/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`LoopEquality.lean`](https://github.com/DICTOR-Master/loop-equality-lean/blob/73c96f42f9be963c3daef375552d3f2eb5566c8b/LoopEquality.lean)
+- `theoretical-physics-quantum-gravity`: [`LoopEquality/ArcCounts.lean`](https://github.com/DICTOR-Master/loop-equality-lean/blob/73c96f42f9be963c3daef375552d3f2eb5566c8b/LoopEquality/ArcCounts.lean)

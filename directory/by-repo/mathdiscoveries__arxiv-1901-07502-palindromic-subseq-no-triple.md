@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4e93a55142e3055080403dcb6591db217fcb7cdd`
+- **Pinned Commit (`main`):** `ca4fa13d682ab85ac0d6b93d8d40ecfc16d18a57`
 - **Formal Proof Files:** `9` (out of `30` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-1901-07502-palindromic-subseq-no-triple.jsonl.gz` (294 B)
 - **Upstream Git Size:** `54.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/arxiv-1901-07502-palindromic-s
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple/blob/4e93a55142e3055080403dcb6591db217fcb7cdd/Challenge.lean)
-- `tactics-meta-infrastructure`: [`PalindromicSubseqNoTriple.lean`](https://github.com/mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple/blob/4e93a55142e3055080403dcb6591db217fcb7cdd/PalindromicSubseqNoTriple.lean)
-- `tactics-meta-infrastructure`: [`PalindromicSubseqNoTriple/Bound.lean`](https://github.com/mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple/blob/4e93a55142e3055080403dcb6591db217fcb7cdd/PalindromicSubseqNoTriple/Bound.lean)
+- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple/blob/ca4fa13d682ab85ac0d6b93d8d40ecfc16d18a57/Challenge.lean)
+- `tactics-meta-infrastructure`: [`PalindromicSubseqNoTriple.lean`](https://github.com/mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple/blob/ca4fa13d682ab85ac0d6b93d8d40ecfc16d18a57/PalindromicSubseqNoTriple.lean)
+- `tactics-meta-infrastructure`: [`PalindromicSubseqNoTriple/Bound.lean`](https://github.com/mathdiscoveries/arxiv-1901-07502-palindromic-subseq-no-triple/blob/ca4fa13d682ab85ac0d6b93d8d40ecfc16d18a57/PalindromicSubseqNoTriple/Bound.lean)

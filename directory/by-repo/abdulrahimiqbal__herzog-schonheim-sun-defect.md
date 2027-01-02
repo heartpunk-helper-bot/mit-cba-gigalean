@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/abdulrahimiqbal/herzog-schonheim-sun-defect
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `669ed5a26a62b106263be9b94f8b665613750fa2`
+- **Pinned Commit (`main`):** `e92986a3d0dde1722395f4d3e17f573e4d780248`
 - **Formal Proof Files:** `10` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/abdulrahimiqbal__herzog-schonheim-sun-defect.jsonl.gz` (337 B)
 - **Upstream Git Size:** `2.06 MB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch abdulrahimiqbal/herzog-schonheim-sun-defect --
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Challenge.lean`](https://github.com/abdulrahimiqbal/herzog-schonheim-sun-defect/blob/669ed5a26a62b106263be9b94f8b665613750fa2/Challenge.lean)
-- `algebra`: [`CheckAxioms.lean`](https://github.com/abdulrahimiqbal/herzog-schonheim-sun-defect/blob/669ed5a26a62b106263be9b94f8b665613750fa2/CheckAxioms.lean)
-- `algebra`: [`HerzogSchonheim.lean`](https://github.com/abdulrahimiqbal/herzog-schonheim-sun-defect/blob/669ed5a26a62b106263be9b94f8b665613750fa2/HerzogSchonheim.lean)
-- `analysis`: [`HerzogSchonheim/AnalyticBounds.lean`](https://github.com/abdulrahimiqbal/herzog-schonheim-sun-defect/blob/669ed5a26a62b106263be9b94f8b665613750fa2/HerzogSchonheim/AnalyticBounds.lean)
+- `algebra`: [`Challenge.lean`](https://github.com/abdulrahimiqbal/herzog-schonheim-sun-defect/blob/e92986a3d0dde1722395f4d3e17f573e4d780248/Challenge.lean)
+- `algebra`: [`CheckAxioms.lean`](https://github.com/abdulrahimiqbal/herzog-schonheim-sun-defect/blob/e92986a3d0dde1722395f4d3e17f573e4d780248/CheckAxioms.lean)
+- `algebra`: [`HerzogSchonheim.lean`](https://github.com/abdulrahimiqbal/herzog-schonheim-sun-defect/blob/e92986a3d0dde1722395f4d3e17f573e4d780248/HerzogSchonheim.lean)
+- `analysis`: [`HerzogSchonheim/AnalyticBounds.lean`](https://github.com/abdulrahimiqbal/herzog-schonheim-sun-defect/blob/e92986a3d0dde1722395f4d3e17f573e4d780248/HerzogSchonheim/AnalyticBounds.lean)

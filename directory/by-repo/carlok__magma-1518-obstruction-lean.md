@@ -1,13 +1,13 @@
 # carlok/magma-1518-obstruction-lean
 
 - **Upstream URL:** https://github.com/carlok/magma-1518-obstruction-lean
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `7186040b8bf52679ea9c48e3e2bb0aca9eca1c4b`
 - **Formal Proof Files:** `16` (out of `161` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/carlok__magma-1518-obstruction-lean.jsonl.gz` (369 B)
 - **Upstream Git Size:** `1.22 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-25T21:09:29Z`
-- **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — One-generated (1518 + 3862)-magmas are trivial or the Z/3 shift; an explicit family of finite 1518-magmas violating laws.
+- **Notes:** Carlo Perassi: One-generated (1518+3862)-magmas and an obstruction for constant-coefficient magma cohomology (ETP laws) in Lean 4 (Apache-2.0).
 
 ## Agent Commands
 ```bash

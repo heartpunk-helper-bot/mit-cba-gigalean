@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c46864bec1b8807544395ddf67842c07ae87c68f`
 - **Formal Proof Files:** `71` (out of `95` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/serggasp__subexp-forest-deletion.jsonl.gz` (903 B)
-- **Upstream Git Size:** `875.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-23T13:41:06Z`
+- **Upstream Git Size:** `879.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T01:42:59Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Subexponential parameterized algorithms for Pseudoforest Deletion, Almost Forest Deletion, Feedback Vertex Set and r-Pat.
 
 ## Agent Commands

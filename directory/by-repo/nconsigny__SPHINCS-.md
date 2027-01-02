@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/nconsigny/SPHINCS-
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `041097ee0e1bbd1c264dbf8a2e3908b883e51d15`
-- **Formal Proof Files:** `49` (out of `420` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `e9cfae55c03ef42b95b660d2ded1a625c5ea577f`
+- **Formal Proof Files:** `49` (out of `413` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/nconsigny__SPHINCS-.jsonl.gz` (813 B)
 - **Upstream Git Size:** `4.07 MB` | **Stars:** `21` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-09T22:50:19Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2026-12-31T00:12:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch nconsigny/SPHINCS- --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`legacy/verity/Compiler/Proofs/Frames.lean`](https://github.com/nconsigny/SPHINCS-/blob/041097ee0e1bbd1c264dbf8a2e3908b883e51d15/legacy/verity/Compiler/Proofs/Frames.lean)
-- `computer-science-verification`: [`legacy/verity/SphincsMinusVerifierSpec/C13Concrete.lean`](https://github.com/nconsigny/SPHINCS-/blob/041097ee0e1bbd1c264dbf8a2e3908b883e51d15/legacy/verity/SphincsMinusVerifierSpec/C13Concrete.lean)
-- `computer-science-verification`: [`legacy/verity/SphincsMinusVerifierSpec/C13ConcreteAxioms.lean`](https://github.com/nconsigny/SPHINCS-/blob/041097ee0e1bbd1c264dbf8a2e3908b883e51d15/legacy/verity/SphincsMinusVerifierSpec/C13ConcreteAxioms.lean)
-- `number-theory`: [`legacy/verity/SphincsMinusVerifiers/C13AddressArithmetic.lean`](https://github.com/nconsigny/SPHINCS-/blob/041097ee0e1bbd1c264dbf8a2e3908b883e51d15/legacy/verity/SphincsMinusVerifiers/C13AddressArithmetic.lean)
+- `computer-science-verification`: [`legacy/verity/Compiler/Proofs/Frames.lean`](https://github.com/nconsigny/SPHINCS-/blob/e9cfae55c03ef42b95b660d2ded1a625c5ea577f/legacy/verity/Compiler/Proofs/Frames.lean)
+- `computer-science-verification`: [`legacy/verity/SphincsMinusVerifierSpec/C13Concrete.lean`](https://github.com/nconsigny/SPHINCS-/blob/e9cfae55c03ef42b95b660d2ded1a625c5ea577f/legacy/verity/SphincsMinusVerifierSpec/C13Concrete.lean)
+- `computer-science-verification`: [`legacy/verity/SphincsMinusVerifierSpec/C13ConcreteAxioms.lean`](https://github.com/nconsigny/SPHINCS-/blob/e9cfae55c03ef42b95b660d2ded1a625c5ea577f/legacy/verity/SphincsMinusVerifierSpec/C13ConcreteAxioms.lean)
+- `number-theory`: [`legacy/verity/SphincsMinusVerifiers/C13AddressArithmetic.lean`](https://github.com/nconsigny/SPHINCS-/blob/e9cfae55c03ef42b95b660d2ded1a625c5ea577f/legacy/verity/SphincsMinusVerifiers/C13AddressArithmetic.lean)

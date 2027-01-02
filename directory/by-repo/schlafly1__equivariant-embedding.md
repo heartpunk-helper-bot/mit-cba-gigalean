@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `dff9e81a282d20fb0979ff37d71993725ebcb422`
 - **Formal Proof Files:** `15` (out of `35` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/schlafly1__equivariant-embedding.jsonl.gz` (363 B)
-- **Upstream Git Size:** `501.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-01T20:31:46Z`
+- **Upstream Git Size:** `505.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T20:13:14Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Equivariant isometric embeddings via Günther's method.
 
 ## Agent Commands

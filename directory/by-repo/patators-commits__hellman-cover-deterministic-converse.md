@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/patators-commits/hellman-cover-deterministic-converse
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a73911b0be14395fd75cfffeb8336a0870b6c8f9`
+- **Pinned Commit (`main`):** `1717ecf187d46fefefb002c933f977103a74ea3f`
 - **Formal Proof Files:** `9` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/patators-commits__hellman-cover-deterministic-converse.jsonl.gz` (302 B)
 - **Upstream Git Size:** `96.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch patators-commits/hellman-cover-deterministic-c
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`Challenge.lean`](https://github.com/patators-commits/hellman-cover-deterministic-converse/blob/a73911b0be14395fd75cfffeb8336a0870b6c8f9/Challenge.lean)
-- `analysis`: [`HellmanCoverConverse.lean`](https://github.com/patators-commits/hellman-cover-deterministic-converse/blob/a73911b0be14395fd75cfffeb8336a0870b6c8f9/HellmanCoverConverse.lean)
-- `analysis`: [`HellmanCoverConverse/Constants.lean`](https://github.com/patators-commits/hellman-cover-deterministic-converse/blob/a73911b0be14395fd75cfffeb8336a0870b6c8f9/HellmanCoverConverse/Constants.lean)
-- `probability-statistics`: [`HellmanCoverConverse/MarkovChain.lean`](https://github.com/patators-commits/hellman-cover-deterministic-converse/blob/a73911b0be14395fd75cfffeb8336a0870b6c8f9/HellmanCoverConverse/MarkovChain.lean)
+- `analysis`: [`Challenge.lean`](https://github.com/patators-commits/hellman-cover-deterministic-converse/blob/1717ecf187d46fefefb002c933f977103a74ea3f/Challenge.lean)
+- `analysis`: [`HellmanCoverConverse.lean`](https://github.com/patators-commits/hellman-cover-deterministic-converse/blob/1717ecf187d46fefefb002c933f977103a74ea3f/HellmanCoverConverse.lean)
+- `analysis`: [`HellmanCoverConverse/Constants.lean`](https://github.com/patators-commits/hellman-cover-deterministic-converse/blob/1717ecf187d46fefefb002c933f977103a74ea3f/HellmanCoverConverse/Constants.lean)
+- `probability-statistics`: [`HellmanCoverConverse/MarkovChain.lean`](https://github.com/patators-commits/hellman-cover-deterministic-converse/blob/1717ecf187d46fefefb002c933f977103a74ea3f/HellmanCoverConverse/MarkovChain.lean)
