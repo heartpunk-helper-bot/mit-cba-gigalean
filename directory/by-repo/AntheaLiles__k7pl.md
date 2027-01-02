@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4e4a401e0cc6c33d68d214bcdc346005ba3d7e98`
 - **Formal Proof Files:** `136` (out of `657` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AntheaLiles__k7pl.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `17.11 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-30T00:05:12Z`
+- **Upstream Git Size:** `11.43 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-01T18:35:29Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

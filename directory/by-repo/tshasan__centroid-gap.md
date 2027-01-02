@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/tshasan/centroid-gap
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `867340d97a31bb1a6885533918668f1754b4478e`
-- **Formal Proof Files:** `47` (out of `71` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `1648dd089a3596d7fdd9fdb9c1582aeb16ceeb07`
+- **Formal Proof Files:** `47` (out of `74` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tshasan__centroid-gap.jsonl.gz` (741 B)
-- **Upstream Git Size:** `4.25 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-29T03:12:57Z`
+- **Upstream Git Size:** `4.90 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-12-30T05:47:52Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -33,10 +33,10 @@ python3 scripts/gigalean.py fetch tshasan/centroid-gap --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`IndexRecall/GraphConic.lean`](https://github.com/tshasan/centroid-gap/blob/867340d97a31bb1a6885533918668f1754b4478e/IndexRecall/GraphConic.lean)
-- `combinatorics`: [`IndexRecall/PlanarFamily.lean`](https://github.com/tshasan/centroid-gap/blob/867340d97a31bb1a6885533918668f1754b4478e/IndexRecall/PlanarFamily.lean)
-- `combinatorics`: [`IndexRecall/PlanarIVF.lean`](https://github.com/tshasan/centroid-gap/blob/867340d97a31bb1a6885533918668f1754b4478e/IndexRecall/PlanarIVF.lean)
-- `formalized-papers-general`: [`IndexRecall.lean`](https://github.com/tshasan/centroid-gap/blob/867340d97a31bb1a6885533918668f1754b4478e/IndexRecall.lean)
-- `formalized-papers-general`: [`IndexRecall/EMeansGeometry.lean`](https://github.com/tshasan/centroid-gap/blob/867340d97a31bb1a6885533918668f1754b4478e/IndexRecall/EMeansGeometry.lean)
-- `formalized-papers-general`: [`IndexRecall/EMeansSeedCounting.lean`](https://github.com/tshasan/centroid-gap/blob/867340d97a31bb1a6885533918668f1754b4478e/IndexRecall/EMeansSeedCounting.lean)
-- `probability-statistics`: [`IndexRecall/EMeansRandomGeometry.lean`](https://github.com/tshasan/centroid-gap/blob/867340d97a31bb1a6885533918668f1754b4478e/IndexRecall/EMeansRandomGeometry.lean)
+- `combinatorics`: [`IndexRecall/GraphConic.lean`](https://github.com/tshasan/centroid-gap/blob/1648dd089a3596d7fdd9fdb9c1582aeb16ceeb07/IndexRecall/GraphConic.lean)
+- `combinatorics`: [`IndexRecall/PlanarFamily.lean`](https://github.com/tshasan/centroid-gap/blob/1648dd089a3596d7fdd9fdb9c1582aeb16ceeb07/IndexRecall/PlanarFamily.lean)
+- `combinatorics`: [`IndexRecall/PlanarIVF.lean`](https://github.com/tshasan/centroid-gap/blob/1648dd089a3596d7fdd9fdb9c1582aeb16ceeb07/IndexRecall/PlanarIVF.lean)
+- `formalized-papers-general`: [`IndexRecall.lean`](https://github.com/tshasan/centroid-gap/blob/1648dd089a3596d7fdd9fdb9c1582aeb16ceeb07/IndexRecall.lean)
+- `formalized-papers-general`: [`IndexRecall/EMeansGeometry.lean`](https://github.com/tshasan/centroid-gap/blob/1648dd089a3596d7fdd9fdb9c1582aeb16ceeb07/IndexRecall/EMeansGeometry.lean)
+- `formalized-papers-general`: [`IndexRecall/EMeansSeedCounting.lean`](https://github.com/tshasan/centroid-gap/blob/1648dd089a3596d7fdd9fdb9c1582aeb16ceeb07/IndexRecall/EMeansSeedCounting.lean)
+- `probability-statistics`: [`IndexRecall/EMeansRandomGeometry.lean`](https://github.com/tshasan/centroid-gap/blob/1648dd089a3596d7fdd9fdb9c1582aeb16ceeb07/IndexRecall/EMeansRandomGeometry.lean)

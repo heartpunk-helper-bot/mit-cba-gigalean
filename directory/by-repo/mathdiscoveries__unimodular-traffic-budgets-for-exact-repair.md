@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/unimodular-traffic-budgets-for-exact-repair
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b329267f5792f0cf5709fb3a7d5cb19eaae68217`
+- **Pinned Commit (`main`):** `d8dfbccb56d9458a56a3a271f72788e13b7b1915`
 - **Formal Proof Files:** `14` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__unimodular-traffic-budgets-for-exact-repair.jsonl.gz` (375 B)
 - **Upstream Git Size:** `124.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch mathdiscoveries/unimodular-traffic-budgets-for
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Challenge.lean`](https://github.com/mathdiscoveries/unimodular-traffic-budgets-for-exact-repair/blob/b329267f5792f0cf5709fb3a7d5cb19eaae68217/Challenge.lean)
-- `algebra`: [`Solution.lean`](https://github.com/mathdiscoveries/unimodular-traffic-budgets-for-exact-repair/blob/b329267f5792f0cf5709fb3a7d5cb19eaae68217/Solution.lean)
-- `algebra`: [`UnimodularTrafficBudgetsForExactRepair.lean`](https://github.com/mathdiscoveries/unimodular-traffic-budgets-for-exact-repair/blob/b329267f5792f0cf5709fb3a7d5cb19eaae68217/UnimodularTrafficBudgetsForExactRepair.lean)
-- `information-game-theory`: [`UnimodularTrafficBudgetsForExactRepair/Entropy.lean`](https://github.com/mathdiscoveries/unimodular-traffic-budgets-for-exact-repair/blob/b329267f5792f0cf5709fb3a7d5cb19eaae68217/UnimodularTrafficBudgetsForExactRepair/Entropy.lean)
+- `algebra`: [`Challenge.lean`](https://github.com/mathdiscoveries/unimodular-traffic-budgets-for-exact-repair/blob/d8dfbccb56d9458a56a3a271f72788e13b7b1915/Challenge.lean)
+- `algebra`: [`Solution.lean`](https://github.com/mathdiscoveries/unimodular-traffic-budgets-for-exact-repair/blob/d8dfbccb56d9458a56a3a271f72788e13b7b1915/Solution.lean)
+- `algebra`: [`UnimodularTrafficBudgetsForExactRepair.lean`](https://github.com/mathdiscoveries/unimodular-traffic-budgets-for-exact-repair/blob/d8dfbccb56d9458a56a3a271f72788e13b7b1915/UnimodularTrafficBudgetsForExactRepair.lean)
+- `information-game-theory`: [`UnimodularTrafficBudgetsForExactRepair/Entropy.lean`](https://github.com/mathdiscoveries/unimodular-traffic-budgets-for-exact-repair/blob/d8dfbccb56d9458a56a3a271f72788e13b7b1915/UnimodularTrafficBudgetsForExactRepair/Entropy.lean)

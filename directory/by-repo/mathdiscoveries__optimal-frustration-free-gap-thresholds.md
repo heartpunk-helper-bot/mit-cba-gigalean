@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/optimal-frustration-free-gap-thresholds
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3c1854c7d77062f42123ba0bce807498fd7934a1`
+- **Pinned Commit (`main`):** `9311e7c7a8e4e734e1eea47482d3b6295c11e9d4`
 - **Formal Proof Files:** `11` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__optimal-frustration-free-gap-thresholds.jsonl.gz` (364 B)
 - **Upstream Git Size:** `789.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -32,8 +32,8 @@ python3 scripts/gigalean.py fetch mathdiscoveries/optimal-frustration-free-gap-t
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Challenge.lean`](https://github.com/mathdiscoveries/optimal-frustration-free-gap-thresholds/blob/3c1854c7d77062f42123ba0bce807498fd7934a1/Challenge.lean)
-- `algebra`: [`FrustrationFreeGaps.lean`](https://github.com/mathdiscoveries/optimal-frustration-free-gap-thresholds/blob/3c1854c7d77062f42123ba0bce807498fd7934a1/FrustrationFreeGaps.lean)
-- `algebra`: [`FrustrationFreeGaps/Defs.lean`](https://github.com/mathdiscoveries/optimal-frustration-free-gap-thresholds/blob/3c1854c7d77062f42123ba0bce807498fd7934a1/FrustrationFreeGaps/Defs.lean)
-- `combinatorics`: [`FrustrationFreeGaps/TwoProjectorAndGraph.lean`](https://github.com/mathdiscoveries/optimal-frustration-free-gap-thresholds/blob/3c1854c7d77062f42123ba0bce807498fd7934a1/FrustrationFreeGaps/TwoProjectorAndGraph.lean)
-- `linear-representation`: [`FrustrationFreeGaps/HeisenbergTightness.lean`](https://github.com/mathdiscoveries/optimal-frustration-free-gap-thresholds/blob/3c1854c7d77062f42123ba0bce807498fd7934a1/FrustrationFreeGaps/HeisenbergTightness.lean)
+- `algebra`: [`Challenge.lean`](https://github.com/mathdiscoveries/optimal-frustration-free-gap-thresholds/blob/9311e7c7a8e4e734e1eea47482d3b6295c11e9d4/Challenge.lean)
+- `algebra`: [`FrustrationFreeGaps.lean`](https://github.com/mathdiscoveries/optimal-frustration-free-gap-thresholds/blob/9311e7c7a8e4e734e1eea47482d3b6295c11e9d4/FrustrationFreeGaps.lean)
+- `algebra`: [`FrustrationFreeGaps/Defs.lean`](https://github.com/mathdiscoveries/optimal-frustration-free-gap-thresholds/blob/9311e7c7a8e4e734e1eea47482d3b6295c11e9d4/FrustrationFreeGaps/Defs.lean)
+- `combinatorics`: [`FrustrationFreeGaps/TwoProjectorAndGraph.lean`](https://github.com/mathdiscoveries/optimal-frustration-free-gap-thresholds/blob/9311e7c7a8e4e734e1eea47482d3b6295c11e9d4/FrustrationFreeGaps/TwoProjectorAndGraph.lean)
+- `linear-representation`: [`FrustrationFreeGaps/HeisenbergTightness.lean`](https://github.com/mathdiscoveries/optimal-frustration-free-gap-thresholds/blob/9311e7c7a8e4e734e1eea47482d3b6295c11e9d4/FrustrationFreeGaps/HeisenbergTightness.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Cyphrme/factoring-trust
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `6d4a9286c5654efc96dae335b502561681cbed73`
-- **Formal Proof Files:** `77` (out of `98` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `538f2ef3bf64edd50dc66b6c443a4b204b249bf8`
+- **Formal Proof Files:** `77` (out of `120` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Cyphrme__factoring-trust.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `9.85 MB` | **Stars:** `71` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-22T21:22:50Z`
+- **Upstream Git Size:** `16.19 MB` | **Stars:** `71` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2027-01-01T04:39:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -38,9 +38,9 @@ python3 scripts/gigalean.py fetch Cyphrme/factoring-trust --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`Log/WindowScheme.lean`](https://github.com/Cyphrme/factoring-trust/blob/6d4a9286c5654efc96dae335b502561681cbed73/Log/WindowScheme.lean)
-- `computer-science-verification`: [`Checks.lean`](https://github.com/Cyphrme/factoring-trust/blob/6d4a9286c5654efc96dae335b502561681cbed73/Checks.lean)
-- `computer-science-verification`: [`Checks/AxiomScan.lean`](https://github.com/Cyphrme/factoring-trust/blob/6d4a9286c5654efc96dae335b502561681cbed73/Checks/AxiomScan.lean)
-- `computer-science-verification`: [`Checks/CorePath.lean`](https://github.com/Cyphrme/factoring-trust/blob/6d4a9286c5654efc96dae335b502561681cbed73/Checks/CorePath.lean)
-- `linear-representation`: [`Core/Foundation/Representation.lean`](https://github.com/Cyphrme/factoring-trust/blob/6d4a9286c5654efc96dae335b502561681cbed73/Core/Foundation/Representation.lean)
-- `number-theory`: [`Evidence/Partition.lean`](https://github.com/Cyphrme/factoring-trust/blob/6d4a9286c5654efc96dae335b502561681cbed73/Evidence/Partition.lean)
+- `algebraic-geometry`: [`Log/WindowScheme.lean`](https://github.com/Cyphrme/factoring-trust/blob/538f2ef3bf64edd50dc66b6c443a4b204b249bf8/Log/WindowScheme.lean)
+- `computer-science-verification`: [`Checks.lean`](https://github.com/Cyphrme/factoring-trust/blob/538f2ef3bf64edd50dc66b6c443a4b204b249bf8/Checks.lean)
+- `computer-science-verification`: [`Checks/AxiomScan.lean`](https://github.com/Cyphrme/factoring-trust/blob/538f2ef3bf64edd50dc66b6c443a4b204b249bf8/Checks/AxiomScan.lean)
+- `computer-science-verification`: [`Checks/CorePath.lean`](https://github.com/Cyphrme/factoring-trust/blob/538f2ef3bf64edd50dc66b6c443a4b204b249bf8/Checks/CorePath.lean)
+- `linear-representation`: [`Core/Foundation/Representation.lean`](https://github.com/Cyphrme/factoring-trust/blob/538f2ef3bf64edd50dc66b6c443a4b204b249bf8/Core/Foundation/Representation.lean)
+- `number-theory`: [`Evidence/Partition.lean`](https://github.com/Cyphrme/factoring-trust/blob/538f2ef3bf64edd50dc66b6c443a4b204b249bf8/Evidence/Partition.lean)

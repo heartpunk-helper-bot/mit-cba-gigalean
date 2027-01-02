@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/egilburg/aimath
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `bf7c2b6b99a67ac2e46a628edc4ae3cfec10c346`
-- **Formal Proof Files:** `55` (out of `472` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `65224682ee30628d5e11d7c86c6937804bc9de3d`
+- **Formal Proof Files:** `55` (out of `525` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/egilburg__aimath.jsonl.gz` (975 B)
-- **Upstream Git Size:** `36.27 MB` | **Stars:** `2` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T07:13:33Z`
+- **Upstream Git Size:** `37.68 MB` | **Stars:** `2` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-01T10:17:32Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Real corank-one projection monoids.
 
 ## Agent Commands
@@ -31,7 +31,7 @@ python3 scripts/gigalean.py fetch egilburg/aimath --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`sofic_markov_order/verification/SemanticComparison.lean`](https://github.com/egilburg/aimath/blob/bf7c2b6b99a67ac2e46a628edc4ae3cfec10c346/sofic_markov_order/verification/SemanticComparison.lean)
-- `tactics-meta-infrastructure`: [`binary_nonfree_monoidal_factorization/lean/Audit.lean`](https://github.com/egilburg/aimath/blob/bf7c2b6b99a67ac2e46a628edc4ae3cfec10c346/binary_nonfree_monoidal_factorization/lean/Audit.lean)
-- `tactics-meta-infrastructure`: [`binary_nonfree_monoidal_factorization/lean/BinaryNonfreeFactorization.lean`](https://github.com/egilburg/aimath/blob/bf7c2b6b99a67ac2e46a628edc4ae3cfec10c346/binary_nonfree_monoidal_factorization/lean/BinaryNonfreeFactorization.lean)
-- `tactics-meta-infrastructure`: [`binary_nonfree_monoidal_factorization/lean/BinaryNonfreeFactorization/Binary.lean`](https://github.com/egilburg/aimath/blob/bf7c2b6b99a67ac2e46a628edc4ae3cfec10c346/binary_nonfree_monoidal_factorization/lean/BinaryNonfreeFactorization/Binary.lean)
+- `computer-science-verification`: [`sofic_markov_order/verification/SemanticComparison.lean`](https://github.com/egilburg/aimath/blob/65224682ee30628d5e11d7c86c6937804bc9de3d/sofic_markov_order/verification/SemanticComparison.lean)
+- `tactics-meta-infrastructure`: [`binary_nonfree_monoidal_factorization/lean/Audit.lean`](https://github.com/egilburg/aimath/blob/65224682ee30628d5e11d7c86c6937804bc9de3d/binary_nonfree_monoidal_factorization/lean/Audit.lean)
+- `tactics-meta-infrastructure`: [`binary_nonfree_monoidal_factorization/lean/BinaryNonfreeFactorization.lean`](https://github.com/egilburg/aimath/blob/65224682ee30628d5e11d7c86c6937804bc9de3d/binary_nonfree_monoidal_factorization/lean/BinaryNonfreeFactorization.lean)
+- `tactics-meta-infrastructure`: [`binary_nonfree_monoidal_factorization/lean/BinaryNonfreeFactorization/Binary.lean`](https://github.com/egilburg/aimath/blob/65224682ee30628d5e11d7c86c6937804bc9de3d/binary_nonfree_monoidal_factorization/lean/BinaryNonfreeFactorization/Binary.lean)

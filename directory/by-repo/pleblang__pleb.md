@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `16c943c78f01b03d344fd88bc08f88ac84248206`
 - **Formal Proof Files:** `16` (out of `284` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pleblang__pleb.jsonl.gz` (437 B)
-- **Upstream Git Size:** `2.44 MB` | **Stars:** `4` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T22:28:21Z`
+- **Upstream Git Size:** `1.79 MB` | **Stars:** `6` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T18:15:27Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

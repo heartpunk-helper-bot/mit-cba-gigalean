@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d0583a00e664d9a4cd0bf6df7b3e529a86d7767c`
+- **Pinned Commit (`main`):** `88a9979da9cd79aaf472bf0b9e10b0856be85f3d`
 - **Formal Proof Files:** `11` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis.jsonl.gz` (355 B)
 - **Upstream Git Size:** `159.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -30,7 +30,7 @@ python3 scripts/gigalean.py fetch mathdiscoveries/arxiv-1712-08910-walrasian-dyn
 
 ## Sample Module Links (Pinned SHA)
 
-- `information-game-theory`: [`WalrasianAllOrNothing/Mechanism.lean`](https://github.com/mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis/blob/d0583a00e664d9a4cd0bf6df7b3e529a86d7767c/WalrasianAllOrNothing/Mechanism.lean)
-- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis/blob/d0583a00e664d9a4cd0bf6df7b3e529a86d7767c/Challenge.lean)
-- `tensors-ml-gpu`: [`Solution.lean`](https://github.com/mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis/blob/d0583a00e664d9a4cd0bf6df7b3e529a86d7767c/Solution.lean)
-- `tensors-ml-gpu`: [`WalrasianAllOrNothing.lean`](https://github.com/mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis/blob/d0583a00e664d9a4cd0bf6df7b3e529a86d7767c/WalrasianAllOrNothing.lean)
+- `information-game-theory`: [`WalrasianAllOrNothing/Mechanism.lean`](https://github.com/mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis/blob/88a9979da9cd79aaf472bf0b9e10b0856be85f3d/WalrasianAllOrNothing/Mechanism.lean)
+- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis/blob/88a9979da9cd79aaf472bf0b9e10b0856be85f3d/Challenge.lean)
+- `tensors-ml-gpu`: [`Solution.lean`](https://github.com/mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis/blob/88a9979da9cd79aaf472bf0b9e10b0856be85f3d/Solution.lean)
+- `tensors-ml-gpu`: [`WalrasianAllOrNothing.lean`](https://github.com/mathdiscoveries/arxiv-1712-08910-walrasian-dynamics-in-multi-uni-synthesis/blob/88a9979da9cd79aaf472bf0b9e10b0856be85f3d/WalrasianAllOrNothing.lean)

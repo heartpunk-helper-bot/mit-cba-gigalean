@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jtraverso/pippenger-spencer
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4cca4e3c641619b1622ea60f58c57dc0c28ffdbb`
+- **Pinned Commit (`main`):** `8611046c3b541db10e6a1842960a8d0bc74c34d9`
 - **Formal Proof Files:** `38` (out of `48` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jtraverso__pippenger-spencer.jsonl.gz` (671 B)
-- **Upstream Git Size:** `130.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-10-28T06:34:07Z`
+- **Upstream Git Size:** `137.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2027-01-01T19:45:09Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Pippenger–Spencer theorem on the chromatic index of hypergraphs.
 
 ## Agent Commands
@@ -34,10 +34,10 @@ python3 scripts/gigalean.py fetch jtraverso/pippenger-spencer --dest .cache/chec
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`PseudorandomLib/PippengerSpencer/Polynomial.lean`](https://github.com/jtraverso/pippenger-spencer/blob/4cca4e3c641619b1622ea60f58c57dc0c28ffdbb/PseudorandomLib/PippengerSpencer/Polynomial.lean)
-- `combinatorics`: [`Challenge.lean`](https://github.com/jtraverso/pippenger-spencer/blob/4cca4e3c641619b1622ea60f58c57dc0c28ffdbb/Challenge.lean)
-- `combinatorics`: [`PseudorandomLib/Assembly12.lean`](https://github.com/jtraverso/pippenger-spencer/blob/4cca4e3c641619b1622ea60f58c57dc0c28ffdbb/PseudorandomLib/Assembly12.lean)
-- `combinatorics`: [`PseudorandomLib/Asymptotics.lean`](https://github.com/jtraverso/pippenger-spencer/blob/4cca4e3c641619b1622ea60f58c57dc0c28ffdbb/PseudorandomLib/Asymptotics.lean)
-- `number-theory`: [`PseudorandomLib/EdgePartition.lean`](https://github.com/jtraverso/pippenger-spencer/blob/4cca4e3c641619b1622ea60f58c57dc0c28ffdbb/PseudorandomLib/EdgePartition.lean)
-- `number-theory`: [`PseudorandomLib/VertexPartition.lean`](https://github.com/jtraverso/pippenger-spencer/blob/4cca4e3c641619b1622ea60f58c57dc0c28ffdbb/PseudorandomLib/VertexPartition.lean)
-- `probability-statistics`: [`PseudorandomLib/RandomMatching.lean`](https://github.com/jtraverso/pippenger-spencer/blob/4cca4e3c641619b1622ea60f58c57dc0c28ffdbb/PseudorandomLib/RandomMatching.lean)
+- `algebra`: [`PseudorandomLib/PippengerSpencer/Polynomial.lean`](https://github.com/jtraverso/pippenger-spencer/blob/8611046c3b541db10e6a1842960a8d0bc74c34d9/PseudorandomLib/PippengerSpencer/Polynomial.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/jtraverso/pippenger-spencer/blob/8611046c3b541db10e6a1842960a8d0bc74c34d9/Challenge.lean)
+- `combinatorics`: [`PseudorandomLib/Assembly12.lean`](https://github.com/jtraverso/pippenger-spencer/blob/8611046c3b541db10e6a1842960a8d0bc74c34d9/PseudorandomLib/Assembly12.lean)
+- `combinatorics`: [`PseudorandomLib/Asymptotics.lean`](https://github.com/jtraverso/pippenger-spencer/blob/8611046c3b541db10e6a1842960a8d0bc74c34d9/PseudorandomLib/Asymptotics.lean)
+- `number-theory`: [`PseudorandomLib/EdgePartition.lean`](https://github.com/jtraverso/pippenger-spencer/blob/8611046c3b541db10e6a1842960a8d0bc74c34d9/PseudorandomLib/EdgePartition.lean)
+- `number-theory`: [`PseudorandomLib/VertexPartition.lean`](https://github.com/jtraverso/pippenger-spencer/blob/8611046c3b541db10e6a1842960a8d0bc74c34d9/PseudorandomLib/VertexPartition.lean)
+- `probability-statistics`: [`PseudorandomLib/RandomMatching.lean`](https://github.com/jtraverso/pippenger-spencer/blob/8611046c3b541db10e6a1842960a8d0bc74c34d9/PseudorandomLib/RandomMatching.lean)

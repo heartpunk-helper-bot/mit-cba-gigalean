@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DICTOR-Master/platonic-fill-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `022957876e2da28df1634e2627f3d38f899d61c9`
+- **Pinned Commit (`main`):** `3205eebb84cf5f4ddfb283fd24b9f922bedd08e4`
 - **Formal Proof Files:** `45` (out of `57` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DICTOR-Master__platonic-fill-lean.jsonl.gz` (685 B)
-- **Upstream Git Size:** `218.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-23T05:24:03Z`
+- **Upstream Git Size:** `223.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T12:46:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Aristotle's Error, Machine-Checked: Regular Tetrahedra Do Not Fill Space.
 
 ## Agent Commands
@@ -35,9 +35,9 @@ python3 scripts/gigalean.py fetch DICTOR-Master/platonic-fill-lean --dest .cache
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Packets/Rings.lean`](https://github.com/DICTOR-Master/platonic-fill-lean/blob/022957876e2da28df1634e2627f3d38f899d61c9/Packets/Rings.lean)
-- `combinatorics`: [`Packets/Tiling.lean`](https://github.com/DICTOR-Master/platonic-fill-lean/blob/022957876e2da28df1634e2627f3d38f899d61c9/Packets/Tiling.lean)
-- `optimization-numerical`: [`Packets/Canon/Dehn4Simplex.lean`](https://github.com/DICTOR-Master/platonic-fill-lean/blob/022957876e2da28df1634e2627f3d38f899d61c9/Packets/Canon/Dehn4Simplex.lean)
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/DICTOR-Master/platonic-fill-lean/blob/022957876e2da28df1634e2627f3d38f899d61c9/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`Packets/Angles.lean`](https://github.com/DICTOR-Master/platonic-fill-lean/blob/022957876e2da28df1634e2627f3d38f899d61c9/Packets/Angles.lean)
-- `theoretical-physics-quantum-gravity`: [`Packets/Canon/Dehn10Edges.lean`](https://github.com/DICTOR-Master/platonic-fill-lean/blob/022957876e2da28df1634e2627f3d38f899d61c9/Packets/Canon/Dehn10Edges.lean)
+- `algebra`: [`Packets/Rings.lean`](https://github.com/DICTOR-Master/platonic-fill-lean/blob/3205eebb84cf5f4ddfb283fd24b9f922bedd08e4/Packets/Rings.lean)
+- `combinatorics`: [`Packets/Tiling.lean`](https://github.com/DICTOR-Master/platonic-fill-lean/blob/3205eebb84cf5f4ddfb283fd24b9f922bedd08e4/Packets/Tiling.lean)
+- `optimization-numerical`: [`Packets/Canon/Dehn4Simplex.lean`](https://github.com/DICTOR-Master/platonic-fill-lean/blob/3205eebb84cf5f4ddfb283fd24b9f922bedd08e4/Packets/Canon/Dehn4Simplex.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/DICTOR-Master/platonic-fill-lean/blob/3205eebb84cf5f4ddfb283fd24b9f922bedd08e4/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`Packets/Angles.lean`](https://github.com/DICTOR-Master/platonic-fill-lean/blob/3205eebb84cf5f4ddfb283fd24b9f922bedd08e4/Packets/Angles.lean)
+- `theoretical-physics-quantum-gravity`: [`Packets/Canon/Dehn10Edges.lean`](https://github.com/DICTOR-Master/platonic-fill-lean/blob/3205eebb84cf5f4ddfb283fd24b9f922bedd08e4/Packets/Canon/Dehn10Edges.lean)

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `81d349ce35a4e521cced5855e9ba0e710dff6895`
 - **Formal Proof Files:** `40` (out of `64` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/proofs-and-programs__proofs-and-programs-25.jsonl.gz` (771 B)
-- **Upstream Git Size:** `98.0 KB` | **Stars:** `12` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `98.0 KB` | **Stars:** `13` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.19.0-rc3` | **Last Pushed:** `2025-05-03T03:08:13Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

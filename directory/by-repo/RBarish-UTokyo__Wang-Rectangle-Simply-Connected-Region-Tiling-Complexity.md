@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `51f09fd8df783bfd1afd2a43a8fe0cf8db8535eb`
 - **Formal Proof Files:** `394` (out of `434` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/RBarish-UTokyo__Wang-Rectangle-Simply-Connected-Region-Tiling-Complexity.jsonl.gz` (3.7 KB)
-- **Upstream Git Size:** `18.39 MB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `18.39 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-25T15:34:45Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — NP-completeness of tiling simply connected regions with five Wang tiles having two colors and with three rectangles.
 

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `0afb1629265b2bd8fa0063ff6da7ab46b3b2e037`
 - **Formal Proof Files:** `51` (out of `66` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/valeriocini__superpolynomial-secret-sharing.jsonl.gz` (710 B)
-- **Upstream Git Size:** `115.0 KB` | **Stars:** `1` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-18T19:23:51Z`
+- **Upstream Git Size:** `118.0 KB` | **Stars:** `1` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T05:40:54Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A superpolynomial lower bound for perfect secret sharing.
 
 ## Agent Commands

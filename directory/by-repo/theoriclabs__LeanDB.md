@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e02fbe916f109b418c32d52823c74eba3b1abe0f`
 - **Formal Proof Files:** `79` (out of `96` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/theoriclabs__LeanDB.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `3.08 MB` | **Stars:** `35` | **License:** `MIT`
+- **Upstream Git Size:** `3.08 MB` | **Stars:** `36` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T01:30:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

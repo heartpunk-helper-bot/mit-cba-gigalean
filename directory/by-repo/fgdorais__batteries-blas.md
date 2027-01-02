@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fgdorais/batteries-blas
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a4968ded6c37e51ce79e12525875079c4c7f8ad5`
+- **Pinned Commit (`main`):** `dcb0cd5d7701c5d8c576b3f16ce52e49cc27d571`
 - **Formal Proof Files:** `160` (out of `184` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__batteries-blas.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `21.30 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-29T14:04:13Z`
+- **Upstream Git Size:** `21.28 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T01:05:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,9 +34,9 @@ python3 scripts/gigalean.py fetch fgdorais/batteries-blas --dest .cache/checkout
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`.github/cell_info.lean`](https://github.com/fgdorais/batteries-blas/blob/a4968ded6c37e51ce79e12525875079c4c7f8ad5/.github/cell_info.lean)
-- `formalized-papers-general`: [`BatteriesBLAS.lean`](https://github.com/fgdorais/batteries-blas/blob/a4968ded6c37e51ce79e12525875079c4c7f8ad5/BatteriesBLAS.lean)
-- `formalized-papers-general`: [`BatteriesBLAS/ComplexDiv.lean`](https://github.com/fgdorais/batteries-blas/blob/a4968ded6c37e51ce79e12525875079c4c7f8ad5/BatteriesBLAS/ComplexDiv.lean)
-- `tensors-ml-gpu`: [`BatteriesBLAS/ComplexFloat32/Gemm.lean`](https://github.com/fgdorais/batteries-blas/blob/a4968ded6c37e51ce79e12525875079c4c7f8ad5/BatteriesBLAS/ComplexFloat32/Gemm.lean)
-- `tensors-ml-gpu`: [`BatteriesBLAS/ComplexFloat64/Gemm.lean`](https://github.com/fgdorais/batteries-blas/blob/a4968ded6c37e51ce79e12525875079c4c7f8ad5/BatteriesBLAS/ComplexFloat64/Gemm.lean)
-- `tensors-ml-gpu`: [`BatteriesBLAS/Float32/Gemm.lean`](https://github.com/fgdorais/batteries-blas/blob/a4968ded6c37e51ce79e12525875079c4c7f8ad5/BatteriesBLAS/Float32/Gemm.lean)
+- `formalized-papers-general`: [`.github/cell_info.lean`](https://github.com/fgdorais/batteries-blas/blob/dcb0cd5d7701c5d8c576b3f16ce52e49cc27d571/.github/cell_info.lean)
+- `formalized-papers-general`: [`BatteriesBLAS.lean`](https://github.com/fgdorais/batteries-blas/blob/dcb0cd5d7701c5d8c576b3f16ce52e49cc27d571/BatteriesBLAS.lean)
+- `formalized-papers-general`: [`BatteriesBLAS/ComplexDiv.lean`](https://github.com/fgdorais/batteries-blas/blob/dcb0cd5d7701c5d8c576b3f16ce52e49cc27d571/BatteriesBLAS/ComplexDiv.lean)
+- `tensors-ml-gpu`: [`BatteriesBLAS/ComplexFloat32/Gemm.lean`](https://github.com/fgdorais/batteries-blas/blob/dcb0cd5d7701c5d8c576b3f16ce52e49cc27d571/BatteriesBLAS/ComplexFloat32/Gemm.lean)
+- `tensors-ml-gpu`: [`BatteriesBLAS/ComplexFloat64/Gemm.lean`](https://github.com/fgdorais/batteries-blas/blob/dcb0cd5d7701c5d8c576b3f16ce52e49cc27d571/BatteriesBLAS/ComplexFloat64/Gemm.lean)
+- `tensors-ml-gpu`: [`BatteriesBLAS/Float32/Gemm.lean`](https://github.com/fgdorais/batteries-blas/blob/dcb0cd5d7701c5d8c576b3f16ce52e49cc27d571/BatteriesBLAS/Float32/Gemm.lean)

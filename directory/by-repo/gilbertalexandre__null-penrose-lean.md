@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `37a78746304235a9dbe907bbd8ff81ed4e034924`
 - **Formal Proof Files:** `1,933` (out of `1,953` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gilbertalexandre__null-penrose-lean.jsonl.gz` (18.6 KB)
-- **Upstream Git Size:** `4.96 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T22:12:03Z`
+- **Upstream Git Size:** `4.95 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T23:40:29Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — NullPenrose.
 
 ## Agent Commands

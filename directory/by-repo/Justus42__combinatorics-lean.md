@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `41d8fac8626d96034e4deeb6ffb5e4259bba268d`
 - **Formal Proof Files:** `439` (out of `483` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Justus42__combinatorics-lean.jsonl.gz` (3.5 KB)
-- **Upstream Git Size:** `41.67 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T07:24:33Z`
+- **Upstream Git Size:** `41.73 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T23:30:53Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A quantitative strengthening of Bush's bound for strength-three covering arrays.
 
 ## Agent Commands

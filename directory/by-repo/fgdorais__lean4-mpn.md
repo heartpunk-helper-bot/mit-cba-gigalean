@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/fgdorais/lean4-mpn
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `66e1638ff34e391992122418618d4685e0a01abe`
-- **Formal Proof Files:** `170` (out of `216` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `f6980882c2ddbd792bbf66dca9f87ba0e7f617c3`
+- **Formal Proof Files:** `170` (out of `217` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__lean4-mpn.jsonl.gz` (1.9 KB)
-- **Upstream Git Size:** `26.88 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-29T14:02:22Z`
+- **Upstream Git Size:** `26.46 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-02T01:15:04Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands
@@ -39,9 +39,9 @@ python3 scripts/gigalean.py fetch fgdorais/lean4-mpn --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`MPN/FFT/Algebra.lean`](https://github.com/fgdorais/lean4-mpn/blob/66e1638ff34e391992122418618d4685e0a01abe/MPN/FFT/Algebra.lean)
-- `algebra`: [`MPN/Ntt/Field.lean`](https://github.com/fgdorais/lean4-mpn/blob/66e1638ff34e391992122418618d4685e0a01abe/MPN/Ntt/Field.lean)
-- `number-theory`: [`.github/cell_info.lean`](https://github.com/fgdorais/lean4-mpn/blob/66e1638ff34e391992122418618d4685e0a01abe/.github/cell_info.lean)
-- `number-theory`: [`Bench/Harness.lean`](https://github.com/fgdorais/lean4-mpn/blob/66e1638ff34e391992122418618d4685e0a01abe/Bench/Harness.lean)
-- `number-theory`: [`Bench/Mpn.lean`](https://github.com/fgdorais/lean4-mpn/blob/66e1638ff34e391992122418618d4685e0a01abe/Bench/Mpn.lean)
-- `probability-statistics`: [`CApi/Random.lean`](https://github.com/fgdorais/lean4-mpn/blob/66e1638ff34e391992122418618d4685e0a01abe/CApi/Random.lean)
+- `algebra`: [`MPN/FFT/Algebra.lean`](https://github.com/fgdorais/lean4-mpn/blob/f6980882c2ddbd792bbf66dca9f87ba0e7f617c3/MPN/FFT/Algebra.lean)
+- `algebra`: [`MPN/Ntt/Field.lean`](https://github.com/fgdorais/lean4-mpn/blob/f6980882c2ddbd792bbf66dca9f87ba0e7f617c3/MPN/Ntt/Field.lean)
+- `number-theory`: [`.github/cell_info.lean`](https://github.com/fgdorais/lean4-mpn/blob/f6980882c2ddbd792bbf66dca9f87ba0e7f617c3/.github/cell_info.lean)
+- `number-theory`: [`Bench/Harness.lean`](https://github.com/fgdorais/lean4-mpn/blob/f6980882c2ddbd792bbf66dca9f87ba0e7f617c3/Bench/Harness.lean)
+- `number-theory`: [`Bench/Mpn.lean`](https://github.com/fgdorais/lean4-mpn/blob/f6980882c2ddbd792bbf66dca9f87ba0e7f617c3/Bench/Mpn.lean)
+- `probability-statistics`: [`CApi/Random.lean`](https://github.com/fgdorais/lean4-mpn/blob/f6980882c2ddbd792bbf66dca9f87ba0e7f617c3/CApi/Random.lean)

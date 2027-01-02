@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `67` (out of `132` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_optical-cavity-chemistry-paradox.jsonl.gz` (1.0 KB)
 - **Upstream Git Size:** `7.22 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T22:49:53Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T01:13:36Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Multimode Pauli-Fierz cavity chemistry: classical invariance, Matsubara effective action, condensation no-go, barrier an.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/phase-theory/phase-theory-draft
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b670b4fe76daa268a3440cfea457a132ba3c9f4d`
-- **Formal Proof Files:** `17` (out of `1,619` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/phase-theory__phase-theory-draft.jsonl.gz` (624 B)
-- **Upstream Git Size:** `14.92 MB` | **Stars:** `2` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:38:07Z`
+- **Pinned Commit (`main`):** `5adb42f3050a648681b98b5dba4b42bd8defb951`
+- **Formal Proof Files:** `18` (out of `1,642` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/phase-theory__phase-theory-draft.jsonl.gz` (637 B)
+- **Upstream Git Size:** `15.47 MB` | **Stars:** `2` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T01:07:58Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch phase-theory/phase-theory-draft --dest .cache/
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 15 |
+| [`formalized-papers-general`](../by-domain/formalized-papers-general.md) | 16 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 1 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 1 |
 
@@ -26,14 +26,14 @@ python3 scripts/gigalean.py fetch phase-theory/phase-theory-draft --dest .cache/
 | Domain | Subarea | Files |
 |---|---|---:|
 | `formalized-papers-general` | `Proofs` | 12 |
-| `formalized-papers-general` | `Views` | 3 |
+| `formalized-papers-general` | `Views` | 4 |
 | `theoretical-physics-quantum-gravity` | `Proofs` | 1 |
 | `geometry-topology` | `Proofs` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Proofs/Every Entity as a Phase Organization.lean`](https://github.com/phase-theory/phase-theory-draft/blob/b670b4fe76daa268a3440cfea457a132ba3c9f4d/Proofs/Every Entity as a Phase Organization.lean)
-- `formalized-papers-general`: [`Proofs/The Composition Theorem of Entity Organization.lean`](https://github.com/phase-theory/phase-theory-draft/blob/b670b4fe76daa268a3440cfea457a132ba3c9f4d/Proofs/The Composition Theorem of Entity Organization.lean)
-- `formalized-papers-general`: [`Proofs/The Derivation of Number Structure from Successor Organization.lean`](https://github.com/phase-theory/phase-theory-draft/blob/b670b4fe76daa268a3440cfea457a132ba3c9f4d/Proofs/The Derivation of Number Structure from Successor Organization.lean)
-- `geometry-topology`: [`Proofs/The Metric Emergence Theorem of Phase Organization.lean`](https://github.com/phase-theory/phase-theory-draft/blob/b670b4fe76daa268a3440cfea457a132ba3c9f4d/Proofs/The Metric Emergence Theorem of Phase Organization.lean)
-- `theoretical-physics-quantum-gravity`: [`Proofs/The Lorentzian Signature Problem in Phase Geometry.lean`](https://github.com/phase-theory/phase-theory-draft/blob/b670b4fe76daa268a3440cfea457a132ba3c9f4d/Proofs/The Lorentzian Signature Problem in Phase Geometry.lean)
+- `formalized-papers-general`: [`Proofs/Every Entity as a Phase Organization.lean`](https://github.com/phase-theory/phase-theory-draft/blob/5adb42f3050a648681b98b5dba4b42bd8defb951/Proofs/Every Entity as a Phase Organization.lean)
+- `formalized-papers-general`: [`Proofs/The Composition Theorem of Entity Organization.lean`](https://github.com/phase-theory/phase-theory-draft/blob/5adb42f3050a648681b98b5dba4b42bd8defb951/Proofs/The Composition Theorem of Entity Organization.lean)
+- `formalized-papers-general`: [`Proofs/The Derivation of Number Structure from Successor Organization.lean`](https://github.com/phase-theory/phase-theory-draft/blob/5adb42f3050a648681b98b5dba4b42bd8defb951/Proofs/The Derivation of Number Structure from Successor Organization.lean)
+- `geometry-topology`: [`Proofs/The Metric Emergence Theorem of Phase Organization.lean`](https://github.com/phase-theory/phase-theory-draft/blob/5adb42f3050a648681b98b5dba4b42bd8defb951/Proofs/The Metric Emergence Theorem of Phase Organization.lean)
+- `theoretical-physics-quantum-gravity`: [`Proofs/The Lorentzian Signature Problem in Phase Geometry.lean`](https://github.com/phase-theory/phase-theory-draft/blob/5adb42f3050a648681b98b5dba4b42bd8defb951/Proofs/The Lorentzian Signature Problem in Phase Geometry.lean)

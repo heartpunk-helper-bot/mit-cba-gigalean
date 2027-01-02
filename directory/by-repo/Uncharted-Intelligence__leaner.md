@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Uncharted-Intelligence/leaner
 - **Tier:** [`ai-provers`](../by-tier/ai-provers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `73098b0e1685e8f178775e0c2ae681f750b53b05`
+- **Pinned Commit (`main`):** `3245d0257a9c3c49442c5a01f3e3734012e120c9`
 - **Formal Proof Files:** `7,441` (out of `14,121` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Uncharted-Intelligence__leaner.jsonl.gz` (78.0 KB)
-- **Upstream Git Size:** `141.92 MB` | **Stars:** `13` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-21T14:25:58Z`
+- **Upstream Git Size:** `143.92 MB` | **Stars:** `15` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `build/release/stage1` | **Last Pushed:** `2026-12-31T21:33:46Z`
 - **Notes:** Fast Lean 4 proof checker and verification suite.
 
 ## Agent Commands
@@ -34,9 +34,9 @@ python3 scripts/gigalean.py fetch Uncharted-Intelligence/leaner --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`compiler/doc/examples/Certora2022/ex1.lean`](https://github.com/Uncharted-Intelligence/leaner/blob/73098b0e1685e8f178775e0c2ae681f750b53b05/compiler/doc/examples/Certora2022/ex1.lean)
-- `formalized-papers-general`: [`compiler/doc/examples/Certora2022/ex10.lean`](https://github.com/Uncharted-Intelligence/leaner/blob/73098b0e1685e8f178775e0c2ae681f750b53b05/compiler/doc/examples/Certora2022/ex10.lean)
-- `formalized-papers-general`: [`compiler/doc/examples/Certora2022/ex11.lean`](https://github.com/Uncharted-Intelligence/leaner/blob/73098b0e1685e8f178775e0c2ae681f750b53b05/compiler/doc/examples/Certora2022/ex11.lean)
-- `tactics-meta-infrastructure`: [`compiler/doc/BoolExpr.lean`](https://github.com/Uncharted-Intelligence/leaner/blob/73098b0e1685e8f178775e0c2ae681f750b53b05/compiler/doc/BoolExpr.lean)
-- `tactics-meta-infrastructure`: [`compiler/doc/metaprogramming-arith.lean`](https://github.com/Uncharted-Intelligence/leaner/blob/73098b0e1685e8f178775e0c2ae681f750b53b05/compiler/doc/metaprogramming-arith.lean)
-- `tactics-meta-infrastructure`: [`compiler/doc/std/grove/GroveStdlib/Generated.lean`](https://github.com/Uncharted-Intelligence/leaner/blob/73098b0e1685e8f178775e0c2ae681f750b53b05/compiler/doc/std/grove/GroveStdlib/Generated.lean)
+- `formalized-papers-general`: [`compiler/doc/examples/Certora2022/ex1.lean`](https://github.com/Uncharted-Intelligence/leaner/blob/3245d0257a9c3c49442c5a01f3e3734012e120c9/compiler/doc/examples/Certora2022/ex1.lean)
+- `formalized-papers-general`: [`compiler/doc/examples/Certora2022/ex10.lean`](https://github.com/Uncharted-Intelligence/leaner/blob/3245d0257a9c3c49442c5a01f3e3734012e120c9/compiler/doc/examples/Certora2022/ex10.lean)
+- `formalized-papers-general`: [`compiler/doc/examples/Certora2022/ex11.lean`](https://github.com/Uncharted-Intelligence/leaner/blob/3245d0257a9c3c49442c5a01f3e3734012e120c9/compiler/doc/examples/Certora2022/ex11.lean)
+- `tactics-meta-infrastructure`: [`compiler/doc/BoolExpr.lean`](https://github.com/Uncharted-Intelligence/leaner/blob/3245d0257a9c3c49442c5a01f3e3734012e120c9/compiler/doc/BoolExpr.lean)
+- `tactics-meta-infrastructure`: [`compiler/doc/metaprogramming-arith.lean`](https://github.com/Uncharted-Intelligence/leaner/blob/3245d0257a9c3c49442c5a01f3e3734012e120c9/compiler/doc/metaprogramming-arith.lean)
+- `tactics-meta-infrastructure`: [`compiler/doc/std/grove/GroveStdlib/Generated.lean`](https://github.com/Uncharted-Intelligence/leaner/blob/3245d0257a9c3c49442c5a01f3e3734012e120c9/compiler/doc/std/grove/GroveStdlib/Generated.lean)

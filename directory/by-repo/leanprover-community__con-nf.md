@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `73f4033c7db83bce99c327606ad1ed9e947cd7f9`
 - **Formal Proof Files:** `171` (out of `255` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover-community__con-nf.jsonl.gz` (2.1 KB)
-- **Upstream Git Size:** `18.66 MB` | **Stars:** `88` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `18.66 MB` | **Stars:** `89` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-11-22T13:11:35Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 

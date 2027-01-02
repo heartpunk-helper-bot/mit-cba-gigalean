@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `607cf34d3c85268c8ed2e923424078fce138399d`
 - **Formal Proof Files:** `78` (out of `86` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ravst__SymbolicCryptographyLean.jsonl.gz` (1.3 KB)
-- **Upstream Git Size:** `173.0 KB` | **Stars:** `23` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `leanprover/lean4:v4.20.0-rc5` | **Last Pushed:** `2026-02-18T10:11:46Z`
+- **Upstream Git Size:** `186.0 KB` | **Stars:** `23` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.20.0-rc5` | **Last Pushed:** `2026-12-31T17:41:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c41373447abfadabc30afeebc3c4de74e1ccf8dc`
 - **Formal Proof Files:** `439` (out of `525` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Oxelra-AI__Bandeira-0.2a-open-source.jsonl.gz` (3.9 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `85.51 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-06-16T13:56:24Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

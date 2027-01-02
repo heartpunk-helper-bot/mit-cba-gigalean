@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7c2012210e872e1d06e7fab7273cf84dc89f0bff`
 - **Formal Proof Files:** `107` (out of `339` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Verify-Everything__verified-libs.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `1.84 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Upstream Git Size:** `1.84 MB` | **Stars:** `2` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T13:44:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

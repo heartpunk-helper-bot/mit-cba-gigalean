@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Souldssr/synthetic-riemann-roch-triangle
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `98d2ce865cd19dab3b9674931f74dc5b3637bd9f`
-- **Formal Proof Files:** `50` (out of `75` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `65582673c704f348e4ebe5f52732c3192ce442be`
+- **Formal Proof Files:** `50` (out of `79` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Souldssr__synthetic-riemann-roch-triangle.jsonl.gz` (704 B)
-- **Upstream Git Size:** `284.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-27T13:02:30Z`
+- **Upstream Git Size:** `303.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-30T14:52:22Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -37,10 +37,10 @@ python3 scripts/gigalean.py fetch Souldssr/synthetic-riemann-roch-triangle --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Direct/Algebra.lean`](https://github.com/Souldssr/synthetic-riemann-roch-triangle/blob/98d2ce865cd19dab3b9674931f74dc5b3637bd9f/Direct/Algebra.lean)
-- `analysis`: [`Direct/Wave.lean`](https://github.com/Souldssr/synthetic-riemann-roch-triangle/blob/98d2ce865cd19dab3b9674931f74dc5b3637bd9f/Direct/Wave.lean)
-- `number-theory`: [`Direct/Assembly.lean`](https://github.com/Souldssr/synthetic-riemann-roch-triangle/blob/98d2ce865cd19dab3b9674931f74dc5b3637bd9f/Direct/Assembly.lean)
-- `number-theory`: [`Direct/Average.lean`](https://github.com/Souldssr/synthetic-riemann-roch-triangle/blob/98d2ce865cd19dab3b9674931f74dc5b3637bd9f/Direct/Average.lean)
-- `number-theory`: [`Direct/Bridge.lean`](https://github.com/Souldssr/synthetic-riemann-roch-triangle/blob/98d2ce865cd19dab3b9674931f74dc5b3637bd9f/Direct/Bridge.lean)
-- `optimization-numerical`: [`Direct/Interpolation.lean`](https://github.com/Souldssr/synthetic-riemann-roch-triangle/blob/98d2ce865cd19dab3b9674931f74dc5b3637bd9f/Direct/Interpolation.lean)
-- `tensors-ml-gpu`: [`Direct/Kernel.lean`](https://github.com/Souldssr/synthetic-riemann-roch-triangle/blob/98d2ce865cd19dab3b9674931f74dc5b3637bd9f/Direct/Kernel.lean)
+- `algebra`: [`Direct/Algebra.lean`](https://github.com/Souldssr/synthetic-riemann-roch-triangle/blob/65582673c704f348e4ebe5f52732c3192ce442be/Direct/Algebra.lean)
+- `analysis`: [`Direct/Wave.lean`](https://github.com/Souldssr/synthetic-riemann-roch-triangle/blob/65582673c704f348e4ebe5f52732c3192ce442be/Direct/Wave.lean)
+- `number-theory`: [`Direct/Assembly.lean`](https://github.com/Souldssr/synthetic-riemann-roch-triangle/blob/65582673c704f348e4ebe5f52732c3192ce442be/Direct/Assembly.lean)
+- `number-theory`: [`Direct/Average.lean`](https://github.com/Souldssr/synthetic-riemann-roch-triangle/blob/65582673c704f348e4ebe5f52732c3192ce442be/Direct/Average.lean)
+- `number-theory`: [`Direct/Bridge.lean`](https://github.com/Souldssr/synthetic-riemann-roch-triangle/blob/65582673c704f348e4ebe5f52732c3192ce442be/Direct/Bridge.lean)
+- `optimization-numerical`: [`Direct/Interpolation.lean`](https://github.com/Souldssr/synthetic-riemann-roch-triangle/blob/65582673c704f348e4ebe5f52732c3192ce442be/Direct/Interpolation.lean)
+- `tensors-ml-gpu`: [`Direct/Kernel.lean`](https://github.com/Souldssr/synthetic-riemann-roch-triangle/blob/65582673c704f348e4ebe5f52732c3192ce442be/Direct/Kernel.lean)

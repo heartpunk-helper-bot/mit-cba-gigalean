@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/holbrook-quadratic-commuting-product-counterexample
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `601be2c32d62f0fce961b189bc96cfe849699ac8`
+- **Pinned Commit (`main`):** `4f61d1d1c20f42f7991a206d3e4f761a14575752`
 - **Formal Proof Files:** `7` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__holbrook-quadratic-commuting-product-counterexample.jsonl.gz` (283 B)
 - **Upstream Git Size:** `96.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T12:01:46Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T01:07:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Counterexample to Holbrook's Commuting-Product Inequality for Quadratic Operators.
 
 ## Agent Commands
@@ -30,8 +30,8 @@ python3 scripts/gigalean.py fetch mathdiscoveries/holbrook-quadratic-commuting-p
 
 ## Sample Module Links (Pinned SHA)
 
-- `number-theory`: [`HolbrookQuadraticCounterexample.lean`](https://github.com/mathdiscoveries/holbrook-quadratic-commuting-product-counterexample/blob/601be2c32d62f0fce961b189bc96cfe849699ac8/HolbrookQuadraticCounterexample.lean)
-- `number-theory`: [`HolbrookQuadraticCounterexample/Defs.lean`](https://github.com/mathdiscoveries/holbrook-quadratic-commuting-product-counterexample/blob/601be2c32d62f0fce961b189bc96cfe849699ac8/HolbrookQuadraticCounterexample/Defs.lean)
-- `number-theory`: [`HolbrookQuadraticCounterexample/Main.lean`](https://github.com/mathdiscoveries/holbrook-quadratic-commuting-product-counterexample/blob/601be2c32d62f0fce961b189bc96cfe849699ac8/HolbrookQuadraticCounterexample/Main.lean)
-- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/holbrook-quadratic-commuting-product-counterexample/blob/601be2c32d62f0fce961b189bc96cfe849699ac8/Challenge.lean)
-- `tensors-ml-gpu`: [`Solution.lean`](https://github.com/mathdiscoveries/holbrook-quadratic-commuting-product-counterexample/blob/601be2c32d62f0fce961b189bc96cfe849699ac8/Solution.lean)
+- `number-theory`: [`HolbrookQuadraticCounterexample.lean`](https://github.com/mathdiscoveries/holbrook-quadratic-commuting-product-counterexample/blob/4f61d1d1c20f42f7991a206d3e4f761a14575752/HolbrookQuadraticCounterexample.lean)
+- `number-theory`: [`HolbrookQuadraticCounterexample/Defs.lean`](https://github.com/mathdiscoveries/holbrook-quadratic-commuting-product-counterexample/blob/4f61d1d1c20f42f7991a206d3e4f761a14575752/HolbrookQuadraticCounterexample/Defs.lean)
+- `number-theory`: [`HolbrookQuadraticCounterexample/Main.lean`](https://github.com/mathdiscoveries/holbrook-quadratic-commuting-product-counterexample/blob/4f61d1d1c20f42f7991a206d3e4f761a14575752/HolbrookQuadraticCounterexample/Main.lean)
+- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/holbrook-quadratic-commuting-product-counterexample/blob/4f61d1d1c20f42f7991a206d3e4f761a14575752/Challenge.lean)
+- `tensors-ml-gpu`: [`Solution.lean`](https://github.com/mathdiscoveries/holbrook-quadratic-commuting-product-counterexample/blob/4f61d1d1c20f42f7991a206d3e4f761a14575752/Solution.lean)

@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/catskillsresearch/pedersen-2014
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `9a5eebc36665bd999f51535264e39a324909889f`
+- **Pinned Commit (`main`):** `6738a402e461d026abea28a4c852447a24229aaa`
 - **Formal Proof Files:** `9` (out of `91` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/catskillsresearch__pedersen-2014.jsonl.gz` (324 B)
 - **Upstream Git Size:** `8.42 MB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -32,8 +32,8 @@ python3 scripts/gigalean.py fetch catskillsresearch/pedersen-2014 --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `geometry-topology`: [`ComparativeExpectations/Fundamental.lean`](https://github.com/catskillsresearch/pedersen-2014/blob/9a5eebc36665bd999f51535264e39a324909889f/ComparativeExpectations/Fundamental.lean)
-- `linear-representation`: [`ComparativeExpectations/Representation.lean`](https://github.com/catskillsresearch/pedersen-2014/blob/9a5eebc36665bd999f51535264e39a324909889f/ComparativeExpectations/Representation.lean)
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/catskillsresearch/pedersen-2014/blob/9a5eebc36665bd999f51535264e39a324909889f/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`ComparativeExpectations.lean`](https://github.com/catskillsresearch/pedersen-2014/blob/9a5eebc36665bd999f51535264e39a324909889f/ComparativeExpectations.lean)
-- `theoretical-physics-quantum-gravity`: [`ComparativeExpectations/Basic.lean`](https://github.com/catskillsresearch/pedersen-2014/blob/9a5eebc36665bd999f51535264e39a324909889f/ComparativeExpectations/Basic.lean)
+- `geometry-topology`: [`ComparativeExpectations/Fundamental.lean`](https://github.com/catskillsresearch/pedersen-2014/blob/6738a402e461d026abea28a4c852447a24229aaa/ComparativeExpectations/Fundamental.lean)
+- `linear-representation`: [`ComparativeExpectations/Representation.lean`](https://github.com/catskillsresearch/pedersen-2014/blob/6738a402e461d026abea28a4c852447a24229aaa/ComparativeExpectations/Representation.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/catskillsresearch/pedersen-2014/blob/6738a402e461d026abea28a4c852447a24229aaa/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`ComparativeExpectations.lean`](https://github.com/catskillsresearch/pedersen-2014/blob/6738a402e461d026abea28a4c852447a24229aaa/ComparativeExpectations.lean)
+- `theoretical-physics-quantum-gravity`: [`ComparativeExpectations/Basic.lean`](https://github.com/catskillsresearch/pedersen-2014/blob/6738a402e461d026abea28a4c852447a24229aaa/ComparativeExpectations/Basic.lean)

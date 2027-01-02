@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `4fdb301a1fb13d722d610d9f33c50e5dcb240af5`
 - **Formal Proof Files:** `15` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Rob23oba__lean4-no-axioms.jsonl.gz` (376 B)
-- **Upstream Git Size:** `356.0 KB` | **Stars:** `8` | **License:** `Unknown`
+- **Upstream Git Size:** `356.0 KB` | **Stars:** `7` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-01-26T13:21:19Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 

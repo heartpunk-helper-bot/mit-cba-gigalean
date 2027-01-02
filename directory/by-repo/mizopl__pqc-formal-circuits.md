@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mizopl/pqc-formal-circuits
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3b18e7e772bb4e90b0dedaa7cb7e105137543063`
+- **Pinned Commit (`main`):** `67ef2512e305a7afdec9098cde4db12ad4ae9f61`
 - **Formal Proof Files:** `9` (out of `75` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mizopl__pqc-formal-circuits.jsonl.gz` (297 B)
-- **Upstream Git Size:** `348.0 KB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T23:38:19Z`
+- **Upstream Git Size:** `343.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T19:44:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,9 +29,9 @@ python3 scripts/gigalean.py fetch mizopl/pqc-formal-circuits --dest .cache/check
 
 ## Sample Module Links (Pinned SHA)
 
-- `hardware-circuits-zk`: [`lean4_certs/PqcCircuits.lean`](https://github.com/mizopl/pqc-formal-circuits/blob/3b18e7e772bb4e90b0dedaa7cb7e105137543063/lean4_certs/PqcCircuits.lean)
-- `hardware-circuits-zk`: [`lean4_certs/PqcCircuits/Dichotomy.lean`](https://github.com/mizopl/pqc-formal-circuits/blob/3b18e7e772bb4e90b0dedaa7cb7e105137543063/lean4_certs/PqcCircuits/Dichotomy.lean)
-- `hardware-circuits-zk`: [`lean4_certs/PqcCircuits/HqcProofs.lean`](https://github.com/mizopl/pqc-formal-circuits/blob/3b18e7e772bb4e90b0dedaa7cb7e105137543063/lean4_certs/PqcCircuits/HqcProofs.lean)
-- `quantum-computation-info`: [`lean4_certs/AuditAxioms.lean`](https://github.com/mizopl/pqc-formal-circuits/blob/3b18e7e772bb4e90b0dedaa7cb7e105137543063/lean4_certs/AuditAxioms.lean)
-- `quantum-computation-info`: [`lean4_certs/Challenge.lean`](https://github.com/mizopl/pqc-formal-circuits/blob/3b18e7e772bb4e90b0dedaa7cb7e105137543063/lean4_certs/Challenge.lean)
-- `quantum-computation-info`: [`lean4_certs/lakefile.lean`](https://github.com/mizopl/pqc-formal-circuits/blob/3b18e7e772bb4e90b0dedaa7cb7e105137543063/lean4_certs/lakefile.lean)
+- `hardware-circuits-zk`: [`lean4_certs/PqcCircuits.lean`](https://github.com/mizopl/pqc-formal-circuits/blob/67ef2512e305a7afdec9098cde4db12ad4ae9f61/lean4_certs/PqcCircuits.lean)
+- `hardware-circuits-zk`: [`lean4_certs/PqcCircuits/Dichotomy.lean`](https://github.com/mizopl/pqc-formal-circuits/blob/67ef2512e305a7afdec9098cde4db12ad4ae9f61/lean4_certs/PqcCircuits/Dichotomy.lean)
+- `hardware-circuits-zk`: [`lean4_certs/PqcCircuits/HqcProofs.lean`](https://github.com/mizopl/pqc-formal-circuits/blob/67ef2512e305a7afdec9098cde4db12ad4ae9f61/lean4_certs/PqcCircuits/HqcProofs.lean)
+- `quantum-computation-info`: [`lean4_certs/AuditAxioms.lean`](https://github.com/mizopl/pqc-formal-circuits/blob/67ef2512e305a7afdec9098cde4db12ad4ae9f61/lean4_certs/AuditAxioms.lean)
+- `quantum-computation-info`: [`lean4_certs/Challenge.lean`](https://github.com/mizopl/pqc-formal-circuits/blob/67ef2512e305a7afdec9098cde4db12ad4ae9f61/lean4_certs/Challenge.lean)
+- `quantum-computation-info`: [`lean4_certs/lakefile.lean`](https://github.com/mizopl/pqc-formal-circuits/blob/67ef2512e305a7afdec9098cde4db12ad4ae9f61/lean4_certs/lakefile.lean)

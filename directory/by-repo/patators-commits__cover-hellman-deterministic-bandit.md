@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/patators-commits/cover-hellman-deterministic-bandit
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3ad7ca3de90ee1a90fd92d9916d6a3c1107c16e5`
+- **Pinned Commit (`main`):** `6cd5bd5234f48d37d3311d1e9f8ea3f0c6711fb7`
 - **Formal Proof Files:** `10` (out of `32` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/patators-commits__cover-hellman-deterministic-bandit.jsonl.gz` (362 B)
 - **Upstream Git Size:** `131.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -32,8 +32,8 @@ python3 scripts/gigalean.py fetch patators-commits/cover-hellman-deterministic-b
 
 ## Sample Module Links (Pinned SHA)
 
-- `optimization-numerical`: [`Challenge.lean`](https://github.com/patators-commits/cover-hellman-deterministic-bandit/blob/3ad7ca3de90ee1a90fd92d9916d6a3c1107c16e5/Challenge.lean)
-- `optimization-numerical`: [`CoverHellmanBandit.lean`](https://github.com/patators-commits/cover-hellman-deterministic-bandit/blob/3ad7ca3de90ee1a90fd92d9916d6a3c1107c16e5/CoverHellmanBandit.lean)
-- `optimization-numerical`: [`CoverHellmanBandit/Achievability.lean`](https://github.com/patators-commits/cover-hellman-deterministic-bandit/blob/3ad7ca3de90ee1a90fd92d9916d6a3c1107c16e5/CoverHellmanBandit/Achievability.lean)
-- `probability-statistics`: [`CoverHellmanBandit/MarkovChain.lean`](https://github.com/patators-commits/cover-hellman-deterministic-bandit/blob/3ad7ca3de90ee1a90fd92d9916d6a3c1107c16e5/CoverHellmanBandit/MarkovChain.lean)
-- `theoretical-physics-quantum-gravity`: [`CoverHellmanBandit/GaugeCutLoss.lean`](https://github.com/patators-commits/cover-hellman-deterministic-bandit/blob/3ad7ca3de90ee1a90fd92d9916d6a3c1107c16e5/CoverHellmanBandit/GaugeCutLoss.lean)
+- `optimization-numerical`: [`Challenge.lean`](https://github.com/patators-commits/cover-hellman-deterministic-bandit/blob/6cd5bd5234f48d37d3311d1e9f8ea3f0c6711fb7/Challenge.lean)
+- `optimization-numerical`: [`CoverHellmanBandit.lean`](https://github.com/patators-commits/cover-hellman-deterministic-bandit/blob/6cd5bd5234f48d37d3311d1e9f8ea3f0c6711fb7/CoverHellmanBandit.lean)
+- `optimization-numerical`: [`CoverHellmanBandit/Achievability.lean`](https://github.com/patators-commits/cover-hellman-deterministic-bandit/blob/6cd5bd5234f48d37d3311d1e9f8ea3f0c6711fb7/CoverHellmanBandit/Achievability.lean)
+- `probability-statistics`: [`CoverHellmanBandit/MarkovChain.lean`](https://github.com/patators-commits/cover-hellman-deterministic-bandit/blob/6cd5bd5234f48d37d3311d1e9f8ea3f0c6711fb7/CoverHellmanBandit/MarkovChain.lean)
+- `theoretical-physics-quantum-gravity`: [`CoverHellmanBandit/GaugeCutLoss.lean`](https://github.com/patators-commits/cover-hellman-deterministic-bandit/blob/6cd5bd5234f48d37d3311d1e9f8ea3f0c6711fb7/CoverHellmanBandit/GaugeCutLoss.lean)

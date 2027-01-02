@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/structural-explainability/se-theory-common-ground
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b858e156a044879a8cd1c3164a938c8fef2a2c0c`
-- **Formal Proof Files:** `36` (out of `89` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `930b70aa90df297631d77b25267a439103631d63`
+- **Formal Proof Files:** `36` (out of `84` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/structural-explainability__se-theory-common-ground.jsonl.gz` (694 B)
-- **Upstream Git Size:** `453.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T23:12:49Z`
+- **Upstream Git Size:** `461.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-31T07:08:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -33,8 +33,8 @@ python3 scripts/gigalean.py fetch structural-explainability/se-theory-common-gro
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`SE/CommonGround/Examples/DecisionRecord.lean`](https://github.com/structural-explainability/se-theory-common-ground/blob/b858e156a044879a8cd1c3164a938c8fef2a2c0c/SE/CommonGround/Examples/DecisionRecord.lean)
-- `formalized-papers-general`: [`SETest/CommonGround/Examples/DecisionRecord.lean`](https://github.com/structural-explainability/se-theory-common-ground/blob/b858e156a044879a8cd1c3164a938c8fef2a2c0c/SETest/CommonGround/Examples/DecisionRecord.lean)
-- `logic-foundations`: [`SE.lean`](https://github.com/structural-explainability/se-theory-common-ground/blob/b858e156a044879a8cd1c3164a938c8fef2a2c0c/SE.lean)
-- `logic-foundations`: [`SE/CommonGround.lean`](https://github.com/structural-explainability/se-theory-common-ground/blob/b858e156a044879a8cd1c3164a938c8fef2a2c0c/SE/CommonGround.lean)
-- `logic-foundations`: [`SE/CommonGround/Conformance.lean`](https://github.com/structural-explainability/se-theory-common-ground/blob/b858e156a044879a8cd1c3164a938c8fef2a2c0c/SE/CommonGround/Conformance.lean)
+- `formalized-papers-general`: [`SE/CommonGround/Examples/DecisionRecord.lean`](https://github.com/structural-explainability/se-theory-common-ground/blob/930b70aa90df297631d77b25267a439103631d63/SE/CommonGround/Examples/DecisionRecord.lean)
+- `formalized-papers-general`: [`SETest/CommonGround/Examples/DecisionRecord.lean`](https://github.com/structural-explainability/se-theory-common-ground/blob/930b70aa90df297631d77b25267a439103631d63/SETest/CommonGround/Examples/DecisionRecord.lean)
+- `logic-foundations`: [`SE.lean`](https://github.com/structural-explainability/se-theory-common-ground/blob/930b70aa90df297631d77b25267a439103631d63/SE.lean)
+- `logic-foundations`: [`SE/CommonGround.lean`](https://github.com/structural-explainability/se-theory-common-ground/blob/930b70aa90df297631d77b25267a439103631d63/SE/CommonGround.lean)
+- `logic-foundations`: [`SE/CommonGround/Conformance.lean`](https://github.com/structural-explainability/se-theory-common-ground/blob/930b70aa90df297631d77b25267a439103631d63/SE/CommonGround/Conformance.lean)

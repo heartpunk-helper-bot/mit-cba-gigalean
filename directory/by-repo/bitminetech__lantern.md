@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f814e9d40cb04e18a1d6646912373149f5fa5d6f`
 - **Formal Proof Files:** `7,809` (out of `9,138` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bitminetech__lantern.jsonl.gz` (82.8 KB)
-- **Upstream Git Size:** `42.32 MB` | **Stars:** `10` | **License:** `MIT`
+- **Upstream Git Size:** `42.32 MB` | **Stars:** `11` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T05:44:57Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

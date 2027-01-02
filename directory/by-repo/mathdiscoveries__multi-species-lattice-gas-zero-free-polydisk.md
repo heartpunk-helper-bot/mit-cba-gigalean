@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `bacb620b70ce0d4fa485cec09fdd5532e8329db7`
+- **Pinned Commit (`main`):** `a4758c078e4e9ad850ae7745b13701b0250172cc`
 - **Formal Proof Files:** `11` (out of `36` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__multi-species-lattice-gas-zero-free-polydisk.jsonl.gz` (372 B)
 - **Upstream Git Size:** `233.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -30,8 +30,8 @@ python3 scripts/gigalean.py fetch mathdiscoveries/multi-species-lattice-gas-zero
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`MultiSpeciesLatticeGas.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/bacb620b70ce0d4fa485cec09fdd5532e8329db7/MultiSpeciesLatticeGas.lean)
-- `combinatorics`: [`MultiSpeciesLatticeGas/Defs.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/bacb620b70ce0d4fa485cec09fdd5532e8329db7/MultiSpeciesLatticeGas/Defs.lean)
-- `combinatorics`: [`MultiSpeciesLatticeGas/DeletionDamping.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/bacb620b70ce0d4fa485cec09fdd5532e8329db7/MultiSpeciesLatticeGas/DeletionDamping.lean)
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/bacb620b70ce0d4fa485cec09fdd5532e8329db7/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/bacb620b70ce0d4fa485cec09fdd5532e8329db7/Solution.lean)
+- `combinatorics`: [`MultiSpeciesLatticeGas.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/a4758c078e4e9ad850ae7745b13701b0250172cc/MultiSpeciesLatticeGas.lean)
+- `combinatorics`: [`MultiSpeciesLatticeGas/Defs.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/a4758c078e4e9ad850ae7745b13701b0250172cc/MultiSpeciesLatticeGas/Defs.lean)
+- `combinatorics`: [`MultiSpeciesLatticeGas/DeletionDamping.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/a4758c078e4e9ad850ae7745b13701b0250172cc/MultiSpeciesLatticeGas/DeletionDamping.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/a4758c078e4e9ad850ae7745b13701b0250172cc/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/mathdiscoveries/multi-species-lattice-gas-zero-free-polydisk/blob/a4758c078e4e9ad850ae7745b13701b0250172cc/Solution.lean)

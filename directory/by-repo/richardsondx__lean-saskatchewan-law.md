@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/richardsondx/lean-saskatchewan-law
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3d04e6c5a2c39a9d6c3088ea472431478d48a607`
+- **Pinned Commit (`main`):** `4802db662efb42ca81696b91fc9a5a8dcbe094f6`
 - **Formal Proof Files:** `40` (out of `1,100` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/richardsondx__lean-saskatchewan-law.jsonl.gz` (573 B)
-- **Upstream Git Size:** `2.84 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T06:07:22Z`
+- **Upstream Git Size:** `2.85 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.23.0` | **Last Pushed:** `2026-12-30T03:54:40Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,9 +32,9 @@ python3 scripts/gigalean.py fetch richardsondx/lean-saskatchewan-law --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `logic-foundations`: [`contributions/sk-f-8-001-reg-27/logic.lean`](https://github.com/richardsondx/lean-saskatchewan-law/blob/3d04e6c5a2c39a9d6c3088ea472431478d48a607/contributions/sk-f-8-001-reg-27/logic.lean)
-- `logic-foundations`: [`contributions/sk-i-2-01-reg-5/logic.lean`](https://github.com/richardsondx/lean-saskatchewan-law/blob/3d04e6c5a2c39a9d6c3088ea472431478d48a607/contributions/sk-i-2-01-reg-5/logic.lean)
-- `logic-foundations`: [`contributions/sk-p-37-1-reg-16/logic.lean`](https://github.com/richardsondx/lean-saskatchewan-law/blob/3d04e6c5a2c39a9d6c3088ea472431478d48a607/contributions/sk-p-37-1-reg-16/logic.lean)
-- `tensors-ml-gpu`: [`Gen/acts-01.lean`](https://github.com/richardsondx/lean-saskatchewan-law/blob/3d04e6c5a2c39a9d6c3088ea472431478d48a607/Gen/acts-01.lean)
-- `tensors-ml-gpu`: [`Gen/acts-02.lean`](https://github.com/richardsondx/lean-saskatchewan-law/blob/3d04e6c5a2c39a9d6c3088ea472431478d48a607/Gen/acts-02.lean)
-- `tensors-ml-gpu`: [`Gen/acts-03.lean`](https://github.com/richardsondx/lean-saskatchewan-law/blob/3d04e6c5a2c39a9d6c3088ea472431478d48a607/Gen/acts-03.lean)
+- `logic-foundations`: [`contributions/sk-f-8-001-reg-27/logic.lean`](https://github.com/richardsondx/lean-saskatchewan-law/blob/4802db662efb42ca81696b91fc9a5a8dcbe094f6/contributions/sk-f-8-001-reg-27/logic.lean)
+- `logic-foundations`: [`contributions/sk-i-2-01-reg-5/logic.lean`](https://github.com/richardsondx/lean-saskatchewan-law/blob/4802db662efb42ca81696b91fc9a5a8dcbe094f6/contributions/sk-i-2-01-reg-5/logic.lean)
+- `logic-foundations`: [`contributions/sk-p-37-1-reg-16/logic.lean`](https://github.com/richardsondx/lean-saskatchewan-law/blob/4802db662efb42ca81696b91fc9a5a8dcbe094f6/contributions/sk-p-37-1-reg-16/logic.lean)
+- `tensors-ml-gpu`: [`Gen/acts-01.lean`](https://github.com/richardsondx/lean-saskatchewan-law/blob/4802db662efb42ca81696b91fc9a5a8dcbe094f6/Gen/acts-01.lean)
+- `tensors-ml-gpu`: [`Gen/acts-02.lean`](https://github.com/richardsondx/lean-saskatchewan-law/blob/4802db662efb42ca81696b91fc9a5a8dcbe094f6/Gen/acts-02.lean)
+- `tensors-ml-gpu`: [`Gen/acts-03.lean`](https://github.com/richardsondx/lean-saskatchewan-law/blob/4802db662efb42ca81696b91fc9a5a8dcbe094f6/Gen/acts-03.lean)

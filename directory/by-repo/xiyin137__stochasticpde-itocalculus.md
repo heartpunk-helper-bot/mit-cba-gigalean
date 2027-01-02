@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0b92a0f630db14e32967b2fc248c4199c051d28e`
 - **Formal Proof Files:** `34` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/xiyin137__stochasticpde-itocalculus.jsonl.gz` (675 B)
-- **Upstream Git Size:** `259.0 KB` | **Stars:** `4` | **License:** `Unknown`
+- **Upstream Git Size:** `259.0 KB` | **Stars:** `5` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.27.0-rc1` | **Last Pushed:** `2026-03-05T07:59:42Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 

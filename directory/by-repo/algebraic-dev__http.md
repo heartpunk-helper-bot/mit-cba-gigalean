@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `49de3c39d2161cafeb90266fc9f7cd9e132c7278`
 - **Formal Proof Files:** `78` (out of `87` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/algebraic-dev__http.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `128.0 KB` | **Stars:** `58` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `128.0 KB` | **Stars:** `57` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:4.8.0` | **Last Pushed:** `2025-12-23T19:30:58Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

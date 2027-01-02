@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/tomdif/eml-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `72bfdee3487e9705c58afef21bdfd384c22354e3`
-- **Formal Proof Files:** `33` (out of `39` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `622cbcd2b1deb0db762b2977de15a235a2c144f3`
+- **Formal Proof Files:** `33` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tomdif__eml-lean.jsonl.gz` (584 B)
-- **Upstream Git Size:** `138.0 KB` | **Stars:** `36` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2026-05-13T00:11:36Z`
+- **Upstream Git Size:** `262.0 KB` | **Stars:** `36` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.29.0` | **Last Pushed:** `2027-01-01T16:16:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -34,11 +34,11 @@ python3 scripts/gigalean.py fetch tomdif/eml-lean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`EML/Algebra.lean`](https://github.com/tomdif/eml-lean/blob/72bfdee3487e9705c58afef21bdfd384c22354e3/EML/Algebra.lean)
-- `analysis`: [`EML.lean`](https://github.com/tomdif/eml-lean/blob/72bfdee3487e9705c58afef21bdfd384c22354e3/EML.lean)
-- `analysis`: [`EML/Basic.lean`](https://github.com/tomdif/eml-lean/blob/72bfdee3487e9705c58afef21bdfd384c22354e3/EML/Basic.lean)
-- `analysis`: [`EML/Calculus.lean`](https://github.com/tomdif/eml-lean/blob/72bfdee3487e9705c58afef21bdfd384c22354e3/EML/Calculus.lean)
-- `information-game-theory`: [`EML/CocycleMechanism.lean`](https://github.com/tomdif/eml-lean/blob/72bfdee3487e9705c58afef21bdfd384c22354e3/EML/CocycleMechanism.lean)
-- `number-theory`: [`EML/Arithmetic.lean`](https://github.com/tomdif/eml-lean/blob/72bfdee3487e9705c58afef21bdfd384c22354e3/EML/Arithmetic.lean)
-- `number-theory`: [`EML/HeckeAction.lean`](https://github.com/tomdif/eml-lean/blob/72bfdee3487e9705c58afef21bdfd384c22354e3/EML/HeckeAction.lean)
-- `number-theory`: [`EML/ModularCocycle.lean`](https://github.com/tomdif/eml-lean/blob/72bfdee3487e9705c58afef21bdfd384c22354e3/EML/ModularCocycle.lean)
+- `algebra`: [`EML/Algebra.lean`](https://github.com/tomdif/eml-lean/blob/622cbcd2b1deb0db762b2977de15a235a2c144f3/EML/Algebra.lean)
+- `analysis`: [`EML.lean`](https://github.com/tomdif/eml-lean/blob/622cbcd2b1deb0db762b2977de15a235a2c144f3/EML.lean)
+- `analysis`: [`EML/Basic.lean`](https://github.com/tomdif/eml-lean/blob/622cbcd2b1deb0db762b2977de15a235a2c144f3/EML/Basic.lean)
+- `analysis`: [`EML/Calculus.lean`](https://github.com/tomdif/eml-lean/blob/622cbcd2b1deb0db762b2977de15a235a2c144f3/EML/Calculus.lean)
+- `information-game-theory`: [`EML/CocycleMechanism.lean`](https://github.com/tomdif/eml-lean/blob/622cbcd2b1deb0db762b2977de15a235a2c144f3/EML/CocycleMechanism.lean)
+- `number-theory`: [`EML/Arithmetic.lean`](https://github.com/tomdif/eml-lean/blob/622cbcd2b1deb0db762b2977de15a235a2c144f3/EML/Arithmetic.lean)
+- `number-theory`: [`EML/HeckeAction.lean`](https://github.com/tomdif/eml-lean/blob/622cbcd2b1deb0db762b2977de15a235a2c144f3/EML/HeckeAction.lean)
+- `number-theory`: [`EML/ModularCocycle.lean`](https://github.com/tomdif/eml-lean/blob/622cbcd2b1deb0db762b2977de15a235a2c144f3/EML/ModularCocycle.lean)

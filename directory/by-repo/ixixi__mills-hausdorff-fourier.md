@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ixixi/mills-hausdorff-fourier
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `afdebb40127fcfc62b840f1d78964633542159ac`
+- **Pinned Commit (`main`):** `3f1c8effe4a0aa8ba46662ff34b9464c5a6c947b`
 - **Formal Proof Files:** `104` (out of `114` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ixixi__mills-hausdorff-fourier.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `1.38 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-24T15:48:21Z`
+- **Upstream Git Size:** `1.39 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T22:38:15Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Prime-representing constants and the geometry of the reciprocal Mills set.
 
 ## Agent Commands
@@ -31,9 +31,9 @@ python3 scripts/gigalean.py fetch ixixi/mills-hausdorff-fourier --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`checks/PoorCount.lean`](https://github.com/ixixi/mills-hausdorff-fourier/blob/afdebb40127fcfc62b840f1d78964633542159ac/checks/PoorCount.lean)
-- `analysis`: [`checks/Rigidity.lean`](https://github.com/ixixi/mills-hausdorff-fourier/blob/afdebb40127fcfc62b840f1d78964633542159ac/checks/Rigidity.lean)
-- `analysis`: [`checks/Verify.lean`](https://github.com/ixixi/mills-hausdorff-fourier/blob/afdebb40127fcfc62b840f1d78964633542159ac/checks/Verify.lean)
-- `theoretical-physics-quantum-gravity`: [`MillsMeasure.lean`](https://github.com/ixixi/mills-hausdorff-fourier/blob/afdebb40127fcfc62b840f1d78964633542159ac/MillsMeasure.lean)
-- `theoretical-physics-quantum-gravity`: [`MillsMeasure/Abel.lean`](https://github.com/ixixi/mills-hausdorff-fourier/blob/afdebb40127fcfc62b840f1d78964633542159ac/MillsMeasure/Abel.lean)
-- `theoretical-physics-quantum-gravity`: [`MillsMeasure/AllBases.lean`](https://github.com/ixixi/mills-hausdorff-fourier/blob/afdebb40127fcfc62b840f1d78964633542159ac/MillsMeasure/AllBases.lean)
+- `analysis`: [`checks/PoorCount.lean`](https://github.com/ixixi/mills-hausdorff-fourier/blob/3f1c8effe4a0aa8ba46662ff34b9464c5a6c947b/checks/PoorCount.lean)
+- `analysis`: [`checks/Rigidity.lean`](https://github.com/ixixi/mills-hausdorff-fourier/blob/3f1c8effe4a0aa8ba46662ff34b9464c5a6c947b/checks/Rigidity.lean)
+- `analysis`: [`checks/Verify.lean`](https://github.com/ixixi/mills-hausdorff-fourier/blob/3f1c8effe4a0aa8ba46662ff34b9464c5a6c947b/checks/Verify.lean)
+- `theoretical-physics-quantum-gravity`: [`MillsMeasure.lean`](https://github.com/ixixi/mills-hausdorff-fourier/blob/3f1c8effe4a0aa8ba46662ff34b9464c5a6c947b/MillsMeasure.lean)
+- `theoretical-physics-quantum-gravity`: [`MillsMeasure/Abel.lean`](https://github.com/ixixi/mills-hausdorff-fourier/blob/3f1c8effe4a0aa8ba46662ff34b9464c5a6c947b/MillsMeasure/Abel.lean)
+- `theoretical-physics-quantum-gravity`: [`MillsMeasure/AllBases.lean`](https://github.com/ixixi/mills-hausdorff-fourier/blob/3f1c8effe4a0aa8ba46662ff34b9464c5a6c947b/MillsMeasure/AllBases.lean)

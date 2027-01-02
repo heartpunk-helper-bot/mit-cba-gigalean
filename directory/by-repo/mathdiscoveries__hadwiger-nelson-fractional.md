@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/hadwiger-nelson-fractional
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2dbba29a3785e6aafa9b53112390afd5b917687e`
-- **Formal Proof Files:** `31` (out of `56` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `385ec41837c7670d130e7ae1d89f60244e96a26b`
+- **Formal Proof Files:** `31` (out of `57` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__hadwiger-nelson-fractional.jsonl.gz` (550 B)
-- **Upstream Git Size:** `1.29 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T18:12:53Z`
+- **Upstream Git Size:** `1.69 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T20:41:46Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Fractional Chromatic Numbers of Planar and Algebraic Unit-Distance Graphs: Valuation-Coset Ceilings, Small-Order Obstruc.
 
 ## Agent Commands
@@ -32,8 +32,8 @@ python3 scripts/gigalean.py fetch mathdiscoveries/hadwiger-nelson-fractional --d
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`HadwigerNelson/FiniteFieldUD19.lean`](https://github.com/mathdiscoveries/hadwiger-nelson-fractional/blob/2dbba29a3785e6aafa9b53112390afd5b917687e/HadwigerNelson/FiniteFieldUD19.lean)
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/hadwiger-nelson-fractional/blob/2dbba29a3785e6aafa9b53112390afd5b917687e/Challenge.lean)
-- `combinatorics`: [`HadwigerNelson.lean`](https://github.com/mathdiscoveries/hadwiger-nelson-fractional/blob/2dbba29a3785e6aafa9b53112390afd5b917687e/HadwigerNelson.lean)
-- `combinatorics`: [`HadwigerNelson/AlgebraicUnitGraphs.lean`](https://github.com/mathdiscoveries/hadwiger-nelson-fractional/blob/2dbba29a3785e6aafa9b53112390afd5b917687e/HadwigerNelson/AlgebraicUnitGraphs.lean)
-- `number-theory`: [`HadwigerNelson/FiniteFieldPrimes.lean`](https://github.com/mathdiscoveries/hadwiger-nelson-fractional/blob/2dbba29a3785e6aafa9b53112390afd5b917687e/HadwigerNelson/FiniteFieldPrimes.lean)
+- `algebra`: [`HadwigerNelson/FiniteFieldUD19.lean`](https://github.com/mathdiscoveries/hadwiger-nelson-fractional/blob/385ec41837c7670d130e7ae1d89f60244e96a26b/HadwigerNelson/FiniteFieldUD19.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/hadwiger-nelson-fractional/blob/385ec41837c7670d130e7ae1d89f60244e96a26b/Challenge.lean)
+- `combinatorics`: [`HadwigerNelson.lean`](https://github.com/mathdiscoveries/hadwiger-nelson-fractional/blob/385ec41837c7670d130e7ae1d89f60244e96a26b/HadwigerNelson.lean)
+- `combinatorics`: [`HadwigerNelson/AlgebraicUnitGraphs.lean`](https://github.com/mathdiscoveries/hadwiger-nelson-fractional/blob/385ec41837c7670d130e7ae1d89f60244e96a26b/HadwigerNelson/AlgebraicUnitGraphs.lean)
+- `number-theory`: [`HadwigerNelson/FiniteFieldPrimes.lean`](https://github.com/mathdiscoveries/hadwiger-nelson-fractional/blob/385ec41837c7670d130e7ae1d89f60244e96a26b/HadwigerNelson/FiniteFieldPrimes.lean)

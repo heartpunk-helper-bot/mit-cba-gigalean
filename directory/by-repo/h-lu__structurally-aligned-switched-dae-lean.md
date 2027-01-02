@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/h-lu/structurally-aligned-switched-dae-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `52ad634b6d1ce786a0d59b8c0ae594afd9dfbb93`
+- **Pinned Commit (`main`):** `f8678913a00669708911480d6a871de775380765`
 - **Formal Proof Files:** `31` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/h-lu__structurally-aligned-switched-dae-lean.jsonl.gz` (554 B)
-- **Upstream Git Size:** `81.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-24T21:35:39Z`
+- **Upstream Git Size:** `84.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T05:56:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Maximal Lyapunov exponents of structurally aligned switched DAEs.
 
 ## Agent Commands
@@ -33,8 +33,8 @@ python3 scripts/gigalean.py fetch h-lu/structurally-aligned-switched-dae-lean --
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`DAE/Spectral.lean`](https://github.com/h-lu/structurally-aligned-switched-dae-lean/blob/52ad634b6d1ce786a0d59b8c0ae594afd9dfbb93/DAE/Spectral.lean)
-- `linear-representation`: [`Challenge.lean`](https://github.com/h-lu/structurally-aligned-switched-dae-lean/blob/52ad634b6d1ce786a0d59b8c0ae594afd9dfbb93/Challenge.lean)
-- `linear-representation`: [`DAE.lean`](https://github.com/h-lu/structurally-aligned-switched-dae-lean/blob/52ad634b6d1ce786a0d59b8c0ae594afd9dfbb93/DAE.lean)
-- `linear-representation`: [`DAE/Bounded.lean`](https://github.com/h-lu/structurally-aligned-switched-dae-lean/blob/52ad634b6d1ce786a0d59b8c0ae594afd9dfbb93/DAE/Bounded.lean)
-- `probability-statistics`: [`DAE/Poisson.lean`](https://github.com/h-lu/structurally-aligned-switched-dae-lean/blob/52ad634b6d1ce786a0d59b8c0ae594afd9dfbb93/DAE/Poisson.lean)
+- `analysis`: [`DAE/Spectral.lean`](https://github.com/h-lu/structurally-aligned-switched-dae-lean/blob/f8678913a00669708911480d6a871de775380765/DAE/Spectral.lean)
+- `linear-representation`: [`Challenge.lean`](https://github.com/h-lu/structurally-aligned-switched-dae-lean/blob/f8678913a00669708911480d6a871de775380765/Challenge.lean)
+- `linear-representation`: [`DAE.lean`](https://github.com/h-lu/structurally-aligned-switched-dae-lean/blob/f8678913a00669708911480d6a871de775380765/DAE.lean)
+- `linear-representation`: [`DAE/Bounded.lean`](https://github.com/h-lu/structurally-aligned-switched-dae-lean/blob/f8678913a00669708911480d6a871de775380765/DAE/Bounded.lean)
+- `probability-statistics`: [`DAE/Poisson.lean`](https://github.com/h-lu/structurally-aligned-switched-dae-lean/blob/f8678913a00669708911480d6a871de775380765/DAE/Poisson.lean)

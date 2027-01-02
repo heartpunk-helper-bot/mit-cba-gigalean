@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `2a22228f070e204ac43a16c0a56c9260f51ac7f5`
 - **Formal Proof Files:** `19` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fgdorais__lean4-unicode-extra.jsonl.gz` (435 B)
-- **Upstream Git Size:** `150.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-30T00:31:13Z`
+- **Upstream Git Size:** `153.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-01T18:24:37Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `7dfdff6a0c7959446d270a431e6b78d3715ece99`
 - **Formal Proof Files:** `114` (out of `458` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rravvenu-bot__Lean-PHI.jsonl.gz` (1.5 KB)
-- **Upstream Git Size:** `5.72 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Upstream Git Size:** `5.72 MB` | **Stars:** `4` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-29T17:14:38Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

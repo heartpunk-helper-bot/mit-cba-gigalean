@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ixixi/cantor-irrationality-spectrum
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b91e6b8a8318f489f8dbe651aa44572bccb6ec0a`
+- **Pinned Commit (`main`):** `99adbec34c84cc78b949efddfe41b8de2415a8d8`
 - **Formal Proof Files:** `58` (out of `76` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/ixixi__cantor-irrationality-spectrum.jsonl.gz` (887 B)
-- **Upstream Git Size:** `2.40 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-24T03:12:54Z`
+- **Compressed Shard(s):** `index/repos/ixixi__cantor-irrationality-spectrum.jsonl.gz` (906 B)
+- **Upstream Git Size:** `2.43 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T22:41:55Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Algebraically independent Cantor sets with prescribed irrationality exponents of linear combinations.
 
 ## Agent Commands
@@ -26,7 +26,7 @@ python3 scripts/gigalean.py fetch ixixi/cantor-irrationality-spectrum --dest .ca
 | Domain | Subarea | Files |
 |---|---|---:|
 | `formalized-papers-general` | `CantorSpectrum` | 35 |
-| `formalized-papers-general` | `adelic` | 12 |
+| `formalized-papers-general` | `paper:adelic` | 12 |
 | `formalized-papers-general` | `checks` | 6 |
 | `formalized-papers-general` | `SpectrumReview` | 2 |
 | `formalized-papers-general` | `Root` | 1 |
@@ -35,8 +35,8 @@ python3 scripts/gigalean.py fetch ixixi/cantor-irrationality-spectrum --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`CantorSpectrum.lean`](https://github.com/ixixi/cantor-irrationality-spectrum/blob/b91e6b8a8318f489f8dbe651aa44572bccb6ec0a/CantorSpectrum.lean)
-- `formalized-papers-general`: [`CantorSpectrum/Assembly.lean`](https://github.com/ixixi/cantor-irrationality-spectrum/blob/b91e6b8a8318f489f8dbe651aa44572bccb6ec0a/CantorSpectrum/Assembly.lean)
-- `formalized-papers-general`: [`CantorSpectrum/Binary.lean`](https://github.com/ixixi/cantor-irrationality-spectrum/blob/b91e6b8a8318f489f8dbe651aa44572bccb6ec0a/CantorSpectrum/Binary.lean)
-- `geometry-topology`: [`CantorSpectrum/Metric.lean`](https://github.com/ixixi/cantor-irrationality-spectrum/blob/b91e6b8a8318f489f8dbe651aa44572bccb6ec0a/CantorSpectrum/Metric.lean)
-- `probability-statistics`: [`CantorSpectrum/Random.lean`](https://github.com/ixixi/cantor-irrationality-spectrum/blob/b91e6b8a8318f489f8dbe651aa44572bccb6ec0a/CantorSpectrum/Random.lean)
+- `formalized-papers-general`: [`CantorSpectrum.lean`](https://github.com/ixixi/cantor-irrationality-spectrum/blob/99adbec34c84cc78b949efddfe41b8de2415a8d8/CantorSpectrum.lean)
+- `formalized-papers-general`: [`CantorSpectrum/Assembly.lean`](https://github.com/ixixi/cantor-irrationality-spectrum/blob/99adbec34c84cc78b949efddfe41b8de2415a8d8/CantorSpectrum/Assembly.lean)
+- `formalized-papers-general`: [`CantorSpectrum/Binary.lean`](https://github.com/ixixi/cantor-irrationality-spectrum/blob/99adbec34c84cc78b949efddfe41b8de2415a8d8/CantorSpectrum/Binary.lean)
+- `geometry-topology`: [`CantorSpectrum/Metric.lean`](https://github.com/ixixi/cantor-irrationality-spectrum/blob/99adbec34c84cc78b949efddfe41b8de2415a8d8/CantorSpectrum/Metric.lean)
+- `probability-statistics`: [`CantorSpectrum/Random.lean`](https://github.com/ixixi/cantor-irrationality-spectrum/blob/99adbec34c84cc78b949efddfe41b8de2415a8d8/CantorSpectrum/Random.lean)

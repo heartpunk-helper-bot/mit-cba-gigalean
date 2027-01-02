@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/colpg/proving-ground-results
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `ee9bceb6bc29f9a845c38d24cab095362574d9a4`
+- **Pinned Commit (`master`):** `dedcb0ccbed3f843a441c0da686d7ef0fe4c82d6`
 - **Formal Proof Files:** `76` (out of `870` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/colpg__proving-ground-results.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `1.74 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T21:09:59Z`
+- **Upstream Git Size:** `1.80 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T17:02:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,8 +29,8 @@ python3 scripts/gigalean.py fetch colpg/proving-ground-results --dest .cache/che
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`certificates/sorting-network-size/Bridge/Statements.lean`](https://github.com/colpg/proving-ground-results/blob/ee9bceb6bc29f9a845c38d24cab095362574d9a4/certificates/sorting-network-size/Bridge/Statements.lean)
-- `computer-science-verification`: [`certificates/sorting-network-size/Certs/Statements.lean`](https://github.com/colpg/proving-ground-results/blob/ee9bceb6bc29f9a845c38d24cab095362574d9a4/certificates/sorting-network-size/Certs/Statements.lean)
-- `computer-science-verification`: [`certificates/sorting-network-size/Cuts/low_6_by_vv.lean`](https://github.com/colpg/proving-ground-results/blob/ee9bceb6bc29f9a845c38d24cab095362574d9a4/certificates/sorting-network-size/Cuts/low_6_by_vv.lean)
-- `formalized-papers-general`: [`refused/entry-005-adj_symm.lean`](https://github.com/colpg/proving-ground-results/blob/ee9bceb6bc29f9a845c38d24cab095362574d9a4/refused/entry-005-adj_symm.lean)
-- `formalized-papers-general`: [`refused/entry-007-adjb_iff.lean`](https://github.com/colpg/proving-ground-results/blob/ee9bceb6bc29f9a845c38d24cab095362574d9a4/refused/entry-007-adjb_iff.lean)
+- `computer-science-verification`: [`certificates/sorting-network-size/Bridge/Statements.lean`](https://github.com/colpg/proving-ground-results/blob/dedcb0ccbed3f843a441c0da686d7ef0fe4c82d6/certificates/sorting-network-size/Bridge/Statements.lean)
+- `computer-science-verification`: [`certificates/sorting-network-size/Certs/Statements.lean`](https://github.com/colpg/proving-ground-results/blob/dedcb0ccbed3f843a441c0da686d7ef0fe4c82d6/certificates/sorting-network-size/Certs/Statements.lean)
+- `computer-science-verification`: [`certificates/sorting-network-size/Cuts/low_6_by_vv.lean`](https://github.com/colpg/proving-ground-results/blob/dedcb0ccbed3f843a441c0da686d7ef0fe4c82d6/certificates/sorting-network-size/Cuts/low_6_by_vv.lean)
+- `formalized-papers-general`: [`refused/entry-005-adj_symm.lean`](https://github.com/colpg/proving-ground-results/blob/dedcb0ccbed3f843a441c0da686d7ef0fe4c82d6/refused/entry-005-adj_symm.lean)
+- `formalized-papers-general`: [`refused/entry-007-adjb_iff.lean`](https://github.com/colpg/proving-ground-results/blob/dedcb0ccbed3f843a441c0da686d7ef0fe4c82d6/refused/entry-007-adjb_iff.lean)

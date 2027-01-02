@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/manuelcabelguen-jpg/CARTOGRAFFECT
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b61afe69a53c9eb5d2f1326bd4e5c7ff37ca86d8`
+- **Pinned Commit (`main`):** `922050a464cfb20feaa1ec7b388e9ca6c1ff1146`
 - **Formal Proof Files:** `15` (out of `244` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/manuelcabelguen-jpg__CARTOGRAFFECT.jsonl.gz` (479 B)
-- **Upstream Git Size:** `38.47 MB` | **Stars:** `1` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T23:53:05Z`
+- **Upstream Git Size:** `38.55 MB` | **Stars:** `1` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-30T02:01:33Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -33,8 +33,8 @@ python3 scripts/gigalean.py fetch manuelcabelguen-jpg/CARTOGRAFFECT --dest .cach
 
 ## Sample Module Links (Pinned SHA)
 
-- `hardware-circuits-zk`: [`Cartograffect/PredictiveCircuit.lean`](https://github.com/manuelcabelguen-jpg/CARTOGRAFFECT/blob/b61afe69a53c9eb5d2f1326bd4e5c7ff37ca86d8/Cartograffect/PredictiveCircuit.lean)
-- `linear-representation`: [`Cartograffect/AffectiveMatrix.lean`](https://github.com/manuelcabelguen-jpg/CARTOGRAFFECT/blob/b61afe69a53c9eb5d2f1326bd4e5c7ff37ca86d8/Cartograffect/AffectiveMatrix.lean)
-- `theoretical-physics-quantum-gravity`: [`Cartograffect.lean`](https://github.com/manuelcabelguen-jpg/CARTOGRAFFECT/blob/b61afe69a53c9eb5d2f1326bd4e5c7ff37ca86d8/Cartograffect.lean)
-- `theoretical-physics-quantum-gravity`: [`Cartograffect/AffectiveDynamics.lean`](https://github.com/manuelcabelguen-jpg/CARTOGRAFFECT/blob/b61afe69a53c9eb5d2f1326bd4e5c7ff37ca86d8/Cartograffect/AffectiveDynamics.lean)
-- `theoretical-physics-quantum-gravity`: [`Cartograffect/AffectiveTaxonomy.lean`](https://github.com/manuelcabelguen-jpg/CARTOGRAFFECT/blob/b61afe69a53c9eb5d2f1326bd4e5c7ff37ca86d8/Cartograffect/AffectiveTaxonomy.lean)
+- `hardware-circuits-zk`: [`Cartograffect/PredictiveCircuit.lean`](https://github.com/manuelcabelguen-jpg/CARTOGRAFFECT/blob/922050a464cfb20feaa1ec7b388e9ca6c1ff1146/Cartograffect/PredictiveCircuit.lean)
+- `linear-representation`: [`Cartograffect/AffectiveMatrix.lean`](https://github.com/manuelcabelguen-jpg/CARTOGRAFFECT/blob/922050a464cfb20feaa1ec7b388e9ca6c1ff1146/Cartograffect/AffectiveMatrix.lean)
+- `theoretical-physics-quantum-gravity`: [`Cartograffect.lean`](https://github.com/manuelcabelguen-jpg/CARTOGRAFFECT/blob/922050a464cfb20feaa1ec7b388e9ca6c1ff1146/Cartograffect.lean)
+- `theoretical-physics-quantum-gravity`: [`Cartograffect/AffectiveDynamics.lean`](https://github.com/manuelcabelguen-jpg/CARTOGRAFFECT/blob/922050a464cfb20feaa1ec7b388e9ca6c1ff1146/Cartograffect/AffectiveDynamics.lean)
+- `theoretical-physics-quantum-gravity`: [`Cartograffect/AffectiveTaxonomy.lean`](https://github.com/manuelcabelguen-jpg/CARTOGRAFFECT/blob/922050a464cfb20feaa1ec7b388e9ca6c1ff1146/Cartograffect/AffectiveTaxonomy.lean)
