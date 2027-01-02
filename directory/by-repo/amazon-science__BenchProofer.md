@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `f9f17e3250fa266b76ef4f7e7cbba26fe0116a06`
 - **Formal Proof Files:** `2,580` (out of `18,819` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/amazon-science__BenchProofer.jsonl.gz` (27.7 KB)
-- **Upstream Git Size:** `81.17 MB` | **Stars:** `10` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `81.17 MB` | **Stars:** `11` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-10-21T16:09:35Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.lean mathlib).
 
