@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `be5d728826e81da9c5053c68d196ef30f4fcace8`
 - **Formal Proof Files:** `1,946` (out of `8,231` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Tencent-Hunyuan__Hyra-results.jsonl.gz` (25.0 KB)
-- **Upstream Git Size:** `156.01 MB` | **Stars:** `374` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `156.01 MB` | **Stars:** `375` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T07:02:31Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

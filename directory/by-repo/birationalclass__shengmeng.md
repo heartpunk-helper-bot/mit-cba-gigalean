@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/birationalclass/shengmeng
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `273ed10d3e63abc3f52d5349da50575e5c2f7bea`
-- **Formal Proof Files:** `49,931` (out of `70,692` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/birationalclass__shengmeng__part01.jsonl.gz`, `index/repos/birationalclass__shengmeng__part02.jsonl.gz` (700.7 KB)
-- **Upstream Git Size:** `2.28 GB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:00:31Z`
+- **Pinned Commit (`main`):** `591c55e29e0fb3238b42168e51748ac0e8147d5c`
+- **Formal Proof Files:** `49,931` (out of `70,725` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/birationalclass__shengmeng__part01.jsonl.gz`, `index/repos/birationalclass__shengmeng__part02.jsonl.gz` (700.8 KB)
+- **Upstream Git Size:** `2.46 GB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2027-01-01T05:52:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -38,7 +38,7 @@ python3 scripts/gigalean.py fetch birationalclass/shengmeng --dest .cache/checko
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `formalized-papers-general` | `formalization` | 18,472 |
+| `formalized-papers-general` | `formalization` | 18,470 |
 | `geometry-topology` | `formalization` | 12,129 |
 | `algebraic-geometry` | `formalization` | 8,672 |
 | `algebra` | `formalization` | 5,674 |
@@ -54,26 +54,27 @@ python3 scripts/gigalean.py fetch birationalclass/shengmeng --dest .cache/checko
 | `information-game-theory` | `formalization` | 6 |
 | `algebra` | `courses` | 4 |
 | `combinatorics` | `formalization` | 3 |
+| `formalized-papers-general` | `paper:formalization/fujita/release-metadata` | 2 |
 | `number-theory` | `courses` | 1 |
 | `probability-statistics` | `formalization` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`courses/abstract-algebra/2026-fall/lean-section43/Audit.lean`](https://github.com/birationalclass/shengmeng/blob/273ed10d3e63abc3f52d5349da50575e5c2f7bea/courses/abstract-algebra/2026-fall/lean-section43/Audit.lean)
-- `algebra`: [`courses/abstract-algebra/2026-fall/lean-section43/Section43.lean`](https://github.com/birationalclass/shengmeng/blob/273ed10d3e63abc3f52d5349da50575e5c2f7bea/courses/abstract-algebra/2026-fall/lean-section43/Section43.lean)
-- `algebra`: [`courses/abstract-algebra/2026-fall/lean-section43/Section43/Basic.lean`](https://github.com/birationalclass/shengmeng/blob/273ed10d3e63abc3f52d5349da50575e5c2f7bea/courses/abstract-algebra/2026-fall/lean-section43/Section43/Basic.lean)
-- `algebraic-geometry`: [`formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/OverOpenZeroSheafAdjunction.lean`](https://github.com/birationalclass/shengmeng/blob/273ed10d3e63abc3f52d5349da50575e5c2f7bea/formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/OverOpenZeroSheafAdjunction.lean)
-- `algebraic-geometry`: [`formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/OverOpenZeroSheafFunctor.lean`](https://github.com/birationalclass/shengmeng/blob/273ed10d3e63abc3f52d5349da50575e5c2f7bea/formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/OverOpenZeroSheafFunctor.lean)
-- `algebraic-geometry`: [`formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/SchemeModuleAcyclicChainExtIndependence.lean`](https://github.com/birationalclass/shengmeng/blob/273ed10d3e63abc3f52d5349da50575e5c2f7bea/formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/SchemeModuleAcyclicChainExtIndependence.lean)
-- `analysis`: [`formalization/linear/components/actual-acyclic-chain-sheaf-ext-top-20261016/source/Linear/GradedHilbertDegree.lean`](https://github.com/birationalclass/shengmeng/blob/273ed10d3e63abc3f52d5349da50575e5c2f7bea/formalization/linear/components/actual-acyclic-chain-sheaf-ext-top-20261016/source/Linear/GradedHilbertDegree.lean)
-- `analysis`: [`formalization/linear/components/actual-acyclic-chain-sheaf-ext-top-20261016/source/Linear/GradedHilbertSeriesRecurrence.lean`](https://github.com/birationalclass/shengmeng/blob/273ed10d3e63abc3f52d5349da50575e5c2f7bea/formalization/linear/components/actual-acyclic-chain-sheaf-ext-top-20261016/source/Linear/GradedHilbertSeriesRecurrence.lean)
-- `analysis`: [`formalization/linear/components/actual-acyclic-chain-sheaf-ext-top-20261016/source/Linear/GradedHilbertSerre.lean`](https://github.com/birationalclass/shengmeng/blob/273ed10d3e63abc3f52d5349da50575e5c2f7bea/formalization/linear/components/actual-acyclic-chain-sheaf-ext-top-20261016/source/Linear/GradedHilbertSerre.lean)
-- `category-theory`: [`formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/OverOpenZeroPresheafAdjunction.lean`](https://github.com/birationalclass/shengmeng/blob/273ed10d3e63abc3f52d5349da50575e5c2f7bea/formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/OverOpenZeroPresheafAdjunction.lean)
-- `category-theory`: [`formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/OverOpenZeroPresheafFunctor.lean`](https://github.com/birationalclass/shengmeng/blob/273ed10d3e63abc3f52d5349da50575e5c2f7bea/formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/OverOpenZeroPresheafFunctor.lean)
-- `category-theory`: [`formalization/linear/components/actual-cech-free-sheaf-resolution-20261020/source/Linear/FormalCechYonedaAdjunction.lean`](https://github.com/birationalclass/shengmeng/blob/273ed10d3e63abc3f52d5349da50575e5c2f7bea/formalization/linear/components/actual-cech-free-sheaf-resolution-20261020/source/Linear/FormalCechYonedaAdjunction.lean)
-- `combinatorics`: [`formalization/nagata/source/OAI/AlgebraicGeometry/PlaneCurves/GraphOrder.lean`](https://github.com/birationalclass/shengmeng/blob/273ed10d3e63abc3f52d5349da50575e5c2f7bea/formalization/nagata/source/OAI/AlgebraicGeometry/PlaneCurves/GraphOrder.lean)
-- `combinatorics`: [`formalization/nagata/source/OAI/AlgebraicGeometry/PlaneCurves/Incidence.lean`](https://github.com/birationalclass/shengmeng/blob/273ed10d3e63abc3f52d5349da50575e5c2f7bea/formalization/nagata/source/OAI/AlgebraicGeometry/PlaneCurves/Incidence.lean)
-- `combinatorics`: [`formalization/negativity/source/Negativity/HartshorneGraph.lean`](https://github.com/birationalclass/shengmeng/blob/273ed10d3e63abc3f52d5349da50575e5c2f7bea/formalization/negativity/source/Negativity/HartshorneGraph.lean)
-- `computer-science-verification`: [`formalization/linear/components/actual-finite-support-canonical-lambda-20261018/evidence/source-range-driver.lean`](https://github.com/birationalclass/shengmeng/blob/273ed10d3e63abc3f52d5349da50575e5c2f7bea/formalization/linear/components/actual-finite-support-canonical-lambda-20261018/evidence/source-range-driver.lean)
-- `computer-science-verification`: [`formalization/linear/components/actual-finite-support-canonical-lambda-20261018/source/CheckOriginalExtRestrictionSupportCanonicalLambda79d387c78a2d.lean`](https://github.com/birationalclass/shengmeng/blob/273ed10d3e63abc3f52d5349da50575e5c2f7bea/formalization/linear/components/actual-finite-support-canonical-lambda-20261018/source/CheckOriginalExtRestrictionSupportCanonicalLambda79d387c78a2d.lean)
-- `computer-science-verification`: [`formalization/linear/components/actual-finite-support-canonical-lambda-20261018/source/CheckOriginalExtRestrictionSupportCocycleLiftingda074e2cba43.lean`](https://github.com/birationalclass/shengmeng/blob/273ed10d3e63abc3f52d5349da50575e5c2f7bea/formalization/linear/components/actual-finite-support-canonical-lambda-20261018/source/CheckOriginalExtRestrictionSupportCocycleLiftingda074e2cba43.lean)
+- `algebra`: [`courses/abstract-algebra/2026-fall/lean-section43/Audit.lean`](https://github.com/birationalclass/shengmeng/blob/591c55e29e0fb3238b42168e51748ac0e8147d5c/courses/abstract-algebra/2026-fall/lean-section43/Audit.lean)
+- `algebra`: [`courses/abstract-algebra/2026-fall/lean-section43/Section43.lean`](https://github.com/birationalclass/shengmeng/blob/591c55e29e0fb3238b42168e51748ac0e8147d5c/courses/abstract-algebra/2026-fall/lean-section43/Section43.lean)
+- `algebra`: [`courses/abstract-algebra/2026-fall/lean-section43/Section43/Basic.lean`](https://github.com/birationalclass/shengmeng/blob/591c55e29e0fb3238b42168e51748ac0e8147d5c/courses/abstract-algebra/2026-fall/lean-section43/Section43/Basic.lean)
+- `algebraic-geometry`: [`formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/OverOpenZeroSheafAdjunction.lean`](https://github.com/birationalclass/shengmeng/blob/591c55e29e0fb3238b42168e51748ac0e8147d5c/formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/OverOpenZeroSheafAdjunction.lean)
+- `algebraic-geometry`: [`formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/OverOpenZeroSheafFunctor.lean`](https://github.com/birationalclass/shengmeng/blob/591c55e29e0fb3238b42168e51748ac0e8147d5c/formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/OverOpenZeroSheafFunctor.lean)
+- `algebraic-geometry`: [`formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/SchemeModuleAcyclicChainExtIndependence.lean`](https://github.com/birationalclass/shengmeng/blob/591c55e29e0fb3238b42168e51748ac0e8147d5c/formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/SchemeModuleAcyclicChainExtIndependence.lean)
+- `analysis`: [`formalization/linear/components/actual-acyclic-chain-sheaf-ext-top-20261016/source/Linear/GradedHilbertDegree.lean`](https://github.com/birationalclass/shengmeng/blob/591c55e29e0fb3238b42168e51748ac0e8147d5c/formalization/linear/components/actual-acyclic-chain-sheaf-ext-top-20261016/source/Linear/GradedHilbertDegree.lean)
+- `analysis`: [`formalization/linear/components/actual-acyclic-chain-sheaf-ext-top-20261016/source/Linear/GradedHilbertSeriesRecurrence.lean`](https://github.com/birationalclass/shengmeng/blob/591c55e29e0fb3238b42168e51748ac0e8147d5c/formalization/linear/components/actual-acyclic-chain-sheaf-ext-top-20261016/source/Linear/GradedHilbertSeriesRecurrence.lean)
+- `analysis`: [`formalization/linear/components/actual-acyclic-chain-sheaf-ext-top-20261016/source/Linear/GradedHilbertSerre.lean`](https://github.com/birationalclass/shengmeng/blob/591c55e29e0fb3238b42168e51748ac0e8147d5c/formalization/linear/components/actual-acyclic-chain-sheaf-ext-top-20261016/source/Linear/GradedHilbertSerre.lean)
+- `category-theory`: [`formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/OverOpenZeroPresheafAdjunction.lean`](https://github.com/birationalclass/shengmeng/blob/591c55e29e0fb3238b42168e51748ac0e8147d5c/formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/OverOpenZeroPresheafAdjunction.lean)
+- `category-theory`: [`formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/OverOpenZeroPresheafFunctor.lean`](https://github.com/birationalclass/shengmeng/blob/591c55e29e0fb3238b42168e51748ac0e8147d5c/formalization/linear/components/actual-acyclic-chain-ext-independence-20261016/source/Linear/OverOpenZeroPresheafFunctor.lean)
+- `category-theory`: [`formalization/linear/components/actual-cech-free-sheaf-resolution-20261020/source/Linear/FormalCechYonedaAdjunction.lean`](https://github.com/birationalclass/shengmeng/blob/591c55e29e0fb3238b42168e51748ac0e8147d5c/formalization/linear/components/actual-cech-free-sheaf-resolution-20261020/source/Linear/FormalCechYonedaAdjunction.lean)
+- `combinatorics`: [`formalization/nagata/source/OAI/AlgebraicGeometry/PlaneCurves/GraphOrder.lean`](https://github.com/birationalclass/shengmeng/blob/591c55e29e0fb3238b42168e51748ac0e8147d5c/formalization/nagata/source/OAI/AlgebraicGeometry/PlaneCurves/GraphOrder.lean)
+- `combinatorics`: [`formalization/nagata/source/OAI/AlgebraicGeometry/PlaneCurves/Incidence.lean`](https://github.com/birationalclass/shengmeng/blob/591c55e29e0fb3238b42168e51748ac0e8147d5c/formalization/nagata/source/OAI/AlgebraicGeometry/PlaneCurves/Incidence.lean)
+- `combinatorics`: [`formalization/negativity/source/Negativity/HartshorneGraph.lean`](https://github.com/birationalclass/shengmeng/blob/591c55e29e0fb3238b42168e51748ac0e8147d5c/formalization/negativity/source/Negativity/HartshorneGraph.lean)
+- `computer-science-verification`: [`formalization/linear/components/actual-finite-support-canonical-lambda-20261018/evidence/source-range-driver.lean`](https://github.com/birationalclass/shengmeng/blob/591c55e29e0fb3238b42168e51748ac0e8147d5c/formalization/linear/components/actual-finite-support-canonical-lambda-20261018/evidence/source-range-driver.lean)
+- `computer-science-verification`: [`formalization/linear/components/actual-finite-support-canonical-lambda-20261018/source/CheckOriginalExtRestrictionSupportCanonicalLambda79d387c78a2d.lean`](https://github.com/birationalclass/shengmeng/blob/591c55e29e0fb3238b42168e51748ac0e8147d5c/formalization/linear/components/actual-finite-support-canonical-lambda-20261018/source/CheckOriginalExtRestrictionSupportCanonicalLambda79d387c78a2d.lean)
+- `computer-science-verification`: [`formalization/linear/components/actual-finite-support-canonical-lambda-20261018/source/CheckOriginalExtRestrictionSupportCocycleLiftingda074e2cba43.lean`](https://github.com/birationalclass/shengmeng/blob/591c55e29e0fb3238b42168e51748ac0e8147d5c/formalization/linear/components/actual-finite-support-canonical-lambda-20261018/source/CheckOriginalExtRestrictionSupportCocycleLiftingda074e2cba43.lean)
