@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-02T02:05:01Z",
+  "checked_at_utc": "2027-01-02T04:46:38Z",
   "lookback_days": 14,
   "candidate_count": 70,
   "candidates": [
@@ -54,6 +54,17 @@
         "estimated_jaccard": 0.90625
       },
       "head_sha": "30008a56323ef7cd138ce4d291ec86d2920cfc46"
+    },
+    {
+      "full_name": "formal-applied-math/mathfinlib",
+      "html_url": "https://github.com/formal-applied-math/mathfinlib",
+      "stars": 73,
+      "default_branch": "main",
+      "pushed_at": "2027-01-01T22:11:14Z",
+      "description": "The Lean Financial Mathematics Library",
+      "suggested_domain": "probability-statistics",
+      "discovery_source": "reservoir_index",
+      "head_sha": "d3e38c603e10d079c1f6f53d51f34116cf25231a"
     },
     {
       "full_name": "agenticsnz/unsorry",
@@ -204,13 +215,13 @@
     {
       "full_name": "latticedefect/unified-field-lean",
       "html_url": "https://github.com/latticedefect/unified-field-lean",
-      "stars": 6,
+      "stars": 7,
       "default_branch": "main",
-      "pushed_at": "2027-01-02T02:03:40Z",
+      "pushed_at": "2027-01-02T04:38:02Z",
       "description": "Toward one theory of number theory and physics in kernel-checked Lean 4: RH and GRH (ported proofs, standard axioms), quantum gravity near a singularity, and the Yang–Mills mass gap",
       "suggested_domain": "theoretical-physics-quantum-gravity",
       "discovery_source": "github_search",
-      "head_sha": "682fce3d91954471fd53fe5ed27e881efff7a4ec"
+      "head_sha": "9ee2702986bbe5de495c7015d823e37830f6958e"
     },
     {
       "full_name": "eigenergy/quantum-power-flow-limits",
@@ -367,17 +378,6 @@
       "suggested_domain": "formalized-papers-general",
       "discovery_source": "active_lean",
       "head_sha": "e87efa46bfd610b0347c6d79e221ff5671846dc1"
-    },
-    {
-      "full_name": "inSeas0n/lattice-quantizer-records",
-      "html_url": "https://github.com/inSeas0n/lattice-quantizer-records",
-      "stars": 2,
-      "default_branch": "main",
-      "pushed_at": "2026-12-30T08:56:14Z",
-      "description": "High-D lattice (n=17..23) & periodic quantizers + zero-MC Lean 4/Arb Multi-Shell Deeb, G(NR16)<G(BW16) & pure-Lean G(D7+)<G(E7*) proofs.",
-      "suggested_domain": "tensors-ml-gpu",
-      "discovery_source": "github_search",
-      "head_sha": "75756b7bff9b4c956407a5b6d610cde9f9fb082e"
     },
     {
       "full_name": "leanplusplus/lean4",
@@ -1469,6 +1469,20 @@
       "head_sha": "0eb3ce1d055c15eea541a391f406fa951501ddbf"
     },
     {
+      "full_name": "2048g1780029441554576/groups-of-order-2048",
+      "html_url": "https://github.com/2048g1780029441554576/groups-of-order-2048",
+      "stars": 0,
+      "default_branch": "main",
+      "pushed_at": "2027-01-02T04:22:18Z",
+      "description": "How many finite groups of order 2048 are there? Exactly 1,780,029,441,554,576 up to isomorphism. Formal Lean 4 proof.",
+      "suggested_domain": "algebra",
+      "discovery_source": "lean_zulip",
+      "zulip_channel": "AI authored projects",
+      "zulip_topic": "Groups of order 2048 (1,780,029,441,554,576) — Lean 4 proof",
+      "zulip_mentions": 3,
+      "head_sha": "f4a86c7e899d39ed757e87d7446db72bc557dd45"
+    },
+    {
       "full_name": "p-gourseaud/perfect-number",
       "html_url": "https://github.com/p-gourseaud/perfect-number",
       "stars": 0,
@@ -1481,20 +1495,6 @@
       "zulip_topic": "perfect-number: Lean 4.37 formalization on odd perfect",
       "zulip_mentions": 2,
       "head_sha": "091337677f0d71f5984c8c244f5197b89f1498fb"
-    },
-    {
-      "full_name": "2048g1780029441554576/groups-of-order-2048",
-      "html_url": "https://github.com/2048g1780029441554576/groups-of-order-2048",
-      "stars": 0,
-      "default_branch": "main",
-      "pushed_at": "2027-01-02T01:39:54Z",
-      "description": "How many finite groups of order 2048 are there? Exactly 1,780,029,441,554,576 up to isomorphism. Formal Lean 4 proof.",
-      "suggested_domain": "algebra",
-      "discovery_source": "lean_zulip",
-      "zulip_channel": "AI authored projects",
-      "zulip_topic": "Groups of order 2048 (1,780,029,441,554,576) — Lean 4 proof",
-      "zulip_mentions": 2,
-      "head_sha": "c288f889a0c0e3ba057a1e8b94dce265ea3699a0"
     },
     {
       "full_name": "schlafly1/mathsearch",
