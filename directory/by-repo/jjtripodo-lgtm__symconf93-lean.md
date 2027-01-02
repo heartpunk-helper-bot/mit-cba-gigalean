@@ -1,13 +1,13 @@
 # jjtripodo-lgtm/symconf93-lean
 
 - **Upstream URL:** https://github.com/jjtripodo-lgtm/symconf93-lean
-- **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
+- **Tier:** [`formalized-papers`](../by-tier/formalized-papers.md) | **Trust:** `curated` (`curated`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
 - **Pinned Commit (`main`):** `7a67043171a145e39545f583fe9956c546ee6d37`
 - **Formal Proof Files:** `251` (out of `261` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jjtripodo-lgtm__symconf93-lean.jsonl.gz` (2.7 KB)
 - **Upstream Git Size:** `1.46 MB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-25T18:05:34Z`
-- **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Nonexistence of an unrestricted symmetric configuration 93_10.
+- **Notes:** John Tripodo (hexagon:2611.01132v1): Nonexistence of the unrestricted symmetric configuration 93_10 in Lean 4 (Apache-2.0).
 
 ## Agent Commands
 ```bash
