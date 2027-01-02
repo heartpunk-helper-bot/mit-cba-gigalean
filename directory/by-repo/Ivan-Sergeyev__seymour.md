@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2769b10cb73fda17bafc0f13890dc057a2f4ff2a`
 - **Formal Proof Files:** `34` (out of `135` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Ivan-Sergeyev__seymour.jsonl.gz` (626 B)
-- **Upstream Git Size:** `20.76 MB` | **Stars:** `51` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `20.76 MB` | **Stars:** `50` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.18.0` | **Last Pushed:** `2026-08-27T13:59:28Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

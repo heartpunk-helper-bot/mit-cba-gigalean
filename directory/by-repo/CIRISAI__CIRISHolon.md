@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/CIRISAI/CIRISHolon
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b0723690f0576d9de0c4c1f0a2d82c28b28fb565`
-- **Formal Proof Files:** `308` (out of `25,087` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/CIRISAI__CIRISHolon.jsonl.gz` (3.6 KB)
-- **Upstream Git Size:** `544.84 MB` | **Stars:** `1` | **License:** `AGPL-3.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T23:13:20Z`
+- **Pinned Commit (`main`):** `867c546494b3abdd477f0f062a3817c47c6b0685`
+- **Formal Proof Files:** `324` (out of `25,523` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/CIRISAI__CIRISHolon.jsonl.gz` (3.8 KB)
+- **Upstream Git Size:** `550.76 MB` | **Stars:** `1` | **License:** `AGPL-3.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2027-01-02T01:00:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,23 +18,26 @@ python3 scripts/gigalean.py fetch CIRISAI/CIRISHolon --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 225 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 239 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 82 |
-| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 1 |
+| [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 3 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `lean` | 225 |
+| `tactics-meta-infrastructure` | `lean` | 239 |
 | `theoretical-physics-quantum-gravity` | `conformance` | 82 |
+| `tensors-ml-gpu` | `study` | 2 |
 | `tensors-ml-gpu` | `engine` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Audit/AxiomAudit.lean`](https://github.com/CIRISAI/CIRISHolon/blob/b0723690f0576d9de0c4c1f0a2d82c28b28fb565/lean/Audit/AxiomAudit.lean)
-- `tactics-meta-infrastructure`: [`lean/CIRISHolon.lean`](https://github.com/CIRISAI/CIRISHolon/blob/b0723690f0576d9de0c4c1f0a2d82c28b28fb565/lean/CIRISHolon.lean)
-- `tactics-meta-infrastructure`: [`lean/CIRISHolon/A5OmittedBound.lean`](https://github.com/CIRISAI/CIRISHolon/blob/b0723690f0576d9de0c4c1f0a2d82c28b28fb565/lean/CIRISHolon/A5OmittedBound.lean)
-- `tensors-ml-gpu`: [`engine/kernel/S5_STEP_BOUND.lean`](https://github.com/CIRISAI/CIRISHolon/blob/b0723690f0576d9de0c4c1f0a2d82c28b28fb565/engine/kernel/S5_STEP_BOUND.lean)
-- `theoretical-physics-quantum-gravity`: [`conformance/formalgen/paper3/lean/Dyn.lean`](https://github.com/CIRISAI/CIRISHolon/blob/b0723690f0576d9de0c4c1f0a2d82c28b28fb565/conformance/formalgen/paper3/lean/Dyn.lean)
-- `theoretical-physics-quantum-gravity`: [`conformance/formalgen/paper3/lean/DynTest.lean`](https://github.com/CIRISAI/CIRISHolon/blob/b0723690f0576d9de0c4c1f0a2d82c28b28fb565/conformance/formalgen/paper3/lean/DynTest.lean)
-- `theoretical-physics-quantum-gravity`: [`conformance/formalgen/paper3/lean/Prelude.lean`](https://github.com/CIRISAI/CIRISHolon/blob/b0723690f0576d9de0c4c1f0a2d82c28b28fb565/conformance/formalgen/paper3/lean/Prelude.lean)
+- `tactics-meta-infrastructure`: [`lean/Audit/AxiomAudit.lean`](https://github.com/CIRISAI/CIRISHolon/blob/867c546494b3abdd477f0f062a3817c47c6b0685/lean/Audit/AxiomAudit.lean)
+- `tactics-meta-infrastructure`: [`lean/CIRISHolon.lean`](https://github.com/CIRISAI/CIRISHolon/blob/867c546494b3abdd477f0f062a3817c47c6b0685/lean/CIRISHolon.lean)
+- `tactics-meta-infrastructure`: [`lean/CIRISHolon/A5OmittedBound.lean`](https://github.com/CIRISAI/CIRISHolon/blob/867c546494b3abdd477f0f062a3817c47c6b0685/lean/CIRISHolon/A5OmittedBound.lean)
+- `tensors-ml-gpu`: [`engine/kernel/S5_STEP_BOUND.lean`](https://github.com/CIRISAI/CIRISHolon/blob/867c546494b3abdd477f0f062a3817c47c6b0685/engine/kernel/S5_STEP_BOUND.lean)
+- `tensors-ml-gpu`: [`study/forward/kernel.plasma/lean_holes/Joins.lean`](https://github.com/CIRISAI/CIRISHolon/blob/867c546494b3abdd477f0f062a3817c47c6b0685/study/forward/kernel.plasma/lean_holes/Joins.lean)
+- `tensors-ml-gpu`: [`study/forward/kernel.plasma/lean_holes/TwistAction.lean`](https://github.com/CIRISAI/CIRISHolon/blob/867c546494b3abdd477f0f062a3817c47c6b0685/study/forward/kernel.plasma/lean_holes/TwistAction.lean)
+- `theoretical-physics-quantum-gravity`: [`conformance/formalgen/paper3/lean/Dyn.lean`](https://github.com/CIRISAI/CIRISHolon/blob/867c546494b3abdd477f0f062a3817c47c6b0685/conformance/formalgen/paper3/lean/Dyn.lean)
+- `theoretical-physics-quantum-gravity`: [`conformance/formalgen/paper3/lean/DynTest.lean`](https://github.com/CIRISAI/CIRISHolon/blob/867c546494b3abdd477f0f062a3817c47c6b0685/conformance/formalgen/paper3/lean/DynTest.lean)
+- `theoretical-physics-quantum-gravity`: [`conformance/formalgen/paper3/lean/Prelude.lean`](https://github.com/CIRISAI/CIRISHolon/blob/867c546494b3abdd477f0f062a3817c47c6b0685/conformance/formalgen/paper3/lean/Prelude.lean)

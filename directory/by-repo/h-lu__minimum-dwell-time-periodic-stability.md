@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/h-lu/minimum-dwell-time-periodic-stability
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ec80426dbd90a621a0610ecab25266c3996e7394`
-- **Formal Proof Files:** `38` (out of `50` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `f3791023e1d38cc76e06eaf888f2dfeca878f7a1`
+- **Formal Proof Files:** `38` (out of `52` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/h-lu__minimum-dwell-time-periodic-stability.jsonl.gz` (607 B)
-- **Upstream Git Size:** `506.0 KB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T07:28:49Z`
+- **Upstream Git Size:** `512.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-31T02:44:38Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Periodic stability for two linear modes under a minimum dwell time.
 
 ## Agent Commands
@@ -37,10 +37,10 @@ python3 scripts/gigalean.py fetch h-lu/minimum-dwell-time-periodic-stability --d
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`Dwell.lean`](https://github.com/h-lu/minimum-dwell-time-periodic-stability/blob/ec80426dbd90a621a0610ecab25266c3996e7394/Dwell.lean)
-- `analysis`: [`Dwell/Balance.lean`](https://github.com/h-lu/minimum-dwell-time-periodic-stability/blob/ec80426dbd90a621a0610ecab25266c3996e7394/Dwell/Balance.lean)
-- `analysis`: [`Dwell/Bellman.lean`](https://github.com/h-lu/minimum-dwell-time-periodic-stability/blob/ec80426dbd90a621a0610ecab25266c3996e7394/Dwell/Bellman.lean)
-- `combinatorics`: [`Dwell/Planar.lean`](https://github.com/h-lu/minimum-dwell-time-periodic-stability/blob/ec80426dbd90a621a0610ecab25266c3996e7394/Dwell/Planar.lean)
-- `measure-dynamics`: [`Dwell/Flow.lean`](https://github.com/h-lu/minimum-dwell-time-periodic-stability/blob/ec80426dbd90a621a0610ecab25266c3996e7394/Dwell/Flow.lean)
-- `number-theory`: [`Dwell/Quadratic.lean`](https://github.com/h-lu/minimum-dwell-time-periodic-stability/blob/ec80426dbd90a621a0610ecab25266c3996e7394/Dwell/Quadratic.lean)
-- `theoretical-physics-quantum-gravity`: [`Dwell/Gauge.lean`](https://github.com/h-lu/minimum-dwell-time-periodic-stability/blob/ec80426dbd90a621a0610ecab25266c3996e7394/Dwell/Gauge.lean)
+- `analysis`: [`Dwell.lean`](https://github.com/h-lu/minimum-dwell-time-periodic-stability/blob/f3791023e1d38cc76e06eaf888f2dfeca878f7a1/Dwell.lean)
+- `analysis`: [`Dwell/Balance.lean`](https://github.com/h-lu/minimum-dwell-time-periodic-stability/blob/f3791023e1d38cc76e06eaf888f2dfeca878f7a1/Dwell/Balance.lean)
+- `analysis`: [`Dwell/Bellman.lean`](https://github.com/h-lu/minimum-dwell-time-periodic-stability/blob/f3791023e1d38cc76e06eaf888f2dfeca878f7a1/Dwell/Bellman.lean)
+- `combinatorics`: [`Dwell/Planar.lean`](https://github.com/h-lu/minimum-dwell-time-periodic-stability/blob/f3791023e1d38cc76e06eaf888f2dfeca878f7a1/Dwell/Planar.lean)
+- `measure-dynamics`: [`Dwell/Flow.lean`](https://github.com/h-lu/minimum-dwell-time-periodic-stability/blob/f3791023e1d38cc76e06eaf888f2dfeca878f7a1/Dwell/Flow.lean)
+- `number-theory`: [`Dwell/Quadratic.lean`](https://github.com/h-lu/minimum-dwell-time-periodic-stability/blob/f3791023e1d38cc76e06eaf888f2dfeca878f7a1/Dwell/Quadratic.lean)
+- `theoretical-physics-quantum-gravity`: [`Dwell/Gauge.lean`](https://github.com/h-lu/minimum-dwell-time-periodic-stability/blob/f3791023e1d38cc76e06eaf888f2dfeca878f7a1/Dwell/Gauge.lean)

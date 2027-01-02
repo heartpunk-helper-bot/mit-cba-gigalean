@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e778cbcccbf2317d1c301088d777f716d0260b04`
 - **Formal Proof Files:** `46` (out of `71` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/subfish-zhou__lean-tacticbook.jsonl.gz` (802 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `3.29 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-09-15T11:06:11Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

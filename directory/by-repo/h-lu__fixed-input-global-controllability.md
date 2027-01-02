@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/h-lu/fixed-input-global-controllability
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0bc14f3bf76abb5cf28a4ec49d607596ed5ed62d`
-- **Formal Proof Files:** `66` (out of `95` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `a775ae7c2d1faaeb20b1e098355a601ba88f8556`
+- **Formal Proof Files:** `66` (out of `97` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/h-lu__fixed-input-global-controllability.jsonl.gz` (878 B)
 - **Upstream Git Size:** `1.07 MB` | **Stars:** `1` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T07:32:05Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-31T02:44:31Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Exact Complexity of Global Controllability for Polynomial Systems with Two Fixed Input Values.
 
 ## Agent Commands
@@ -37,11 +37,11 @@ python3 scripts/gigalean.py fetch h-lu/fixed-input-global-controllability --dest
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`FixedInput.lean`](https://github.com/h-lu/fixed-input-global-controllability/blob/0bc14f3bf76abb5cf28a4ec49d607596ed5ed62d/FixedInput.lean)
-- `algebra`: [`FixedInput/Barrier.lean`](https://github.com/h-lu/fixed-input-global-controllability/blob/0bc14f3bf76abb5cf28a4ec49d607596ed5ed62d/FixedInput/Barrier.lean)
-- `algebra`: [`FixedInput/Body.lean`](https://github.com/h-lu/fixed-input-global-controllability/blob/0bc14f3bf76abb5cf28a4ec49d607596ed5ed62d/FixedInput/Body.lean)
-- `combinatorics`: [`FixedInput/Lattice.lean`](https://github.com/h-lu/fixed-input-global-controllability/blob/0bc14f3bf76abb5cf28a4ec49d607596ed5ed62d/FixedInput/Lattice.lean)
-- `logic-foundations`: [`FixedInput/Forcing.lean`](https://github.com/h-lu/fixed-input-global-controllability/blob/0bc14f3bf76abb5cf28a4ec49d607596ed5ed62d/FixedInput/Forcing.lean)
-- `measure-dynamics`: [`FixedInput/Flow.lean`](https://github.com/h-lu/fixed-input-global-controllability/blob/0bc14f3bf76abb5cf28a4ec49d607596ed5ed62d/FixedInput/Flow.lean)
-- `number-theory`: [`FixedInput/Arithmetic.lean`](https://github.com/h-lu/fixed-input-global-controllability/blob/0bc14f3bf76abb5cf28a4ec49d607596ed5ed62d/FixedInput/Arithmetic.lean)
-- `number-theory`: [`FixedInput/Quadratic.lean`](https://github.com/h-lu/fixed-input-global-controllability/blob/0bc14f3bf76abb5cf28a4ec49d607596ed5ed62d/FixedInput/Quadratic.lean)
+- `algebra`: [`FixedInput.lean`](https://github.com/h-lu/fixed-input-global-controllability/blob/a775ae7c2d1faaeb20b1e098355a601ba88f8556/FixedInput.lean)
+- `algebra`: [`FixedInput/Barrier.lean`](https://github.com/h-lu/fixed-input-global-controllability/blob/a775ae7c2d1faaeb20b1e098355a601ba88f8556/FixedInput/Barrier.lean)
+- `algebra`: [`FixedInput/Body.lean`](https://github.com/h-lu/fixed-input-global-controllability/blob/a775ae7c2d1faaeb20b1e098355a601ba88f8556/FixedInput/Body.lean)
+- `combinatorics`: [`FixedInput/Lattice.lean`](https://github.com/h-lu/fixed-input-global-controllability/blob/a775ae7c2d1faaeb20b1e098355a601ba88f8556/FixedInput/Lattice.lean)
+- `logic-foundations`: [`FixedInput/Forcing.lean`](https://github.com/h-lu/fixed-input-global-controllability/blob/a775ae7c2d1faaeb20b1e098355a601ba88f8556/FixedInput/Forcing.lean)
+- `measure-dynamics`: [`FixedInput/Flow.lean`](https://github.com/h-lu/fixed-input-global-controllability/blob/a775ae7c2d1faaeb20b1e098355a601ba88f8556/FixedInput/Flow.lean)
+- `number-theory`: [`FixedInput/Arithmetic.lean`](https://github.com/h-lu/fixed-input-global-controllability/blob/a775ae7c2d1faaeb20b1e098355a601ba88f8556/FixedInput/Arithmetic.lean)
+- `number-theory`: [`FixedInput/Quadratic.lean`](https://github.com/h-lu/fixed-input-global-controllability/blob/a775ae7c2d1faaeb20b1e098355a601ba88f8556/FixedInput/Quadratic.lean)

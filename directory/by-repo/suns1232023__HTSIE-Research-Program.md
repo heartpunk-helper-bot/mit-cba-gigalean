@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/suns1232023/HTSIE-Research-Program
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b45c7654c68264ed926f6ddac16885137584c12b`
+- **Pinned Commit (`main`):** `11450da486ba8b3b510758bd1eb5c4be6f9b4579`
 - **Formal Proof Files:** `42` (out of `85` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/suns1232023__HTSIE-Research-Program.jsonl.gz` (849 B)
-- **Upstream Git Size:** `2.79 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T09:48:29Z`
+- **Upstream Git Size:** `18.19 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.14.0` | **Last Pushed:** `2027-01-02T01:06:28Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -38,11 +38,11 @@ python3 scripts/gigalean.py fetch suns1232023/HTSIE-Research-Program --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`Applications/Chandrasekhar.lean`](https://github.com/suns1232023/HTSIE-Research-Program/blob/b45c7654c68264ed926f6ddac16885137584c12b/Applications/Chandrasekhar.lean)
-- `algebraic-geometry`: [`HTSIE/Accessibility.lean`](https://github.com/suns1232023/HTSIE-Research-Program/blob/b45c7654c68264ed926f6ddac16885137584c12b/HTSIE/Accessibility.lean)
-- `algebraic-geometry`: [`HTSIE/Foundations/StateSpace.lean`](https://github.com/suns1232023/HTSIE-Research-Program/blob/b45c7654c68264ed926f6ddac16885137584c12b/HTSIE/Foundations/StateSpace.lean)
-- `analysis`: [`HTSIE/SpectralFlow/SpectralDimension.lean`](https://github.com/suns1232023/HTSIE-Research-Program/blob/b45c7654c68264ed926f6ddac16885137584c12b/HTSIE/SpectralFlow/SpectralDimension.lean)
-- `analysis`: [`formalization/HTSIE/SpectralFlow/SpectralDimension.lean`](https://github.com/suns1232023/HTSIE-Research-Program/blob/b45c7654c68264ed926f6ddac16885137584c12b/formalization/HTSIE/SpectralFlow/SpectralDimension.lean)
-- `information-game-theory`: [`formalization/HTSIE/Capacity.lean`](https://github.com/suns1232023/HTSIE-Research-Program/blob/b45c7654c68264ed926f6ddac16885137584c12b/formalization/HTSIE/Capacity.lean)
-- `information-game-theory`: [`formalization/Theorems/CapacitySaturation.lean`](https://github.com/suns1232023/HTSIE-Research-Program/blob/b45c7654c68264ed926f6ddac16885137584c12b/formalization/Theorems/CapacitySaturation.lean)
-- `theoretical-physics-quantum-gravity`: [`formalization/Chandrasekhar/Physics.lean`](https://github.com/suns1232023/HTSIE-Research-Program/blob/b45c7654c68264ed926f6ddac16885137584c12b/formalization/Chandrasekhar/Physics.lean)
+- `algebraic-geometry`: [`Applications/Chandrasekhar.lean`](https://github.com/suns1232023/HTSIE-Research-Program/blob/11450da486ba8b3b510758bd1eb5c4be6f9b4579/Applications/Chandrasekhar.lean)
+- `algebraic-geometry`: [`HTSIE/Accessibility.lean`](https://github.com/suns1232023/HTSIE-Research-Program/blob/11450da486ba8b3b510758bd1eb5c4be6f9b4579/HTSIE/Accessibility.lean)
+- `algebraic-geometry`: [`HTSIE/Foundations/StateSpace.lean`](https://github.com/suns1232023/HTSIE-Research-Program/blob/11450da486ba8b3b510758bd1eb5c4be6f9b4579/HTSIE/Foundations/StateSpace.lean)
+- `analysis`: [`HTSIE/SpectralFlow/SpectralDimension.lean`](https://github.com/suns1232023/HTSIE-Research-Program/blob/11450da486ba8b3b510758bd1eb5c4be6f9b4579/HTSIE/SpectralFlow/SpectralDimension.lean)
+- `analysis`: [`formalization/HTSIE/SpectralFlow/SpectralDimension.lean`](https://github.com/suns1232023/HTSIE-Research-Program/blob/11450da486ba8b3b510758bd1eb5c4be6f9b4579/formalization/HTSIE/SpectralFlow/SpectralDimension.lean)
+- `information-game-theory`: [`formalization/HTSIE/Capacity.lean`](https://github.com/suns1232023/HTSIE-Research-Program/blob/11450da486ba8b3b510758bd1eb5c4be6f9b4579/formalization/HTSIE/Capacity.lean)
+- `information-game-theory`: [`formalization/Theorems/CapacitySaturation.lean`](https://github.com/suns1232023/HTSIE-Research-Program/blob/11450da486ba8b3b510758bd1eb5c4be6f9b4579/formalization/Theorems/CapacitySaturation.lean)
+- `theoretical-physics-quantum-gravity`: [`formalization/Chandrasekhar/Physics.lean`](https://github.com/suns1232023/HTSIE-Research-Program/blob/11450da486ba8b3b510758bd1eb5c4be6f9b4579/formalization/Chandrasekhar/Physics.lean)

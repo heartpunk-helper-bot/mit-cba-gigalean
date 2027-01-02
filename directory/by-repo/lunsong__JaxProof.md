@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `2f8ffc21eca44a448776018737449a0b6bacb4a3`
 - **Formal Proof Files:** `35` (out of `46` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/lunsong__JaxProof.jsonl.gz` (619 B)
-- **Upstream Git Size:** `414.0 KB` | **Stars:** `5` | **License:** `Unknown`
+- **Upstream Git Size:** `414.0 KB` | **Stars:** `6` | **License:** `Unknown`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-09-15T05:55:37Z`
 - **Notes:** JaxProof: JAX numerical code generation and formal verification in Lean 4.
 

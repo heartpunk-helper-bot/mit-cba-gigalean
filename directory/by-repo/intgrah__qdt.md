@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c6884c9306946d5f8ee4ab58795c77a968c1d5b2`
 - **Formal Proof Files:** `131` (out of `248` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/intgrah__qdt.jsonl.gz` (1.7 KB)
-- **Upstream Git Size:** `1.50 MB` | **Stars:** `9` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.52 MB` | **Stars:** `9` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-29T23:56:57Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

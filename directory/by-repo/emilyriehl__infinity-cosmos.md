@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d5b7e3ca91c8fe51cacbdf580d7e39ead4945ec6`
 - **Formal Proof Files:** `32` (out of `71` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/emilyriehl__infinity-cosmos.jsonl.gz` (667 B)
-- **Upstream Git Size:** `6.82 MB` | **Stars:** `128` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `2026-12-04T15:00:33Z`
+- **Upstream Git Size:** `6.83 MB` | **Stars:** `126` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc1` | **Last Pushed:** `2027-01-01T20:45:35Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

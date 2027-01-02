@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/NethermindEth/Foxglove
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`reservoir_index`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0264090632fa3efe5416148a6452060c0d20c345`
+- **Pinned Commit (`main`):** `0019b4f46403fdc2d11dca2c5a7822bfff980f8c`
 - **Formal Proof Files:** `31` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NethermindEth__Foxglove.jsonl.gz` (596 B)
-- **Upstream Git Size:** `1.65 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-17T09:29:42Z`
+- **Upstream Git Size:** `1.75 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-31T02:30:50Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands
@@ -32,12 +32,12 @@ python3 scripts/gigalean.py fetch NethermindEth/Foxglove --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Foxglove/Algebra/Kernel.lean`](https://github.com/NethermindEth/Foxglove/blob/0264090632fa3efe5416148a6452060c0d20c345/Foxglove/Algebra/Kernel.lean)
-- `algebra`: [`Foxglove/Algebra/MeasureOnSpace.lean`](https://github.com/NethermindEth/Foxglove/blob/0264090632fa3efe5416148a6452060c0d20c345/Foxglove/Algebra/MeasureOnSpace.lean)
-- `algebra`: [`Foxglove/Algebra/OURA.lean`](https://github.com/NethermindEth/Foxglove/blob/0264090632fa3efe5416148a6452060c0d20c345/Foxglove/Algebra/OURA.lean)
-- `formalized-papers-general`: [`Foxglove.lean`](https://github.com/NethermindEth/Foxglove/blob/0264090632fa3efe5416148a6452060c0d20c345/Foxglove.lean)
-- `formalized-papers-general`: [`Foxglove/Adequacy.lean`](https://github.com/NethermindEth/Foxglove/blob/0264090632fa3efe5416148a6452060c0d20c345/Foxglove/Adequacy.lean)
-- `formalized-papers-general`: [`Foxglove/Assertion.lean`](https://github.com/NethermindEth/Foxglove/blob/0264090632fa3efe5416148a6452060c0d20c345/Foxglove/Assertion.lean)
-- `probability-statistics`: [`Foxglove/Interp/Bernoulli/Basic.lean`](https://github.com/NethermindEth/Foxglove/blob/0264090632fa3efe5416148a6452060c0d20c345/Foxglove/Interp/Bernoulli/Basic.lean)
-- `probability-statistics`: [`Foxglove/Interp/Bernoulli/Example.lean`](https://github.com/NethermindEth/Foxglove/blob/0264090632fa3efe5416148a6452060c0d20c345/Foxglove/Interp/Bernoulli/Example.lean)
-- `probability-statistics`: [`Foxglove/Interp/Bernoulli/Helper.lean`](https://github.com/NethermindEth/Foxglove/blob/0264090632fa3efe5416148a6452060c0d20c345/Foxglove/Interp/Bernoulli/Helper.lean)
+- `algebra`: [`Foxglove/Algebra/Kernel.lean`](https://github.com/NethermindEth/Foxglove/blob/0019b4f46403fdc2d11dca2c5a7822bfff980f8c/Foxglove/Algebra/Kernel.lean)
+- `algebra`: [`Foxglove/Algebra/MeasureOnSpace.lean`](https://github.com/NethermindEth/Foxglove/blob/0019b4f46403fdc2d11dca2c5a7822bfff980f8c/Foxglove/Algebra/MeasureOnSpace.lean)
+- `algebra`: [`Foxglove/Algebra/OURA.lean`](https://github.com/NethermindEth/Foxglove/blob/0019b4f46403fdc2d11dca2c5a7822bfff980f8c/Foxglove/Algebra/OURA.lean)
+- `formalized-papers-general`: [`Foxglove.lean`](https://github.com/NethermindEth/Foxglove/blob/0019b4f46403fdc2d11dca2c5a7822bfff980f8c/Foxglove.lean)
+- `formalized-papers-general`: [`Foxglove/Adequacy.lean`](https://github.com/NethermindEth/Foxglove/blob/0019b4f46403fdc2d11dca2c5a7822bfff980f8c/Foxglove/Adequacy.lean)
+- `formalized-papers-general`: [`Foxglove/Assertion.lean`](https://github.com/NethermindEth/Foxglove/blob/0019b4f46403fdc2d11dca2c5a7822bfff980f8c/Foxglove/Assertion.lean)
+- `probability-statistics`: [`Foxglove/Interp/Bernoulli/Basic.lean`](https://github.com/NethermindEth/Foxglove/blob/0019b4f46403fdc2d11dca2c5a7822bfff980f8c/Foxglove/Interp/Bernoulli/Basic.lean)
+- `probability-statistics`: [`Foxglove/Interp/Bernoulli/Example.lean`](https://github.com/NethermindEth/Foxglove/blob/0019b4f46403fdc2d11dca2c5a7822bfff980f8c/Foxglove/Interp/Bernoulli/Example.lean)
+- `probability-statistics`: [`Foxglove/Interp/Bernoulli/Helper.lean`](https://github.com/NethermindEth/Foxglove/blob/0019b4f46403fdc2d11dca2c5a7822bfff980f8c/Foxglove/Interp/Bernoulli/Helper.lean)

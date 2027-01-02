@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `89b546176a0eb0974bdc1d8c6bbdbb2435f4b333`
 - **Formal Proof Files:** `64` (out of `71` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/opencompl__valaig.jsonl.gz` (959 B)
-- **Upstream Git Size:** `596.0 KB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `596.0 KB` | **Stars:** `4` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4-nightly:v4.36.0` | **Last Pushed:** `2026-12-09T15:17:19Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via opencompl/lean-mlir.
 

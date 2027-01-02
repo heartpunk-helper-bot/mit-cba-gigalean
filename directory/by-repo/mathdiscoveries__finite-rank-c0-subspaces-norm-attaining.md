@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/finite-rank-c0-subspaces-norm-attaining
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `73a49581c325cf0b77c781e588307c7a042cc682`
+- **Pinned Commit (`main`):** `0074d300beff15ac516cfda9b40d587923faca55`
 - **Formal Proof Files:** `26` (out of `52` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__finite-rank-c0-subspaces-norm-attaining.jsonl.gz` (542 B)
-- **Upstream Git Size:** `371.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T09:11:26Z`
+- **Upstream Git Size:** `384.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T14:17:31Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Density of Finite-Rank Norm-Attaining Operators on Closed Subspaces of c₀(Γ).
 
 ## Agent Commands
@@ -32,10 +32,10 @@ python3 scripts/gigalean.py fetch mathdiscoveries/finite-rank-c0-subspaces-norm-
 
 ## Sample Module Links (Pinned SHA)
 
-- `measure-dynamics`: [`FiniteRankC0Subspaces/ContactMeasure.lean`](https://github.com/mathdiscoveries/finite-rank-c0-subspaces-norm-attaining/blob/73a49581c325cf0b77c781e588307c7a042cc682/FiniteRankC0Subspaces/ContactMeasure.lean)
-- `probability-statistics`: [`FiniteRankC0Subspaces/GaussianMoments.lean`](https://github.com/mathdiscoveries/finite-rank-c0-subspaces-norm-attaining/blob/73a49581c325cf0b77c781e588307c7a042cc682/FiniteRankC0Subspaces/GaussianMoments.lean)
-- `probability-statistics`: [`FiniteRankC0Subspaces/GaussianPriceField.lean`](https://github.com/mathdiscoveries/finite-rank-c0-subspaces-norm-attaining/blob/73a49581c325cf0b77c781e588307c7a042cc682/FiniteRankC0Subspaces/GaussianPriceField.lean)
-- `probability-statistics`: [`FiniteRankC0Subspaces/GaussianSlopeLimit.lean`](https://github.com/mathdiscoveries/finite-rank-c0-subspaces-norm-attaining/blob/73a49581c325cf0b77c781e588307c7a042cc682/FiniteRankC0Subspaces/GaussianSlopeLimit.lean)
-- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/finite-rank-c0-subspaces-norm-attaining/blob/73a49581c325cf0b77c781e588307c7a042cc682/Challenge.lean)
-- `tensors-ml-gpu`: [`FiniteRankC0Subspaces.lean`](https://github.com/mathdiscoveries/finite-rank-c0-subspaces-norm-attaining/blob/73a49581c325cf0b77c781e588307c7a042cc682/FiniteRankC0Subspaces.lean)
-- `tensors-ml-gpu`: [`FiniteRankC0Subspaces/AngularMesh.lean`](https://github.com/mathdiscoveries/finite-rank-c0-subspaces-norm-attaining/blob/73a49581c325cf0b77c781e588307c7a042cc682/FiniteRankC0Subspaces/AngularMesh.lean)
+- `measure-dynamics`: [`FiniteRankC0Subspaces/ContactMeasure.lean`](https://github.com/mathdiscoveries/finite-rank-c0-subspaces-norm-attaining/blob/0074d300beff15ac516cfda9b40d587923faca55/FiniteRankC0Subspaces/ContactMeasure.lean)
+- `probability-statistics`: [`FiniteRankC0Subspaces/GaussianMoments.lean`](https://github.com/mathdiscoveries/finite-rank-c0-subspaces-norm-attaining/blob/0074d300beff15ac516cfda9b40d587923faca55/FiniteRankC0Subspaces/GaussianMoments.lean)
+- `probability-statistics`: [`FiniteRankC0Subspaces/GaussianPriceField.lean`](https://github.com/mathdiscoveries/finite-rank-c0-subspaces-norm-attaining/blob/0074d300beff15ac516cfda9b40d587923faca55/FiniteRankC0Subspaces/GaussianPriceField.lean)
+- `probability-statistics`: [`FiniteRankC0Subspaces/GaussianSlopeLimit.lean`](https://github.com/mathdiscoveries/finite-rank-c0-subspaces-norm-attaining/blob/0074d300beff15ac516cfda9b40d587923faca55/FiniteRankC0Subspaces/GaussianSlopeLimit.lean)
+- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/finite-rank-c0-subspaces-norm-attaining/blob/0074d300beff15ac516cfda9b40d587923faca55/Challenge.lean)
+- `tensors-ml-gpu`: [`FiniteRankC0Subspaces.lean`](https://github.com/mathdiscoveries/finite-rank-c0-subspaces-norm-attaining/blob/0074d300beff15ac516cfda9b40d587923faca55/FiniteRankC0Subspaces.lean)
+- `tensors-ml-gpu`: [`FiniteRankC0Subspaces/AngularMesh.lean`](https://github.com/mathdiscoveries/finite-rank-c0-subspaces-norm-attaining/blob/0074d300beff15ac516cfda9b40d587923faca55/FiniteRankC0Subspaces/AngularMesh.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DICTOR-Master/goldberg-revisited-part3-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a62d2642d47732e50188365825e7839966c834b3`
+- **Pinned Commit (`main`):** `795b14a7db969926e8750e5026f845012b358965`
 - **Formal Proof Files:** `184` (out of `213` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DICTOR-Master__goldberg-revisited-part3-lean.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `867.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-26T15:53:42Z`
+- **Upstream Git Size:** `844.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T12:46:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Goldberg's space-filling heptahedra: every class of his 1978 table fills space, for all parameters in the stated ranges.
 
 ## Agent Commands
@@ -33,10 +33,10 @@ python3 scripts/gigalean.py fetch DICTOR-Master/goldberg-revisited-part3-lean --
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`GoldbergRevisited/Poincare.lean`](https://github.com/DICTOR-Master/goldberg-revisited-part3-lean/blob/a62d2642d47732e50188365825e7839966c834b3/GoldbergRevisited/Poincare.lean)
-- `analysis`: [`GoldbergRevisited/PoincareCover.lean`](https://github.com/DICTOR-Master/goldberg-revisited-part3-lean/blob/a62d2642d47732e50188365825e7839966c834b3/GoldbergRevisited/PoincareCover.lean)
-- `combinatorics`: [`GoldbergRevisited/HexaLattice.lean`](https://github.com/DICTOR-Master/goldberg-revisited-part3-lean/blob/a62d2642d47732e50188365825e7839966c834b3/GoldbergRevisited/HexaLattice.lean)
-- `combinatorics`: [`GoldbergRevisited/Tiling.lean`](https://github.com/DICTOR-Master/goldberg-revisited-part3-lean/blob/a62d2642d47732e50188365825e7839966c834b3/GoldbergRevisited/Tiling.lean)
-- `optimization-numerical`: [`Challenge.lean`](https://github.com/DICTOR-Master/goldberg-revisited-part3-lean/blob/a62d2642d47732e50188365825e7839966c834b3/Challenge.lean)
-- `optimization-numerical`: [`GoldbergRevisited.lean`](https://github.com/DICTOR-Master/goldberg-revisited-part3-lean/blob/a62d2642d47732e50188365825e7839966c834b3/GoldbergRevisited.lean)
-- `optimization-numerical`: [`GoldbergRevisited/Basic.lean`](https://github.com/DICTOR-Master/goldberg-revisited-part3-lean/blob/a62d2642d47732e50188365825e7839966c834b3/GoldbergRevisited/Basic.lean)
+- `analysis`: [`GoldbergRevisited/Poincare.lean`](https://github.com/DICTOR-Master/goldberg-revisited-part3-lean/blob/795b14a7db969926e8750e5026f845012b358965/GoldbergRevisited/Poincare.lean)
+- `analysis`: [`GoldbergRevisited/PoincareCover.lean`](https://github.com/DICTOR-Master/goldberg-revisited-part3-lean/blob/795b14a7db969926e8750e5026f845012b358965/GoldbergRevisited/PoincareCover.lean)
+- `combinatorics`: [`GoldbergRevisited/HexaLattice.lean`](https://github.com/DICTOR-Master/goldberg-revisited-part3-lean/blob/795b14a7db969926e8750e5026f845012b358965/GoldbergRevisited/HexaLattice.lean)
+- `combinatorics`: [`GoldbergRevisited/Tiling.lean`](https://github.com/DICTOR-Master/goldberg-revisited-part3-lean/blob/795b14a7db969926e8750e5026f845012b358965/GoldbergRevisited/Tiling.lean)
+- `optimization-numerical`: [`Challenge.lean`](https://github.com/DICTOR-Master/goldberg-revisited-part3-lean/blob/795b14a7db969926e8750e5026f845012b358965/Challenge.lean)
+- `optimization-numerical`: [`GoldbergRevisited.lean`](https://github.com/DICTOR-Master/goldberg-revisited-part3-lean/blob/795b14a7db969926e8750e5026f845012b358965/GoldbergRevisited.lean)
+- `optimization-numerical`: [`GoldbergRevisited/Basic.lean`](https://github.com/DICTOR-Master/goldberg-revisited-part3-lean/blob/795b14a7db969926e8750e5026f845012b358965/GoldbergRevisited/Basic.lean)

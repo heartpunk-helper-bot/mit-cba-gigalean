@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ixixi/reciprocal-floor-series
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `5a525e449cf09216b81942b8d4c73dea6300aa28`
-- **Formal Proof Files:** `79` (out of `94` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/ixixi__reciprocal-floor-series.jsonl.gz` (1.0 KB)
-- **Upstream Git Size:** `2.71 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-24T02:06:38Z`
+- **Pinned Commit (`main`):** `532eb6c6c7c4da63f73bb9ef80d78ceb6eda8c5d`
+- **Formal Proof Files:** `93` (out of `108` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/ixixi__reciprocal-floor-series.jsonl.gz` (1.2 KB)
+- **Upstream Git Size:** `2.77 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T23:15:08Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Irrationality exponents and algebraic independence of reciprocal floor series.
 
 ## Agent Commands
@@ -18,28 +18,29 @@ python3 scripts/gigalean.py fetch ixixi/reciprocal-floor-series --dest .cache/ch
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`algebra`](../by-domain/algebra.md) | 75 |
+| [`algebra`](../by-domain/algebra.md) | 88 |
+| [`combinatorics`](../by-domain/combinatorics.md) | 2 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 2 |
-| [`combinatorics`](../by-domain/combinatorics.md) | 1 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 1 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `algebra` | `adelic` | 57 |
+| `algebra` | `paper:adelic` | 70 |
 | `algebra` | `ReciprocalFloorSeries` | 14 |
 | `algebra` | `checks` | 3 |
-| `theoretical-physics-quantum-gravity` | `adelic` | 2 |
+| `theoretical-physics-quantum-gravity` | `paper:adelic` | 2 |
+| `combinatorics` | `paper:adelic` | 2 |
 | `algebra` | `Root` | 1 |
-| `optimization-numerical` | `adelic` | 1 |
-| `combinatorics` | `adelic` | 1 |
+| `optimization-numerical` | `paper:adelic` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`ReciprocalFloorSeries.lean`](https://github.com/ixixi/reciprocal-floor-series/blob/5a525e449cf09216b81942b8d4c73dea6300aa28/ReciprocalFloorSeries.lean)
-- `algebra`: [`ReciprocalFloorSeries/Family.lean`](https://github.com/ixixi/reciprocal-floor-series/blob/5a525e449cf09216b81942b8d4c73dea6300aa28/ReciprocalFloorSeries/Family.lean)
-- `algebra`: [`ReciprocalFloorSeries/IntegerBase.lean`](https://github.com/ixixi/reciprocal-floor-series/blob/5a525e449cf09216b81942b8d4c73dea6300aa28/ReciprocalFloorSeries/IntegerBase.lean)
-- `combinatorics`: [`adelic/FloorAdelic/Graph.lean`](https://github.com/ixixi/reciprocal-floor-series/blob/5a525e449cf09216b81942b8d4c73dea6300aa28/adelic/FloorAdelic/Graph.lean)
-- `optimization-numerical`: [`adelic/FloorAdelic/Descent.lean`](https://github.com/ixixi/reciprocal-floor-series/blob/5a525e449cf09216b81942b8d4c73dea6300aa28/adelic/FloorAdelic/Descent.lean)
-- `theoretical-physics-quantum-gravity`: [`adelic/FloorAdelic/BandNull.lean`](https://github.com/ixixi/reciprocal-floor-series/blob/5a525e449cf09216b81942b8d4c73dea6300aa28/adelic/FloorAdelic/BandNull.lean)
-- `theoretical-physics-quantum-gravity`: [`adelic/FloorAdelic/NullSpectrum.lean`](https://github.com/ixixi/reciprocal-floor-series/blob/5a525e449cf09216b81942b8d4c73dea6300aa28/adelic/FloorAdelic/NullSpectrum.lean)
+- `algebra`: [`ReciprocalFloorSeries.lean`](https://github.com/ixixi/reciprocal-floor-series/blob/532eb6c6c7c4da63f73bb9ef80d78ceb6eda8c5d/ReciprocalFloorSeries.lean)
+- `algebra`: [`ReciprocalFloorSeries/Family.lean`](https://github.com/ixixi/reciprocal-floor-series/blob/532eb6c6c7c4da63f73bb9ef80d78ceb6eda8c5d/ReciprocalFloorSeries/Family.lean)
+- `algebra`: [`ReciprocalFloorSeries/IntegerBase.lean`](https://github.com/ixixi/reciprocal-floor-series/blob/532eb6c6c7c4da63f73bb9ef80d78ceb6eda8c5d/ReciprocalFloorSeries/IntegerBase.lean)
+- `combinatorics`: [`adelic/FloorAdelic/Graph.lean`](https://github.com/ixixi/reciprocal-floor-series/blob/532eb6c6c7c4da63f73bb9ef80d78ceb6eda8c5d/adelic/FloorAdelic/Graph.lean)
+- `combinatorics`: [`adelic/FloorAdelic/PowerGraph.lean`](https://github.com/ixixi/reciprocal-floor-series/blob/532eb6c6c7c4da63f73bb9ef80d78ceb6eda8c5d/adelic/FloorAdelic/PowerGraph.lean)
+- `optimization-numerical`: [`adelic/FloorAdelic/Descent.lean`](https://github.com/ixixi/reciprocal-floor-series/blob/532eb6c6c7c4da63f73bb9ef80d78ceb6eda8c5d/adelic/FloorAdelic/Descent.lean)
+- `theoretical-physics-quantum-gravity`: [`adelic/FloorAdelic/BandNull.lean`](https://github.com/ixixi/reciprocal-floor-series/blob/532eb6c6c7c4da63f73bb9ef80d78ceb6eda8c5d/adelic/FloorAdelic/BandNull.lean)
+- `theoretical-physics-quantum-gravity`: [`adelic/FloorAdelic/NullSpectrum.lean`](https://github.com/ixixi/reciprocal-floor-series/blob/532eb6c6c7c4da63f73bb9ef80d78ceb6eda8c5d/adelic/FloorAdelic/NullSpectrum.lean)

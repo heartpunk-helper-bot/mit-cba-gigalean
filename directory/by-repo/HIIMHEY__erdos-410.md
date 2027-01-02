@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/HIIMHEY/erdos-410
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `cad67abf8915e72640b1bf5f3a14903aa29077e1`
-- **Formal Proof Files:** `82` (out of `408` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `2c0afc11d9f200a34ac4ed0274084b561f962eb7`
+- **Formal Proof Files:** `82` (out of `752` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HIIMHEY__erdos-410.jsonl.gz` (1.4 KB)
-- **Upstream Git Size:** `2.46 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T09:02:21Z`
+- **Upstream Git Size:** `3.74 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-01T20:02:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -37,11 +37,11 @@ python3 scripts/gigalean.py fetch HIIMHEY/erdos-410 --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebraic-geometry`: [`research/Research410/Lemmas/CP238Variety.lean`](https://github.com/HIIMHEY/erdos-410/blob/cad67abf8915e72640b1bf5f3a14903aa29077e1/research/Research410/Lemmas/CP238Variety.lean)
-- `combinatorics`: [`judge-input/Challenge.lean`](https://github.com/HIIMHEY/erdos-410/blob/cad67abf8915e72640b1bf5f3a14903aa29077e1/judge-input/Challenge.lean)
-- `combinatorics`: [`judge-input/Submission/Spec.lean`](https://github.com/HIIMHEY/erdos-410/blob/cad67abf8915e72640b1bf5f3a14903aa29077e1/judge-input/Submission/Spec.lean)
-- `combinatorics`: [`reference/410.lean`](https://github.com/HIIMHEY/erdos-410/blob/cad67abf8915e72640b1bf5f3a14903aa29077e1/reference/410.lean)
-- `geometry-topology`: [`research/Research410/Lemmas/CP238AffineEnds.lean`](https://github.com/HIIMHEY/erdos-410/blob/cad67abf8915e72640b1bf5f3a14903aa29077e1/research/Research410/Lemmas/CP238AffineEnds.lean)
-- `linear-representation`: [`research/notes/cp239_draft/TensorSquare.lean`](https://github.com/HIIMHEY/erdos-410/blob/cad67abf8915e72640b1bf5f3a14903aa29077e1/research/notes/cp239_draft/TensorSquare.lean)
-- `number-theory`: [`research/Research410/Lemmas/CP238Partition.lean`](https://github.com/HIIMHEY/erdos-410/blob/cad67abf8915e72640b1bf5f3a14903aa29077e1/research/Research410/Lemmas/CP238Partition.lean)
-- `number-theory`: [`research/notes/cp104/solver-extended/phase-final/protected/solver6-sigma_orbit_incomparable_full_clocks_same_phase/submission/PrimeHarmonic.lean`](https://github.com/HIIMHEY/erdos-410/blob/cad67abf8915e72640b1bf5f3a14903aa29077e1/research/notes/cp104/solver-extended/phase-final/protected/solver6-sigma_orbit_incomparable_full_clocks_same_phase/submission/PrimeHarmonic.lean)
+- `algebraic-geometry`: [`research/Research410/Lemmas/CP238Variety.lean`](https://github.com/HIIMHEY/erdos-410/blob/2c0afc11d9f200a34ac4ed0274084b561f962eb7/research/Research410/Lemmas/CP238Variety.lean)
+- `combinatorics`: [`judge-input/Challenge.lean`](https://github.com/HIIMHEY/erdos-410/blob/2c0afc11d9f200a34ac4ed0274084b561f962eb7/judge-input/Challenge.lean)
+- `combinatorics`: [`judge-input/Submission/Spec.lean`](https://github.com/HIIMHEY/erdos-410/blob/2c0afc11d9f200a34ac4ed0274084b561f962eb7/judge-input/Submission/Spec.lean)
+- `combinatorics`: [`reference/410.lean`](https://github.com/HIIMHEY/erdos-410/blob/2c0afc11d9f200a34ac4ed0274084b561f962eb7/reference/410.lean)
+- `geometry-topology`: [`research/Research410/Lemmas/CP238AffineEnds.lean`](https://github.com/HIIMHEY/erdos-410/blob/2c0afc11d9f200a34ac4ed0274084b561f962eb7/research/Research410/Lemmas/CP238AffineEnds.lean)
+- `linear-representation`: [`research/notes/cp239_draft/TensorSquare.lean`](https://github.com/HIIMHEY/erdos-410/blob/2c0afc11d9f200a34ac4ed0274084b561f962eb7/research/notes/cp239_draft/TensorSquare.lean)
+- `number-theory`: [`research/Research410/Lemmas/CP238Partition.lean`](https://github.com/HIIMHEY/erdos-410/blob/2c0afc11d9f200a34ac4ed0274084b561f962eb7/research/Research410/Lemmas/CP238Partition.lean)
+- `number-theory`: [`research/notes/cp104/solver-extended/phase-final/protected/solver6-sigma_orbit_incomparable_full_clocks_same_phase/submission/PrimeHarmonic.lean`](https://github.com/HIIMHEY/erdos-410/blob/2c0afc11d9f200a34ac4ed0274084b561f962eb7/research/notes/cp104/solver-extended/phase-final/protected/solver6-sigma_orbit_incomparable_full_clocks_same_phase/submission/PrimeHarmonic.lean)

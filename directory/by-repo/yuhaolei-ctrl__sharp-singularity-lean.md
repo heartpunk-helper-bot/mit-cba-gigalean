@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `76` (out of `92` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/yuhaolei-ctrl__sharp-singularity-lean.jsonl.gz` (1.1 KB)
 - **Upstream Git Size:** `457.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-07T17:23:28Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T09:17:52Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The singularity probability of a random cubic graph (Theorem 1.1).
 
 ## Agent Commands

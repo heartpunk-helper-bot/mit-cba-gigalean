@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `bb3b3d99091f4fbcebbaca8899dfd8f95b7368bd`
 - **Formal Proof Files:** `41` (out of `181` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/teorth__expdb.jsonl.gz` (804 B)
-- **Upstream Git Size:** `7.41 MB` | **Stars:** `86` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-26T18:01:13Z`
+- **Upstream Git Size:** `7.42 MB` | **Stars:** `86` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T21:43:28Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

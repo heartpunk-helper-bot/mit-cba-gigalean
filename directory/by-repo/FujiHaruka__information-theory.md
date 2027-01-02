@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `46d276387a1312859d3d5e25ce609305c9e21b9f`
 - **Formal Proof Files:** `425` (out of `1,172` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/FujiHaruka__information-theory.jsonl.gz` (5.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `27.02 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-10-18T07:17:48Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

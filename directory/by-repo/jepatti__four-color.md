@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `742507a7ba90e485f460e605234aabf7944b6772`
 - **Formal Proof Files:** `3,966` (out of `4,187` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jepatti__four-color.jsonl.gz` (31.9 KB)
-- **Upstream Git Size:** `7.55 MB` | **Stars:** `1` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `8.89 MB` | **Stars:** `1` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:09:39Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

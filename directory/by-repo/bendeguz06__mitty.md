@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/bendeguz06/mitty
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b1a521ff9edef8959e446c2e045209993532fdb1`
-- **Formal Proof Files:** `362` (out of `8,056` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `e3b5335c63adc36547e4534ec7db78240e83f24b`
+- **Formal Proof Files:** `362` (out of `8,078` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/bendeguz06__mitty.jsonl.gz` (7.7 KB)
-- **Upstream Git Size:** `191.76 MB` | **Stars:** `11` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-24T00:16:10Z`
+- **Upstream Git Size:** `191.83 MB` | **Stars:** `11` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-31T17:15:23Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -35,12 +35,12 @@ python3 scripts/gigalean.py fetch bendeguz06/mitty --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`examples/algebra/entropy/DilatonEntropy.lean`](https://github.com/bendeguz06/mitty/blob/b1a521ff9edef8959e446c2e045209993532fdb1/examples/algebra/entropy/DilatonEntropy.lean)
-- `algebra`: [`examples/algebra/entropy/KerrEntropy.lean`](https://github.com/bendeguz06/mitty/blob/b1a521ff9edef8959e446c2e045209993532fdb1/examples/algebra/entropy/KerrEntropy.lean)
-- `formalized-papers-general`: [`examples/physics/black-holes/KerrNewmanLyapunovEntropy.lean`](https://github.com/bendeguz06/mitty/blob/b1a521ff9edef8959e446c2e045209993532fdb1/examples/physics/black-holes/KerrNewmanLyapunovEntropy.lean)
-- `formalized-papers-general`: [`examples/physics/black-holes/KerrNewmanOrbitalPeriod.lean`](https://github.com/bendeguz06/mitty/blob/b1a521ff9edef8959e446c2e045209993532fdb1/examples/physics/black-holes/KerrNewmanOrbitalPeriod.lean)
-- `formalized-papers-general`: [`examples/physics/black-holes/KerrNewmanPolarView.lean`](https://github.com/bendeguz06/mitty/blob/b1a521ff9edef8959e446c2e045209993532fdb1/examples/physics/black-holes/KerrNewmanPolarView.lean)
-- `linear-representation`: [`problems/myers-perry-single-spin-thermo-volumetric-inequality/verification_compute/V3_T.lean`](https://github.com/bendeguz06/mitty/blob/b1a521ff9edef8959e446c2e045209993532fdb1/problems/myers-perry-single-spin-thermo-volumetric-inequality/verification_compute/V3_T.lean)
-- `tactics-meta-infrastructure`: [`lean/OpenProblems/OpenProblems.lean`](https://github.com/bendeguz06/mitty/blob/b1a521ff9edef8959e446c2e045209993532fdb1/lean/OpenProblems/OpenProblems.lean)
-- `tactics-meta-infrastructure`: [`lean/OpenProblems/OpenProblems/Basic.lean`](https://github.com/bendeguz06/mitty/blob/b1a521ff9edef8959e446c2e045209993532fdb1/lean/OpenProblems/OpenProblems/Basic.lean)
-- `tactics-meta-infrastructure`: [`lean/OpenProblems/OpenProblems/HypercubeFactorization.lean`](https://github.com/bendeguz06/mitty/blob/b1a521ff9edef8959e446c2e045209993532fdb1/lean/OpenProblems/OpenProblems/HypercubeFactorization.lean)
+- `algebra`: [`examples/algebra/entropy/DilatonEntropy.lean`](https://github.com/bendeguz06/mitty/blob/e3b5335c63adc36547e4534ec7db78240e83f24b/examples/algebra/entropy/DilatonEntropy.lean)
+- `algebra`: [`examples/algebra/entropy/KerrEntropy.lean`](https://github.com/bendeguz06/mitty/blob/e3b5335c63adc36547e4534ec7db78240e83f24b/examples/algebra/entropy/KerrEntropy.lean)
+- `formalized-papers-general`: [`examples/physics/black-holes/KerrNewmanLyapunovEntropy.lean`](https://github.com/bendeguz06/mitty/blob/e3b5335c63adc36547e4534ec7db78240e83f24b/examples/physics/black-holes/KerrNewmanLyapunovEntropy.lean)
+- `formalized-papers-general`: [`examples/physics/black-holes/KerrNewmanOrbitalPeriod.lean`](https://github.com/bendeguz06/mitty/blob/e3b5335c63adc36547e4534ec7db78240e83f24b/examples/physics/black-holes/KerrNewmanOrbitalPeriod.lean)
+- `formalized-papers-general`: [`examples/physics/black-holes/KerrNewmanPolarView.lean`](https://github.com/bendeguz06/mitty/blob/e3b5335c63adc36547e4534ec7db78240e83f24b/examples/physics/black-holes/KerrNewmanPolarView.lean)
+- `linear-representation`: [`problems/myers-perry-single-spin-thermo-volumetric-inequality/verification_compute/V3_T.lean`](https://github.com/bendeguz06/mitty/blob/e3b5335c63adc36547e4534ec7db78240e83f24b/problems/myers-perry-single-spin-thermo-volumetric-inequality/verification_compute/V3_T.lean)
+- `tactics-meta-infrastructure`: [`lean/OpenProblems/OpenProblems.lean`](https://github.com/bendeguz06/mitty/blob/e3b5335c63adc36547e4534ec7db78240e83f24b/lean/OpenProblems/OpenProblems.lean)
+- `tactics-meta-infrastructure`: [`lean/OpenProblems/OpenProblems/Basic.lean`](https://github.com/bendeguz06/mitty/blob/e3b5335c63adc36547e4534ec7db78240e83f24b/lean/OpenProblems/OpenProblems/Basic.lean)
+- `tactics-meta-infrastructure`: [`lean/OpenProblems/OpenProblems/HypercubeFactorization.lean`](https://github.com/bendeguz06/mitty/blob/e3b5335c63adc36547e4534ec7db78240e83f24b/lean/OpenProblems/OpenProblems/HypercubeFactorization.lean)

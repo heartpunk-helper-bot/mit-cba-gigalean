@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `759df78fa52c9fb52671f4881f1a8754eb334c63`
 - **Formal Proof Files:** `38` (out of `119` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/innov8ion__counterexample-etzion.jsonl.gz` (613 B)
-- **Upstream Git Size:** `477.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-05T07:30:22Z`
+- **Upstream Git Size:** `486.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T17:10:09Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — A counterexample to the Etzion–Silberstein conjecture.
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/structural-explainability/se-theory-structural-assurability
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4abc0786cb7bc404f71d59dc5b6d9c16ca403b43`
-- **Formal Proof Files:** `74` (out of `183` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `151770efe651bced84ca886845602b18f0a9a3ad`
+- **Formal Proof Files:** `74` (out of `178` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/structural-explainability__se-theory-structural-assurability.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `789.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T23:05:59Z`
+- **Upstream Git Size:** `791.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-31T07:08:07Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,8 +32,8 @@ python3 scripts/gigalean.py fetch structural-explainability/se-theory-structural
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`SE.lean`](https://github.com/structural-explainability/se-theory-structural-assurability/blob/4abc0786cb7bc404f71d59dc5b6d9c16ca403b43/SE.lean)
-- `formalized-papers-general`: [`SE/StructuralAssurability.lean`](https://github.com/structural-explainability/se-theory-structural-assurability/blob/4abc0786cb7bc404f71d59dc5b6d9c16ca403b43/SE/StructuralAssurability.lean)
-- `formalized-papers-general`: [`SE/StructuralAssurability/Layer10_Foundation.lean`](https://github.com/structural-explainability/se-theory-structural-assurability/blob/4abc0786cb7bc404f71d59dc5b6d9c16ca403b43/SE/StructuralAssurability/Layer10_Foundation.lean)
-- `probability-statistics`: [`SETest/StructuralAssurability/Layer60_Theorems/FourDimensionSeparatingConstructionRegression.lean`](https://github.com/structural-explainability/se-theory-structural-assurability/blob/4abc0786cb7bc404f71d59dc5b6d9c16ca403b43/SETest/StructuralAssurability/Layer60_Theorems/FourDimensionSeparatingConstructionRegression.lean)
-- `probability-statistics`: [`SETest/StructuralAssurability/Layer60_Theorems/ObservabilitySeparatingConstructionRegression.lean`](https://github.com/structural-explainability/se-theory-structural-assurability/blob/4abc0786cb7bc404f71d59dc5b6d9c16ca403b43/SETest/StructuralAssurability/Layer60_Theorems/ObservabilitySeparatingConstructionRegression.lean)
+- `formalized-papers-general`: [`SE.lean`](https://github.com/structural-explainability/se-theory-structural-assurability/blob/151770efe651bced84ca886845602b18f0a9a3ad/SE.lean)
+- `formalized-papers-general`: [`SE/StructuralAssurability.lean`](https://github.com/structural-explainability/se-theory-structural-assurability/blob/151770efe651bced84ca886845602b18f0a9a3ad/SE/StructuralAssurability.lean)
+- `formalized-papers-general`: [`SE/StructuralAssurability/Layer10_Foundation.lean`](https://github.com/structural-explainability/se-theory-structural-assurability/blob/151770efe651bced84ca886845602b18f0a9a3ad/SE/StructuralAssurability/Layer10_Foundation.lean)
+- `probability-statistics`: [`SETest/StructuralAssurability/Layer60_Theorems/FourDimensionSeparatingConstructionRegression.lean`](https://github.com/structural-explainability/se-theory-structural-assurability/blob/151770efe651bced84ca886845602b18f0a9a3ad/SETest/StructuralAssurability/Layer60_Theorems/FourDimensionSeparatingConstructionRegression.lean)
+- `probability-statistics`: [`SETest/StructuralAssurability/Layer60_Theorems/ObservabilitySeparatingConstructionRegression.lean`](https://github.com/structural-explainability/se-theory-structural-assurability/blob/151770efe651bced84ca886845602b18f0a9a3ad/SETest/StructuralAssurability/Layer60_Theorems/ObservabilitySeparatingConstructionRegression.lean)

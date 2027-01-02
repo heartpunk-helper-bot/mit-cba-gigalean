@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `14` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/future-ai-org__lean4-toolkit.jsonl.gz` (434 B)
 - **Upstream Git Size:** `10.83 MB` | **Stars:** `4` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.21.0-rc3` | **Last Pushed:** `2026-12-14T00:57:06Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.21.0-rc3` | **Last Pushed:** `2027-01-01T17:49:53Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

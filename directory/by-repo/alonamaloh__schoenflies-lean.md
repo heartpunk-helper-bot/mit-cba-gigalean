@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `05a43d29cde026618777db3d4e4316204ccca237`
 - **Formal Proof Files:** `133` (out of `149` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alonamaloh__schoenflies-lean.jsonl.gz` (1.6 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.73 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-08-08T16:11:16Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via AnabLab/section-conjecture.
 
 ## Agent Commands

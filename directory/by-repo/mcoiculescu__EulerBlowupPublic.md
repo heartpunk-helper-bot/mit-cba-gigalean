@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `497e72ea4672b8e6e416205e9decd7198788c6af`
 - **Formal Proof Files:** `738` (out of `871` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mcoiculescu__EulerBlowupPublic.jsonl.gz` (8.7 KB)
-- **Upstream Git Size:** `4.54 MB` | **Stars:** `17` | **License:** `Unknown`
+- **Upstream Git Size:** `5.64 MB` | **Stars:** `17` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:25:41Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

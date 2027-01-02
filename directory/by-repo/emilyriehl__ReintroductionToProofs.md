@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `cca2b5de08d5ac0f265e04013572605edec6cee4`
 - **Formal Proof Files:** `195` (out of `224` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/emilyriehl__ReintroductionToProofs.jsonl.gz` (2.7 KB)
-- **Upstream Git Size:** `9.76 MB` | **Stars:** `78` | **License:** `MIT`
+- **Upstream Git Size:** `9.76 MB` | **Stars:** `77` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-02T22:04:09Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

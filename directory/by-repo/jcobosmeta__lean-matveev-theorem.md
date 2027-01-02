@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jcobosmeta/lean-matveev-theorem
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `75e0bc940574298e3fdd1cf77934328d544fe1ee`
+- **Pinned Commit (`main`):** `3ef7b6d18232dac7394f871ee6b1f0c8cad60546`
 - **Formal Proof Files:** `217` (out of `258` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jcobosmeta__lean-matveev-theorem.jsonl.gz` (2.3 KB)
-- **Upstream Git Size:** `1.73 MB` | **Stars:** `3` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-28T11:01:12Z`
+- **Upstream Git Size:** `1.74 MB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T22:04:57Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Matveev's theorem: an explicit lower bound for linear forms in logarithms.
 
 ## Agent Commands
@@ -36,11 +36,11 @@ python3 scripts/gigalean.py fetch jcobosmeta/lean-matveev-theorem --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Matveev.lean`](https://github.com/jcobosmeta/lean-matveev-theorem/blob/75e0bc940574298e3fdd1cf77934328d544fe1ee/Matveev.lean)
-- `algebra`: [`Matveev/AdditiveForm.lean`](https://github.com/jcobosmeta/lean-matveev-theorem/blob/75e0bc940574298e3fdd1cf77934328d544fe1ee/Matveev/AdditiveForm.lean)
-- `algebra`: [`Matveev/Apply192.lean`](https://github.com/jcobosmeta/lean-matveev-theorem/blob/75e0bc940574298e3fdd1cf77934328d544fe1ee/Matveev/Apply192.lean)
-- `combinatorics`: [`Matveev/FracLattice.lean`](https://github.com/jcobosmeta/lean-matveev-theorem/blob/75e0bc940574298e3fdd1cf77934328d544fe1ee/Matveev/FracLattice.lean)
-- `linear-representation`: [`Matveev/Thm21Irreducible.lean`](https://github.com/jcobosmeta/lean-matveev-theorem/blob/75e0bc940574298e3fdd1cf77934328d544fe1ee/Matveev/Thm21Irreducible.lean)
-- `optimization-numerical`: [`Matveev/Cited/Interpolation.lean`](https://github.com/jcobosmeta/lean-matveev-theorem/blob/75e0bc940574298e3fdd1cf77934328d544fe1ee/Matveev/Cited/Interpolation.lean)
-- `tensors-ml-gpu`: [`Matveev/KernelCompletion.lean`](https://github.com/jcobosmeta/lean-matveev-theorem/blob/75e0bc940574298e3fdd1cf77934328d544fe1ee/Matveev/KernelCompletion.lean)
-- `tensors-ml-gpu`: [`Matveev/SmallKernel.lean`](https://github.com/jcobosmeta/lean-matveev-theorem/blob/75e0bc940574298e3fdd1cf77934328d544fe1ee/Matveev/SmallKernel.lean)
+- `algebra`: [`Matveev.lean`](https://github.com/jcobosmeta/lean-matveev-theorem/blob/3ef7b6d18232dac7394f871ee6b1f0c8cad60546/Matveev.lean)
+- `algebra`: [`Matveev/AdditiveForm.lean`](https://github.com/jcobosmeta/lean-matveev-theorem/blob/3ef7b6d18232dac7394f871ee6b1f0c8cad60546/Matveev/AdditiveForm.lean)
+- `algebra`: [`Matveev/Apply192.lean`](https://github.com/jcobosmeta/lean-matveev-theorem/blob/3ef7b6d18232dac7394f871ee6b1f0c8cad60546/Matveev/Apply192.lean)
+- `combinatorics`: [`Matveev/FracLattice.lean`](https://github.com/jcobosmeta/lean-matveev-theorem/blob/3ef7b6d18232dac7394f871ee6b1f0c8cad60546/Matveev/FracLattice.lean)
+- `linear-representation`: [`Matveev/Thm21Irreducible.lean`](https://github.com/jcobosmeta/lean-matveev-theorem/blob/3ef7b6d18232dac7394f871ee6b1f0c8cad60546/Matveev/Thm21Irreducible.lean)
+- `optimization-numerical`: [`Matveev/Cited/Interpolation.lean`](https://github.com/jcobosmeta/lean-matveev-theorem/blob/3ef7b6d18232dac7394f871ee6b1f0c8cad60546/Matveev/Cited/Interpolation.lean)
+- `tensors-ml-gpu`: [`Matveev/KernelCompletion.lean`](https://github.com/jcobosmeta/lean-matveev-theorem/blob/3ef7b6d18232dac7394f871ee6b1f0c8cad60546/Matveev/KernelCompletion.lean)
+- `tensors-ml-gpu`: [`Matveev/SmallKernel.lean`](https://github.com/jcobosmeta/lean-matveev-theorem/blob/3ef7b6d18232dac7394f871ee6b1f0c8cad60546/Matveev/SmallKernel.lean)

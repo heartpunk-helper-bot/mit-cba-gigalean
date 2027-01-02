@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/consecutive-composites-perfect-power
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0c5e32b669400e4c48b6495a333003414227cd0b`
+- **Pinned Commit (`main`):** `313bf08d498ccfd1e4051c1e8a229d14832267be`
 - **Formal Proof Files:** `35` (out of `83` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__consecutive-composites-perfect-power.jsonl.gz` (696 B)
-- **Upstream Git Size:** `1.27 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T04:59:00Z`
+- **Upstream Git Size:** `1.32 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T01:09:38Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Products of Consecutive Composite Integers as Perfect l-th Powers (l >= 3): Zero-Compute-Certificate Pure-Kernel Formali.
 
 ## Agent Commands
@@ -32,10 +32,10 @@ python3 scripts/gigalean.py fetch mathdiscoveries/consecutive-composites-perfect
 
 ## Sample Module Links (Pinned SHA)
 
-- `analysis`: [`ConsecutiveComposites/Phase5AnalyticTails.lean`](https://github.com/mathdiscoveries/consecutive-composites-perfect-power/blob/0c5e32b669400e4c48b6495a333003414227cd0b/ConsecutiveComposites/Phase5AnalyticTails.lean)
-- `analysis`: [`ConsecutiveComposites/TailAndAnalyticBounds.lean`](https://github.com/mathdiscoveries/consecutive-composites-perfect-power/blob/0c5e32b669400e4c48b6495a333003414227cd0b/ConsecutiveComposites/TailAndAnalyticBounds.lean)
-- `number-theory`: [`ConsecutiveComposites/Phase5SizeLogAndPrimes.lean`](https://github.com/mathdiscoveries/consecutive-composites-perfect-power/blob/0c5e32b669400e4c48b6495a333003414227cd0b/ConsecutiveComposites/Phase5SizeLogAndPrimes.lean)
-- `number-theory`: [`ConsecutiveComposites/Step4PrimeGapChain.lean`](https://github.com/mathdiscoveries/consecutive-composites-perfect-power/blob/0c5e32b669400e4c48b6495a333003414227cd0b/ConsecutiveComposites/Step4PrimeGapChain.lean)
-- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/consecutive-composites-perfect-power/blob/0c5e32b669400e4c48b6495a333003414227cd0b/Challenge.lean)
-- `tensors-ml-gpu`: [`ConsecutiveComposites.lean`](https://github.com/mathdiscoveries/consecutive-composites-perfect-power/blob/0c5e32b669400e4c48b6495a333003414227cd0b/ConsecutiveComposites.lean)
-- `tensors-ml-gpu`: [`ConsecutiveComposites/BhSharpnessAndBajnok.lean`](https://github.com/mathdiscoveries/consecutive-composites-perfect-power/blob/0c5e32b669400e4c48b6495a333003414227cd0b/ConsecutiveComposites/BhSharpnessAndBajnok.lean)
+- `analysis`: [`ConsecutiveComposites/Phase5AnalyticTails.lean`](https://github.com/mathdiscoveries/consecutive-composites-perfect-power/blob/313bf08d498ccfd1e4051c1e8a229d14832267be/ConsecutiveComposites/Phase5AnalyticTails.lean)
+- `analysis`: [`ConsecutiveComposites/TailAndAnalyticBounds.lean`](https://github.com/mathdiscoveries/consecutive-composites-perfect-power/blob/313bf08d498ccfd1e4051c1e8a229d14832267be/ConsecutiveComposites/TailAndAnalyticBounds.lean)
+- `number-theory`: [`ConsecutiveComposites/Phase5SizeLogAndPrimes.lean`](https://github.com/mathdiscoveries/consecutive-composites-perfect-power/blob/313bf08d498ccfd1e4051c1e8a229d14832267be/ConsecutiveComposites/Phase5SizeLogAndPrimes.lean)
+- `number-theory`: [`ConsecutiveComposites/Step4PrimeGapChain.lean`](https://github.com/mathdiscoveries/consecutive-composites-perfect-power/blob/313bf08d498ccfd1e4051c1e8a229d14832267be/ConsecutiveComposites/Step4PrimeGapChain.lean)
+- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/consecutive-composites-perfect-power/blob/313bf08d498ccfd1e4051c1e8a229d14832267be/Challenge.lean)
+- `tensors-ml-gpu`: [`ConsecutiveComposites.lean`](https://github.com/mathdiscoveries/consecutive-composites-perfect-power/blob/313bf08d498ccfd1e4051c1e8a229d14832267be/ConsecutiveComposites.lean)
+- `tensors-ml-gpu`: [`ConsecutiveComposites/BhSharpnessAndBajnok.lean`](https://github.com/mathdiscoveries/consecutive-composites-perfect-power/blob/313bf08d498ccfd1e4051c1e8a229d14832267be/ConsecutiveComposites/BhSharpnessAndBajnok.lean)

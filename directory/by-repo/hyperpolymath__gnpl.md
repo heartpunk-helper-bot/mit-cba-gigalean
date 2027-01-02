@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/hyperpolymath/gnpl
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a9a32ecb085ab45689a5b108bdd51f567bdd60f6`
-- **Formal Proof Files:** `48` (out of `162` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `fcc6f40ae9ea02fb396274330c446b3a59cac69b`
+- **Formal Proof Files:** `48` (out of `163` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hyperpolymath__gnpl.jsonl.gz` (773 B)
-- **Upstream Git Size:** `431.0 KB` | **Stars:** `1` | **License:** `MPL-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-12-29T04:43:04Z`
+- **Upstream Git Size:** `433.0 KB` | **Stars:** `1` | **License:** `MPL-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2026-12-30T23:21:24Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -39,10 +39,10 @@ python3 scripts/gigalean.py fetch hyperpolymath/gnpl --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`src/GqlDt/Lexer.lean`](https://github.com/hyperpolymath/gnpl/blob/a9a32ecb085ab45689a5b108bdd51f567bdd60f6/src/GqlDt/Lexer.lean)
-- `computer-science-verification`: [`src/GqlDt/Parser.lean`](https://github.com/hyperpolymath/gnpl/blob/a9a32ecb085ab45689a5b108bdd51f567bdd60f6/src/GqlDt/Parser.lean)
-- `computer-science-verification`: [`src/GqlDt/Query/Parser.lean`](https://github.com/hyperpolymath/gnpl/blob/a9a32ecb085ab45689a5b108bdd51f567bdd60f6/src/GqlDt/Query/Parser.lean)
-- `formalized-papers-general`: [`lakefile.lean`](https://github.com/hyperpolymath/gnpl/blob/a9a32ecb085ab45689a5b108bdd51f567bdd60f6/lakefile.lean)
-- `formalized-papers-general`: [`src/Gnpl.lean`](https://github.com/hyperpolymath/gnpl/blob/a9a32ecb085ab45689a5b108bdd51f567bdd60f6/src/Gnpl.lean)
-- `formalized-papers-general`: [`src/Gnpl/Core.lean`](https://github.com/hyperpolymath/gnpl/blob/a9a32ecb085ab45689a5b108bdd51f567bdd60f6/src/Gnpl/Core.lean)
-- `hardware-circuits-zk`: [`src/GqlDt/Pipeline.lean`](https://github.com/hyperpolymath/gnpl/blob/a9a32ecb085ab45689a5b108bdd51f567bdd60f6/src/GqlDt/Pipeline.lean)
+- `computer-science-verification`: [`src/GqlDt/Lexer.lean`](https://github.com/hyperpolymath/gnpl/blob/fcc6f40ae9ea02fb396274330c446b3a59cac69b/src/GqlDt/Lexer.lean)
+- `computer-science-verification`: [`src/GqlDt/Parser.lean`](https://github.com/hyperpolymath/gnpl/blob/fcc6f40ae9ea02fb396274330c446b3a59cac69b/src/GqlDt/Parser.lean)
+- `computer-science-verification`: [`src/GqlDt/Query/Parser.lean`](https://github.com/hyperpolymath/gnpl/blob/fcc6f40ae9ea02fb396274330c446b3a59cac69b/src/GqlDt/Query/Parser.lean)
+- `formalized-papers-general`: [`lakefile.lean`](https://github.com/hyperpolymath/gnpl/blob/fcc6f40ae9ea02fb396274330c446b3a59cac69b/lakefile.lean)
+- `formalized-papers-general`: [`src/Gnpl.lean`](https://github.com/hyperpolymath/gnpl/blob/fcc6f40ae9ea02fb396274330c446b3a59cac69b/src/Gnpl.lean)
+- `formalized-papers-general`: [`src/Gnpl/Core.lean`](https://github.com/hyperpolymath/gnpl/blob/fcc6f40ae9ea02fb396274330c446b3a59cac69b/src/Gnpl/Core.lean)
+- `hardware-circuits-zk`: [`src/GqlDt/Pipeline.lean`](https://github.com/hyperpolymath/gnpl/blob/fcc6f40ae9ea02fb396274330c446b3a59cac69b/src/GqlDt/Pipeline.lean)

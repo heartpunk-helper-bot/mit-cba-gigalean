@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/infervisor/plow
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `169205ae123e08d1608d01731a42437a2d39b634`
-- **Formal Proof Files:** `60` (out of `3,204` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `99ea1563d650261d7283d69ac3004e554f714e35`
+- **Formal Proof Files:** `60` (out of `3,238` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/infervisor__plow.jsonl.gz` (883 B)
-- **Upstream Git Size:** `78.28 MB` | **Stars:** `34` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T16:12:17Z`
+- **Upstream Git Size:** `72.79 MB` | **Stars:** `34` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.15.0` | **Last Pushed:** `2027-01-02T01:15:13Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -39,12 +39,12 @@ python3 scripts/gigalean.py fetch infervisor/plow --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`lean-plow/Plow/KvRing.lean`](https://github.com/infervisor/plow/blob/169205ae123e08d1608d01731a42437a2d39b634/lean-plow/Plow/KvRing.lean)
-- `analysis`: [`lean-plow/Plow/Wave.lean`](https://github.com/infervisor/plow/blob/169205ae123e08d1608d01731a42437a2d39b634/lean-plow/Plow/Wave.lean)
-- `computer-science-verification`: [`lean-plow/Plow/Protocol.lean`](https://github.com/infervisor/plow/blob/169205ae123e08d1608d01731a42437a2d39b634/lean-plow/Plow/Protocol.lean)
-- `hardware-circuits-zk`: [`lean-plow/Plow/MuxSched.lean`](https://github.com/infervisor/plow/blob/169205ae123e08d1608d01731a42437a2d39b634/lean-plow/Plow/MuxSched.lean)
-- `linear-representation`: [`lean-plow/Plow/LineMatrix.lean`](https://github.com/infervisor/plow/blob/169205ae123e08d1608d01731a42437a2d39b634/lean-plow/Plow/LineMatrix.lean)
-- `number-theory`: [`lean-plow/Plow/TilePartition.lean`](https://github.com/infervisor/plow/blob/169205ae123e08d1608d01731a42437a2d39b634/lean-plow/Plow/TilePartition.lean)
-- `tensors-ml-gpu`: [`lean-plow/Bench.lean`](https://github.com/infervisor/plow/blob/169205ae123e08d1608d01731a42437a2d39b634/lean-plow/Bench.lean)
-- `tensors-ml-gpu`: [`lean-plow/Main.lean`](https://github.com/infervisor/plow/blob/169205ae123e08d1608d01731a42437a2d39b634/lean-plow/Main.lean)
-- `tensors-ml-gpu`: [`lean-plow/Plow.lean`](https://github.com/infervisor/plow/blob/169205ae123e08d1608d01731a42437a2d39b634/lean-plow/Plow.lean)
+- `algebra`: [`lean-plow/Plow/KvRing.lean`](https://github.com/infervisor/plow/blob/99ea1563d650261d7283d69ac3004e554f714e35/lean-plow/Plow/KvRing.lean)
+- `analysis`: [`lean-plow/Plow/Wave.lean`](https://github.com/infervisor/plow/blob/99ea1563d650261d7283d69ac3004e554f714e35/lean-plow/Plow/Wave.lean)
+- `computer-science-verification`: [`lean-plow/Plow/Protocol.lean`](https://github.com/infervisor/plow/blob/99ea1563d650261d7283d69ac3004e554f714e35/lean-plow/Plow/Protocol.lean)
+- `hardware-circuits-zk`: [`lean-plow/Plow/MuxSched.lean`](https://github.com/infervisor/plow/blob/99ea1563d650261d7283d69ac3004e554f714e35/lean-plow/Plow/MuxSched.lean)
+- `linear-representation`: [`lean-plow/Plow/LineMatrix.lean`](https://github.com/infervisor/plow/blob/99ea1563d650261d7283d69ac3004e554f714e35/lean-plow/Plow/LineMatrix.lean)
+- `number-theory`: [`lean-plow/Plow/TilePartition.lean`](https://github.com/infervisor/plow/blob/99ea1563d650261d7283d69ac3004e554f714e35/lean-plow/Plow/TilePartition.lean)
+- `tensors-ml-gpu`: [`lean-plow/Bench.lean`](https://github.com/infervisor/plow/blob/99ea1563d650261d7283d69ac3004e554f714e35/lean-plow/Bench.lean)
+- `tensors-ml-gpu`: [`lean-plow/Main.lean`](https://github.com/infervisor/plow/blob/99ea1563d650261d7283d69ac3004e554f714e35/lean-plow/Main.lean)
+- `tensors-ml-gpu`: [`lean-plow/Plow.lean`](https://github.com/infervisor/plow/blob/99ea1563d650261d7283d69ac3004e554f714e35/lean-plow/Plow.lean)

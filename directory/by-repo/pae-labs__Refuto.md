@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `5abbb9936ce8aa7b93cf6d761fcb93e158a6c887`
 - **Formal Proof Files:** `73` (out of `287` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pae-labs__Refuto.jsonl.gz` (1.2 KB)
-- **Upstream Git Size:** `1.09 MB` | **Stars:** `17` | **License:** `MIT`
+- **Upstream Git Size:** `1.09 MB` | **Stars:** `18` | **License:** `MIT`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T00:06:53Z`
 - **Notes:** Auto-discovered from arXiv:2612.29792 — Refuto: Testing Formalized Mathematics by Interpretation
 

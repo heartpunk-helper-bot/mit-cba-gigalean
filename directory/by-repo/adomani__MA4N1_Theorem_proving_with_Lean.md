@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `25659b2b0857226f8e97ee2c951400984e2ae99e`
 - **Formal Proof Files:** `42` (out of `57` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/adomani__MA4N1_Theorem_proving_with_Lean.jsonl.gz` (754 B)
-- **Upstream Git Size:** `221.0 KB` | **Stars:** `19` | **License:** `MIT`
+- **Upstream Git Size:** `221.0 KB` | **Stars:** `18` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-11-11T20:54:57Z`
 - **Notes:** MA4N1 Theorem Proving with Lean
 

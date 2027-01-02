@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `d883797188e756f99cf9eaae821be76dd8b4841a`
 - **Formal Proof Files:** `41` (out of `152` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__verso-web-components.jsonl.gz` (679 B)
-- **Upstream Git Size:** `1.02 MB` | **Stars:** `4` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-25T02:05:43Z`
+- **Upstream Git Size:** `1.03 MB` | **Stars:** `4` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2027-01-01T02:12:46Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

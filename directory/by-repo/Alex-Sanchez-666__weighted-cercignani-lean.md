@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1f38e89c01993decaf508188bc4c2771c9ed8bf2`
 - **Formal Proof Files:** `1,370` (out of `1,464` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Alex-Sanchez-666__weighted-cercignani-lean.jsonl.gz` (12.8 KB)
-- **Upstream Git Size:** `2.36 MB` | **Stars:** `0` | **License:** `Unknown`
+- **Upstream Git Size:** `2.36 MB` | **Stars:** `1` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T14:00:46Z`
 - **Notes:** Auto-discovered from arXiv:2612.30248 — The strong Cercignani inequality for the Boltzmann equation with and without exponential moments
 
