@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3` (out of `45` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__orlov-equivalence-VF.jsonl.gz` (196 B)
 - **Upstream Git Size:** `353.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-29T05:50:52Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-01T07:15:05Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
