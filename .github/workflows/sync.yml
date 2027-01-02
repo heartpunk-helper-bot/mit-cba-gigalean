@@ -72,14 +72,3 @@ jobs:
           git config user.name "gigalean-bot"
           git config user.email "gigalean-bot@cba.mit.edu"
           python3 scripts/chunked_push.py --remote origin --branch main --prefix "chore(sync): update GigaLean index (${LEAN_TOTAL} Lean files)"
-
-      - name: Mirror main to CBA Forgejo
-        continue-on-error: true
-        env:
-          FORGEJO_TOKEN: ${{ secrets.FORGEJO_TOKEN }}
-        run: |
-          if [ -z "$FORGEJO_TOKEN" ]; then
-            echo "FORGEJO_TOKEN secret not set; skipping CBA Forgejo mirror."
-            exit 0
-          fi
-          python3 scripts/mirror_to_forgejo.py --url https://forge.cba.mit.edu/ric.fulop/mit-cba-gigalean.git --branch main
