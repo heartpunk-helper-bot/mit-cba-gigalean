@@ -2,47 +2,49 @@
 
 Open problem corpora, formal physics libraries, and large collaborative proof blueprints.
 
-- **Repositories:** `85` | **Total Formal Files:** `1,256,515`
+- **Repositories:** `88` | **Total Formal Files:** `1,305,900`
 
 | Repository | Assistant | Trust | Formal Files | Primary Domain | Head SHA |
 |---|---|---|---:|---|---|
+| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | `lean4` | `curated` | 259,793 | `open-conjectures` | `36de99f0b1` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | `lean4` | `curated` | 228,491 | `algebra` | `a41915e0ff` |
-| [`lefttosolve2/open-math-agents`](../by-repo/lefttosolve2__open-math-agents.md) | `lean4` | `curated` | 223,130 | `open-conjectures` | `c3afe27d8a` |
 | [`open-goat/pequalnp-proofs`](../by-repo/open-goat__pequalnp-proofs.md) | `lean4` | `curated` | 148,626 | `tactics-meta-infrastructure` | `4db4bf9514` |
-| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | `lean4` | `curated` | 131,665 | `langlands-automorphic` | `1334827c9e` |
+| [`math-yiluo/Langlands-lib`](../by-repo/math-yiluo__Langlands-lib.md) | `lean4` | `curated` | 138,258 | `langlands-automorphic` | `ef69e241c9` |
 | [`constantterm/gln`](../by-repo/constantterm__gln.md) | `lean4` | `curated` | 129,497 | `langlands-automorphic` | `9924a353b7` |
 | [`Qiuzhen-CFSG/CFSG`](../by-repo/Qiuzhen-CFSG__CFSG.md) | `lean4` | `curated` | 93,940 | `algebra` | `0c6635528a` |
 | [`AxiomMath/Stacks`](../by-repo/AxiomMath__Stacks.md) | `lean4` | `curated` | 64,216 | `algebraic-geometry` | `d759079eeb` |
 | [`anthropics/fermats-last-theorem`](../by-repo/anthropics__fermats-last-theorem.md) | `lean4` | `curated` | 60,478 | `number-theory` | `6e837e7535` |
 | [`CBirkbeck/resolutionOfSingularities`](../by-repo/CBirkbeck__resolutionOfSingularities.md) | `lean4` | `curated` | 38,418 | `algebraic-geometry` | `35194a3ea0` |
-| [`lean-dojo/BlowupZoo`](../by-repo/lean-dojo__BlowupZoo.md) | `lean4` | `curated` | 25,011 | `analysis` | `4b2cf4d4bf` |
-| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | `lean4` | `curated` | 19,038 | `open-conjectures` | `6923c6a007` |
-| [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | `lean4` | `curated` | 14,011 | `tactics-meta-infrastructure` | `44d6dbfb90` |
+| [`lean-dojo/BlowupZoo`](../by-repo/lean-dojo__BlowupZoo.md) | `lean4` | `curated` | 25,188 | `analysis` | `df45ed7847` |
+| [`isitsolved/lean-receipts`](../by-repo/isitsolved__lean-receipts.md) | `lean4` | `curated` | 19,509 | `open-conjectures` | `1364a1c12b` |
+| [`1337isnot1337/solved-conjectures`](../by-repo/1337isnot1337__solved-conjectures.md) | `lean4` | `curated` | 15,206 | `tactics-meta-infrastructure` | `97c834940b` |
 | [`yang-mills-group/OpenAI-YM-20261028`](../by-repo/yang-mills-group__OpenAI-YM-20261028.md) | `lean4` | `curated` | 9,477 | `theoretical-physics-quantum-gravity` | `3456e5e75c` |
 | [`subfish-zhou/goldbach-lean`](../by-repo/subfish-zhou__goldbach-lean.md) | `lean4` | `curated` | 7,347 | `number-theory` | `9d4c3a4010` |
 | [`vlad902/dart-lean`](../by-repo/vlad902__dart-lean.md) | `lean4` | `curated` | 7,059 | `algebra` | `d9d4e76588` |
-| [`lean-dojo/PDEAtlas`](../by-repo/lean-dojo__PDEAtlas.md) | `lean4` | `curated` | 6,885 | `analysis` | `214af299c1` |
+| [`lean-dojo/PDEAtlas`](../by-repo/lean-dojo__PDEAtlas.md) | `lean4` | `curated` | 6,891 | `analysis` | `20990308cb` |
 | [`manolesc/ExoticFourSphere`](../by-repo/manolesc__ExoticFourSphere.md) | `lean4` | `curated` | 6,421 | `geometry-topology` | `5845c7a2c1` |
 | [`plby/Erdos90`](../by-repo/plby__Erdos90.md) | `lean4` | `curated` | 5,271 | `algebra` | `2062b0e6c9` |
 | [`kim-em/exotic-s4`](../by-repo/kim-em__exotic-s4.md) | `lean4` | `curated` | 3,713 | `geometry-topology` | `857f96a42e` |
+| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | `lean4` | `curated` | 3,221 | `combinatorics` | `8f887c20fa` |
 | [`kdwong/ABPTV`](../by-repo/kdwong__ABPTV.md) | `lean4` | `curated` | 3,160 | `langlands-automorphic` | `3447f7ae09` |
-| [`google-deepmind/formal-conjectures`](../by-repo/google-deepmind__formal-conjectures.md) | `lean4` | `curated` | 3,037 | `combinatorics` | `4679f3b8fc` |
-| [`hypatiaa/FVLT`](../by-repo/hypatiaa__FVLT.md) | `lean4` | `curated` | 2,907 | `tactics-meta-infrastructure` | `46496dcbe0` |
+| [`hypatiaa/FVLT`](../by-repo/hypatiaa__FVLT.md) | `lean4` | `curated` | 3,159 | `tactics-meta-infrastructure` | `13bff350c9` |
 | [`openai/NavierStokesAndEuler`](../by-repo/openai__NavierStokesAndEuler.md) | `lean4` | `curated` | 2,659 | `analysis` | `f9e8bc5b38` |
 | [`wcook04/plectis-erdos`](../by-repo/wcook04__plectis-erdos.md) | `lean4` | `curated` | 2,374 | `tactics-meta-infrastructure` | `0fc0e21671` |
-| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | `lean4` | `curated` | 2,014 | `theoretical-physics-quantum-gravity` | `b0285e50a1` |
+| [`DavetheSlayer/3d-ising-formalization-evidence`](../by-repo/DavetheSlayer__3d-ising-formalization-evidence.md) | `lean4` | `curated` | 2,058 | `theoretical-physics-quantum-gravity` | `b030395337` |
+| [`leanprover-community/physlib`](../by-repo/leanprover-community__physlib.md) | `lean4` | `curated` | 2,027 | `theoretical-physics-quantum-gravity` | `40ede53a10` |
+| [`project-89/Foundation`](../by-repo/project-89__Foundation.md) | `lean4` | `curated` | 1,542 | `theoretical-physics-quantum-gravity` | `1ff5d9e265` |
+| [`WolframInstitute/Rule30PrizeKit`](../by-repo/WolframInstitute__Rule30PrizeKit.md) | `lean4` | `curated` | 1,453 | `tactics-meta-infrastructure` | `f7f9ebb418` |
 | [`deancureton/MovingSofa`](../by-repo/deancureton__MovingSofa.md) | `lean4` | `curated` | 1,425 | `tensors-ml-gpu` | `4d55691319` |
 | [`teorth/equational_theories`](../by-repo/teorth__equational_theories.md) | `lean4` | `curated` | 1,348 | `algebra` | `c680a76783` |
-| [`project-89/Foundation`](../by-repo/project-89__Foundation.md) | `lean4` | `curated` | 1,317 | `theoretical-physics-quantum-gravity` | `473996dcf7` |
 | [`felixpernegger/pibase-lean`](../by-repo/felixpernegger__pibase-lean.md) | `lean4` | `curated` | 1,034 | `geometry-topology` | `fc84891c24` |
 | [`alpha-squared-labs/Lean-Goldbach`](../by-repo/alpha-squared-labs__Lean-Goldbach.md) | `lean4` | `curated` | 1,026 | `number-theory` | `a6bda044bb` |
 | [`project-numina/kakeya-3d`](../by-repo/project-numina__kakeya-3d.md) | `lean4` | `curated` | 905 | `analysis` | `a26427e3c2` |
 | [`FromOceans/counting-unlabeled-graphs`](../by-repo/FromOceans__counting-unlabeled-graphs.md) | `lean4` | `curated` | 896 | `tactics-meta-infrastructure` | `a62d0a822c` |
 | [`leanprover-community/riemann-hypothesis`](../by-repo/leanprover-community__riemann-hypothesis.md) | `lean4` | `curated` | 826 | `number-theory` | `cd18123470` |
 | [`Goldbach-Proofs/binary-goldbach-chowla`](../by-repo/Goldbach-Proofs__binary-goldbach-chowla.md) | `lean4` | `curated` | 820 | `number-theory` | `ed8973cdab` |
-| [`teal-sea/zeta-lab`](../by-repo/teal-sea__zeta-lab.md) | `lean4` | `curated` | 761 | `tactics-meta-infrastructure` | `b6c225e716` |
+| [`teal-sea/zeta-lab`](../by-repo/teal-sea__zeta-lab.md) | `lean4` | `curated` | 761 | `tactics-meta-infrastructure` | `1a0e25743a` |
 | [`mccorvie/riemann-masullo`](../by-repo/mccorvie__riemann-masullo.md) | `lean4` | `curated` | 631 | `number-theory` | `5f9cf389fa` |
-| [`Deicyde/Langlands`](../by-repo/Deicyde__Langlands.md) | `lean4` | `curated` | 604 | `langlands-automorphic` | `5c54330916` |
+| [`Deicyde/Langlands`](../by-repo/Deicyde__Langlands.md) | `lean4` | `curated` | 604 | `langlands-automorphic` | `f87adee195` |
 | [`google-research/symmetric-q-stability-lean`](../by-repo/google-research__symmetric-q-stability-lean.md) | `lean4` | `curated` | 546 | `information-game-theory` | `d891d0d792` |
 | [`Paul-Lez/HodgeConjecture`](../by-repo/Paul-Lez__HodgeConjecture.md) | `lean4` | `curated` | 461 | `algebraic-geometry` | `2ead713179` |
 | [`nil-commits/maynardlean4`](../by-repo/nil-commits__maynardlean4.md) | `lean4` | `curated` | 457 | `number-theory` | `565f83c8c3` |
@@ -51,10 +53,10 @@ Open problem corpora, formal physics libraries, and large collaborative proof bl
 | [`dwrensha/Rupert.lean`](../by-repo/dwrensha__Rupert.lean.md) | `lean4` | `curated` | 335 | `geometry-topology` | `49323bc36c` |
 | [`Vilin97/Autoformalization`](../by-repo/Vilin97__Autoformalization.md) | `lean4` | `curated` | 328 | `formalized-papers-general` | `67dc1cea2c` |
 | [`MichaelStollBayreuth/HyperellipticCurves`](../by-repo/MichaelStollBayreuth__HyperellipticCurves.md) | `lean4` | `curated` | 326 | `algebraic-geometry` | `98b1e69ea3` |
-| [`ImperialCollegeLondon/FLT`](../by-repo/ImperialCollegeLondon__FLT.md) | `lean4` | `curated` | 270 | `number-theory` | `86225c8a02` |
+| [`ImperialCollegeLondon/FLT`](../by-repo/ImperialCollegeLondon__FLT.md) | `lean4` | `curated` | 270 | `number-theory` | `bc628b8b4d` |
 | [`tejasvi/lean4body`](../by-repo/tejasvi__lean4body.md) | `lean4` | `curated` | 260 | `theoretical-physics-quantum-gravity` | `58ac0fbf4d` |
 | [`kay-akiyama/srg266-nonexistence-lean`](../by-repo/kay-akiyama__srg266-nonexistence-lean.md) | `lean4` | `curated` | 259 | `combinatorics` | `2ab79df2e9` |
-| [`stat-lib/statlib`](../by-repo/stat-lib__statlib.md) | `lean4` | `curated` | 161 | `probability-statistics` | `2f95b5d2b1` |
+| [`stat-lib/statlib`](../by-repo/stat-lib__statlib.md) | `lean4` | `curated` | 161 | `probability-statistics` | `4a1ab5a321` |
 | [`chrisflav/proetale`](../by-repo/chrisflav__proetale.md) | `lean4` | `curated` | 145 | `algebra` | `b0c026069e` |
 | [`MichaelStollBayreuth/RatpointsLean`](../by-repo/MichaelStollBayreuth__RatpointsLean.md) | `lean4` | `curated` | 138 | `number-theory` | `cbd09b307d` |
 | [`Miyamoto-Renya/ABC-RESEARCH`](../by-repo/Miyamoto-Renya__ABC-RESEARCH.md) | `lean4` | `curated` | 132 | `number-theory` | `03dcf73fd5` |
@@ -63,6 +65,7 @@ Open problem corpora, formal physics libraries, and large collaborative proof bl
 | [`mit-zardini-lab/leanncd`](../by-repo/mit-zardini-lab__leanncd.md) | `lean4` | `curated` | 112 | `category-theory` | `6aa907970b` |
 | [`kbuzzard/ClassFieldTheory`](../by-repo/kbuzzard__ClassFieldTheory.md) | `lean4` | `curated` | 111 | `algebra` | `f11a56b6c9` |
 | [`teorth/analysis`](../by-repo/teorth__analysis.md) | `lean4` | `curated` | 109 | `analysis` | `d0955f4070` |
+| [`WolframInstitute/TuringMachine`](../by-repo/WolframInstitute__TuringMachine.md) | `lean4` | `curated` | 95 | `computer-science-verification` | `99f6b1ff63` |
 | [`m4lvin/lean4-pdl`](../by-repo/m4lvin__lean4-pdl.md) | `lean4` | `curated` | 88 | `logic-foundations` | `73127a412c` |
 | [`madoka-wizard/fifth-dimension-subgroup`](../by-repo/madoka-wizard__fifth-dimension-subgroup.md) | `lean4` | `curated` | 72 | `algebra` | `a41099a06e` |
 | [`jcreedcmu/Noperthedron`](../by-repo/jcreedcmu__Noperthedron.md) | `lean4` | `curated` | 71 | `geometry-topology` | `5ed2491642` |
@@ -70,7 +73,7 @@ Open problem corpora, formal physics libraries, and large collaborative proof bl
 | [`BruceLoveLee000/erdos-lean-proofs`](../by-repo/BruceLoveLee000__erdos-lean-proofs.md) | `lean4` | `curated` | 61 | `open-conjectures` | `4193628ebd` |
 | [`mrdouglasny/OSforGFF`](../by-repo/mrdouglasny__OSforGFF.md) | `lean4` | `curated` | 60 | `theoretical-physics-quantum-gravity` | `fef84a8293` |
 | [`ryanncode/tensor-sieve`](../by-repo/ryanncode__tensor-sieve.md) | `lean4` | `curated` | 54 | `number-theory` | `379f8ff655` |
-| [`YaelDillies/apap`](../by-repo/YaelDillies__apap.md) | `lean4` | `curated` | 50 | `combinatorics` | `04de0e7386` |
+| [`YaelDillies/apap`](../by-repo/YaelDillies__apap.md) | `lean4` | `curated` | 50 | `combinatorics` | `245576cc7a` |
 | [`AnirudhG07/LeanBWT-Bzip2`](../by-repo/AnirudhG07__LeanBWT-Bzip2.md) | `lean4` | `curated` | 49 | `computer-science-verification` | `743f3ad189` |
 | [`adomani/MA4N1_Theorem_proving_with_Lean`](../by-repo/adomani__MA4N1_Theorem_proving_with_Lean.md) | `lean4` | `curated` | 42 | `formalized-papers-general` | `25659b2b08` |
 | [`Langlandsproject/Langlands`](../by-repo/Langlandsproject__Langlands.md) | `lean4` | `curated` | 38 | `langlands-automorphic` | `64203c5ffe` |
@@ -90,4 +93,4 @@ Open problem corpora, formal physics libraries, and large collaborative proof bl
 | [`b-mehta/ABC-Exceptions`](../by-repo/b-mehta__ABC-Exceptions.md) | `lean4` | `curated` | 5 | `number-theory` | `d8ace7bbaa` |
 | [`kim-em/KnuthClaudeLean`](../by-repo/kim-em__KnuthClaudeLean.md) | `lean4` | `curated` | 5 | `combinatorics` | `c0fc21ad3a` |
 | [`awodey/joyal`](../by-repo/awodey__joyal.md) | `lean4` | `curated` | 2 | `linear-representation` | `204ed6b16d` |
-| [`teorth/erdosproblems`](../by-repo/teorth__erdosproblems.md) | `lean4` | `curated` | 0 | `open-conjectures` | `b3337ebac1` |
+| [`teorth/erdosproblems`](../by-repo/teorth__erdosproblems.md) | `lean4` | `curated` | 0 | `open-conjectures` | `56ea6c9180` |
