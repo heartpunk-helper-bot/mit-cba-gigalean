@@ -4023,6 +4023,7 @@ def _project_wave_cache_prefix(
     head_sha: str,
     lean_toolchain: str,
     mathlib_rev: str | None,
+    wave_tag: str = "",
 ) -> str:
     base = gcs_base_uri.strip().rstrip("/")
     slug = re.sub(r"[^A-Za-z0-9._-]+", "_", f"{full_name}__{project_root or 'root'}").strip("_")[:72] or "proj"
@@ -4030,7 +4031,9 @@ def _project_wave_cache_prefix(
         f"{full_name}|{project_root}|{head_sha}|{lean_toolchain}|{mathlib_rev or ''}".encode("utf-8")
     ).hexdigest()[:16]
     plat = f"{platform.system().lower()}-{platform.machine().lower()}"
-    return f"{base}/project-waves/v1/{plat}/{slug}__{head_sha[:12] or 'head'}__{sig}"
+    tag_clean = re.sub(r"[^A-Za-z0-9._-]+", "_", (wave_tag or "").strip()).strip("_")[:32]
+    ver_dir = f"v1-{tag_clean}" if tag_clean else "v1"
+    return f"{base}/project-waves/{ver_dir}/{plat}/{slug}__{head_sha[:12] or 'head'}__{sig}"
 
 
 def _find_gcs_storage_cli() -> tuple[str, str] | None:
@@ -4874,8 +4877,8 @@ def verify_lake_project_t0(
                 # subprocesses so large chunks (1024-4096 modules) audit in seconds instead of stalling
                 # a 64-128 vCPU machine on 1 core. Any conflicting batch falls back to serial binary split.
                 eff_audit_par = min(
-                    8,
-                    max(1, (int(lean_num_threads) if lean_num_threads else int(os.cpu_count() or 4)) // 4),
+                    32,
+                    max(1, (int(lean_num_threads) if lean_num_threads else int(os.cpu_count() or 4)) // 3),
                 )
                 if len(pending_batches) > 1 and eff_audit_par > 1:
                     init_wave = list(pending_batches)
@@ -5706,6 +5709,7 @@ def verify_lake_project_t0(
                         or (os.environ.get("GIGALEAN_T0_PROJECT_CACHE_GCS_URI") or "").strip()
                         or (os.environ.get("GIGALEAN_T0_POOL_GCS_URI") or "").strip()
                     )
+                    wave_tag = (os.environ.get("GIGALEAN_T0_WAVE_TAG") or "").strip()
                     wave_prefix = (
                         _project_wave_cache_prefix(
                             gcs_base,
@@ -5714,6 +5718,7 @@ def verify_lake_project_t0(
                             head_sha=eff_sha,
                             lean_toolchain=tc_norm,
                             mathlib_rev=effective_mrev,
+                            wave_tag=wave_tag,
                         )
                         if gcs_base
                         else ""
@@ -5725,6 +5730,13 @@ def verify_lake_project_t0(
                         )
                     except ValueError:
                         min_wide_mods = 256
+                    try:
+                        max_narrow_mods = max(
+                            64,
+                            int(os.environ.get("GIGALEAN_T0_WAVE_MAX_NARROW_BATCH", "512")),
+                        )
+                    except ValueError:
+                        max_narrow_mods = 512
                     try:
                         wave_wait_sec = max(
                             30.0,
@@ -5756,12 +5768,15 @@ def verify_lake_project_t0(
                         allowed_target_mods=allowed_tmods,
                         shard_count=eff_mod_shards,
                         min_shard_wave_mods=min_wide_mods,
+                        max_narrow_batch=max_narrow_mods,
                     )
                     print(
                         f"[t0-wave] {full_name} ({pr_norm or '.'}) shard {sh_idx}/{eff_mod_shards}: "
                         f"{len(waves)} waves (gcs={'on' if wave_prefix else 'off'})",
                         flush=True,
                     )
+
+                    wave_clean_lock = threading.Lock()
 
                     def _pull_peer_wave(peer_uri: str, label: str) -> None:
                         if not peer_uri:
@@ -5779,7 +5794,8 @@ def verify_lake_project_t0(
                                     allowed_clean_mods=all_elig_mod_names,
                                 )
                                 if ok_dl:
-                                    stream_audited_clean.update(peer_clean)
+                                    with wave_clean_lock:
+                                        stream_audited_clean.update(peer_clean)
                                     print(
                                         f"[t0-wave] {full_name} s{sh_idx}: pulled {label} "
                                         f"({n_mv} files, {len(peer_clean)} clean mods, {time.monotonic() - t_w0:.1f}s)",
@@ -5795,7 +5811,7 @@ def verify_lake_project_t0(
                                     flush=True,
                                 )
                                 return
-                            time.sleep(5.0)
+                            time.sleep(2.0)
 
                     for wave in waves:
                         if stop_event is not None and stop_event.is_set():
@@ -5890,11 +5906,19 @@ def verify_lake_project_t0(
                                 )
 
                             if wave_prefix:
-                                for peer_idx in range(eff_mod_shards):
-                                    if peer_idx == sh_idx or not wave["shards"][peer_idx]:
-                                        continue
-                                    peer_uri = f"{wave_prefix}/w{wid:04d}/s{peer_idx:02d}_of_{eff_mod_shards:02d}.tar.zst"
-                                    _pull_peer_wave(peer_uri, f"w{wid}/s{peer_idx}")
+                                peer_jobs = [
+                                    (
+                                        f"{wave_prefix}/w{wid:04d}/s{peer_idx:02d}_of_{eff_mod_shards:02d}.tar.zst",
+                                        f"w{wid}/s{peer_idx}",
+                                    )
+                                    for peer_idx in range(eff_mod_shards)
+                                    if peer_idx != sh_idx and wave["shards"][peer_idx]
+                                ]
+                                if len(peer_jobs) == 1:
+                                    _pull_peer_wave(peer_jobs[0][0], peer_jobs[0][1])
+                                elif len(peer_jobs) > 1:
+                                    with ThreadPoolExecutor(max_workers=min(8, len(peer_jobs))) as p_pool:
+                                        list(p_pool.map(lambda pj: _pull_peer_wave(pj[0], pj[1]), peer_jobs))
                 else:
                     _run_build_chunks(target_mods, sync_flush_at_end=False)
 
