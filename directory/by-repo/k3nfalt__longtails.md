@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/k3nfalt/longtails
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `06061680c771199de6022ee92de1a6b7ce142805`
-- **Formal Proof Files:** `5,555` (out of `8,820` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/k3nfalt__longtails.jsonl.gz` (60.9 KB)
-- **Upstream Git Size:** `164.08 MB` | **Stars:** `52` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-29T17:11:20Z`
+- **Pinned Commit (`main`):** `5c61ff22bab0f8d1ceb3c5bdd71b12b8be012cf2`
+- **Formal Proof Files:** `5,587` (out of `8,858` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/k3nfalt__longtails.jsonl.gz` (61.2 KB)
+- **Upstream Git Size:** `162.85 MB` | **Stars:** `52` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T13:08:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,8 +18,8 @@ python3 scripts/gigalean.py fetch k3nfalt/longtails --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 3,880 |
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 643 |
+| [`optimization-numerical`](../by-domain/optimization-numerical.md) | 3,909 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 646 |
 | [`probability-statistics`](../by-domain/probability-statistics.md) | 520 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 173 |
 | [`analysis`](../by-domain/analysis.md) | 83 |
@@ -35,8 +35,8 @@ python3 scripts/gigalean.py fetch k3nfalt/longtails --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `optimization-numerical` | `LongTails` | 3,871 |
-| `computer-science-verification` | `LongTails` | 642 |
+| `optimization-numerical` | `LongTails` | 3,900 |
+| `computer-science-verification` | `LongTails` | 645 |
 | `probability-statistics` | `LongTails` | 518 |
 | `geometry-topology` | `LongTails` | 173 |
 | `analysis` | `LongTails` | 83 |
@@ -56,21 +56,21 @@ python3 scripts/gigalean.py fetch k3nfalt/longtails --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LongTails/Proofs/AdamHeavyTailedAlgebra.lean`](https://github.com/k3nfalt/longtails/blob/06061680c771199de6022ee92de1a6b7ce142805/LongTails/Proofs/AdamHeavyTailedAlgebra.lean)
-- `algebra`: [`LongTails/Proofs/AdaptiveHistoryAlgebra.lean`](https://github.com/k3nfalt/longtails/blob/06061680c771199de6022ee92de1a6b7ce142805/LongTails/Proofs/AdaptiveHistoryAlgebra.lean)
-- `algebra`: [`LongTails/Proofs/AdaptiveHistoryField.lean`](https://github.com/k3nfalt/longtails/blob/06061680c771199de6022ee92de1a6b7ce142805/LongTails/Proofs/AdaptiveHistoryField.lean)
-- `analysis`: [`LongTails/Proofs/BanachPowerSeries.lean`](https://github.com/k3nfalt/longtails/blob/06061680c771199de6022ee92de1a6b7ce142805/LongTails/Proofs/BanachPowerSeries.lean)
-- `analysis`: [`LongTails/Proofs/CohypoRegularizedOperator.lean`](https://github.com/k3nfalt/longtails/blob/06061680c771199de6022ee92de1a6b7ce142805/LongTails/Proofs/CohypoRegularizedOperator.lean)
-- `analysis`: [`LongTails/Proofs/ComplexifiedHilbert.lean`](https://github.com/k3nfalt/longtails/blob/06061680c771199de6022ee92de1a6b7ce142805/LongTails/Proofs/ComplexifiedHilbert.lean)
-- `combinatorics`: [`LongTails/Proofs/FeedbackColoring.lean`](https://github.com/k3nfalt/longtails/blob/06061680c771199de6022ee92de1a6b7ce142805/LongTails/Proofs/FeedbackColoring.lean)
-- `combinatorics`: [`LongTails/Proofs/GraceGraphPacking.lean`](https://github.com/k3nfalt/longtails/blob/06061680c771199de6022ee92de1a6b7ce142805/LongTails/Proofs/GraceGraphPacking.lean)
-- `combinatorics`: [`LongTails/Proofs/GraceSteinerCuts.lean`](https://github.com/k3nfalt/longtails/blob/06061680c771199de6022ee92de1a6b7ce142805/LongTails/Proofs/GraceSteinerCuts.lean)
-- `computer-science-verification`: [`LongTails/Algorithms/AbcSgd.lean`](https://github.com/k3nfalt/longtails/blob/06061680c771199de6022ee92de1a6b7ce142805/LongTails/Algorithms/AbcSgd.lean)
-- `computer-science-verification`: [`LongTails/Algorithms/Accelerated.lean`](https://github.com/k3nfalt/longtails/blob/06061680c771199de6022ee92de1a6b7ce142805/LongTails/Algorithms/Accelerated.lean)
-- `computer-science-verification`: [`LongTails/Algorithms/AcceleratedBiasedStochastic.lean`](https://github.com/k3nfalt/longtails/blob/06061680c771199de6022ee92de1a6b7ce142805/LongTails/Algorithms/AcceleratedBiasedStochastic.lean)
-- `geometry-topology`: [`LongTails/Proofs/AffineAdamBatchMoments.lean`](https://github.com/k3nfalt/longtails/blob/06061680c771199de6022ee92de1a6b7ce142805/LongTails/Proofs/AffineAdamBatchMoments.lean)
-- `geometry-topology`: [`LongTails/Proofs/AffineAdamBiasCorrection.lean`](https://github.com/k3nfalt/longtails/blob/06061680c771199de6022ee92de1a6b7ce142805/LongTails/Proofs/AffineAdamBiasCorrection.lean)
-- `geometry-topology`: [`LongTails/Proofs/AffineAdamGeometry.lean`](https://github.com/k3nfalt/longtails/blob/06061680c771199de6022ee92de1a6b7ce142805/LongTails/Proofs/AffineAdamGeometry.lean)
-- `hardware-circuits-zk`: [`LongTails/Proofs/DashaDistributedPipeline.lean`](https://github.com/k3nfalt/longtails/blob/06061680c771199de6022ee92de1a6b7ce142805/LongTails/Proofs/DashaDistributedPipeline.lean)
-- `hardware-circuits-zk`: [`LongTails/Proofs/GracePacketPipeline.lean`](https://github.com/k3nfalt/longtails/blob/06061680c771199de6022ee92de1a6b7ce142805/LongTails/Proofs/GracePacketPipeline.lean)
-- `hardware-circuits-zk`: [`LongTails/Proofs/MultiscaleAggregatePipeline.lean`](https://github.com/k3nfalt/longtails/blob/06061680c771199de6022ee92de1a6b7ce142805/LongTails/Proofs/MultiscaleAggregatePipeline.lean)
+- `algebra`: [`LongTails/Proofs/AdamHeavyTailedAlgebra.lean`](https://github.com/k3nfalt/longtails/blob/5c61ff22bab0f8d1ceb3c5bdd71b12b8be012cf2/LongTails/Proofs/AdamHeavyTailedAlgebra.lean)
+- `algebra`: [`LongTails/Proofs/AdaptiveHistoryAlgebra.lean`](https://github.com/k3nfalt/longtails/blob/5c61ff22bab0f8d1ceb3c5bdd71b12b8be012cf2/LongTails/Proofs/AdaptiveHistoryAlgebra.lean)
+- `algebra`: [`LongTails/Proofs/AdaptiveHistoryField.lean`](https://github.com/k3nfalt/longtails/blob/5c61ff22bab0f8d1ceb3c5bdd71b12b8be012cf2/LongTails/Proofs/AdaptiveHistoryField.lean)
+- `analysis`: [`LongTails/Proofs/BanachPowerSeries.lean`](https://github.com/k3nfalt/longtails/blob/5c61ff22bab0f8d1ceb3c5bdd71b12b8be012cf2/LongTails/Proofs/BanachPowerSeries.lean)
+- `analysis`: [`LongTails/Proofs/CohypoRegularizedOperator.lean`](https://github.com/k3nfalt/longtails/blob/5c61ff22bab0f8d1ceb3c5bdd71b12b8be012cf2/LongTails/Proofs/CohypoRegularizedOperator.lean)
+- `analysis`: [`LongTails/Proofs/ComplexifiedHilbert.lean`](https://github.com/k3nfalt/longtails/blob/5c61ff22bab0f8d1ceb3c5bdd71b12b8be012cf2/LongTails/Proofs/ComplexifiedHilbert.lean)
+- `combinatorics`: [`LongTails/Proofs/FeedbackColoring.lean`](https://github.com/k3nfalt/longtails/blob/5c61ff22bab0f8d1ceb3c5bdd71b12b8be012cf2/LongTails/Proofs/FeedbackColoring.lean)
+- `combinatorics`: [`LongTails/Proofs/GraceGraphPacking.lean`](https://github.com/k3nfalt/longtails/blob/5c61ff22bab0f8d1ceb3c5bdd71b12b8be012cf2/LongTails/Proofs/GraceGraphPacking.lean)
+- `combinatorics`: [`LongTails/Proofs/GraceSteinerCuts.lean`](https://github.com/k3nfalt/longtails/blob/5c61ff22bab0f8d1ceb3c5bdd71b12b8be012cf2/LongTails/Proofs/GraceSteinerCuts.lean)
+- `computer-science-verification`: [`LongTails/Algorithms/AbcSgd.lean`](https://github.com/k3nfalt/longtails/blob/5c61ff22bab0f8d1ceb3c5bdd71b12b8be012cf2/LongTails/Algorithms/AbcSgd.lean)
+- `computer-science-verification`: [`LongTails/Algorithms/Accelerated.lean`](https://github.com/k3nfalt/longtails/blob/5c61ff22bab0f8d1ceb3c5bdd71b12b8be012cf2/LongTails/Algorithms/Accelerated.lean)
+- `computer-science-verification`: [`LongTails/Algorithms/AcceleratedBiasedStochastic.lean`](https://github.com/k3nfalt/longtails/blob/5c61ff22bab0f8d1ceb3c5bdd71b12b8be012cf2/LongTails/Algorithms/AcceleratedBiasedStochastic.lean)
+- `geometry-topology`: [`LongTails/Proofs/AffineAdamBatchMoments.lean`](https://github.com/k3nfalt/longtails/blob/5c61ff22bab0f8d1ceb3c5bdd71b12b8be012cf2/LongTails/Proofs/AffineAdamBatchMoments.lean)
+- `geometry-topology`: [`LongTails/Proofs/AffineAdamBiasCorrection.lean`](https://github.com/k3nfalt/longtails/blob/5c61ff22bab0f8d1ceb3c5bdd71b12b8be012cf2/LongTails/Proofs/AffineAdamBiasCorrection.lean)
+- `geometry-topology`: [`LongTails/Proofs/AffineAdamGeometry.lean`](https://github.com/k3nfalt/longtails/blob/5c61ff22bab0f8d1ceb3c5bdd71b12b8be012cf2/LongTails/Proofs/AffineAdamGeometry.lean)
+- `hardware-circuits-zk`: [`LongTails/Proofs/DashaDistributedPipeline.lean`](https://github.com/k3nfalt/longtails/blob/5c61ff22bab0f8d1ceb3c5bdd71b12b8be012cf2/LongTails/Proofs/DashaDistributedPipeline.lean)
+- `hardware-circuits-zk`: [`LongTails/Proofs/GracePacketPipeline.lean`](https://github.com/k3nfalt/longtails/blob/5c61ff22bab0f8d1ceb3c5bdd71b12b8be012cf2/LongTails/Proofs/GracePacketPipeline.lean)
+- `hardware-circuits-zk`: [`LongTails/Proofs/MultiscaleAggregatePipeline.lean`](https://github.com/k3nfalt/longtails/blob/5c61ff22bab0f8d1ceb3c5bdd71b12b8be012cf2/LongTails/Proofs/MultiscaleAggregatePipeline.lean)

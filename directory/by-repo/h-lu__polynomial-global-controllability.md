@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/h-lu/polynomial-global-controllability
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `55873014b28b42342e70d351f38313dd15afd263`
-- **Formal Proof Files:** `186` (out of `293` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `c5c99a36df445f3adf23b0abb36e6ed06fc2c2fc`
+- **Formal Proof Files:** `186` (out of `297` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/h-lu__polynomial-global-controllability.jsonl.gz` (2.5 KB)
-- **Upstream Git Size:** `2.05 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-23T07:31:58Z`
+- **Upstream Git Size:** `2.06 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T05:56:13Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Exact Complexity of Global Controllability for Polynomial Systems.
 
 ## Agent Commands
@@ -43,21 +43,21 @@ python3 scripts/gigalean.py fetch h-lu/polynomial-global-controllability --dest 
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`formalization/Audit.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/55873014b28b42342e70d351f38313dd15afd263/formalization/Audit.lean)
-- `algebra`: [`formalization/Bridge.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/55873014b28b42342e70d351f38313dd15afd263/formalization/Bridge.lean)
-- `algebra`: [`formalization/Bridge/AC.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/55873014b28b42342e70d351f38313dd15afd263/formalization/Bridge/AC.lean)
-- `analysis`: [`formalization/Bridge/Analytic.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/55873014b28b42342e70d351f38313dd15afd263/formalization/Bridge/Analytic.lean)
-- `analysis`: [`formalization/Bridge/AnalyticFlow.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/55873014b28b42342e70d351f38313dd15afd263/formalization/Bridge/AnalyticFlow.lean)
-- `analysis`: [`formalization/Vendor/SardMoreira/ContDiffMoreiraHolder.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/55873014b28b42342e70d351f38313dd15afd263/formalization/Vendor/SardMoreira/ContDiffMoreiraHolder.lean)
-- `computer-science-verification`: [`formalization/Bridge/Compiler.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/55873014b28b42342e70d351f38313dd15afd263/formalization/Bridge/Compiler.lean)
-- `computer-science-verification`: [`formalization/Bridge/HeightCompiler.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/55873014b28b42342e70d351f38313dd15afd263/formalization/Bridge/HeightCompiler.lean)
-- `geometry-topology`: [`formalization/Bridge/AffineRows.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/55873014b28b42342e70d351f38313dd15afd263/formalization/Bridge/AffineRows.lean)
-- `geometry-topology`: [`formalization/Bridge/AffineWord.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/55873014b28b42342e70d351f38313dd15afd263/formalization/Bridge/AffineWord.lean)
-- `logic-foundations`: [`formalization/Bridge/Forcing.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/55873014b28b42342e70d351f38313dd15afd263/formalization/Bridge/Forcing.lean)
-- `measure-dynamics`: [`formalization/Bridge/Flow.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/55873014b28b42342e70d351f38313dd15afd263/formalization/Bridge/Flow.lean)
-- `measure-dynamics`: [`formalization/Vendor/SardMoreira/LebesgueDensity.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/55873014b28b42342e70d351f38313dd15afd263/formalization/Vendor/SardMoreira/LebesgueDensity.lean)
-- `measure-dynamics`: [`formalization/Vendor/SardMoreira/MeasureBallSemicontinuous.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/55873014b28b42342e70d351f38313dd15afd263/formalization/Vendor/SardMoreira/MeasureBallSemicontinuous.lean)
-- `number-theory`: [`formalization/Bridge/Partition.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/55873014b28b42342e70d351f38313dd15afd263/formalization/Bridge/Partition.lean)
-- `optimization-numerical`: [`formalization/Vendor/FixedPointTheorems/convex_homeos.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/55873014b28b42342e70d351f38313dd15afd263/formalization/Vendor/FixedPointTheorems/convex_homeos.lean)
-- `tactics-meta-infrastructure`: [`reproduce/lean/Algebra.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/55873014b28b42342e70d351f38313dd15afd263/reproduce/lean/Algebra.lean)
-- `tactics-meta-infrastructure`: [`reproduce/lean/Classification.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/55873014b28b42342e70d351f38313dd15afd263/reproduce/lean/Classification.lean)
+- `algebra`: [`formalization/Audit.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/c5c99a36df445f3adf23b0abb36e6ed06fc2c2fc/formalization/Audit.lean)
+- `algebra`: [`formalization/Bridge.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/c5c99a36df445f3adf23b0abb36e6ed06fc2c2fc/formalization/Bridge.lean)
+- `algebra`: [`formalization/Bridge/AC.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/c5c99a36df445f3adf23b0abb36e6ed06fc2c2fc/formalization/Bridge/AC.lean)
+- `analysis`: [`formalization/Bridge/Analytic.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/c5c99a36df445f3adf23b0abb36e6ed06fc2c2fc/formalization/Bridge/Analytic.lean)
+- `analysis`: [`formalization/Bridge/AnalyticFlow.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/c5c99a36df445f3adf23b0abb36e6ed06fc2c2fc/formalization/Bridge/AnalyticFlow.lean)
+- `analysis`: [`formalization/Vendor/SardMoreira/ContDiffMoreiraHolder.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/c5c99a36df445f3adf23b0abb36e6ed06fc2c2fc/formalization/Vendor/SardMoreira/ContDiffMoreiraHolder.lean)
+- `computer-science-verification`: [`formalization/Bridge/Compiler.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/c5c99a36df445f3adf23b0abb36e6ed06fc2c2fc/formalization/Bridge/Compiler.lean)
+- `computer-science-verification`: [`formalization/Bridge/HeightCompiler.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/c5c99a36df445f3adf23b0abb36e6ed06fc2c2fc/formalization/Bridge/HeightCompiler.lean)
+- `geometry-topology`: [`formalization/Bridge/AffineRows.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/c5c99a36df445f3adf23b0abb36e6ed06fc2c2fc/formalization/Bridge/AffineRows.lean)
+- `geometry-topology`: [`formalization/Bridge/AffineWord.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/c5c99a36df445f3adf23b0abb36e6ed06fc2c2fc/formalization/Bridge/AffineWord.lean)
+- `logic-foundations`: [`formalization/Bridge/Forcing.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/c5c99a36df445f3adf23b0abb36e6ed06fc2c2fc/formalization/Bridge/Forcing.lean)
+- `measure-dynamics`: [`formalization/Bridge/Flow.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/c5c99a36df445f3adf23b0abb36e6ed06fc2c2fc/formalization/Bridge/Flow.lean)
+- `measure-dynamics`: [`formalization/Vendor/SardMoreira/LebesgueDensity.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/c5c99a36df445f3adf23b0abb36e6ed06fc2c2fc/formalization/Vendor/SardMoreira/LebesgueDensity.lean)
+- `measure-dynamics`: [`formalization/Vendor/SardMoreira/MeasureBallSemicontinuous.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/c5c99a36df445f3adf23b0abb36e6ed06fc2c2fc/formalization/Vendor/SardMoreira/MeasureBallSemicontinuous.lean)
+- `number-theory`: [`formalization/Bridge/Partition.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/c5c99a36df445f3adf23b0abb36e6ed06fc2c2fc/formalization/Bridge/Partition.lean)
+- `optimization-numerical`: [`formalization/Vendor/FixedPointTheorems/convex_homeos.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/c5c99a36df445f3adf23b0abb36e6ed06fc2c2fc/formalization/Vendor/FixedPointTheorems/convex_homeos.lean)
+- `tactics-meta-infrastructure`: [`reproduce/lean/Algebra.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/c5c99a36df445f3adf23b0abb36e6ed06fc2c2fc/reproduce/lean/Algebra.lean)
+- `tactics-meta-infrastructure`: [`reproduce/lean/Classification.lean`](https://github.com/h-lu/polynomial-global-controllability/blob/c5c99a36df445f3adf23b0abb36e6ed06fc2c2fc/reproduce/lean/Classification.lean)

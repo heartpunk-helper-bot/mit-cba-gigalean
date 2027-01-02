@@ -2,69 +2,69 @@
 
 Mathematical logic, proof theory, computability theory, ZFC sets, and model theory.
 
-- **Total Formal Files:** `63,038`
-- **Contributing Repositories:** `704`
+- **Total Formal Files:** `112,700`
+- **Contributing Repositories:** `738`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain logic-foundations`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 8,824 | 83,435 | `fa286995` |
-| [`lanxinge/YesMetaZFC`](../by-repo/lanxinge__YesMetaZFC.md) | 5,912 | 6,153 | `7c3c00a3` |
+| [`endomorphosis/ipfs_datasets_py`](../by-repo/endomorphosis__ipfs_datasets_py.md) | 41,254 | 41,890 | `db002bf5` |
+| [`sunke251127-debug/solved-math-problems`](../by-repo/sunke251127-debug__solved-math-problems.md) | 10,624 | 11,374 | `fe46fd54` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 8,824 | 83,441 | `27113b69` |
+| [`lanxinge/YesMetaZFC`](../by-repo/lanxinge__YesMetaZFC.md) | 5,789 | 6,068 | `2e8021e8` |
 | [`Infinilux/ultimate-l-lean`](../by-repo/Infinilux__ultimate-l-lean.md) | 5,125 | 5,439 | `7144db55` |
-| [`sunke251127-debug/solved-math-problems`](../by-repo/sunke251127-debug__solved-math-problems.md) | 4,655 | 5,209 | `e226c2e9` |
 | [`grwtsk/math`](../by-repo/grwtsk__math.md) | 3,961 | 78,648 | `6c564e59` |
 | [`EgoFakeFantasy/BMS-Well-Ordering-Lean`](../by-repo/EgoFakeFantasy__BMS-Well-Ordering-Lean.md) | 3,022 | 3,231 | `90010de7` |
-| [`jamesyc/BusyBeaver`](../by-repo/jamesyc__BusyBeaver.md) | 1,893 | 12,529 | `a7c69d95` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 1,723 | 456,414 | `92cce024` |
+| [`jamesyc/BusyBeaver`](../by-repo/jamesyc__BusyBeaver.md) | 1,893 | 12,529 | `6b9e986f` |
+| [`Xuanxuan-Zhao/MathGenome`](../by-repo/Xuanxuan-Zhao__MathGenome.md) | 1,854 | 47,895 | `fbaaf5b3` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 1,817 | 506,739 | `48482e06` |
 | [`VladimirReshetnikov/ProveIt`](../by-repo/VladimirReshetnikov__ProveIt.md) | 1,716 | 108,508 | `94c980c0` |
 | [`fairflow/lax-logic-in-lean`](../by-repo/fairflow__lax-logic-in-lean.md) | 1,355 | 1,423 | `053e0ca1` |
 | [`benbrastmckie/BimodalLogic`](../by-repo/benbrastmckie__BimodalLogic.md) | 1,120 | 1,335 | `87a3053c` |
-| [`EgoFakeFantasy/InfinitaryCombinatorics`](../by-repo/EgoFakeFantasy__InfinitaryCombinatorics.md) | 1,099 | 9,451 | `235f9fc6` |
-| [`Mira-Cult/math`](../by-repo/Mira-Cult__math.md) | 995 | 17,205 | `5c10334d` |
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 982 | 43,617 | `829bf655` |
+| [`EgoFakeFantasy/InfinitaryCombinatorics`](../by-repo/EgoFakeFantasy__InfinitaryCombinatorics.md) | 1,100 | 9,483 | `ea8346a3` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 982 | 43,617 | `8391c739` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 926 | 116,469 | `97ec02d0` |
+| [`Mira-Cult/math`](../by-repo/Mira-Cult__math.md) | 903 | 23,275 | `585965d0` |
 | [`cameronfreer/vaught-conjecture-palomar`](../by-repo/cameronfreer__vaught-conjecture-palomar.md) | 860 | 915 | `c69ad137` |
 | [`JosephKeir/QML`](../by-repo/JosephKeir__QML.md) | 695 | 707 | `017b63e9` |
-| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 649 | 124,178 | `2687f618` |
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 626 | 74,857 | `59c15124` |
-| [`eth-sri/leanlean-october`](../by-repo/eth-sri__leanlean-october.md) | 605 | 245,521 | `70697f20` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 587 | 29,085 | `c123fffb` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 650 | 125,647 | `174604de` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
+| `ipfs_datasets_py` | 41,246 |
+| `problems` | 11,055 |
 | `Silmaril` | 8,813 |
-| `YesMetaZFC` | 6,678 |
-| `problems` | 5,085 |
+| `YesMetaZFC` | 6,508 |
 | `References` | 4,713 |
 | `GRWTSK` | 3,961 |
 | `ConstructibleBridge` | 2,228 |
-| `SetTheory` | 1,726 |
-| `Logic` | 1,550 |
+| `MathGenome` | 1,854 |
+| `SetTheory` | 1,734 |
+| `Logic` | 1,555 |
 | `Forcing` | 1,091 |
-| `notes` | 1,005 |
+| `library` | 994 |
 | `OpenTuring` | 990 |
 | `formal-papers` | 982 |
+| `notes` | 913 |
+| `ModelTheory` | 854 |
 | `MeyerGeneralProblem` | 834 |
-| `ModelTheory` | 822 |
 | `VaughtConjecture` | 729 |
-| `library` | 709 |
 | `QML` | 690 |
 | `FormalSystem` | 665 |
-| `LeanPool` | 651 |
-| `Tengoku` | 594 |
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/Logic/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/ChainConnected.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/Logic/ChainConnected.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Embedding/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/Logic/Embedding/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Encodable/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/Logic/Encodable/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/Logic/Equiv/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/BitFlip.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/Logic/Equiv/BitFlip.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/Fin/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/Logic/Equiv/Fin/Basic.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/Fin/ProdFin.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/Logic/Equiv/Fin/ProdFin.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/Fin/Rotate.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/Logic/Equiv/Fin/Rotate.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/List.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/Logic/Equiv/List.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/Option.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/Logic/Equiv/Option.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/Logic/Equiv/PartialEquiv.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/Logic/Equiv/PartialEquiv.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/AutomatedReasoning/DifferenceLogic.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/AutomatedReasoning/DifferenceLogic.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Logic/ArithmeticProofSystemsPfProvesIffPolyEq.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Logic/ArithmeticProofSystemsPfProvesIffPolyEq.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Logic/AssociativeNormalModalLogicAk2IsLeast.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Logic/AssociativeNormalModalLogicAk2IsLeast.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Logic/AssociativeNormalModalLogicEffectiveEquivalence.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Logic/AssociativeNormalModalLogicEffectiveEquivalence.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Logic/AssociativeNormalModalLogicIsAssociativeNormalIff.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Logic/AssociativeNormalModalLogicIsAssociativeNormalIff.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Logic/AssociativeNormalModalLogicLogicDecidableIff.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Logic/AssociativeNormalModalLogicLogicDecidableIff.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Logic/AssociativeNormalModalLogicPowersetUnionFrameIsAssociative.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Logic/AssociativeNormalModalLogicPowersetUnionFrameIsAssociative.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Logic/BDDRelationalProduct.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Logic/BDDRelationalProduct.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Logic/CTLStarModelChecking.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Logic/CTLStarModelChecking.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Logic/ClockRegions.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Logic/ClockRegions.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Logic/DPLLFuelSuffices.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Logic/DPLLFuelSuffices.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Logic/DefiniteStableModel.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Logic/DefiniteStableModel.lean)

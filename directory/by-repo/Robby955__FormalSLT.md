@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `1f0d416bdd6ea207f545003816b4a4da8e118720`
 - **Formal Proof Files:** `713` (out of `1,010` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Robby955__FormalSLT.jsonl.gz` (9.4 KB)
-- **Upstream Git Size:** `42.09 MB` | **Stars:** `38` | **License:** `MIT`
+- **Upstream Git Size:** `42.09 MB` | **Stars:** `39` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.32.2` | **Last Pushed:** `2026-12-29T18:47:36Z`
 - **Notes:** Machine-checked statistical learning theory in Lean 4 (empirical-Bernstein, PAC-Bayes, Rademacher/VC, Dudley chaining).
 

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `111` (out of `166` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kbuzzard__ClassFieldTheory.jsonl.gz` (2.0 KB)
 - **Upstream Git Size:** `2.65 MB` | **Stars:** `18` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-01T07:56:47Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2027-01-01T08:02:48Z`
 - **Notes:** Clay Summer School Lean 4 formalization of Class Field Theory.
 
 ## Agent Commands

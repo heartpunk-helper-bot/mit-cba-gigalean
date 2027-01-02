@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `692c9889ecc496da52cdeedc5632a2b9b8463e84`
 - **Formal Proof Files:** `5,739` (out of `76,097` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/kim-em__hex-dev.jsonl.gz` (61.1 KB)
-- **Upstream Git Size:** `6.61 GB` | **Stars:** `26` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-29T11:22:31Z`
+- **Upstream Git Size:** `6.61 GB` | **Stars:** `25` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-01T11:22:47Z`
 - **Notes:** Development monorepo for Hex: verified computational algebra in Lean 4 (Scott Morrison / Lean FRO).
 
 ## Agent Commands

@@ -2,69 +2,69 @@
 
 Shannon entropy, coding theory, mechanism design, Nash equilibria, and consumer duality.
 
-- **Total Formal Files:** `56,752`
-- **Contributing Repositories:** `1089`
+- **Total Formal Files:** `62,080`
+- **Contributing Repositories:** `1162`
 - **CLI Search:** `python3 scripts/gigalean.py search "<query>" --domain information-game-theory`
 
 ## Contributing Repositories
 | Repository | Files in Domain | Total Repo Files | Pinned Head |
 |---|---:|---:|---|
-| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 3,754 | 74,857 | `59c15124` |
-| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 3,534 | 456,414 | `92cce024` |
+| [`facebookresearch/atlas-lean`](../by-repo/facebookresearch__atlas-lean.md) | 6,240 | 116,469 | `97ec02d0` |
+| [`Stratum-Research-Group/0.LeanMathlibs_proofed`](../by-repo/Stratum-Research-Group__0.LeanMathlibs_proofed.md) | 3,932 | 506,739 | `48482e06` |
 | [`crowdsharp/slices`](../by-repo/crowdsharp__slices.md) | 3,155 | 95,637 | `9a9dc14e` |
 | [`AxiomMath/CFSG`](../by-repo/AxiomMath__CFSG.md) | 2,318 | 228,491 | `a41915e0` |
-| [`supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies`](../by-repo/supermaxlol__Lean-verified-equilibrium-existence-for-interest-free-ownership-economies.md) | 2,188 | 2,350 | `ee2526d9` |
-| [`h-lu/three-dimensional-stlc-finite-jets`](../by-repo/h-lu__three-dimensional-stlc-finite-jets.md) | 1,842 | 1,973 | `abd0f13c` |
+| [`supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies`](../by-repo/supermaxlol__Lean-verified-equilibrium-existence-for-interest-free-ownership-economies.md) | 2,203 | 2,366 | `33a4da36` |
+| [`h-lu/three-dimensional-stlc-finite-jets`](../by-repo/h-lu__three-dimensional-stlc-finite-jets.md) | 1,842 | 1,973 | `75647264` |
 | [`veryshyjelly/lean4game`](../by-repo/veryshyjelly__lean4game.md) | 1,318 | 1,951 | `b967b672` |
-| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 1,080 | 83,435 | `fa286995` |
+| [`hiloopai/silmaril-lean`](../by-repo/hiloopai__silmaril-lean.md) | 1,080 | 83,441 | `27113b69` |
 | [`LeanEconomics/LeanMicroeconomics`](../by-repo/LeanEconomics__LeanMicroeconomics.md) | 1,052 | 3,649 | `8b7adbcb` |
-| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 987 | 43,617 | `829bf655` |
-| [`Corrram/leanify`](../by-repo/Corrram__leanify.md) | 955 | 41,638 | `490e74f3` |
+| [`google-deepmind/formal-papers`](../by-repo/google-deepmind__formal-papers.md) | 987 | 43,617 | `8391c739` |
+| [`Corrram/leanify`](../by-repo/Corrram__leanify.md) | 951 | 41,675 | `2490fcd3` |
+| [`elazarg/GameTheory`](../by-repo/elazarg__GameTheory.md) | 845 | 1,368 | `c797e9bc` |
 | [`deletfsi/c94-online-bin-packing`](../by-repo/deletfsi__c94-online-bin-packing.md) | 842 | 842 | `9f1db7bd` |
 | [`humanfia/math`](../by-repo/humanfia__math.md) | 819 | 337,495 | `aabc7405` |
-| [`elazarg/GameTheory`](../by-repo/elazarg__GameTheory.md) | 807 | 1,247 | `a17db707` |
 | [`anadim/information-theory`](../by-repo/anadim__information-theory.md) | 791 | 847 | `afdd40a1` |
-| [`mathdiscoveries/run-game-on-the-integers`](../by-repo/mathdiscoveries__run-game-on-the-integers.md) | 730 | 735 | `d3648abf` |
-| [`tomato414941/truth-mines`](../by-repo/tomato414941__truth-mines.md) | 722 | 23,481 | `1fb24174` |
-| [`AxelHu/math-research`](../by-repo/AxelHu__math-research.md) | 641 | 11,592 | `7407c6b0` |
-| [`cslib-community/cslib-frontier`](../by-repo/cslib-community__cslib-frontier.md) | 627 | 29,085 | `c123fffb` |
+| [`tomato414941/truth-mines`](../by-repo/tomato414941__truth-mines.md) | 741 | 24,445 | `6a257152` |
+| [`mathdiscoveries/run-game-on-the-integers`](../by-repo/mathdiscoveries__run-game-on-the-integers.md) | 730 | 735 | `41272dc3` |
+| [`AxelHu/math-research`](../by-repo/AxelHu__math-research.md) | 672 | 14,287 | `03cdba07` |
 | [`tokengr1nder/LevineHatGame`](../by-repo/tokengr1nder__LevineHatGame.md) | 617 | 628 | `5e672526` |
+| [`LeanPool/lean-pool`](../by-repo/LeanPool__lean-pool.md) | 591 | 125,647 | `174604de` |
 
 ## Top Auto-Classified Subareas
 | Subarea / Package | Files |
 |---|---:|
-| `library` | 4,375 |
-| `formal` | 3,263 |
+| `library` | 6,836 |
+| `formal` | 3,280 |
 | `CFSG` | 2,329 |
-| `formalization` | 2,135 |
-| `Game` | 1,870 |
-| `InformationTheory` | 1,683 |
-| `GameTheory` | 1,532 |
+| `formalization` | 2,141 |
+| `Game` | 1,939 |
+| `InformationTheory` | 1,724 |
 | `ha` | 1,418 |
 | `games` | 1,309 |
-| `openai-math` | 1,211 |
-| `tests` | 1,131 |
+| `paper:openai-math` | 1,205 |
+| `GameTheory` | 1,161 |
+| `tests` | 1,137 |
 | `Silmaril` | 993 |
 | `formal-papers` | 987 |
-| `Root` | 883 |
+| `Root` | 912 |
+| `TruthMines` | 741 |
 | `RunGameZ` | 729 |
-| `TruthMines` | 722 |
-| `LeanPool` | 675 |
 | `deletion-channel` | 626 |
 | `Hat720` | 589 |
-| `proofs` | 528 |
+| `proofs` | 539 |
+| `vendor` | 530 |
 
 ## Sample Indexed Modules
 
-- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Budget.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/ConsumerTheoryDuality/Budget.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Duality.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/ConsumerTheoryDuality/Duality.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Expenditure.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/ConsumerTheoryDuality/Expenditure.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/IndirectUtility.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/ConsumerTheoryDuality/IndirectUtility.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Marshallian.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/ConsumerTheoryDuality/Marshallian.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Roy.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/ConsumerTheoryDuality/Roy.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Shephard.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/ConsumerTheoryDuality/Shephard.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/ConsumerTheoryDuality/Slutsky.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/ConsumerTheoryDuality/Slutsky.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/GameTheory/Bimatrix/Approximate.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/GameTheory/Bimatrix/Approximate.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/GameTheory/Bimatrix/Sampling.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/GameTheory/Bimatrix/Sampling.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/GameTheory/Congestion.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/GameTheory/Congestion.lean)
-- [`TauCetiProject/TauCeti` `TauCeti/GameTheory/Cooperative/Balanced.lean`](https://github.com/TauCetiProject/TauCeti/blob/e2c8ac2987a2e87e2003d6742532d36824f7ad20/TauCeti/GameTheory/Cooperative/Balanced.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Motifs/ChaosGameBalls.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Bioinformatics/Motifs/ChaosGameBalls.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Motifs/ChaosGameRepresentation.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Bioinformatics/Motifs/ChaosGameRepresentation.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Bioinformatics/Motifs/ProteinChaosGame.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Bioinformatics/Motifs/ProteinChaosGame.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/BinaryReedMullerParameters.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/BinaryReedMullerParameters.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/BinaryReedSolomonImage.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/BinaryReedSolomonImage.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/CyclicReedSolomon.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/CyclicReedSolomon.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/FixedVariableReedMullerRate.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/FixedVariableReedMullerRate.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/FoldedReedSolomon.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/FoldedReedSolomon.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/FullLengthReedSolomonDual.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/FullLengthReedSolomonDual.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/GeneralizedReedSolomon.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/GeneralizedReedSolomon.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/GenericReedSolomon.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/GenericReedSolomon.lean)
+- [`facebookresearch/atlas-lean` `library/CSLibExt/Coding/HammingSyndromeBitCost.lean`](https://github.com/facebookresearch/atlas-lean/blob/97ec02d03393309886ba140f7e76d8f2a7438b6f/library/CSLibExt/Coding/HammingSyndromeBitCost.lean)

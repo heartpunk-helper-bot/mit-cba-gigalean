@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `2191c80dff3bf15501a1430d231eed6b457243fd`
 - **Formal Proof Files:** `925` (out of `1,156` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/facebookresearch__ProvenChance.jsonl.gz` (10.6 KB)
-- **Upstream Git Size:** `11.52 MB` | **Stars:** `5` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `11.52 MB` | **Stars:** `8` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-23T01:19:51Z`
 - **Notes:** Auto-discovered via Lean Zulip (#Project announcements).
 

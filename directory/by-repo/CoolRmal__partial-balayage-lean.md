@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `308` (out of `337` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/CoolRmal__partial-balayage-lean.jsonl.gz` (4.0 KB)
 - **Upstream Git Size:** `3.63 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-01T13:39:20Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2027-01-01T13:30:42Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Two partial balayage principles for weak-type estimates.
 
 ## Agent Commands

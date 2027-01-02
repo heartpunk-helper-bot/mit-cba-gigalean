@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/TOTOGT/geometry
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `aeb87dbe68b1a26af9078128a06875dcc1ad8623`
-- **Formal Proof Files:** `245` (out of `4,061` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `cba6b7b8bbcb13740676e7c3c96e0f26824881e9`
+- **Formal Proof Files:** `245` (out of `4,089` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TOTOGT__geometry.jsonl.gz` (4.6 KB)
-- **Upstream Git Size:** `114.59 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-29T15:27:24Z`
+- **Upstream Git Size:** `114.63 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0` | **Last Pushed:** `2026-12-30T23:24:17Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -59,21 +59,21 @@ python3 scripts/gigalean.py fetch TOTOGT/geometry --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`Ch19MultistabilityAlgebra.lean`](https://github.com/TOTOGT/geometry/blob/aeb87dbe68b1a26af9078128a06875dcc1ad8623/Ch19MultistabilityAlgebra.lean)
-- `algebra`: [`book24/ReyeAlgebra.lean`](https://github.com/TOTOGT/geometry/blob/aeb87dbe68b1a26af9078128a06875dcc1ad8623/book24/ReyeAlgebra.lean)
-- `analysis`: [`Orthogenesis/Spectral/SpectralReach.lean`](https://github.com/TOTOGT/geometry/blob/aeb87dbe68b1a26af9078128a06875dcc1ad8623/Orthogenesis/Spectral/SpectralReach.lean)
-- `analysis`: [`book14/HardyWright.lean`](https://github.com/TOTOGT/geometry/blob/aeb87dbe68b1a26af9078128a06875dcc1ad8623/book14/HardyWright.lean)
-- `analysis`: [`book24/SpectralDiagonalBound.lean`](https://github.com/TOTOGT/geometry/blob/aeb87dbe68b1a26af9078128a06875dcc1ad8623/book24/SpectralDiagonalBound.lean)
-- `combinatorics`: [`Orthogenesis/Architecture/AcousticLattice.lean`](https://github.com/TOTOGT/geometry/blob/aeb87dbe68b1a26af9078128a06875dcc1ad8623/Orthogenesis/Architecture/AcousticLattice.lean)
-- `combinatorics`: [`Orthogenesis/Architecture/MagneticLattice.lean`](https://github.com/TOTOGT/geometry/blob/aeb87dbe68b1a26af9078128a06875dcc1ad8623/Orthogenesis/Architecture/MagneticLattice.lean)
-- `combinatorics`: [`Orthogenesis/Architecture/SeismicLattice.lean`](https://github.com/TOTOGT/geometry/blob/aeb87dbe68b1a26af9078128a06875dcc1ad8623/Orthogenesis/Architecture/SeismicLattice.lean)
-- `computer-science-verification`: [`Orthogenesis/Verification/SorryFree.lean`](https://github.com/TOTOGT/geometry/blob/aeb87dbe68b1a26af9078128a06875dcc1ad8623/Orthogenesis/Verification/SorryFree.lean)
-- `geometry-topology`: [`AMonster/GenerativeWeave.lean`](https://github.com/TOTOGT/geometry/blob/aeb87dbe68b1a26af9078128a06875dcc1ad8623/AMonster/GenerativeWeave.lean)
-- `geometry-topology`: [`AMonster/dm3_operators.lean`](https://github.com/TOTOGT/geometry/blob/aeb87dbe68b1a26af9078128a06875dcc1ad8623/AMonster/dm3_operators.lean)
-- `geometry-topology`: [`BioSwarmCheck.lean`](https://github.com/TOTOGT/geometry/blob/aeb87dbe68b1a26af9078128a06875dcc1ad8623/BioSwarmCheck.lean)
-- `information-game-theory`: [`Orthogenesis/Entropy/EntropyChecks.lean`](https://github.com/TOTOGT/geometry/blob/aeb87dbe68b1a26af9078128a06875dcc1ad8623/Orthogenesis/Entropy/EntropyChecks.lean)
-- `linear-representation`: [`Orthogenesis/Matrix/CajueiroPrinciple.lean`](https://github.com/TOTOGT/geometry/blob/aeb87dbe68b1a26af9078128a06875dcc1ad8623/Orthogenesis/Matrix/CajueiroPrinciple.lean)
-- `linear-representation`: [`Orthogenesis/Matrix/GenerativeMatrix.lean`](https://github.com/TOTOGT/geometry/blob/aeb87dbe68b1a26af9078128a06875dcc1ad8623/Orthogenesis/Matrix/GenerativeMatrix.lean)
-- `linear-representation`: [`book24/MatricesDet.lean`](https://github.com/TOTOGT/geometry/blob/aeb87dbe68b1a26af9078128a06875dcc1ad8623/book24/MatricesDet.lean)
-- `measure-dynamics`: [`Orthogenesis/Bifurcation/AllostaticFold.lean`](https://github.com/TOTOGT/geometry/blob/aeb87dbe68b1a26af9078128a06875dcc1ad8623/Orthogenesis/Bifurcation/AllostaticFold.lean)
-- `measure-dynamics`: [`Orthogenesis/Bifurcation/BifurcationDiscriminator.lean`](https://github.com/TOTOGT/geometry/blob/aeb87dbe68b1a26af9078128a06875dcc1ad8623/Orthogenesis/Bifurcation/BifurcationDiscriminator.lean)
+- `algebra`: [`Ch19MultistabilityAlgebra.lean`](https://github.com/TOTOGT/geometry/blob/cba6b7b8bbcb13740676e7c3c96e0f26824881e9/Ch19MultistabilityAlgebra.lean)
+- `algebra`: [`book24/ReyeAlgebra.lean`](https://github.com/TOTOGT/geometry/blob/cba6b7b8bbcb13740676e7c3c96e0f26824881e9/book24/ReyeAlgebra.lean)
+- `analysis`: [`Orthogenesis/Spectral/SpectralReach.lean`](https://github.com/TOTOGT/geometry/blob/cba6b7b8bbcb13740676e7c3c96e0f26824881e9/Orthogenesis/Spectral/SpectralReach.lean)
+- `analysis`: [`book14/HardyWright.lean`](https://github.com/TOTOGT/geometry/blob/cba6b7b8bbcb13740676e7c3c96e0f26824881e9/book14/HardyWright.lean)
+- `analysis`: [`book24/SpectralDiagonalBound.lean`](https://github.com/TOTOGT/geometry/blob/cba6b7b8bbcb13740676e7c3c96e0f26824881e9/book24/SpectralDiagonalBound.lean)
+- `combinatorics`: [`Orthogenesis/Architecture/AcousticLattice.lean`](https://github.com/TOTOGT/geometry/blob/cba6b7b8bbcb13740676e7c3c96e0f26824881e9/Orthogenesis/Architecture/AcousticLattice.lean)
+- `combinatorics`: [`Orthogenesis/Architecture/MagneticLattice.lean`](https://github.com/TOTOGT/geometry/blob/cba6b7b8bbcb13740676e7c3c96e0f26824881e9/Orthogenesis/Architecture/MagneticLattice.lean)
+- `combinatorics`: [`Orthogenesis/Architecture/SeismicLattice.lean`](https://github.com/TOTOGT/geometry/blob/cba6b7b8bbcb13740676e7c3c96e0f26824881e9/Orthogenesis/Architecture/SeismicLattice.lean)
+- `computer-science-verification`: [`Orthogenesis/Verification/SorryFree.lean`](https://github.com/TOTOGT/geometry/blob/cba6b7b8bbcb13740676e7c3c96e0f26824881e9/Orthogenesis/Verification/SorryFree.lean)
+- `geometry-topology`: [`AMonster/GenerativeWeave.lean`](https://github.com/TOTOGT/geometry/blob/cba6b7b8bbcb13740676e7c3c96e0f26824881e9/AMonster/GenerativeWeave.lean)
+- `geometry-topology`: [`AMonster/dm3_operators.lean`](https://github.com/TOTOGT/geometry/blob/cba6b7b8bbcb13740676e7c3c96e0f26824881e9/AMonster/dm3_operators.lean)
+- `geometry-topology`: [`BioSwarmCheck.lean`](https://github.com/TOTOGT/geometry/blob/cba6b7b8bbcb13740676e7c3c96e0f26824881e9/BioSwarmCheck.lean)
+- `information-game-theory`: [`Orthogenesis/Entropy/EntropyChecks.lean`](https://github.com/TOTOGT/geometry/blob/cba6b7b8bbcb13740676e7c3c96e0f26824881e9/Orthogenesis/Entropy/EntropyChecks.lean)
+- `linear-representation`: [`Orthogenesis/Matrix/CajueiroPrinciple.lean`](https://github.com/TOTOGT/geometry/blob/cba6b7b8bbcb13740676e7c3c96e0f26824881e9/Orthogenesis/Matrix/CajueiroPrinciple.lean)
+- `linear-representation`: [`Orthogenesis/Matrix/GenerativeMatrix.lean`](https://github.com/TOTOGT/geometry/blob/cba6b7b8bbcb13740676e7c3c96e0f26824881e9/Orthogenesis/Matrix/GenerativeMatrix.lean)
+- `linear-representation`: [`book24/MatricesDet.lean`](https://github.com/TOTOGT/geometry/blob/cba6b7b8bbcb13740676e7c3c96e0f26824881e9/book24/MatricesDet.lean)
+- `measure-dynamics`: [`Orthogenesis/Bifurcation/AllostaticFold.lean`](https://github.com/TOTOGT/geometry/blob/cba6b7b8bbcb13740676e7c3c96e0f26824881e9/Orthogenesis/Bifurcation/AllostaticFold.lean)
+- `measure-dynamics`: [`Orthogenesis/Bifurcation/BifurcationDiscriminator.lean`](https://github.com/TOTOGT/geometry/blob/cba6b7b8bbcb13740676e7c3c96e0f26824881e9/Orthogenesis/Bifurcation/BifurcationDiscriminator.lean)

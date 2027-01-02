@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `95b398e52f8bc0f4726fe198d181cb44c53c4f16`
 - **Formal Proof Files:** `481` (out of `1,188` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/TitiSkywalker__AutoSpec.jsonl.gz` (6.2 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.28 MB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T04:00:05Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

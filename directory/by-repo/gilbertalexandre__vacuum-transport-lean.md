@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5971f0e874c723db083a595bc65a599ef4817275`
 - **Formal Proof Files:** `471` (out of `491` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gilbertalexandre__vacuum-transport-lean.jsonl.gz` (5.7 KB)
-- **Upstream Git Size:** `1.75 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T14:46:24Z`
+- **Upstream Git Size:** `1.76 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T01:26:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — VacuumTransport.
 
 ## Agent Commands

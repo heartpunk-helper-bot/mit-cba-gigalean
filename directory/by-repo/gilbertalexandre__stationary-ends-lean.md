@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `3678fc5c60c77f75a50a502f1b2bf0ca61263b09`
 - **Formal Proof Files:** `1,219` (out of `1,239` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gilbertalexandre__stationary-ends-lean.jsonl.gz` (13.6 KB)
-- **Upstream Git Size:** `3.84 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-20T15:53:52Z`
+- **Upstream Git Size:** `3.85 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T01:02:23Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — StationaryEnds.
 
 ## Agent Commands

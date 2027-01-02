@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/irinayar/MyPseudotopology-Lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f4f7a0770c950b71e81fd96cb1a0563c27f902c8`
-- **Formal Proof Files:** `1,394` (out of `3,090` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/irinayar__MyPseudotopology-Lean.jsonl.gz` (12.5 KB)
-- **Upstream Git Size:** `11.11 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-30T00:49:14Z`
+- **Pinned Commit (`main`):** `044a15a2081a5a285142feb80cde17db07019b09`
+- **Formal Proof Files:** `1,523` (out of `3,946` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/irinayar__MyPseudotopology-Lean.jsonl.gz` (13.8 KB)
+- **Upstream Git Size:** `34.96 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-02T01:04:18Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,12 +18,12 @@ python3 scripts/gigalean.py fetch irinayar/MyPseudotopology-Lean --dest .cache/c
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 853 |
-| [`number-theory`](../by-domain/number-theory.md) | 502 |
+| [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 908 |
+| [`number-theory`](../by-domain/number-theory.md) | 574 |
 | [`algebra`](../by-domain/algebra.md) | 20 |
 | [`combinatorics`](../by-domain/combinatorics.md) | 7 |
+| [`geometry-topology`](../by-domain/geometry-topology.md) | 4 |
 | [`analysis`](../by-domain/analysis.md) | 3 |
-| [`geometry-topology`](../by-domain/geometry-topology.md) | 2 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 2 |
 | [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 2 |
 | [`logic-foundations`](../by-domain/logic-foundations.md) | 1 |
@@ -33,17 +33,18 @@ python3 scripts/gigalean.py fetch irinayar/MyPseudotopology-Lean --dest .cache/c
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `LeanCheck` | 843 |
-| `number-theory` | `LeanCheck` | 502 |
+| `tactics-meta-infrastructure` | `LeanCheck` | 897 |
+| `number-theory` | `LeanCheck` | 574 |
 | `algebra` | `LeanCheck` | 20 |
 | `combinatorics` | `LeanCheck` | 7 |
+| `geometry-topology` | `LeanCheck` | 4 |
 | `tactics-meta-infrastructure` | `scratch` | 4 |
 | `analysis` | `LeanCheck` | 3 |
 | `tactics-meta-infrastructure` | `Root` | 2 |
-| `geometry-topology` | `LeanCheck` | 2 |
 | `theoretical-physics-quantum-gravity` | `LeanCheck` | 2 |
 | `hardware-circuits-zk` | `LeanCheck` | 2 |
 | `tactics-meta-infrastructure` | `PVGfive_supplement` | 2 |
+| `tactics-meta-infrastructure` | `CoreflectionPGone_supplement` | 1 |
 | `optimization-numerical` | `LeanCheck` | 1 |
 | `logic-foundations` | `LeanCheck` | 1 |
 | `tensors-ml-gpu` | `LeanCheck` | 1 |
@@ -52,21 +53,21 @@ python3 scripts/gigalean.py fetch irinayar/MyPseudotopology-Lean --dest .cache/c
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`LeanCheck/ChainFieldUniversal.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/f4f7a0770c950b71e81fd96cb1a0563c27f902c8/LeanCheck/ChainFieldUniversal.lean)
-- `algebra`: [`LeanCheck/PGFourAllGroups.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/f4f7a0770c950b71e81fd96cb1a0563c27f902c8/LeanCheck/PGFourAllGroups.lean)
-- `algebra`: [`LeanCheck/PGFourSubgroupIdeal.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/f4f7a0770c950b71e81fd96cb1a0563c27f902c8/LeanCheck/PGFourSubgroupIdeal.lean)
-- `analysis`: [`LeanCheck/PGSevenBanach.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/f4f7a0770c950b71e81fd96cb1a0563c27f902c8/LeanCheck/PGSevenBanach.lean)
-- `analysis`: [`LeanCheck/PGSevenBanachAxioms.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/f4f7a0770c950b71e81fd96cb1a0563c27f902c8/LeanCheck/PGSevenBanachAxioms.lean)
-- `analysis`: [`LeanCheck/PGSixSemigroup.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/f4f7a0770c950b71e81fd96cb1a0563c27f902c8/LeanCheck/PGSixSemigroup.lean)
-- `combinatorics`: [`LeanCheck/PGEightGapGraph.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/f4f7a0770c950b71e81fd96cb1a0563c27f902c8/LeanCheck/PGEightGapGraph.lean)
-- `combinatorics`: [`LeanCheck/PGEightGapGraphAxioms.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/f4f7a0770c950b71e81fd96cb1a0563c27f902c8/LeanCheck/PGEightGapGraphAxioms.lean)
-- `combinatorics`: [`LeanCheck/PGEightGapGraphClique.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/f4f7a0770c950b71e81fd96cb1a0563c27f902c8/LeanCheck/PGEightGapGraphClique.lean)
-- `geometry-topology`: [`LeanCheck/PGFiveNonMetric.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/f4f7a0770c950b71e81fd96cb1a0563c27f902c8/LeanCheck/PGFiveNonMetric.lean)
-- `geometry-topology`: [`LeanCheck/PGSixMetric.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/f4f7a0770c950b71e81fd96cb1a0563c27f902c8/LeanCheck/PGSixMetric.lean)
-- `hardware-circuits-zk`: [`LeanCheck/TwoPrimesCircuit.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/f4f7a0770c950b71e81fd96cb1a0563c27f902c8/LeanCheck/TwoPrimesCircuit.lean)
-- `hardware-circuits-zk`: [`LeanCheck/TwoPrimesCircuitQ.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/f4f7a0770c950b71e81fd96cb1a0563c27f902c8/LeanCheck/TwoPrimesCircuitQ.lean)
-- `logic-foundations`: [`LeanCheck/PGThreeZFC.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/f4f7a0770c950b71e81fd96cb1a0563c27f902c8/LeanCheck/PGThreeZFC.lean)
-- `number-theory`: [`LeanCheck/ChainPell.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/f4f7a0770c950b71e81fd96cb1a0563c27f902c8/LeanCheck/ChainPell.lean)
-- `number-theory`: [`LeanCheck/ChainTopZeta.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/f4f7a0770c950b71e81fd96cb1a0563c27f902c8/LeanCheck/ChainTopZeta.lean)
-- `number-theory`: [`LeanCheck/DD3GenOnePrime.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/f4f7a0770c950b71e81fd96cb1a0563c27f902c8/LeanCheck/DD3GenOnePrime.lean)
-- `optimization-numerical`: [`LeanCheck/PGFourMinimax.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/f4f7a0770c950b71e81fd96cb1a0563c27f902c8/LeanCheck/PGFourMinimax.lean)
+- `algebra`: [`LeanCheck/ChainFieldUniversal.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/044a15a2081a5a285142feb80cde17db07019b09/LeanCheck/ChainFieldUniversal.lean)
+- `algebra`: [`LeanCheck/PGFourAllGroups.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/044a15a2081a5a285142feb80cde17db07019b09/LeanCheck/PGFourAllGroups.lean)
+- `algebra`: [`LeanCheck/PGFourSubgroupIdeal.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/044a15a2081a5a285142feb80cde17db07019b09/LeanCheck/PGFourSubgroupIdeal.lean)
+- `analysis`: [`LeanCheck/PGSevenBanach.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/044a15a2081a5a285142feb80cde17db07019b09/LeanCheck/PGSevenBanach.lean)
+- `analysis`: [`LeanCheck/PGSevenBanachAxioms.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/044a15a2081a5a285142feb80cde17db07019b09/LeanCheck/PGSevenBanachAxioms.lean)
+- `analysis`: [`LeanCheck/PGSixSemigroup.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/044a15a2081a5a285142feb80cde17db07019b09/LeanCheck/PGSixSemigroup.lean)
+- `combinatorics`: [`LeanCheck/PGEightGapGraph.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/044a15a2081a5a285142feb80cde17db07019b09/LeanCheck/PGEightGapGraph.lean)
+- `combinatorics`: [`LeanCheck/PGEightGapGraphAxioms.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/044a15a2081a5a285142feb80cde17db07019b09/LeanCheck/PGEightGapGraphAxioms.lean)
+- `combinatorics`: [`LeanCheck/PGEightGapGraphClique.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/044a15a2081a5a285142feb80cde17db07019b09/LeanCheck/PGEightGapGraphClique.lean)
+- `geometry-topology`: [`LeanCheck/PGFiveNonMetric.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/044a15a2081a5a285142feb80cde17db07019b09/LeanCheck/PGFiveNonMetric.lean)
+- `geometry-topology`: [`LeanCheck/PGNineWeightedMetric.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/044a15a2081a5a285142feb80cde17db07019b09/LeanCheck/PGNineWeightedMetric.lean)
+- `geometry-topology`: [`LeanCheck/PGNineWeightedMetricAxioms.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/044a15a2081a5a285142feb80cde17db07019b09/LeanCheck/PGNineWeightedMetricAxioms.lean)
+- `hardware-circuits-zk`: [`LeanCheck/TwoPrimesCircuit.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/044a15a2081a5a285142feb80cde17db07019b09/LeanCheck/TwoPrimesCircuit.lean)
+- `hardware-circuits-zk`: [`LeanCheck/TwoPrimesCircuitQ.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/044a15a2081a5a285142feb80cde17db07019b09/LeanCheck/TwoPrimesCircuitQ.lean)
+- `logic-foundations`: [`LeanCheck/PGThreeZFC.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/044a15a2081a5a285142feb80cde17db07019b09/LeanCheck/PGThreeZFC.lean)
+- `number-theory`: [`LeanCheck/ChainPell.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/044a15a2081a5a285142feb80cde17db07019b09/LeanCheck/ChainPell.lean)
+- `number-theory`: [`LeanCheck/ChainTopZeta.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/044a15a2081a5a285142feb80cde17db07019b09/LeanCheck/ChainTopZeta.lean)
+- `number-theory`: [`LeanCheck/DD3GenOnePrime.lean`](https://github.com/irinayar/MyPseudotopology-Lean/blob/044a15a2081a5a285142feb80cde17db07019b09/LeanCheck/DD3GenOnePrime.lean)

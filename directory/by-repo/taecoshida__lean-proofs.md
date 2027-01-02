@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `98f62ba729ab26ae601b9d91b8ba8b816223e2cd`
 - **Formal Proof Files:** `666` (out of `830` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/taecoshida__lean-proofs.jsonl.gz` (8.7 KB)
-- **Upstream Git Size:** `3.54 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T22:07:18Z`
+- **Upstream Git Size:** `4.37 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T01:10:42Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Exact extremal heights of integer kernels under Kronecker products.
 
 ## Agent Commands
