@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alpalbayrak91-boop__rota-basis-rank3-palomar.jsonl.gz` (217 B)
 - **Upstream Git Size:** `40.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-16T11:43:29Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-01T18:18:52Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Rota's Basis Conjecture for Matroids of Rank at Most 3 (Chan 1995).
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `3` (out of `11` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AlexxRussell__erdos-436-parts-ii-palomar.jsonl.gz` (190 B)
 - **Upstream Git Size:** `30.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-21T08:04:15Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-29T18:03:11Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Finiteness and positive natural density for three consecutive odd-power residues (Erdős Problem #436, Part (ii)).
 
 ## Agent Commands

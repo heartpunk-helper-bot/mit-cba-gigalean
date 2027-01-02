@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Viking78Bot__erdos-647-cunningham-lean4.jsonl.gz` (220 B)
 - **Upstream Git Size:** `43.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-15T08:11:49Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T12:37:31Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 647: 360-Divisibility and Simultaneous Cunningham Prime-Quadruple Restriction.
 
 ## Agent Commands

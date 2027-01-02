@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/tristanbuckmaster/navier-stokes
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ad53419de079eb8f95f60313473374624a348546`
-- **Formal Proof Files:** `2,271` (out of `2,285` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `bde3c3d81e8cf2a571cc29e90fab9d3b3231607e`
+- **Formal Proof Files:** `2,271` (out of `2,439` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tristanbuckmaster__navier-stokes.jsonl.gz` (22.6 KB)
-- **Upstream Git Size:** `9.10 MB` | **Stars:** `504` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-11-20T13:33:18Z`
+- **Upstream Git Size:** `15.22 MB` | **Stars:** `504` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-01T17:22:54Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch tristanbuckmaster/navier-stokes --dest .cache/
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/Breakdown/Base/Framework.lean`](https://github.com/tristanbuckmaster/navier-stokes/blob/ad53419de079eb8f95f60313473374624a348546/lean/Breakdown/Base/Framework.lean)
-- `tactics-meta-infrastructure`: [`lean/Breakdown/Base/Realization.lean`](https://github.com/tristanbuckmaster/navier-stokes/blob/ad53419de079eb8f95f60313473374624a348546/lean/Breakdown/Base/Realization.lean)
-- `tactics-meta-infrastructure`: [`lean/Breakdown/CellReduction/AdjointAssembly.lean`](https://github.com/tristanbuckmaster/navier-stokes/blob/ad53419de079eb8f95f60313473374624a348546/lean/Breakdown/CellReduction/AdjointAssembly.lean)
+- `tactics-meta-infrastructure`: [`lean/Breakdown/Base/Framework.lean`](https://github.com/tristanbuckmaster/navier-stokes/blob/bde3c3d81e8cf2a571cc29e90fab9d3b3231607e/lean/Breakdown/Base/Framework.lean)
+- `tactics-meta-infrastructure`: [`lean/Breakdown/Base/Realization.lean`](https://github.com/tristanbuckmaster/navier-stokes/blob/bde3c3d81e8cf2a571cc29e90fab9d3b3231607e/lean/Breakdown/Base/Realization.lean)
+- `tactics-meta-infrastructure`: [`lean/Breakdown/CellReduction/AdjointAssembly.lean`](https://github.com/tristanbuckmaster/navier-stokes/blob/bde3c3d81e8cf2a571cc29e90fab9d3b3231607e/lean/Breakdown/CellReduction/AdjointAssembly.lean)

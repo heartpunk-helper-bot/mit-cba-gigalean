@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b4e041eaba0ced0ab21d300166cb428fb4644253`
 - **Formal Proof Files:** `3` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/j-mayoral__mastermind-refinement-types.jsonl.gz` (196 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `19.77 MB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-06-04T17:36:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

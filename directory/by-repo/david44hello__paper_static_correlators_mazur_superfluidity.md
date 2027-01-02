@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `64` (out of `113` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_static_correlators_mazur_superfluidity.jsonl.gz` (862 B)
 - **Upstream Git Size:** `3.54 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T23:44:13Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:52:59Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Static upper bounds on the superfluid stiffness and the Drude weight.
 
 ## Agent Commands

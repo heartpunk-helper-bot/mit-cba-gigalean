@@ -5,7 +5,7 @@
 - **Pinned Commit (`master`):** `446a9bc2ccd71550996dfc94e10f336896dbc8a2`
 - **Formal Proof Files:** `23` (out of `138` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/hrishioa__tao-formalization-hank.jsonl.gz` (471 B)
-- **Upstream Git Size:** `157.0 KB` | **Stars:** `9` | **License:** `Unknown`
+- **Upstream Git Size:** `157.0 KB` | **Stars:** `10` | **License:** `Unknown`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-03-10T13:42:47Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 

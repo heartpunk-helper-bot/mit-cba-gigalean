@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `5` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tunaovul__balandraud-addition-palomar.jsonl.gz` (218 B)
 - **Upstream Git Size:** `48.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-15T23:18:16Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T09:47:39Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Balandraud's addition theorem for subset sums in Z/pZ.
 
 ## Agent Commands

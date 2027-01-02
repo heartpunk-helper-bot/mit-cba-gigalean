@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `e548b49359887f6d5c653df4e5008970a97cffee`
 - **Formal Proof Files:** `7` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alpalbayrak91-boop__mms-quadratic-palomar.jsonl.gz` (253 B)
-- **Upstream Git Size:** `54.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-06T03:25:08Z`
+- **Upstream Git Size:** `55.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-01T14:40:24Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Manickam-Miklos-Singhi Conjecture for n >= 8k^2 (Chowdhury-Sarkis-Shahriari 2014).
 
 ## Agent Commands

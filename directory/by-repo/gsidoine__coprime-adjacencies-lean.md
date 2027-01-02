@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c8010f0908b00c902cbd7a1292e0c51bea408c0e`
 - **Formal Proof Files:** `5` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gsidoine__coprime-adjacencies-lean.jsonl.gz` (213 B)
-- **Upstream Git Size:** `96.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-09T09:59:21Z`
+- **Upstream Git Size:** `103.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T16:50:35Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Minimum Number of Coprime Adjacencies in a Permutation.
 
 ## Agent Commands

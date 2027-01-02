@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `365a4a86b91c701877127d5fac4a03ad37e814f3`
 - **Formal Proof Files:** `6` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__hodge-diagnostic.jsonl.gz` (233 B)
-- **Upstream Git Size:** `47.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T22:09:48Z`
+- **Upstream Git Size:** `48.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T07:15:21Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

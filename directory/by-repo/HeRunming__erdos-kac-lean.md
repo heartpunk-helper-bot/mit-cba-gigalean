@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/HeRunming__erdos-kac-lean.jsonl.gz` (214 B)
 - **Upstream Git Size:** `59.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-01T19:42:30Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T19:24:53Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős–Kac theorem.
 
 ## Agent Commands

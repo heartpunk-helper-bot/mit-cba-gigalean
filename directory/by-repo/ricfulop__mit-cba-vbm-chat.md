@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/ricfulop/mit-cba-vbm-chat
 - **Tier:** [`mit-cba`](../by-tier/mit-cba.md) | **Trust:** `community` (`user_keyword`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `eeb48af97f1c5ae205400ae25275a1dbd4700353`
-- **Formal Proof Files:** `9` (out of `154` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `f67b442bd9dffb4dd496932b31181d63980c78e0`
+- **Formal Proof Files:** `9` (out of `162` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ricfulop__mit-cba-vbm-chat.jsonl.gz` (293 B)
-- **Upstream Git Size:** `7.58 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T21:19:04Z`
+- **Upstream Git Size:** `8.01 MB` | **Stars:** `1` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T23:31:19Z`
 - **Notes:** Auto-discovered MIT CBA Lean 4 repository under ricfulop.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch ricfulop/mit-cba-vbm-chat --dest .cache/checko
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`demo/vbm-chat/lean/VbmChat.lean`](https://github.com/ricfulop/mit-cba-vbm-chat/blob/eeb48af97f1c5ae205400ae25275a1dbd4700353/demo/vbm-chat/lean/VbmChat.lean)
-- `theoretical-physics-quantum-gravity`: [`demo/vbm-chat/lean/VbmChat/Verifier.lean`](https://github.com/ricfulop/mit-cba-vbm-chat/blob/eeb48af97f1c5ae205400ae25275a1dbd4700353/demo/vbm-chat/lean/VbmChat/Verifier.lean)
-- `theoretical-physics-quantum-gravity`: [`inference/dev8/lean/VbmV8.lean`](https://github.com/ricfulop/mit-cba-vbm-chat/blob/eeb48af97f1c5ae205400ae25275a1dbd4700353/inference/dev8/lean/VbmV8.lean)
+- `theoretical-physics-quantum-gravity`: [`demo/vbm-chat/lean/VbmChat.lean`](https://github.com/ricfulop/mit-cba-vbm-chat/blob/f67b442bd9dffb4dd496932b31181d63980c78e0/demo/vbm-chat/lean/VbmChat.lean)
+- `theoretical-physics-quantum-gravity`: [`demo/vbm-chat/lean/VbmChat/Verifier.lean`](https://github.com/ricfulop/mit-cba-vbm-chat/blob/f67b442bd9dffb4dd496932b31181d63980c78e0/demo/vbm-chat/lean/VbmChat/Verifier.lean)
+- `theoretical-physics-quantum-gravity`: [`inference/dev8/lean/VbmV8.lean`](https://github.com/ricfulop/mit-cba-vbm-chat/blob/f67b442bd9dffb4dd496932b31181d63980c78e0/inference/dev8/lean/VbmV8.lean)

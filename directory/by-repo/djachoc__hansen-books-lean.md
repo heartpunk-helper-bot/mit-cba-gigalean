@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `a920850281fbd3e97a2247ef4154d177c08cbbf8`
 - **Formal Proof Files:** `1,165` (out of `5,658` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/djachoc__hansen-books-lean.jsonl.gz` (14.4 KB)
-- **Upstream Git Size:** `18.31 MB` | **Stars:** `9` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `18.31 MB` | **Stars:** `10` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-25T15:40:44Z`
 - **Notes:** 1,000+ Lean 4 proofs and knowledge graph formalizing classic mathematics and econometrics/science textbooks.
 

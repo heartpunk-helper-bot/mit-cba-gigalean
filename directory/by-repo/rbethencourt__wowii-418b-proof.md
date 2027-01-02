@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/rbethencourt/wowii-418b-proof
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `dfb137bf1997e9b6ba1ee612df46cea4e6fb566d`
-- **Formal Proof Files:** `5` (out of `25` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `a1948e8f68cc254d235da070d287ed9cf933e682`
+- **Formal Proof Files:** `5` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rbethencourt__wowii-418b-proof.jsonl.gz` (228 B)
-- **Upstream Git Size:** `39.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-12T13:34:00Z`
+- **Upstream Git Size:** `40.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-30T13:39:25Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Proof of Written on the Wall II, Conjecture 418b.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch rbethencourt/wowii-418b-proof --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/rbethencourt/wowii-418b-proof/blob/dfb137bf1997e9b6ba1ee612df46cea4e6fb566d/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/rbethencourt/wowii-418b-proof/blob/dfb137bf1997e9b6ba1ee612df46cea4e6fb566d/Solution.lean)
-- `theoretical-physics-quantum-gravity`: [`WOWII418b.lean`](https://github.com/rbethencourt/wowii-418b-proof/blob/dfb137bf1997e9b6ba1ee612df46cea4e6fb566d/WOWII418b.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/rbethencourt/wowii-418b-proof/blob/a1948e8f68cc254d235da070d287ed9cf933e682/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`Solution.lean`](https://github.com/rbethencourt/wowii-418b-proof/blob/a1948e8f68cc254d235da070d287ed9cf933e682/Solution.lean)
+- `theoretical-physics-quantum-gravity`: [`WOWII418b.lean`](https://github.com/rbethencourt/wowii-418b-proof/blob/a1948e8f68cc254d235da070d287ed9cf933e682/WOWII418b.lean)

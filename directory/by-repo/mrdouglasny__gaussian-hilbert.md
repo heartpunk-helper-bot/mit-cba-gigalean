@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4d055b0bf3722c73bd6c327eeabd8a8a72ab4c7e`
 - **Formal Proof Files:** `7` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mrdouglasny__gaussian-hilbert.jsonl.gz` (278 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `222.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0` | **Last Pushed:** `2026-06-05T23:17:27Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

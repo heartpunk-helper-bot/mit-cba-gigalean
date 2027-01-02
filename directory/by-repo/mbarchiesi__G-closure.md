@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `156` (out of `181` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mbarchiesi__G-closure.jsonl.gz` (2.2 KB)
 - **Upstream Git Size:** `1.68 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T12:46:41Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T02:38:53Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Local Character of G-Closure for Nonconvex Integral Functionals.
 
 ## Agent Commands

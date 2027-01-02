@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/docxology/template_active_inference
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `72e68a5b9f9b6954363d4aa92986b87b4bb1e812`
-- **Formal Proof Files:** `6` (out of `699` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `b78bf3680149dc4ed8244a816c36bb9b999bf60d`
+- **Formal Proof Files:** `6` (out of `705` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/docxology__template_active_inference.jsonl.gz` (260 B)
-- **Upstream Git Size:** `71.54 MB` | **Stars:** `3` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T18:50:22Z`
+- **Upstream Git Size:** `76.72 MB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T12:04:42Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch docxology/template_active_inference --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/TemplateActiveInference.lean`](https://github.com/docxology/template_active_inference/blob/72e68a5b9f9b6954363d4aa92986b87b4bb1e812/lean/TemplateActiveInference.lean)
-- `tactics-meta-infrastructure`: [`lean/TemplateActiveInference/BernoulliToy.lean`](https://github.com/docxology/template_active_inference/blob/72e68a5b9f9b6954363d4aa92986b87b4bb1e812/lean/TemplateActiveInference/BernoulliToy.lean)
-- `tactics-meta-infrastructure`: [`lean/TemplateActiveInference/EFEDecomposition.lean`](https://github.com/docxology/template_active_inference/blob/72e68a5b9f9b6954363d4aa92986b87b4bb1e812/lean/TemplateActiveInference/EFEDecomposition.lean)
+- `tactics-meta-infrastructure`: [`lean/TemplateActiveInference.lean`](https://github.com/docxology/template_active_inference/blob/b78bf3680149dc4ed8244a816c36bb9b999bf60d/lean/TemplateActiveInference.lean)
+- `tactics-meta-infrastructure`: [`lean/TemplateActiveInference/BernoulliToy.lean`](https://github.com/docxology/template_active_inference/blob/b78bf3680149dc4ed8244a816c36bb9b999bf60d/lean/TemplateActiveInference/BernoulliToy.lean)
+- `tactics-meta-infrastructure`: [`lean/TemplateActiveInference/EFEDecomposition.lean`](https://github.com/docxology/template_active_inference/blob/b78bf3680149dc4ed8244a816c36bb9b999bf60d/lean/TemplateActiveInference/EFEDecomposition.lean)

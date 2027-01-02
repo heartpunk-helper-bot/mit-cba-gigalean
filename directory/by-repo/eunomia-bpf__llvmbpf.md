@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `58` (out of `111` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/eunomia-bpf__llvmbpf.jsonl.gz` (815 B)
 - **Upstream Git Size:** `961.0 KB` | **Stars:** `155` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T19:52:42Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T23:41:30Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

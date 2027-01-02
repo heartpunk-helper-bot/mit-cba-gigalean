@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/lychrel-base10-4run
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b9b52a9cc21655f59ae1a54dfced48fa816fe5a4`
-- **Formal Proof Files:** `11` (out of `38` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `923a9a14883eee156e8796ed5e57dec9637b4127`
+- **Formal Proof Files:** `11` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__lychrel-base10-4run.jsonl.gz` (320 B)
 - **Upstream Git Size:** `535.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T09:49:36Z`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/lychrel-base10-4run --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/mathdiscoveries/lychrel-base10-4run/blob/b9b52a9cc21655f59ae1a54dfced48fa816fe5a4/Challenge.lean)
-- `tactics-meta-infrastructure`: [`LychrelBase10NoGo.lean`](https://github.com/mathdiscoveries/lychrel-base10-4run/blob/b9b52a9cc21655f59ae1a54dfced48fa816fe5a4/LychrelBase10NoGo.lean)
-- `tactics-meta-infrastructure`: [`LychrelBase10NoGo/AllWidthObstruction.lean`](https://github.com/mathdiscoveries/lychrel-base10-4run/blob/b9b52a9cc21655f59ae1a54dfced48fa816fe5a4/LychrelBase10NoGo/AllWidthObstruction.lean)
+- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/mathdiscoveries/lychrel-base10-4run/blob/923a9a14883eee156e8796ed5e57dec9637b4127/Challenge.lean)
+- `tactics-meta-infrastructure`: [`LychrelBase10NoGo.lean`](https://github.com/mathdiscoveries/lychrel-base10-4run/blob/923a9a14883eee156e8796ed5e57dec9637b4127/LychrelBase10NoGo.lean)
+- `tactics-meta-infrastructure`: [`LychrelBase10NoGo/AllWidthObstruction.lean`](https://github.com/mathdiscoveries/lychrel-base10-4run/blob/923a9a14883eee156e8796ed5e57dec9637b4127/LychrelBase10NoGo/AllWidthObstruction.lean)

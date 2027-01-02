@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `9b3584844bbac040e3cfcf15f3bb628f88843e6f`
 - **Formal Proof Files:** `94` (out of `327` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/danielpuri1901__erdos-lean-formalization.jsonl.gz` (1.1 KB)
-- **Upstream Git Size:** `8.20 MB` | **Stars:** `1` | **License:** `MIT`
+- **Upstream Git Size:** `8.21 MB` | **Stars:** `1` | **License:** `MIT`
 - **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2026-12-29T23:49:32Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

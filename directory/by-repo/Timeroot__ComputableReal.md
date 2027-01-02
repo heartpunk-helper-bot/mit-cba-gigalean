@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `61221e0d67648119919bc51b27e693766f48c791`
 - **Formal Proof Files:** `13` (out of `18` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Timeroot__ComputableReal.jsonl.gz` (302 B)
-- **Upstream Git Size:** `217.0 KB` | **Stars:** `56` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `217.0 KB` | **Stars:** `55` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.17.0-rc1` | **Last Pushed:** `2025-07-06T19:37:14Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 

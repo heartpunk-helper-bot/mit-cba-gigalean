@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `305f4dd5aefb91be2c429b79129a14da20619eac`
 - **Formal Proof Files:** `3` (out of `9` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gleachkr__lean-automation-showcase.jsonl.gz` (202 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `14.0 KB` | **Stars:** `2` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2025-07-14T15:38:20Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

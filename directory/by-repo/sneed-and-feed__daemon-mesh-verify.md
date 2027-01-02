@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sneed-and-feed/daemon-mesh-verify
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c7a5e8b9ff8e66992f062ff7721360ca29dd16b1`
-- **Formal Proof Files:** `16` (out of `161` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `b07ad48f5fb249d207e105b00b14f15ba169290e`
+- **Formal Proof Files:** `16` (out of `164` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sneed-and-feed__daemon-mesh-verify.jsonl.gz` (382 B)
-- **Upstream Git Size:** `3.62 MB` | **Stars:** `2` | **License:** `CC0-1.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T07:34:12Z`
+- **Upstream Git Size:** `3.80 MB` | **Stars:** `2` | **License:** `CC0-1.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-31T19:23:04Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch sneed-and-feed/daemon-mesh-verify --dest .cach
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/DaemonSpec.lean`](https://github.com/sneed-and-feed/daemon-mesh-verify/blob/c7a5e8b9ff8e66992f062ff7721360ca29dd16b1/lean/DaemonSpec.lean)
-- `tactics-meta-infrastructure`: [`lean/DaemonSpec/Capability.lean`](https://github.com/sneed-and-feed/daemon-mesh-verify/blob/c7a5e8b9ff8e66992f062ff7721360ca29dd16b1/lean/DaemonSpec/Capability.lean)
-- `tactics-meta-infrastructure`: [`lean/DaemonSpec/CoPresenceDAG.lean`](https://github.com/sneed-and-feed/daemon-mesh-verify/blob/c7a5e8b9ff8e66992f062ff7721360ca29dd16b1/lean/DaemonSpec/CoPresenceDAG.lean)
+- `tactics-meta-infrastructure`: [`lean/DaemonSpec.lean`](https://github.com/sneed-and-feed/daemon-mesh-verify/blob/b07ad48f5fb249d207e105b00b14f15ba169290e/lean/DaemonSpec.lean)
+- `tactics-meta-infrastructure`: [`lean/DaemonSpec/Capability.lean`](https://github.com/sneed-and-feed/daemon-mesh-verify/blob/b07ad48f5fb249d207e105b00b14f15ba169290e/lean/DaemonSpec/Capability.lean)
+- `tactics-meta-infrastructure`: [`lean/DaemonSpec/CoPresenceDAG.lean`](https://github.com/sneed-and-feed/daemon-mesh-verify/blob/b07ad48f5fb249d207e105b00b14f15ba169290e/lean/DaemonSpec/CoPresenceDAG.lean)

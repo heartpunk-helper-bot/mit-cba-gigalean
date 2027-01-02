@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `6bd83c2069c20b41c6fde5a3c51f7f7ce41dba20`
 - **Formal Proof Files:** `7` (out of `28` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Varshavia__erdos947-1190-mirsky-newman.jsonl.gz` (246 B)
-- **Upstream Git Size:** `55.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-01T23:52:22Z`
+- **Upstream Git Size:** `59.0 KB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T23:39:20Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Mirsky–Newman: no exact covering system with distinct moduli (Erdős problems 947 and 1190).
 
 ## Agent Commands

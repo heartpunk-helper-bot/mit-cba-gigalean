@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/facebookresearch/lean_kernel_verify
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`org_lean`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3aba26b59027acf05c30f4a9c7447b715a56500d`
+- **Pinned Commit (`main`):** `f6a51da963bf39ab51428a9dbb6ca72f2ed7e1a4`
 - **Formal Proof Files:** `39` (out of `386` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/facebookresearch__lean_kernel_verify.jsonl.gz` (597 B)
-- **Upstream Git Size:** `9.90 MB` | **Stars:** `32` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T20:36:27Z`
+- **Upstream Git Size:** `9.99 MB` | **Stars:** `33` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-31T19:43:17Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch facebookresearch/lean_kernel_verify --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/KV.lean`](https://github.com/facebookresearch/lean_kernel_verify/blob/3aba26b59027acf05c30f4a9c7447b715a56500d/lean/KV.lean)
-- `tactics-meta-infrastructure`: [`lean/KV/BV.lean`](https://github.com/facebookresearch/lean_kernel_verify/blob/3aba26b59027acf05c30f4a9c7447b715a56500d/lean/KV/BV.lean)
-- `tactics-meta-infrastructure`: [`lean/KV/Check.lean`](https://github.com/facebookresearch/lean_kernel_verify/blob/3aba26b59027acf05c30f4a9c7447b715a56500d/lean/KV/Check.lean)
+- `tactics-meta-infrastructure`: [`lean/KV.lean`](https://github.com/facebookresearch/lean_kernel_verify/blob/f6a51da963bf39ab51428a9dbb6ca72f2ed7e1a4/lean/KV.lean)
+- `tactics-meta-infrastructure`: [`lean/KV/BV.lean`](https://github.com/facebookresearch/lean_kernel_verify/blob/f6a51da963bf39ab51428a9dbb6ca72f2ed7e1a4/lean/KV/BV.lean)
+- `tactics-meta-infrastructure`: [`lean/KV/Check.lean`](https://github.com/facebookresearch/lean_kernel_verify/blob/f6a51da963bf39ab51428a9dbb6ca72f2ed7e1a4/lean/KV/Check.lean)

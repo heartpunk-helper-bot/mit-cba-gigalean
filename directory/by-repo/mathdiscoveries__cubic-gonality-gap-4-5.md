@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/cubic-gonality-gap-4-5
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `7106c38a998250a56cd83a450aed441068410af6`
-- **Formal Proof Files:** `13` (out of `38` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `2defb2197e4ed7ffd84828da0f61437e13eb610c`
+- **Formal Proof Files:** `13` (out of `39` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__cubic-gonality-gap-4-5.jsonl.gz` (308 B)
 - **Upstream Git Size:** `283.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-28T03:34:30Z`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/cubic-gonality-gap-4-5 --dest 
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/cubic-gonality-gap-4-5/blob/7106c38a998250a56cd83a450aed441068410af6/Challenge.lean)
-- `combinatorics`: [`CubicGonalityGap45.lean`](https://github.com/mathdiscoveries/cubic-gonality-gap-4-5/blob/7106c38a998250a56cd83a450aed441068410af6/CubicGonalityGap45.lean)
-- `combinatorics`: [`CubicGonalityGap45/ChainLower.lean`](https://github.com/mathdiscoveries/cubic-gonality-gap-4-5/blob/7106c38a998250a56cd83a450aed441068410af6/CubicGonalityGap45/ChainLower.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/cubic-gonality-gap-4-5/blob/2defb2197e4ed7ffd84828da0f61437e13eb610c/Challenge.lean)
+- `combinatorics`: [`CubicGonalityGap45.lean`](https://github.com/mathdiscoveries/cubic-gonality-gap-4-5/blob/2defb2197e4ed7ffd84828da0f61437e13eb610c/CubicGonalityGap45.lean)
+- `combinatorics`: [`CubicGonalityGap45/ChainLower.lean`](https://github.com/mathdiscoveries/cubic-gonality-gap-4-5/blob/2defb2197e4ed7ffd84828da0f61437e13eb610c/CubicGonalityGap45/ChainLower.lean)

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/SalRS042/Transmon-Cubits
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f27fa043a740199500f637dad9eeb86797285c13`
+- **Pinned Commit (`main`):** `424827b2c9b85840c44edff83e47b12488d289b1`
 - **Formal Proof Files:** `3` (out of `10` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/SalRS042__Transmon-Cubits.jsonl.gz` (256 B)
-- **Upstream Git Size:** `1.08 MB` | **Stars:** `1` | **License:** `GPL-3.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T23:18:00Z`
+- **Upstream Git Size:** `1.26 MB` | **Stars:** `1` | **License:** `GPL-3.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-02T00:33:53Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -31,6 +31,6 @@ python3 scripts/gigalean.py fetch SalRS042/Transmon-Cubits --dest .cache/checkou
 
 ## Sample Module Links (Pinned SHA)
 
-- `geometry-topology`: [`Fundamental_State.lean`](https://github.com/SalRS042/Transmon-Cubits/blob/f27fa043a740199500f637dad9eeb86797285c13/Fundamental_State.lean)
-- `quantum-computation-info`: [`Autovalors_Energia.lean`](https://github.com/SalRS042/Transmon-Cubits/blob/f27fa043a740199500f637dad9eeb86797285c13/Autovalors_Energia.lean)
-- `theoretical-physics-quantum-gravity`: [`Hamiltonian_And_Operators.lean`](https://github.com/SalRS042/Transmon-Cubits/blob/f27fa043a740199500f637dad9eeb86797285c13/Hamiltonian_And_Operators.lean)
+- `geometry-topology`: [`Fundamental_State.lean`](https://github.com/SalRS042/Transmon-Cubits/blob/424827b2c9b85840c44edff83e47b12488d289b1/Fundamental_State.lean)
+- `quantum-computation-info`: [`Autovalors_Energia.lean`](https://github.com/SalRS042/Transmon-Cubits/blob/424827b2c9b85840c44edff83e47b12488d289b1/Autovalors_Energia.lean)
+- `theoretical-physics-quantum-gravity`: [`Hamiltonian_And_Operators.lean`](https://github.com/SalRS042/Transmon-Cubits/blob/424827b2c9b85840c44edff83e47b12488d289b1/Hamiltonian_And_Operators.lean)

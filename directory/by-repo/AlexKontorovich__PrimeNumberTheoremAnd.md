@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `c4281119245aeadd5ee226e42d6e4235ae966830`
 - **Formal Proof Files:** `19` (out of `62` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/AlexKontorovich__PrimeNumberTheoremAnd.jsonl.gz` (513 B)
-- **Upstream Git Size:** `9.88 MB` | **Stars:** `362` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `9.88 MB` | **Stars:** `361` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-22T16:10:53Z`
 - **Notes:** Prime Number Theorem and analytic number theory blueprint in Lean 4.
 

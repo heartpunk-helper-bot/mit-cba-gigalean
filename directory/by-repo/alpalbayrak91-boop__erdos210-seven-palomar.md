@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alpalbayrak91-boop__erdos210-seven-palomar.jsonl.gz` (255 B)
 - **Upstream Git Size:** `43.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-06T03:25:04Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-01T23:49:33Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 210 at seven points: f(7) = 3.
 
 ## Agent Commands

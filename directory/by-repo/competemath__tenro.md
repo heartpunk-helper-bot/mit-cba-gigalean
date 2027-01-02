@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/competemath/tenro
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `d1a9b9c7292d8f50d06d943f98c1edb11a5db30a`
-- **Formal Proof Files:** `53` (out of `289` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `4d929c12305a2d5468a8f5a1437f1090f8a6391a`
+- **Formal Proof Files:** `53` (out of `297` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/competemath__tenro.jsonl.gz` (863 B)
-- **Upstream Git Size:** `1021.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-29T19:30:29Z`
+- **Upstream Git Size:** `1022.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0-rc2` | **Last Pushed:** `2026-12-30T09:59:10Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,6 +32,6 @@ python3 scripts/gigalean.py fetch competemath/tenro --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Tenro.lean`](https://github.com/competemath/tenro/blob/d1a9b9c7292d8f50d06d943f98c1edb11a5db30a/Tenro.lean)
-- `formalized-papers-general`: [`Tenro/Bridge/GaussOdd.lean`](https://github.com/competemath/tenro/blob/d1a9b9c7292d8f50d06d943f98c1edb11a5db30a/Tenro/Bridge/GaussOdd.lean)
-- `formalized-papers-general`: [`Tenro/Seed/Gauss.lean`](https://github.com/competemath/tenro/blob/d1a9b9c7292d8f50d06d943f98c1edb11a5db30a/Tenro/Seed/Gauss.lean)
+- `formalized-papers-general`: [`Tenro.lean`](https://github.com/competemath/tenro/blob/4d929c12305a2d5468a8f5a1437f1090f8a6391a/Tenro.lean)
+- `formalized-papers-general`: [`Tenro/Bridge/GaussOdd.lean`](https://github.com/competemath/tenro/blob/4d929c12305a2d5468a8f5a1437f1090f8a6391a/Tenro/Bridge/GaussOdd.lean)
+- `formalized-papers-general`: [`Tenro/Seed/Gauss.lean`](https://github.com/competemath/tenro/blob/4d929c12305a2d5468a8f5a1437f1090f8a6391a/Tenro/Seed/Gauss.lean)

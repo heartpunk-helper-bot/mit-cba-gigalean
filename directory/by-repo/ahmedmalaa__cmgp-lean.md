@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `18` (out of `41` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ahmedmalaa__cmgp-lean.jsonl.gz` (415 B)
 - **Upstream Git Size:** `316.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-29T20:15:50Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T03:34:28Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Risk-based empirical Bayes for multi-task Gaussian process causal inference: risk identity, regularization, balancing, P.
 
 ## Agent Commands

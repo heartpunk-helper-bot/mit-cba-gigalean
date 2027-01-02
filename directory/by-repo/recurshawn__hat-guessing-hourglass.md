@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `c851d44490bbcac681e102e3ca9b4018cf9856c9`
 - **Formal Proof Files:** `4` (out of `27` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/recurshawn__hat-guessing-hourglass.jsonl.gz` (206 B)
-- **Upstream Git Size:** `40.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-16T09:32:23Z`
+- **Upstream Git Size:** `44.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2027-01-01T13:34:26Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The proper hat guessing number of the hourglass is 6.
 
 ## Agent Commands

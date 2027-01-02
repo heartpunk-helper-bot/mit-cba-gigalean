@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/patators-commits/nikiforov-blowup-one-third
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `4e18c80c7c6cadd82ed574e38d66dfec2b570589`
+- **Pinned Commit (`main`):** `f88c10399f122d64ef9bb9a561ab393351b3dff8`
 - **Formal Proof Files:** `9` (out of `31` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/patators-commits__nikiforov-blowup-one-third.jsonl.gz` (284 B)
 - **Upstream Git Size:** `111.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch patators-commits/nikiforov-blowup-one-third --
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/patators-commits/nikiforov-blowup-one-third/blob/4e18c80c7c6cadd82ed574e38d66dfec2b570589/Challenge.lean)
-- `combinatorics`: [`NikiforovBlowupOneThird.lean`](https://github.com/patators-commits/nikiforov-blowup-one-third/blob/4e18c80c7c6cadd82ed574e38d66dfec2b570589/NikiforovBlowupOneThird.lean)
-- `combinatorics`: [`NikiforovBlowupOneThird/CoreIteration.lean`](https://github.com/patators-commits/nikiforov-blowup-one-third/blob/4e18c80c7c6cadd82ed574e38d66dfec2b570589/NikiforovBlowupOneThird/CoreIteration.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/patators-commits/nikiforov-blowup-one-third/blob/f88c10399f122d64ef9bb9a561ab393351b3dff8/Challenge.lean)
+- `combinatorics`: [`NikiforovBlowupOneThird.lean`](https://github.com/patators-commits/nikiforov-blowup-one-third/blob/f88c10399f122d64ef9bb9a561ab393351b3dff8/NikiforovBlowupOneThird.lean)
+- `combinatorics`: [`NikiforovBlowupOneThird/CoreIteration.lean`](https://github.com/patators-commits/nikiforov-blowup-one-third/blob/f88c10399f122d64ef9bb9a561ab393351b3dff8/NikiforovBlowupOneThird/CoreIteration.lean)

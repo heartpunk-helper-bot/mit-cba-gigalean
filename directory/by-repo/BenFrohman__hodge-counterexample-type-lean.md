@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5ae38aca1fe3d32c657dd6ceb766ba9f26218fea`
 - **Formal Proof Files:** `4` (out of `62` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__hodge-counterexample-type-lean.jsonl.gz` (215 B)
-- **Upstream Git Size:** `350.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2026-12-29T04:17:14Z`
+- **Upstream Git Size:** `351.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.22.0` | **Last Pushed:** `2027-01-01T07:15:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

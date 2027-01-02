@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/abdulrahimiqbal/dkq-odd-girth
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `0e5fff6cdcb5990d65d34578b5af8cd3e3d531d0`
+- **Pinned Commit (`main`):** `683f5bf5b86c263cb3e233c92fa6145dc6858683`
 - **Formal Proof Files:** `11` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/abdulrahimiqbal__dkq-odd-girth.jsonl.gz` (318 B)
 - **Upstream Git Size:** `584.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch abdulrahimiqbal/dkq-odd-girth --dest .cache/ch
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/abdulrahimiqbal/dkq-odd-girth/blob/0e5fff6cdcb5990d65d34578b5af8cd3e3d531d0/Challenge.lean)
-- `combinatorics`: [`CheckAxioms.lean`](https://github.com/abdulrahimiqbal/dkq-odd-girth/blob/0e5fff6cdcb5990d65d34578b5af8cd3e3d531d0/CheckAxioms.lean)
-- `combinatorics`: [`DkqOddGirth.lean`](https://github.com/abdulrahimiqbal/dkq-odd-girth/blob/0e5fff6cdcb5990d65d34578b5af8cd3e3d531d0/DkqOddGirth.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/abdulrahimiqbal/dkq-odd-girth/blob/683f5bf5b86c263cb3e233c92fa6145dc6858683/Challenge.lean)
+- `combinatorics`: [`CheckAxioms.lean`](https://github.com/abdulrahimiqbal/dkq-odd-girth/blob/683f5bf5b86c263cb3e233c92fa6145dc6858683/CheckAxioms.lean)
+- `combinatorics`: [`DkqOddGirth.lean`](https://github.com/abdulrahimiqbal/dkq-odd-girth/blob/683f5bf5b86c263cb3e233c92fa6145dc6858683/DkqOddGirth.lean)

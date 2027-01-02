@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `375e5a1c19920db0aea809a9e05ab834a63ca532`
 - **Formal Proof Files:** `14` (out of `43` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/NyxFoundation__consensus-ffi-poc.jsonl.gz` (340 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `379.0 KB` | **Stars:** `3` | **License:** `MIT`
+- **Lean Toolchain:** `leanprover/lean4:v4.28.0-rc1` | **Last Pushed:** `2026-06-27T11:02:08Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

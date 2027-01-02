@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/jimjamzola/RH-Alpoge-Reconstruction
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `b6fa76932ecbdb97216662b1343b04ca12c718bb`
-- **Formal Proof Files:** `32` (out of `531` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `5a1c8fc60d165107d316b6b0f95f64005f663e3e`
+- **Formal Proof Files:** `32` (out of `537` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/jimjamzola__RH-Alpoge-Reconstruction.jsonl.gz` (808 B)
-- **Upstream Git Size:** `96.11 MB` | **Stars:** `446` | **License:** `CC-BY-4.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T17:17:04Z`
+- **Upstream Git Size:** `155.13 MB` | **Stars:** `446` | **License:** `CC-BY-4.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.33.1` | **Last Pushed:** `2027-01-01T09:33:08Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch jimjamzola/RH-Alpoge-Reconstruction --dest .ca
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`audit/adelic_period_filtration/PeriodSpan.lean`](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/b6fa76932ecbdb97216662b1343b04ca12c718bb/audit/adelic_period_filtration/PeriodSpan.lean)
-- `tactics-meta-infrastructure`: [`audit/frame_rank_refinement/FrameRank.lean`](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/b6fa76932ecbdb97216662b1343b04ca12c718bb/audit/frame_rank_refinement/FrameRank.lean)
-- `tactics-meta-infrastructure`: [`audit/full_interval_slopes/FullInterval.lean`](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/b6fa76932ecbdb97216662b1343b04ca12c718bb/audit/full_interval_slopes/FullInterval.lean)
+- `tactics-meta-infrastructure`: [`audit/adelic_period_filtration/PeriodSpan.lean`](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/5a1c8fc60d165107d316b6b0f95f64005f663e3e/audit/adelic_period_filtration/PeriodSpan.lean)
+- `tactics-meta-infrastructure`: [`audit/frame_rank_refinement/FrameRank.lean`](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/5a1c8fc60d165107d316b6b0f95f64005f663e3e/audit/frame_rank_refinement/FrameRank.lean)
+- `tactics-meta-infrastructure`: [`audit/full_interval_slopes/FullInterval.lean`](https://github.com/jimjamzola/RH-Alpoge-Reconstruction/blob/5a1c8fc60d165107d316b6b0f95f64005f663e3e/audit/full_interval_slopes/FullInterval.lean)

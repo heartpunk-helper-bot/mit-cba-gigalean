@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `98e4d3a6730adff2608dee5c23701f6da65f6e12`
 - **Formal Proof Files:** `15` (out of `33` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/spacelibres__STKCraft-MathLib4.jsonl.gz` (370 B)
-- **Upstream Git Size:** `210.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `218.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T23:57:11Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 

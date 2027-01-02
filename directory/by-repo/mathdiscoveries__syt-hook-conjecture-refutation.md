@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/syt-hook-conjecture-refutation
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `27537ed64c9fe448c0bf5d8de80c3ae0439fbed9`
+- **Pinned Commit (`main`):** `6b17507f44ec028d99fd05e3f8139cfee846053a`
 - **Formal Proof Files:** `66` (out of `111` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__syt-hook-conjecture-refutation.jsonl.gz` (741 B)
-- **Upstream Git Size:** `1002.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-27T10:01:45Z`
+- **Upstream Git Size:** `1.00 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T22:22:33Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Refutation of Erickson et al. (JCTA 2025) Standard Young Tableau Reconstruction Conjecture 7.2 for Every k >= 8, General.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/syt-hook-conjecture-refutation
 
 ## Sample Module Links (Pinned SHA)
 
-- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/syt-hook-conjecture-refutation/blob/27537ed64c9fe448c0bf5d8de80c3ae0439fbed9/Challenge.lean)
-- `tensors-ml-gpu`: [`Solution.lean`](https://github.com/mathdiscoveries/syt-hook-conjecture-refutation/blob/27537ed64c9fe448c0bf5d8de80c3ae0439fbed9/Solution.lean)
-- `tensors-ml-gpu`: [`SytHookConjectureRefutation.lean`](https://github.com/mathdiscoveries/syt-hook-conjecture-refutation/blob/27537ed64c9fe448c0bf5d8de80c3ae0439fbed9/SytHookConjectureRefutation.lean)
+- `tensors-ml-gpu`: [`Challenge.lean`](https://github.com/mathdiscoveries/syt-hook-conjecture-refutation/blob/6b17507f44ec028d99fd05e3f8139cfee846053a/Challenge.lean)
+- `tensors-ml-gpu`: [`Solution.lean`](https://github.com/mathdiscoveries/syt-hook-conjecture-refutation/blob/6b17507f44ec028d99fd05e3f8139cfee846053a/Solution.lean)
+- `tensors-ml-gpu`: [`SytHookConjectureRefutation.lean`](https://github.com/mathdiscoveries/syt-hook-conjecture-refutation/blob/6b17507f44ec028d99fd05e3f8139cfee846053a/SytHookConjectureRefutation.lean)

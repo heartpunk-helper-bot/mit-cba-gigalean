@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `15` (out of `49` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__EllipticCurve_3936b1.jsonl.gz` (391 B)
 - **Upstream Git Size:** `266.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2026-12-29T09:01:54Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.26.0` | **Last Pushed:** `2027-01-01T07:15:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

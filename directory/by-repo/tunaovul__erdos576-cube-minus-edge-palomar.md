@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `8` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tunaovul__erdos576-cube-minus-edge-palomar.jsonl.gz` (265 B)
 - **Upstream Git Size:** `44.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T19:26:08Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T00:47:36Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Turán number of the cube minus an edge (Erdős Problem 576, variant).
 
 ## Agent Commands

@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sirdarckcat/sirdarckcat.github.io
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`master`):** `83e748a07a02aa67d8b83491b42d0029ad57499c`
-- **Formal Proof Files:** `217` (out of `4,509` total files; `truncated: false`)
+- **Pinned Commit (`master`):** `83784fb8357b29f4aaad3eead1ad27e3ff44cb58`
+- **Formal Proof Files:** `217` (out of `4,520` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/sirdarckcat__sirdarckcat.github.io.jsonl.gz` (2.2 KB)
-- **Upstream Git Size:** `70.01 MB` | **Stars:** `32` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:15:28Z`
+- **Upstream Git Size:** `70.96 MB` | **Stars:** `32` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-01T23:02:44Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -27,6 +27,6 @@ python3 scripts/gigalean.py fetch sirdarckcat/sirdarckcat.github.io --dest .cach
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`goldbach/lean/GoldbachGaps.lean`](https://github.com/sirdarckcat/sirdarckcat.github.io/blob/83e748a07a02aa67d8b83491b42d0029ad57499c/goldbach/lean/GoldbachGaps.lean)
-- `tactics-meta-infrastructure`: [`goldbach/lean/GoldbachGaps/Basic.lean`](https://github.com/sirdarckcat/sirdarckcat.github.io/blob/83e748a07a02aa67d8b83491b42d0029ad57499c/goldbach/lean/GoldbachGaps/Basic.lean)
-- `tactics-meta-infrastructure`: [`goldbach/lean/GoldbachGaps/BitSieve.lean`](https://github.com/sirdarckcat/sirdarckcat.github.io/blob/83e748a07a02aa67d8b83491b42d0029ad57499c/goldbach/lean/GoldbachGaps/BitSieve.lean)
+- `tactics-meta-infrastructure`: [`goldbach/lean/GoldbachGaps.lean`](https://github.com/sirdarckcat/sirdarckcat.github.io/blob/83784fb8357b29f4aaad3eead1ad27e3ff44cb58/goldbach/lean/GoldbachGaps.lean)
+- `tactics-meta-infrastructure`: [`goldbach/lean/GoldbachGaps/Basic.lean`](https://github.com/sirdarckcat/sirdarckcat.github.io/blob/83784fb8357b29f4aaad3eead1ad27e3ff44cb58/goldbach/lean/GoldbachGaps/Basic.lean)
+- `tactics-meta-infrastructure`: [`goldbach/lean/GoldbachGaps/BitSieve.lean`](https://github.com/sirdarckcat/sirdarckcat.github.io/blob/83784fb8357b29f4aaad3eead1ad27e3ff44cb58/goldbach/lean/GoldbachGaps/BitSieve.lean)

@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7cae4838bb7129a840cd2c530627995647e04ee3`
 - **Formal Proof Files:** `4` (out of `14` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rkirov__companion-helper.jsonl.gz` (206 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `42.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-11-13T19:26:12Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

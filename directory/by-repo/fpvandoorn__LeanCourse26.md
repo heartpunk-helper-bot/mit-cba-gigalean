@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `6840edacd359e3bd67f2513cf2e421fddcdfe20c`
 - **Formal Proof Files:** `47` (out of `68` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/fpvandoorn__LeanCourse26.jsonl.gz` (509 B)
-- **Upstream Git Size:** `432.0 KB` | **Stars:** `8` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2026-12-18T14:55:51Z`
+- **Upstream Git Size:** `434.0 KB` | **Stars:** `8` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc3` | **Last Pushed:** `2027-01-01T13:10:56Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

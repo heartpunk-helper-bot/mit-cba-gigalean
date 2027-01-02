@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/taut-lang/taut-kit
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `243e40fd3d2b9251467e805eecfbab1e01dd87fc`
-- **Formal Proof Files:** `3` (out of `115` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/taut-lang__taut-kit.jsonl.gz` (216 B)
-- **Upstream Git Size:** `1.74 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T10:50:42Z`
+- **Pinned Commit (`main`):** `3c1a12164f5a4308bd733f11e0390fa60d17b0ae`
+- **Formal Proof Files:** `4` (out of `122` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/taut-lang__taut-kit.jsonl.gz` (238 B)
+- **Upstream Git Size:** `1.14 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T22:42:19Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,15 +18,15 @@ python3 scripts/gigalean.py fetch taut-lang/taut-kit --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 3 |
+| [`computer-science-verification`](../by-domain/computer-science-verification.md) | 4 |
 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `computer-science-verification` | `proofs` | 3 |
+| `computer-science-verification` | `proofs` | 4 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`proofs/lean4/TautKitAntiBoilerplateAndSwarSoundness.lean`](https://github.com/taut-lang/taut-kit/blob/243e40fd3d2b9251467e805eecfbab1e01dd87fc/proofs/lean4/TautKitAntiBoilerplateAndSwarSoundness.lean)
-- `computer-science-verification`: [`proofs/lean4/TautKitMetatheory.lean`](https://github.com/taut-lang/taut-kit/blob/243e40fd3d2b9251467e805eecfbab1e01dd87fc/proofs/lean4/TautKitMetatheory.lean)
-- `computer-science-verification`: [`proofs/lean4/TautSpecDefs.lean`](https://github.com/taut-lang/taut-kit/blob/243e40fd3d2b9251467e805eecfbab1e01dd87fc/proofs/lean4/TautSpecDefs.lean)
+- `computer-science-verification`: [`proofs/lean4/TautKitAntiBoilerplateAndSwarSoundness.lean`](https://github.com/taut-lang/taut-kit/blob/3c1a12164f5a4308bd733f11e0390fa60d17b0ae/proofs/lean4/TautKitAntiBoilerplateAndSwarSoundness.lean)
+- `computer-science-verification`: [`proofs/lean4/TautKitD89KbcRc2Soundness.lean`](https://github.com/taut-lang/taut-kit/blob/3c1a12164f5a4308bd733f11e0390fa60d17b0ae/proofs/lean4/TautKitD89KbcRc2Soundness.lean)
+- `computer-science-verification`: [`proofs/lean4/TautKitMetatheory.lean`](https://github.com/taut-lang/taut-kit/blob/3c1a12164f5a4308bd733f11e0390fa60d17b0ae/proofs/lean4/TautKitMetatheory.lean)

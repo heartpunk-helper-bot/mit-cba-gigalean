@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `5` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alpalbayrak91-boop__erdos482-stoll-palomar.jsonl.gz` (228 B)
 - **Upstream Git Size:** `32.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-05T23:15:50Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-01T03:59:03Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 482: Stoll's explicit base-g construction.
 
 ## Agent Commands

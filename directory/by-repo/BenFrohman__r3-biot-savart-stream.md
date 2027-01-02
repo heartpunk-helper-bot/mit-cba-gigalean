@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `f6a90214002c4a2d3aad1bb068dd7b2b8c633dfd`
 - **Formal Proof Files:** `7` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__r3-biot-savart-stream.jsonl.gz` (269 B)
-- **Upstream Git Size:** `141.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-12-29T08:41:31Z`
+- **Upstream Git Size:** `142.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2027-01-01T07:15:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

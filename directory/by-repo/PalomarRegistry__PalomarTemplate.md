@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `40509cb5b9a2721d6b662ad4f44dcb59e1b7d3b6`
 - **Formal Proof Files:** `4` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/PalomarRegistry__PalomarTemplate.jsonl.gz` (203 B)
-- **Upstream Git Size:** `103.0 KB` | **Stars:** `11` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-25T18:30:46Z`
+- **Upstream Git Size:** `111.0 KB` | **Stars:** `13` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T02:44:14Z`
 - **Notes:** Auto-discovered Lean 4 library indexed in official Lean Reservoir.
 
 ## Agent Commands

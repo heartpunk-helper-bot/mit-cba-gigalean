@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/hypercube-edge-bounds
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `f82ca2db0644bc4a77e581cc48f14a973852667a`
-- **Formal Proof Files:** `12` (out of `39` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `e980372af40145f5c4f99be6bb3dbcc16e73350a`
+- **Formal Proof Files:** `12` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__hypercube-edge-bounds.jsonl.gz` (294 B)
 - **Upstream Git Size:** `274.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T16:14:09Z`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/hypercube-edge-bounds --dest .
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/hypercube-edge-bounds/blob/f82ca2db0644bc4a77e581cc48f14a973852667a/Challenge.lean)
-- `combinatorics`: [`Hypercube.lean`](https://github.com/mathdiscoveries/hypercube-edge-bounds/blob/f82ca2db0644bc4a77e581cc48f14a973852667a/Hypercube.lean)
-- `combinatorics`: [`Hypercube/Construction.lean`](https://github.com/mathdiscoveries/hypercube-edge-bounds/blob/f82ca2db0644bc4a77e581cc48f14a973852667a/Hypercube/Construction.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/mathdiscoveries/hypercube-edge-bounds/blob/e980372af40145f5c4f99be6bb3dbcc16e73350a/Challenge.lean)
+- `combinatorics`: [`Hypercube.lean`](https://github.com/mathdiscoveries/hypercube-edge-bounds/blob/e980372af40145f5c4f99be6bb3dbcc16e73350a/Hypercube.lean)
+- `combinatorics`: [`Hypercube/Construction.lean`](https://github.com/mathdiscoveries/hypercube-edge-bounds/blob/e980372af40145f5c4f99be6bb3dbcc16e73350a/Hypercube/Construction.lean)

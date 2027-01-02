@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `e07f3a17c5285e777af6b5b08fb4059fdfb28379`
 - **Formal Proof Files:** `18` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tannerduve__computability.jsonl.gz` (362 B)
-- **Upstream Git Size:** `275.0 KB` | **Stars:** `15` | **License:** `NOASSERTION`
+- **Upstream Git Size:** `275.0 KB` | **Stars:** `14` | **License:** `NOASSERTION`
 - **Lean Toolchain:** `leanprover/lean4:v4.24.0` | **Last Pushed:** `2026-05-28T17:56:27Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.lean mathlib).
 

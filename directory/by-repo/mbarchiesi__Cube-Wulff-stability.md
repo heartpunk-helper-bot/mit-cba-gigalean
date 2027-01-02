@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `252` (out of `296` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mbarchiesi__Cube-Wulff-stability.jsonl.gz` (2.9 KB)
 - **Upstream Git Size:** `1.81 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-16T08:56:47Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T18:28:06Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Quantitative Stability of the Cube Wulff Inequality (second version).
 
 ## Agent Commands

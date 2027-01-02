@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DICTOR-Master/dicto-heptahedra-networks-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `15764f30d15e59541bfb04a646fc45c2cb0d798e`
+- **Pinned Commit (`main`):** `d2aa2ad3949dde6cd5a919487343b4184ebe4b46`
 - **Formal Proof Files:** `24` (out of `47` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DICTOR-Master__dicto-heptahedra-networks-lean.jsonl.gz` (429 B)
-- **Upstream Git Size:** `402.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-23T05:57:51Z`
+- **Upstream Git Size:** `411.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T12:46:37Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The DICTO Heptahedra networks: seams of the Platonic parents, the jitterbug twin lattice, families as boxes, the six-dim.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch DICTOR-Master/dicto-heptahedra-networks-lean -
 
 ## Sample Module Links (Pinned SHA)
 
-- `combinatorics`: [`Challenge.lean`](https://github.com/DICTOR-Master/dicto-heptahedra-networks-lean/blob/15764f30d15e59541bfb04a646fc45c2cb0d798e/Challenge.lean)
-- `combinatorics`: [`DictoHeptahedra/Ammann.lean`](https://github.com/DICTOR-Master/dicto-heptahedra-networks-lean/blob/15764f30d15e59541bfb04a646fc45c2cb0d798e/DictoHeptahedra/Ammann.lean)
-- `combinatorics`: [`DictoHeptahedra/Box.lean`](https://github.com/DICTOR-Master/dicto-heptahedra-networks-lean/blob/15764f30d15e59541bfb04a646fc45c2cb0d798e/DictoHeptahedra/Box.lean)
+- `combinatorics`: [`Challenge.lean`](https://github.com/DICTOR-Master/dicto-heptahedra-networks-lean/blob/d2aa2ad3949dde6cd5a919487343b4184ebe4b46/Challenge.lean)
+- `combinatorics`: [`DictoHeptahedra/Ammann.lean`](https://github.com/DICTOR-Master/dicto-heptahedra-networks-lean/blob/d2aa2ad3949dde6cd5a919487343b4184ebe4b46/DictoHeptahedra/Ammann.lean)
+- `combinatorics`: [`DictoHeptahedra/Box.lean`](https://github.com/DICTOR-Master/dicto-heptahedra-networks-lean/blob/d2aa2ad3949dde6cd5a919487343b4184ebe4b46/DictoHeptahedra/Box.lean)

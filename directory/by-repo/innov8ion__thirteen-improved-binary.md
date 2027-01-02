@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `74c0f6c9bb8c5edfb1ccf5cc8c2d95bcde4f65b9`
 - **Formal Proof Files:** `22` (out of `87` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/innov8ion__thirteen-improved-binary.jsonl.gz` (428 B)
-- **Upstream Git Size:** `1.63 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-03T05:04:29Z`
+- **Upstream Git Size:** `1.64 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T04:54:07Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Thirteen binary constant-weight code bounds in Lean.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `5` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/LainsNL__oeis-a017666-coleman-equivalenc.jsonl.gz` (219 B)
 - **Upstream Git Size:** `55.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-06T06:30:15Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T02:22:28Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Coleman Equivalence for Practical Numbers (OEIS A017666 & A007691).
 
 ## Agent Commands

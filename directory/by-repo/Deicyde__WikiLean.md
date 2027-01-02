@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Deicyde/WikiLean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`lean_zulip`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `ef2c9f8a30fcbcd0bb5ec72c6d4508a1ad8f2fc2`
-- **Formal Proof Files:** `3` (out of `19,106` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `86f95c26a6060477fc8dbd2b14fa49c3c270bd3f`
+- **Formal Proof Files:** `3` (out of `19,110` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Deicyde__WikiLean.jsonl.gz` (258 B)
-- **Upstream Git Size:** `164.44 MB` | **Stars:** `14` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T13:25:13Z`
+- **Upstream Git Size:** `165.78 MB` | **Stars:** `16` | **License:** `Unknown`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T14:47:25Z`
 - **Notes:** Auto-discovered via Lean Zulip (#AI authored projects).
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch Deicyde/WikiLean --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`catalog/mathlib_deps/extract_deps.lean`](https://github.com/Deicyde/WikiLean/blob/ef2c9f8a30fcbcd0bb5ec72c6d4508a1ad8f2fc2/catalog/mathlib_deps/extract_deps.lean)
-- `formalized-papers-general`: [`scripts/tauceti_plans/fixtures/roadmap/TauCetiRoadmap/Alpha/Suggested.lean`](https://github.com/Deicyde/WikiLean/blob/ef2c9f8a30fcbcd0bb5ec72c6d4508a1ad8f2fc2/scripts/tauceti_plans/fixtures/roadmap/TauCetiRoadmap/Alpha/Suggested.lean)
-- `formalized-papers-general`: [`scripts/tauceti_plans_ll/fixtures/roadmap/TauCetiRoadmap/Alpha/Suggested.lean`](https://github.com/Deicyde/WikiLean/blob/ef2c9f8a30fcbcd0bb5ec72c6d4508a1ad8f2fc2/scripts/tauceti_plans_ll/fixtures/roadmap/TauCetiRoadmap/Alpha/Suggested.lean)
+- `formalized-papers-general`: [`catalog/mathlib_deps/extract_deps.lean`](https://github.com/Deicyde/WikiLean/blob/86f95c26a6060477fc8dbd2b14fa49c3c270bd3f/catalog/mathlib_deps/extract_deps.lean)
+- `formalized-papers-general`: [`scripts/tauceti_plans/fixtures/roadmap/TauCetiRoadmap/Alpha/Suggested.lean`](https://github.com/Deicyde/WikiLean/blob/86f95c26a6060477fc8dbd2b14fa49c3c270bd3f/scripts/tauceti_plans/fixtures/roadmap/TauCetiRoadmap/Alpha/Suggested.lean)
+- `formalized-papers-general`: [`scripts/tauceti_plans_ll/fixtures/roadmap/TauCetiRoadmap/Alpha/Suggested.lean`](https://github.com/Deicyde/WikiLean/blob/86f95c26a6060477fc8dbd2b14fa49c3c270bd3f/scripts/tauceti_plans_ll/fixtures/roadmap/TauCetiRoadmap/Alpha/Suggested.lean)

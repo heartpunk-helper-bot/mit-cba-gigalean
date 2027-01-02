@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5c7d1cdff6ef70b1c5ed1b051edae251406f2046`
 - **Formal Proof Files:** `6` (out of `26` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Theodore-Liu__erdos-256-sqrt-two-lean.jsonl.gz` (234 B)
-- **Upstream Git Size:** `52.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-25T06:03:47Z`
+- **Upstream Git Size:** `55.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2027-01-01T10:53:45Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdős Problem 256: f(n) > √(2n) (Erdős and Szekeres 1959).
 
 ## Agent Commands

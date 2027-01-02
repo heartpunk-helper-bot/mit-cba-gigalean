@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/lovasz-vt-hamiltonian
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `2b6fc9939e4366c261499aa6b91df5b05124ac2e`
-- **Formal Proof Files:** `13` (out of `38` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `0b6a7db3278edd04d52b4a5d6dacdf88ac0dcacf`
+- **Formal Proof Files:** `13` (out of `40` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__lovasz-vt-hamiltonian.jsonl.gz` (341 B)
 - **Upstream Git Size:** `623.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-29T08:16:06Z`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/lovasz-vt-hamiltonian --dest .
 
 ## Sample Module Links (Pinned SHA)
 
-- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/mathdiscoveries/lovasz-vt-hamiltonian/blob/2b6fc9939e4366c261499aa6b91df5b05124ac2e/Challenge.lean)
-- `theoretical-physics-quantum-gravity`: [`LovaszVT.lean`](https://github.com/mathdiscoveries/lovasz-vt-hamiltonian/blob/2b6fc9939e4366c261499aa6b91df5b05124ac2e/LovaszVT.lean)
-- `theoretical-physics-quantum-gravity`: [`LovaszVT/Basic.lean`](https://github.com/mathdiscoveries/lovasz-vt-hamiltonian/blob/2b6fc9939e4366c261499aa6b91df5b05124ac2e/LovaszVT/Basic.lean)
+- `theoretical-physics-quantum-gravity`: [`Challenge.lean`](https://github.com/mathdiscoveries/lovasz-vt-hamiltonian/blob/0b6a7db3278edd04d52b4a5d6dacdf88ac0dcacf/Challenge.lean)
+- `theoretical-physics-quantum-gravity`: [`LovaszVT.lean`](https://github.com/mathdiscoveries/lovasz-vt-hamiltonian/blob/0b6a7db3278edd04d52b4a5d6dacdf88ac0dcacf/LovaszVT.lean)
+- `theoretical-physics-quantum-gravity`: [`LovaszVT/Basic.lean`](https://github.com/mathdiscoveries/lovasz-vt-hamiltonian/blob/0b6a7db3278edd04d52b4a5d6dacdf88ac0dcacf/LovaszVT/Basic.lean)

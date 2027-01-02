@@ -5,8 +5,8 @@
 - **Pinned Commit (`master`):** `9c68a64ab1b618835fcd1daa4bd316554a0e03e3`
 - **Formal Proof Files:** `15` (out of `78` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__OmegaZero34.jsonl.gz` (364 B)
-- **Upstream Git Size:** `997.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-12-29T08:41:34Z`
+- **Upstream Git Size:** `998.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2027-01-01T07:15:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

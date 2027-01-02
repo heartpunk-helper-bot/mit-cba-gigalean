@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `502759bb5134c7cc101499ab9a2cccfa6026723b`
 - **Formal Proof Files:** `32` (out of `138` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__collatz-teaming-lemma.jsonl.gz` (553 B)
-- **Upstream Git Size:** `542.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2026-12-29T07:31:12Z`
+- **Upstream Git Size:** `543.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.0` | **Last Pushed:** `2027-01-01T07:15:03Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

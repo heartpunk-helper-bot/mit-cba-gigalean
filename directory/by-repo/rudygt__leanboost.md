@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/rudygt/leanboost
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `3b6a96f72332d380d11001e9e4473b8128afd4fe`
+- **Pinned Commit (`main`):** `5154b217ef663ff5eeaf3b9717ee7977212d61de`
 - **Formal Proof Files:** `5` (out of `75` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/rudygt__leanboost.jsonl.gz` (260 B)
-- **Upstream Git Size:** `2.11 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T00:34:46Z`
+- **Upstream Git Size:** `1.39 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-30T20:48:02Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,7 +29,7 @@ python3 scripts/gigalean.py fetch rudygt/leanboost --dest .cache/checkouts
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`examples/Example.lean`](https://github.com/rudygt/leanboost/blob/3b6a96f72332d380d11001e9e4473b8128afd4fe/examples/Example.lean)
-- `tactics-meta-infrastructure`: [`src/leanboost/scan/NormScan.lean`](https://github.com/rudygt/leanboost/blob/3b6a96f72332d380d11001e9e4473b8128afd4fe/src/leanboost/scan/NormScan.lean)
-- `tactics-meta-infrastructure`: [`src/leanboost/scan/Scan.lean`](https://github.com/rudygt/leanboost/blob/3b6a96f72332d380d11001e9e4473b8128afd4fe/src/leanboost/scan/Scan.lean)
-- `tactics-meta-infrastructure`: [`src/leanboost/worker/ProofSnapshot.lean`](https://github.com/rudygt/leanboost/blob/3b6a96f72332d380d11001e9e4473b8128afd4fe/src/leanboost/worker/ProofSnapshot.lean)
+- `formalized-papers-general`: [`examples/Example.lean`](https://github.com/rudygt/leanboost/blob/5154b217ef663ff5eeaf3b9717ee7977212d61de/examples/Example.lean)
+- `tactics-meta-infrastructure`: [`src/leanboost/scan/NormScan.lean`](https://github.com/rudygt/leanboost/blob/5154b217ef663ff5eeaf3b9717ee7977212d61de/src/leanboost/scan/NormScan.lean)
+- `tactics-meta-infrastructure`: [`src/leanboost/scan/Scan.lean`](https://github.com/rudygt/leanboost/blob/5154b217ef663ff5eeaf3b9717ee7977212d61de/src/leanboost/scan/Scan.lean)
+- `tactics-meta-infrastructure`: [`src/leanboost/worker/ProofSnapshot.lean`](https://github.com/rudygt/leanboost/blob/5154b217ef663ff5eeaf3b9717ee7977212d61de/src/leanboost/worker/ProofSnapshot.lean)

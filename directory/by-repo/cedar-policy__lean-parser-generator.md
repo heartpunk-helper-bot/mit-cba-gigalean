@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/cedar-policy/lean-parser-generator
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `856d43274cc4b8cafaf69b21f72238d6e6a77e8d`
+- **Pinned Commit (`main`):** `bcdff022b2962a649031280bdcc8885f0349cf35`
 - **Formal Proof Files:** `168` (out of `368` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/cedar-policy__lean-parser-generator.jsonl.gz` (2.0 KB)
-- **Upstream Git Size:** `5.29 MB` | **Stars:** `5` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-29T19:03:25Z`
+- **Upstream Git Size:** `5.41 MB` | **Stars:** `5` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0` | **Last Pushed:** `2026-12-30T16:01:35Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -29,6 +29,6 @@ python3 scripts/gigalean.py fetch cedar-policy/lean-parser-generator --dest .cac
 
 ## Sample Module Links (Pinned SHA)
 
-- `computer-science-verification`: [`LeanParserGenerator.lean`](https://github.com/cedar-policy/lean-parser-generator/blob/856d43274cc4b8cafaf69b21f72238d6e6a77e8d/LeanParserGenerator.lean)
-- `computer-science-verification`: [`LeanParserGenerator/Construct/Analysis.lean`](https://github.com/cedar-policy/lean-parser-generator/blob/856d43274cc4b8cafaf69b21f72238d6e6a77e8d/LeanParserGenerator/Construct/Analysis.lean)
-- `computer-science-verification`: [`LeanParserGenerator/Construct/Annotate.lean`](https://github.com/cedar-policy/lean-parser-generator/blob/856d43274cc4b8cafaf69b21f72238d6e6a77e8d/LeanParserGenerator/Construct/Annotate.lean)
+- `computer-science-verification`: [`LeanParserGenerator.lean`](https://github.com/cedar-policy/lean-parser-generator/blob/bcdff022b2962a649031280bdcc8885f0349cf35/LeanParserGenerator.lean)
+- `computer-science-verification`: [`LeanParserGenerator/Construct/Analysis.lean`](https://github.com/cedar-policy/lean-parser-generator/blob/bcdff022b2962a649031280bdcc8885f0349cf35/LeanParserGenerator/Construct/Analysis.lean)
+- `computer-science-verification`: [`LeanParserGenerator/Construct/Annotate.lean`](https://github.com/cedar-policy/lean-parser-generator/blob/bcdff022b2962a649031280bdcc8885f0349cf35/LeanParserGenerator/Construct/Annotate.lean)

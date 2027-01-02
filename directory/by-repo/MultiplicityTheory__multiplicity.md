@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `1478916fd626666e8f0d3523260a764fdf0a7577`
 - **Formal Proof Files:** `314` (out of `389` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/MultiplicityTheory__multiplicity.jsonl.gz` (4.8 KB)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `2.79 MB` | **Stars:** `3` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-06-10T09:38:50Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

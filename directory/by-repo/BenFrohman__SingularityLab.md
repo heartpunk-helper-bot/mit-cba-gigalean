@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `7e60d2f528a3adaa8178a928ce51ce3616a258da`
 - **Formal Proof Files:** `4` (out of `100` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__SingularityLab.jsonl.gz` (238 B)
-- **Upstream Git Size:** `254.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2026-12-29T03:55:51Z`
+- **Upstream Git Size:** `255.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.30.0-rc1` | **Last Pushed:** `2027-01-01T07:15:16Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

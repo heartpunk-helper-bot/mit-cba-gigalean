@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/mysticflounder/schur-degree-block-sums
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `a41b78f5ea951c4a690624f603bfd2766c2fcf11`
+- **Pinned Commit (`main`):** `fc2e836c29973353830e944e34997ec1da7517db`
 - **Formal Proof Files:** `98` (out of `133` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/mysticflounder__schur-degree-block-sums.jsonl.gz` (974 B)
-- **Upstream Git Size:** `33.94 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-20T03:14:20Z`
+- **Compressed Shard(s):** `index/repos/mysticflounder__schur-degree-block-sums.jsonl.gz` (1020 B)
+- **Upstream Git Size:** `33.95 MB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-30T21:09:10Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — The Schur degree of block sums: L(4) = 16 and L(5) ≥ 49.
 
 ## Agent Commands
@@ -23,10 +23,10 @@ python3 scripts/gigalean.py fetch mysticflounder/schur-degree-block-sums --dest 
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `lean` | 98 |
+| `tactics-meta-infrastructure` | `paper:lean` | 98 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`lean/ClassicalSchur.lean`](https://github.com/mysticflounder/schur-degree-block-sums/blob/a41b78f5ea951c4a690624f603bfd2766c2fcf11/lean/ClassicalSchur.lean)
-- `tactics-meta-infrastructure`: [`lean/ClassicalSchur/Basic.lean`](https://github.com/mysticflounder/schur-degree-block-sums/blob/a41b78f5ea951c4a690624f603bfd2766c2fcf11/lean/ClassicalSchur/Basic.lean)
-- `tactics-meta-infrastructure`: [`lean/ClassicalSchur/Clebsch16.lean`](https://github.com/mysticflounder/schur-degree-block-sums/blob/a41b78f5ea951c4a690624f603bfd2766c2fcf11/lean/ClassicalSchur/Clebsch16.lean)
+- `tactics-meta-infrastructure`: [`lean/ClassicalSchur.lean`](https://github.com/mysticflounder/schur-degree-block-sums/blob/fc2e836c29973353830e944e34997ec1da7517db/lean/ClassicalSchur.lean)
+- `tactics-meta-infrastructure`: [`lean/ClassicalSchur/Basic.lean`](https://github.com/mysticflounder/schur-degree-block-sums/blob/fc2e836c29973353830e944e34997ec1da7517db/lean/ClassicalSchur/Basic.lean)
+- `tactics-meta-infrastructure`: [`lean/ClassicalSchur/Clebsch16.lean`](https://github.com/mysticflounder/schur-degree-block-sums/blob/fc2e836c29973353830e944e34997ec1da7517db/lean/ClassicalSchur/Clebsch16.lean)

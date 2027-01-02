@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `24b1f63e48d473fcd1af57e7294cc454bd281a4f`
 - **Formal Proof Files:** `4` (out of `12` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/gterzian__lean_concurrency.jsonl.gz` (209 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `18.0 KB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-03-05T14:39:31Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

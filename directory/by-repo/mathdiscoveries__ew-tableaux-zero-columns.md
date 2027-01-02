@@ -2,7 +2,7 @@
 
 - **Upstream URL:** https://github.com/mathdiscoveries/ew-tableaux-zero-columns
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `c0a75446362d97ad89d8e81a0b571ff352b75dbe`
+- **Pinned Commit (`main`):** `dd8629536a2f0c2e7207562ca90df8b043432fc9`
 - **Formal Proof Files:** `10` (out of `34` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/mathdiscoveries__ew-tableaux-zero-columns.jsonl.gz` (300 B)
 - **Upstream Git Size:** `360.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch mathdiscoveries/ew-tableaux-zero-columns --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/mathdiscoveries/ew-tableaux-zero-columns/blob/c0a75446362d97ad89d8e81a0b571ff352b75dbe/Challenge.lean)
-- `tactics-meta-infrastructure`: [`EwTableauxEulerian.lean`](https://github.com/mathdiscoveries/ew-tableaux-zero-columns/blob/c0a75446362d97ad89d8e81a0b571ff352b75dbe/EwTableauxEulerian.lean)
-- `tactics-meta-infrastructure`: [`EwTableauxEulerian/Conjecture53.lean`](https://github.com/mathdiscoveries/ew-tableaux-zero-columns/blob/c0a75446362d97ad89d8e81a0b571ff352b75dbe/EwTableauxEulerian/Conjecture53.lean)
+- `tactics-meta-infrastructure`: [`Challenge.lean`](https://github.com/mathdiscoveries/ew-tableaux-zero-columns/blob/dd8629536a2f0c2e7207562ca90df8b043432fc9/Challenge.lean)
+- `tactics-meta-infrastructure`: [`EwTableauxEulerian.lean`](https://github.com/mathdiscoveries/ew-tableaux-zero-columns/blob/dd8629536a2f0c2e7207562ca90df8b043432fc9/EwTableauxEulerian.lean)
+- `tactics-meta-infrastructure`: [`EwTableauxEulerian/Conjecture53.lean`](https://github.com/mathdiscoveries/ew-tableaux-zero-columns/blob/dd8629536a2f0c2e7207562ca90df8b043432fc9/EwTableauxEulerian/Conjecture53.lean)

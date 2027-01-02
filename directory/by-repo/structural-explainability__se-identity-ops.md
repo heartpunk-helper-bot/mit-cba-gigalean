@@ -2,8 +2,8 @@
 
 - **Upstream URL:** https://github.com/structural-explainability/se-identity-ops
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `6985a8200696b8307d72eb41ad10962c3a0ce95b`
-- **Formal Proof Files:** `12` (out of `147` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `1b9a14cc24fdda13414ed4f7c8e903910b6158bb`
+- **Formal Proof Files:** `12` (out of `142` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/structural-explainability__se-identity-ops.jsonl.gz` (325 B)
 - **Upstream Git Size:** `887.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-29T23:12:49Z`
@@ -30,6 +30,6 @@ python3 scripts/gigalean.py fetch structural-explainability/se-identity-ops --de
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`SE.lean`](https://github.com/structural-explainability/se-identity-ops/blob/6985a8200696b8307d72eb41ad10962c3a0ce95b/SE.lean)
-- `formalized-papers-general`: [`SE/IdentityOps.lean`](https://github.com/structural-explainability/se-identity-ops/blob/6985a8200696b8307d72eb41ad10962c3a0ce95b/SE/IdentityOps.lean)
-- `formalized-papers-general`: [`SE/IdentityOps/Finite.lean`](https://github.com/structural-explainability/se-identity-ops/blob/6985a8200696b8307d72eb41ad10962c3a0ce95b/SE/IdentityOps/Finite.lean)
+- `formalized-papers-general`: [`SE.lean`](https://github.com/structural-explainability/se-identity-ops/blob/1b9a14cc24fdda13414ed4f7c8e903910b6158bb/SE.lean)
+- `formalized-papers-general`: [`SE/IdentityOps.lean`](https://github.com/structural-explainability/se-identity-ops/blob/1b9a14cc24fdda13414ed4f7c8e903910b6158bb/SE/IdentityOps.lean)
+- `formalized-papers-general`: [`SE/IdentityOps/Finite.lean`](https://github.com/structural-explainability/se-identity-ops/blob/1b9a14cc24fdda13414ed4f7c8e903910b6158bb/SE/IdentityOps/Finite.lean)

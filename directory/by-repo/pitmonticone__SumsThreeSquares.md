@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `b2e98cd1585300cafcc237ab5daacde565089fba`
 - **Formal Proof Files:** `3` (out of `44` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/pitmonticone__SumsThreeSquares.jsonl.gz` (224 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `331.0 KB` | **Stars:** `3` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.32.0-rc1` | **Last Pushed:** `2026-07-23T05:54:33Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

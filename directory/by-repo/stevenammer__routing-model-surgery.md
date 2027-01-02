@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/stevenammer/routing-model-surgery
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `52e35b2cbfde6d30406adf84b800c2e83afdaee7`
-- **Formal Proof Files:** `21` (out of `265` total files; `truncated: false`)
+- **Pinned Commit (`main`):** `a1dc50039d4353f306a4944cb72ee468741f1ffa`
+- **Formal Proof Files:** `21` (out of `341` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/stevenammer__routing-model-surgery.jsonl.gz` (547 B)
-- **Upstream Git Size:** `4.39 MB` | **Stars:** `1` | **License:** `MIT`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T23:25:12Z`
+- **Upstream Git Size:** `6.99 MB` | **Stars:** `2` | **License:** `MIT`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-31T01:15:25Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -32,6 +32,6 @@ python3 scripts/gigalean.py fetch stevenammer/routing-model-surgery --dest .cach
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`formal/CapabilityCounts.lean`](https://github.com/stevenammer/routing-model-surgery/blob/52e35b2cbfde6d30406adf84b800c2e83afdaee7/formal/CapabilityCounts.lean)
-- `formalized-papers-general`: [`formal/PositionReceipt.lean`](https://github.com/stevenammer/routing-model-surgery/blob/52e35b2cbfde6d30406adf84b800c2e83afdaee7/formal/PositionReceipt.lean)
-- `formalized-papers-general`: [`formal/Projection.lean`](https://github.com/stevenammer/routing-model-surgery/blob/52e35b2cbfde6d30406adf84b800c2e83afdaee7/formal/Projection.lean)
+- `formalized-papers-general`: [`formal/CapabilityCounts.lean`](https://github.com/stevenammer/routing-model-surgery/blob/a1dc50039d4353f306a4944cb72ee468741f1ffa/formal/CapabilityCounts.lean)
+- `formalized-papers-general`: [`formal/PositionReceipt.lean`](https://github.com/stevenammer/routing-model-surgery/blob/a1dc50039d4353f306a4944cb72ee468741f1ffa/formal/PositionReceipt.lean)
+- `formalized-papers-general`: [`formal/Projection.lean`](https://github.com/stevenammer/routing-model-surgery/blob/a1dc50039d4353f306a4944cb72ee468741f1ffa/formal/Projection.lean)

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `518` (out of `572` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_shear_flows_beyond_energy_limit.jsonl.gz` (5.1 KB)
 - **Upstream Git Size:** `7.84 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T13:27:15Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T11:00:32Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Global stability of three-dimensional shear flows beyond the energy limit.
 
 ## Agent Commands

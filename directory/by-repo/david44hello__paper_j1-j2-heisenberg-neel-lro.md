@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `79` (out of `153` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_j1-j2-heisenberg-neel-lro.jsonl.gz` (1.1 KB)
 - **Upstream Git Size:** `16.00 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-27T17:36:02Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T01:02:11Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Néel order for small frustration in the 2D spin-1/2 J1-J2 Heisenberg antiferromagnet, given two computer checks, and its.
 
 ## Agent Commands

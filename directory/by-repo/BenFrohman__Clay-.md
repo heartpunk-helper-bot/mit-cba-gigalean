@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `25` (out of `94` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/BenFrohman__Clay-.jsonl.gz` (579 B)
 - **Upstream Git Size:** `1.37 MB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-29T09:48:54Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T07:14:59Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

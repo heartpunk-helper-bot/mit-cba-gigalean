@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `9c2cb554e0f2869956d3a6f8243c13974569baee`
 - **Formal Proof Files:** `8` (out of `17` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__hex-gram-schmidt-mathlib.jsonl.gz` (258 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `217.0 KB` | **Stars:** `0` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0` | **Last Pushed:** `2026-12-17T18:22:04Z`
 - **Notes:** Transitive Lake/submodule dependency discovered via AnabLab/section-conjecture.
 
 ## Agent Commands

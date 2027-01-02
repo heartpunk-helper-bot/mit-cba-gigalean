@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `5b00ca469464f7c228bcd7074661f114dac5457d`
 - **Formal Proof Files:** `3` (out of `8` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/project-numina__lean-exemples.jsonl.gz` (205 B)
-- **Upstream Git Size:** `0 B` | **Stars:** `0` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.16.0-rc1` | **Last Pushed:** `n/a`
+- **Upstream Git Size:** `41.0 KB` | **Stars:** `3` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.16.0-rc1` | **Last Pushed:** `2025-01-23T03:56:05Z`
 - **Notes:** Auto-discovered via date-sliced GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `7` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tunaovul__erdos1052-unitary-perfect-v2-palomar.jsonl.gz` (266 B)
 - **Upstream Git Size:** `50.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-21T04:17:50Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T12:03:47Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Unitary perfect numbers with v₂(n) ≤ 6 (Erdős Problem 1052, variant).
 
 ## Agent Commands

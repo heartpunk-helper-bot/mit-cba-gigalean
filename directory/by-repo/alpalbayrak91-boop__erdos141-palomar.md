@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `21` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/alpalbayrak91-boop__erdos141-palomar.jsonl.gz` (205 B)
 - **Upstream Git Size:** `49.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2026-12-06T12:09:38Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.0-rc1` | **Last Pushed:** `2027-01-01T20:33:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Erdos Problem 141: Consecutive Primes in Arithmetic Progression (3 <= k <= 10).
 
 ## Agent Commands

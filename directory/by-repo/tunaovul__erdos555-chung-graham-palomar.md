@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `4b50ae2c4baf7ae3638e0576dd339773241e7228`
 - **Formal Proof Files:** `7` (out of `23` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/tunaovul__erdos555-chung-graham-palomar.jsonl.gz` (251 B)
-- **Upstream Git Size:** `45.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-16T20:06:31Z`
+- **Upstream Git Size:** `49.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2027-01-01T17:49:58Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Chung and Graham's bound R_k(C4) ≤ k² + k + 1 (Erdős Problem 555).
 
 ## Agent Commands

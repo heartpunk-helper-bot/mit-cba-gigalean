@@ -5,8 +5,8 @@
 - **Pinned Commit (`main`):** `edef0b1eea7f1bf18f0ae625e9394ebafca9faac`
 - **Formal Proof Files:** `18` (out of `38` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/WozMit__almost-disjoint-property-b.jsonl.gz` (412 B)
-- **Upstream Git Size:** `42.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2026-12-24T14:14:45Z`
+- **Upstream Git Size:** `46.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.37.1` | **Last Pushed:** `2027-01-01T22:41:02Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Almost disjoint families with no singleton intersections have Property B.
 
 ## Agent Commands

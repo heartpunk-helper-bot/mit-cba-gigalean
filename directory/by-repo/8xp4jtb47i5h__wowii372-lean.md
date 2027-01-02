@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `5` (out of `25` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/8xp4jtb47i5h__wowii372-lean.jsonl.gz` (219 B)
 - **Upstream Git Size:** `50.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-01T13:20:33Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T13:12:41Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Written on the Wall II Conjecture 372: total domination, vertex covers and path covers of trees.
 
 ## Agent Commands

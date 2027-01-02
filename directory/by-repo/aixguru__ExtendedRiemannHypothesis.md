@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `4` (out of `24` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/aixguru__ExtendedRiemannHypothesis.jsonl.gz` (208 B)
 - **Upstream Git Size:** `649.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-14T10:20:29Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T02:30:54Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Explicit Degree Bounds for Integrated Polynomial Detection of Off-Critical-Line Zeros.
 
 ## Agent Commands

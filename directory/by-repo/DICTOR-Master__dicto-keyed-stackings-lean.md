@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/DICTOR-Master/dicto-keyed-stackings-lean
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `42bb1b125a35feaa97d9859dd7f8f7c3bd242209`
+- **Pinned Commit (`main`):** `305589d6922434a6c46f1a880579323841f17ea0`
 - **Formal Proof Files:** `44` (out of `63` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/DICTOR-Master__dicto-keyed-stackings-lean.jsonl.gz` (563 B)
-- **Upstream Git Size:** `132.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2026-12-10T13:31:45Z`
+- **Upstream Git Size:** `138.0 KB` | **Stars:** `1` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0-rc2` | **Last Pushed:** `2027-01-01T12:46:36Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Keyed cells force the stackings: ice and the close-packed metals.
 
 ## Agent Commands
@@ -28,6 +28,6 @@ python3 scripts/gigalean.py fetch DICTOR-Master/dicto-keyed-stackings-lean --des
 
 ## Sample Module Links (Pinned SHA)
 
-- `formalized-papers-general`: [`Challenge.lean`](https://github.com/DICTOR-Master/dicto-keyed-stackings-lean/blob/42bb1b125a35feaa97d9859dd7f8f7c3bd242209/Challenge.lean)
-- `formalized-papers-general`: [`KeyedStackings/Basic.lean`](https://github.com/DICTOR-Master/dicto-keyed-stackings-lean/blob/42bb1b125a35feaa97d9859dd7f8f7c3bd242209/KeyedStackings/Basic.lean)
-- `formalized-papers-general`: [`KeyedStackings/CellFacts.lean`](https://github.com/DICTOR-Master/dicto-keyed-stackings-lean/blob/42bb1b125a35feaa97d9859dd7f8f7c3bd242209/KeyedStackings/CellFacts.lean)
+- `formalized-papers-general`: [`Challenge.lean`](https://github.com/DICTOR-Master/dicto-keyed-stackings-lean/blob/305589d6922434a6c46f1a880579323841f17ea0/Challenge.lean)
+- `formalized-papers-general`: [`KeyedStackings/Basic.lean`](https://github.com/DICTOR-Master/dicto-keyed-stackings-lean/blob/305589d6922434a6c46f1a880579323841f17ea0/KeyedStackings/Basic.lean)
+- `formalized-papers-general`: [`KeyedStackings/CellFacts.lean`](https://github.com/DICTOR-Master/dicto-keyed-stackings-lean/blob/305589d6922434a6c46f1a880579323841f17ea0/KeyedStackings/CellFacts.lean)

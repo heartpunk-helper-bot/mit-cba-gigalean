@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `67` (out of `110` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/david44hello__paper_mps-horseshoe-conjecture.jsonl.gz` (1010 B)
 - **Upstream Git Size:** `6.34 MB` | **Stars:** `1` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T22:47:00Z`
+- **Lean Toolchain:** `n/a` | **Last Pushed:** `2027-01-01T04:08:17Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (1 entry) — Unconditional Analytic and Circle-Steiner Core of the Miranda-Paolini-Stepanov (2006) Horseshoe Conjecture.
 
 ## Agent Commands
