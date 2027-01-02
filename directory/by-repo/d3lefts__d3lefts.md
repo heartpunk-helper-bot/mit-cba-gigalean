@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/d3lefts/d3lefts
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `19cadc5380e08efff7ee4067b5b4483f09c13815`
-- **Formal Proof Files:** `989` (out of `6,816` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/d3lefts__d3lefts.jsonl.gz` (15.6 KB)
-- **Upstream Git Size:** `146.66 MB` | **Stars:** `1` | **License:** `Unknown`
-- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2026-12-30T00:47:34Z`
+- **Pinned Commit (`main`):** `0d031097d31ddba1e2b9bb42ee99b9255f34c694`
+- **Formal Proof Files:** `998` (out of `6,893` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/d3lefts__d3lefts.jsonl.gz` (15.9 KB)
+- **Upstream Git Size:** `150.15 MB` | **Stars:** `1` | **License:** `Unknown`
+- **Lean Toolchain:** `leanprover/lean4:v4.36.0-rc2` | **Last Pushed:** `2027-01-02T00:14:15Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -18,7 +18,7 @@ python3 scripts/gigalean.py fetch d3lefts/d3lefts --dest .cache/checkouts
 ## Auto-Classified Domains
 | Domain | Files |
 |---|---:|
-| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 733 |
+| [`theoretical-physics-quantum-gravity`](../by-domain/theoretical-physics-quantum-gravity.md) | 738 |
 | [`algebra`](../by-domain/algebra.md) | 59 |
 | [`linear-representation`](../by-domain/linear-representation.md) | 41 |
 | [`analysis`](../by-domain/analysis.md) | 39 |
@@ -29,6 +29,7 @@ python3 scripts/gigalean.py fetch d3lefts/d3lefts --dest .cache/checkouts
 | [`computer-science-verification`](../by-domain/computer-science-verification.md) | 10 |
 | [`geometry-topology`](../by-domain/geometry-topology.md) | 10 |
 | [`hardware-circuits-zk`](../by-domain/hardware-circuits-zk.md) | 5 |
+| [`langlands-automorphic`](../by-domain/langlands-automorphic.md) | 4 |
 | [`optimization-numerical`](../by-domain/optimization-numerical.md) | 4 |
 | [`tactics-meta-infrastructure`](../by-domain/tactics-meta-infrastructure.md) | 2 |
 | [`tensors-ml-gpu`](../by-domain/tensors-ml-gpu.md) | 2 |
@@ -40,7 +41,7 @@ python3 scripts/gigalean.py fetch d3lefts/d3lefts --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `theoretical-physics-quantum-gravity` | `research` | 724 |
+| `theoretical-physics-quantum-gravity` | `research` | 729 |
 | `algebra` | `research` | 59 |
 | `linear-representation` | `research` | 40 |
 | `analysis` | `research` | 39 |
@@ -53,31 +54,31 @@ python3 scripts/gigalean.py fetch d3lefts/d3lefts --dest .cache/checkouts
 | `theoretical-physics-quantum-gravity` | `Nightfall` | 6 |
 | `hardware-circuits-zk` | `research` | 5 |
 | `optimization-numerical` | `research` | 4 |
+| `langlands-automorphic` | `research` | 4 |
 | `tactics-meta-infrastructure` | `papers` | 2 |
 | `theoretical-physics-quantum-gravity` | `projects` | 2 |
 | `tensors-ml-gpu` | `research` | 2 |
 | `theoretical-physics-quantum-gravity` | `Root` | 1 |
 | `combinatorics` | `Nightfall` | 1 |
 | `linear-representation` | `Nightfall` | 1 |
-| `algebraic-geometry` | `research` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/PolynomialInput.lean`](https://github.com/d3lefts/d3lefts/blob/19cadc5380e08efff7ee4067b5b4483f09c13815/research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/PolynomialInput.lean)
-- `algebra`: [`research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/PolynomialSignatureBridge.lean`](https://github.com/d3lefts/d3lefts/blob/19cadc5380e08efff7ee4067b5b4483f09c13815/research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/PolynomialSignatureBridge.lean)
-- `algebra`: [`research/nightfall/formalization/costs/GroupAdaptiveLikelihood.lean`](https://github.com/d3lefts/d3lefts/blob/19cadc5380e08efff7ee4067b5b4483f09c13815/research/nightfall/formalization/costs/GroupAdaptiveLikelihood.lean)
-- `algebraic-geometry`: [`research/nightfall/formalization/binary_grothendieck/BinaryGrothendieckQ2.lean`](https://github.com/d3lefts/d3lefts/blob/19cadc5380e08efff7ee4067b5b4483f09c13815/research/nightfall/formalization/binary_grothendieck/BinaryGrothendieckQ2.lean)
-- `analysis`: [`research/nightfall/2026-11-universal-spectral-observability/AdaptiveBudget.lean`](https://github.com/d3lefts/d3lefts/blob/19cadc5380e08efff7ee4067b5b4483f09c13815/research/nightfall/2026-11-universal-spectral-observability/AdaptiveBudget.lean)
-- `analysis`: [`research/nightfall/all-order-tensor-physical-20261125/src/AllOrderAnalyticTerminal.lean`](https://github.com/d3lefts/d3lefts/blob/19cadc5380e08efff7ee4067b5b4483f09c13815/research/nightfall/all-order-tensor-physical-20261125/src/AllOrderAnalyticTerminal.lean)
-- `analysis`: [`research/nightfall/all-order-tensor-physical-20261125/src/AllOrderFourier.lean`](https://github.com/d3lefts/d3lefts/blob/19cadc5380e08efff7ee4067b5b4483f09c13815/research/nightfall/all-order-tensor-physical-20261125/src/AllOrderFourier.lean)
-- `category-theory`: [`research/nightfall/real-conditions-certificates-20261223/project/Nightfall/Functor.lean`](https://github.com/d3lefts/d3lefts/blob/19cadc5380e08efff7ee4067b5b4483f09c13815/research/nightfall/real-conditions-certificates-20261223/project/Nightfall/Functor.lean)
-- `combinatorics`: [`Nightfall/LatinSquare/IncidenceCoupling.lean`](https://github.com/d3lefts/d3lefts/blob/19cadc5380e08efff7ee4067b5b4483f09c13815/Nightfall/LatinSquare/IncidenceCoupling.lean)
-- `combinatorics`: [`research/nightfall/formalization/observability/ActualESCanonicalPairGraph.lean`](https://github.com/d3lefts/d3lefts/blob/19cadc5380e08efff7ee4067b5b4483f09c13815/research/nightfall/formalization/observability/ActualESCanonicalPairGraph.lean)
-- `combinatorics`: [`research/nightfall/formalization/observability/ActualESGeneralMatching.lean`](https://github.com/d3lefts/d3lefts/blob/19cadc5380e08efff7ee4067b5b4483f09c13815/research/nightfall/formalization/observability/ActualESGeneralMatching.lean)
-- `computer-science-verification`: [`research/nightfall/compiler-smoke/project/SmokeCore.lean`](https://github.com/d3lefts/d3lefts/blob/19cadc5380e08efff7ee4067b5b4483f09c13815/research/nightfall/compiler-smoke/project/SmokeCore.lean)
-- `computer-science-verification`: [`research/nightfall/compiler-smoke/project/SmokeImpossible.lean`](https://github.com/d3lefts/d3lefts/blob/19cadc5380e08efff7ee4067b5b4483f09c13815/research/nightfall/compiler-smoke/project/SmokeImpossible.lean)
-- `computer-science-verification`: [`research/nightfall/compiler-smoke/project/SmokeRepair.lean`](https://github.com/d3lefts/d3lefts/blob/19cadc5380e08efff7ee4067b5b4483f09c13815/research/nightfall/compiler-smoke/project/SmokeRepair.lean)
-- `geometry-topology`: [`research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/AffineCapture.lean`](https://github.com/d3lefts/d3lefts/blob/19cadc5380e08efff7ee4067b5b4483f09c13815/research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/AffineCapture.lean)
-- `geometry-topology`: [`research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/AffineCosets.lean`](https://github.com/d3lefts/d3lefts/blob/19cadc5380e08efff7ee4067b5b4483f09c13815/research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/AffineCosets.lean)
-- `geometry-topology`: [`research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/ExecutableAffineEndpoint.lean`](https://github.com/d3lefts/d3lefts/blob/19cadc5380e08efff7ee4067b5b4483f09c13815/research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/ExecutableAffineEndpoint.lean)
-- `hardware-circuits-zk`: [`research/nightfall/formalization/structural_information/PhaseBlockActualCircuit.lean`](https://github.com/d3lefts/d3lefts/blob/19cadc5380e08efff7ee4067b5b4483f09c13815/research/nightfall/formalization/structural_information/PhaseBlockActualCircuit.lean)
+- `algebra`: [`research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/PolynomialInput.lean`](https://github.com/d3lefts/d3lefts/blob/0d031097d31ddba1e2b9bb42ee99b9255f34c694/research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/PolynomialInput.lean)
+- `algebra`: [`research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/PolynomialSignatureBridge.lean`](https://github.com/d3lefts/d3lefts/blob/0d031097d31ddba1e2b9bb42ee99b9255f34c694/research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/PolynomialSignatureBridge.lean)
+- `algebra`: [`research/nightfall/formalization/costs/GroupAdaptiveLikelihood.lean`](https://github.com/d3lefts/d3lefts/blob/0d031097d31ddba1e2b9bb42ee99b9255f34c694/research/nightfall/formalization/costs/GroupAdaptiveLikelihood.lean)
+- `algebraic-geometry`: [`research/nightfall/formalization/binary_grothendieck/BinaryGrothendieckQ2.lean`](https://github.com/d3lefts/d3lefts/blob/0d031097d31ddba1e2b9bb42ee99b9255f34c694/research/nightfall/formalization/binary_grothendieck/BinaryGrothendieckQ2.lean)
+- `analysis`: [`research/nightfall/2026-11-universal-spectral-observability/AdaptiveBudget.lean`](https://github.com/d3lefts/d3lefts/blob/0d031097d31ddba1e2b9bb42ee99b9255f34c694/research/nightfall/2026-11-universal-spectral-observability/AdaptiveBudget.lean)
+- `analysis`: [`research/nightfall/all-order-tensor-physical-20261125/src/AllOrderAnalyticTerminal.lean`](https://github.com/d3lefts/d3lefts/blob/0d031097d31ddba1e2b9bb42ee99b9255f34c694/research/nightfall/all-order-tensor-physical-20261125/src/AllOrderAnalyticTerminal.lean)
+- `analysis`: [`research/nightfall/all-order-tensor-physical-20261125/src/AllOrderFourier.lean`](https://github.com/d3lefts/d3lefts/blob/0d031097d31ddba1e2b9bb42ee99b9255f34c694/research/nightfall/all-order-tensor-physical-20261125/src/AllOrderFourier.lean)
+- `category-theory`: [`research/nightfall/real-conditions-certificates-20261223/project/Nightfall/Functor.lean`](https://github.com/d3lefts/d3lefts/blob/0d031097d31ddba1e2b9bb42ee99b9255f34c694/research/nightfall/real-conditions-certificates-20261223/project/Nightfall/Functor.lean)
+- `combinatorics`: [`Nightfall/LatinSquare/IncidenceCoupling.lean`](https://github.com/d3lefts/d3lefts/blob/0d031097d31ddba1e2b9bb42ee99b9255f34c694/Nightfall/LatinSquare/IncidenceCoupling.lean)
+- `combinatorics`: [`research/nightfall/formalization/observability/ActualESCanonicalPairGraph.lean`](https://github.com/d3lefts/d3lefts/blob/0d031097d31ddba1e2b9bb42ee99b9255f34c694/research/nightfall/formalization/observability/ActualESCanonicalPairGraph.lean)
+- `combinatorics`: [`research/nightfall/formalization/observability/ActualESGeneralMatching.lean`](https://github.com/d3lefts/d3lefts/blob/0d031097d31ddba1e2b9bb42ee99b9255f34c694/research/nightfall/formalization/observability/ActualESGeneralMatching.lean)
+- `computer-science-verification`: [`research/nightfall/compiler-smoke/project/SmokeCore.lean`](https://github.com/d3lefts/d3lefts/blob/0d031097d31ddba1e2b9bb42ee99b9255f34c694/research/nightfall/compiler-smoke/project/SmokeCore.lean)
+- `computer-science-verification`: [`research/nightfall/compiler-smoke/project/SmokeImpossible.lean`](https://github.com/d3lefts/d3lefts/blob/0d031097d31ddba1e2b9bb42ee99b9255f34c694/research/nightfall/compiler-smoke/project/SmokeImpossible.lean)
+- `computer-science-verification`: [`research/nightfall/compiler-smoke/project/SmokeRepair.lean`](https://github.com/d3lefts/d3lefts/blob/0d031097d31ddba1e2b9bb42ee99b9255f34c694/research/nightfall/compiler-smoke/project/SmokeRepair.lean)
+- `geometry-topology`: [`research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/AffineCapture.lean`](https://github.com/d3lefts/d3lefts/blob/0d031097d31ddba1e2b9bb42ee99b9255f34c694/research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/AffineCapture.lean)
+- `geometry-topology`: [`research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/AffineCosets.lean`](https://github.com/d3lefts/d3lefts/blob/0d031097d31ddba1e2b9bb42ee99b9255f34c694/research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/AffineCosets.lean)
+- `geometry-topology`: [`research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/ExecutableAffineEndpoint.lean`](https://github.com/d3lefts/d3lefts/blob/0d031097d31ddba1e2b9bb42ee99b9255f34c694/research/nightfall/efsc-source-20261220/effective-finite-structural-classification/certification/e2e/ExecutableAffineEndpoint.lean)
+- `hardware-circuits-zk`: [`research/nightfall/formalization/structural_information/PhaseBlockActualCircuit.lean`](https://github.com/d3lefts/d3lefts/blob/0d031097d31ddba1e2b9bb42ee99b9255f34c694/research/nightfall/formalization/structural_information/PhaseBlockActualCircuit.lean)

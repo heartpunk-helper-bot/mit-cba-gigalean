@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/sulmone/ai-research
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`palomar_registry`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `432edf448809929154732448c9b02797c0a64391`
-- **Formal Proof Files:** `2,393` (out of `4,042` total files; `truncated: false`)
-- **Compressed Shard(s):** `index/repos/sulmone__ai-research.jsonl.gz` (29.0 KB)
-- **Upstream Git Size:** `53.63 MB` | **Stars:** `2` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-26T05:36:59Z`
+- **Pinned Commit (`main`):** `f792bed3c24c388aa79173df8aa35a2e04f28525`
+- **Formal Proof Files:** `2,393` (out of `4,045` total files; `truncated: false`)
+- **Compressed Shard(s):** `index/repos/sulmone__ai-research.jsonl.gz` (32.5 KB)
+- **Upstream Git Size:** `55.38 MB` | **Stars:** `2` | **License:** `Apache-2.0`
+- **Lean Toolchain:** `leanprover/lean4:v4.35.0` | **Last Pushed:** `2026-12-31T02:25:19Z`
 - **Notes:** Palomar Registry verified Lean 4 formalization (3 entries) — Engine-free group theory of Section 7: Discrete logarithms on every elliptic curve over F_p (p > 3).
 
 ## Agent Commands
@@ -37,44 +37,44 @@ python3 scripts/gigalean.py fetch sulmone/ai-research --dest .cache/checkouts
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `algebra` | `corank-free-multifield-factoring` | 1,951 |
+| `algebra` | `paper:corank-free-multifield-factoring/palomar` | 1,951 |
 | `algebra` | `rigorous-factoring` | 122 |
 | `algebra` | `deterministic-discrete-log` | 117 |
 | `number-theory` | `elliptic-interval-sums` | 70 |
 | `algebra` | `grh-lean-consequences` | 27 |
 | `algebra` | `lean4lean-tilttheory` | 11 |
-| `logic-foundations` | `corank-free-multifield-factoring` | 10 |
-| `probability-statistics` | `corank-free-multifield-factoring` | 10 |
+| `logic-foundations` | `paper:corank-free-multifield-factoring/palomar` | 10 |
+| `probability-statistics` | `paper:corank-free-multifield-factoring/palomar` | 10 |
 | `tactics-meta-infrastructure` | `corank-free-multifield-factoring` | 9 |
-| `number-theory` | `corank-free-multifield-factoring` | 9 |
+| `number-theory` | `paper:corank-free-multifield-factoring/palomar` | 9 |
 | `linear-representation` | `frobenius-lean-grh` | 7 |
 | `number-theory` | `deterministic-discrete-log` | 6 |
-| `information-game-theory` | `corank-free-multifield-factoring` | 5 |
-| `analysis` | `corank-free-multifield-factoring` | 5 |
-| `hardware-circuits-zk` | `corank-free-multifield-factoring` | 4 |
-| `optimization-numerical` | `corank-free-multifield-factoring` | 4 |
+| `information-game-theory` | `paper:corank-free-multifield-factoring/palomar` | 5 |
+| `analysis` | `paper:corank-free-multifield-factoring/palomar` | 5 |
+| `hardware-circuits-zk` | `paper:corank-free-multifield-factoring/palomar` | 4 |
+| `optimization-numerical` | `paper:corank-free-multifield-factoring/palomar` | 4 |
 | `combinatorics` | `deterministic-discrete-log` | 4 |
-| `linear-representation` | `corank-free-multifield-factoring` | 3 |
+| `linear-representation` | `paper:corank-free-multifield-factoring/palomar` | 3 |
 | `tactics-meta-infrastructure` | `ecdlp-every-curve` | 3 |
 | `algebra` | `independent-replays` | 3 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`corank-free-multifield-factoring/palomar/Challenge.lean`](https://github.com/sulmone/ai-research/blob/432edf448809929154732448c9b02797c0a64391/corank-free-multifield-factoring/palomar/Challenge.lean)
-- `algebra`: [`corank-free-multifield-factoring/palomar/FinalComposition.lean`](https://github.com/sulmone/ai-research/blob/432edf448809929154732448c9b02797c0a64391/corank-free-multifield-factoring/palomar/FinalComposition.lean)
-- `algebra`: [`corank-free-multifield-factoring/palomar/PalomarShapeAudit.lean`](https://github.com/sulmone/ai-research/blob/432edf448809929154732448c9b02797c0a64391/corank-free-multifield-factoring/palomar/PalomarShapeAudit.lean)
-- `algebraic-geometry`: [`corank-free-multifield-factoring/palomar/src/ScheduledPrivateDivisorReturnCm.lean`](https://github.com/sulmone/ai-research/blob/432edf448809929154732448c9b02797c0a64391/corank-free-multifield-factoring/palomar/src/ScheduledPrivateDivisorReturnCm.lean)
-- `analysis`: [`corank-free-multifield-factoring/palomar/src/Link23AsymptoticClosure.lean`](https://github.com/sulmone/ai-research/blob/432edf448809929154732448c9b02797c0a64391/corank-free-multifield-factoring/palomar/src/Link23AsymptoticClosure.lean)
-- `analysis`: [`corank-free-multifield-factoring/palomar/src/MainMarkedHarmonicCm.lean`](https://github.com/sulmone/ai-research/blob/432edf448809929154732448c9b02797c0a64391/corank-free-multifield-factoring/palomar/src/MainMarkedHarmonicCm.lean)
-- `analysis`: [`corank-free-multifield-factoring/palomar/src/MainMarkedPairSpectralCm.lean`](https://github.com/sulmone/ai-research/blob/432edf448809929154732448c9b02797c0a64391/corank-free-multifield-factoring/palomar/src/MainMarkedPairSpectralCm.lean)
-- `combinatorics`: [`corank-free-multifield-factoring/palomar/src/Wave3GMainRetimedIncidence.lean`](https://github.com/sulmone/ai-research/blob/432edf448809929154732448c9b02797c0a64391/corank-free-multifield-factoring/palomar/src/Wave3GMainRetimedIncidence.lean)
-- `combinatorics`: [`deterministic-discrete-log/code/lean-pathb/DLP/Frontend/Graph.lean`](https://github.com/sulmone/ai-research/blob/432edf448809929154732448c9b02797c0a64391/deterministic-discrete-log/code/lean-pathb/DLP/Frontend/Graph.lean)
-- `combinatorics`: [`deterministic-discrete-log/code/lean-pathb/DLP/Net/Graph.lean`](https://github.com/sulmone/ai-research/blob/432edf448809929154732448c9b02797c0a64391/deterministic-discrete-log/code/lean-pathb/DLP/Net/Graph.lean)
-- `geometry-topology`: [`rigorous-factoring/lean-ledgers-r10-r23/Curvature.lean`](https://github.com/sulmone/ai-research/blob/432edf448809929154732448c9b02797c0a64391/rigorous-factoring/lean-ledgers-r10-r23/Curvature.lean)
-- `geometry-topology`: [`rigorous-factoring/lean-ledgers-r10-r23/CurvatureCover.lean`](https://github.com/sulmone/ai-research/blob/432edf448809929154732448c9b02797c0a64391/rigorous-factoring/lean-ledgers-r10-r23/CurvatureCover.lean)
-- `hardware-circuits-zk`: [`corank-free-multifield-factoring/palomar/src/LaterBandTargetLatchCm.lean`](https://github.com/sulmone/ai-research/blob/432edf448809929154732448c9b02797c0a64391/corank-free-multifield-factoring/palomar/src/LaterBandTargetLatchCm.lean)
-- `hardware-circuits-zk`: [`corank-free-multifield-factoring/palomar/src/NarrowBandTargetLookupCm.lean`](https://github.com/sulmone/ai-research/blob/432edf448809929154732448c9b02797c0a64391/corank-free-multifield-factoring/palomar/src/NarrowBandTargetLookupCm.lean)
-- `hardware-circuits-zk`: [`corank-free-multifield-factoring/palomar/src/NarrowOddCommitPipelineCm.lean`](https://github.com/sulmone/ai-research/blob/432edf448809929154732448c9b02797c0a64391/corank-free-multifield-factoring/palomar/src/NarrowOddCommitPipelineCm.lean)
-- `information-game-theory`: [`corank-free-multifield-factoring/palomar/src/CofinalNarrowPairCapacityCm.lean`](https://github.com/sulmone/ai-research/blob/432edf448809929154732448c9b02797c0a64391/corank-free-multifield-factoring/palomar/src/CofinalNarrowPairCapacityCm.lean)
-- `information-game-theory`: [`corank-free-multifield-factoring/palomar/src/CofinalRadixCapacityCm.lean`](https://github.com/sulmone/ai-research/blob/432edf448809929154732448c9b02797c0a64391/corank-free-multifield-factoring/palomar/src/CofinalRadixCapacityCm.lean)
-- `information-game-theory`: [`corank-free-multifield-factoring/palomar/src/CofinalReachedStockCapacityCm.lean`](https://github.com/sulmone/ai-research/blob/432edf448809929154732448c9b02797c0a64391/corank-free-multifield-factoring/palomar/src/CofinalReachedStockCapacityCm.lean)
+- `algebra`: [`corank-free-multifield-factoring/palomar/Challenge.lean`](https://github.com/sulmone/ai-research/blob/f792bed3c24c388aa79173df8aa35a2e04f28525/corank-free-multifield-factoring/palomar/Challenge.lean)
+- `algebra`: [`corank-free-multifield-factoring/palomar/FinalComposition.lean`](https://github.com/sulmone/ai-research/blob/f792bed3c24c388aa79173df8aa35a2e04f28525/corank-free-multifield-factoring/palomar/FinalComposition.lean)
+- `algebra`: [`corank-free-multifield-factoring/palomar/PalomarShapeAudit.lean`](https://github.com/sulmone/ai-research/blob/f792bed3c24c388aa79173df8aa35a2e04f28525/corank-free-multifield-factoring/palomar/PalomarShapeAudit.lean)
+- `algebraic-geometry`: [`corank-free-multifield-factoring/palomar/src/ScheduledPrivateDivisorReturnCm.lean`](https://github.com/sulmone/ai-research/blob/f792bed3c24c388aa79173df8aa35a2e04f28525/corank-free-multifield-factoring/palomar/src/ScheduledPrivateDivisorReturnCm.lean)
+- `analysis`: [`corank-free-multifield-factoring/palomar/src/Link23AsymptoticClosure.lean`](https://github.com/sulmone/ai-research/blob/f792bed3c24c388aa79173df8aa35a2e04f28525/corank-free-multifield-factoring/palomar/src/Link23AsymptoticClosure.lean)
+- `analysis`: [`corank-free-multifield-factoring/palomar/src/MainMarkedHarmonicCm.lean`](https://github.com/sulmone/ai-research/blob/f792bed3c24c388aa79173df8aa35a2e04f28525/corank-free-multifield-factoring/palomar/src/MainMarkedHarmonicCm.lean)
+- `analysis`: [`corank-free-multifield-factoring/palomar/src/MainMarkedPairSpectralCm.lean`](https://github.com/sulmone/ai-research/blob/f792bed3c24c388aa79173df8aa35a2e04f28525/corank-free-multifield-factoring/palomar/src/MainMarkedPairSpectralCm.lean)
+- `combinatorics`: [`corank-free-multifield-factoring/palomar/src/Wave3GMainRetimedIncidence.lean`](https://github.com/sulmone/ai-research/blob/f792bed3c24c388aa79173df8aa35a2e04f28525/corank-free-multifield-factoring/palomar/src/Wave3GMainRetimedIncidence.lean)
+- `combinatorics`: [`deterministic-discrete-log/code/lean-pathb/DLP/Frontend/Graph.lean`](https://github.com/sulmone/ai-research/blob/f792bed3c24c388aa79173df8aa35a2e04f28525/deterministic-discrete-log/code/lean-pathb/DLP/Frontend/Graph.lean)
+- `combinatorics`: [`deterministic-discrete-log/code/lean-pathb/DLP/Net/Graph.lean`](https://github.com/sulmone/ai-research/blob/f792bed3c24c388aa79173df8aa35a2e04f28525/deterministic-discrete-log/code/lean-pathb/DLP/Net/Graph.lean)
+- `geometry-topology`: [`rigorous-factoring/lean-ledgers-r10-r23/Curvature.lean`](https://github.com/sulmone/ai-research/blob/f792bed3c24c388aa79173df8aa35a2e04f28525/rigorous-factoring/lean-ledgers-r10-r23/Curvature.lean)
+- `geometry-topology`: [`rigorous-factoring/lean-ledgers-r10-r23/CurvatureCover.lean`](https://github.com/sulmone/ai-research/blob/f792bed3c24c388aa79173df8aa35a2e04f28525/rigorous-factoring/lean-ledgers-r10-r23/CurvatureCover.lean)
+- `hardware-circuits-zk`: [`corank-free-multifield-factoring/palomar/src/LaterBandTargetLatchCm.lean`](https://github.com/sulmone/ai-research/blob/f792bed3c24c388aa79173df8aa35a2e04f28525/corank-free-multifield-factoring/palomar/src/LaterBandTargetLatchCm.lean)
+- `hardware-circuits-zk`: [`corank-free-multifield-factoring/palomar/src/NarrowBandTargetLookupCm.lean`](https://github.com/sulmone/ai-research/blob/f792bed3c24c388aa79173df8aa35a2e04f28525/corank-free-multifield-factoring/palomar/src/NarrowBandTargetLookupCm.lean)
+- `hardware-circuits-zk`: [`corank-free-multifield-factoring/palomar/src/NarrowOddCommitPipelineCm.lean`](https://github.com/sulmone/ai-research/blob/f792bed3c24c388aa79173df8aa35a2e04f28525/corank-free-multifield-factoring/palomar/src/NarrowOddCommitPipelineCm.lean)
+- `information-game-theory`: [`corank-free-multifield-factoring/palomar/src/CofinalNarrowPairCapacityCm.lean`](https://github.com/sulmone/ai-research/blob/f792bed3c24c388aa79173df8aa35a2e04f28525/corank-free-multifield-factoring/palomar/src/CofinalNarrowPairCapacityCm.lean)
+- `information-game-theory`: [`corank-free-multifield-factoring/palomar/src/CofinalRadixCapacityCm.lean`](https://github.com/sulmone/ai-research/blob/f792bed3c24c388aa79173df8aa35a2e04f28525/corank-free-multifield-factoring/palomar/src/CofinalRadixCapacityCm.lean)
+- `information-game-theory`: [`corank-free-multifield-factoring/palomar/src/CofinalReachedStockCapacityCm.lean`](https://github.com/sulmone/ai-research/blob/f792bed3c24c388aa79173df8aa35a2e04f28525/corank-free-multifield-factoring/palomar/src/CofinalReachedStockCapacityCm.lean)

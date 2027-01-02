@@ -2,11 +2,11 @@
 
 - **Upstream URL:** https://github.com/Argus-AiTeam/argus-mathematics
 - **Tier:** [`community-discovered`](../by-tier/community-discovered.md) | **Trust:** `community` (`github_search`) | **Proof Assistant:** [`lean4`](../by-assistant/lean4.md)
-- **Pinned Commit (`main`):** `e91b579d87f798271b5148a42b3561d48b91a1ff`
+- **Pinned Commit (`main`):** `474d82f064c9fe326694ff6e96aa492818de8912`
 - **Formal Proof Files:** `552` (out of `13,479` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/Argus-AiTeam__argus-mathematics.jsonl.gz` (10.8 KB)
-- **Upstream Git Size:** `77.27 MB` | **Stars:** `5` | **License:** `NOASSERTION`
-- **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T18:14:32Z`
+- **Upstream Git Size:** `77.87 MB` | **Stars:** `5` | **License:** `NOASSERTION`
+- **Lean Toolchain:** `leanprover/lean4:v4.34.1` | **Last Pushed:** `2026-12-30T13:11:01Z`
 - **Notes:** Auto-discovered via 6-hourly rolling GitHub Lean 4 ecosystem sweep.
 
 ## Agent Commands
@@ -38,7 +38,7 @@ python3 scripts/gigalean.py fetch Argus-AiTeam/argus-mathematics --dest .cache/c
 ## Top Subareas
 | Domain | Subarea | Files |
 |---|---|---:|
-| `tactics-meta-infrastructure` | `openai-math` | 394 |
+| `tactics-meta-infrastructure` | `openai-math` | 393 |
 | `linear-representation` | `openai-math` | 36 |
 | `computer-science-verification` | `openai-math` | 21 |
 | `combinatorics` | `openai-math` | 18 |
@@ -55,24 +55,25 @@ python3 scripts/gigalean.py fetch Argus-AiTeam/argus-mathematics --dest .cache/c
 | `geometry-topology` | `openai-math` | 3 |
 | `hardware-circuits-zk` | `openai-math` | 1 |
 | `measure-dynamics` | `openai-math` | 1 |
+| `tactics-meta-infrastructure` | `paper:openai-math/families/327/first-pass/finite_walk_certificate/public_sources/lean` | 1 |
 
 ## Sample Module Links (Pinned SHA)
 
-- `algebra`: [`openai-math/families/013/argus-review/draft_reviews/formal_algebra/replay/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/e91b579d87f798271b5148a42b3561d48b91a1ff/openai-math/families/013/argus-review/draft_reviews/formal_algebra/replay/Main.lean)
-- `algebra`: [`openai-math/families/036/argus-review/draft_reviews/formal-algebra/replay/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/e91b579d87f798271b5148a42b3561d48b91a1ff/openai-math/families/036/argus-review/draft_reviews/formal-algebra/replay/Main.lean)
-- `algebra`: [`openai-math/families/107/first-pass/all_fields_nine_fourths/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/e91b579d87f798271b5148a42b3561d48b91a1ff/openai-math/families/107/first-pass/all_fields_nine_fourths/Main.lean)
-- `algebraic-geometry`: [`openai-math/families/025/first-pass/divisor_moment/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/e91b579d87f798271b5148a42b3561d48b91a1ff/openai-math/families/025/first-pass/divisor_moment/Main.lean)
-- `algebraic-geometry`: [`openai-math/families/025/first-pass/growing_divisor_moments/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/e91b579d87f798271b5148a42b3561d48b91a1ff/openai-math/families/025/first-pass/growing_divisor_moments/Main.lean)
-- `algebraic-geometry`: [`openai-math/families/168/argus-v2/evidence/168/lean/source/OAI/RepresentationTheory/KazhdanLusztig/GradedSheaves.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/e91b579d87f798271b5148a42b3561d48b91a1ff/openai-math/families/168/argus-v2/evidence/168/lean/source/OAI/RepresentationTheory/KazhdanLusztig/GradedSheaves.lean)
-- `analysis`: [`openai-math/families/057/first-pass/spectral_weighted_inverse/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/e91b579d87f798271b5148a42b3561d48b91a1ff/openai-math/families/057/first-pass/spectral_weighted_inverse/Main.lean)
-- `analysis`: [`openai-math/families/082/first-pass/certificates/shared_trace/cubic/SpectralCubic.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/e91b579d87f798271b5148a42b3561d48b91a1ff/openai-math/families/082/first-pass/certificates/shared_trace/cubic/SpectralCubic.lean)
-- `analysis`: [`openai-math/families/108/first-pass/spectral_bridge/formal/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/e91b579d87f798271b5148a42b3561d48b91a1ff/openai-math/families/108/first-pass/spectral_bridge/formal/Main.lean)
-- `combinatorics`: [`openai-math/families/003/first-pass/ls-uniform-determinant-core/LatticeGeometry.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/e91b579d87f798271b5148a42b3561d48b91a1ff/openai-math/families/003/first-pass/ls-uniform-determinant-core/LatticeGeometry.lean)
-- `combinatorics`: [`openai-math/families/074/first-pass/two_color_matching/lean/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/e91b579d87f798271b5148a42b3561d48b91a1ff/openai-math/families/074/first-pass/two_color_matching/lean/Main.lean)
-- `combinatorics`: [`openai-math/families/179/first-pass/sharp_character_comparison/lattice/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/e91b579d87f798271b5148a42b3561d48b91a1ff/openai-math/families/179/first-pass/sharp_character_comparison/lattice/Main.lean)
-- `computer-science-verification`: [`openai-math/families/124/first-pass/two_frame_compression/formal_boundary/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/e91b579d87f798271b5148a42b3561d48b91a1ff/openai-math/families/124/first-pass/two_frame_compression/formal_boundary/Main.lean)
-- `computer-science-verification`: [`openai-math/families/124/first-pass/two_frame_compression/formal_boundary/evidence/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/e91b579d87f798271b5148a42b3561d48b91a1ff/openai-math/families/124/first-pass/two_frame_compression/formal_boundary/evidence/Main.lean)
-- `computer-science-verification`: [`openai-math/families/124/first-pass/two_frame_compression/formal_construction/Dev.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/e91b579d87f798271b5148a42b3561d48b91a1ff/openai-math/families/124/first-pass/two_frame_compression/formal_construction/Dev.lean)
-- `geometry-topology`: [`openai-math/families/072/first-pass/affine_transport/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/e91b579d87f798271b5148a42b3561d48b91a1ff/openai-math/families/072/first-pass/affine_transport/Main.lean)
-- `geometry-topology`: [`openai-math/families/149/first-pass/affine-audit/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/e91b579d87f798271b5148a42b3561d48b91a1ff/openai-math/families/149/first-pass/affine-audit/Main.lean)
-- `geometry-topology`: [`openai-math/families/177/first-pass/finite_level_homology/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/e91b579d87f798271b5148a42b3561d48b91a1ff/openai-math/families/177/first-pass/finite_level_homology/Main.lean)
+- `algebra`: [`openai-math/families/013/argus-review/draft_reviews/formal_algebra/replay/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/474d82f064c9fe326694ff6e96aa492818de8912/openai-math/families/013/argus-review/draft_reviews/formal_algebra/replay/Main.lean)
+- `algebra`: [`openai-math/families/036/argus-review/draft_reviews/formal-algebra/replay/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/474d82f064c9fe326694ff6e96aa492818de8912/openai-math/families/036/argus-review/draft_reviews/formal-algebra/replay/Main.lean)
+- `algebra`: [`openai-math/families/107/first-pass/all_fields_nine_fourths/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/474d82f064c9fe326694ff6e96aa492818de8912/openai-math/families/107/first-pass/all_fields_nine_fourths/Main.lean)
+- `algebraic-geometry`: [`openai-math/families/025/first-pass/divisor_moment/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/474d82f064c9fe326694ff6e96aa492818de8912/openai-math/families/025/first-pass/divisor_moment/Main.lean)
+- `algebraic-geometry`: [`openai-math/families/025/first-pass/growing_divisor_moments/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/474d82f064c9fe326694ff6e96aa492818de8912/openai-math/families/025/first-pass/growing_divisor_moments/Main.lean)
+- `algebraic-geometry`: [`openai-math/families/168/argus-v2/evidence/168/lean/source/OAI/RepresentationTheory/KazhdanLusztig/GradedSheaves.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/474d82f064c9fe326694ff6e96aa492818de8912/openai-math/families/168/argus-v2/evidence/168/lean/source/OAI/RepresentationTheory/KazhdanLusztig/GradedSheaves.lean)
+- `analysis`: [`openai-math/families/057/first-pass/spectral_weighted_inverse/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/474d82f064c9fe326694ff6e96aa492818de8912/openai-math/families/057/first-pass/spectral_weighted_inverse/Main.lean)
+- `analysis`: [`openai-math/families/082/first-pass/certificates/shared_trace/cubic/SpectralCubic.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/474d82f064c9fe326694ff6e96aa492818de8912/openai-math/families/082/first-pass/certificates/shared_trace/cubic/SpectralCubic.lean)
+- `analysis`: [`openai-math/families/108/first-pass/spectral_bridge/formal/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/474d82f064c9fe326694ff6e96aa492818de8912/openai-math/families/108/first-pass/spectral_bridge/formal/Main.lean)
+- `combinatorics`: [`openai-math/families/003/first-pass/ls-uniform-determinant-core/LatticeGeometry.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/474d82f064c9fe326694ff6e96aa492818de8912/openai-math/families/003/first-pass/ls-uniform-determinant-core/LatticeGeometry.lean)
+- `combinatorics`: [`openai-math/families/074/first-pass/two_color_matching/lean/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/474d82f064c9fe326694ff6e96aa492818de8912/openai-math/families/074/first-pass/two_color_matching/lean/Main.lean)
+- `combinatorics`: [`openai-math/families/179/first-pass/sharp_character_comparison/lattice/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/474d82f064c9fe326694ff6e96aa492818de8912/openai-math/families/179/first-pass/sharp_character_comparison/lattice/Main.lean)
+- `computer-science-verification`: [`openai-math/families/124/first-pass/two_frame_compression/formal_boundary/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/474d82f064c9fe326694ff6e96aa492818de8912/openai-math/families/124/first-pass/two_frame_compression/formal_boundary/Main.lean)
+- `computer-science-verification`: [`openai-math/families/124/first-pass/two_frame_compression/formal_boundary/evidence/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/474d82f064c9fe326694ff6e96aa492818de8912/openai-math/families/124/first-pass/two_frame_compression/formal_boundary/evidence/Main.lean)
+- `computer-science-verification`: [`openai-math/families/124/first-pass/two_frame_compression/formal_construction/Dev.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/474d82f064c9fe326694ff6e96aa492818de8912/openai-math/families/124/first-pass/two_frame_compression/formal_construction/Dev.lean)
+- `geometry-topology`: [`openai-math/families/072/first-pass/affine_transport/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/474d82f064c9fe326694ff6e96aa492818de8912/openai-math/families/072/first-pass/affine_transport/Main.lean)
+- `geometry-topology`: [`openai-math/families/149/first-pass/affine-audit/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/474d82f064c9fe326694ff6e96aa492818de8912/openai-math/families/149/first-pass/affine-audit/Main.lean)
+- `geometry-topology`: [`openai-math/families/177/first-pass/finite_level_homology/Main.lean`](https://github.com/Argus-AiTeam/argus-mathematics/blob/474d82f064c9fe326694ff6e96aa492818de8912/openai-math/families/177/first-pass/finite_level_homology/Main.lean)

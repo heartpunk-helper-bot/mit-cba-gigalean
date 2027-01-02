@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `46237103743545eb4fc00adb497b0023a0aebc7a`
 - **Formal Proof Files:** `504` (out of `5,514` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/ByteDance-Seed__EdgeBench.jsonl.gz` (7.9 KB)
-- **Upstream Git Size:** `151.43 MB` | **Stars:** `491` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `151.43 MB` | **Stars:** `492` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `n/a` | **Last Pushed:** `2026-12-28T11:12:14Z`
 - **Notes:** Auto-discovered polyglot Lean 4 repository (filename:lakefile.lean mathlib).
 

@@ -6,7 +6,7 @@
 - **Formal Proof Files:** `376` (out of `441` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/leanprover__lean-eval-leaderboard.jsonl.gz` (7.1 KB)
 - **Upstream Git Size:** `1.29 MB` | **Stars:** `32` | **License:** `Apache-2.0`
-- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-23T00:29:32Z`
+- **Lean Toolchain:** `leanprover/lean4:v4.38.0-rc2` | **Last Pushed:** `2026-12-30T06:48:39Z`
 - **Notes:** Auto-discovered active Lean 4 repository from watched organization.
 
 ## Agent Commands

@@ -5,7 +5,7 @@
 - **Pinned Commit (`main`):** `0fc0e21671bb36148166a4400b1b71f4d8fcfb5e`
 - **Formal Proof Files:** `2,374` (out of `4,595` total files; `truncated: false`)
 - **Compressed Shard(s):** `index/repos/wcook04__plectis-erdos.jsonl.gz` (32.0 KB)
-- **Upstream Git Size:** `1.88 GB` | **Stars:** `6` | **License:** `Apache-2.0`
+- **Upstream Git Size:** `1.88 GB` | **Stars:** `7` | **License:** `Apache-2.0`
 - **Lean Toolchain:** `leanprover/lean4:v4.29.1` | **Last Pushed:** `2026-12-22T23:39:00Z`
 - **Notes:** Papers, Lean 4 proofs, and persistent research records for eight Erdős problems.
 
